@@ -305,12 +305,12 @@
         "note": "网站色板用于视觉参考，未提供经核准的色值"
       },
       "display": {
-        "hex": "#847459",
-        "reference": "docs/reviews/M21/square-natural/f0049-01.633s.webp，本色样杯 F049 外壁平面；从左上角计，取左上 (270,455) 的 20 × 20 px 区域，sRGB 各通道算术平均，仅供屏幕预览。"
+        "hex": "#c79e6c",
+        "reference": "方杯本色 F49、F122 的均匀受光内壁，各取三块 22×22 像素。共用 F153 未印白纸显示白点，合并两帧的线性 RGB 中值；内外同用此原纸色。 取样坐标和算法见 scripts/blender/m21_paper_samples.py。"
       },
       "liningDisplay": {
-        "hex": "#92744d",
-        "reference": "docs/reviews/M21/square-natural/f0049-01.633s.webp，本色样杯 F049 内壁平面；从左上角计，取左上 (450,285) 的 20 × 20 px 区域，sRGB 各通道算术平均，仅供屏幕预览。"
+        "hex": "#c79e6c",
+        "reference": "方杯本色 F49、F122 的均匀受光内壁，各取三块 22×22 像素。共用 F153 未印白纸显示白点，合并两帧的线性 RGB 中值；内外同用此原纸色。 取样坐标和算法见 scripts/blender/m21_paper_samples.py。"
       }
     },
     {
@@ -332,12 +332,12 @@
         "note": "工厂未提供标准色号或核准的 HEX。"
       },
       "display": {
-        "hex": "#acaeab",
-        "reference": "白色原纸选项的示意。docs/reviews/M21/rect-pink/02-view-f044-1p47s.jpg，白纸外印粉样杯 F044 未印白纸内壁；从左上角计，取左上 (420,205) 的 20 × 20 px 区域，sRGB 各通道算术平均，仅供屏幕预览。"
+        "hex": "#ebebeb",
+        "reference": "来自长方杯白底印粉 F153 未印白纸内壁，按中性显示白点 sRGB 235 校正，留出 PET 高光余量。 取样坐标和算法见 scripts/blender/m21_paper_samples.py。"
       },
       "liningDisplay": {
-        "hex": "#acaeab",
-        "reference": "白色原纸选项的示意。docs/reviews/M21/rect-pink/02-view-f044-1p47s.jpg，白纸外印粉样杯 F044 未印白纸内壁；从左上角计，取左上 (420,205) 的 20 × 20 px 区域，sRGB 各通道算术平均，仅供屏幕预览。"
+        "hex": "#ebebeb",
+        "reference": "来自长方杯白底印粉 F153 未印白纸内壁，按中性显示白点 sRGB 235 校正，留出 PET 高光余量。 取样坐标和算法见 scripts/blender/m21_paper_samples.py。"
       }
     }
   ],
@@ -621,8 +621,18 @@
       "en": "Natural kraft",
       "zh": "本色"
     },
-    "note": "本色杯的内外壁显示色来自 M21 同模敞口样杯。白色原纸用已确认白色原纸的长方杯内壁作屏幕参考。顶、底圆角比例沿用 M18 的 03 俯视与 04 外底照片，仅供建模。",
-    "topCornerFraction": 0.23,
-    "baseCornerFraction": 0.18
+    "note": "照片测得，非实测。M18 03 俯视按杯口 85 mm、04 仰视按杯底 65 mm 定标；四角中值用于杯身展示，范围包括轮廓定位变化。原纸显示色来自 M21 视频内壁，详情见颜色记录。",
+    "cornerRadiusMm": {
+      "top": {
+        "value": 24.8,
+        "rangeMm": [23.3, 25.95],
+        "source": "photo-03"
+      },
+      "base": {
+        "value": 13.5,
+        "rangeMm": [12.35, 14.8],
+        "source": "photo-04"
+      }
+    }
   }
 }

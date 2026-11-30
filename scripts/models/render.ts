@@ -38,12 +38,6 @@ try {
     await page.goto(
       "http://127.0.0.1:" + server.address.port + "/__model_studio",
     );
-    await page.evaluate(async (path) => {
-      const { createStudio } = await import(path);
-      (window as RenderWindow).studio = createStudio(
-        document.querySelector("canvas")!,
-      );
-    }, "/src/lib/model-studio.ts");
     for (const file of (await readdir("data/product-specs")).sort()) {
       if (!file.endsWith(".json") || file === "schema.json") continue;
       if (posterSlug && file !== posterSlug + ".json") continue;
@@ -59,10 +53,21 @@ try {
         : "src/assets/images/products/m21/" + spec.slug;
       await mkdir(dir, { recursive: true });
       await page.evaluate(
-        async (url) => {
-          await (window as RenderWindow).studio!.load(url);
+        async ({ url, shape, modulePath }) => {
+          const { createStudio } = await import(modulePath);
+          const target = window as RenderWindow;
+          target.studio?.dispose();
+          target.studio = createStudio(
+            document.querySelector("canvas")!,
+            shape,
+          );
+          await target.studio!.load(url);
         },
-        "/models/" + spec.slug + "/" + id + ".glb",
+        {
+          url: "/models/" + spec.slug + "/" + id + ".glb",
+          shape: spec.shape,
+          modulePath: "/src/lib/model-studio.ts",
+        },
       );
       const tiles: Buffer[] = [];
       const posterOnly = !!posterSlug || !hasReference;

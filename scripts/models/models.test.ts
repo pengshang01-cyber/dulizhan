@@ -7,10 +7,12 @@ import {
 } from "../../src/lib/product-technical-schema";
 import {
   bounds,
+  cornerRadiiMm,
   edgeUses,
   foldedSection,
   readModel,
   rimSection,
+  wallCrossingsAtHeight,
 } from "./inspect";
 import type { Surface } from "./inspect";
 
@@ -66,6 +68,9 @@ describe.each(products)("Blender 模型 %s", (slug) => {
         "public/models/" + slug + "/" + variant.id + ".glb",
       );
       const { gltf, surfaces } = model;
+      const cornerCup =
+        spec.shape === "square-rolled-rim" ||
+        spec.shape === "rectangular-rolled-rim";
       expect(model.bytes).toBeLessThanOrEqual(3_000_000);
       expect(gltf.extensionsRequired).toContain("EXT_meshopt_compression");
       expect(model.images).toHaveLength(1);
@@ -136,6 +141,13 @@ describe.each(products)("Blender 模型 %s", (slug) => {
           expect(
             mat.extensions?.KHR_materials_clearcoat?.clearcoatFactor,
           ).toBeGreaterThan(0.6);
+          if (cornerCup) {
+            expect(
+              mat.extensions?.KHR_materials_clearcoat?.clearcoatRoughnessFactor,
+            ).toBeGreaterThan(0.14);
+            expect(mat.normalTexture?.scale).toBeGreaterThan(0);
+            expect(mat.normalTexture?.scale).toBeLessThan(0.31);
+          }
         }
         expect(lining.pbrMetallicRoughness.roughnessFactor!).toBeLessThan(
           outside.pbrMetallicRoughness.roughnessFactor!,
@@ -218,18 +230,47 @@ describe.each(products)("Blender 模型 %s", (slug) => {
           expect(section.maxPitch).toBeGreaterThan(uniform * 1.05);
         }
       }
-      if (
-        spec.shape === "square-rolled-rim" ||
-        spec.shape === "rectangular-rolled-rim"
-      ) {
+      if (cornerCup) {
         const appearance = spec.modelAppearance!;
         const bottomWidth = verifiedValue(g.baseWidthMm)!;
         const topWidth = verifiedValue(g.topWidthMm)!;
         const perCorner = verifiedValue(part.pleatsPerCorner!)!;
+        const photo = appearance.cornerRadiusMm;
+        const baseRadius =
+          verifiedValue(g.baseCornerRadiusMm) ??
+          photo?.base?.value ??
+          bottomWidth * appearance.baseCornerFraction!;
+        const topRadius =
+          verifiedValue(g.topCornerRadiusMm) ??
+          photo?.top?.value ??
+          topWidth * appearance.topCornerFraction!;
+        for (const radius of cornerRadiiMm(s("Rim")))
+          expect(Math.abs(radius - topRadius)).toBeLessThan(0.15);
+        for (const radius of cornerRadiiMm(s("Exterior"), 0))
+          expect(Math.abs(radius - baseRadius)).toBeLessThan(0.15);
+        for (const height of [
+          0.1, 0.21, 0.34, 0.45, 0.57, 0.67, 0.76, 0.83, 0.89,
+        ])
+          expect(
+            wallCrossingsAtHeight(
+              s("Exterior"),
+              s("Interior"),
+              (height * upper.top) / 1000,
+            ),
+          ).toBe(0);
+        const roll = s("Rim");
+        let rollBottom = Infinity;
+        for (let i = 1; i < roll.positions.length; i += 3)
+          rollBottom = Math.min(rollBottom, roll.positions[i]);
+        for (const wall of [s("Interior"), s("Exterior")]) {
+          const wallTop = bounds(wall.positions).top / 1000;
+          for (const f of [0.15, 0.35, 0.55, 0.75]) {
+            const height = rollBottom + (wallTop - rollBottom) * f;
+            expect(wallCrossingsAtHeight(wall, roll, height)).toBe(0);
+          }
+        }
         for (const f of [0.34, 0.57, 0.76]) {
-          const radius =
-            bottomWidth * appearance.baseCornerFraction! * (1 - f) +
-            topWidth * appearance.topCornerFraction! * f;
+          const radius = baseRadius * (1 - f) + topRadius * f;
           const center = (bottom: number, mouth: number) =>
             ((bottom * (1 - f) + mouth * f) / 2 - radius) / 1000;
           const section = foldedSection(
@@ -241,6 +282,11 @@ describe.each(products)("Blender 模型 %s", (slug) => {
           expect(section.corners).toEqual(Array(4).fill(perCorner));
           expect(section.flatFolds).toBe(0);
           expect(section.folds).toBe(verifiedValue(part.pleatCount));
+          expect(section.foldDepthsMm).toHaveLength(section.folds);
+          for (const depth of section.foldDepthsMm) {
+            expect(depth).toBeGreaterThan(0.015);
+            expect(depth).toBeLessThan(0.3);
+          }
           if (spec.shape === "rectangular-rolled-rim")
             expect(section.clockwiseFolds).toBe(16);
         }

@@ -111,7 +111,20 @@
         "sampleColor": { "$ref": "#/$defs/__schema6" },
         "note": { "$ref": "#/$defs/__schema3" },
         "topCornerFraction": { "type": "number", "minimum": 0, "maximum": 0.5 },
-        "baseCornerFraction": { "type": "number", "minimum": 0, "maximum": 0.5 }
+        "baseCornerFraction": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 0.5
+        },
+        "cornerRadiusMm": {
+          "type": "object",
+          "properties": {
+            "top": { "$ref": "#/$defs/__schema7" },
+            "base": { "$ref": "#/$defs/__schema7" }
+          },
+          "required": ["top"],
+          "additionalProperties": false
+        }
       },
       "required": ["sampleColor", "note"],
       "additionalProperties": false
@@ -119,7 +132,7 @@
     "variants": {
       "minItems": 1,
       "type": "array",
-      "items": { "$ref": "#/$defs/__schema7" }
+      "items": { "$ref": "#/$defs/__schema8" }
     },
     "colors": {
       "type": "array",
@@ -228,8 +241,8 @@
               }
             ]
           },
-          "display": { "$ref": "#/$defs/__schema13" },
-          "liningDisplay": { "$ref": "#/$defs/__schema13" }
+          "display": { "$ref": "#/$defs/__schema14" },
+          "liningDisplay": { "$ref": "#/$defs/__schema14" }
         },
         "required": ["name", "code", "hex"],
         "additionalProperties": false
@@ -284,7 +297,7 @@
                 "type": "object",
                 "properties": {
                   "status": { "type": "string", "const": "verified" },
-                  "value": { "$ref": "#/$defs/__schema10" },
+                  "value": { "$ref": "#/$defs/__schema11" },
                   "source": { "$ref": "#/$defs/__schema0" }
                 },
                 "required": ["status", "value", "source"],
@@ -395,7 +408,7 @@
       "minItems": 12,
       "maxItems": 12,
       "type": "array",
-      "items": { "$ref": "#/$defs/__schema14" }
+      "items": { "$ref": "#/$defs/__schema15" }
     },
     "rotation": {
       "oneOf": [
@@ -407,7 +420,7 @@
               "minItems": 24,
               "maxItems": 24,
               "type": "array",
-              "items": { "$ref": "#/$defs/__schema15" }
+              "items": { "$ref": "#/$defs/__schema16" }
             },
             "source": { "$ref": "#/$defs/__schema0" }
           },
@@ -439,7 +452,7 @@
     "sources": {
       "minItems": 1,
       "type": "array",
-      "items": { "$ref": "#/$defs/__schema16" }
+      "items": { "$ref": "#/$defs/__schema17" }
     }
   },
   "required": [
@@ -508,9 +521,28 @@
     "__schema7": {
       "type": "object",
       "properties": {
+        "value": { "$ref": "#/$defs/__schema2" },
+        "rangeMm": {
+          "type": "array",
+          "prefixItems": [
+            { "$ref": "#/$defs/__schema2" },
+            { "$ref": "#/$defs/__schema2" }
+          ],
+          "items": false,
+          "minItems": 2,
+          "maxItems": 2
+        },
+        "source": { "$ref": "#/$defs/__schema0" }
+      },
+      "required": ["value", "rangeMm", "source"],
+      "additionalProperties": false
+    },
+    "__schema8": {
+      "type": "object",
+      "properties": {
         "id": { "$ref": "#/$defs/__schema0" },
         "label": { "$ref": "#/$defs/__schema6" },
-        "body": { "$ref": "#/$defs/__schema8" },
+        "body": { "$ref": "#/$defs/__schema9" },
         "forming": {
           "type": "object",
           "properties": {
@@ -561,7 +593,7 @@
                     "value": {
                       "minItems": 1,
                       "type": "array",
-                      "items": { "$ref": "#/$defs/__schema12" }
+                      "items": { "$ref": "#/$defs/__schema13" }
                     },
                     "source": { "$ref": "#/$defs/__schema0" }
                   },
@@ -713,13 +745,13 @@
           ]
         },
         "lid": {
-          "anyOf": [{ "$ref": "#/$defs/__schema8" }, { "type": "null" }]
+          "anyOf": [{ "$ref": "#/$defs/__schema9" }, { "type": "null" }]
         }
       },
       "required": ["id", "label", "body", "hasLid", "lid"],
       "additionalProperties": false
     },
-    "__schema8": {
+    "__schema9": {
       "type": "object",
       "properties": {
         "geometry": {
@@ -734,8 +766,8 @@
             "heightMm": { "$ref": "#/$defs/__schema1" },
             "lengthMm": { "$ref": "#/$defs/__schema1" },
             "widthMm": { "$ref": "#/$defs/__schema1" },
-            "baseCornerRadiusMm": { "$ref": "#/$defs/__schema9" },
-            "topCornerRadiusMm": { "$ref": "#/$defs/__schema9" }
+            "baseCornerRadiusMm": { "$ref": "#/$defs/__schema10" },
+            "topCornerRadiusMm": { "$ref": "#/$defs/__schema10" }
           },
           "additionalProperties": false
         },
@@ -745,7 +777,7 @@
               "type": "object",
               "properties": {
                 "status": { "type": "string", "const": "verified" },
-                "value": { "$ref": "#/$defs/__schema10" },
+                "value": { "$ref": "#/$defs/__schema11" },
                 "source": { "$ref": "#/$defs/__schema0" }
               },
               "required": ["status", "value", "source"],
@@ -930,7 +962,7 @@
                 "value": {
                   "minItems": 1,
                   "type": "array",
-                  "items": { "$ref": "#/$defs/__schema11" }
+                  "items": { "$ref": "#/$defs/__schema12" }
                 },
                 "source": { "$ref": "#/$defs/__schema0" }
               },
@@ -974,7 +1006,7 @@
       ],
       "additionalProperties": false
     },
-    "__schema9": {
+    "__schema10": {
       "oneOf": [
         {
           "type": "object",
@@ -1008,12 +1040,12 @@
         }
       ]
     },
-    "__schema10": {
+    "__schema11": {
       "type": "integer",
       "minimum": 0,
       "maximum": 9007199254740991
     },
-    "__schema11": {
+    "__schema12": {
       "type": "object",
       "properties": {
         "method": {
@@ -1176,8 +1208,8 @@
       "required": ["method", "cartonLoading", "carton"],
       "additionalProperties": false
     },
-    "__schema12": { "type": "string", "enum": ["natural", "white"] },
-    "__schema13": {
+    "__schema13": { "type": "string", "enum": ["natural", "white"] },
+    "__schema14": {
       "type": "object",
       "properties": {
         "hex": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" },
@@ -1186,7 +1218,7 @@
       "required": ["hex", "reference"],
       "additionalProperties": false
     },
-    "__schema14": {
+    "__schema15": {
       "type": "object",
       "properties": {
         "number": {
@@ -1265,11 +1297,11 @@
       "required": ["number", "angle", "files"],
       "additionalProperties": false
     },
-    "__schema15": {
+    "__schema16": {
       "type": "string",
       "pattern": "^\\/product-media\\/[a-z0-9-]+\\/rotation\\/\\d{2}\\.webp$"
     },
-    "__schema16": {
+    "__schema17": {
       "type": "object",
       "properties": {
         "id": { "$ref": "#/$defs/__schema0" },

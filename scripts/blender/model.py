@@ -9,7 +9,7 @@ import numpy as np
 
 sys.dont_write_bytecode = True
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from forming import Form, fact
+from forming import CORNER_CUPS, Form, fact
 
 
 def linear(c):
@@ -30,13 +30,17 @@ def configure():
     return scene
 
 
-def make_materials(hexcolor, coated, lining_hex=None):
+def make_materials(hexcolor, coated, lining_hex=None, corner_cup=False):
     materials = {}
     # 涂膜样品的内壁有最清晰的条形高光，外侧仍能分辨纸面细纹。非 PET 盒身沿用原涂层。
     settings = (("PaperExterior", .245, .68, .17), ("PaperLining", .165, .84, .105),
                 ("RolledEdge", .19, .76, .125)) if coated else (
                 ("PaperExterior", .44, .18, .24), ("PaperLining", .36, .222, .24),
                 ("RolledEdge", .40, .198, .24))
+    if coated and corner_cup:
+        # 转台的平壁有柔和的宽反光，内壁和卷管的掠射光略集中。
+        settings = (("PaperExterior", .27, .65, .235), ("PaperLining", .21, .79, .18),
+                    ("RolledEdge", .215, .74, .155))
     for name, rough, coat, coat_rough in settings:
         color = (lining_hex or hexcolor) if name in ("PaperLining", "RolledEdge") else hexcolor
         rgb = tuple(linear(int(color[i:i + 2], 16) / 255) for i in (1, 3, 5))
@@ -48,7 +52,7 @@ def make_materials(hexcolor, coated, lining_hex=None):
         bs.inputs["Roughness"].default_value = rough
         bs.inputs["Coat Weight"].default_value = coat
         bs.inputs["Coat Roughness"].default_value = coat_rough
-        bs.inputs["IOR"].default_value = 1.53
+        bs.inputs["IOR"].default_value = 1.48 if coated and corner_cup else 1.53
         # 表面本身包含里外两层，仅绘制相应的正面。
         mat.use_backface_culling = True
         materials[name] = mat
@@ -97,7 +101,7 @@ def joined(objects):
     return bpy.context.view_layer.objects.active
 
 
-def pressure_wrinkles(mesh):
+def pressure_wrinkles(mesh, strength=1):
     """在高模壁面施加短而不规则的成形皱痕，再连同纤维烘焙；不改变低模及其尺寸。"""
     n = len(mesh.vertices)
     points = np.empty(n * 3, dtype=np.float32)
@@ -118,12 +122,12 @@ def pressure_wrinkles(mesh):
         across = (height - z - rng.uniform(-.65, .65) * along) / rng.uniform(.00020, .00037)
         falloff = (along / rng.uniform(.0014, .0032)) ** 2 + across ** 2
         delta += rng.uniform(.000044, .000087) * (1 - across ** 2) * np.exp(-.5 * falloff)
-    pos += normals.reshape(n, 3) * delta[:, None]
+    pos += normals.reshape(n, 3) * (strength * delta[:, None])
     mesh.vertices.foreach_set("co", points)
     mesh.update()
 
 
-def detail_high(low, part, depth, amplitude, textures, cup):
+def detail_high(low, part, depth, amplitude, textures, cup, corner_cup):
     high = low.copy()
     high.data = low.data.copy()
     bpy.context.collection.objects.link(high)
@@ -144,7 +148,8 @@ def detail_high(low, part, depth, amplitude, textures, cup):
     sub.levels = depth
     sub.render_levels = depth
     bpy.ops.object.modifier_apply(modifier=sub.name)
-    for texture, strength, weighted in ((textures[0], amplitude, True), (textures[1], .000095, False)):
+    for texture, strength, weighted in ((textures[0], amplitude, True),
+                                        (textures[1], .000048 if corner_cup else .000095, False)):
         mod = high.modifiers.new(texture.name, "DISPLACE")
         mod.texture = texture
         mod.strength = strength
@@ -153,11 +158,12 @@ def detail_high(low, part, depth, amplitude, textures, cup):
             mod.vertex_group = group.name
         bpy.ops.object.modifier_apply(modifier=mod.name)
     if cup and part in ("Exterior", "Interior"):
-        pressure_wrinkles(high.data)
+        pressure_wrinkles(high.data, .32 if corner_cup else 1)
     return high
 
 
 def bake(objects, materials, out, shape):
+    corner_cup = shape in CORNER_CUPS
     paper = [o for o in objects if o.type == "MESH" and o.parent.name == "Body"]
     image = bpy.data.images.new("PressedPaperNormal", width=768, height=768, alpha=False)
     image.colorspace_settings.name = "Non-Color"
@@ -188,7 +194,8 @@ def bake(objects, materials, out, shape):
         low.data.uv_layers[1].active_render = True
         part = original["surface"]
         depth = 1 if part == "Rim" else 3 if part in ("Exterior", "Interior", "Floor", "Underside") else 2
-        high = detail_high(low, part, depth, .00030 if shape != "box" else .00023, textures, shape != "box")
+        amplitude = .00010 if corner_cup else .00023 if shape == "box" else .00030
+        high = detail_high(low, part, depth, amplitude, textures, shape != "box", corner_cup)
         lows.append(low)
         highs.append(high)
     low = joined(lows)
@@ -196,7 +203,8 @@ def bake(objects, materials, out, shape):
     print("BAKE", shape, len(low.data.polygons), "low faces /", len(high.data.polygons), "high faces", flush=True)
     select([high, low], low)
     result = bpy.ops.object.bake(type="NORMAL", normal_space="TANGENT", use_selected_to_active=True,
-         uv_layer="PaperDetail", cage_extrusion=.00032, max_ray_distance=.00072, margin=4,
+         uv_layer="PaperDetail", cage_extrusion=.00005 if corner_cup else .00032,
+         max_ray_distance=.00011 if corner_cup else .00072, margin=4,
          use_clear=True, target="IMAGE_TEXTURES")
     if "FINISHED" not in result:
         raise RuntimeError("Cycles 法线烘焙失败")
@@ -241,6 +249,9 @@ def bake(objects, materials, out, shape):
         normal.uv_map = "PaperDetail"
         normal.inputs["Strength"].default_value = (.74 if shape == "box" else
             {"PaperExterior": .55, "PaperLining": .32, "RolledEdge": .22}[mat.name])
+        if corner_cup:
+            normal.inputs["Strength"].default_value = {"PaperExterior": .30, "PaperLining": .18,
+                                                       "RolledEdge": .14}[mat.name]
         links.new(uv.outputs["UV"], target.inputs["Vector"])
         links.new(target.outputs["Color"], normal.inputs["Color"])
         links.new(normal.outputs["Normal"], nodes.get("Principled BSDF").inputs["Normal"])
@@ -254,7 +265,7 @@ def create(spec, variant, out):
     sample = next(c for c in spec["colors"] if fact(c, "name") == appearance["sampleColor"])
     materials = make_materials(fact(sample, "hex") or sample["display"]["hex"],
                                fact(variant["body"], "coating")["en"] == "PET",
-                               sample.get("liningDisplay", {}).get("hex"))
+                               sample.get("liningDisplay", {}).get("hex"), spec["shape"] in CORNER_CUPS)
     blank = spec.get("blank")
     if blank and blank["variant"] == variant["id"]:
         from round_blank import BlankForm

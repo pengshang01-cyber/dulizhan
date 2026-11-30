@@ -303,12 +303,12 @@
         "note": "工厂未提供标准色号或核准的 HEX。"
       },
       "display": {
-        "hex": "#84785e",
-        "reference": "docs/reviews/M21/rect-natural/02-view-f048-1p60s.jpg，本色样杯 F048 外壁平面；从左上角计，取左上 (320,309) 的 20 × 20 px 区域，sRGB 各通道算术平均，仅供屏幕预览。"
+        "hex": "#c19d6a",
+        "reference": "长方杯本色 F168 的均匀受光内壁，取三块 22×22 像素。共用 F153 未印白纸显示白点；内外同用此原纸色。 取样坐标和算法见 scripts/blender/m21_paper_samples.py。"
       },
       "liningDisplay": {
-        "hex": "#8d744c",
-        "reference": "docs/reviews/M21/rect-natural/02-view-f048-1p60s.jpg，本色样杯 F048 内壁平面；从左上角计，取左上 (420,205) 的 20 × 20 px 区域，sRGB 各通道算术平均，仅供屏幕预览。"
+        "hex": "#c19d6a",
+        "reference": "长方杯本色 F168 的均匀受光内壁，取三块 22×22 像素。共用 F153 未印白纸显示白点；内外同用此原纸色。 取样坐标和算法见 scripts/blender/m21_paper_samples.py。"
       }
     },
     {
@@ -330,12 +330,12 @@
         "note": "工厂未提供标准色号或核准的 HEX。"
       },
       "display": {
-        "hex": "#acaeab",
-        "reference": "白色原纸选项的示意。docs/reviews/M21/rect-pink/02-view-f044-1p47s.jpg，白纸外印粉样杯 F044 未印白纸内壁；从左上角计，取左上 (420,205) 的 20 × 20 px 区域，sRGB 各通道算术平均，仅供屏幕预览。"
+        "hex": "#ebebeb",
+        "reference": "来自长方杯白底印粉 F153 未印白纸内壁，按中性显示白点 sRGB 235 校正，留出 PET 高光余量。 取样坐标和算法见 scripts/blender/m21_paper_samples.py。"
       },
       "liningDisplay": {
-        "hex": "#acaeab",
-        "reference": "白色原纸选项的示意。docs/reviews/M21/rect-pink/02-view-f044-1p47s.jpg，白纸外印粉样杯 F044 未印白纸内壁；从左上角计，取左上 (420,205) 的 20 × 20 px 区域，sRGB 各通道算术平均，仅供屏幕预览。"
+        "hex": "#ebebeb",
+        "reference": "来自长方杯白底印粉 F153 未印白纸内壁，按中性显示白点 sRGB 235 校正，留出 PET 高光余量。 取样坐标和算法见 scripts/blender/m21_paper_samples.py。"
       }
     },
     {
@@ -357,12 +357,12 @@
         "note": "工厂未提供标准色号或核准的 HEX。"
       },
       "display": {
-        "hex": "#8d7e79",
-        "reference": "docs/reviews/M21/rect-pink/02-view-f044-1p47s.jpg，白纸外印粉样杯 F044 外壁平面；从左上角计，取左上 (320,309) 的 20 × 20 px 区域，sRGB 各通道算术平均，仅供屏幕预览。"
+        "hex": "#c2a9a3",
+        "reference": "长方杯白底印粉 F153。同帧内壁白纸作白平衡参照，再取外壁三块 22×22 像素中值。未改变通道饱和度。 取样坐标和算法见 scripts/blender/m21_paper_samples.py。"
       },
       "liningDisplay": {
-        "hex": "#acaeab",
-        "reference": "docs/reviews/M21/rect-pink/02-view-f044-1p47s.jpg，白纸外印粉样杯 F044 未印白纸内壁；从左上角计，取左上 (420,205) 的 20 × 20 px 区域，sRGB 各通道算术平均，仅供屏幕预览。"
+        "hex": "#ebebeb",
+        "reference": "来自长方杯白底印粉 F153 未印白纸内壁，按中性显示白点 sRGB 235 校正，留出 PET 高光余量。 取样坐标和算法见 scripts/blender/m21_paper_samples.py。"
       }
     }
   ],
@@ -561,6 +561,11 @@
       "id": "m21-factory-cutting-die",
       "kind": "spec-sheet",
       "reference": "工厂《正方形++长方形卷口杯刀膜(1).pdf》第 1 页；SHA-256 2be312d25f26844bd8269968129f2d0d1175f455762c7da0cf4c45408ac6fd88。外长、外宽取黑色闭合裁切路径中心线包围盒，按 72 pt/in 换算。黑色外框准确，蓝色内框可调整。见 docs/reviews/M21.md。"
+    },
+    {
+      "id": "m21-rect-rim-video",
+      "kind": "photo",
+      "reference": "长方形卷口杯本色原视频，F024 (0.80 s) 与 F192 (6.40 s)。杯口同平面定标，拟合两帧各两个可辨外角。见 docs/reviews/M21/radius-check.jpg。"
     }
   ],
   "modelAppearance": {
@@ -568,8 +573,14 @@
       "en": "Natural kraft",
       "zh": "本色"
     },
-    "note": "显示色来自 M21 转台帧，只作屏幕参考。白纸外印粉按外壁平面近似取色，内壁取白原纸。圆角弯曲程度参考 R2、R3 斜视帧，以短边比例近似；成型口底外半径均未实测。",
-    "topCornerFraction": 0.24,
-    "baseCornerFraction": 0.2
+    "note": "杯口圆角为照片测得，非实测。两帧杯口按 110 × 65 mm 校正透视后拟合。外底未完整入镜，底角展示沿用第一轮近似比例；未赋照片量测值。原纸与粉印显示色见颜色记录。",
+    "baseCornerFraction": 0.2,
+    "cornerRadiusMm": {
+      "top": {
+        "value": 18.4,
+        "rangeMm": [17.05, 20.21],
+        "source": "m21-rect-rim-video"
+      }
+    }
   }
 }

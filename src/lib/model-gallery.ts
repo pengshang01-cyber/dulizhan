@@ -92,7 +92,7 @@ export function setupModelGallery(root: HTMLElement) {
       const { createStudio } = await import("./model-studio");
       if (destroyed) return;
       canvas.hidden = false;
-      studio = createStudio(canvas);
+      studio = createStudio(canvas, root.dataset.modelShape);
       if (!(await studio.load(variant.value)) || destroyed) return;
       start.hidden = true;
       group.hidden = selected !== 0;

@@ -4,8 +4,6 @@ import { MeshoptDecoder } from "three/addons/libs/meshopt_decoder.module.js";
 import { TrackballControls } from "three/addons/controls/TrackballControls.js";
 import { RoomEnvironment } from "three/addons/environments/RoomEnvironment.js";
 
-// 45° azimuth and 45° elevation. The catalogue poster uses the same reset pose.
-const initialView = new THREE.Vector3(1, Math.SQRT2, 1).normalize();
 const vertical = new THREE.Vector3(0, 1, 0);
 function disposeModel(model: THREE.Object3D) {
   const materials = new Set<THREE.Material>(),
@@ -24,7 +22,17 @@ function disposeModel(model: THREE.Object3D) {
   materials.forEach((m) => m.dispose());
   textures.forEach((t) => t.dispose());
 }
-export function createStudio(canvas: HTMLCanvasElement) {
+export function createStudio(canvas: HTMLCanvasElement, shape?: string) {
+  const paperCup =
+    shape === "square-rolled-rim" || shape === "rectangular-rolled-rim";
+  // 方杯 F49 与长方杯 F153 的斜俯机位能同时看清外壁和杯口。封面与复位共用此视角。
+  const initialView = paperCup
+    ? new THREE.Vector3().setFromSphericalCoords(
+        1,
+        THREE.MathUtils.degToRad(shape === "square-rolled-rim" ? 56 : 64),
+        THREE.MathUtils.degToRad(shape === "square-rolled-rim" ? 41 : 37),
+      )
+    : new THREE.Vector3(1, Math.SQRT2, 1).normalize();
   const renderer = new THREE.WebGLRenderer({
     canvas,
     antialias: true,
@@ -32,7 +40,9 @@ export function createStudio(canvas: HTMLCanvasElement) {
     powerPreference: "low-power",
   });
   renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
-  renderer.toneMapping = THREE.ACESFilmicToneMapping;
+  renderer.toneMapping = paperCup
+    ? THREE.NeutralToneMapping
+    : THREE.ACESFilmicToneMapping;
   renderer.toneMappingExposure = 0.94;
   renderer.shadowMap.enabled = true;
   renderer.shadowMap.type = THREE.PCFShadowMap;
@@ -43,7 +53,9 @@ export function createStudio(canvas: HTMLCanvasElement) {
   // 影棚条形柔光箱与低位反光板让卷管与内壁随旋转掠过高光。与背景一起预滤成一个环境贴图。
   const stripGeometry = new THREE.PlaneGeometry();
   const stripMaterial = new THREE.MeshBasicMaterial({
-    color: new THREE.Color(15.5, 15.0, 14.3),
+    color: paperCup
+      ? new THREE.Color(5, 5, 5)
+      : new THREE.Color(15.5, 15.0, 14.3),
     side: THREE.DoubleSide,
   });
   for (const [x, y, z, w, h] of [
@@ -59,16 +71,26 @@ export function createStudio(canvas: HTMLCanvasElement) {
   }
   const env = pmrem.fromScene(room, 0.012);
   scene.environment = env.texture;
-  scene.environmentIntensity = 0.58;
+  scene.environmentIntensity = paperCup ? 0.33 : 0.58;
   room.dispose();
   pmrem.dispose();
-  const ambient = new THREE.HemisphereLight(0xfffaf3, 0xf9f7f3, 0.82);
-  const light = new THREE.DirectionalLight(0xfff7eb, 2.05);
+  const ambient = new THREE.HemisphereLight(
+    0xfffaf3,
+    0xf9f7f3,
+    paperCup ? 1 : 0.82,
+  );
+  const light = new THREE.DirectionalLight(
+    paperCup ? 0xffffff : 0xfff7eb,
+    paperCup ? 1.65 : 2.05,
+  );
   light.castShadow = true;
   light.shadow.mapSize.set(1024, 1024);
   light.shadow.normalBias = 0.0001;
-  const fill = new THREE.DirectionalLight(0xe7f1ff, 0.55);
-  fill.position.set(2.4, 1.5, -2.8);
+  const fill = new THREE.DirectionalLight(
+    paperCup ? 0xffffff : 0xe7f1ff,
+    paperCup ? 0.82 : 0.55,
+  );
+  fill.position.set(2.4, 1.5, paperCup ? 3.4 : -2.8);
   // 模拟影棚下方白色反光板，转到底部时仍可分辨白纸与卷起的脚边。
   const bounce = new THREE.DirectionalLight(0xfffcf7, 1.45);
   bounce.position.set(-0.32, -2.8, 0.38);

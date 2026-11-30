@@ -120,6 +120,13 @@ const displayColor = z.strictObject({
   reference: text,
 });
 
+// 照片定标所得的外圆角只服务于外观模型，和 geometry 中工厂实测的半径分开。
+const photoRadius = z.strictObject({
+  value: positive,
+  rangeMm: z.tuple([positive, positive]),
+  source: id,
+});
+
 // 工厂的模具与用纸依据按规格登记。原片外接尺寸不足以推导成杯半径或可用的印刷展开图。
 const forming = z.strictObject({
   samplesSharingMold: fact(z.array(id).min(2)),
@@ -160,9 +167,12 @@ export const productTechnicalSchema = z.strictObject({
     .strictObject({
       sampleColor: bilingual,
       note: text,
-      // 这两个比例记录俯视照片的轮廓，只用于展示，不写入 geometry 的实测半径。
+      // 缺少可定标轮廓的端面沿用已有外观比例；可量的端面使用下面带来源的毫米值。
       topCornerFraction: z.number().min(0).max(0.5).optional(),
       baseCornerFraction: z.number().min(0).max(0.5).optional(),
+      cornerRadiusMm: z
+        .strictObject({ top: photoRadius, base: photoRadius.optional() })
+        .optional(),
     })
     .optional(),
   variants: z
@@ -223,6 +233,18 @@ export function parseProductTechnicalSpec(input: unknown) {
   const ids = new Set(spec.variants.map(({ id }) => id));
   const photographed = verifiedValue(spec.photographedVariant);
   const frames = verifiedValue(spec.rotation);
+  const photoRadii = spec.modelAppearance?.cornerRadiusMm;
+  if (photoRadii) {
+    for (const entry of Object.values(photoRadii)) {
+      const [min, max] = entry.rangeMm;
+      if (
+        entry.value < min ||
+        entry.value > max ||
+        !spec.sources.some((s) => s.id === entry.source && s.kind === "photo")
+      )
+        throw new Error("外观圆角必须有照片来源且落在量测范围内：" + spec.slug);
+    }
+  }
   for (const { body } of spec.variants) {
     const perCorner = verifiedValue(body.pleatsPerCorner);
     if (

@@ -60,4 +60,17 @@ describe("产品技术资料", () => {
       "四角的压褶数与总褶数不符",
     );
   });
+
+  it("照片半径带区间和照片出处，公开资料只列实测字段", () => {
+    const raw = read("pet-coated-rectangular-rolled-rim-cups.json");
+    const spec = parseProductTechnicalSpec(raw);
+    expect(spec.modelAppearance?.cornerRadiusMm?.base).toBeUndefined();
+    expect(publicTechnicalSpec(spec)).not.toHaveProperty("modelAppearance");
+    const top = raw.modelAppearance.cornerRadiusMm.top;
+    top.value = top.rangeMm[1] + 1;
+    expect(() => parseProductTechnicalSpec(raw)).toThrow("外观圆角");
+    top.value = top.rangeMm[0];
+    top.source = "workbook-72";
+    expect(() => parseProductTechnicalSpec(raw)).toThrow("外观圆角");
+  });
 });
