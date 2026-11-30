@@ -79,6 +79,13 @@ describe("产品技术资料", () => {
     expect(() => parseProductTechnicalSpec(raw)).toThrow("裁切轮廓");
   });
 
+  it("已确认刀模尺寸不能代替整杯走纸配准的工厂实测记录", () => {
+    const spec = read("pet-coated-square-rolled-rim-cups.json");
+    spec.blank.registrationStatus = "verified";
+    spec.blank.registrationSource = spec.blank.widthMm.source;
+    expect(() => parseProductTechnicalSpec(spec)).toThrow("整杯走纸配准");
+  });
+
   it("照片半径带区间和照片出处，公开资料只列实测字段", () => {
     const raw = read("pet-coated-rectangular-rolled-rim-cups.json");
     const spec = parseProductTechnicalSpec(raw);

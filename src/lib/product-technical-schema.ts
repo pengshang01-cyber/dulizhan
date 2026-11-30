@@ -140,6 +140,8 @@ const forming = z.strictObject({
   outerCutBoundsMm: fact(z.strictObject({ length: positive, width: positive })),
   rimPaperAtStraightMm: straightMidpoints.optional(),
   wallPaperAtStraightMm: straightMidpoints.optional(),
+  betweenRimStartsMm: straightMidpoints.optional(),
+  unrolledCutSpanMm: straightMidpoints.optional(),
 });
 
 const circleBlank = z.strictObject({
@@ -178,7 +180,8 @@ const cornerBlank = z.strictObject({
   widthMm: measurement,
   cutPathMm: z.array(dieCommand).min(5),
   printSide: fact(z.enum(["outside", "inside"])),
-  registrationStatus: z.literal("pending"),
+  registrationStatus: z.enum(["pending", "verified"]),
+  registrationSource: id.optional(),
 });
 export type CornerBlank = z.infer<typeof cornerBlank>;
 
@@ -210,6 +213,7 @@ export const productTechnicalSchema = z.strictObject({
         forming: forming.optional(),
         hasLid: fact(z.boolean()),
         lid: part.nullable(),
+        seatedHeightMm: measurement.optional(),
       }),
     )
     .min(1),
@@ -313,6 +317,14 @@ export function parseProductTechnicalSpec(input: unknown) {
     const path = b.cutPathMm;
     const starts = path.filter(([op]) => op === "M").length;
     const closes = path.filter(([op]) => op === "Z").length;
+    if (
+      b.registrationStatus === "verified" &&
+      !spec.sources.some(
+        (s) => s.id === b.registrationSource && s.kind === "measurement",
+      )
+    ) {
+      throw new Error("整杯走纸配准须有工厂实测来源：" + spec.slug);
+    }
     if (
       !reference ||
       !length ||

@@ -163,12 +163,14 @@
             "source": "workbook-71"
           },
           "topLengthMm": {
-            "status": "missing",
-            "value": null
+            "status": "verified",
+            "value": 74,
+            "source": "m21-square-lid-top"
           },
           "topWidthMm": {
-            "status": "missing",
-            "value": null
+            "status": "verified",
+            "value": 74,
+            "source": "m21-square-lid-top"
           },
           "heightMm": {
             "status": "verified",
@@ -259,6 +261,20 @@
         }
       },
       "forming": {
+        "unrolledCutSpanMm": {
+          "squareSide": {
+            "status": "verified",
+            "value": 151,
+            "source": "m21-unrolled-square-side"
+          }
+        },
+        "betweenRimStartsMm": {
+          "squareSide": {
+            "status": "verified",
+            "value": 131,
+            "source": "m21-unrolled-square-side"
+          }
+        },
         "wallPaperAtStraightMm": {
           "squareSide": {
             "status": "verified",
@@ -550,9 +566,14 @@
   },
   "sources": [
     {
+      "id": "m21-square-lid-top",
+      "kind": "measurement",
+      "reference": "工厂实测 M21 第三轮。从拆下的方杯透明配盖正上方测量顶面平直段，量点为两侧开始向下弯的地方。"
+    },
+    {
       "id": "m21-unrolled-square-side",
       "kind": "measurement",
-      "reference": "M21 第三轮工厂现场复测。取方杯一条直边中央，卷边摊平，尺沿直壁朝杯底方向，从同侧裁切边量到起卷折痕为 10 mm；从底折量到起卷折痕的直壁纸面长为 32 mm。"
+      "reference": "M21 第三轮工厂现场复测，同一只成杯拆平后沿两条相对直边中点测量。单侧裁切边至起卷线 10 mm，底折至起卷线 32 mm，B–E 两起卷线间 131 mm，A–F 两最外裁切边间 151 mm。"
     },
     {
       "id": "m21-square-lid-match",

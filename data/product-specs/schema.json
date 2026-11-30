@@ -125,7 +125,11 @@
                 }
               ]
             },
-            "registrationStatus": { "type": "string", "const": "pending" }
+            "registrationStatus": {
+              "type": "string",
+              "enum": ["pending", "verified"]
+            },
+            "registrationSource": { "$ref": "#/$defs/__schema0" }
           },
           "required": [
             "variant",
@@ -820,7 +824,9 @@
               ]
             },
             "rimPaperAtStraightMm": { "$ref": "#/$defs/__schema16" },
-            "wallPaperAtStraightMm": { "$ref": "#/$defs/__schema16" }
+            "wallPaperAtStraightMm": { "$ref": "#/$defs/__schema16" },
+            "betweenRimStartsMm": { "$ref": "#/$defs/__schema16" },
+            "unrolledCutSpanMm": { "$ref": "#/$defs/__schema16" }
           },
           "required": [
             "samplesSharingMold",
@@ -866,7 +872,8 @@
         },
         "lid": {
           "anyOf": [{ "$ref": "#/$defs/__schema11" }, { "type": "null" }]
-        }
+        },
+        "seatedHeightMm": { "$ref": "#/$defs/__schema1" }
       },
       "required": ["id", "label", "body", "hasLid", "lid"],
       "additionalProperties": false

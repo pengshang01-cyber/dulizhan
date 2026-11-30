@@ -85,7 +85,8 @@ def compare(directory=WORK, selected=None):
         a,b = ([median(ch) for ch in zip(*colors)] for colors in (photo,model))
         rows.append(dict(case=case,frame=frame,side=side,windows=points,video=a,model=b,
                          deltaE00=round(de00(lab(a),lab(b)),3),
-                         patches=[round(de00(lab(x),lab(y)),3) for x,y in zip(photo,model)]))
+                         patches=[round(de00(lab(x),lab(y)),3) for x,y in zip(photo,model)],
+                         windowRgb=[{"video": v, "model": m} for v,m in zip(photo,model)]))
     return rows
 
 
