@@ -563,13 +563,39 @@ try {
             throw new Error(
               "三维页面的初始请求、视口或图库数量异常：" + route.path,
             );
-          await media.locator("[data-model-start]").click();
+          const modelPath = await media
+            .locator("[data-model-variant]")
+            .inputValue();
+          const [modelResponse] = await Promise.all([
+            page.waitForResponse(
+              (r) => new URL(r.url()).pathname === modelPath,
+            ),
+            media.locator("[data-model-start]").click(),
+          ]);
           await page
             .locator('[data-model-gallery][data-status="ready"]')
             .waitFor();
           await media.locator("[data-model-canvas]").press("ArrowRight");
-          if (await media.locator("[data-model-lid]").count())
-            throw new Error("三维试点仍有配盖控件：" + route.path);
+          const glb = await modelResponse.body();
+          const { nodes } = JSON.parse(
+            glb.toString("utf8", 20, 20 + glb.readUInt32LE(12)),
+          ) as {
+            nodes: { name?: string; mesh?: number; children?: number[] }[];
+          };
+          const hasGeometry = (i: number): boolean =>
+            nodes[i]?.mesh !== undefined ||
+            Boolean(nodes[i]?.children?.some(hasGeometry));
+          const supportsLid =
+            (await media.getAttribute("data-model-shape")) ===
+              "square-rolled-rim" &&
+            nodes.some((node, i) => node.name === "Lid" && hasGeometry(i));
+          if (
+            (await media.locator("[data-model-lid]").isVisible()) !==
+            supportsLid
+          )
+            throw new Error(
+              "配盖控件可见性与实际加载的模型不符：" + route.path,
+            );
           await media.locator("[data-model-tab='1']").click();
           await media
             .locator("[data-model-panel]")

@@ -41,11 +41,12 @@ def srgb(value):
 
 
 def gains():
-    # 粉印杯同帧未印内壁作中性白，预览选择 sRGB 235，给膜面高光留余量。
+    # 白纸只提供中性色参考。保留白纸原有相对亮度，不用纸白指定曝光。
     white_path, white_points = SAMPLES["white153"]
     white = sample(white_path, white_points)
-    # 本色两段沿用同一显示白点。各案的照明差异保留，不用转台阴影推算纸面亮度。
-    return [linear(235) / linear(v) for v in white]
+    channels = [linear(v) for v in white]
+    y = sum(weight * value for weight,value in zip((.2126,.7152,.0722),channels))
+    return [y/value for value in channels]
 
 
 def corrected(key):

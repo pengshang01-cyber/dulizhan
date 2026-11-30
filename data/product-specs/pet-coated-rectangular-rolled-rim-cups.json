@@ -303,12 +303,12 @@
         "note": "工厂未提供标准色号或核准的 HEX。"
       },
       "display": {
-        "hex": "#c19d6a",
-        "reference": "长方杯本色 F168 的均匀受光内壁，取三块 22×22 像素。共用 F153 未印白纸显示白点；内外同用此原纸色。 取样坐标和算法见 scripts/blender/m21_paper_samples.py。"
+        "hex": "#b09460",
+        "reference": "长方杯 F168 平直内外壁的漫反射区；以 F153 未印白纸校正色偏并保留白参考原始亮度，在共用虚拟棚灯和曝光下拟合显示材质 RGB。内外同用本色原纸。取样位置及与渲染的 ΔE00 见 scripts/blender/m21_color_check.py。"
       },
       "liningDisplay": {
-        "hex": "#c19d6a",
-        "reference": "长方杯本色 F168 的均匀受光内壁，取三块 22×22 像素。共用 F153 未印白纸显示白点；内外同用此原纸色。 取样坐标和算法见 scripts/blender/m21_paper_samples.py。"
+        "hex": "#b09460",
+        "reference": "长方杯 F168 平直内外壁的漫反射区；以 F153 未印白纸校正色偏并保留白参考原始亮度，在共用虚拟棚灯和曝光下拟合显示材质 RGB。内外同用本色原纸。取样位置及与渲染的 ΔE00 见 scripts/blender/m21_color_check.py。"
       }
     },
     {
@@ -330,12 +330,12 @@
         "note": "工厂未提供标准色号或核准的 HEX。"
       },
       "display": {
-        "hex": "#ebebeb",
-        "reference": "来自长方杯白底印粉 F153 未印白纸内壁，按中性显示白点 sRGB 235 校正，留出 PET 高光余量。 取样坐标和算法见 scripts/blender/m21_paper_samples.py。"
+        "hex": "#c4c4c4",
+        "reference": "来自长方杯白底印粉 F153 的未印白纸内壁。保留原亮度校正色偏（RGB 170/172/169 对应中性 171），在统一虚拟棚灯与曝光下拟合白纸材质。独立白色款引用同一白纸参考，未另有实拍校验。见 scripts/blender/m21_color_check.py。"
       },
       "liningDisplay": {
-        "hex": "#ebebeb",
-        "reference": "来自长方杯白底印粉 F153 未印白纸内壁，按中性显示白点 sRGB 235 校正，留出 PET 高光余量。 取样坐标和算法见 scripts/blender/m21_paper_samples.py。"
+        "hex": "#c4c4c4",
+        "reference": "来自长方杯白底印粉 F153 的未印白纸内壁。保留原亮度校正色偏（RGB 170/172/169 对应中性 171），在统一虚拟棚灯与曝光下拟合白纸材质。独立白色款引用同一白纸参考，未另有实拍校验。见 scripts/blender/m21_color_check.py。"
       }
     },
     {
@@ -357,12 +357,12 @@
         "note": "工厂未提供标准色号或核准的 HEX。"
       },
       "display": {
-        "hex": "#c2a9a3",
-        "reference": "长方杯白底印粉 F153。同帧内壁白纸作白平衡参照，再取外壁三块 22×22 像素中值。未改变通道饱和度。 取样坐标和算法见 scripts/blender/m21_paper_samples.py。"
+        "hex": "#c7a9a3",
+        "reference": "长方杯 F153 外侧粉印平边。以同帧未印白纸校正色偏并保留白参考原始亮度，在与本色款相同的虚拟棚灯和曝光下拟合外壁材质 RGB。内侧白纸单独取色。取样位置及与渲染的 ΔE00 见 scripts/blender/m21_color_check.py。"
       },
       "liningDisplay": {
-        "hex": "#ebebeb",
-        "reference": "来自长方杯白底印粉 F153 未印白纸内壁，按中性显示白点 sRGB 235 校正，留出 PET 高光余量。 取样坐标和算法见 scripts/blender/m21_paper_samples.py。"
+        "hex": "#c4c4c4",
+        "reference": "来自长方杯白底印粉 F153 的未印白纸内壁。保留原亮度校正色偏（RGB 170/172/169 对应中性 171），在统一虚拟棚灯与曝光下拟合白纸材质。独立白色款引用同一白纸参考，未另有实拍校验。见 scripts/blender/m21_color_check.py。"
       }
     }
   ],
@@ -582,5 +582,49 @@
         "source": "m21-rect-rim-video"
       }
     }
+  },
+  "blank": {
+    "variant": "80x40x40",
+    "shape": "rounded-rectangle",
+    "lengthMm": {
+      "value": 192,
+      "status": "verified",
+      "source": "m21-factory-cutting-die"
+    },
+    "widthMm": {
+      "value": 151,
+      "status": "verified",
+      "source": "m21-factory-cutting-die"
+    },
+    "cutPathMm": [
+      ["M", 115.0691, 151.0005],
+      ["L", 76.9193, 151.0009],
+      ["L", 63.9117, 149.5993],
+      ["C", 29.3956, 149.2186, 1.5875, 121.3954, 1.0005, 87.0123],
+      ["L", 1.0001, 85.3645],
+      ["L", 0.0, 83.4316],
+      ["L", 0.0, 67.6458],
+      ["L", 1.0001, 65.6459],
+      ["L", 1.0001, 63.9882],
+      ["C", 1.5593, 29.4742, 29.5264, 1.8105, 63.9117, 1.4009],
+      ["L", 76.9193, 0.0],
+      ["L", 115.0691, 0.0],
+      ["L", 128.0795, 1.2005],
+      ["C", 162.4739, 1.6852, 190.0915, 29.5328, 190.4982, 63.8087],
+      ["L", 190.9156, 65.4763],
+      ["L", 192.0, 67.6458],
+      ["L", 192.0, 83.3543],
+      ["L", 191.0002, 85.3539],
+      ["L", 191.0002, 87.0119],
+      ["C", 190.4404, 121.569, 162.4926, 149.2822, 128.0799, 149.7993],
+      ["L", 115.0691, 151.0009],
+      ["Z"]
+    ],
+    "printSide": {
+      "status": "verified",
+      "value": "outside",
+      "source": "m21-factory-measurements"
+    },
+    "registrationStatus": "pending"
   }
 }

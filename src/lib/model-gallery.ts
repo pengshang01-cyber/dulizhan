@@ -9,6 +9,7 @@ export function setupModelGallery(root: HTMLElement) {
     message = get("model-message");
   const variant = get<HTMLSelectElement>("model-variant"),
     color = get<HTMLSelectElement>("model-color");
+  const lid = root.querySelector<HTMLSelectElement>("[data-model-lid]");
   const auto = get<HTMLButtonElement>("model-auto"),
     quick = get<HTMLAnchorElement>("model-quicklook"),
     xr = get<HTMLButtonElement>("model-xr");
@@ -76,6 +77,15 @@ export function setupModelGallery(root: HTMLElement) {
   }
   function options() {
     if (!studio) return;
+    if (lid) {
+      lid.closest("label")!.hidden = !studio.hasLid;
+      const state = lid.value;
+      if (
+        studio.hasLid &&
+        (state === "open" || state === "closed" || state === "hidden")
+      )
+        studio.setLid(state);
+    }
     if (color?.value)
       studio.color(color.value, color.selectedOptions[0]?.dataset.lining);
     void refreshAR();
@@ -163,6 +173,7 @@ export function setupModelGallery(root: HTMLElement) {
     }
   });
   color?.addEventListener("change", options);
+  lid?.addEventListener("change", options);
   xr.addEventListener("click", async () => {
     if (!studio || !placeInSpace) return;
     xr.disabled = true;

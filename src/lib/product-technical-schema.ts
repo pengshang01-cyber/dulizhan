@@ -128,40 +128,66 @@ const photoRadius = z.strictObject({
 });
 
 // 工厂的模具与用纸依据按规格登记。原片外接尺寸不足以推导成杯半径或可用的印刷展开图。
+const straightMidpoints = z.strictObject({
+  squareSide: measurement.optional(),
+  longSide: measurement.optional(),
+  shortSide: measurement.optional(),
+});
 const forming = z.strictObject({
   samplesSharingMold: fact(z.array(id).min(2)),
   paperStocks: fact(z.array(z.enum(["natural", "white"])).min(1)),
   printSide: fact(z.enum(["outside", "inside"])),
   outerCutBoundsMm: fact(z.strictObject({ length: positive, width: positive })),
+  rimPaperAtStraightMm: straightMidpoints.optional(),
+  wallPaperAtStraightMm: straightMidpoints.optional(),
 });
+
+const circleBlank = z.strictObject({
+  variant: id,
+  shape: z.literal("circle"),
+  diameterMm: measurement,
+  sectorStartsTurns: z.array(z.number().min(0).lt(1)).min(1),
+  zonesMm: z.strictObject({
+    bottomEnd: positive,
+    wallEnd: positive,
+    rimEnd: positive,
+  }),
+  printSide: z.strictObject({
+    value: z.enum(["outside", "inside"]),
+    status: z.enum(["pending", "confirmed"]),
+  }),
+  margins: z.strictObject({
+    bleedMm: nonNegative,
+    safetyMm: nonNegative,
+    status: z.enum(["pending", "confirmed"]),
+  }),
+});
+
+// 原始刀模以左上为毫米坐标原点，保留贝塞尔转接和刀口短直段。
+const xy = z.number();
+const dieCommand = z.union([
+  z.tuple([z.literal("M"), xy, xy]),
+  z.tuple([z.literal("L"), xy, xy]),
+  z.tuple([z.literal("C"), xy, xy, xy, xy, xy, xy]),
+  z.tuple([z.literal("Z")]),
+]);
+const cornerBlank = z.strictObject({
+  variant: id,
+  shape: z.enum(["rounded-square", "rounded-rectangle"]),
+  lengthMm: measurement,
+  widthMm: measurement,
+  cutPathMm: z.array(dieCommand).min(5),
+  printSide: fact(z.enum(["outside", "inside"])),
+  registrationStatus: z.literal("pending"),
+});
+export type CornerBlank = z.infer<typeof cornerBlank>;
 
 export const productTechnicalSchema = z.strictObject({
   $schema: z.literal("./schema.json"),
   version: z.literal(1),
   slug: id,
   shape,
-  blank: z
-    .strictObject({
-      variant: id,
-      shape: z.literal("circle"),
-      diameterMm: measurement,
-      sectorStartsTurns: z.array(z.number().min(0).lt(1)).min(1),
-      zonesMm: z.strictObject({
-        bottomEnd: positive,
-        wallEnd: positive,
-        rimEnd: positive,
-      }),
-      printSide: z.strictObject({
-        value: z.enum(["outside", "inside"]),
-        status: z.enum(["pending", "confirmed"]),
-      }),
-      margins: z.strictObject({
-        bleedMm: nonNegative,
-        safetyMm: nonNegative,
-        status: z.enum(["pending", "confirmed"]),
-      }),
-    })
-    .optional(),
+  blank: z.discriminatedUnion("shape", [circleBlank, cornerBlank]).optional(),
   photographedVariant: fact(id),
   modelAppearance: z
     .strictObject({
@@ -253,7 +279,7 @@ export function parseProductTechnicalSpec(input: unknown) {
     )
       throw new Error("四角的压褶数与总褶数不符：" + spec.slug);
   }
-  if (spec.blank) {
+  if (spec.blank?.shape === "circle") {
     const b = spec.blank,
       v = spec.variants.find((v) => v.id === b.variant);
     const g = v?.body.geometry,
@@ -278,6 +304,32 @@ export function parseProductTechnicalSpec(input: unknown) {
       b.margins.bleedMm > outer
     )
       throw new Error("原料纸片与规格分区不符：" + spec.slug);
+  } else if (spec.blank) {
+    const b = spec.blank;
+    const v = spec.variants.find(({ id }) => id === b.variant);
+    const reference = verifiedValue(v?.forming?.outerCutBoundsMm);
+    const length = verifiedValue(b.lengthMm);
+    const width = verifiedValue(b.widthMm);
+    const path = b.cutPathMm;
+    const starts = path.filter(([op]) => op === "M").length;
+    const closes = path.filter(([op]) => op === "Z").length;
+    if (
+      !reference ||
+      !length ||
+      !width ||
+      length !== reference.length ||
+      width !== reference.width ||
+      (b.shape === "rounded-square"
+        ? spec.shape !== "square-rolled-rim" || length !== width
+        : spec.shape !== "rectangular-rolled-rim" || length <= width) ||
+      verifiedValue(b.printSide) !== verifiedValue(v?.forming?.printSide) ||
+      path[0]?.[0] !== "M" ||
+      path.at(-1)?.[0] !== "Z" ||
+      starts !== 1 ||
+      closes !== 1
+    ) {
+      throw new Error("裁切轮廓与规格资料不一致：" + spec.slug);
+    }
   }
   if (
     sources.size !== spec.sources.length ||

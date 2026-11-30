@@ -68,13 +68,11 @@ def expose(scene, w, center, direction, right, up, case, target):
     import bpy
     from mathutils import Vector
     from review import area
-    # 各款用中性柔光。单独调节本色杯内壁的受光，保留 GLB 材质与膜面高光。
-    lights = [area("Upper softbox", center+w*(direction*.7-right*1.4+up*1.5), center,1.4*w,1.8*w,25*w*w),
-              area("Side fill",center+w*(direction*.8+right*1.6+up*.3),center,1*w,1.8*w,16*w*w),
-              area("Rim reflection",center+w*(-direction*.65+right*.65+up*1.6),center,1.7*w,.13*w,17*w*w)]
-    if case != "rect-pink":
-        # 同一白点校正后，本色样杯内壁受光更亮；在敞口上方放置一块漫反射补光板。
-        lights.append(area("Overhead fill",center+Vector((0,0,1.8*w)),center,2.6*w,2.4*w,9*w*w))
+    # 同一中性柔光棚与曝光适用于全部纸色。按长度平方调整灯功率，使尺度变化不改照度。
+    lights = [area("Upper softbox",center+w*(direction*.7-right*1.4+up*1.5),center,1.4*w,1.8*w,5.455*w*w),
+              area("Side fill",center+w*(direction*.8+right*1.6+up*.3),center,w,1.8*w,1.25*w*w),
+              area("Rim reflection",center+w*(-direction*.65+right*.65+up*1.6),center,1.7*w,.18*w,2.45*w*w),
+              area("Overhead fill",center+Vector((0,0,1.8*w)),center,2.6*w,2.4*w,26.355*w*w)]
     scene.render.filepath = str(target)
     bpy.ops.render.render(write_still=True)
     for light in lights:
@@ -98,28 +96,34 @@ def canonical_views(scene, camera, case, w, d, h, out):
         expose(scene,w,center,direction,right,direction.cross(right),case,out/(name+".png"))
 
 
-def render(models, selected):
+def render(models, selected, *, specs=None, out_root=WORK, colors_only=False):
     import bpy
     sys.path.insert(0, str(Path(__file__).parent))
     from review import studio
 
     from forming import Dimensions
     from m21_camera import OBSERVATIONS
+    out_root = out_root.resolve()
+    if specs is None:
+        specs = ROOT / "data/product-specs"
+    calibrated_frames = {("square-natural",49),("square-natural",122),("rect-natural",168),("rect-pink",153)}
     for key in selected:
+        if colors_only and not any(case == key for case,_ in calibrated_frames):
+            continue
         slug = SAMPLES[key][1]
-        spec = json.loads((ROOT / f"data/product-specs/{slug}.json").read_text(encoding="utf8"))
+        spec = json.loads((specs / (slug+".json")).read_text(encoding="utf8"))
         variant_id = spec["photographedVariant"]["value"]
         variant = next(item for item in spec["variants"] if item["id"] == variant_id)
         g = variant["body"]["geometry"]
         w, d, h = (g[key]["value"] * .001 for key in ("topLengthMm", "topWidthMm", "heightMm"))
-        scene, camera = studio((models / slug / (variant_id + ".glb")).resolve())
+        model = (models / slug / (variant_id + ".glb")).resolve()
+        scene, camera = studio(model)
         world = scene.world.node_tree.nodes.get("Background")
         world.inputs[0].default_value = (1,1,1,1)
-        world.inputs[1].default_value = .94
+        world.inputs[1].default_value = .3985
         scene.cycles.diffuse_bounces = 2
         scene.view_settings.view_transform = "Standard"
-        # 转台视频曝光不同；用 F153 的未印白纸限制亮部，防止卷边与内壁连成白块。
-        scene.view_settings.exposure = -.29 if key == "rect-pink" else -.12
+        scene.view_settings.exposure = 0
         if key == "rect-pink":
             color = next(c for c in spec["colors"] if c["name"]["value"]["en"] == "Pink print on white paper")
             for name, field in [("PaperExterior", "display"), ("PaperLining", "liningDisplay"),
@@ -130,13 +134,18 @@ def render(models, selected):
                 rgba = tuple(v / 12.92 if v <= .04045 else ((v + .055) / 1.055) ** 2.4 for v in srgb) + (1,)
                 bsdf = next(n for n in mat.node_tree.nodes if n.type == "BSDF_PRINCIPLED")
                 bsdf.inputs["Base Color"].default_value = rgba
-        out = WORK / key
+        out = out_root / key
         out.mkdir(parents=True, exist_ok=True)
-        canonical_views(scene,camera,key,w,d,h,out)
+        if not colors_only:
+            canonical_views(scene,camera,key,w,d,h,out)
         dimensions = Dimensions.read(variant["body"],spec["modelAppearance"],spec["shape"])
         poses = [render_registered(scene,camera,dimensions,variant["body"]["rimThicknessMm"]["value"],key,frame,out)
-                 for case,frame in OBSERVATIONS if case == key]
+                 for case,frame in OBSERVATIONS if case == key and (not colors_only or (case,frame) in calibrated_frames)]
         (out/"poses.json").write_text(json.dumps(poses,indent=2),encoding="utf8")
+        (out/"review-source.json").write_text(json.dumps({
+            "model": f"{slug}/{variant_id}.glb", "sha256": hashlib.sha256(model.read_bytes()).hexdigest(),
+            "colors": spec["colors"], "paperColorReview": 3, "colorsOnly": colors_only,
+        },ensure_ascii=False,indent=2),encoding="utf8")
 
 
 @lru_cache(maxsize=16)
@@ -218,9 +227,9 @@ def paired_views(case, view, catalog):
     return pair, notes[view]
 
 
-def board(case, catalog, font_path):
+def board(case, catalog, font_path, color_checks):
     from PIL import Image, ImageDraw, ImageFont, ImageOps
-    page = Image.new("RGB", (1750, 1190), "#F4F1EC")
+    page = Image.new("RGB", (1750, 1400 if case != "square-lid" else 1220), "#F4F1EC")
     draw = ImageDraw.Draw(page)
     paper, ink, muted = "#FBFAF7", "#2B2926", "#675D51"
     font = lambda size: ImageFont.truetype(str(font_path), size)
@@ -249,11 +258,23 @@ def board(case, catalog, font_path):
               "square-lid": "视频全程合盖。仅比较可见杯身。俯视和仰视引用 M18 同模样杯实拍，供轮廓对照。"}
     draw.text((31, 1121), footer[case], font=font(20), fill=ink)
     radius_note = "方杯口、底圆角由同模实拍估测。" if slug == SQUARE else "杯口圆角由照片估测，杯底圆角沿用预览近似值。"
-    draw.text((31, 1153), "视频工作副本以 F153 内壁白纸统一校正显示白点，保留原始工作帧。"+radius_note, font=font(17), fill=muted)
+    draw.text((31, 1153), "实拍副本以 F153 未印内壁校正色偏，保留白纸原亮度。"+radius_note, font=font(17), fill=muted)
+    if case == "square-lid":
+        draw.text((31,1180),"透明盖遮光，定量校色采用同模敞口视频；本板只核对可见杯身。",font=font(17),fill=muted)
+    else:
+        draw.text((31,1192),"平边漫反射色差  ·  CIEDE2000",font=font(23),fill=ink)
+        draw.text((420,1196),"每处取三个 22 × 22 px 窗口，按各通道中位数比较。左色块为校色实拍，右色块为同机位渲染。",font=font(17),fill=muted)
+        for i,row in enumerate(r for r in color_checks if r["case"] == case):
+            x,y=33+(i%2)*852,1243+(i//2)*68
+            for j,col in enumerate(("video","model")):
+                draw.rectangle((x+j*53,y,x+j*53+50,y+45),fill=tuple(int(v) for v in row[col]))
+            draw.text((x+118,y-3),f'F{row["frame"]}  {row["side"]}    ΔE00  {row["deltaE00"]:.2f}',font=font(20),fill=ink)
+            coord="、".join(f"({xx}, {yy})" for xx,yy in row["windows"])
+            draw.text((x+118,y+24),"原帧窗口左上角  "+coord,font=font(16),fill=muted)
     page.save(REVIEWS / f"blender-check-{case}.jpg", quality=89, optimize=True, subsampling=0)
 
 
-def corner_board(font_path):
+def corner_board(font_path, color_checks):
     from PIL import Image, ImageDraw, ImageFont, ImageOps
     fg, muted = "#292723", "#62594E"
     page = Image.new("RGB",(1560,1580),"#F4F1EC")
@@ -279,6 +300,9 @@ def corner_board(font_path):
             page.paste(tile,(x+(488-tile.width)//2,y+43+(180-tile.height)//2))
         meta=(f'估计机位  方位 {pose["azimuth"]:.1f}°，俯角 {pose["elevation"]:.1f}°'
               f'      原帧裁切  ({crop[0]}, {crop[1]}) – ({crop[2]}, {crop[3]}) px')
+        checks = [r for r in color_checks if r["case"]==case and r["frame"]==frame]
+        if checks:
+            meta += "       同帧平边 ΔE00  " + "  /  ".join(f'{r["side"]} {r["deltaE00"]:.2f}' for r in checks)
         draw.text((40,y+229),meta,font=font(16),fill=muted)
     draw.text((33,1530),"口沿和可见底边用于拟合机位。压折深浅、圆角和反光仍需工厂对实物核对。",font=font(18),fill=muted)
     page.save(REVIEWS/"blender-check-corners.jpg",quality=91,optimize=True,subsampling=0)
@@ -288,6 +312,10 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("action", choices=("render", "boards"))
     ap.add_argument("--models", type=Path, default=ROOT / "public/models")
+    ap.add_argument("--specs", type=Path, default=ROOT / "data/product-specs",
+                    help="渲染所用的技术 JSON 目录；复核历史版本时与同版 GLB 配套使用")
+    ap.add_argument("--out", type=Path, default=WORK, help="渲染输出目录")
+    ap.add_argument("--colors-only", action="store_true", help="仅渲染量色用的四个已注册视频机位")
     ap.add_argument("--only", choices=tuple(SAMPLES))
     ap.add_argument("--catalog", type=Path)
     ap.add_argument("--font", type=Path)
@@ -295,7 +323,8 @@ if __name__ == "__main__":
     selected = [args.only] if args.only else list(SAMPLES)
     if args.action == "render":
         # 带盖样杯未露出卷边，单独重建此板也要备好作为辅证的同模敞口视图。
-        render(args.models, ["square-natural", "square-lid"] if args.only == "square-lid" else selected)
+        render(args.models, ["square-natural", "square-lid"] if args.only == "square-lid" else selected,
+               specs=args.specs, out_root=args.out, colors_only=args.colors_only)
     else:
         needs_catalog = any(SAMPLES[c][1] == RECT for c in selected)
         if not args.font or (needs_catalog and not args.catalog):
@@ -304,7 +333,17 @@ if __name__ == "__main__":
             "ce23738d946250d338896fd9ff87c7df04a47354bbc85ad8d752d8e637d25512"
         ):
             ap.error("请使用 image-manifest.csv 对应 072 号记录的原始四视图，以复现裁切区域。")
+        from m21_color_check import compare
+        required = list(dict.fromkeys(selected + (["square-natural"] if "square-lid" in selected else [])))
+        for case in required:
+            meta = json.loads((WORK/case/"review-source.json").read_text(encoding="utf8"))
+            model = args.models / meta["model"]
+            spec = json.loads((ROOT/f"data/product-specs/{SAMPLES[case][1]}.json").read_text(encoding="utf8"))
+            if (meta.get("paperColorReview") != 3 or meta.get("colorsOnly") or meta["sha256"] != hashlib.sha256(model.read_bytes()).hexdigest()
+                or meta["colors"] != spec["colors"]):
+                ap.error("审核渲染与当前 GLB / 显示色不一致，请先重新渲染。")
+        checks = compare(WORK,required)
         for case in selected:
-            board(case, args.catalog, args.font)
+            board(case, args.catalog, args.font, checks)
         if not args.only:
-            corner_board(args.font)
+            corner_board(args.font, checks)

@@ -267,7 +267,8 @@ def create(spec, variant, out):
                                fact(variant["body"], "coating")["en"] == "PET",
                                sample.get("liningDisplay", {}).get("hex"), spec["shape"] in CORNER_CUPS)
     blank = spec.get("blank")
-    if blank and blank["variant"] == variant["id"]:
+    circular_blank = blank and blank["shape"] == "circle" and blank["variant"] == variant["id"]
+    if circular_blank:
         from round_blank import BlankForm
         form = BlankForm(variant["body"], appearance, spec["shape"], blank)
     else:
@@ -275,7 +276,7 @@ def create(spec, variant, out):
     parent = bpy.data.objects.new("Body", None)
     bpy.context.collection.objects.link(parent)
     objects = [parent, *(object_for(p, parent, materials[p.material]) for p in form.body())]
-    if blank and blank["variant"] == variant["id"]:
+    if circular_blank:
         for obj in objects[1:]:
             obj["uvLayout"] = "circular-paper-blank"
         parent["blankDiameterMm"] = blank["diameterMm"]["value"]

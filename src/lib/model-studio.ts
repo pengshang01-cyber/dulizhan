@@ -3,6 +3,7 @@ import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
 import { MeshoptDecoder } from "three/addons/libs/meshopt_decoder.module.js";
 import { TrackballControls } from "three/addons/controls/TrackballControls.js";
 import { RoomEnvironment } from "three/addons/environments/RoomEnvironment.js";
+import { removableLid, type LidPosition } from "./model-lid";
 
 const vertical = new THREE.Vector3(0, 1, 0);
 function disposeModel(model: THREE.Object3D) {
@@ -126,6 +127,7 @@ export function createStudio(canvas: HTMLCanvasElement, shape?: string) {
   controls.keys.fill("");
   const loader = new GLTFLoader().setMeshoptDecoder(MeshoptDecoder);
   let model: THREE.Group | undefined;
+  let moveLid: ReturnType<typeof removableLid>;
   let ticket = 0,
     frame = 0,
     engaged = false,
@@ -264,6 +266,7 @@ export function createStudio(canvas: HTMLCanvasElement, shape?: string) {
     }
     model = next;
     scene.add(model);
+    moveLid = shape === "square-rolled-rim" ? removableLid(model) : undefined;
     const bounds = new THREE.Box3().setFromObject(model);
     const size = bounds.getSize(new THREE.Vector3());
     const sphere = bounds.getBoundingSphere(new THREE.Sphere());
@@ -346,6 +349,13 @@ export function createStudio(canvas: HTMLCanvasElement, shape?: string) {
     reset,
     zoom,
     color,
+    get hasLid() {
+      return Boolean(moveLid);
+    },
+    setLid(position: LidPosition) {
+      moveLid?.(position);
+      invalidate();
+    },
     setView,
     render,
     dispose,

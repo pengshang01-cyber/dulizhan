@@ -62,7 +62,8 @@ for (const filename of (await readdir(records)).sort()) {
         .toFile(resolve(images, path + ".png"));
     }
     if (name === "body") {
-      const hasBlank = spec.blank?.variant === variant.id;
+      const hasBlank =
+        spec.blank?.shape === "circle" && spec.blank.variant === variant.id;
       // 刀模已核实但原片与成杯的映射尚未核准时，只出尺寸三视图。
       if (!hasBlank && variant.forming) continue;
       const draft = hasBlank

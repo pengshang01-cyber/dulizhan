@@ -148,7 +148,7 @@
       "hasLid": {
         "status": "verified",
         "value": true,
-        "source": "workbook-67"
+        "source": "m21-square-lid-match"
       },
       "lid": {
         "geometry": {
@@ -259,6 +259,20 @@
         }
       },
       "forming": {
+        "wallPaperAtStraightMm": {
+          "squareSide": {
+            "status": "verified",
+            "value": 32,
+            "source": "m21-unrolled-square-side"
+          }
+        },
+        "rimPaperAtStraightMm": {
+          "squareSide": {
+            "status": "verified",
+            "value": 10,
+            "source": "m21-unrolled-square-side"
+          }
+        },
         "samplesSharingMold": {
           "status": "verified",
           "value": ["square-lid", "square-natural"],
@@ -305,12 +319,12 @@
         "note": "网站色板用于视觉参考，未提供经核准的色值"
       },
       "display": {
-        "hex": "#c79e6c",
-        "reference": "方杯本色 F49、F122 的均匀受光内壁，各取三块 22×22 像素。共用 F153 未印白纸显示白点，合并两帧的线性 RGB 中值；内外同用此原纸色。 取样坐标和算法见 scripts/blender/m21_paper_samples.py。"
+        "hex": "#b59767",
+        "reference": "方杯 F49、F122 平直内外壁的漫反射区；以 F153 未印白纸校正色偏并保留白参考原始亮度，在共用虚拟棚灯和曝光下拟合显示材质 RGB。内外同用本色原纸。取样位置及与渲染的 ΔE00 见 scripts/blender/m21_color_check.py。"
       },
       "liningDisplay": {
-        "hex": "#c79e6c",
-        "reference": "方杯本色 F49、F122 的均匀受光内壁，各取三块 22×22 像素。共用 F153 未印白纸显示白点，合并两帧的线性 RGB 中值；内外同用此原纸色。 取样坐标和算法见 scripts/blender/m21_paper_samples.py。"
+        "hex": "#b59767",
+        "reference": "方杯 F49、F122 平直内外壁的漫反射区；以 F153 未印白纸校正色偏并保留白参考原始亮度，在共用虚拟棚灯和曝光下拟合显示材质 RGB。内外同用本色原纸。取样位置及与渲染的 ΔE00 见 scripts/blender/m21_color_check.py。"
       }
     },
     {
@@ -332,12 +346,12 @@
         "note": "工厂未提供标准色号或核准的 HEX。"
       },
       "display": {
-        "hex": "#ebebeb",
-        "reference": "来自长方杯白底印粉 F153 未印白纸内壁，按中性显示白点 sRGB 235 校正，留出 PET 高光余量。 取样坐标和算法见 scripts/blender/m21_paper_samples.py。"
+        "hex": "#c4c4c4",
+        "reference": "来自长方杯白底印粉 F153 的未印白纸内壁。保留原亮度校正色偏（RGB 170/172/169 对应中性 171），在统一虚拟棚灯与曝光下拟合白纸材质。独立白色款引用同一白纸参考，未另有实拍校验。见 scripts/blender/m21_color_check.py。"
       },
       "liningDisplay": {
-        "hex": "#ebebeb",
-        "reference": "来自长方杯白底印粉 F153 未印白纸内壁，按中性显示白点 sRGB 235 校正，留出 PET 高光余量。 取样坐标和算法见 scripts/blender/m21_paper_samples.py。"
+        "hex": "#c4c4c4",
+        "reference": "来自长方杯白底印粉 F153 的未印白纸内壁。保留原亮度校正色偏（RGB 170/172/169 对应中性 171），在统一虚拟棚灯与曝光下拟合白纸材质。独立白色款引用同一白纸参考，未另有实拍校验。见 scripts/blender/m21_color_check.py。"
       }
     }
   ],
@@ -536,6 +550,16 @@
   },
   "sources": [
     {
+      "id": "m21-unrolled-square-side",
+      "kind": "measurement",
+      "reference": "M21 第三轮工厂现场复测。取方杯一条直边中央，卷边摊平，尺沿直壁朝杯底方向，从同侧裁切边量到起卷折痕为 10 mm；从底折量到起卷折痕的直壁纸面长为 32 mm。"
+    },
+    {
+      "id": "m21-square-lid-match",
+      "kind": "measurement",
+      "reference": "M21 第三轮工厂认样：带盖方杯视频中的透明盖为 Sheet1 第 93 行 PET 配盖，原表尺寸来源 workbook-71。"
+    },
+    {
       "id": "factory-measurements-2026-11-27",
       "kind": "measurement",
       "reference": "工厂现场实测，2026-11-27，项目对话逐项确认"
@@ -634,5 +658,51 @@
         "source": "photo-04"
       }
     }
+  },
+  "blank": {
+    "variant": "65x65x35",
+    "shape": "rounded-square",
+    "lengthMm": {
+      "value": 161,
+      "status": "verified",
+      "source": "m21-factory-cutting-die"
+    },
+    "widthMm": {
+      "value": 161,
+      "status": "verified",
+      "source": "m21-factory-cutting-die"
+    },
+    "cutPathMm": [
+      ["M", 62.1058, 160.57],
+      ["C", 61.6994, 160.1692, 61.2987, 159.7766, 60.9092, 159.3984],
+      ["C", 45.5478, 158.4544, 31.0695, 151.9054, 20.0836, 140.9199],
+      ["C", 9.0978, 129.9341, 2.5492, 115.4557, 1.6051, 100.094],
+      ["C", 1.227, 99.7052, 0.834, 99.3041, 0.4336, 98.8977],
+      ["L", 0.0, 98.4578],
+      ["L", 0.1199, 59.7521],
+      ["L", 1.8126, 58.4122],
+      ["C", 3.2752, 44.0115, 9.749, 30.4236, 20.0865, 20.0861],
+      ["C", 30.4236, 9.7487, 44.0115, 3.2752, 58.4122, 1.8122],
+      ["L", 59.7521, 0.1199],
+      ["L", 98.4582, 0.0],
+      ["L", 98.8981, 0.4336],
+      ["C", 99.3041, 0.8343, 99.7052, 1.227, 100.094, 1.6051],
+      ["C", 130.8365, 3.4957, 156.0826, 27.77, 159.191, 58.4122],
+      ["L", 160.8836, 59.7521],
+      ["L", 161.0039, 98.4578],
+      ["L", 160.57, 98.8977],
+      ["C", 160.1692, 99.3041, 159.7766, 99.7052, 159.3984, 100.094],
+      ["C", 157.5079, 130.8368, 133.2336, 156.0826, 102.5913, 159.1913],
+      ["L", 101.2515, 160.8843],
+      ["L", 62.5457, 161.0035],
+      ["L", 62.1058, 160.57],
+      ["Z"]
+    ],
+    "printSide": {
+      "status": "verified",
+      "value": "outside",
+      "source": "m21-factory-measurements"
+    },
+    "registrationStatus": "pending"
   }
 }

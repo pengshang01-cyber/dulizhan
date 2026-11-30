@@ -35,7 +35,16 @@ describe("产品技术资料", () => {
         length: cut[0],
         width: cut[1],
       });
-      expect(spec.blank).toBeUndefined();
+      const blank = spec.blank;
+      expect(blank?.shape).toBe(
+        shape === "square" ? "rounded-square" : "rounded-rectangle",
+      );
+      if (!blank || blank.shape === "circle")
+        throw new Error("缺少工厂方形刀模");
+      expect([blank.lengthMm.value, blank.widthMm.value]).toEqual(cut);
+      expect(blank.cutPathMm[0]?.[0]).toBe("M");
+      expect(blank.cutPathMm.at(-1)).toEqual(["Z"]);
+      expect(blank.printSide.value).toBe("outside");
       const published = publicTechnicalSpec(spec);
       const body = published.variants[0]!.body;
       expect(body.pleatsPerCorner).toBe(perCorner);
@@ -59,6 +68,15 @@ describe("产品技术资料", () => {
     expect(() => parseProductTechnicalSpec(spec)).toThrow(
       "四角的压褶数与总褶数不符",
     );
+  });
+
+  it("拒绝和工厂刀模独立记录冲突的外框或开放裁切路径", () => {
+    const raw = read("pet-coated-square-rolled-rim-cups.json");
+    raw.blank.lengthMm.value = 150;
+    expect(() => parseProductTechnicalSpec(raw)).toThrow("裁切轮廓");
+    raw.blank.lengthMm.value = 161;
+    raw.blank.cutPathMm.pop();
+    expect(() => parseProductTechnicalSpec(raw)).toThrow("裁切轮廓");
   });
 
   it("照片半径带区间和照片出处，公开资料只列实测字段", () => {
