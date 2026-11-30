@@ -76,7 +76,8 @@ export function setupModelGallery(root: HTMLElement) {
   }
   function options() {
     if (!studio) return;
-    if (color?.value) studio.color(color.value);
+    if (color?.value)
+      studio.color(color.value, color.selectedOptions[0]?.dataset.lining);
     void refreshAR();
   }
   async function open() {

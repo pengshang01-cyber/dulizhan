@@ -1,6 +1,7 @@
 import { dev } from "astro";
 import { chromium } from "playwright";
 import sharp from "sharp";
+import { existsSync } from "node:fs";
 import { mkdir, readFile, readdir, writeFile } from "node:fs/promises";
 import {
   parseProductTechnicalSpec,
@@ -10,6 +11,9 @@ import type { ModelStudio } from "../../src/lib/model-studio.ts";
 type RenderWindow = Window & { studio?: ModelStudio };
 
 const review = "docs/reviews/M19";
+const posterSlug = process.argv
+  .find((arg) => arg.startsWith("--poster="))
+  ?.slice(9);
 await mkdir(review, { recursive: true });
 const server = await dev({
   logLevel: "error",
@@ -42,12 +46,18 @@ try {
     }, "/src/lib/model-studio.ts");
     for (const file of (await readdir("data/product-specs")).sort()) {
       if (!file.endsWith(".json") || file === "schema.json") continue;
+      if (posterSlug && file !== posterSlug + ".json") continue;
       const spec = parseProductTechnicalSpec(
         JSON.parse(await readFile("data/product-specs/" + file, "utf8")),
       );
       const id = verifiedValue(spec.photographedVariant);
       if (!spec.modelAppearance || !id) continue;
-      const dir = "src/assets/images/products/m19/" + spec.slug;
+      const historical = "src/assets/images/products/m19/" + spec.slug;
+      const hasReference = existsSync(historical + "/three-quarter.webp");
+      const dir = hasReference
+        ? historical
+        : "src/assets/images/products/m21/" + spec.slug;
+      await mkdir(dir, { recursive: true });
       await page.evaluate(
         async (url) => {
           await (window as RenderWindow).studio!.load(url);
@@ -55,8 +65,11 @@ try {
         "/models/" + spec.slug + "/" + id + ".glb",
       );
       const tiles: Buffer[] = [];
-      const directions = [[0, 0, 1], null, [0, 1, 0], [0, -1, 0]];
-      for (const [i, direction] of directions.entries()) {
+      const posterOnly = !!posterSlug || !hasReference;
+      const directions = posterOnly
+        ? [null]
+        : [[0, 0, 1], null, [0, 1, 0], [0, -1, 0]];
+      for (const direction of directions) {
         await page.evaluate(async (dir) => {
           const studio = (window as RenderWindow).studio!;
           if (dir) studio.setView(dir[0]!, dir[1]!, dir[2]!);
@@ -65,16 +78,21 @@ try {
           studio.render();
         }, direction);
         const image = await page.locator("canvas").screenshot();
-        if (i === 1)
+        if (!direction)
           await sharp(image)
             .webp({ quality: 89 })
             .toFile(dir + "/poster.webp");
+        if (posterOnly) continue;
         tiles.push(
           await sharp(image)
             .resize(360, 320, { fit: "contain", background: "#f5f2ee" })
             .png()
             .toBuffer(),
         );
+      }
+      if (posterOnly) {
+        console.log("Rendered poster", spec.slug, id);
+        continue;
       }
       const art =
         "src/assets/images/products/m18/" +

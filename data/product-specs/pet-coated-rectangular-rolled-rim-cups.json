@@ -1,0 +1,575 @@
+{
+  "$schema": "./schema.json",
+  "version": 1,
+  "slug": "pet-coated-rectangular-rolled-rim-cups",
+  "shape": "rectangular-rolled-rim",
+  "photographedVariant": {
+    "status": "verified",
+    "value": "80x40x40",
+    "source": "m21-factory-measurements"
+  },
+  "variants": [
+    {
+      "id": "80x40x40",
+      "label": {
+        "en": "80×40×40 mm",
+        "zh": "80×40×40 mm"
+      },
+      "body": {
+        "geometry": {
+          "baseLengthMm": {
+            "status": "verified",
+            "value": 80,
+            "source": "workbook-72"
+          },
+          "baseWidthMm": {
+            "status": "verified",
+            "value": 40,
+            "source": "workbook-72"
+          },
+          "topLengthMm": {
+            "status": "verified",
+            "value": 110,
+            "source": "workbook-72"
+          },
+          "topWidthMm": {
+            "status": "verified",
+            "value": 65,
+            "source": "workbook-72"
+          },
+          "heightMm": {
+            "status": "verified",
+            "value": 40,
+            "source": "workbook-72"
+          },
+          "baseCornerRadiusMm": {
+            "status": "missing",
+            "value": null,
+            "note": "工厂本轮跳过成杯外圆角量测，见 docs/reviews/M21/measure-request.md。"
+          },
+          "topCornerRadiusMm": {
+            "status": "missing",
+            "value": null,
+            "note": "工厂本轮跳过成杯外圆角量测，见 docs/reviews/M21/measure-request.md。"
+          }
+        },
+        "pleatCount": {
+          "status": "verified",
+          "value": 16,
+          "source": "m21-factory-measurements"
+        },
+        "rimWidthMm": {
+          "status": "verified",
+          "value": 3,
+          "source": "m21-factory-measurements"
+        },
+        "rimThicknessMm": {
+          "status": "verified",
+          "value": 3,
+          "source": "m21-factory-measurements"
+        },
+        "paperThicknessMm": {
+          "status": "missing",
+          "value": null
+        },
+        "grammageGsm": {
+          "status": "verified",
+          "value": 110,
+          "source": "workbook-72"
+        },
+        "unitWeightG": {
+          "status": "missing",
+          "value": null
+        },
+        "material": {
+          "status": "verified",
+          "value": {
+            "en": "PET-coated paper",
+            "zh": "PET 淋膜纸"
+          },
+          "source": "m21-factory-measurements"
+        },
+        "coating": {
+          "status": "verified",
+          "value": {
+            "en": "PET",
+            "zh": "PET"
+          },
+          "source": "m21-factory-measurements"
+        },
+        "packaging": {
+          "status": "verified",
+          "value": [
+            {
+              "method": {
+                "status": "verified",
+                "value": {
+                  "en": "50 pcs / OPP bag",
+                  "zh": "50 只 / OPP 袋"
+                },
+                "source": "workbook-72"
+              },
+              "cartonLoading": {
+                "status": "verified",
+                "value": {
+                  "en": "50 pcs × 60 packs",
+                  "zh": "50 只 × 60 条"
+                },
+                "source": "workbook-72"
+              },
+              "carton": {
+                "status": "verified",
+                "value": {
+                  "sides": [57, 37, 42],
+                  "unit": {
+                    "status": "missing",
+                    "value": null,
+                    "note": "规格表箱规单元格未写单位"
+                  }
+                },
+                "source": "workbook-72"
+              }
+            }
+          ],
+          "source": "workbook-72"
+        },
+        "pleatsPerCorner": {
+          "status": "verified",
+          "value": 4,
+          "source": "m21-factory-measurements"
+        },
+        "pleatDirectionTopView": {
+          "status": "verified",
+          "value": "clockwise",
+          "source": "m21-factory-measurements"
+        }
+      },
+      "hasLid": {
+        "status": "verified",
+        "value": true,
+        "source": "workbook-72"
+      },
+      "lid": {
+        "geometry": {
+          "baseLengthMm": {
+            "status": "verified",
+            "value": 110,
+            "source": "workbook-76"
+          },
+          "baseWidthMm": {
+            "status": "verified",
+            "value": 65,
+            "source": "workbook-76"
+          },
+          "topLengthMm": {
+            "status": "missing",
+            "value": null
+          },
+          "topWidthMm": {
+            "status": "missing",
+            "value": null
+          },
+          "heightMm": {
+            "status": "verified",
+            "value": 25,
+            "source": "workbook-76"
+          },
+          "baseCornerRadiusMm": {
+            "status": "missing",
+            "value": null
+          },
+          "topCornerRadiusMm": {
+            "status": "missing",
+            "value": null
+          }
+        },
+        "pleatCount": {
+          "status": "missing",
+          "value": null
+        },
+        "rimWidthMm": {
+          "status": "missing",
+          "value": null
+        },
+        "rimThicknessMm": {
+          "status": "missing",
+          "value": null
+        },
+        "paperThicknessMm": {
+          "status": "missing",
+          "value": null
+        },
+        "grammageGsm": {
+          "status": "missing",
+          "value": null
+        },
+        "unitWeightG": {
+          "status": "missing",
+          "value": null
+        },
+        "material": {
+          "status": "verified",
+          "value": {
+            "en": "PET",
+            "zh": "PET"
+          },
+          "source": "workbook-76"
+        },
+        "coating": {
+          "status": "missing",
+          "value": null
+        },
+        "packaging": {
+          "status": "verified",
+          "value": [
+            {
+              "method": {
+                "status": "verified",
+                "value": {
+                  "en": "50 pcs / OPP bag",
+                  "zh": "50 只 / OPP 袋"
+                },
+                "source": "workbook-76"
+              },
+              "cartonLoading": {
+                "status": "verified",
+                "value": {
+                  "en": "50 pcs × 60 packs",
+                  "zh": "50 只 × 60 条"
+                },
+                "source": "workbook-76"
+              },
+              "carton": {
+                "status": "verified",
+                "value": {
+                  "sides": [58, 35, 43],
+                  "unit": {
+                    "status": "missing",
+                    "value": null,
+                    "note": "规格表箱规单元格未写单位"
+                  }
+                },
+                "source": "workbook-76"
+              }
+            }
+          ],
+          "source": "workbook-76"
+        }
+      },
+      "forming": {
+        "samplesSharingMold": {
+          "status": "verified",
+          "value": ["rect-natural", "rect-pink"],
+          "source": "m21-factory-measurements"
+        },
+        "paperStocks": {
+          "status": "verified",
+          "value": ["natural", "white"],
+          "source": "m21-factory-measurements"
+        },
+        "printSide": {
+          "status": "verified",
+          "value": "outside",
+          "source": "m21-factory-measurements"
+        },
+        "outerCutBoundsMm": {
+          "status": "verified",
+          "value": {
+            "length": 192,
+            "width": 151
+          },
+          "source": "m21-factory-cutting-die"
+        }
+      }
+    }
+  ],
+  "colors": [
+    {
+      "name": {
+        "status": "verified",
+        "value": {
+          "en": "Natural kraft",
+          "zh": "本色"
+        },
+        "source": "m21-factory-measurements"
+      },
+      "code": {
+        "status": "missing",
+        "value": null
+      },
+      "hex": {
+        "status": "missing",
+        "value": null,
+        "note": "工厂未提供标准色号或核准的 HEX。"
+      },
+      "display": {
+        "hex": "#84785e",
+        "reference": "docs/reviews/M21/rect-natural/02-view-f048-1p60s.jpg，本色样杯 F048 外壁平面；从左上角计，取左上 (320,309) 的 20 × 20 px 区域，sRGB 各通道算术平均，仅供屏幕预览。"
+      },
+      "liningDisplay": {
+        "hex": "#8d744c",
+        "reference": "docs/reviews/M21/rect-natural/02-view-f048-1p60s.jpg，本色样杯 F048 内壁平面；从左上角计，取左上 (420,205) 的 20 × 20 px 区域，sRGB 各通道算术平均，仅供屏幕预览。"
+      }
+    },
+    {
+      "name": {
+        "status": "verified",
+        "value": {
+          "en": "White paper",
+          "zh": "白色原纸"
+        },
+        "source": "m21-factory-measurements"
+      },
+      "code": {
+        "status": "missing",
+        "value": null
+      },
+      "hex": {
+        "status": "missing",
+        "value": null,
+        "note": "工厂未提供标准色号或核准的 HEX。"
+      },
+      "display": {
+        "hex": "#acaeab",
+        "reference": "白色原纸选项的示意。docs/reviews/M21/rect-pink/02-view-f044-1p47s.jpg，白纸外印粉样杯 F044 未印白纸内壁；从左上角计，取左上 (420,205) 的 20 × 20 px 区域，sRGB 各通道算术平均，仅供屏幕预览。"
+      },
+      "liningDisplay": {
+        "hex": "#acaeab",
+        "reference": "白色原纸选项的示意。docs/reviews/M21/rect-pink/02-view-f044-1p47s.jpg，白纸外印粉样杯 F044 未印白纸内壁；从左上角计，取左上 (420,205) 的 20 × 20 px 区域，sRGB 各通道算术平均，仅供屏幕预览。"
+      }
+    },
+    {
+      "name": {
+        "status": "verified",
+        "value": {
+          "en": "Pink print on white paper",
+          "zh": "白纸外印粉色"
+        },
+        "source": "m21-factory-measurements"
+      },
+      "code": {
+        "status": "missing",
+        "value": null
+      },
+      "hex": {
+        "status": "missing",
+        "value": null,
+        "note": "工厂未提供标准色号或核准的 HEX。"
+      },
+      "display": {
+        "hex": "#8d7e79",
+        "reference": "docs/reviews/M21/rect-pink/02-view-f044-1p47s.jpg，白纸外印粉样杯 F044 外壁平面；从左上角计，取左上 (320,309) 的 20 × 20 px 区域，sRGB 各通道算术平均，仅供屏幕预览。"
+      },
+      "liningDisplay": {
+        "hex": "#acaeab",
+        "reference": "docs/reviews/M21/rect-pink/02-view-f044-1p47s.jpg，白纸外印粉样杯 F044 未印白纸内壁；从左上角计，取左上 (420,205) 的 20 × 20 px 区域，sRGB 各通道算术平均，仅供屏幕预览。"
+      }
+    }
+  ],
+  "printAreas": [
+    {
+      "part": "body",
+      "available": {
+        "status": "verified",
+        "value": true,
+        "source": "m21-factory-measurements"
+      },
+      "maxColors": {
+        "status": "pending",
+        "value": null
+      },
+      "bleedMm": {
+        "status": "pending",
+        "value": null
+      },
+      "safeMarginMm": {
+        "status": "pending",
+        "value": null
+      }
+    },
+    {
+      "part": "base",
+      "available": {
+        "status": "pending",
+        "value": null
+      },
+      "maxColors": {
+        "status": "pending",
+        "value": null
+      },
+      "bleedMm": {
+        "status": "pending",
+        "value": null
+      },
+      "safeMarginMm": {
+        "status": "pending",
+        "value": null
+      }
+    },
+    {
+      "part": "interior",
+      "available": {
+        "status": "pending",
+        "value": null
+      },
+      "maxColors": {
+        "status": "pending",
+        "value": null
+      },
+      "bleedMm": {
+        "status": "pending",
+        "value": null
+      },
+      "safeMarginMm": {
+        "status": "pending",
+        "value": null
+      }
+    }
+  ],
+  "photos": [
+    {
+      "number": "01",
+      "angle": "front",
+      "files": {
+        "status": "missing",
+        "value": null,
+        "note": "当前已登记 M21 斜俯视转台视频，尚无按此标准编号归档的长方杯资料。"
+      }
+    },
+    {
+      "number": "02",
+      "angle": "side",
+      "files": {
+        "status": "missing",
+        "value": null,
+        "note": "当前已登记 M21 斜俯视转台视频，尚无按此标准编号归档的长方杯资料。"
+      }
+    },
+    {
+      "number": "03",
+      "angle": "top",
+      "files": {
+        "status": "missing",
+        "value": null,
+        "note": "当前已登记 M21 斜俯视转台视频，尚无按此标准编号归档的长方杯资料。"
+      }
+    },
+    {
+      "number": "04",
+      "angle": "bottom",
+      "files": {
+        "status": "missing",
+        "value": null,
+        "note": "当前已登记 M21 斜俯视转台视频，尚无按此标准编号归档的长方杯资料。"
+      }
+    },
+    {
+      "number": "05",
+      "angle": "three-quarter",
+      "files": {
+        "status": "missing",
+        "value": null,
+        "note": "当前已登记 M21 斜俯视转台视频，尚无按此标准编号归档的长方杯资料。"
+      }
+    },
+    {
+      "number": "06",
+      "angle": "interior",
+      "files": {
+        "status": "missing",
+        "value": null,
+        "note": "当前已登记 M21 斜俯视转台视频，尚无按此标准编号归档的长方杯资料。"
+      }
+    },
+    {
+      "number": "07",
+      "angle": "detail",
+      "files": {
+        "status": "missing",
+        "value": null,
+        "note": "当前已登记 M21 斜俯视转台视频，尚无按此标准编号归档的长方杯资料。"
+      }
+    },
+    {
+      "number": "08",
+      "angle": "scale",
+      "files": {
+        "status": "missing",
+        "value": null,
+        "note": "当前已登记 M21 斜俯视转台视频，尚无按此标准编号归档的长方杯资料。"
+      }
+    },
+    {
+      "number": "09",
+      "angle": "stack",
+      "files": {
+        "status": "missing",
+        "value": null,
+        "note": "当前已登记 M21 斜俯视转台视频，尚无按此标准编号归档的长方杯资料。"
+      }
+    },
+    {
+      "number": "10",
+      "angle": "packaging",
+      "files": {
+        "status": "missing",
+        "value": null,
+        "note": "当前已登记 M21 斜俯视转台视频，尚无按此标准编号归档的长方杯资料。"
+      }
+    },
+    {
+      "number": "11",
+      "angle": "color-range",
+      "files": {
+        "status": "missing",
+        "value": null,
+        "note": "当前已登记 M21 斜俯视转台视频，尚无按此标准编号归档的长方杯资料。"
+      }
+    },
+    {
+      "number": "12",
+      "angle": "rotation",
+      "files": {
+        "status": "pending",
+        "value": null,
+        "note": "已有 M21 转台视频，起始角度与完整一圈仍待核对，见 docs/reviews/M21.md。"
+      }
+    }
+  ],
+  "rotation": {
+    "status": "missing",
+    "value": null,
+    "note": "M21 已收到转台视频，尚无经过等角校核的 24 张网页旋转帧。"
+  },
+  "sources": [
+    {
+      "id": "m21-factory-measurements",
+      "kind": "measurement",
+      "reference": "docs/reviews/M21/measure-request.md · 2026-11-30 工厂 R1–R4。工厂确认本色与白纸外印粉色两只 PET 淋膜纸样杯同模，杯底、卷口外沿和高度对应规格表第 94 行。现场确认四角各四道，俯看顺时针叠压，在长边中点实测单侧卷边宽厚各 3 mm。样杯录像及帧号见 docs/reviews/M21.md。"
+    },
+    {
+      "id": "workbook-72",
+      "kind": "spec-sheet",
+      "reference": "data-import/product-specs-2026.xlsx · Sheet1 行 94（序号 72），PET 淋膜纸长方形卷口杯。杯底外长 × 外宽 80 × 40 mm、卷口外长 × 外宽 110 × 65 mm、杯高 40 mm 均取自此行，工厂在 R1 确认两只视频样杯对应这项规格。"
+    },
+    {
+      "id": "workbook-76",
+      "kind": "spec-sheet",
+      "reference": "data-import/product-specs-2026.xlsx · Sheet1 行 98（序号 76），长方形卷口杯配套盖子。"
+    },
+    {
+      "id": "m21-factory-cutting-die",
+      "kind": "spec-sheet",
+      "reference": "工厂《正方形++长方形卷口杯刀膜(1).pdf》第 1 页；SHA-256 2be312d25f26844bd8269968129f2d0d1175f455762c7da0cf4c45408ac6fd88。外长、外宽取黑色闭合裁切路径中心线包围盒，按 72 pt/in 换算。黑色外框准确，蓝色内框可调整。见 docs/reviews/M21.md。"
+    }
+  ],
+  "modelAppearance": {
+    "sampleColor": {
+      "en": "Natural kraft",
+      "zh": "本色"
+    },
+    "note": "显示色来自 M21 转台帧，只作屏幕参考。白纸外印粉按外壁平面近似取色，内壁取白原纸。圆角弯曲程度参考 R2、R3 斜视帧，以短边比例近似；成型口底外半径均未实测。",
+    "topCornerFraction": 0.24,
+    "baseCornerFraction": 0.2
+  }
+}

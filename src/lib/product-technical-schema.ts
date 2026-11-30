@@ -53,6 +53,10 @@ const packageOption = z.strictObject({
 const part = z.strictObject({
   geometry,
   pleatCount: fact(quantity),
+  pleatsPerCorner: fact(z.number().int().positive()).optional(),
+  pleatDirectionTopView: fact(
+    z.enum(["clockwise", "counterclockwise"]),
+  ).optional(),
   rimWidthMm: measurement,
   rimThicknessMm: measurement,
   paperThicknessMm: measurement,
@@ -111,6 +115,19 @@ const rotationFrame = z
   .string()
   .regex(/^\/product-media\/[a-z0-9-]+\/rotation\/\d{2}\.webp$/);
 
+const displayColor = z.strictObject({
+  hex: z.string().regex(/^#[0-9a-fA-F]{6}$/),
+  reference: text,
+});
+
+// 工厂的模具与用纸依据按规格登记。原片外接尺寸不足以推导成杯半径或可用的印刷展开图。
+const forming = z.strictObject({
+  samplesSharingMold: fact(z.array(id).min(2)),
+  paperStocks: fact(z.array(z.enum(["natural", "white"])).min(1)),
+  printSide: fact(z.enum(["outside", "inside"])),
+  outerCutBoundsMm: fact(z.strictObject({ length: positive, width: positive })),
+});
+
 export const productTechnicalSchema = z.strictObject({
   $schema: z.literal("./schema.json"),
   version: z.literal(1),
@@ -154,6 +171,7 @@ export const productTechnicalSchema = z.strictObject({
         id,
         label: bilingual,
         body: part,
+        forming: forming.optional(),
         hasLid: fact(z.boolean()),
         lid: part.nullable(),
       }),
@@ -164,12 +182,8 @@ export const productTechnicalSchema = z.strictObject({
       name: fact(bilingual),
       code: fact(text),
       hex: fact(z.string().regex(/^#[0-9a-fA-F]{6}$/)),
-      display: z
-        .strictObject({
-          hex: z.string().regex(/^#[0-9a-fA-F]{6}$/),
-          reference: text,
-        })
-        .optional(),
+      display: displayColor.optional(),
+      liningDisplay: displayColor.optional(),
     }),
   ),
   printAreas: z.array(
@@ -209,6 +223,14 @@ export function parseProductTechnicalSpec(input: unknown) {
   const ids = new Set(spec.variants.map(({ id }) => id));
   const photographed = verifiedValue(spec.photographedVariant);
   const frames = verifiedValue(spec.rotation);
+  for (const { body } of spec.variants) {
+    const perCorner = verifiedValue(body.pleatsPerCorner);
+    if (
+      perCorner !== undefined &&
+      verifiedValue(body.pleatCount) !== 4 * perCorner
+    )
+      throw new Error("四角的压褶数与总褶数不符：" + spec.slug);
+  }
   if (spec.blank) {
     const b = spec.blank,
       v = spec.variants.find((v) => v.id === b.variant);

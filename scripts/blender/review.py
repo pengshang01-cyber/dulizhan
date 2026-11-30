@@ -92,6 +92,11 @@ def render_views(path, shape, dim, out):
         views.extend([("rim", (41, 16), (.39, -.39, .927), .45 * w), ("fold", (41, 11), (.365, -.365, .55), .46 * w)])
     else:
         views.extend([("rim", (24, 18), (.32, -.43, .958), .49 * w), ("fold", (24, 12), (.39, -.39, .48), .43 * w)])
+    render_camera_views(s, camera, shape, (w, d, h), views, out)
+
+
+def render_camera_views(s, camera, shape, dimensions_m, views, out, *, direct_reflectors=True):
+    w, d, h = dimensions_m
     for name, (az, el), (cx, cy, cz), width in views:
         a, e = map(math.radians, (az, el))
         direction = Vector((math.sin(a) * math.cos(e), -math.cos(a) * math.cos(e), math.sin(e)))
@@ -113,11 +118,11 @@ def render_views(path, shape, dim, out):
         if name in ("three-quarter", "top", "rim", "fold"):
             lights.append(area("Lining reflection", center + w * (-direction * .55 - right * 1.20 + up * .55),
                                center, .24 * w, 2.7 * w, 98 * w * w))
-        if name in ("top", "three-quarter"):
+        if direct_reflectors and name in ("top", "three-quarter"):
             mirror = Vector((-direction.x, -direction.y, direction.z)).normalized()
             reflection = Vector((.12 * w, .05 * d, 0))
             lights.append(reflection_card(reflection + mirror * w * 1.75, -mirror, w))
-        if name == "bottom":
+        if direct_reflectors and name == "bottom":
             lights.append(area("Bottom white card", center + w * direction * 1.45, center, 2 * w, 1.8 * w, 320 * w * w))
         s.render.filepath = str(out / (name + ".png"))
         bpy.ops.render.render(write_still=True)
@@ -131,22 +136,23 @@ ap.add_argument("--models", type=Path, required=True)
 ap.add_argument("--previous", type=Path)
 ap.add_argument("--out", type=Path, required=True)
 ap.add_argument("--only")
-args = ap.parse_args(sys.argv[sys.argv.index("--") + 1:])
-for f in sorted(args.specs.glob("*.json")):
-    spec = json.loads(f.read_text(encoding="utf8"))
-    if not spec.get("modelAppearance") or (args.only and args.only != spec["slug"]):
-        continue
-    slug = spec["slug"]
-    code = spec["photographedVariant"]["value"]
-    v = next(v for v in spec["variants"] if v["id"] == code)
-    g = v["body"]["geometry"]
-    def val(key):
-        return (g.get(key) or {}).get("value")
-    dims = [val("topDiameterMm") or val("topLengthMm"), val("topDiameterMm") or val("topWidthMm"), val("heightMm")]
-    for version, folder in (("previous", args.previous), ("blender", args.models)):
-        if folder is None:
+if __name__ == "__main__":
+    args = ap.parse_args(sys.argv[sys.argv.index("--") + 1:])
+    for f in sorted(args.specs.glob("*.json")):
+        spec = json.loads(f.read_text(encoding="utf8"))
+        if not spec.get("modelAppearance") or (args.only and args.only != spec["slug"]):
             continue
-        out = (args.out / slug / version).resolve()
-        out.mkdir(exist_ok=True, parents=True)
-        render_views((folder / slug / (code + ".glb")).resolve(), spec["shape"], dims, out)
-        print("REVIEW", slug, version, flush=True)
+        slug = spec["slug"]
+        code = spec["photographedVariant"]["value"]
+        v = next(v for v in spec["variants"] if v["id"] == code)
+        g = v["body"]["geometry"]
+        def val(key):
+            return (g.get(key) or {}).get("value")
+        dims = [val("topDiameterMm") or val("topLengthMm"), val("topDiameterMm") or val("topWidthMm"), val("heightMm")]
+        for version, folder in (("previous", args.previous), ("blender", args.models)):
+            if folder is None:
+                continue
+            out = (args.out / slug / version).resolve()
+            out.mkdir(exist_ok=True, parents=True)
+            render_views((folder / slug / (code + ".glb")).resolve(), spec["shape"], dims, out)
+            print("REVIEW", slug, version, flush=True)

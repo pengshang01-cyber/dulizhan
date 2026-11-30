@@ -44,11 +44,13 @@
           },
           "baseCornerRadiusMm": {
             "status": "missing",
-            "value": null
+            "value": null,
+            "note": "工厂本轮跳过成杯外圆角量测，见 docs/reviews/M21/measure-request.md。"
           },
           "topCornerRadiusMm": {
             "status": "missing",
-            "value": null
+            "value": null,
+            "note": "工厂本轮跳过成杯外圆角量测，见 docs/reviews/M21/measure-request.md。"
           }
         },
         "pleatCount": {
@@ -131,6 +133,16 @@
             }
           ],
           "source": "workbook-67"
+        },
+        "pleatsPerCorner": {
+          "status": "verified",
+          "value": 5,
+          "source": "factory-corner-count-m19"
+        },
+        "pleatDirectionTopView": {
+          "status": "missing",
+          "value": null,
+          "note": "仅长方杯核实了俯视叠向，方杯未实测。"
         }
       },
       "hasLid": {
@@ -245,6 +257,31 @@
           ],
           "source": "workbook-71"
         }
+      },
+      "forming": {
+        "samplesSharingMold": {
+          "status": "verified",
+          "value": ["square-lid", "square-natural"],
+          "source": "m21-factory-measurements"
+        },
+        "paperStocks": {
+          "status": "verified",
+          "value": ["natural", "white"],
+          "source": "m21-factory-measurements"
+        },
+        "printSide": {
+          "status": "verified",
+          "value": "outside",
+          "source": "m21-factory-measurements"
+        },
+        "outerCutBoundsMm": {
+          "status": "verified",
+          "value": {
+            "length": 161,
+            "width": 161
+          },
+          "source": "m21-factory-cutting-die"
+        }
       }
     }
   ],
@@ -268,8 +305,39 @@
         "note": "网站色板用于视觉参考，未提供经核准的色值"
       },
       "display": {
-        "hex": "#cececc",
-        "reference": "标准实拍 05 精修，去背景主体算术平均"
+        "hex": "#847459",
+        "reference": "docs/reviews/M21/square-natural/f0049-01.633s.webp，本色样杯 F049 外壁平面；从左上角计，取左上 (270,455) 的 20 × 20 px 区域，sRGB 各通道算术平均，仅供屏幕预览。"
+      },
+      "liningDisplay": {
+        "hex": "#92744d",
+        "reference": "docs/reviews/M21/square-natural/f0049-01.633s.webp，本色样杯 F049 内壁平面；从左上角计，取左上 (450,285) 的 20 × 20 px 区域，sRGB 各通道算术平均，仅供屏幕预览。"
+      }
+    },
+    {
+      "name": {
+        "status": "verified",
+        "value": {
+          "en": "White paper",
+          "zh": "白色原纸"
+        },
+        "source": "m21-factory-measurements"
+      },
+      "code": {
+        "status": "missing",
+        "value": null
+      },
+      "hex": {
+        "status": "missing",
+        "value": null,
+        "note": "工厂未提供标准色号或核准的 HEX。"
+      },
+      "display": {
+        "hex": "#acaeab",
+        "reference": "白色原纸选项的示意。docs/reviews/M21/rect-pink/02-view-f044-1p47s.jpg，白纸外印粉样杯 F044 未印白纸内壁；从左上角计，取左上 (420,205) 的 20 × 20 px 区域，sRGB 各通道算术平均，仅供屏幕预览。"
+      },
+      "liningDisplay": {
+        "hex": "#acaeab",
+        "reference": "白色原纸选项的示意。docs/reviews/M21/rect-pink/02-view-f044-1p47s.jpg，白纸外印粉样杯 F044 未印白纸内壁；从左上角计，取左上 (420,205) 的 20 × 20 px 区域，sRGB 各通道算术平均，仅供屏幕预览。"
       }
     }
   ],
@@ -277,8 +345,9 @@
     {
       "part": "body",
       "available": {
-        "status": "pending",
-        "value": null
+        "status": "verified",
+        "value": true,
+        "source": "m21-factory-measurements"
       },
       "maxColors": {
         "status": "pending",
@@ -454,16 +523,16 @@
       "number": "12",
       "angle": "rotation",
       "files": {
-        "status": "missing",
+        "status": "pending",
         "value": null,
-        "note": "现有实拍无可核实的完整、有序一圈帧列或视频"
+        "note": "已有 M21 转台视频，起始角度与完整一圈仍待核对，见 docs/reviews/M21.md。"
       }
     }
   ],
   "rotation": {
     "status": "missing",
     "value": null,
-    "note": "工厂确认没有原视频或有编号的完整一圈帧，改用现有多角度实拍"
+    "note": "M21 已收到转台视频，尚无经过等角校核的 24 张网页旋转帧。"
   },
   "sources": [
     {
@@ -535,6 +604,16 @@
       "id": "factory-corner-count-m19",
       "kind": "measurement",
       "reference": "工厂第二轮核对实物，四个圆角各五道压褶，四条直边平整。标准拍摄 01、05、07 号。"
+    },
+    {
+      "id": "m21-factory-measurements",
+      "kind": "measurement",
+      "reference": "docs/reviews/M21/measure-request.md · 2026-11-30 厂方 S1–S4。带盖、本色样杯的杯身均与 M18 同模。方杯用本色或白色原纸，常规外印；S2 两处圆角未量。方杯视频与帧号见 docs/reviews/M21.md。"
+    },
+    {
+      "id": "m21-factory-cutting-die",
+      "kind": "spec-sheet",
+      "reference": "工厂《正方形++长方形卷口杯刀膜(1).pdf》第 1 页；SHA-256 2be312d25f26844bd8269968129f2d0d1175f455762c7da0cf4c45408ac6fd88。外长、外宽取黑色闭合裁切路径中心线包围盒，按 72 pt/in 换算。黑色外框准确，蓝色内框可调整。见 docs/reviews/M21.md。"
     }
   ],
   "modelAppearance": {
@@ -542,7 +621,7 @@
       "en": "Natural kraft",
       "zh": "本色"
     },
-    "note": "显示色来自照片，非色号。标准套图取去背景后的主体像素算术平均，图册色样取独立样杯的未印刷部位。 圆角轮廓比例参考 03 俯视与 04 仰视，仅供建模。",
+    "note": "本色杯的内外壁显示色来自 M21 同模敞口样杯。白色原纸用已确认白色原纸的长方杯内壁作屏幕参考。顶、底圆角比例沿用 M18 的 03 俯视与 04 外底照片，仅供建模。",
     "topCornerFraction": 0.23,
     "baseCornerFraction": 0.18
   }

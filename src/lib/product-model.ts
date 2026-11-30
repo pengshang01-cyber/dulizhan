@@ -6,11 +6,14 @@ import {
 } from "./product-technical-schema";
 
 const covers = import.meta.glob<ImageMetadata>(
-  "/src/assets/images/products/m19/*/poster.webp",
+  "/src/assets/images/products/{m19,m21}/*/poster.webp",
   { eager: true, import: "default" },
 );
 export function modelPoster(slug: string) {
-  return covers["/src/assets/images/products/m19/" + slug + "/poster.webp"];
+  return (
+    covers["/src/assets/images/products/m21/" + slug + "/poster.webp"] ??
+    covers["/src/assets/images/products/m19/" + slug + "/poster.webp"]
+  );
 }
 export function modelOptions(spec: ProductTechnicalSpec, locale: Locale) {
   const appearance = spec.modelAppearance!;
@@ -19,7 +22,14 @@ export function modelOptions(spec: ProductTechnicalSpec, locale: Locale) {
       label = confirmedLocalized(name, locale),
       hex = verifiedValue(c.hex) ?? c.display?.hex;
     return label && hex
-      ? [{ label, hex, selected: name?.en === appearance.sampleColor.en }]
+      ? [
+          {
+            label,
+            hex,
+            liningHex: c.liningDisplay?.hex,
+            selected: name?.en === appearance.sampleColor.en,
+          },
+        ]
       : [];
   });
   const chosen = verifiedValue(spec.photographedVariant);

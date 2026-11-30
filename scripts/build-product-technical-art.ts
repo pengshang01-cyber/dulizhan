@@ -44,11 +44,8 @@ for (const filename of (await readdir(records)).sort()) {
   if (!variant) continue;
   const images = resolve("src/assets/images/products/m18", spec.slug);
   const publicSvg = resolve("public/product-media", spec.slug);
-  const artwork = resolve(records, "artwork", spec.slug);
   await Promise.all(
-    [images, publicSvg, artwork].map((folder) =>
-      mkdir(folder, { recursive: true }),
-    ),
+    [images, publicSvg].map((folder) => mkdir(folder, { recursive: true })),
   );
   for (const [name, part] of [
     ["body", variant.body],
@@ -65,14 +62,20 @@ for (const filename of (await readdir(records)).sort()) {
         .toFile(resolve(images, path + ".png"));
     }
     if (name === "body") {
-      const draft = spec.blank
+      const hasBlank = spec.blank?.variant === variant.id;
+      // 刀模已核实但原片与成杯的映射尚未核准时，只出尺寸三视图。
+      if (!hasBlank && variant.forming) continue;
+      const draft = hasBlank
         ? templateSvg(sheetProfile(spec), "en")
         : unfoldingReference(part, title);
-      if (draft)
+      if (draft) {
+        const artwork = resolve(records, "artwork", spec.slug);
+        await mkdir(artwork, { recursive: true });
         await writeFile(
           resolve(artwork, "unfolding-reference.svg"),
           draft + "\n",
         );
+      }
     }
   }
 }

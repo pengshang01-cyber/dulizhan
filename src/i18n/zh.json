@@ -973,6 +973,7 @@
   "model.tab": "3D 模型",
   "model.photo": "产品实拍",
   "model.stack": "叠放实拍",
+  "model.anotherAngle": "其他角度",
   "model.open": "查看 3D 模型",
   "model.loading": "正在加载模型…",
   "model.reset": "重置视角",

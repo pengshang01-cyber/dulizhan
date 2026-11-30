@@ -108,7 +108,7 @@ CREASE = (
 )
 
 
-def stations(shape, count, seed=5039):
+def stations(shape, count, seed=5039, *, per_corner=None, direction=None):
     rng = random.Random(seed)
     origin = 0.0
     spans = []
@@ -125,10 +125,10 @@ def stations(shape, count, seed=5039):
             end = start + width / full_turn
             spans.append((start, end))
             start = end
-    elif shape == "square-rolled-rim":
-        if not count or count % 4:
-            raise ValueError("方杯须核实每角的褶数")
-        per_corner = count // 4
+    elif shape in ("square-rolled-rim", "rectangular-rolled-rim"):
+        if not count or count % 4 or (per_corner is not None and count != 4 * per_corner):
+            raise ValueError("四角卷口杯的总褶数必须是每角褶数的四倍")
+        per_corner = per_corner or count // 4
         # 参数边界穿过每个圆角的中心。一个完整的圆角横跨相邻两面的各半段圆弧。
         # 展开一圈后才在 UV 接缝处切开，直边不含任何压褶。
         origin = 1 / 16
@@ -163,6 +163,10 @@ def stations(shape, count, seed=5039):
                                   slant * math.sin(math.pi * q), q in (.625, .718), lip_crimp, (mouth - q) * width, math.sin(math.pi * q)**2))
         start = b
     plain(start, origin + 1)
+    # xy 的 q 从杯口上方看逆时针递增，CREASE 的外层折峰也伸向 +q。
+    # 镜像纸带位置和沿边位移，让外层折峰压向顺时针，厚度、绕面法线和 UV 顺序保持一致。
+    if direction == "clockwise":
+        result = [replace(s, q=-s.q, shift=-s.shift, lean=-s.lean, gather=-s.gather) for s in result]
     result = sorted((replace(s, q=s.q % 1) for s in result), key=lambda s:s.q)
     if shape != "round-rolled-rim":
         for seam in (0, .25, .5, .75):
@@ -200,7 +204,8 @@ ATLAS = {
 class Form:
     def __init__(self, part, appearance, shape):
         self.d = Dimensions.read(part, appearance, shape)
-        self.st = stations(shape, fact(part, "pleatCount"))
+        self.st = stations(shape, fact(part, "pleatCount"), per_corner=fact(part, "pleatsPerCorner"),
+                           direction=fact(part, "pleatDirectionTopView"))
         self.skin = fact(part, "paperThicknessMm") or min(self.d.base) * .0035
         self.rw = fact(part, "rimWidthMm") or min(self.d.top) * .014
         self.rh = fact(part, "rimThicknessMm") or self.rw * .83

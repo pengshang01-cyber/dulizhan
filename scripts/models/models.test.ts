@@ -53,6 +53,7 @@ function matchMm(measured: number, expected: number) {
 const products = [
   "pet-coated-round-rolled-rim-baking-cups",
   "pet-coated-square-rolled-rim-cups",
+  "pet-coated-rectangular-rolled-rim-cups",
   "rectangular-coated-paper-boxes",
 ];
 describe.each(products)("Blender 模型 %s", (slug) => {
@@ -121,13 +122,7 @@ describe.each(products)("Blender 模型 %s", (slug) => {
       expect(s("Underside").normals[1]).toBeCloseTo(-1, 4);
       expect(s("Floor").normals[1]).toBeCloseTo(1, 4);
       expect(s("Underside").material).toBe(s("Exterior").material);
-      expect(
-        gltf.materials[s("Floor").material].pbrMetallicRoughness
-          .baseColorFactor,
-      ).toEqual(
-        gltf.materials[s("Exterior").material].pbrMetallicRoughness
-          .baseColorFactor,
-      );
+      expect(s("Floor").material).toBe(s("Interior").material);
       if (spec.shape !== "box") {
         const outside = gltf.materials[s("Exterior").material],
           lining = gltf.materials[s("Interior").material];
@@ -150,16 +145,31 @@ describe.each(products)("Blender 模型 %s", (slug) => {
             verifiedValue(c.name)?.en === spec.modelAppearance!.sampleColor.en,
         )!;
         const hex = verifiedValue(sample.hex) ?? sample.display!.hex;
-        const srgb = outside.pbrMetallicRoughness
-          .baseColorFactor!.slice(0, 3)
-          .map((c) =>
-            Math.round(
-              255 *
-                (c <= 0.0031308 ? 12.92 * c : 1.055 * c ** (1 / 2.4) - 0.055),
-            ),
+        const srgb = (material: typeof outside) =>
+          material.pbrMetallicRoughness
+            .baseColorFactor!.slice(0, 3)
+            .map((c) =>
+              Math.round(
+                255 *
+                  (c <= 0.0031308 ? 12.92 * c : 1.055 * c ** (1 / 2.4) - 0.055),
+              ),
+            )
+            .map((n) => n.toString(16).padStart(2, "0"))
+            .join("");
+        expect("#" + srgb(outside)).toBe(hex.toLowerCase());
+        const paper = sample.liningDisplay?.hex ?? hex;
+        expect("#" + srgb(lining)).toBe(paper.toLowerCase());
+        if (sample.liningDisplay)
+          expect("#" + srgb(gltf.materials[s("Rim").material])).toBe(
+            paper.toLowerCase(),
           );
-        expect(srgb).toEqual(
-          [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16)),
+      } else {
+        expect(
+          gltf.materials[s("Floor").material].pbrMetallicRoughness
+            .baseColorFactor,
+        ).toEqual(
+          gltf.materials[s("Exterior").material].pbrMetallicRoughness
+            .baseColorFactor,
         );
       }
       if (verifiedValue(part.rimWidthMm)) {
@@ -208,21 +218,31 @@ describe.each(products)("Blender 模型 %s", (slug) => {
           expect(section.maxPitch).toBeGreaterThan(uniform * 1.05);
         }
       }
-      if (spec.shape === "square-rolled-rim") {
+      if (
+        spec.shape === "square-rolled-rim" ||
+        spec.shape === "rectangular-rolled-rim"
+      ) {
         const appearance = spec.modelAppearance!;
+        const bottomWidth = verifiedValue(g.baseWidthMm)!;
+        const topWidth = verifiedValue(g.topWidthMm)!;
+        const perCorner = verifiedValue(part.pleatsPerCorner!)!;
         for (const f of [0.34, 0.57, 0.76]) {
-          const center =
-            (base * (0.5 - appearance.baseCornerFraction!) * (1 - f) +
-              top * (0.5 - appearance.topCornerFraction!) * f) /
-            1000;
+          const radius =
+            bottomWidth * appearance.baseCornerFraction! * (1 - f) +
+            topWidth * appearance.topCornerFraction! * f;
+          const center = (bottom: number, mouth: number) =>
+            ((bottom * (1 - f) + mouth * f) / 2 - radius) / 1000;
           const section = foldedSection(
             s("Exterior"),
             (upper.top * f) / 1000,
-            center,
+            center(base, top),
+            center(bottomWidth, topWidth),
           );
-          expect(section.corners).toEqual([5, 5, 5, 5]);
+          expect(section.corners).toEqual(Array(4).fill(perCorner));
           expect(section.flatFolds).toBe(0);
           expect(section.folds).toBe(verifiedValue(part.pleatCount));
+          if (spec.shape === "rectangular-rolled-rim")
+            expect(section.clockwiseFolds).toBe(16);
         }
       }
     });

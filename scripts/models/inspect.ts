@@ -170,7 +170,8 @@ export function edgeUses(surfaces: Surface[]) {
 export function foldedSection(
   surface: Surface,
   height: number,
-  cornerCenter = 0,
+  centerX = 0,
+  centerZ = centerX,
 ) {
   const { positions: p, indices } = surface;
   const levels = new Set<number>();
@@ -204,14 +205,14 @@ export function foldedSection(
   let current = first,
     last = "";
   // 相对于当前圆角的圆心测量切向位移，平边沿其直线方向测量。
-  const outside = (v: number) =>
-    v - Math.max(-cornerCenter, Math.min(cornerCenter, v));
+  const outside = (v: number, center: number) =>
+    v - Math.max(-center, Math.min(center, v));
   do {
     const next = [...graph.get(current)!].find((k) => k !== last)!;
     const [x, z] = points.get(current)!,
       [nx, nz] = points.get(next)!;
-    const rx = outside((x + nx) / 2),
-      rz = outside((z + nz) / 2);
+    const rx = outside((x + nx) / 2, centerX),
+      rz = outside((z + nz) / 2, centerZ);
     increments.push(((nz - z) * rx - (nx - x) * rz) / (rx * rx + rz * rz));
     phases.push(Math.atan2(z, x));
     outline.push([x, z]);
@@ -234,18 +235,33 @@ export function foldedSection(
   );
   const corners = [0, 0, 0, 0];
   let flatFolds = 0;
-  if (cornerCenter) {
+  let clockwiseFolds = 0;
+  if (centerX && centerZ) {
     for (const index of peaks) {
       const [x, z] = outline[index];
-      if (Math.abs(x) <= cornerCenter || Math.abs(z) <= cornerCenter)
+      if (Math.abs(x) <= centerX || Math.abs(z) <= centerZ) {
         flatFolds++;
-      else corners[(x < 0 ? 1 : 0) + (z < 0 ? 2 : 0)]++;
+        continue;
+      }
+      corners[(x < 0 ? 1 : 0) + (z < 0 ? 2 : 0)]++;
+      let end = (index + 1) % outline.length;
+      while (end !== index && backwards[end]) end = (end + 1) % outline.length;
+      const [ex, ez] = outline[end];
+      const ax = outside(x, centerX),
+        az = outside(z, centerZ);
+      const bx = outside(ex, centerX),
+        bz = outside(ez, centerZ);
+      // 从靠内的折谷指向外层折峰；俯视 glTF 时，+X 向右、+Z 向下。
+      const cross = ax * bz - az * bx;
+      if ((Math.hypot(ax, az) < Math.hypot(bx, bz) ? cross : -cross) > 0)
+        clockwiseFolds++;
     }
   }
   return {
     heightMm: y * 1000,
     corners,
     flatFolds,
+    clockwiseFolds,
     folds: crests.length,
     minPitch: Math.min(...pitches),
     maxPitch: Math.max(...pitches),

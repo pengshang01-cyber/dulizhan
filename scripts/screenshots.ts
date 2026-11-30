@@ -76,6 +76,7 @@ if (
     "M18",
     "M19",
     "M20",
+    "M21",
   ].includes(milestone) ||
     externalPreview.protocol !== "https:" ||
     !externalPreview.hostname.endsWith(".workers.dev") ||
@@ -112,6 +113,7 @@ try {
           "M18",
           "M19",
           "M20",
+          "M21",
         ].includes(milestone)
       )
         return Boolean(milestones?.includes(milestone));
@@ -159,7 +161,7 @@ try {
       },
     );
   const browser = await chromium.launch(
-    milestone === "M19" || milestone === "M20"
+    ["M19", "M20", "M21"].includes(milestone)
       ? { args: ["--use-angle=swiftshader", "--enable-unsafe-swiftshader"] }
       : {},
   );
@@ -545,7 +547,7 @@ try {
 
         await m13?.verifyM13Page(page, route.name, width);
 
-        if (milestone === "M19") {
+        if (milestone === "M19" || milestone === "M21") {
           const media = page.locator("[data-model-gallery]");
           if (
             response?.status() !== 200 ||
@@ -577,7 +579,23 @@ try {
           await media
             .locator("[data-model-canvas]")
             .waitFor({ state: "visible" });
-          await page.evaluate(() => window.scrollTo(0, 0));
+          if (milestone === "M21") {
+            const colors = media.locator("[data-model-color]");
+            const options = colors.locator("option[data-lining]");
+            if ((await options.count()) < 2)
+              throw new Error("杯身缺少已确认的原纸配色：" + route.path);
+            if (isMobile)
+              await colors.selectOption({ index: (await options.count()) - 1 });
+            await media.locator("[data-model-reset]").click();
+            await media.evaluate((el) =>
+              window.scrollBy(
+                0,
+                el.getBoundingClientRect().top -
+                  (document.querySelector("header")?.offsetHeight ?? 0) -
+                  12,
+              ),
+            );
+          } else await page.evaluate(() => window.scrollTo(0, 0));
         }
 
         if (milestone === "M14") {
@@ -762,7 +780,7 @@ try {
         }
         const filename = `${route.name}-${size}.png`;
         await page.screenshot({
-          fullPage: true,
+          fullPage: milestone !== "M21",
           path: fileURLToPath(new URL(filename, destination)),
         });
         console.log(`docs/reviews/${milestone}/${filename}`);

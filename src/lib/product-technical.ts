@@ -57,6 +57,8 @@ function publicPart(part: TechnicalPart) {
       ),
     ),
     pleatCount: verifiedValue(part.pleatCount),
+    pleatsPerCorner: verifiedValue(part.pleatsPerCorner),
+    pleatDirectionTopView: verifiedValue(part.pleatDirectionTopView),
     rimWidthMm: verifiedValue(part.rimWidthMm),
     rimThicknessMm: verifiedValue(part.rimThicknessMm),
     paperThicknessMm: verifiedValue(part.paperThicknessMm),

@@ -275,10 +275,16 @@ export function createStudio(canvas: HTMLCanvasElement) {
     reset();
     return true;
   }
-  function color(hex: string) {
+  function color(hex: string, liningHex?: string) {
     model?.traverse((obj) => {
-      if (obj instanceof THREE.Mesh && obj.material.name === "PaperExterior")
-        obj.material.color.set(hex);
+      if (!(obj instanceof THREE.Mesh)) return;
+      const material = obj.material;
+      if (material.name === "PaperExterior") material.color.set(hex);
+      else if (
+        liningHex &&
+        (material.name === "PaperLining" || material.name === "RolledEdge")
+      )
+        material.color.set(liningHex);
     });
     invalidate();
   }

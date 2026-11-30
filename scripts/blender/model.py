@@ -30,8 +30,7 @@ def configure():
     return scene
 
 
-def make_materials(hexcolor, coated):
-    rgb = tuple(linear(int(hexcolor[i:i + 2], 16) / 255) for i in (1, 3, 5))
+def make_materials(hexcolor, coated, lining_hex=None):
     materials = {}
     # 涂膜样品的内壁有最清晰的条形高光，外侧仍能分辨纸面细纹。非 PET 盒身沿用原涂层。
     settings = (("PaperExterior", .245, .68, .17), ("PaperLining", .165, .84, .105),
@@ -39,6 +38,8 @@ def make_materials(hexcolor, coated):
                 ("PaperExterior", .44, .18, .24), ("PaperLining", .36, .222, .24),
                 ("RolledEdge", .40, .198, .24))
     for name, rough, coat, coat_rough in settings:
+        color = (lining_hex or hexcolor) if name in ("PaperLining", "RolledEdge") else hexcolor
+        rgb = tuple(linear(int(color[i:i + 2], 16) / 255) for i in (1, 3, 5))
         mat = bpy.data.materials.new(name)
         if not mat.node_tree:
             mat.use_nodes = True
@@ -251,7 +252,9 @@ def create(spec, variant, out):
     configure()
     appearance = spec["modelAppearance"]
     sample = next(c for c in spec["colors"] if fact(c, "name") == appearance["sampleColor"])
-    materials = make_materials(fact(sample, "hex") or sample["display"]["hex"], fact(variant["body"], "coating")["en"] == "PET")
+    materials = make_materials(fact(sample, "hex") or sample["display"]["hex"],
+                               fact(variant["body"], "coating")["en"] == "PET",
+                               sample.get("liningDisplay", {}).get("hex"))
     blank = spec.get("blank")
     if blank and blank["variant"] == variant["id"]:
         from round_blank import BlankForm

@@ -973,6 +973,7 @@
   "model.tab": "3D model",
   "model.photo": "Product photo",
   "model.stack": "Nested stack",
+  "model.anotherAngle": "Another angle",
   "model.open": "Explore in 3D",
   "model.loading": "Loading model…",
   "model.reset": "Reset view",
