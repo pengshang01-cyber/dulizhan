@@ -11,6 +11,7 @@ export interface ImportVariant {
   name?: BilingualText;
   previous?: string;
   lid?: number;
+  technicalLidVariant?: string;
   packagingOnly?: boolean;
 }
 
@@ -201,7 +202,10 @@ export const productMapping: ProductMapping[] = [
   ].map((slug, i): ProductMapping => ({
     slug,
     shape: "rectangular",
-    variants: withLid([67 + i], 71),
+    variants:
+      i === 0
+        ? [{ id: 67, lid: 71, technicalLidVariant: "65x65x35" }]
+        : withLid([67 + i], 71),
   })),
   ...[
     "pet-coated-rectangular-rolled-rim-cups",

@@ -24,6 +24,10 @@ import {
   type CatalogColor,
 } from "./product-specs-colors.ts";
 import { imagePath, importCategories } from "./product-import-groups.ts";
+import {
+  parseProductTechnicalSpec,
+  verifiedValue,
+} from "../src/lib/product-technical-schema.ts";
 
 interface ProductFile {
   sku: string;
@@ -593,6 +597,30 @@ export async function importSpecs2026(root: string, planOnly: boolean) {
         const lid = lookup(entry.lid, slug);
         const items = variantData(lid, group.shape, warn);
         delete items.hasLid;
+        if (entry.technicalLidVariant) {
+          const technical = parseProductTechnicalSpec(
+            JSON.parse(
+              await readFile(
+                resolve(root, "data/product-specs", slug + ".json"),
+                "utf8",
+              ),
+            ),
+          );
+          const geometry = technical.variants.find(
+            (v) => v.id === entry.technicalLidVariant,
+          )?.lid?.geometry;
+          if (!geometry)
+            throw new Error(
+              "找不到映射的配盖技术记录：" +
+                slug +
+                "/" +
+                entry.technicalLidVariant,
+            );
+          for (const key of ["topLengthMm", "topWidthMm"] as const) {
+            const value = verifiedValue(geometry[key]);
+            if (value !== undefined) items[key] = value;
+          }
+        }
         next.lid = nonempty(items);
         next.hasLid = true;
       } else if (incoming.hasLid === false) delete next.lid;

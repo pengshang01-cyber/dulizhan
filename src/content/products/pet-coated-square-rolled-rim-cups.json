@@ -75,7 +75,9 @@
             },
             "cartonSpec": "55 × 41 × 46"
           }
-        ]
+        ],
+        "topLengthMm": 74,
+        "topWidthMm": 74
       }
     }
   ],
