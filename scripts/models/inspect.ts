@@ -16,6 +16,8 @@ interface Primitive {
   material: number;
 }
 interface Document {
+  scenes: { nodes: number[] }[];
+  scene?: number;
   extensionsRequired: string[];
   bufferViews: {
     byteOffset?: number;
@@ -34,6 +36,9 @@ interface Document {
     mesh?: number;
     children?: number[];
     translation?: number[];
+    rotation?: number[];
+    scale?: number[];
+    matrix?: number[];
     extras?: { surface: string; uvLayout: string };
   }[];
   meshes: { name: string; primitives: Primitive[] }[];
@@ -47,6 +52,7 @@ interface Document {
       metallicFactor?: number;
     };
     extensions?: {
+      KHR_materials_transmission?: { transmissionFactor?: number };
       KHR_materials_clearcoat?: {
         clearcoatFactor?: number;
         clearcoatRoughnessFactor?: number;
@@ -96,8 +102,12 @@ export async function readModel(path: string) {
   const surfaces = new Map<string, Surface>();
   for (const mesh of gltf.meshes) {
     const prim = mesh.primitives[0];
-    const floats = (name: string) =>
-      new Float32Array(buffer(prim.attributes[name]));
+    const floats = (name: string) => {
+      const index = prim.attributes[name];
+      return index === undefined
+        ? new Float32Array()
+        : new Float32Array(buffer(index));
+    };
     const ind = buffer(prim.indices);
     surfaces.set(mesh.name, {
       name: mesh.name,

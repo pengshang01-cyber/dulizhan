@@ -283,6 +283,11 @@ def create(spec, variant, out):
     output = out / spec["slug"]
     output.mkdir(parents=True, exist_ok=True)
     bake(objects, materials, output / (variant["id"] + "-normal.png"), spec["shape"])
+    if spec["slug"] == "pet-coated-square-rolled-rim-cups" and variant["id"] == "65x65x35":
+        from square_lid import create_lid
+        lid = create_lid(variant)
+        if lid is not None:
+            objects.append(lid)
     select(objects, objects[0])
     target = output / (variant["id"] + ".glb")
     bpy.ops.export_scene.gltf(filepath=str(target), use_selection=True, export_format="GLB",

@@ -225,7 +225,9 @@ const media = [
             >
               <option value="closed">{t("model.lidClosed", locale)}</option>
               <option value="open">{t("model.lidOpen", locale)}</option>
-              <option value="hidden">{t("model.lidHidden", locale)}</option>
+              <option value="hidden" selected>
+                {t("model.lidHidden", locale)}
+              </option>
             </select>
           </label>
         )}

@@ -1,7 +1,8 @@
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import { preview } from "astro";
-import { chromium } from "playwright";
+import { chromium, type Locator } from "playwright";
+import sharp from "sharp";
 import { installTurnstileFixture } from "./inquiry-browser-fixture.ts";
 
 const milestone = process.argv[2];
@@ -29,6 +30,53 @@ const sizes = [
   { name: "desktop", width: 1440, height: 900, isMobile: false },
   { name: "mobile", width: 375, height: 812, isMobile: true },
 ];
+
+async function verifyLidStates(media: Locator) {
+  const lid = media.locator("[data-model-lid]");
+  const canvas = media.locator("[data-model-canvas]");
+  const initial = await lid.inputValue();
+  const sample = async (state: string) => {
+    await lid.selectOption(state);
+    await canvas.evaluate(
+      () =>
+        new Promise<void>((resolve) =>
+          requestAnimationFrame(() => requestAnimationFrame(() => resolve())),
+        ),
+    );
+    return sharp(await canvas.screenshot())
+      .resize(128, 128)
+      .removeAlpha()
+      .raw()
+      .toBuffer();
+  };
+  function changedFraction(a: Buffer, b: Buffer) {
+    let changed = 0;
+    for (let i = 0; i < a.length; i += 3) {
+      const difference =
+        Math.abs(a[i] - b[i]) +
+        Math.abs(a[i + 1] - b[i + 1]) +
+        Math.abs(a[i + 2] - b[i + 2]);
+      if (difference > 15) changed++;
+    }
+    return (3 * changed) / a.length;
+  }
+  const closed = await sample("closed");
+  const open = await sample("open");
+  const hidden = await sample("hidden");
+  if (
+    [
+      changedFraction(closed, open),
+      changedFraction(closed, hidden),
+      changedFraction(open, hidden),
+    ].some((ratio) => ratio < 0.01)
+  )
+    throw new Error(
+      "合盖、提盖和隐藏三态未分别改变可视模型：" + media.page().url(),
+    );
+  if (changedFraction(closed, await sample("closed")) > 0.005)
+    throw new Error("再次合盖未恢复相同画面：" + media.page().url());
+  await lid.selectOption(initial);
+}
 const m5Pages = new Set([
   "contact",
   "contact-inquiry",
@@ -577,18 +625,26 @@ try {
             .waitFor();
           await media.locator("[data-model-canvas]").press("ArrowRight");
           const glb = await modelResponse.body();
-          const { nodes } = JSON.parse(
+          const {
+            nodes,
+            scene = 0,
+            scenes,
+          } = JSON.parse(
             glb.toString("utf8", 20, 20 + glb.readUInt32LE(12)),
           ) as {
             nodes: { name?: string; mesh?: number; children?: number[] }[];
+            scene?: number;
+            scenes: { nodes: number[] }[];
           };
           const hasGeometry = (i: number): boolean =>
             nodes[i]?.mesh !== undefined ||
             Boolean(nodes[i]?.children?.some(hasGeometry));
+          const hasLid = (i: number): boolean =>
+            (nodes[i]?.name === "Lid" && hasGeometry(i)) ||
+            Boolean(nodes[i]?.children?.some(hasLid));
           const supportsLid =
             (await media.getAttribute("data-model-shape")) ===
-              "square-rolled-rim" &&
-            nodes.some((node, i) => node.name === "Lid" && hasGeometry(i));
+              "square-rolled-rim" && scenes[scene].nodes.some(hasLid);
           if (
             (await media.locator("[data-model-lid]").isVisible()) !==
             supportsLid
@@ -596,6 +652,7 @@ try {
             throw new Error(
               "配盖控件可见性与实际加载的模型不符：" + route.path,
             );
+          if (supportsLid) await verifyLidStates(media);
           await media.locator("[data-model-tab='1']").click();
           await media
             .locator("[data-model-panel]")

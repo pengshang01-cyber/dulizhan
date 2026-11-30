@@ -128,6 +128,7 @@ export function createStudio(canvas: HTMLCanvasElement, shape?: string) {
   const loader = new GLTFLoader().setMeshoptDecoder(MeshoptDecoder);
   let model: THREE.Group | undefined;
   let moveLid: ReturnType<typeof removableLid>;
+  let lidPosition: LidPosition = "hidden";
   let ticket = 0,
     frame = 0,
     engaged = false,
@@ -267,7 +268,28 @@ export function createStudio(canvas: HTMLCanvasElement, shape?: string) {
     model = next;
     scene.add(model);
     moveLid = shape === "square-rolled-rim" ? removableLid(model) : undefined;
-    const bounds = new THREE.Box3().setFromObject(model);
+    lidPosition = "hidden";
+    moveLid?.(lidPosition);
+    fitModel();
+    model.traverse((obj) => {
+      if (obj instanceof THREE.Mesh) {
+        obj.castShadow = !(
+          obj.material instanceof THREE.MeshPhysicalMaterial &&
+          obj.material.transmission > 0
+        );
+        obj.receiveShadow = true;
+      }
+    });
+    reset();
+    return true;
+  }
+  function fitModel() {
+    if (!model) return;
+    const body =
+      moveLid && lidPosition === "hidden"
+        ? model.getObjectByName("Body")
+        : undefined;
+    const bounds = new THREE.Box3().setFromObject(body ?? model);
     const size = bounds.getSize(new THREE.Vector3());
     const sphere = bounds.getBoundingSphere(new THREE.Sphere());
     focus = sphere.center.clone();
@@ -288,17 +310,23 @@ export function createStudio(canvas: HTMLCanvasElement, shape?: string) {
       far: span * 8,
     });
     light.shadow.camera.updateProjectionMatrix();
-    model.traverse((obj) => {
-      if (obj instanceof THREE.Mesh) {
-        obj.castShadow = true;
-        obj.receiveShadow = true;
-      }
-    });
     controls.minDistance = distance * 0.35;
     controls.maxDistance = distance * 3.7;
     shadow.scale.set(size.x * 1.55, size.z * 1.55, 1);
-    reset();
-    return true;
+  }
+  function setLid(position: LidPosition) {
+    if (!moveLid || lidPosition === position) return;
+    const offset = camera.position.clone().sub(controls.target);
+    const previousDistance = distance;
+    moveLid(position);
+    lidPosition = position;
+    fitModel();
+    controls.target.copy(focus);
+    camera.position
+      .copy(focus)
+      .addScaledVector(offset, distance / previousDistance);
+    controls.update();
+    invalidate();
   }
   function color(hex: string, liningHex?: string) {
     model?.traverse((obj) => {
@@ -352,10 +380,7 @@ export function createStudio(canvas: HTMLCanvasElement, shape?: string) {
     get hasLid() {
       return Boolean(moveLid);
     },
-    setLid(position: LidPosition) {
-      moveLid?.(position);
-      invalidate();
-    },
+    setLid,
     setView,
     render,
     dispose,

@@ -1,5 +1,6 @@
 import { readFileSync } from "node:fs";
 import sharp from "sharp";
+import { Object3D, Vector3 } from "three";
 import { describe, it, expect } from "vitest";
 import {
   parseProductTechnicalSpec,
@@ -52,6 +53,32 @@ function alignedAtlasEdges(surface: Surface, middle: number) {
 function matchMm(measured: number, expected: number) {
   expect(Math.abs(measured / expected - 1)).toBeLessThanOrEqual(0.01);
 }
+
+// 按 glTF 活动场景的节点树区分杯身和提盖，尺寸按摆入场景后的实际顶点核算。
+function sceneComponents({ gltf }: Awaited<ReturnType<typeof readModel>>) {
+  const objects = gltf.nodes.map((node) => {
+    const obj = new Object3D();
+    obj.name = node.name;
+    if (node.matrix) {
+      obj.matrix.fromArray(node.matrix);
+      obj.matrixAutoUpdate = false;
+    } else {
+      if (node.translation) obj.position.fromArray(node.translation);
+      if (node.rotation) obj.quaternion.fromArray(node.rotation);
+      if (node.scale) obj.scale.fromArray(node.scale);
+    }
+    if (node.mesh !== undefined)
+      obj.userData.meshName = gltf.meshes[node.mesh].name;
+    return obj;
+  });
+  gltf.nodes.forEach((node, i) =>
+    node.children?.forEach((child) => objects[i].add(objects[child])),
+  );
+  const scene = new Object3D();
+  for (const i of gltf.scenes[gltf.scene ?? 0].nodes) scene.add(objects[i]);
+  scene.updateMatrixWorld(true);
+  return scene;
+}
 const products = [
   "pet-coated-round-rolled-rim-baking-cups",
   "pet-coated-square-rolled-rim-cups",
@@ -71,7 +98,19 @@ describe.each(products)("Blender 模型 %s", (slug) => {
       const cornerCup =
         spec.shape === "square-rolled-rim" ||
         spec.shape === "rectangular-rolled-rim";
-      expect(model.bytes).toBeLessThanOrEqual(3_000_000);
+      const scene = sceneComponents(model);
+      const lid = scene.getObjectByName("Lid");
+      const body = scene.getObjectByName("Body")!;
+      expect(body).toBeDefined();
+      const paper: Surface[] = [];
+      body.traverse((obj) => {
+        if (obj.userData.meshName)
+          paper.push(surfaces.get(obj.userData.meshName)!);
+      });
+      expect(paper.every((surface) => surface.name.startsWith("Body."))).toBe(
+        true,
+      );
+      expect(model.bytes).toBeLessThanOrEqual(lid ? 4_000_000 : 3_000_000);
       expect(gltf.extensionsRequired).toContain("EXT_meshopt_compression");
       expect(model.images).toHaveLength(1);
       const normalMap = sharp(model.images[0]),
@@ -84,7 +123,7 @@ describe.each(products)("Blender 模型 %s", (slug) => {
       expect(channels[0].stdev).toBeGreaterThan(1);
       expect(channels[1].stdev).toBeGreaterThan(1);
       expect(channels[2].mean).toBeGreaterThan(200);
-      for (const s of surfaces.values()) {
+      for (const s of paper) {
         expect(s.normals.length).toBe(s.positions.length);
         expect(s.tangents.length / 4).toBe(s.positions.length / 3);
         expect(s.print.length / 2).toBe(s.positions.length / 3);
@@ -94,19 +133,66 @@ describe.each(products)("Blender 模型 %s", (slug) => {
             (n) => Number.isFinite(n) && n >= -0.00001 && n <= 1.00001,
           ),
         ).toBe(true);
-        if (s.name.startsWith("Body.")) {
-          expect(gltf.materials[s.material].normalTexture?.texCoord).toBe(1);
-          expect(s.detail.some((n, i) => Math.abs(n - s.print[i]) > 0.01)).toBe(
-            true,
-          );
-        }
+        expect(gltf.materials[s.material].normalTexture?.texCoord).toBe(1);
+        expect(s.detail.some((n, i) => Math.abs(n - s.print[i]) > 0.01)).toBe(
+          true,
+        );
       }
-      expect(gltf.nodes.some((n) => n.name === "Body")).toBe(true);
-      expect(
-        [...surfaces.keys()].every((name) => name.startsWith("Body.")),
-      ).toBe(true);
-      expect(gltf.nodes.some((n) => /lid/i.test(n.name))).toBe(false);
-      expect(gltf.materials.some((m) => m.name === "ClearPET")).toBe(false);
+      const owned = new Set(paper.map((surface) => surface.name));
+      if (lid) {
+        expect(spec.shape).toBe("square-rolled-rim");
+        expect(verifiedValue(variant.hasLid)).toBe(true);
+        const geometry = variant.lid!.geometry;
+        const vertices: number[] = [];
+        const point = new Vector3();
+        let floor = Infinity;
+        lid.traverse((obj) => {
+          if (!obj.userData.meshName) return;
+          const s = surfaces.get(obj.userData.meshName)!;
+          expect(owned.has(s.name)).toBe(false);
+          owned.add(s.name);
+          const material = gltf.materials[s.material];
+          expect(material.name).toBe("ClearPET");
+          expect(
+            material.extensions?.KHR_materials_transmission?.transmissionFactor,
+          ).toBeGreaterThan(0);
+          expect(s.normals.length).toBe(s.positions.length);
+          for (let i = 0; i < s.positions.length; i += 3) {
+            point.fromArray(s.positions, i).applyMatrix4(obj.matrixWorld);
+            floor = Math.min(floor, point.y);
+            vertices.push(point.x, point.y, point.z);
+          }
+        });
+        expect(vertices.length).toBeGreaterThan(0);
+        const positions = Float32Array.from(vertices);
+        const outer = bounds(positions),
+          skirt = bounds(positions, floor),
+          top = bounds(positions, outer.top / 1000);
+        const verified = (
+          key:
+            | "baseLengthMm"
+            | "baseWidthMm"
+            | "topLengthMm"
+            | "topWidthMm"
+            | "heightMm",
+        ) => {
+          const value = verifiedValue(geometry[key]);
+          expect(value).toBeDefined();
+          return value!;
+        };
+        matchMm(skirt.width, verified("baseLengthMm"));
+        matchMm(skirt.depth, verified("baseWidthMm"));
+        matchMm(outer.width, verified("baseLengthMm"));
+        matchMm(outer.depth, verified("baseWidthMm"));
+        matchMm(top.width, verified("topLengthMm"));
+        matchMm(top.depth, verified("topWidthMm"));
+        matchMm(outer.top - floor * 1000, verified("heightMm"));
+        const seated = verifiedValue(variant.seatedHeightMm);
+        if (seated !== undefined) matchMm(outer.top, seated);
+      } else {
+        expect(gltf.materials.some((m) => m.name === "ClearPET")).toBe(false);
+      }
+      expect(owned).toEqual(new Set(surfaces.keys()));
       const part = variant.body,
         g = part.geometry;
       const s = (name: string) => surfaces.get("Body." + name)!;
@@ -121,9 +207,7 @@ describe.each(products)("Blender 模型 %s", (slug) => {
       matchMm(upper.width, top);
       matchMm(upper.depth, verifiedValue(g.topWidthMm) ?? top);
       matchMm(upper.top, verifiedValue(g.heightMm)!);
-      expect(
-        [...edgeUses([...surfaces.values()]).values()].every((v) => v === 2),
-      ).toBe(true);
+      expect([...edgeUses(paper).values()].every((v) => v === 2)).toBe(true);
       expect(s("Underside").normals[1]).toBeCloseTo(-1, 4);
       expect(s("Floor").normals[1]).toBeCloseTo(1, 4);
       expect(s("Underside").material).toBe(s("Exterior").material);
