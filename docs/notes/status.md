@@ -1,6 +1,6 @@
 # 当前状态
 
-更新：2026-11-28
+更新：2026-11-30
 
 - M8 已通过 PR #15 合并，正式域名为 `https://junbeili.com`。
 - M9 已通过 PR #16 合并，M9.1 已通过 PR #17 合并。[M9 PR](https://github.com/pengshang01-cyber/dulizhan/pull/16) · [M9.1 PR](https://github.com/pengshang01-cyber/dulizhan/pull/17)
@@ -24,3 +24,5 @@
 - M19 第二轮在原 PR 复核两款杯的 PET 膜高光、外凸圆管和实际叠褶。方杯每角五道已写入标准资料；长方盒三维展示仅有盒身。[第二轮修改](../reviews/M19.md#第二轮修改)
 
 - M19 已由 PR #27 合并。M20 在 5039 产品详情页加入原料纸片设计和随单打样附件。工厂仍需确认印刷面、出血及安全区。[M20 审核](../reviews/M20.md)
+
+- M20 已由 PR #28 合并。工厂同意 M21 第一阶段从 `2095c4a` 开始。当前 main 的记录尚不能核实 M20.1 合并；进入建模及定制器阶段前需重新核对基线。[测量清单](../reviews/M21/measure-request.md)
