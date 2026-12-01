@@ -1,5 +1,20 @@
-export const CUP = "pet-coated-round-rolled-rim-baking-cups";
-export const SIZE = "5039";
+import {
+  CUP,
+  SIZE,
+  printSizes,
+  isPrintProduct,
+  type PrintProduct,
+} from "./print-products.ts";
+export { CUP, SIZE };
+export type Point = [number, number];
+export interface Corners {
+  width: number;
+  height: number;
+  bands: Point[][];
+  folds: Point[][];
+  wallX: number;
+  wallY: number;
+}
 export const modes = [
   "wall",
   "base",
@@ -11,6 +26,7 @@ export const modes = [
 export type Layout = (typeof modes)[number];
 export type Side = "outside" | "inside";
 export interface Sheet {
+  corner?: Corners;
   base: number;
   mouth: number;
   wall: number;
@@ -27,9 +43,14 @@ export interface Artwork {
   sha256: string;
 }
 export interface Design {
-  version: 1;
-  product: typeof CUP;
-  variant: typeof SIZE;
+  version: 2;
+  product: PrintProduct;
+  variant: string;
+  basePaper: "white" | "natural";
+  whiteInk: boolean;
+  format: string | null;
+  page: number | null;
+  renderDpi: number | null;
   printSide: Side;
   layout: Layout;
   widthMm: number;
@@ -47,11 +68,33 @@ export interface Design {
   logo: Artwork | null;
   production: Artwork | null;
 }
-export function newDesign(side: Side, background: string): Design {
+export function layoutFields({
+  layout,
+  count,
+}: Pick<Design, "layout" | "count">) {
   return {
-    version: 1,
-    product: CUP,
-    variant: SIZE,
+    count: layout === "wrap" || layout === "vertical" || layout === "diagonal",
+    spacing:
+      layout === "diagonal" ||
+      (layout === "vertical" && count !== 1) ||
+      (layout === "wrap" && count === null),
+    diagonal: layout === "diagonal",
+  };
+}
+export function newDesign(
+  side: Side,
+  background: string,
+  product: PrintProduct = CUP,
+): Design {
+  return {
+    version: 2,
+    product,
+    variant: printSizes[product],
+    basePaper: "white",
+    whiteInk: false,
+    format: null,
+    page: null,
+    renderDpi: null,
     printSide: side,
     layout: "wall",
     widthMm: 18,
@@ -99,18 +142,52 @@ export function validFileName(value: unknown): value is string {
 export function parseDesign(input: unknown): Design {
   if (!input || typeof input !== "object" || Array.isArray(input))
     throw Error("design");
-  const p = input as Design;
+  const raw = input as Record<string, unknown>;
+  const legacy =
+    raw.version === 1 && raw.product === CUP && raw.variant === SIZE;
+  const p = (legacy
+    ? {
+        ...newDesign("outside", "#f0ece2"),
+        ...raw,
+        version: 2,
+        basePaper: raw.background === "#bd8f69" ? "natural" : "white",
+        format:
+          ((raw.logo ?? raw.production) as Artwork | null)?.name
+            .split(".")
+            .pop()
+            ?.toLowerCase() ?? null,
+      }
+    : raw) as unknown as Design;
+  const limit =
+    p.product === CUP
+      ? 143
+      : p.product === "pet-coated-square-rolled-rim-cups"
+        ? 161
+        : 192;
   if (
-    p.version !== 1 ||
-    p.product !== CUP ||
-    p.variant !== SIZE ||
+    p.version !== 2 ||
+    !isPrintProduct(p.product) ||
+    p.variant !== printSizes[p.product] ||
+    !["white", "natural"].includes(p.basePaper) ||
+    typeof p.whiteInk !== "boolean" ||
+    !(
+      p.format === null ||
+      ["png", "jpg", "jpeg", "svg", "pdf", "ai", "eps", "psd", "cdr"].includes(
+        p.format,
+      )
+    ) ||
+    !(
+      p.page === null ||
+      (bounded(p.page, 1, 1000000) && Number.isInteger(p.page))
+    ) ||
+    !(p.renderDpi === null || bounded(p.renderDpi, 0.01, 1000000)) ||
     !["outside", "inside"].includes(p.printSide) ||
     !modes.includes(p.layout) ||
-    !bounded(p.widthMm, 2, 143) ||
+    !bounded(p.widthMm, 2, limit) ||
     !bounded(p.rotationDeg, -180, 180) ||
     !bounded(p.spacingMm, 0, 100) ||
-    !bounded(p.offsetXmm, -143, 143) ||
-    !bounded(p.offsetYmm, -143, 143) ||
+    !bounded(p.offsetXmm, -limit, limit) ||
+    !bounded(p.offsetYmm, -limit, limit) ||
     !bounded(p.diagonalDeg, 15, 60) ||
     !(
       p.count === null ||
@@ -125,11 +202,13 @@ export function parseDesign(input: unknown): Design {
     !artwork(p.production)
   )
     throw Error("design");
-  const result = newDesign(p.printSide, p.background);
+  const result = newDesign(p.printSide, p.background, p.product);
   if (Object.keys(input).some((k) => !Object.hasOwn(result, k)))
     throw Error("design");
   for (const key of Object.keys(result) as (keyof Design)[])
     Object.assign(result, { [key]: p[key] });
+  if (result.basePaper === "white") result.whiteInk = false;
+  if (result.product !== CUP) result.compensate = false;
   return result;
 }
 export const tau = 2 * Math.PI;
@@ -178,7 +257,7 @@ export function placements(s: Sheet, p: Design, aspect: number): Placement[] {
   const h = p.widthMm / aspect,
     pitch = p.widthMm + p.spacingMm,
     line = Math.max(2, h + p.spacingMm);
-  const middle = (s.base + s.wall) / 2,
+  const middle = s.corner?.wallY ?? (s.base + s.wall) / 2,
     result: Placement[] = [];
   const add = (x: number, y: number, a = 0) =>
     result.push({
@@ -187,6 +266,19 @@ export function placements(s: Sheet, p: Design, aspect: number): Placement[] {
       angle: a + (p.rotationDeg * Math.PI) / 180,
     });
   if (p.layout === "wrap") {
+    if (s.corner) {
+      const { wallX: x, wallY: y } = s.corner;
+      const perimeter = 4 * (x + y);
+      const n = p.count ?? Math.max(1, Math.floor(perimeter / pitch));
+      for (let i = 0; i < n; i++) {
+        const d = ((perimeter * i) / n + x) % perimeter;
+        if (d < 2 * x) add(d - x, -y);
+        else if (d < 2 * x + 2 * y) add(x, d - 2 * x - y, Math.PI / 2);
+        else if (d < 4 * x + 2 * y) add(3 * x + 2 * y - d, y, Math.PI);
+        else add(-x, perimeter - y - d, -Math.PI / 2);
+      }
+      return result;
+    }
     const n = p.count ?? Math.max(1, Math.floor((tau * middle) / pitch));
     for (let i = 0; i < n; i++) {
       const a = (tau * i) / n;
@@ -202,7 +294,7 @@ export function placements(s: Sheet, p: Design, aspect: number): Placement[] {
       cs = Math.cos(angle),
       sn = Math.sin(angle);
     const reach =
-      s.radius +
+      (s.corner ? Math.hypot(s.corner.width, s.corner.height) / 2 : s.radius) +
       Math.hypot(p.widthMm, Math.min(h, 2 * s.radius)) / 2 +
       Math.hypot(p.offsetXmm, p.offsetYmm);
     for (let j = -Math.ceil(reach / line); j <= Math.ceil(reach / line); j++)
@@ -230,31 +322,82 @@ export function inkCoverage(
   let total = 0,
     hidden = 0,
     rim = 0,
-    unsafe = 0;
+    unsafe = 0,
+    unknown = false;
   for (const { x, y, weight } of points) {
     const r = Math.hypot(x, y);
     total += weight;
+    if (s.corner) {
+      const [base, wall, paperRim, cut] = s.corner.bands;
+      if (!inside(cut!, x, y)) {
+        unsafe += weight;
+        continue;
+      }
+      if (inside(base!, x, y)) continue;
+      if (!inside(paperRim!, x, y)) rim += weight;
+      else if (!inside(wall!, x, y)) unknown = true;
+      if (!inside(paperRim!, x, y) && nearCut(cut!, x, y, s.safe))
+        unsafe += weight;
+      if (s.corner.folds.some((fold) => inside(fold, x, y))) hidden += weight;
+      continue;
+    }
     if (r > s.radius - s.safe) unsafe += weight;
     if (r > s.wall && r <= s.radius) rim += weight;
     if (r <= s.radius && isHidden(s, r, Math.atan2(x, -y) / tau))
       hidden += weight;
   }
   return {
+    unknown,
     hidden: total ? hidden / total : 0,
     rim: rim > 0,
     unsafe: unsafe > 0,
   };
 }
 export function designAlerts(
-  coverage: ReturnType<typeof inkCoverage>,
+  coverage: {
+    hidden: number;
+    rim: boolean;
+    unsafe: boolean;
+    unknown?: boolean;
+  },
   width: number,
   dpi: number | null,
+  corner = false,
 ) {
   return [
     coverage.rim && "rim",
-    coverage.hidden > 0.2 && "fold",
+    coverage.hidden > 0.2 && (corner ? "cornerFold" : "fold"),
+    coverage.unknown && "unknownBand",
     coverage.unsafe && "safe",
     width < 10 && "small",
     dpi !== null && dpi < 300 && "dpi",
   ].filter((a): a is string => typeof a === "string");
+}
+
+export function inside(poly: Point[], x: number, y: number) {
+  let result = false;
+  for (let i = 0, j = poly.length - 1; i < poly.length; j = i++) {
+    const a = poly[i]!,
+      b = poly[j]!;
+    if (
+      a[1] > y !== b[1] > y &&
+      x < ((b[0] - a[0]) * (y - a[1])) / (b[1] - a[1]) + a[0]
+    )
+      result = !result;
+  }
+  return result;
+}
+
+function nearCut(poly: Point[], x: number, y: number, margin: number) {
+  return poly.some(([ax, ay], i) => {
+    const [bx, by] = poly[(i + 1) % poly.length]!,
+      dx = bx - ax,
+      dy = by - ay;
+    const t = clamp(
+      ((x - ax) * dx + (y - ay) * dy) / (dx * dx + dy * dy || 1),
+      0,
+      1,
+    );
+    return (ax + t * dx - x) ** 2 + (ay + t * dy - y) ** 2 < margin * margin;
+  });
 }

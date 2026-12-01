@@ -8,6 +8,10 @@ import {
   validatePackage,
   type Files,
 } from "../lib/design-files";
+import { SQUARE, printSizes } from "../lib/print-products";
+import { prepareDesign, emailBody, designRows } from "./design-attachments";
+import { buildInquiryEmail } from "./email";
+import { validateInquiryPayload } from "../lib/inquiry-payload";
 import { handleRequest } from "./index";
 import sharp from "sharp";
 const png = await sharp({
@@ -22,9 +26,16 @@ async function fixture() {
   });
   const d = {
     ...newDesign("outside", "#f0ece2"),
+    format: "png",
+    renderDpi: 320,
     logo: { name: logo.name, sha256: await digest(logo) },
   };
-  const files: Files = { logo };
+  const files: Files = {
+    logo,
+    preview: new File([Uint8Array.from(png)], proofNames.preview, {
+      type: "image/png",
+    }),
+  };
   for (const k of ["front", "angle", "top"] as const)
     files[k] = new File([Uint8Array.from(jpg)], proofNames[k], {
       type: "image/jpeg",
@@ -103,10 +114,24 @@ describe("定制附件", () => {
     );
     const resp = await handleRequest(form(files), env, { fetch: send });
     expect(resp.status).toBe(200);
-    const email = JSON.parse(String(send.mock.calls[1]![1]!.body));
-    expect(email.attachments).toHaveLength(6);
+    const email = await new Response(send.mock.calls[1]![1]!.body).json();
+    expect(email.attachments).toHaveLength(7);
     expect(email.html).toContain("环向拉宽补偿");
     expect(email.text).toContain("杯壁单标");
+    expect(email.text).toContain(
+      "Product category: Rolled-Rim Baking Cups\nSelected product: 5039 (",
+    );
+    const header = email.html.split("<h2>")[0];
+    expect(header).toMatch(
+      /Product category<\/td><td[^>]*>Rolled-Rim Baking Cups<\/td>/,
+    );
+    expect(header).toMatch(/Selected product<\/td><td[^>]*><a [^>]*>5039<\/a>/);
+    expect(email.text).toContain("原纸：白色原纸");
+    expect(email.html).toContain(">白色原纸<");
+    for (const key of ["底色", "间距", "数量", "斜向角度"]) {
+      expect(email.text).not.toContain(key + "：");
+      expect(email.html).not.toContain(">" + key + "<");
+    }
     expect(
       email.attachments.find(
         (x: { filename: string }) => x.filename === "art.png",
@@ -119,7 +144,7 @@ describe("定制附件", () => {
       checkFile(new File(["plain"], "art.jpg", { type: "image/jpeg" }), "logo"),
     ).rejects.toThrow();
     expect(() =>
-      checkBytes({ logo: new File([new Uint8Array(11_300_000)], "large.png") }),
+      checkBytes({ logo: new File([new Uint8Array(25_000_001)], "large.png") }),
     ).toThrow("payload_too_large");
     await expect(
       validatePackage({ ...files, angle: undefined }),
@@ -183,3 +208,101 @@ describe("定制附件", () => {
     );
   });
 });
+
+it("两款稿件在同一封邮件中各自绑定款式，缺一份就报错", async () => {
+  const { files, d } = await fixture();
+  const square: Files = { ...files };
+  const sd = {
+    ...d,
+    product: SQUARE,
+    variant: printSizes[SQUARE],
+    basePaper: "natural" as const,
+    whiteInk: true,
+  };
+  for (const role of [
+    "front",
+    "angle",
+    "top",
+    "blank",
+    "preview",
+    "parameters",
+  ] as const) {
+    const f = files[role]!;
+    square[role] = new File(
+      [role === "parameters" ? JSON.stringify(sd) : f],
+      f.name.replace("5039", sd.variant),
+      { type: f.type },
+    );
+  }
+  const valid = validateInquiryPayload({
+    ...payload,
+    items: [
+      ...payload.items,
+      { ...payload.items[0], slug: SQUARE, title: "方杯" },
+    ],
+  });
+  if (!valid.ok) throw Error("fixture");
+  const groups = new Map([
+    [CUP, files],
+    [SQUARE, square],
+  ]);
+  const ready = await prepareDesign(groups, valid.data, [CUP, SQUARE]);
+  const headers = buildInquiryEmail(
+    {
+      ...valid.data,
+      locale: "zh",
+      productInterest: "rolled-rim-baking-cups",
+      productSlug: SQUARE,
+    },
+    new Date(0),
+    ready.designs,
+  );
+  const firstTable = headers.html.split("<h2>")[0]!;
+  expect(firstTable).toContain(">卷口杯<");
+  expect(firstTable.match(/>方杯<\/a>/g)).toHaveLength(1);
+  expect(firstTable).toContain(">5039</a>");
+  expect(headers.text).toContain("产品类别: 卷口杯\n所选产品: 方杯 (");
+  expect(headers.text).toContain("原纸：本色原纸");
+  expect(headers.text).toContain("白墨打底：开");
+  const mail = await new Response(
+    emailBody({ subject: "测试" }, ready.attachments),
+  ).json();
+  expect(ready.designs.map((d) => d.product)).toEqual([CUP, SQUARE]);
+  expect(
+    new Set(mail.attachments.map((a: { filename: string }) => a.filename)).size,
+  ).toBe(mail.attachments.length);
+  await expect(
+    prepareDesign(new Map([[SQUARE, files]]), valid.data),
+  ).rejects.toThrow();
+  await expect(
+    prepareDesign(new Map([[CUP, files]]), valid.data, [CUP, SQUARE]),
+  ).rejects.toThrow("missing_design");
+});
+
+it.each([
+  ["wall", null, []],
+  ["base", null, []],
+  ["free", null, []],
+  ["wrap", null, ["间距", "数量"]],
+  ["wrap", 4, ["数量"]],
+  ["vertical", 1, ["数量"]],
+  ["vertical", 3, ["间距", "数量"]],
+  ["diagonal", 4, ["间距", "数量", "斜向角度"]],
+] as const)(
+  "%s 排版、数量 %s 的邮件只列使用的参数",
+  (layout, count, expected) => {
+    const rows = Object.fromEntries(
+      designRows({
+        ...newDesign("outside", "#c4c4c4"),
+        renderDpi: 300,
+        layout,
+        count,
+      }),
+    );
+    expect(["间距", "数量", "斜向角度"].filter((key) => key in rows)).toEqual(
+      expected,
+    );
+    expect(rows).not.toHaveProperty("底色");
+    expect(rows).toHaveProperty("原纸", "白色原纸");
+  },
+);

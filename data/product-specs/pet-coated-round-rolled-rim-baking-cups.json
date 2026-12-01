@@ -18,9 +18,20 @@
       "value": 143,
       "source": "factory-blank-5039"
     },
-    "zonesMm": { "bottomEnd": 25, "wallEnd": 65.1403786728526, "rimEnd": 71.5 },
-    "printSide": { "value": "outside", "status": "pending" },
-    "margins": { "bleedMm": 3, "safetyMm": 3, "status": "pending" }
+    "zonesMm": {
+      "bottomEnd": 25,
+      "wallEnd": 65.1403786728526,
+      "rimEnd": 71.5
+    },
+    "printSide": {
+      "value": "outside",
+      "status": "pending"
+    },
+    "margins": {
+      "bleedMm": 3,
+      "safetyMm": 3,
+      "status": "pending"
+    }
   },
   "photographedVariant": {
     "status": "verified",
@@ -693,6 +704,11 @@
       "id": "photo-09",
       "kind": "photo",
       "reference": "D:/独立站资料/标准拍摄/5039 PET 淋膜圆形卷口杯（圆杯）/3ba83c82698dc2cba88a806d9c44835a.jpg"
+    },
+    {
+      "id": "factory-paper-ink",
+      "kind": "measurement",
+      "reference": "工厂确认这款可用白色原纸和本色原纸，本色原纸可印白墨。"
     }
   ],
   "modelAppearance": {
@@ -701,5 +717,21 @@
       "zh": "白色"
     },
     "note": "显示色来自照片，非色号。标准套图取去背景后的主体像素算术平均，图册色样取独立样杯的未印刷部位。"
+  },
+  "basePaper": {
+    "white": {
+      "hex": "#c4c4c4",
+      "reference": "定制预览沿用 M21 的白纸参照，取自 F153 未印刷的白纸内壁。"
+    },
+    "natural": {
+      "hex": "#b59767",
+      "reference": "定制预览沿用 M21 方杯本色原纸，取自 F49、F122 杯壁，与白纸参照在同一灯光下核对。"
+    },
+    "note": "显示色来自图片，非色号。"
+  },
+  "whiteInk": {
+    "status": "verified",
+    "value": true,
+    "source": "factory-paper-ink"
   }
 }
