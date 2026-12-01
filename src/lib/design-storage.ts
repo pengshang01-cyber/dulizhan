@@ -14,6 +14,7 @@ async function record<K extends keyof Stored>(
   value?: Stored[K],
   releaseId?: string,
   product: PrintProduct = CUP,
+  snapshotId?: string,
 ): Promise<Stored[K] | undefined> {
   const db = await new Promise<IDBDatabase>((resolve, reject) => {
     const req = indexedDB.open("cup-print-studio", 1);
@@ -28,7 +29,11 @@ async function record<K extends keyof Stored>(
           action === "read" ? "readonly" : "readwrite",
         ),
         store = tx.objectStore("5039");
-      const name = product === CUP ? key : key + ":" + product;
+      const name = snapshotId
+        ? key + ":" + product + ":" + snapshotId
+        : product === CUP
+          ? key
+          : key + ":" + product;
       const req = action === "write" ? store.put(value, name) : store.get(name);
       if (action === "release")
         req.onsuccess = () => {
@@ -49,7 +54,7 @@ export const saveQuote = (
   id: string,
   files: Files,
   product: PrintProduct = CUP,
-) => record("quote", "write", { id, files }, undefined, product);
+) => record("quote", "write", { id, files }, undefined, product, id);
 export async function inquiryBody(
   payload: unknown,
   items: { slug: PrintProduct; designId: string }[],
@@ -58,13 +63,18 @@ export async function inquiryBody(
   form.set("payload", JSON.stringify(payload));
   const groups: Files[] = [];
   for (const { slug, designId } of items) {
-    const saved = await record(
-      "quote",
-      "read",
-      undefined,
-      undefined,
-      slug,
-    ).catch(() => undefined);
+    const saved =
+      (await record(
+        "quote",
+        "read",
+        undefined,
+        undefined,
+        slug,
+        designId,
+      ).catch(() => undefined)) ??
+      (slug === CUP
+        ? await record("quote", "read").catch(() => undefined)
+        : undefined);
     if (
       !saved ||
       saved.id !== designId ||
@@ -82,5 +92,14 @@ export async function releaseQuote(item: {
   slug: PrintProduct;
   designId: string;
 }) {
-  await record("quote", "release", undefined, item.designId, item.slug);
+  await record(
+    "quote",
+    "release",
+    undefined,
+    item.designId,
+    item.slug,
+    item.designId,
+  );
+  if (item.slug === CUP)
+    await record("quote", "release", undefined, item.designId, CUP);
 }

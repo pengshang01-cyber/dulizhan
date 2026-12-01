@@ -45,7 +45,7 @@ function stream(content: string | Buffer, props = "") {
   ]);
 }
 export function samplePdf(
-  kind: "multi" | "vector" | "bitmap" | "cmyk" | "spot" = "multi",
+  kind: "multi" | "vector" | "whitepage" | "bitmap" | "cmyk" | "spot" = "multi",
 ) {
   const multi = kind === "multi",
     paint =
@@ -92,7 +92,7 @@ export function samplePdf(
   return pdf([
     ...base,
     page(4),
-    stream(paint),
+    stream((kind === "whitepage" ? "1 1 1 rg 0 0 200 180 re f " : "") + paint),
     ...(multi
       ? [
           page(6),

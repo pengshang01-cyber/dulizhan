@@ -289,7 +289,27 @@ export async function capturePaperReview(
             .locator("[data-alerts]")
             .filter({ hasText: /CMYK|屏幕颜色/ })
             .waitFor();
-          await shot("ai-preview", "[data-alerts]");
+          await shot("ai-preview", mobile ? undefined : "[data-alerts]");
+          await choose(
+            d,
+            "with-white-paper.pdf",
+            samplePdf("whitepage"),
+            "application/pdf",
+          );
+          await painted(page);
+          const flatBefore = await d
+            .locator("[data-flat]")
+            .evaluate((c) => (c as HTMLCanvasElement).toDataURL());
+          await d.locator('[data-key="removeWhite"]').check();
+          await painted(page);
+          assert.notEqual(
+            await d
+              .locator("[data-flat]")
+              .evaluate((c) => (c as HTMLCanvasElement).toDataURL()),
+            flatBefore,
+            "去除 PDF 白底",
+          );
+          await d.locator('[data-key="removeWhite"]').uncheck();
           await choose(d, "spot.pdf", samplePdf("spot"), "application/pdf");
           await d
             .locator("[data-alerts]")

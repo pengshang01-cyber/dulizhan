@@ -99,6 +99,7 @@ const numbers = [
       </section>
       <p class="disclaimer">
         <strong data-layout-summary></strong>
+        <span data-art-caption></span>
         <br />
         {txt("proof")}
       </p>
@@ -143,6 +144,9 @@ const numbers = [
             {txt("clear")}
           </button>
         </div>
+        <p data-source-note hidden>
+          {txt("attachmentOnly")}
+        </p>
         <div data-pages hidden>
           <label>
             {txt("selectPage")} <select data-page></select>
@@ -370,6 +374,7 @@ const numbers = [
   }
   .disclaimer {
     grid-column: 1/-1;
+    overflow-wrap: anywhere;
   }
   .controls {
     overflow-y: auto;

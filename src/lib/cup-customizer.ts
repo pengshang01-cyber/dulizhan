@@ -22,12 +22,17 @@ import {
   proofNames,
   type Files,
 } from "./design-files";
-import { loadDraft, saveDraft, saveQuote } from "./design-storage";
+import {
+  loadDraft,
+  saveDraft,
+  saveQuote,
+  releaseQuote,
+} from "./design-storage";
 import { isPrintProduct } from "./print-products";
 import type { LidPosition } from "./model-lid";
 import { artworkPicker } from "./artwork-picker";
 import { printModel } from "./blank-model";
-import { addItem, type InquiryProduct } from "./inquiry";
+import { addItem, getItems, type InquiryProduct } from "./inquiry";
 export async function setup(dialog: HTMLDialogElement) {
   const get = <T extends HTMLElement = HTMLElement>(selector: string) =>
     dialog.querySelector<T>(selector)!;
@@ -80,6 +85,10 @@ export async function setup(dialog: HTMLDialogElement) {
   const name = (kind: "logo" | "production") => {
     get('[data-name="' + kind + '"]').textContent = design[kind]?.name ?? "";
     get('[data-clear="' + kind + '"]').hidden = !design[kind];
+    if (kind === "production")
+      get("[data-source-note]").hidden = !/\.(eps|psd|cdr)$/i.test(
+        design.production?.name ?? "",
+      );
   };
   function sync() {
     for (const e of controls) {
@@ -109,6 +118,12 @@ export async function setup(dialog: HTMLDialogElement) {
         : null;
     } else if (!logo && production)
       design.format = production.name.split(".").pop()!.toLowerCase();
+    get("[data-art-caption]").textContent =
+      original && logo
+        ? " · " +
+          logo.name +
+          (design.page ? " · " + copy("page", { n: design.page }) : "")
+        : "";
     get("[data-white-ink]").hidden = design.basePaper !== "natural";
     get("[data-layout-summary]").textContent =
       copy(design.basePaper) +
@@ -408,7 +423,13 @@ export async function setup(dialog: HTMLDialogElement) {
     new File([JSON.stringify(design, null, 2)], stem("parameters"), {
       type: "application/json",
     });
-  get("[data-export]").addEventListener("click", () => {
+  get("[data-export]").addEventListener("click", async () => {
+    if (picker.busy || loadingFiles.size) {
+      msg.textContent = copy("readingFiles");
+      return;
+    }
+    await picker.resize(printWidth());
+    draw();
     const url = URL.createObjectURL(params());
     const a = document.createElement("a");
     a.href = url;
@@ -510,8 +531,18 @@ export async function setup(dialog: HTMLDialogElement) {
       });
       checkBytes(files);
       const id = crypto.randomUUID();
+      const previous = getItems().find(
+        (item) => item.slug === product,
+      )?.designId;
       await saveQuote(id, files, product);
-      if (!addItem({ ...entry, designId: id })) throw Error("storage");
+      if (!addItem({ ...entry, designId: id })) {
+        await releaseQuote({ slug: product, designId: id });
+        throw Error("storage");
+      }
+      if (previous)
+        await releaseQuote({ slug: product, designId: previous }).catch(
+          () => {},
+        );
       get("[data-next]").hidden = false;
       msg.textContent = copy("added");
     } catch (e) {
