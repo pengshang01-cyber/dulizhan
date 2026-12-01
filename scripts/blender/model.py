@@ -76,6 +76,13 @@ def object_for(patch, parent, mat):
         pair = tuple(sorted(e.vertices))
         if pair in patch.sharp_edges:
             e.use_edge_sharp = True
+    if getattr(patch, "optical_points", None):
+        # 用同拓扑的参照面计算逐角法线。真实顶点、真实叠层和纸面 UV 保持在几何网格中。
+        source = mesh.copy()
+        source.vertices.foreach_set("co", [v*.001 for point in patch.optical_points for v in point])
+        source.update()
+        mesh.normals_split_custom_set([tuple(normal.vector) for normal in source.corner_normals])
+        bpy.data.meshes.remove(source)
     for name, data in (("Print", patch.uv), ("PaperDetail", patch.detail)):
         layer = mesh.uv_layers.new(name=name)
         coords = [c for face in data for uv in face for c in uv]

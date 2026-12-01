@@ -96,7 +96,7 @@ def canonical_views(scene, camera, case, w, d, h, out):
         expose(scene,w,center,direction,right,direction.cross(right),case,out/(name+".png"))
 
 
-def render(models, selected, *, specs=None, out_root=WORK, colors_only=False):
+def render(models, selected, *, specs=None, out_root=WORK, colors_only=False, frames=None):
     import bpy
     sys.path.insert(0, str(Path(__file__).parent))
     from review import studio
@@ -136,15 +136,16 @@ def render(models, selected, *, specs=None, out_root=WORK, colors_only=False):
                 bsdf.inputs["Base Color"].default_value = rgba
         out = out_root / key
         out.mkdir(parents=True, exist_ok=True)
-        if not colors_only:
+        if not colors_only and not frames:
             canonical_views(scene,camera,key,w,d,h,out)
         dimensions = Dimensions.read(variant["body"],spec["modelAppearance"],spec["shape"])
         poses = [render_registered(scene,camera,dimensions,variant["body"]["rimThicknessMm"]["value"],key,frame,out)
-                 for case,frame in OBSERVATIONS if case == key and (not colors_only or (case,frame) in calibrated_frames)]
+                 for case,frame in OBSERVATIONS if case == key and (not frames or frame in frames)
+                 and (not colors_only or (case,frame) in calibrated_frames)]
         (out/"poses.json").write_text(json.dumps(poses,indent=2),encoding="utf8")
         (out/"review-source.json").write_text(json.dumps({
             "model": f"{slug}/{variant_id}.glb", "sha256": hashlib.sha256(model.read_bytes()).hexdigest(),
-            "colors": spec["colors"], "paperColorReview": 3, "colorsOnly": colors_only,
+            "colors": spec["colors"], "paperColorReview": 3, "colorsOnly": colors_only or bool(frames),
         },ensure_ascii=False,indent=2),encoding="utf8")
 
 
@@ -316,6 +317,7 @@ if __name__ == "__main__":
                     help="渲染所用的技术 JSON 目录；复核历史版本时与同版 GLB 配套使用")
     ap.add_argument("--out", type=Path, default=WORK, help="渲染输出目录")
     ap.add_argument("--colors-only", action="store_true", help="仅渲染量色用的四个已注册视频机位")
+    ap.add_argument("--frames", type=int, nargs="+", help="仅渲染指定的已注册机位，以原视频帧号选择")
     ap.add_argument("--only", choices=tuple(SAMPLES))
     ap.add_argument("--catalog", type=Path)
     ap.add_argument("--font", type=Path)
@@ -324,7 +326,7 @@ if __name__ == "__main__":
     if args.action == "render":
         # 带盖样杯未露出卷边，单独重建此板也要备好作为辅证的同模敞口视图。
         render(args.models, ["square-natural", "square-lid"] if args.only == "square-lid" else selected,
-               specs=args.specs, out_root=args.out, colors_only=args.colors_only)
+               specs=args.specs, out_root=args.out, colors_only=args.colors_only, frames=args.frames)
     else:
         needs_catalog = any(SAMPLES[c][1] == RECT for c in selected)
         if not args.font or (needs_catalog and not args.catalog):

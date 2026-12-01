@@ -44,6 +44,23 @@ def thin_film_for_cycles(lid):
     links.new(mix.outputs[0],next(n for n in nodes if n.type=="OUTPUT_MATERIAL").inputs["Surface"])
 
 
+def check_seated_fit(lid, body):
+    """在同一世界坐标系检查发布件的每个三角面，包括杯身最外侧的卷管。"""
+    from mathutils.bvhtree import BVHTree
+
+    def surface(obj):
+        mesh = obj.data
+        mesh.calc_loop_triangles()
+        points = [(obj.matrix_world @ v.co) * 1000 for v in mesh.vertices]
+        triangles = [tri.vertices[:] for tri in mesh.loop_triangles]
+        return BVHTree.FromPolygons(points, triangles, all_triangles=True)
+
+    cover = surface(lid)
+    for part in (body, *body.children_recursive):
+        if part.type == "MESH" and cover.overlap(surface(part)):
+            raise ValueError("合盖时透明盖穿过杯身部件 " + part.name)
+
+
 def render():
     import bpy
     from mathutils import Vector
@@ -54,6 +71,7 @@ def render():
     lid=bpy.data.objects.get("Lid")
     if lid is None:
         raise ValueError("当前 GLB 缺少独立的 Lid 节点")
+    check_seated_fit(lid, bpy.data.objects["Body"])
     for obj in [lid,*lid.children_recursive]:
         obj.hide_render=False
     thin_film_for_cycles(lid)

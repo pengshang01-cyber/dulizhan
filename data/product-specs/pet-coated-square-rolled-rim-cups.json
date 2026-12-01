@@ -150,6 +150,11 @@
         "value": true,
         "source": "m21-square-lid-match"
       },
+      "seatedHeightMm": {
+        "status": "verified",
+        "value": 52,
+        "source": "m21-square-lid-seated"
+      },
       "lid": {
         "geometry": {
           "baseLengthMm": {
@@ -565,6 +570,11 @@
     "note": "M21 已收到转台视频，尚无经过等角校核的 24 张网页旋转帧。"
   },
   "sources": [
+    {
+      "id": "m21-square-lid-seated",
+      "kind": "measurement",
+      "reference": "工厂实测 M21 第三轮。透明 PET 配盖（规格表第 93 行）扣紧在方杯上，杯底平放，从台面垂直量至盖顶最高点为 52 mm。"
+    },
     {
       "id": "m21-square-lid-top",
       "kind": "measurement",

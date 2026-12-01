@@ -70,7 +70,8 @@
         },
         "paperThicknessMm": {
           "status": "missing",
-          "value": null
+          "value": null,
+          "note": "工厂确认本色款使用 110 g/m² PET 淋膜纸，未提供含膜的单层毫米厚度。"
         },
         "grammageGsm": {
           "status": "verified",
@@ -257,6 +258,13 @@
         }
       },
       "forming": {
+        "rimPaperAtStraightMm": {
+          "longSide": {
+            "status": "pending",
+            "value": null,
+            "note": "工厂现场在 110 mm 长边正中初读 33 mm，复测 40 mm。尺端与裁切边、起卷线的对应未确认，带尺照片已跳过。保留原始读数，卷边实际用纸待核。"
+          }
+        },
         "samplesSharingMold": {
           "status": "verified",
           "value": ["rect-natural", "rect-pink"],
@@ -550,7 +558,7 @@
     {
       "id": "workbook-72",
       "kind": "spec-sheet",
-      "reference": "data-import/product-specs-2026.xlsx · Sheet1 行 94（序号 72），PET 淋膜纸长方形卷口杯。杯底外长 × 外宽 80 × 40 mm、卷口外长 × 外宽 110 × 65 mm、杯高 40 mm 均取自此行，工厂在 R1 确认两只视频样杯对应这项规格。"
+      "reference": "data-import/product-specs-2026.xlsx · Sheet1 行 94（序号 72），PET 淋膜纸长方形卷口杯。杯底外长 × 外宽 80 × 40 mm、卷口外长 × 外宽 110 × 65 mm、杯高 40 mm 均取自此行，工厂在 R1 确认两只视频样杯对应这项规格。工厂在 M21 第三轮补充核对本色款为 110 g/m² PET 淋膜纸，与本行克重一致。"
     },
     {
       "id": "workbook-76",

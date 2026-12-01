@@ -79,6 +79,18 @@ function sceneComponents({ gltf }: Awaited<ReturnType<typeof readModel>>) {
   scene.updateMatrixWorld(true);
   return scene;
 }
+
+function worldSurface(surface: Surface, node: Object3D) {
+  const positions = surface.positions.slice();
+  const point = new Vector3();
+  for (let i = 0; i < positions.length; i += 3) {
+    point
+      .fromArray(positions, i)
+      .applyMatrix4(node.matrixWorld)
+      .toArray(positions, i);
+  }
+  return { ...surface, positions };
+}
 const products = [
   "pet-coated-round-rolled-rim-baking-cups",
   "pet-coated-square-rolled-rim-cups",
@@ -100,6 +112,12 @@ describe.each(products)("Blender 模型 %s", (slug) => {
         spec.shape === "rectangular-rolled-rim";
       const scene = sceneComponents(model);
       const lid = scene.getObjectByName("Lid");
+      if (
+        spec.shape === "square-rolled-rim" &&
+        verifiedValue(variant.seatedHeightMm) !== undefined
+      ) {
+        expect(lid).toBeDefined();
+      }
       const body = scene.getObjectByName("Body")!;
       expect(body).toBeDefined();
       const paper: Surface[] = [];
@@ -144,7 +162,13 @@ describe.each(products)("Blender 模型 %s", (slug) => {
         expect(verifiedValue(variant.hasLid)).toBe(true);
         const geometry = variant.lid!.geometry;
         const vertices: number[] = [];
-        const point = new Vector3();
+        const rimNode = body.getObjectByName("Body.Rim")!;
+        const rim = worldSurface(
+          surfaces.get(rimNode.userData.meshName)!,
+          rimNode,
+        );
+        const rimTop = bounds(rim.positions).top / 1000;
+        const rimGauge = verifiedValue(variant.body.rimThicknessMm)! / 1000;
         let floor = Infinity;
         lid.traverse((obj) => {
           if (!obj.userData.meshName) return;
@@ -157,10 +181,21 @@ describe.each(products)("Blender 模型 %s", (slug) => {
             material.extensions?.KHR_materials_transmission?.transmissionFactor,
           ).toBeGreaterThan(0);
           expect(s.normals.length).toBe(s.positions.length);
-          for (let i = 0; i < s.positions.length; i += 3) {
-            point.fromArray(s.positions, i).applyMatrix4(obj.matrixWorld);
-            floor = Math.min(floor, point.y);
-            vertices.push(point.x, point.y, point.z);
+          const shell = worldSurface(s, obj);
+          const points = shell.positions;
+          let bottom = Infinity;
+          for (let i = 0; i < points.length; i += 3) {
+            bottom = Math.min(bottom, points[i + 1]);
+            vertices.push(points[i], points[i + 1], points[i + 2]);
+          }
+          floor = Math.min(floor, bottom);
+          const overlapStart = Math.max(bottom, rimTop - rimGauge);
+          const overlapEnd = Math.min(bounds(points).top / 1000, rimTop);
+          if (overlapEnd > overlapStart) {
+            for (let k = 1; k <= 9; k++) {
+              const y = overlapStart + ((overlapEnd - overlapStart) * k) / 10;
+              expect(wallCrossingsAtHeight(shell, rim, y)).toBe(0);
+            }
           }
         });
         expect(vertices.length).toBeGreaterThan(0);

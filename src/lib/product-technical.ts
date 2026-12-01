@@ -86,13 +86,16 @@ export function publicTechnicalSpec(spec: ProductTechnicalSpec) {
     slug: spec.slug,
     shape: spec.shape,
     photographedVariant: verifiedValue(spec.photographedVariant),
-    variants: spec.variants.map(({ id, label, body, lid, hasLid }) => ({
-      id,
-      label,
-      body: publicPart(body),
-      hasLid: verifiedValue(hasLid),
-      lid: lid ? publicPart(lid) : undefined,
-    })),
+    variants: spec.variants.map(
+      ({ id, label, body, lid, hasLid, seatedHeightMm }) => ({
+        id,
+        label,
+        body: publicPart(body),
+        hasLid: verifiedValue(hasLid),
+        seatedHeightMm: verifiedValue(seatedHeightMm),
+        lid: lid ? publicPart(lid) : undefined,
+      }),
+    ),
     colors: spec.colors.flatMap(({ name, code, hex }) => {
       const label = verifiedValue(name);
       return label

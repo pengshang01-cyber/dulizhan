@@ -49,8 +49,14 @@ def shell_geometry(variant):
     # F044/F110 可辨下缘轻微外展与连续肩线。此处只连续连接可见的外表面。
     profiles = [
         (0.,0.,0.,0.), (.025,skirt*.14,0.,0.), (.12,skirt*.75,0.,0.),
-        (.11,skirt*.91,0.,0.), (.14,skirt,0.,0.), (.29,skirt+height*.035,0.,0.),
-        (.34,skirt+height*.07,0.,0.),
+        (.11,skirt*.91,0.,0.), (.14,skirt,0.,0.),
+    ]
+    # 裙口包住纸卷边。保留视频中的下裙折线，越过实测杯口后才让外壳收窄。
+    taper_start = max(skirt, cup_height - base_z)
+    if taper_start > skirt:
+        profiles.append((.14,taper_start,0.,0.))
+    profiles += [
+        (.29,taper_start+height*.035,0.,0.), (.34,taper_start+height*.07,0.,0.),
         (.96,height-lip_height*.35,0.,1.), (1.,height,0.,1.),
         (1.,height,lip_width*.45,1.), (1.,height-lip_height*.12,lip_width*.65,1.),
         (1.,height-lip_height,lip_width,0.),

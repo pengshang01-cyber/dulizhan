@@ -678,6 +678,27 @@ try {
                   12,
               ),
             );
+            if (supportsLid) {
+              const lid = media.locator("[data-model-lid]");
+              const state = isMobile ? "open" : "closed";
+              const previous = await lid.inputValue();
+              await lid.selectOption(state);
+              await media
+                .locator("[data-model-canvas]")
+                .evaluate(
+                  () =>
+                    new Promise<void>((done) =>
+                      requestAnimationFrame(() =>
+                        requestAnimationFrame(() => done()),
+                      ),
+                    ),
+                );
+              const filename = `square-lid-${state}-${size}.png`;
+              await page.screenshot({
+                path: fileURLToPath(new URL(filename, destination)),
+              });
+              await lid.selectOption(previous);
+            }
           } else await page.evaluate(() => window.scrollTo(0, 0));
         }
 
