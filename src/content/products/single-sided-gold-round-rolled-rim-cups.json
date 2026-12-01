@@ -12,6 +12,20 @@
   },
   "images": [
     {
+      "image": "../../assets/images/products/single-sided-gold-round-rolled-rim-cups-m241-red.webp",
+      "alt": {
+        "en": "5039 round rolled-rim cup with a red exterior and gold lining",
+        "zh": "5039 单面金圆形卷口杯，红色外壁、金色内壁"
+      }
+    },
+    {
+      "image": "../../assets/images/products/single-sided-gold-round-rolled-rim-cups-m241-floral.webp",
+      "alt": {
+        "en": "5039 round rolled-rim cup with a floral exterior and gold lining",
+        "zh": "5039 单面金圆形卷口杯，花朵印花外壁、金色内壁"
+      }
+    },
+    {
       "image": "../../assets/images/products/single-sided-gold-round-rolled-rim-cups-01.webp",
       "alt": {
         "en": "Round rolled-rim baking cup with a green-and-white gingham exterior and gold lining",
