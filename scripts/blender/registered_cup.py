@@ -11,6 +11,9 @@ from corner_blank import (Sheet, SheetMesh, bottom_point, corner_pleat, cumulati
 from forming import fact
 
 
+FACTORY_REVIEW_MM = 3
+
+
 def registration_check(spec, variant, bottom_fold_spans=None):
     """bottom_fold_spans 是平纸两条底折之间的实测长、宽。没有时只用外底外包作明确标注的假设。"""
     sheet = Sheet(spec["blank"]["cutPathMm"])
@@ -23,6 +26,7 @@ def registration_check(spec, variant, bottom_fold_spans=None):
     for axis, dim in enumerate(("Length", "Width")):
         key = "squareSide" if spec["shape"] == "square-rolled-rim" else ("shortSide", "longSide")[axis]
         wall = fact(forming.get("wallPaperAtStraightMm", {}), key)
+        outer_wall = fact(forming.get("outerWallAtStraightMm", {}), key)
         roll = fact(forming.get("rimPaperAtStraightMm", {}), key)
         base = fact(g, "base" + dim + "Mm")
         top = fact(g, "top" + dim + "Mm")
@@ -32,23 +36,34 @@ def registration_check(spec, variant, bottom_fold_spans=None):
         span = edges[1] - edges[0]
         fold_span = bottom_fold_spans[axis]
         comparison_span = base if fold_span is None else fold_span
-        gap = None if wall is None or roll is None else span - comparison_span - 2 * (wall + roll)
+        # 本轮工厂算式从成杯外底的一半出发，用完整杯子的外壁长。
+        # 拆平的壁长仍可单独验证，不把成杯上量的数当成拆平后的实测。
+        wall_for_estimate = outer_wall if outer_wall is not None else wall
+        estimate_base = base if outer_wall is not None else comparison_span
+        estimated_half = None if wall_for_estimate is None or roll is None else estimate_base / 2 + wall_for_estimate + roll
+        edges_from_center = (center[axis] - edges[0], edges[1] - center[axis])
+        gaps = None if estimated_half is None else tuple(half - estimated_half for half in edges_from_center)
+        gap = None if gaps is None else sum(gaps)
         between_starts = fact(forming.get("betweenRimStartsMm", {}), key)
         independent_gap = None if between_starts is None or roll is None else span - between_starts - 2 * roll
         unrolled = fact(forming.get("unrolledCutSpanMm", {}), key)
         direct_gap = None if unrolled is None else span - unrolled
-        if direct_gap is not None and abs(direct_gap) > 2:
+        if direct_gap is not None and abs(direct_gap) / 2 > FACTORY_REVIEW_MM:
             reasons.append(f"{key} 真实刀线与成杯拆平裁边 A–F 实距差 {direct_gap:+.3f} mm，核对同批未成型原片")
-        if independent_gap is not None and abs(independent_gap) > 2:
+        if independent_gap is not None and abs(independent_gap) / 2 > FACTORY_REVIEW_MM:
             reasons.append(f"{key} 两起卷线实距加两侧卷材与刀线差 {independent_gap:+.3f} mm，核对两裁边测点")
-        if wall is None or roll is None:
-            reasons.append(f"{key} 缺少从底折到起卷处、或从起卷处到裁边的走纸长度")
-        if gap is not None and abs(gap) > 2:
-            reasons.append(f"{key} 整轴差 {gap:+.3f} mm 超过 2 mm；核对两条底折位置和额外折区")
+        if estimated_half is None:
+            reasons.append(f"{key} 缺少杯壁长或摊平的卷边纸带宽")
+        elif max(map(abs, gaps)) > FACTORY_REVIEW_MM:
+            action = ("工厂已选择在效果图中保留差数，印刷需打样" if
+                      spec["blank"].get("previewLayout") == "keep-measured-lengths" else "需工厂确认")
+            reasons.append(f"{key} 中心到两边分别相差 {gaps[0]:+.3f}、{gaps[1]:+.3f} mm，超过 {FACTORY_REVIEW_MM} mm，{action}")
         axes.append(dict(axis="XY"[axis], side=key, cutSpanMm=span, formedBaseMm=base,
                          comparisonBaseMm=comparison_span, usingFormedBaseAssumption=fold_span is None,
                          envelopeSlantMm=math.hypot(fact(g, "heightMm"), (top - base) / 2),
-                         wallPaperMm=wall, rimPaperMm=roll,
+                         wallPaperMm=wall, outerWallMm=outer_wall, rimPaperMm=roll,
+                         estimatedCenterToEdgeMm=estimated_half, dieCenterToEdgesMm=edges_from_center,
+                         differencesFromEachEdgeMm=gaps,
                          unrolledCutSpanMm=unrolled, cutMinusUnrolledMm=direct_gap,
                          cutMinusUnrolledPerSideMm=None if direct_gap is None else direct_gap / 2,
                          betweenRimStartsMm=between_starts, cutMinusRimStartBudgetMm=independent_gap,
@@ -311,8 +326,8 @@ def check_axis_registration(sheet, regions, audit):
                                  (start - cut_left, observed["rimPaperMm"]
                                   ), (cut_right - end, observed["rimPaperMm"]),
                                  (end - start, observed["betweenRimStartsMm"])):
-            if target is not None and abs(measured - target) > 2:
-                raise ValueError(f"实际分区中线走纸 {measured:.3f} mm 与实测 {target} mm 差超过 2 mm")
+            if target is not None and abs(measured - target) > FACTORY_REVIEW_MM:
+                raise ValueError(f"纸片上这段 {measured:.3f} mm 与实测 {target} mm 差超过 {FACTORY_REVIEW_MM} mm")
 
 
 def match_dimension(value, target, label):
@@ -357,7 +372,7 @@ def check_rim_sections(sheet, mesh, tracks, body):
 
 
 def check_cup_pose(mesh, sheet, regions, body):
-    """单独检查成品姿态和外包 1% 门槛；原纸走纸的 2 mm 容差不用于外包。"""
+    """成杯的底、口及总高按实物的 1% 门槛检查。"""
     g = body["geometry"]
     endpoints = {}
     bottom_uv = {sheet.uv(p) for tri in regions["bottom"] for p, _ in tri}

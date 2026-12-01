@@ -129,6 +129,10 @@
               "type": "string",
               "enum": ["pending", "verified"]
             },
+            "previewLayout": {
+              "type": "string",
+              "const": "keep-measured-lengths"
+            },
             "registrationSource": { "$ref": "#/$defs/__schema0" }
           },
           "required": [
@@ -824,6 +828,7 @@
               ]
             },
             "rimPaperAtStraightMm": { "$ref": "#/$defs/__schema16" },
+            "outerWallAtStraightMm": { "$ref": "#/$defs/__schema16" },
             "wallPaperAtStraightMm": { "$ref": "#/$defs/__schema16" },
             "betweenRimStartsMm": { "$ref": "#/$defs/__schema16" },
             "unrolledCutSpanMm": { "$ref": "#/$defs/__schema16" }

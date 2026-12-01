@@ -7,7 +7,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 WORK = ROOT / ".astro/m21-forming-fixtures"
-OUT = ROOT / "docs/reviews/M21/forming-test.jpg"
+OUT = WORK / "forming-fixture.jpg"
 CASES = [("five-fold", "square", "方杯", 5), ("four-fold", "rectangular", "长方杯", 4)]
 FONT = "C:/Windows/Fonts/msyh.ttc"
 

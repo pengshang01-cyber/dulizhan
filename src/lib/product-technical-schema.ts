@@ -139,6 +139,7 @@ const forming = z.strictObject({
   printSide: fact(z.enum(["outside", "inside"])),
   outerCutBoundsMm: fact(z.strictObject({ length: positive, width: positive })),
   rimPaperAtStraightMm: straightMidpoints.optional(),
+  outerWallAtStraightMm: straightMidpoints.optional(),
   wallPaperAtStraightMm: straightMidpoints.optional(),
   betweenRimStartsMm: straightMidpoints.optional(),
   unrolledCutSpanMm: straightMidpoints.optional(),
@@ -181,6 +182,7 @@ const cornerBlank = z.strictObject({
   cutPathMm: z.array(dieCommand).min(5),
   printSide: fact(z.enum(["outside", "inside"])),
   registrationStatus: z.enum(["pending", "verified"]),
+  previewLayout: z.literal("keep-measured-lengths").optional(),
   registrationSource: id.optional(),
 });
 export type CornerBlank = z.infer<typeof cornerBlank>;
@@ -315,6 +317,21 @@ export function parseProductTechnicalSpec(input: unknown) {
     const length = verifiedValue(b.lengthMm);
     const width = verifiedValue(b.widthMm);
     const path = b.cutPathMm;
+    if (b.previewLayout === "keep-measured-lengths") {
+      const straightSides =
+        b.shape === "rounded-square"
+          ? (["squareSide"] as const)
+          : (["longSide", "shortSide"] as const);
+      if (
+        straightSides.some(
+          (side) =>
+            !verifiedValue(v?.forming?.outerWallAtStraightMm?.[side]) ||
+            !verifiedValue(v?.forming?.rimPaperAtStraightMm?.[side]),
+        )
+      ) {
+        throw new Error("手量效果图缺少杯壁或卷边尺寸：" + spec.slug);
+      }
+    }
     const starts = path.filter(([op]) => op === "M").length;
     const closes = path.filter(([op]) => op === "Z").length;
     if (

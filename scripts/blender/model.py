@@ -278,6 +278,10 @@ def create(spec, variant, out):
     if circular_blank:
         from round_blank import BlankForm
         form = BlankForm(variant["body"], appearance, spec["shape"], blank)
+    elif (blank and blank.get("previewLayout") == "keep-measured-lengths" and
+          blank["variant"] == variant["id"] and spec["shape"] in CORNER_CUPS):
+        from corner_print_layout import CornerPrintForm
+        form = CornerPrintForm(spec, variant)
     else:
         form = Form(variant["body"], appearance, spec["shape"])
     parent = bpy.data.objects.new("Body", None)
@@ -287,6 +291,10 @@ def create(spec, variant, out):
         for obj in objects[1:]:
             obj["uvLayout"] = "circular-paper-blank"
         parent["blankDiameterMm"] = blank["diameterMm"]["value"]
+    elif blank and blank.get("previewLayout") == "keep-measured-lengths" and blank["variant"] == variant["id"]:
+        parent["printRegistration"] = "illustrative"
+        for obj in objects[1:]:
+            obj["uvLayout"] = "measured-corner-blank"
     output = out / spec["slug"]
     output.mkdir(parents=True, exist_ok=True)
     bake(objects, materials, output / (variant["id"] + "-normal.png"), spec["shape"])

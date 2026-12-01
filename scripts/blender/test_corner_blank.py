@@ -6,9 +6,10 @@ from collections import Counter
 from pathlib import Path
 
 from corner_blank import (Sheet, SheetMesh, bottom_point, corner_pleat, join_registered_rows,
-                          straight_budget, straight_wall_point)
+                          straight_wall_point)
 from registered_cup import (candidate_cup, check_axis_registration, check_cup_pose, check_rim_sections, form_regions,
                             registered_track, registration_check, stitch_cup)
+from corner_print_layout import PrintLayout
 
 
 class SyntheticPaper(unittest.TestCase):
@@ -82,47 +83,67 @@ class SyntheticPaper(unittest.TestCase):
 
 
 class FactoryCut(unittest.TestCase):
-    def test_midline_span_and_reported_square_roll(self):
+    def test_model_and_print_template_use_the_same_four_sides(self):
+        for name in ("square", "rectangular"):
+            f = Path(__file__).resolve().parents[2] / f"data/product-specs/pet-coated-{name}-rolled-rim-cups.json"
+            spec = json.loads(f.read_text(encoding="utf8"))
+            v = spec["variants"][0]
+            layout = PrintLayout(spec, v)
+            layout_data = layout.diagram(spec, v)
+            for i in range(512):
+                q = i / 512
+                b, w, r, cut = [ring[i] for ring in layout_data["bands"]]
+                self.assertEqual(layout.uv(b), layout.band(q, 0))
+                self.assertEqual(layout.uv(w), layout.band(q, 1))
+                self.assertEqual(layout.uv(r), layout.band(q, 0, rim=True))
+                self.assertEqual(layout.uv(cut), layout.band(q, 1, rim=True))
+                self.assertGreater(math.dist(w, r), 0)
+                self.assertAlmostEqual(math.dist(b, w)+math.dist(w,r)+math.dist(r,cut), math.dist(b,cut))
+            for side, q in enumerate((.125,.375,.625,.875)):
+                axis = layout.axes[1 - side % 2]
+                b, w, r, cut = layout.marks(q)
+                self.assertAlmostEqual(math.dist(b,w), axis["outerWallMm"], places=6)
+                self.assertAlmostEqual(math.dist(r,cut), axis["rimPaperMm"], places=6)
+                self.assertAlmostEqual(math.dist(w,r),axis["residualPerSideMm"],delta=.001)
+            self.assertEqual(spec["blank"]["registrationStatus"], "pending")
+
+    def test_current_factory_measurements_and_die_edges(self):
         folder = Path(__file__).resolve().parents[2] / "data/product-specs"
-        for shape, expected_span in (("square", (160.8925, 160.8926)), ("rectangular", (192., 151.0007))):
-            data = json.loads(
-                (folder / f"pet-coated-{shape}-rolled-rim-cups.json").read_text(encoding="utf8"))
-            sheet = Sheet(data["blank"]["cutPathMm"])
-            for axis, c in enumerate(((sheet.top + sheet.bottom) / 2, (sheet.left + sheet.right) / 2)):
-                lo, hi = sheet.axis_crossings(axis, c)
-                span = hi - lo
-                self.assertAlmostEqual(span, expected_span[axis], places=3)
-                if shape == "square":
-                    variant = data["variants"][0]
-                    measured = variant["forming"]["rimPaperAtStraightMm"]["squareSide"]
-                    self.assertEqual(measured["status"], "verified")
-                    roll = measured["value"]
-                    geom = variant["body"]["geometry"]
-                    inputs = (span, geom["baseLengthMm"]["value"], geom["topLengthMm"]
-                              ["value"], geom["heightMm"]["value"])
-                    margin, slant, single, total = straight_budget(*inputs, roll)
-                    self.assertAlmostEqual(margin - roll, 37.9463, places=3)
-                    self.assertAlmostEqual(single, 1.5457, places=3)
-                    self.assertGreater(total, 2)
-                    self.assertAlmostEqual(single * 2, total)
-                    self.assertAlmostEqual(slant, math.hypot(35, 10))
-                    audit = registration_check(data, variant)
-                    self.assertEqual({a["wallPaperMm"] for a in audit["axes"]}, {32})
-                    for a in audit["axes"]:
-                        self.assertTrue(a["usingFormedBaseAssumption"])
-                        self.assertEqual(a["betweenRimStartsMm"], 131)
-                        self.assertEqual(a["unrolledCutSpanMm"], 151)
-                        self.assertAlmostEqual(a["cutMinusUnrolledMm"], 9.8925, places=3)
-                        self.assertAlmostEqual(a["cutMinusRimStartBudgetMm"], 9.8925, places=3)
-                        self.assertAlmostEqual(a["cutMinusRimStartBudgetPerSideMm"], 4.9463, places=3)
-                        self.assertAlmostEqual(a["residualPerSideMm"], 5.9463, places=3)
-                        self.assertAlmostEqual(a["residualWholeMm"], 11.8925, places=3)
-                    with self.assertRaises(ValueError):
-                        candidate_cup(data, variant, {})
-                    # 25 mm 仅为过量卷材反例，不作为工厂确认的单侧纸长。
-                    _, _, excess, _ = straight_budget(*inputs, 25)
-                    self.assertLess(excess, -2)
-                    self.assertLess(margin - 25, 35 - 2)
+        cases = {
+            "square": [("squareSide", 33, 10, 75.5, 4.9462), ("squareSide", 33, 10, 75.5, 4.9463)],
+            "rectangular": [("shortSide", 40, 12, 92, 4), ("longSide", 40, 13, 73, 2.5003)],
+        }
+        for shape, expected in cases.items():
+            data = json.loads((folder / f"pet-coated-{shape}-rolled-rim-cups.json").read_text(encoding="utf8"))
+            variant = data["variants"][0]
+            audit = registration_check(data, variant)
+            for axis, (side, wall, rim, center_to_edge, extra) in zip(audit["axes"], expected):
+                with self.subTest(shape=shape, side=side):
+                    self.assertEqual((axis["side"], axis["outerWallMm"], axis["rimPaperMm"]), (side, wall, rim))
+                    self.assertEqual(axis["estimatedCenterToEdgeMm"], center_to_edge)
+                    for distance in axis["differencesFromEachEdgeMm"]:
+                        self.assertAlmostEqual(distance, extra, delta=.001)
+                    self.assertAlmostEqual(axis["residualWholeMm"], 2 * extra, delta=.001)
+                    self.assertIsNone(axis["unrolledCutSpanMm"])
+                    self.assertIsNone(axis["betweenRimStartsMm"])
+                    self.assertIsNone(axis["wallPaperMm"])
+                    self.assertEqual(any(reason.startswith(side+" 中心") for reason in audit["blockers"]), extra > 3)
+
+    def test_three_mm_is_compared_on_each_side(self):
+        # A 100 mm synthetic sheet has its edges 50 mm from the centre.
+        source = {"status": "verified"}
+        def measurement(n):
+            return {**source, "value": n}
+        spec = {"shape": "square-rolled-rim", "blank": {"registrationStatus": "pending",
+                "cutPathMm": [["M", 0, 0], ["L", 100, 0], ["L", 100, 100], ["L", 0, 100], ["Z"]]}}
+        geometry = {name: measurement(40) for name in ("baseLengthMm","baseWidthMm","topLengthMm","topWidthMm","heightMm")}
+        form = {"outerWallAtStraightMm": {"squareSide": measurement(20)},
+                "rimPaperAtStraightMm": {"squareSide": measurement(7)}}
+        variant = {"forming": form, "body": {"geometry": geometry}}
+        for rim, needs_review in [(7, False), (6.99, True)]:
+            form["rimPaperAtStraightMm"]["squareSide"] = measurement(rim)
+            audit = registration_check(spec, variant)
+            self.assertEqual(any("超过 3 mm" in reason for reason in audit["blockers"]), needs_review)
 
 
 class RegisteredAssembly(unittest.TestCase):
@@ -244,8 +265,8 @@ class RegisteredAssembly(unittest.TestCase):
         mesh = stitch_cup(sheet, zones, .12)
         observed = dict(comparisonBaseMm=2, wallPaperMm=1.5, rimPaperMm=.5, betweenRimStartsMm=5)
         check_axis_registration(sheet, zones, {"axes": [observed, observed]})
-        with self.assertRaisesRegex(ValueError, "2 mm"):
-            check_axis_registration(sheet, zones, {"axes": [{**observed, "comparisonBaseMm": 4.1}, observed]})
+        with self.assertRaisesRegex(ValueError, "3 mm"):
+            check_axis_registration(sheet, zones, {"axes": [{**observed, "comparisonBaseMm": 5.1}, observed]})
         self.assertEqual(len(zones), 10)
         uses = Counter(tuple(sorted((i, j))) for f in mesh.faces for i, j in zip(f, (*f[1:], f[0])))
         self.assertEqual(set(uses.values()), {2})

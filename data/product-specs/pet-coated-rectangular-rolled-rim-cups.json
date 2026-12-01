@@ -258,11 +258,28 @@
         }
       },
       "forming": {
+        "outerWallAtStraightMm": {
+          "longSide": {
+            "status": "verified",
+            "value": 40,
+            "source": "m21-factory-remeasurement"
+          },
+          "shortSide": {
+            "status": "verified",
+            "value": 40,
+            "source": "m21-factory-remeasurement"
+          }
+        },
         "rimPaperAtStraightMm": {
           "longSide": {
-            "status": "pending",
-            "value": null,
-            "note": "工厂现场在 110 mm 长边正中初读 33 mm，复测 40 mm。尺端与裁切边、起卷线的对应未确认，带尺照片已跳过。保留原始读数，卷边实际用纸待核。"
+            "status": "verified",
+            "value": 13,
+            "source": "m21-factory-remeasurement"
+          },
+          "shortSide": {
+            "status": "verified",
+            "value": 12,
+            "source": "m21-factory-remeasurement"
           }
         },
         "samplesSharingMold": {
@@ -551,6 +568,11 @@
   },
   "sources": [
     {
+      "id": "m21-factory-remeasurement",
+      "kind": "measurement",
+      "reference": "2026-12-01 工厂分别在长边和短边正中重新测量。软尺贴完整杯子的外壁，从杯底边缘量到卷边下沿。卷边另摊平，从纸带与杯壁之间的折痕量到裁切边。工厂确认采用手量值，保留与刀模的差数做效果图。未取得本轮带尺原照。此前的纸片读数作废。"
+    },
+    {
       "id": "m21-factory-measurements",
       "kind": "measurement",
       "reference": "docs/reviews/M21/measure-request.md · 2026-11-30 工厂 R1–R4。工厂确认本色与白纸外印粉色两只 PET 淋膜纸样杯同模，杯底、卷口外沿和高度对应规格表第 94 行。现场确认四角各四道，俯看顺时针叠压，在长边中点实测单侧卷边宽厚各 3 mm。样杯录像及帧号见 docs/reviews/M21.md。"
@@ -633,6 +655,7 @@
       "value": "outside",
       "source": "m21-factory-measurements"
     },
-    "registrationStatus": "pending"
+    "registrationStatus": "pending",
+    "previewLayout": "keep-measured-lengths"
   }
 }

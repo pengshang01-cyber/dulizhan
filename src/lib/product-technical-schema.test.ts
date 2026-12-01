@@ -70,6 +70,14 @@ describe("产品技术资料", () => {
     );
   });
 
+  it("长方杯手量效果图必须有两种边各自的杯壁长和卷边纸宽", () => {
+    const spec = read("pet-coated-rectangular-rolled-rim-cups.json");
+    delete spec.variants[0].forming.rimPaperAtStraightMm.shortSide;
+    expect(() => parseProductTechnicalSpec(spec)).toThrow(
+      "手量效果图缺少杯壁或卷边尺寸",
+    );
+  });
+
   it("拒绝和工厂刀模独立记录冲突的外框或开放裁切路径", () => {
     const raw = read("pet-coated-square-rolled-rim-cups.json");
     raw.blank.lengthMm.value = 150;

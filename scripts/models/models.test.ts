@@ -54,6 +54,61 @@ function matchMm(measured: number, expected: number) {
   expect(Math.abs(measured / expected - 1)).toBeLessThanOrEqual(0.01);
 }
 
+// Intersect the exported print triangles with the two middle lines on the factory sheet.
+function paperRanges(surface: Surface, axis: 0 | 1, dimension: number) {
+  const hits: number[][] = [[], []];
+  const across = 1 - axis;
+  const record = (v: number) => hits[Number(v > 0.5)].push(v * dimension);
+  for (let i = 0; i < surface.indices.length; i += 3) {
+    for (let k = 0; k < 3; k++) {
+      const a = 2 * surface.indices[i + k],
+        b = 2 * surface.indices[i + ((k + 1) % 3)];
+      const u = surface.print[a + across] - 0.5,
+        v = surface.print[b + across] - 0.5;
+      if (u === 0) record(surface.print[a + axis]);
+      if (u * v < 0)
+        record(
+          surface.print[a + axis] +
+            (u / (u - v)) * (surface.print[b + axis] - surface.print[a + axis]),
+        );
+    }
+  }
+  return hits.map((values) => {
+    expect(values.length).toBeGreaterThan(0);
+    return [Math.min(...values), Math.max(...values)];
+  });
+}
+
+it.each([
+  ["square", "65x65x35", [161, 161], [33, 33], [10, 10], [4.946, 4.946]],
+  ["rectangular", "80x40x40", [192, 151], [40, 40], [12, 13], [4, 2.5]],
+] as const)(
+  "%s 的发布文件保留两侧实测纸长及差数",
+  async (shape, id, dimensions, wall, rim, gap) => {
+    const model = await readModel(
+      `public/models/pet-coated-${shape}-rolled-rim-cups/${id}.glb`,
+    );
+    const outside = model.surfaces.get("Body.Exterior")!;
+    const rolled = model.surfaces.get("Body.Rim")!;
+    for (const axis of [0, 1] as const) {
+      const walls = paperRanges(outside, axis, dimensions[axis]);
+      const rims = paperRanges(rolled, axis, dimensions[axis]);
+      for (const side of [0, 1] as const) {
+        expect(
+          Math.abs(walls[side][1] - walls[side][0] - wall[axis]),
+        ).toBeLessThan(0.03);
+        expect(
+          Math.abs(rims[side][1] - rims[side][0] - rim[axis]),
+        ).toBeLessThan(0.03);
+        const extra = side
+          ? rims[1][0] - walls[1][1]
+          : walls[0][0] - rims[0][1];
+        expect(Math.abs(extra - gap[axis])).toBeLessThan(0.03);
+      }
+    }
+  },
+);
+
 // 按 glTF 活动场景的节点树区分杯身和提盖，尺寸按摆入场景后的实际顶点核算。
 function sceneComponents({ gltf }: Awaited<ReturnType<typeof readModel>>) {
   const objects = gltf.nodes.map((node) => {

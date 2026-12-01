@@ -266,32 +266,18 @@
         }
       },
       "forming": {
-        "unrolledCutSpanMm": {
+        "outerWallAtStraightMm": {
           "squareSide": {
             "status": "verified",
-            "value": 151,
-            "source": "m21-unrolled-square-side"
-          }
-        },
-        "betweenRimStartsMm": {
-          "squareSide": {
-            "status": "verified",
-            "value": 131,
-            "source": "m21-unrolled-square-side"
-          }
-        },
-        "wallPaperAtStraightMm": {
-          "squareSide": {
-            "status": "verified",
-            "value": 32,
-            "source": "m21-unrolled-square-side"
+            "value": 33,
+            "source": "m21-factory-remeasurement"
           }
         },
         "rimPaperAtStraightMm": {
           "squareSide": {
             "status": "verified",
             "value": 10,
-            "source": "m21-unrolled-square-side"
+            "source": "m21-factory-remeasurement"
           }
         },
         "samplesSharingMold": {
@@ -581,9 +567,9 @@
       "reference": "工厂实测 M21 第三轮。从拆下的方杯透明配盖正上方测量顶面平直段，量点为两侧开始向下弯的地方。"
     },
     {
-      "id": "m21-unrolled-square-side",
+      "id": "m21-factory-remeasurement",
       "kind": "measurement",
-      "reference": "M21 第三轮工厂现场复测，同一只成杯拆平后沿两条相对直边中点测量。单侧裁切边至起卷线 10 mm，底折至起卷线 32 mm，B–E 两起卷线间 131 mm，A–F 两最外裁切边间 151 mm。"
+      "reference": "2026-12-01 工厂重新测量方杯，在直边正中用软尺贴完整杯子的外壁，从杯底边缘量到卷边下沿。卷边另摊平，从纸带与杯壁之间的折痕量到裁切边。工厂确认采用手量值，保留与刀模的差数做效果图。未取得本轮带尺原照。此前的纸片读数作废。"
     },
     {
       "id": "m21-square-lid-match",
@@ -734,6 +720,7 @@
       "value": "outside",
       "source": "m21-factory-measurements"
     },
-    "registrationStatus": "pending"
+    "registrationStatus": "pending",
+    "previewLayout": "keep-measured-lengths"
   }
 }
