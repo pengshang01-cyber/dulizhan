@@ -13,6 +13,7 @@ import ProductGallery from "../ProductGallery.astro";
 import ProductSpecTable from "../ProductSpecTable.astro";
 import ProductTechnicalDetails from "../ProductTechnicalDetails.astro";
 import ProductModelGallery from "../ProductModelGallery.astro";
+import { isPrintProduct, templateBase } from "../../lib/print-products";
 import CupCustomizer from "../CupCustomizer.astro";
 import { modelPoster } from "../../lib/product-model";
 import SectionHeading from "../SectionHeading.astro";
@@ -46,9 +47,10 @@ const inquiryEntry = inquiryProduct(data, locale);
 const title = inquiryEntry.title;
 const technical = technicalSpec(data.slug);
 const pilot =
-  technical?.blank?.variant === "5039" &&
-  data.slug === "pet-coated-round-rolled-rim-baking-cups";
-const template = "/product-media/" + data.slug + "/5039-blank-" + locale;
+  technical?.blank && technical.basePaper && isPrintProduct(data.slug);
+const template = isPrintProduct(data.slug)
+  ? templateBase(data.slug, locale)
+  : "";
 const poster = modelPoster(data.slug);
 const summary = confirmedLocalized(data.summary, locale);
 const {
@@ -149,7 +151,7 @@ const faqs = data.faqs.flatMap(({ q, a }) => {
           <div class="mt-4 flex flex-wrap items-center gap-3">
             <Button
               variant="secondary"
-              data-customize-5039
+              data-customize-cup
               aria-haspopup="dialog"
             >
               {t("customizer.open", locale)}
@@ -215,7 +217,7 @@ const faqs = data.faqs.flatMap(({ q, a }) => {
           {pilot && (
             <Button
               variant="secondary"
-              data-customize-5039
+              data-customize-cup
               aria-haspopup="dialog"
             >
               {t("customizer.open", locale)}

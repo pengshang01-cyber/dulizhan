@@ -80,7 +80,7 @@ export function escapeHtml(value: string): string {
 export function buildInquiryEmail(
   data: InquiryPayload,
   submittedAt: Date,
-  design?: Design,
+  designs?: Design[],
 ) {
   const copy = labels[data.locale];
   const origin = configuredOrigin(site.domain);
@@ -187,23 +187,32 @@ export function buildInquiryEmail(
     )
     .join("");
   const html = `<!doctype html><html lang="${data.locale === "zh" ? "zh-CN" : "en"}"><body style="font-family:Arial,sans-serif;color:#30271f"><h1>${copy.heading}</h1><table style="border-collapse:collapse;width:100%">${detailRows}</table><h2>${copy.items}</h2><table style="border-collapse:collapse;width:100%"><thead><tr>${itemHeaders.map((header) => cell(escapeHtml(header), "th")).join("")}</tr></thead><tbody>${itemRows}</tbody></table>${items.length ? "" : `<p>${copy.empty}</p>`}</body></html>`;
-  if (!design) return { subject, html, text };
-  const rows = designRows(design);
-  const table =
-    '<h2 lang="zh-CN">5039 定制参数</h2><table style="border-collapse:collapse">' +
-    rows
-      .map(
-        ([k, v]) =>
-          "<tr>" + cell(escapeHtml(k), "th") + cell(escapeHtml(v)) + "</tr>",
-      )
-      .join("") +
-    "</table>";
+  if (!designs?.length) return { subject, html, text };
+  const sections = designs.map((design) => {
+    const rows = designRows(design);
+    const table =
+      `<h2 lang="zh-CN">${escapeHtml(design.variant)} 定制参数</h2><table style="border-collapse:collapse">` +
+      rows
+        .map(
+          ([k, v]) =>
+            "<tr>" + cell(escapeHtml(k), "th") + cell(escapeHtml(v)) + "</tr>",
+        )
+        .join("") +
+      "</table>";
+    return {
+      table,
+      text:
+        design.variant +
+        " 定制参数\n" +
+        rows.map(([k, v]) => k + "：" + v).join("\n"),
+    };
+  });
   return {
     subject,
-    html: html.replace("</body>", table + "</body>"),
-    text:
-      text +
-      "\n\n5039 定制参数\n" +
-      rows.map(([k, v]) => k + "：" + v).join("\n"),
+    html: html.replace(
+      "</body>",
+      sections.map((s) => s.table).join("") + "</body>",
+    ),
+    text: [text, ...sections.map((s) => s.text)].join("\n\n"),
   };
 }

@@ -193,6 +193,10 @@ export const productTechnicalSchema = z.strictObject({
   slug: id,
   shape,
   blank: z.discriminatedUnion("shape", [circleBlank, cornerBlank]).optional(),
+  basePaper: z
+    .strictObject({ white: displayColor, natural: displayColor, note: text })
+    .optional(),
+  whiteInk: fact(z.boolean()).optional(),
   photographedVariant: fact(id),
   modelAppearance: z
     .strictObject({

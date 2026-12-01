@@ -26,6 +26,9 @@ const drawings = technicalDrawings(spec);
     title={t("technical.title", locale)}
     id="technical-specifications-title"
   />
+  {spec.basePaper && spec.whiteInk?.value && (
+    <p class="mt-4">{t("customizer.paperSpec", locale)}</p>
+  )}
   <a
     class="mt-4 inline-block font-semibold text-copper-dark underline"
     href={"/data/product-specs/" + spec.slug + ".json"}

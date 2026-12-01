@@ -1,8 +1,10 @@
+import { isPrintProduct, SQUARE } from "../lib/print-products";
 import { CUP, type Design } from "../lib/blank-design";
 import {
   DesignFileError,
   MAX_ATTACHMENTS,
   proofNames,
+  checkBytes,
   validatePackage,
   type Files,
   type Role,
@@ -42,9 +44,16 @@ export async function readDesignForm(request: Request) {
   )
     throw new DesignFileError();
   const input: unknown = JSON.parse(fields[0]);
-  const files: Files = {};
-  for (const [key, f] of form) {
-    if (key === "payload") continue;
+  const groups = new Map<string, Files>();
+  for (const [field, f] of form) {
+    if (field === "payload") continue;
+    const parts = field.split(":");
+    if (parts.length > 2 || (parts.length === 2 && !isPrintProduct(parts[0]!)))
+      throw new DesignFileError();
+    const product = parts.length === 2 ? parts[0]! : "",
+      key = parts.at(-1)!;
+    const files = groups.get(product) ?? {};
+    groups.set(product, files);
     if (
       !["logo", "production", ...Object.keys(proofNames)].includes(key) ||
       typeof f === "string" ||
@@ -53,7 +62,10 @@ export async function readDesignForm(request: Request) {
       throw new DesignFileError();
     files[key as Role] = f;
   }
-  return { input, files };
+  if (!groups.size || (groups.size > 1 && groups.has("")))
+    throw new DesignFileError();
+  checkBytes([...groups.values()]);
+  return { input, files: groups };
 }
 const modeNames: Record<Design["layout"], string> = {
   wall: "杯壁单标",
@@ -65,8 +77,28 @@ const modeNames: Record<Design["layout"], string> = {
 };
 export function designRows(d: Design): [string, string][] {
   return [
-    ["规格", "5039 · PET 淋膜圆形卷口杯"],
-    ["原片", "圆形，直径 143 mm"],
+    [
+      "产品",
+      d.product === CUP
+        ? "PET 淋膜圆形卷口杯"
+        : d.product === SQUARE
+          ? "PET 淋膜正方形卷口杯"
+          : "PET 淋膜长方形卷口杯",
+    ],
+    ["规格", d.variant],
+    ["原纸", d.basePaper === "white" ? "白色原纸" : "本色原纸"],
+    ["白墨打底", d.whiteInk ? "开" : "关"],
+    [
+      "原稿格式",
+      d.format?.toUpperCase() ??
+        (d.logo ?? d.production)?.name.split(".").pop()?.toUpperCase() ??
+        "",
+    ],
+    ["所选页码", d.page === null ? "不适用" : String(d.page)],
+    [
+      "预览分辨率",
+      d.renderDpi === null ? "未生成稿件预览" : d.renderDpi + " dpi",
+    ],
     ["印刷面", d.printSide === "outside" ? "外侧" : "内侧"],
     ["排版", modeNames[d.layout]],
     ["标志宽度", d.widthMm + " mm"],
@@ -77,29 +109,80 @@ export function designRows(d: Design): [string, string][] {
     ["斜向角度", d.diagonalDeg + "°"],
     ["底色", d.background],
     ["颜色模式", d.colorMode === "mono" ? "单色 " + d.ink : "原色"],
-    ["环向拉宽补偿", d.compensate ? "开启" : "关闭"],
+    ...(d.product === CUP
+      ? [["环向拉宽补偿", d.compensate ? "开启" : "关闭"] as [string, string]]
+      : []),
     ["去白底", d.removeWhite ? "开启" : "关闭"],
     ["Logo 原稿", d.logo?.name ?? "未提供"],
     ["制作附件", d.production?.name ?? "未提供"],
   ];
 }
-export async function prepareDesign(files: Files, inquiry: InquiryPayload) {
-  if (
-    !inquiry.items.some(
-      (i) => i.slug === CUP && i.category === "rolled-rim-baking-cups",
+export async function prepareDesign(
+  groups: Map<string, Files>,
+  inquiry: InquiryPayload,
+  expected: string[] = [],
+) {
+  const designs: Design[] = [];
+  const attachments: { filename: string; file: File }[] = [];
+  for (const [key, files] of groups) {
+    const design = await validatePackage(files);
+    if (
+      (key && key !== design.product) ||
+      !inquiry.items.some(
+        (i) =>
+          i.slug === design.product && i.category === "rolled-rim-baking-cups",
+      )
     )
-  )
-    throw new DesignFileError();
-  const design = await validatePackage(files);
-  const attachments = [];
-  for (const f of Object.values(files)) {
-    const data = new Uint8Array(await f.arrayBuffer());
-    const pieces: string[] = [];
-    for (let off = 0; off < data.length; off += 24576)
-      pieces.push(
-        btoa(String.fromCharCode(...data.subarray(off, off + 24576))),
-      );
-    attachments.push({ filename: f.name, content: pieces.join("") });
+      throw new DesignFileError();
+    designs.push(design);
+    for (const f of Object.values(files)) {
+      attachments.push({
+        filename: groups.size > 1 ? design.variant + "-" + f.name : f.name,
+        file: f,
+      });
+    }
   }
-  return { design, attachments };
+  if (expected.some((slug) => !designs.some((d) => d.product === slug)))
+    throw new DesignFileError("missing_design");
+  return { designs, attachments };
+}
+
+/** Split on complete Base64 triples. Resend receives one JSON document without
+ * keeping another 33 MB string and its encoded copy in Worker memory. */
+export function emailBody(
+  fields: Record<string, unknown>,
+  files?: { filename: string; file: File }[],
+): BodyInit {
+  if (!files?.length) return JSON.stringify(fields);
+  async function* chunks() {
+    yield JSON.stringify(fields).slice(0, -1) + ',"attachments":[';
+    for (const [index, { filename, file }] of files!.entries()) {
+      yield (
+        (index ? "," : "") +
+        '{"filename":' +
+        JSON.stringify(filename) +
+        ',"content":"'
+      );
+      for (let pos = 0; pos < file.size; pos += 24_576) {
+        const bytes = new Uint8Array(
+          await file.slice(pos, pos + 24_576).arrayBuffer(),
+        );
+        yield btoa(String.fromCharCode(...bytes));
+      }
+      yield '"}';
+    }
+    yield "]}";
+  }
+  const iterator = chunks(),
+    encoder = new TextEncoder();
+  return new ReadableStream<Uint8Array>({
+    async pull(controller) {
+      const result = await iterator.next();
+      if (result.done) controller.close();
+      else controller.enqueue(encoder.encode(result.value));
+    },
+    async cancel() {
+      await iterator.return();
+    },
+  });
 }

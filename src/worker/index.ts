@@ -1,7 +1,7 @@
 import site from "../data/site.json";
 import { INQUIRY_LIMITS, validateInquiryPayload } from "../lib/inquiry-payload";
 import { buildInquiryEmail } from "./email";
-import { readDesignForm, prepareDesign } from "./design-attachments";
+import { readDesignForm, prepareDesign, emailBody } from "./design-attachments";
 import { DesignFileError, type Files } from "../lib/design-files";
 
 export interface Env {
@@ -103,6 +103,7 @@ async function fetchJsonWithTimeout(
   fetcher: typeof fetch,
   url: string,
   init: RequestInit,
+  timeoutMs = 10_000,
 ) {
   const controller = new AbortController();
   let timeout: ReturnType<typeof setTimeout> | undefined;
@@ -110,7 +111,7 @@ async function fetchJsonWithTimeout(
     timeout = setTimeout(() => {
       reject(new UpstreamTimeout("外部服务响应超时"));
       controller.abort();
-    }, 10_000);
+    }, timeoutMs);
   });
   try {
     // 响应头和正文共用截止时间；即使上游忽略 abort，也会按时返回失败。
@@ -160,7 +161,7 @@ export async function handleRequest(
   if (format !== "application/json" && format !== "multipart/form-data")
     return json({ ok: false, code: "unsupported_media_type" }, 415);
   let input: unknown;
-  let files: Files | undefined;
+  let files: Map<string, Files> | undefined;
   try {
     if (format === "multipart/form-data")
       ({ input, files } = await readDesignForm(request));
@@ -275,7 +276,14 @@ export async function handleRequest(
   let custom: Awaited<ReturnType<typeof prepareDesign>> | undefined;
   if (files) {
     try {
-      custom = await prepareDesign(files, data);
+      const items =
+        (input as { items?: { slug: string; designId?: string }[] }).items ??
+        [];
+      custom = await prepareDesign(
+        files,
+        data,
+        items.filter((i) => i.designId).map((i) => i.slug),
+      );
     } catch (error) {
       const code =
         error instanceof DesignFileError ? error.code : "invalid_design";
@@ -288,7 +296,7 @@ export async function handleRequest(
   const email = buildInquiryEmail(
     data,
     dependencies.now?.() ?? new Date(),
-    custom?.design,
+    custom?.designs,
   );
   try {
     const { response, result } = await fetchJsonWithTimeout(
@@ -300,14 +308,17 @@ export async function handleRequest(
           Authorization: `Bearer ${env.RESEND_API_KEY}`,
           "Content-Type": "application/json",
         },
-        body: JSON.stringify({
-          from: env.INQUIRY_FROM_EMAIL,
-          to: [env.INQUIRY_TO_EMAIL],
-          reply_to: data.email,
-          ...email,
-          ...(custom ? { attachments: custom.attachments } : {}),
-        }),
+        body: emailBody(
+          {
+            from: env.INQUIRY_FROM_EMAIL,
+            to: [env.INQUIRY_TO_EMAIL],
+            reply_to: data.email,
+            ...email,
+          },
+          custom?.attachments,
+        ),
       },
+      custom ? 60_000 : 10_000,
     );
     if (
       !response.ok ||

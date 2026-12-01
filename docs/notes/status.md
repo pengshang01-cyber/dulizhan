@@ -1,6 +1,6 @@
 # 当前状态
 
-更新：2026-11-30
+更新：2026-12-01
 
 - M8 已通过 PR #15 合并，正式域名为 `https://junbeili.com`。
 - M9 已通过 PR #16 合并，M9.1 已通过 PR #17 合并。[M9 PR](https://github.com/pengshang01-cyber/dulizhan/pull/16) · [M9.1 PR](https://github.com/pengshang01-cyber/dulizhan/pull/17)
@@ -29,3 +29,5 @@
 - M21 杯身第二轮已用 M18 方杯照片和长方杯视频拟合圆角，减浅贴边叠折，并用粉印样杯的白纸内壁校准显示色。长方杯外底半径缺少可量视角。[第二轮审核](../reviews/M21.md#第二轮修改) · [草稿 PR #29](https://github.com/pengshang01-cyber/dulizhan/pull/29)
 - M21 在草稿 PR #29。工厂重新量得方杯的杯壁与卷边为 33 / 10 mm，长方杯长边为 40 / 13 mm，短边为 40 / 12 mm。已按工厂选择保留多出的纸，整杯效果图和双语模板使用同一套数。[重新测量](../reviews/M21.md#重新测量)
 - 方杯透明 PET 盖按工厂确认的规格表第 93 行制作。盖顶平面实测 74 × 74 mm，扣紧后整杯高 52 mm。预览支持合盖、提盖及隐藏，发布模型中盖与杯身的相交三角面为零。[合盖对照](../reviews/M21/blender-check-lid-assembly.jpg)
+
+- M21 的 PR #29 已合并。M20.1 让三款卷口杯共用原纸、白墨与多格式稿件预览。[审核报告](../reviews/M20.1.md)

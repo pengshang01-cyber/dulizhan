@@ -1,9 +1,9 @@
 ---
 import { t, type Locale } from "../i18n/utils";
 import { localePath } from "../i18n/routing";
-import { modes, CUP } from "../lib/blank-design";
+import { modes } from "../lib/blank-design";
 import { sheetProfile } from "../lib/blank-profile";
-import { modelOptions } from "../lib/product-model";
+import { isPrintProduct, templateBase, SQUARE } from "../lib/print-products";
 import type { ProductTechnicalSpec } from "../lib/product-technical-schema";
 import type { InquiryProduct } from "../lib/inquiry";
 const { spec, locale, entry } = Astro.props as {
@@ -12,15 +12,25 @@ const { spec, locale, entry } = Astro.props as {
   entry: InquiryProduct;
 };
 const txt = (s: string) => t("customizer." + s, locale);
+if (!isPrintProduct(spec.slug) || !spec.blank || !spec.basePaper)
+  throw Error("缺少纸张资料");
 const sheet = sheetProfile(spec),
-  colors = modelOptions(spec, locale).colors;
-const url = "/product-media/" + CUP + "/5039-blank-" + locale;
+  papers = {
+    white: spec.basePaper.white.hex,
+    natural: spec.basePaper.natural.hex,
+  },
+  width = sheet.radius * 2;
+const url = templateBase(spec.slug, locale),
+  variant = spec.blank.variant;
+const sheetLabel = sheet.corner
+  ? sheet.corner.width + " × " + sheet.corner.height
+  : width;
 const numbers = [
-  ["widthMm", 2, 143],
+  ["widthMm", 2, width],
   ["rotationDeg", -180, 180],
   ["spacingMm", 0, 100],
-  ["offsetXmm", -143, 143],
-  ["offsetYmm", -143, 143],
+  ["offsetXmm", -width, width],
+  ["offsetYmm", -width, width],
   ["diagonalDeg", 15, 60],
   ["count", 1, 240],
 ] as const;
@@ -33,11 +43,15 @@ const numbers = [
   data-entry={JSON.stringify(entry)}
   data-locale={locale}
   data-unavailable={txt("unavailable")}
-  data-default-color={colors.find((c) => c.selected)?.hex}
-  data-model-url={"/models/" + CUP + "/5039.glb"}
+  data-papers={JSON.stringify(papers)}
+  data-shape={spec.shape}
+  data-variant={variant}
+  data-model-url={"/models/" + spec.slug + "/" + variant + ".glb"}
 >
   <header class="top">
-    <h2 id="cup-config-title">{txt("title")}</h2>
+    <h2 id="cup-config-title">
+      {txt("title")} · {variant}
+    </h2>
     <button type="button" data-close autofocus>
       {txt("close")} ×
     </button>
@@ -47,6 +61,16 @@ const numbers = [
       <section class="preview">
         <h3>{txt("model")}</h3>
         <canvas data-formed tabindex="0" aria-label={txt("rotate")}></canvas>
+        {spec.slug === SQUARE && (
+          <label class="lid">
+            {txt("lid")}{" "}
+            <select data-lid>
+              {["hidden", "closed", "open"].map((k) => (
+                <option value={k}>{txt("lid" + k)}</option>
+              ))}
+            </select>
+          </label>
+        )}
         <div class="view-tools">
           <span>{txt("rotate")}</span>
           <div class="row">
@@ -62,14 +86,16 @@ const numbers = [
         </div>
       </section>
       <section class="preview flat">
-        <h3>{txt("sheet")}</h3>
+        <h3>
+          {txt("sheet")} · {sheetLabel} mm
+        </h3>
         <canvas
           data-flat
           width="900"
           height="900"
-          aria-label={txt("guide")}
+          aria-label={txt(sheet.corner ? "cornerGuide" : "guide")}
         ></canvas>
-        <p>{txt("guide")}</p>
+        <p>{txt(sheet.corner ? "cornerGuide" : "guide")}</p>
       </section>
       <p class="disclaimer">
         <strong data-layout-summary></strong>
@@ -84,7 +110,11 @@ const numbers = [
           {txt("logo")}
           <span class="file-choice">
             {txt("chooseLogo")}
-            <input data-file="logo" type="file" accept=".png,.jpg,.jpeg,.svg" />
+            <input
+              data-file="logo"
+              type="file"
+              accept=".png,.jpg,.jpeg,.svg,.pdf,.ai,.eps,.psd,.cdr"
+            />
           </span>
         </label>
         <div class="row">
@@ -100,7 +130,11 @@ const numbers = [
           {txt("production")}
           <span class="file-choice">
             {txt("chooseSource")}
-            <input data-file="production" type="file" accept=".pdf,.ai" />
+            <input
+              data-file="production"
+              type="file"
+              accept=".pdf,.ai,.eps,.psd,.cdr"
+            />
           </span>
         </label>
         <div class="row">
@@ -109,6 +143,13 @@ const numbers = [
             {txt("clear")}
           </button>
         </div>
+        <div data-pages hidden>
+          <label>
+            {txt("selectPage")} <select data-page></select>
+          </label>
+          <div data-thumbs class="thumbs"></div>
+        </div>
+        <p data-file-note aria-live="polite"></p>
         <label class="tick">
           <input data-key="removeWhite" type="checkbox" />
           {txt("removeWhite")}
@@ -143,12 +184,16 @@ const numbers = [
           ))}
         </div>
         <label>
-          {txt("background")}
-          <select data-key="background">
-            {colors.map((c) => (
-              <option value={c.hex}>{c.label}</option>
+          {txt("basePaper")}
+          <select data-key="basePaper">
+            {(["white", "natural"] as const).map((k) => (
+              <option value={k}>{txt(k)}</option>
             ))}
           </select>
+        </label>
+        <label class="tick" data-white-ink hidden>
+          <input type="checkbox" data-key="whiteInk" />
+          {txt("whiteInk")}
         </label>
         <div class="numbers">
           <label>
@@ -163,11 +208,15 @@ const numbers = [
             <input data-key="ink" type="color" />
           </label>
         </div>
-        <label class="tick">
-          <input data-key="compensate" type="checkbox" />
-          {txt("compensate")}
-        </label>
-        <p>{txt("compHelp")}</p>
+        {!sheet.corner && (
+          <>
+            <label class="tick">
+              <input data-key="compensate" type="checkbox" />
+              {txt("compensate")}
+            </label>
+            <p>{txt("compHelp")}</p>
+          </>
+        )}
       </fieldset>
       <div class="feedback" aria-live="polite">
         <p data-count></p>
@@ -210,7 +259,7 @@ const numbers = [
     const close = () => dialog.close();
     dialog.querySelector("[data-close]")?.addEventListener("click", close);
     for (const button of document.querySelectorAll<HTMLButtonElement>(
-      "[data-customize-5039]",
+      "[data-customize-cup]",
     ))
       button.addEventListener("click", () => {
         if (!dialog.open) dialog.showModal();
@@ -412,6 +461,32 @@ const numbers = [
   }
   .controls a {
     text-decoration: underline;
+  }
+  .thumbs {
+    display: flex;
+    gap: 5px;
+    flex-wrap: wrap;
+  }
+  .thumbs :global(button) {
+    padding: 3px;
+    max-width: 68px;
+  }
+  .thumbs :global(canvas) {
+    width: 100%;
+    height: 50px;
+    object-fit: contain;
+  }
+  .thumbs :global([aria-pressed="true"]) {
+    outline: 2px solid var(--color-copper);
+  }
+  .lid {
+    display: block;
+    padding: 4px 12px;
+    font-size: 0.82rem;
+  }
+  .lid select {
+    border: 1px solid var(--color-line);
+    padding: 4px;
   }
   .controls > .row,
   .controls > p {

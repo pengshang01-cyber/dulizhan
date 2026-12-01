@@ -6,8 +6,9 @@ export async function printModel(
   canvas: HTMLCanvasElement,
   modelUrl: string,
   art: HTMLCanvasElement,
+  shape?: string,
 ) {
-  const viewer = createStudio(canvas);
+  const viewer = createStudio(canvas, shape);
   try {
     await viewer.load(modelUrl);
   } catch (error) {
@@ -26,7 +27,7 @@ export async function printModel(
     if (o instanceof THREE.Mesh) originals.set(o, o.material);
   });
   const copies: THREE.MeshPhysicalMaterial[] = [];
-  function printSide(side: Side) {
+  function printSide(side: Side, paper: "white" | "natural", hex: string) {
     for (const m of copies) m.dispose();
     copies.length = 0;
     for (const [mesh, base] of originals) {
@@ -35,13 +36,26 @@ export async function printModel(
         side === "outside"
           ? ["Exterior", "Underside", "Foot"]
           : ["Interior", "Floor"];
-      if (surface !== "Rim" && !use.includes(surface)) {
+      if (
+        !["Exterior", "Interior", "Floor", "Foot", "Rim", "Underside"].includes(
+          surface,
+        )
+      ) {
         mesh.material = base;
         continue;
       }
       const mat = base.clone();
       copies.push(mat);
       mesh.material = mat;
+      mat.roughness = Math.min(
+        1,
+        base.roughness + (paper === "natural" ? 0.09 : 0),
+      );
+      mat.normalScale.multiplyScalar(paper === "natural" ? 1.45 : 1);
+      if (surface !== "Rim" && !use.includes(surface)) {
+        mat.color.set(hex);
+        continue;
+      }
       mat.map = texture;
       mat.color.set(0xffffff);
       if (surface === "Rim") {
@@ -52,11 +66,11 @@ export async function printModel(
             "if (vNormalMapUv.y " +
               (side === "outside" ? ">=" : "<") +
               " 0.197) {\n#include <map_fragment>\n} else {diffuseColor.rgb *= vec3(" +
-              base.color.toArray().join(",") +
+              new THREE.Color(hex).toArray().join(",") +
               ");}",
           );
         };
-        mat.customProgramCacheKey = () => "rolled-" + side;
+        mat.customProgramCacheKey = () => "rolled-" + side + hex;
       }
       mat.needsUpdate = true;
     }
@@ -106,6 +120,7 @@ export async function printModel(
   }
   return {
     printSide,
+    lid: viewer.setLid,
     refresh,
     capture,
     reset: viewer.reset,

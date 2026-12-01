@@ -86,6 +86,12 @@ export function publicTechnicalSpec(spec: ProductTechnicalSpec) {
     slug: spec.slug,
     shape: spec.shape,
     photographedVariant: verifiedValue(spec.photographedVariant),
+    ...(spec.basePaper
+      ? {
+          basePaper: ["white", "natural"],
+          whiteInkOnNatural: verifiedValue(spec.whiteInk),
+        }
+      : {}),
     variants: spec.variants.map(
       ({ id, label, body, lid, hasLid, seatedHeightMm }) => ({
         id,

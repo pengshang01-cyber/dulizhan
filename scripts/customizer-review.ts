@@ -6,17 +6,18 @@ export async function openStudio(
   page: Page,
   origin: string,
   locale: "en" | "zh",
+  slug: string = CUP,
 ) {
   const url =
     origin +
     (locale === "zh" ? "/zh" : "") +
     "/products/rolled-rim-baking-cups/" +
-    CUP +
+    slug +
     "/";
   const response = await page.goto(url, { waitUntil: "domcontentloaded" });
   if (response?.status() !== 200)
     throw Error("产品页 HTTP " + response?.status());
-  await page.locator("[data-customize-5039]").first().click();
+  await page.locator("[data-customize-cup]").first().click();
   await page.waitForSelector('#cup-customizer[data-model-state="ready"]', {
     timeout: 45_000,
   });

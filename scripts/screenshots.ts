@@ -124,6 +124,7 @@ if (
     "M18",
     "M19",
     "M20",
+    "M20.1",
     "M21",
   ].includes(milestone) ||
     externalPreview.protocol !== "https:" ||
@@ -161,6 +162,7 @@ try {
           "M18",
           "M19",
           "M20",
+          "M20.1",
           "M21",
         ].includes(milestone)
       )
@@ -209,12 +211,16 @@ try {
       },
     );
   const browser = await chromium.launch(
-    ["M19", "M20", "M21"].includes(milestone)
+    ["M19", "M20", "M20.1", "M21"].includes(milestone)
       ? { args: ["--use-angle=swiftshader", "--enable-unsafe-swiftshader"] }
       : {},
   );
   try {
     await mkdir(destination, { recursive: true });
+    if (milestone === "M20.1") {
+      const { capturePaperReview } = await import("./artwork-review.ts");
+      await capturePaperReview(browser, origin, fileURLToPath(destination));
+    }
     if (milestone === "M20") {
       const { captureCustomizer } = await import("./customizer-review.ts");
       await captureCustomizer(browser, origin, fileURLToPath(destination));

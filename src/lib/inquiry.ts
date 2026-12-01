@@ -1,3 +1,4 @@
+import { isPrintProduct } from "./print-products";
 import { confirmedText } from "./placeholders";
 
 export interface InquiryProduct {
@@ -39,7 +40,7 @@ export function readInquiryProduct(value: unknown): InquiryProduct | undefined {
     slug,
     title: confirmedText(title) ?? slug,
     category,
-    ...(slug === "pet-coated-round-rolled-rim-baking-cups" &&
+    ...(isPrintProduct(slug) &&
     typeof designId === "string" &&
     /^[a-f0-9-]{36}$/.test(designId)
       ? { designId }

@@ -1,3 +1,4 @@
+import { isPrintProduct, type PrintProduct } from "./print-products";
 import { t, type Locale } from "../i18n/utils";
 import { localePath, productHref } from "../i18n/routing";
 import { clearItems, getItems, INQUIRY_CHANGE_EVENT } from "./inquiry";
@@ -358,21 +359,23 @@ export function initializeInquiryForms() {
         submitLabel.textContent = t("form.submitting", locale);
         form.setAttribute("aria-busy", "true");
         try {
-          const designId = getItems().find((item) => item.designId)?.designId;
-          const uploads = designId
+          const designs = getItems().filter(
+            (i): i is typeof i & { slug: PrintProduct; designId: string } =>
+              !!i.designId && isPrintProduct(i.slug),
+          );
+          const uploads = designs.length
             ? await import("./design-storage")
             : undefined;
-          const requestBody =
-            uploads && designId
-              ? await uploads.inquiryBody(payload, designId)
-              : JSON.stringify(payload);
+          const requestBody = uploads
+            ? await uploads.inquiryBody(payload, designs)
+            : JSON.stringify(payload);
           const response = await fetch("/api/inquiry", {
             method: "POST",
             ...(typeof requestBody === "string"
               ? { headers: { "Content-Type": "application/json" } }
               : {}),
             body: requestBody,
-            signal: AbortSignal.timeout(designId ? 120000 : 30000),
+            signal: AbortSignal.timeout(designs.length ? 120000 : 30000),
           });
           const body: {
             ok?: boolean;
@@ -386,8 +389,8 @@ export function initializeInquiryForms() {
             return;
           }
           clearItems();
-          if (uploads && designId)
-            await uploads.releaseQuote(designId).catch(() => {});
+          if (uploads)
+            await Promise.allSettled(designs.map(uploads.releaseQuote));
           form.dataset.track = "generate_lead";
           form.dispatchEvent(
             new CustomEvent("generate_lead", {
@@ -405,8 +408,9 @@ export function initializeInquiryForms() {
           window.location.assign(localePath("/thank-you/", locale));
         } catch (error) {
           showError(
-            error instanceof Error && error.message === "missing_design"
-              ? "missing_design"
+            error instanceof Error &&
+              ["missing_design", "payload_too_large"].includes(error.message)
+              ? error.message
               : "network",
           );
           resetVerification();
