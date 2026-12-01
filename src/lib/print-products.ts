@@ -2,6 +2,7 @@ export const CUP = "pet-coated-round-rolled-rim-baking-cups";
 export const SQUARE = "pet-coated-square-rolled-rim-cups";
 export const RECT = "pet-coated-rectangular-rolled-rim-cups";
 export const SIZE = "5039";
+export const PRINT_CATEGORY = "rolled-rim-baking-cups";
 export const printSizes = {
   [CUP]: SIZE,
   [SQUARE]: "65x65x35",

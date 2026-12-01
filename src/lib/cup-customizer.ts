@@ -2,6 +2,7 @@ import { t, type Locale } from "../i18n/utils";
 import {
   CUP,
   newDesign,
+  layoutFields,
   parseDesign,
   designAlerts,
   type Sheet,
@@ -68,6 +69,8 @@ export async function setup(dialog: HTMLDialogElement) {
     change();
   });
   let pale = false;
+  let sourcePreview: HTMLCanvasElement | undefined;
+  const thumbnail = get<HTMLCanvasElement>("[data-source-preview]");
   const printWidth = () =>
     design.widthMm *
     (design.compensate && !sheet.corner ? sheet.wall / sheet.mouth : 1);
@@ -104,6 +107,27 @@ export async function setup(dialog: HTMLDialogElement) {
   function draw() {
     frame = 0;
     const original = picker.image;
+    get("[data-logo-reference]").hidden = !original;
+    if (sourcePreview !== original?.original) {
+      sourcePreview = original?.original;
+      const ctx = thumbnail.getContext("2d")!;
+      ctx.clearRect(0, 0, thumbnail.width, thumbnail.height);
+      if (sourcePreview) {
+        const scale = Math.min(
+          (thumbnail.width - 8) / sourcePreview.width,
+          (thumbnail.height - 8) / sourcePreview.height,
+        );
+        const width = sourcePreview.width * scale,
+          height = sourcePreview.height * scale;
+        ctx.drawImage(
+          sourcePreview,
+          (thumbnail.width - width) / 2,
+          (thumbnail.height - height) / 2,
+          width,
+          height,
+        );
+      }
+    }
     design.background = papers[design.basePaper];
     if (logo && picker.source === logo) {
       design.format = picker.format;
@@ -138,12 +162,10 @@ export async function setup(dialog: HTMLDialogElement) {
     get("[data-side]").textContent =
       copy(design.printSide === "outside" ? "sideOutside" : "sideInside") +
       (sheet.sidePending ? " · " + copy("pending") : "");
-    get('[data-for="diagonalDeg"]').hidden = design.layout !== "diagonal";
-    get('[data-for="count"]').hidden = ![
-      "wrap",
-      "vertical",
-      "diagonal",
-    ].includes(design.layout);
+    const fields = layoutFields(design);
+    get('[data-for="diagonalDeg"]').hidden = !fields.diagonal;
+    get('[data-for="count"]').hidden = !fields.count;
+    get('[data-for="spacingMm"]').hidden = !fields.spacing;
     get('[data-for="ink"]').hidden = design.colorMode !== "mono";
     const key = [
       design.logo?.sha256,
@@ -162,6 +184,7 @@ export async function setup(dialog: HTMLDialogElement) {
       ink,
       art,
       flat,
+      papers.white,
     );
     const dpi =
       original && !original.vector
@@ -175,6 +198,7 @@ export async function setup(dialog: HTMLDialogElement) {
     if (pale && design.basePaper === "natural" && !design.whiteInk)
       alerts.push("pale");
     if (original?.printColors) alerts.push("press");
+    get(".feedback").hidden = !ink && !logo && !production;
     get("[data-alerts]").replaceChildren(
       ...alerts.map((a) => {
         const li = document.createElement("li");

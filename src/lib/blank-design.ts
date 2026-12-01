@@ -68,6 +68,19 @@ export interface Design {
   logo: Artwork | null;
   production: Artwork | null;
 }
+export function layoutFields({
+  layout,
+  count,
+}: Pick<Design, "layout" | "count">) {
+  return {
+    count: layout === "wrap" || layout === "vertical" || layout === "diagonal",
+    spacing:
+      layout === "diagonal" ||
+      (layout === "vertical" && count !== 1) ||
+      (layout === "wrap" && count === null),
+    diagonal: layout === "diagonal",
+  };
+}
 export function newDesign(
   side: Side,
   background: string,

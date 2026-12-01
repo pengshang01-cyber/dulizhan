@@ -79,12 +79,35 @@ describe.each([CUP, SQUARE, RECT] as const)("%s 原纸和设计", (slug) => {
     });
 });
 it("本色纸透出白色油墨空位，白墨略透纸色，透明不触发浅色提醒", () => {
-  expect(printChannel(164, 255, false)).toBe(164);
-  expect(printChannel(164, 126, false)).toBeLessThan(126);
-  expect(printChannel(164, 255, true)).toBeGreaterThan(240);
-  expect(printChannel(164, 255, true)).toBeLessThan(255);
+  expect(printChannel(164, 255, false, 196)).toBe(164);
+  expect(printChannel(164, 126, false, 196)).toBeLessThan(126);
+  const kraft = [181, 151, 103];
+  for (const ink of [
+    [220, 55, 65],
+    [33, 126, 200],
+    [251, 198, 55],
+    [255, 255, 255],
+  ]) {
+    for (const [i, channel] of ink.entries()) {
+      const white = printChannel(196, channel, false, 196);
+      const under = printChannel(kraft[i]!, channel, true, 196);
+      const raw = printChannel(kraft[i]!, channel, false, 196);
+      expect(under).toBeGreaterThanOrEqual(raw);
+      expect(white - under).toBeLessThanOrEqual(10);
+      expect(under).toBeLessThanOrEqual(white);
+    }
+  }
   expect(paleArtwork(Uint8ClampedArray.of(255, 255, 255, 0))).toBe(false);
   expect(paleArtwork(Uint8ClampedArray.of(245, 232, 238, 255))).toBe(true);
+});
+it("5039 定制取色与 M21 方杯的两种原纸一致", () => {
+  const paper = (slug: string) =>
+    JSON.parse(readFileSync("data/product-specs/" + slug + ".json", "utf8"))
+      .basePaper;
+  const round = paper(CUP),
+    square = paper(SQUARE);
+  expect(round.natural.hex).toBe(square.natural.hex);
+  expect(round.white.hex).toBe(square.white.hex);
 });
 it("接受自制稿件并核对文件头、单份 20 MB 和合计 25 MB", async () => {
   for (const [name, bytes] of [

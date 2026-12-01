@@ -1,5 +1,5 @@
-import { isPrintProduct, SQUARE } from "../lib/print-products";
-import { CUP, type Design } from "../lib/blank-design";
+import { isPrintProduct, PRINT_CATEGORY, SQUARE } from "../lib/print-products";
+import { CUP, layoutFields, type Design } from "../lib/blank-design";
 import {
   DesignFileError,
   MAX_ATTACHMENTS,
@@ -76,7 +76,8 @@ const modeNames: Record<Design["layout"], string> = {
   free: "自由摆放",
 };
 export function designRows(d: Design): [string, string][] {
-  return [
+  const fields = layoutFields(d);
+  const rows: [string, string][] = [
     [
       "产品",
       d.product === CUP
@@ -87,35 +88,44 @@ export function designRows(d: Design): [string, string][] {
     ],
     ["规格", d.variant],
     ["原纸", d.basePaper === "white" ? "白色原纸" : "本色原纸"],
-    ["白墨打底", d.whiteInk ? "开" : "关"],
+  ];
+  if (d.basePaper === "natural")
+    rows.push(["白墨打底", d.whiteInk ? "开" : "关"]);
+  rows.push(
     [
       "原稿格式",
       d.format?.toUpperCase() ??
         (d.logo ?? d.production)?.name.split(".").pop()?.toUpperCase() ??
         "",
     ],
-    ["所选页码", d.page === null ? "不适用" : String(d.page)],
-    [
-      "预览分辨率",
-      d.renderDpi === null ? "未生成稿件预览" : d.renderDpi + " dpi",
-    ],
     ["印刷面", d.printSide === "outside" ? "外侧" : "内侧"],
-    ["排版", modeNames[d.layout]],
-    ["标志宽度", d.widthMm + " mm"],
-    ["旋转", d.rotationDeg + "°"],
-    ["间距", d.spacingMm + " mm"],
-    ["偏移 X / Y", d.offsetXmm + " / " + d.offsetYmm + " mm"],
-    ["数量", d.count === null ? "自动" : String(d.count)],
-    ["斜向角度", d.diagonalDeg + "°"],
-    ["底色", d.background],
-    ["颜色模式", d.colorMode === "mono" ? "单色 " + d.ink : "原色"],
-    ...(d.product === CUP
-      ? [["环向拉宽补偿", d.compensate ? "开启" : "关闭"] as [string, string]]
-      : []),
-    ["去白底", d.removeWhite ? "开启" : "关闭"],
-    ["Logo 原稿", d.logo?.name ?? "未提供"],
-    ["制作附件", d.production?.name ?? "未提供"],
-  ];
+  );
+  if (d.page !== null && (d.format === "pdf" || d.format === "ai"))
+    rows.push(["所选页码", String(d.page)]);
+  if (d.renderDpi !== null) rows.push(["预览分辨率", d.renderDpi + " dpi"]);
+  // 旧版圆杯的图片稿没有记录分辨率，仍保留当时使用的排版。
+  if (
+    d.renderDpi !== null ||
+    (d.logo && /\.(?:png|jpe?g|svg)$/i.test(d.logo.name))
+  ) {
+    rows.push(
+      ["排版", modeNames[d.layout]],
+      ["标志宽度", d.widthMm + " mm"],
+      ["旋转", d.rotationDeg + "°"],
+      ["偏移 X / Y", d.offsetXmm + " / " + d.offsetYmm + " mm"],
+    );
+    if (fields.spacing) rows.push(["间距", d.spacingMm + " mm"]);
+    if (fields.count)
+      rows.push(["数量", d.count === null ? "自动" : String(d.count)]);
+    if (fields.diagonal) rows.push(["斜向角度", d.diagonalDeg + "°"]);
+    rows.push(["颜色模式", d.colorMode === "mono" ? "单色 " + d.ink : "原色"]);
+    if (d.product === CUP)
+      rows.push(["环向拉宽补偿", d.compensate ? "开启" : "关闭"]);
+    rows.push(["去白底", d.removeWhite ? "开启" : "关闭"]);
+  } else rows.push(["稿件预览", "仅附原文件"]);
+  if (d.logo) rows.push(["Logo 原稿", d.logo.name]);
+  if (d.production) rows.push(["制作附件", d.production.name]);
+  return rows;
 }
 export async function prepareDesign(
   groups: Map<string, Files>,
@@ -129,8 +139,7 @@ export async function prepareDesign(
     if (
       (key && key !== design.product) ||
       !inquiry.items.some(
-        (i) =>
-          i.slug === design.product && i.category === "rolled-rim-baking-cups",
+        (i) => i.slug === design.product && i.category === PRINT_CATEGORY,
       )
     )
       throw new DesignFileError();

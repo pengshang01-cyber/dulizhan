@@ -77,16 +77,20 @@ function path(c: Ctx, points: [number, number][]) {
   });
   c.closePath();
 }
-function colorPaper(ink: HTMLCanvasElement, p: Design) {
+function colorPaper(ink: HTMLCanvasElement, p: Design, whitePaper: string) {
   const out = canvasOf(ink.width, ink.height),
     ctx = out.getContext("2d")!;
   ctx.drawImage(ink, 0, 0);
   const image = ctx.getImageData(0, 0, out.width, out.height);
   const rgb = [1, 3, 5].map((i) => parseInt(p.background.slice(i, i + 2), 16));
   const under = p.basePaper === "natural" && p.whiteInk;
-  const table = rgb.map((channel) =>
-    Array.from({ length: 256 }, (_, i) => printChannel(channel, i, under)),
-  );
+  const table = rgb.map((channel, index) => {
+    const start = 1 + index * 2;
+    const white = parseInt(whitePaper.slice(start, start + 2), 16);
+    return Array.from({ length: 256 }, (_, ink) =>
+      printChannel(channel, ink, under, white),
+    );
+  });
   for (let i = 0; i < image.data.length; i += 4)
     for (let j = 0; j < 3; j++)
       image.data[i + j] = table[j]![image.data[i + j]!]!;
@@ -97,11 +101,11 @@ const tintedCache = new WeakMap<
   HTMLCanvasElement,
   { key: string; image: HTMLCanvasElement }
 >();
-function tinted(ink: HTMLCanvasElement, p: Design) {
-  const key = p.background + p.whiteInk;
+function tinted(ink: HTMLCanvasElement, p: Design, whitePaper: string) {
+  const key = p.background + p.whiteInk + whitePaper;
   const prev = tintedCache.get(ink);
   if (prev?.key === key) return prev.image;
-  const image = colorPaper(ink, p);
+  const image = colorPaper(ink, p, whitePaper);
   tintedCache.set(ink, { key, image });
   return image;
 }
@@ -215,6 +219,7 @@ export function drawArtwork(
   ink: HTMLCanvasElement | undefined,
   surface: HTMLCanvasElement,
   diagram: HTMLCanvasElement,
+  whitePaper: string,
 ) {
   const D = s.radius * 2,
     H = s.corner?.height ?? D,
@@ -247,7 +252,13 @@ export function drawArtwork(
           ctx.rotate(-tangent);
         }
         ctx.rotate(m.angle);
-        ctx.drawImage(tinted(ink!, p), -p.widthMm / 2, -h / 2, p.widthMm, h);
+        ctx.drawImage(
+          tinted(ink!, p, whitePaper),
+          -p.widthMm / 2,
+          -h / 2,
+          p.widthMm,
+          h,
+        );
         ctx.restore();
       }
       ctx.restore();

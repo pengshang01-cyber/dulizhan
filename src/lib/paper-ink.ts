@@ -1,6 +1,11 @@
 /** 屏幕打样：先铺白墨，再把彩墨叠在纸上。白墨保留少量纸色。 */
-export function printChannel(paper: number, ink: number, underlay: boolean) {
-  const substrate = underlay ? paper + (255 - paper) * 0.9 : paper;
+export function printChannel(
+  paper: number,
+  ink: number,
+  underlay: boolean,
+  whitePaper: number,
+) {
+  const substrate = underlay ? paper + (whitePaper - paper) * 0.9 : paper;
   return Math.round((substrate * ink) / 255);
 }
 export function paleArtwork(pixels: Uint8ClampedArray) {

@@ -106,6 +106,23 @@ export function samplePdf(
 export const sampleWhite = Buffer.from(
   '<svg xmlns="http://www.w3.org/2000/svg" width="144" height="80" viewBox="0 0 144 80"><path fill="white" d="M12 69 42 11 72 69H58L42 37 27 69zM75 15h53v11H88v14h33v11H88v18H75z"/></svg>',
 );
+// 自制四色标记，白色花瓣有深蓝细边，方便对照同一块白色油墨。
+export const fourColourLogo = Buffer.from(
+  '<svg xmlns="http://www.w3.org/2000/svg" width="240" height="144" viewBox="0 0 120 72">' +
+    '<path fill="#e8414d" d="M2 4h35c17 0 23 13 23 32H25C9 36 2 25 2 4Z"/>' +
+    '<path fill="#2379cf" d="M60 36V23C60 8 71 4 87 4h31c0 21-8 32-25 32Z"/>' +
+    '<path fill="#ffc630" d="M2 68c0-21 7-32 24-32h34v11c0 14-8 21-23 21Z"/>' +
+    '<path fill="#fff" stroke="#244f79" stroke-width="1.6" d="M61 37h32c16 0 23 9 24 30H85c-14 0-24-9-24-25Z"/></svg>',
+);
+// 一条长茎和两对叶片。放在角折上时，可以辨认长茎的消失和叶片的位置。
+export const cornerLogo = Buffer.from(
+  '<svg xmlns="http://www.w3.org/2000/svg" width="300" height="100" viewBox="0 0 300 100">' +
+    '<path fill="#bc283c" d="M0 47h300v6H0z"/>' +
+    '<path fill="#176bc1" d="M60 50Q32 50 15 13q42 3 54 37Zm35 0Q81 81 45 91q12-37 42-42Z"/>' +
+    '<path fill="#e33b40" d="M163 50q-43-3-63-46 52 3 72 46Z"/>' +
+    '<path fill="#236ab1" d="M189 50q18 41 64 46-16-39-56-46Z"/>' +
+    '<path fill="#ef9d0d" d="M234 50q16-40 60-45-12 37-51 45Z"/></svg>',
+);
 export const oldAi = Buffer.from(
   "%!PS-Adobe-3.0\n%%Creator: Adobe Illustrator\n%%BoundingBox: 0 0 80 60\nnewpath 0 0 moveto 80 60 lineto stroke\n%%EOF",
 );

@@ -105,6 +105,19 @@ const numbers = [
       </p>
     </div>
     <section class="controls" aria-label={txt("settings")}>
+      <div class="feedback" aria-live="polite" hidden>
+        <div class="feedback-head">
+          <div>
+            <p data-count></p>
+            <p data-coverage></p>
+          </div>
+          <figure data-logo-reference hidden>
+            <canvas data-source-preview width="200" height="80"></canvas>
+            <figcaption>{txt("sourcePreview")}</figcaption>
+          </figure>
+        </div>
+        <ul data-alerts></ul>
+      </div>
       <fieldset>
         <legend>{txt("choose")}</legend>
         <label>
@@ -222,11 +235,6 @@ const numbers = [
           </>
         )}
       </fieldset>
-      <div class="feedback" aria-live="polite">
-        <p data-count></p>
-        <p data-coverage></p>
-        <ul data-alerts></ul>
-      </div>
       <div class="row">
         <button type="button" data-export>
           {txt("export")}
@@ -459,10 +467,32 @@ const numbers = [
     color: white;
     margin: 12px 8px 6px 0;
   }
+  .feedback {
+    padding: 10px 12px;
+    margin-bottom: 16px;
+    border-left: 2px solid var(--color-copper);
+    background: var(--color-paper);
+  }
   .feedback ul {
     color: var(--color-copper-dark);
     list-style: disc;
     padding: 0 0 0 1.15rem;
+  }
+  .feedback-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+  .feedback figure {
+    flex: 0 0 90px;
+    text-align: center;
+    font-size: 0.72rem;
+  }
+  .feedback figure canvas {
+    width: 100%;
+    background: white;
+    border: 1px solid var(--color-line);
   }
   .controls a {
     text-decoration: underline;

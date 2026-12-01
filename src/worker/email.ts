@@ -1,8 +1,10 @@
 import site from "../data/site.json";
+import rolledRimCategory from "../content/categories/rolled-rim-baking-cups.json";
 import { productHref } from "../i18n/routing";
 import { configuredOrigin } from "../lib/indexing";
 import type { InquiryPayload } from "../lib/inquiry-payload";
 import { confirmedText } from "../lib/placeholders";
+import { PRINT_CATEGORY } from "../lib/print-products";
 import type { Design } from "../lib/blank-design";
 import { designRows } from "./design-attachments";
 
@@ -16,6 +18,7 @@ const labels = {
     phone: "WhatsApp / Phone",
     wechatId: "WeChat ID",
     productInterest: "Product category (ID)",
+    designCategory: "Product category",
     selectedProduct: "Selected product",
     quantity: "Quantity range (pcs)",
     message: "Message",
@@ -43,6 +46,7 @@ const labels = {
     phone: "WhatsApp / 电话",
     wechatId: "微信号",
     productInterest: "产品分类（ID）",
+    designCategory: "产品类别",
     selectedProduct: "所选产品",
     quantity: "采购数量区间（个）",
     message: "采购需求",
@@ -114,6 +118,30 @@ export function buildInquiryEmail(
     url
       ? `<a href="${escapeHtml(url)}">${escapeHtml(title)}</a>`
       : escapeHtml(title);
+  const designSlugs = new Set<string>(designs?.map((design) => design.product));
+  const designedItems = data.items.filter((item) => designSlugs.has(item.slug));
+  type ProductLink = { title: string; url?: string };
+  const selection: ProductLink[] = selectedTitle
+    ? [{ title: selectedTitle, url: selectedUrl }]
+    : [];
+  for (const item of designedItems) {
+    if (item.slug !== data.productSlug)
+      selection.push({
+        title: confirmedText(item.title) ?? item.slug,
+        url: productUrl(item.slug, item.category),
+      });
+  }
+  const categoryIds = new Set(
+    [
+      ...designedItems.map((item) => item.category),
+      data.productInterest,
+    ].filter(Boolean),
+  );
+  const categories = [...categoryIds].map((id) =>
+    designedItems.length && id === PRINT_CATEGORY
+      ? rolledRimCategory.label[data.locale]
+      : id,
+  );
   const country =
     new Intl.DisplayNames([data.locale], { type: "region" }).of(data.country) ??
     data.country;
@@ -123,15 +151,18 @@ export function buildInquiryEmail(
     "50000-99999": "50,000–99,999",
     "100000-plus": "100,000+",
   };
-  const fields: [string, string, string?][] = [
+  const fields: [string, string | ProductLink[]][] = [
     [copy.name, data.name],
     [copy.email, data.email],
     [copy.company, data.company],
     [copy.country, `${country} (${data.country})`],
     [copy.phone, data.phone],
     [copy.wechatId, data.wechatId],
-    [copy.productInterest, data.productInterest],
-    [copy.selectedProduct, selectedTitle, selectedUrl],
+    [
+      designedItems.length ? copy.designCategory : copy.productInterest,
+      categories.join(", "),
+    ],
+    [copy.selectedProduct, selection],
     [copy.quantity, quantityRanges[data.quantity] ?? copy.discuss],
     [copy.message, data.message],
     [copy.samples, data.samples ? copy.yes : copy.no],
@@ -153,12 +184,19 @@ export function buildInquiryEmail(
       /[\r\n]/g,
       " ",
     );
+  function fieldValue(value: string | ProductLink[], html: boolean) {
+    if (typeof value === "string")
+      return (html ? escapeHtml(value) : value) || copy.none;
+    const format = html ? htmlProduct : textProduct;
+    return (
+      value.map((p) => format(p.title, p.url)).join(html ? "<br>" : ", ") ||
+      copy.none
+    );
+  }
   const text = [
     copy.heading,
     "",
-    ...fields.map(
-      ([key, value, url]) => `${key}: ${textProduct(value || copy.none, url)}`,
-    ),
+    ...fields.map(([key, value]) => `${key}: ${fieldValue(value, false)}`),
     "",
     copy.items,
     itemHeaders.join(" | "),
@@ -176,8 +214,8 @@ export function buildInquiryEmail(
     `<${tag} style="border:1px solid #e8e1d7;padding:10px;text-align:left;white-space:pre-wrap">${content}</${tag}>`;
   const detailRows = fields
     .map(
-      ([key, value, url]) =>
-        `<tr>${cell(escapeHtml(key))}${cell(htmlProduct(value || copy.none, url))}</tr>`,
+      ([key, value]) =>
+        `<tr>${cell(escapeHtml(key))}${cell(fieldValue(value, true))}</tr>`,
     )
     .join("");
   const itemRows = items

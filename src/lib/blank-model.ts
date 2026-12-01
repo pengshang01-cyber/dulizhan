@@ -8,7 +8,7 @@ export async function printModel(
   art: HTMLCanvasElement,
   shape?: string,
 ) {
-  const viewer = createStudio(canvas, shape);
+  const viewer = createStudio(canvas, shape, "paper-proof");
   try {
     await viewer.load(modelUrl);
   } catch (error) {

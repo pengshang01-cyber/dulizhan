@@ -1,9 +1,17 @@
 import sharp from "sharp";
 import { strict as assert } from "node:assert";
 import { join } from "node:path";
+import { mkdir } from "node:fs/promises";
 import type { Browser, Locator, Page } from "playwright";
 import { openStudio } from "./customizer-review.ts";
-import { samplePdf, sampleEps, oldAi, sampleWhite } from "./artwork-samples.ts";
+import {
+  samplePdf,
+  sampleEps,
+  oldAi,
+  sampleWhite,
+  fourColourLogo,
+  cornerLogo,
+} from "./artwork-samples.ts";
 import { CUP, SQUARE, RECT } from "../src/lib/print-products.ts";
 import { installTurnstileFixture } from "./inquiry-browser-fixture.ts";
 
@@ -23,6 +31,74 @@ async function choose(d: Locator, name: string, bytes: Buffer, type: string) {
     .locator('[data-name="logo"]')
     .filter({ hasText: name })
     .waitFor({ timeout: 40000 });
+}
+const paperSampleDir = ".astro/m201-paper";
+
+async function saveCanvas(
+  screen: Buffer,
+  d: Locator,
+  selector: string,
+  name: string,
+) {
+  const bounds = (await d.locator(selector).boundingBox())!;
+  await sharp(screen)
+    .extract({
+      left: Math.round(bounds.x),
+      top: Math.round(bounds.y),
+      width: Math.round(bounds.width),
+      height: Math.round(bounds.height),
+    })
+    .png()
+    .toFile(join(paperSampleDir, name + ".png"));
+}
+
+async function samplePaper(page: Page, d: Locator, key: string) {
+  await mkdir(paperSampleDir, { recursive: true });
+  const paper = d.locator('[data-key="basePaper"]');
+  for (const stock of ["white", "natural"]) {
+    await paper.selectOption(stock);
+    for (const pose of ["front", "working"]) {
+      await d
+        .locator(pose === "front" ? '[data-pose="front"]' : "[data-reset]")
+        .click();
+      await painted(page);
+      const screen = await page.screenshot();
+      const prefix = key + "-" + stock + "-";
+      await saveCanvas(screen, d, "[data-formed]", prefix + pose);
+      if (pose === "working")
+        await saveCanvas(screen, d, "[data-flat]", prefix + "flat");
+    }
+  }
+  await paper.selectOption("white");
+}
+
+async function sampleFlatInks(d: Locator) {
+  return d.evaluate((el) => {
+    const sheet = JSON.parse((el as HTMLElement).dataset.sheet!);
+    const flat = el.querySelector<HTMLCanvasElement>("[data-flat]")!;
+    const ctx = flat.getContext("2d")!,
+      scale = flat.width / (2 * sheet.radius + 10);
+    const middle = sheet.corner?.wallY ?? (sheet.base + sheet.wall) / 2;
+    return [
+      [-8, -4],
+      [8, -4],
+      [-8, 4],
+      [8, 4],
+    ].map(([x, y]) => {
+      const pixels = ctx.getImageData(
+        Math.round(flat.width / 2 + x! * scale) - 2,
+        Math.round(flat.height / 2 + (y! - middle) * scale) - 2,
+        5,
+        5,
+      ).data;
+      return [0, 1, 2].map(
+        (c) =>
+          Array.from({ length: 25 }, (_, i) => pixels[4 * i + c]!).sort(
+            (a, b) => a - b,
+          )[12]!,
+      );
+    });
+  });
 }
 async function localMail(page: Page, origin: string, out: string) {
   // Run the actual Worker in-process. Only the two outbound service calls are replaced.
@@ -78,14 +154,14 @@ async function localMail(page: Page, origin: string, out: string) {
       });
     });
     await installTurnstileFixture(page);
-    await page.goto(origin + "/contact/?from=inquiry#quote");
+    await page.goto(origin + "/zh/contact/?from=inquiry#quote");
     const form = page.locator("[data-inquiry-form]");
-    await form.locator('[name="name"]').fill("Customizer review");
+    await form.locator('[name="name"]').fill("本地测试");
     await form.locator('[name="email"]').fill("buyer@example.com");
     await form.locator('[name="country"]').selectOption("US");
     await form
       .locator('[name="message"]')
-      .fill("Local artwork attachment check.");
+      .fill("测试方杯设计稿，请核对所选产品和杯壁上的单个 Logo。");
     await form.locator("button[type=submit]").scrollIntoViewIfNeeded();
     await form.locator("[data-test-turnstile]").waitFor();
     const sent = page.waitForResponse(
@@ -94,7 +170,7 @@ async function localMail(page: Page, origin: string, out: string) {
     await form.locator("button[type=submit]").click();
     const response = await sent;
     assert.equal(response.status(), 200);
-    await page.waitForURL("**/thank-you/");
+    await page.waitForURL("**/zh/thank-you/");
     assert(message);
     const files = message.attachments;
     assert(files.some((f) => f.filename.endsWith(".pdf")));
@@ -115,6 +191,39 @@ async function localMail(page: Page, origin: string, out: string) {
     assert(meta.width / meta.height > 1.8, "已裁去纸面留白");
     const view = page;
     await view.setContent(message.html);
+    const heading = view.locator("table").first();
+    assert.equal(
+      await heading
+        .getByRole("row")
+        .filter({ hasText: "产品类别" })
+        .locator("td")
+        .nth(1)
+        .innerText(),
+      "卷口杯",
+    );
+    assert.equal(
+      await heading
+        .getByRole("row")
+        .filter({ hasText: "所选产品" })
+        .locator("a")
+        .innerText(),
+      "PET 淋膜正方形卷口杯",
+    );
+    const table = view.locator("table").last();
+    assert.equal(
+      await table
+        .locator("tr")
+        .filter({ hasText: "原纸" })
+        .locator("td")
+        .innerText(),
+      "本色原纸",
+    );
+    const rowNames = await table.locator("th").allTextContents();
+    assert(
+      !rowNames.some((name) =>
+        ["底色", "斜向角度", "数量", "间距"].includes(name),
+      ),
+    );
     await view.evaluate(
       (names) => {
         const wrapper = document.createElement("section"),
@@ -183,6 +292,7 @@ export async function capturePaperReview(
       try {
         if (local) await installTurnstileFixture(page);
         const d = await openStudio(page, origin, mobile ? "zh" : "en", slug);
+        if (!mobile) await samplePaper(page, d, key);
         assert(!requests.some((u) => /pdf\.worker|artwork-support/.test(u)));
         const suffix = mobile ? "mobile" : "desktop",
           paper = d.locator('[data-key="basePaper"]'),
@@ -199,27 +309,41 @@ export async function capturePaperReview(
             await d.evaluate((el) => el.scrollWidth <= innerWidth + 1),
             "375 px overflow",
           );
-          await page.screenshot({
+          const screen = await page.screenshot({
             path: join(out, name + "-" + suffix + ".png"),
             animations: "disabled",
           });
+          if (
+            !mobile &&
+            /^(round|square)-(white-colour|natural-off|natural-on)$/.test(name)
+          ) {
+            await saveCanvas(screen, d, "[data-formed]", name + "-ink");
+            await saveCanvas(screen, d, "[data-flat]", name + "-art");
+          }
         };
-        await choose(d, "colour.pdf", samplePdf("vector"), "application/pdf");
+        const fourColour = slug !== RECT;
+        if (fourColour) {
+          await choose(d, "four-petals.svg", fourColourLogo, "image/svg+xml");
+          await d.locator('[data-key="widthMm"]').fill("36");
+          await d.locator('[data-key="widthMm"]').press("Tab");
+        } else
+          await choose(d, "colour.pdf", samplePdf("vector"), "application/pdf");
         await d.locator("[data-count]").filter({ hasText: /\d/ }).waitFor();
         assert(!(await ink.isVisible()));
         await shot(key + "-white-colour");
-        await choose(d, "white-mark.svg", sampleWhite, "image/svg+xml");
+        const whites = fourColour ? await sampleFlatInks(d) : [];
+        if (!fourColour)
+          await choose(d, "white-mark.svg", sampleWhite, "image/svg+xml");
         await paper.selectOption("natural");
         await d
           .locator("[data-alerts]")
           .filter({ hasText: /Light artwork|白色或浅色/ })
           .waitFor();
-        if (slug === SQUARE)
-          await d.locator("[data-lid]").selectOption("closed");
         const before = await d
           .locator("[data-flat]")
           .evaluate((c) => (c as HTMLCanvasElement).toDataURL());
         await shot(key + "-natural-off");
+        const off = fourColour ? await sampleFlatInks(d) : [];
         await ink.check();
         await painted(page);
         assert.notEqual(
@@ -229,9 +353,66 @@ export async function capturePaperReview(
           before,
         );
         await shot(key + "-natural-on");
+        if (fourColour) {
+          const on = await sampleFlatInks(d);
+          const distance = (a: number[], b: number[]) =>
+            Math.hypot(...a.map((v, i) => v - b[i]!));
+          for (const [i, reference] of whites.entries()) {
+            assert(
+              distance(on[i]!, reference) < distance(off[i]!, reference),
+              "开白墨后四块颜色都更接近白纸上的同一块墨",
+            );
+          }
+          console.log(
+            key,
+            suffix,
+            "四色取样（红蓝黄白）",
+            JSON.stringify({ white: whites, off, on }),
+          );
+        }
         if (slug !== CUP)
           assert.equal(await d.locator('[data-key="compensate"]').count(), 0);
         if (slug === SQUARE) {
+          await d.locator("[data-lid]").selectOption("closed");
+          await shot("square-lid");
+          await d.locator("[data-lid]").selectOption("hidden");
+          await paper.selectOption("white");
+          await choose(d, "sprig.svg", cornerLogo, "image/svg+xml");
+          await d.locator('[data-key="layout"]').selectOption("free");
+          // 30 mm 的枝形标记位于右前角；中心红线沿着该角中间一折，叶片向两侧伸出。
+          for (const [field, val] of Object.entries({
+            widthMm: 30,
+            offsetXmm: 41.9,
+            offsetYmm: -39.75,
+            rotationDeg: -42.2,
+          })) {
+            const input = d.locator('[data-key="' + field + '"]');
+            await input.fill(String(val));
+            await input.press("Tab");
+          }
+          const alert = d
+            .locator("[data-alerts] li")
+            .filter({ hasText: /corner will|转角会被/ });
+          await alert.waitFor();
+          await d.locator("[data-reset]").click();
+          const cup = d.locator("[data-formed]");
+          for (let i = 0; i < 3; ++i) await cup.press("ArrowRight");
+          await cup.press("=");
+          await d.locator(".top h2").click();
+          await shot("square-corner-lid");
+          for (const element of [cup, d.locator("[data-flat]"), alert]) {
+            const b = (await element.boundingBox())!;
+            assert(
+              b.y >= 0 && b.y + b.height <= page.viewportSize()!.height,
+              "杯子、纸片和转角提醒必须同屏",
+            );
+          }
+          await d.locator("[data-reset]").click();
+          await d.locator('[data-key="layout"]').selectOption("wall");
+          for (const field of ["offsetXmm", "offsetYmm", "rotationDeg"])
+            await d.locator('[data-key="' + field + '"]').fill("0");
+          await paper.selectOption("natural");
+          await ink.check();
           await choose(d, "two-pages.pdf", samplePdf(), "application/pdf");
           await d.locator("[data-thumbs] button").nth(1).click();
           await page.waitForFunction(
@@ -241,25 +422,8 @@ export async function capturePaperReview(
                 ?.getAttribute("aria-pressed") === "true",
           );
           await shot("pdf-pages", "[data-pages]");
-          await d.locator('[data-key="layout"]').selectOption("free");
-          const sheet = JSON.parse((await d.getAttribute("data-sheet"))!);
-          const f = sheet.corner.folds[0] as number[][];
-          const center = [0, 1].map(
-            (k) => f.reduce((a, p) => a + p[k]!, 0) / f.length,
-          );
-          await d.locator('[data-key="widthMm"]').fill("4");
-          await d.locator('[data-key="offsetXmm"]').fill(center[0]!.toFixed(2));
-          await d.locator('[data-key="offsetYmm"]').fill(center[1]!.toFixed(2));
-          await d
-            .locator("[data-alerts]")
-            .filter({ hasText: /corner will|转角会被/ })
-            .waitFor();
-          await shot("square-corner-lid", "[data-alerts]");
           if (local && !mobile) {
             await d.locator('[data-key="widthMm"]').fill("40");
-            await d.locator('[data-key="layout"]').selectOption("wall");
-            await d.locator('[data-key="offsetXmm"]').fill("0");
-            await d.locator('[data-key="offsetYmm"]').fill("0");
             await painted(page);
             await d.locator("[data-add]").click();
             if (!(await d.locator("[data-next]").isVisible())) {
