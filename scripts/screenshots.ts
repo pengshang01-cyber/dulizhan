@@ -126,6 +126,7 @@ if (
     "M20",
     "M20.1",
     "M21",
+    "M24",
   ].includes(milestone) ||
     externalPreview.protocol !== "https:" ||
     !externalPreview.hostname.endsWith(".workers.dev") ||
@@ -164,6 +165,7 @@ try {
           "M20",
           "M20.1",
           "M21",
+          "M24",
         ].includes(milestone)
       )
         return Boolean(milestones?.includes(milestone));
@@ -211,7 +213,7 @@ try {
       },
     );
   const browser = await chromium.launch(
-    ["M19", "M20", "M20.1", "M21"].includes(milestone)
+    ["M19", "M20", "M20.1", "M21", "M24"].includes(milestone)
       ? { args: ["--use-angle=swiftshader", "--enable-unsafe-swiftshader"] }
       : {},
   );
@@ -605,7 +607,7 @@ try {
           const media = page.locator("[data-model-gallery]");
           if (
             response?.status() !== 200 ||
-            (await media.locator("[data-model-tab]").count()) !== 4 ||
+            (await media.locator("[data-model-tab]").count()) < 3 ||
             (await page.evaluate(
               () =>
                 document.documentElement.scrollWidth > innerWidth + 1 ||
@@ -624,7 +626,7 @@ try {
             page.waitForResponse(
               (r) => new URL(r.url()).pathname === modelPath,
             ),
-            media.locator("[data-model-start]").click(),
+            media.locator('[data-view-kind="model"]').click(),
           ]);
           await page
             .locator('[data-model-gallery][data-status="ready"]')
@@ -659,12 +661,11 @@ try {
               "配盖控件可见性与实际加载的模型不符：" + route.path,
             );
           if (supportsLid) await verifyLidStates(media);
-          await media.locator("[data-model-tab='1']").click();
+          await media.locator('[data-view-kind="photo"]').first().click();
           await media
-            .locator("[data-model-panel]")
-            .nth(1)
+            .locator("[data-first-photo]")
             .waitFor({ state: "visible" });
-          await media.locator("[data-model-tab='0']").click();
+          await media.locator('[data-view-kind="model"]').click();
           await media
             .locator("[data-model-canvas]")
             .waitFor({ state: "visible" });
@@ -888,9 +889,20 @@ try {
         if (["M5", "M6", "M7", "M7b"].includes(milestone)) {
           await page.evaluate(() => window.scrollTo(0, 0));
         }
+        if (milestone === "M24" && route.name !== "rolled-rim-category") {
+          const gallery = page.locator("[data-model-gallery]");
+          await gallery.locator("[data-first-photo]:visible img").waitFor();
+          await gallery.evaluate((element) => {
+            const header = document.querySelector("header");
+            const offset = (header?.getBoundingClientRect().height ?? 0) + 12;
+            window.scrollBy(0, element.getBoundingClientRect().top - offset);
+          });
+        }
         const filename = `${route.name}-${size}.png`;
         await page.screenshot({
-          fullPage: milestone !== "M21",
+          fullPage:
+            milestone !== "M21" &&
+            (milestone !== "M24" || route.name === "rolled-rim-category"),
           path: fileURLToPath(new URL(filename, destination)),
         });
         console.log(`docs/reviews/${milestone}/${filename}`);

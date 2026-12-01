@@ -994,6 +994,7 @@
   "model.poster": "3D rendering of {product}",
   "model.tab": "3D model",
   "model.photo": "Product photo",
+  "model.mainImage": "Main image",
   "model.stack": "Nested stack",
   "model.anotherAngle": "Another angle",
   "model.open": "Explore in 3D",

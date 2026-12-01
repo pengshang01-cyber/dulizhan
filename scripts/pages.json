@@ -608,5 +608,20 @@
     "name": "rectangular-body",
     "path": "/products/rolled-rim-baking-cups/pet-coated-rectangular-rolled-rim-cups/",
     "milestones": ["M21"]
+  },
+  {
+    "name": "rolled-rim-category",
+    "path": "/zh/products/rolled-rim-baking-cups/",
+    "milestones": ["M24"]
+  },
+  {
+    "name": "round-5039",
+    "path": "/products/rolled-rim-baking-cups/pet-coated-round-rolled-rim-baking-cups/",
+    "milestones": ["M24"]
+  },
+  {
+    "name": "white-square",
+    "path": "/zh/products/rolled-rim-baking-cups/pet-coated-square-rolled-rim-cups/",
+    "milestones": ["M24"]
   }
 ]

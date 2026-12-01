@@ -165,6 +165,10 @@ content:
             description: 选填；中文留空时回退显示英文。
             type: text
             default: ""
+      - name: photoFirst
+        label: 用第一张产品照片作主图
+        description: 有 3D 展示的产品，白底照片验收通过后打开。列表和详情页先显示照片，买家仍可点开 3D。
+        type: boolean
       - name: images
         label: 产品图片
         description: 第一张用作封面，只使用实拍或核对过的产品图。尺寸对比图和验收通过的成品展示只放在后续位置。
@@ -176,7 +180,7 @@ content:
         fields:
           - name: image
             label: 产品图片文件
-            description: 建议 1200 × 1200 的 WebP；尺寸对比图用 1200 × 900。核对规格、杯型和颜色工艺。
+            description: 白底主图至少 2000 × 2000，WebP 不超过 300 KB。普通辅图建议 1200 × 1200，尺寸对比图 1200 × 900。
             type: image
             required: true
             options:
