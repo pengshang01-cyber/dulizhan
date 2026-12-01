@@ -1,9 +1,11 @@
 """按毫米构造压纸的中性展开位置、折回的实物截面，以及卷纸的两侧表面。"""
 import math
 import random
+from bisect import bisect_right
 from dataclasses import dataclass, field, replace
 
 TAU = 2 * math.pi
+CORNER_CUPS = ("square-rolled-rim", "rectangular-rolled-rim")
 
 
 def mix(a, b, f):
@@ -41,8 +43,15 @@ class Dimensions:
         bottom, top, h = pair("base"), pair("top"), fact(g, "heightMm")
         if not all((*bottom, *top, h)):
             return None
-        radii = tuple(fact(g, k + "CornerRadiusMm") or min(size) * appearance.get(k + "CornerFraction", 0)
-                      for k, size in (("base", bottom), ("top", top)))
+        def radius(end, size):
+            measured = fact(g, end + "CornerRadiusMm")
+            if measured is not None:
+                return measured
+            estimate = appearance.get("cornerRadiusMm", {}).get(end, {}).get("value")
+            if estimate is not None:
+                return estimate
+            return min(size) * appearance.get(end + "CornerFraction", 0)
+        radii = (radius("base", bottom), radius("top", top))
         return cls(bottom, top, h, radii, shape)
 
     def xy(self, f, u, inset=0):
@@ -107,8 +116,19 @@ CREASE = (
     (.77, .655, -.30, .08), (.86, .81, -.22, .01), (.94, .935, -.17, 0),
 )
 
+# 方、长杯的外层纸沿圆角切向贴伏，只在折端以很小半径折回。
+# 第三列为基准弧面上的径向偏移（mm），限制三层纸之外的棱面宽度。
+CORNER_CREASE = (
+    (0, 0, 0, 0), (.14, .14, .003, 0), (.32, .32, .024, 0), (.45, .46, .050, .02),
+    (.53, .58, .089, .16), (.59, .70, .112, .65), (.615, .745, .118, .94),
+    (.625, .752, .112, 1), (.637, .746, .061, .91), (.69, .591, .001, .47),
+    (.706, .558, -.045, .34), (.718, .554, -.086, .24), (.73, .565, -.095, .17),
+    (.77, .655, -.087, .08), (.86, .81, -.053, .01), (.94, .935, -.013, 0),
+)
+CORNER_RELIEF_SPAN = max(row[2] for row in CORNER_CREASE) - min(row[2] for row in CORNER_CREASE)
 
-def stations(shape, count, seed=5039):
+
+def stations(shape, count, seed=5039, *, per_corner=None, direction=None):
     rng = random.Random(seed)
     origin = 0.0
     spans = []
@@ -125,17 +145,22 @@ def stations(shape, count, seed=5039):
             end = start + width / full_turn
             spans.append((start, end))
             start = end
-    elif shape == "square-rolled-rim":
-        if not count or count % 4:
-            raise ValueError("方杯须核实每角的褶数")
-        per_corner = count // 4
+    elif shape in CORNER_CUPS:
+        if not count or count % 4 or (per_corner is not None and count != 4 * per_corner):
+            raise ValueError("四角卷口杯的总褶数必须是每角褶数的四倍")
+        per_corner = per_corner or count // 4
         # 参数边界穿过每个圆角的中心。一个完整的圆角横跨相邻两面的各半段圆弧。
         # 展开一圈后才在 UV 接缝处切开，直边不含任何压褶。
         origin = 1 / 16
         for k in range(1, 5):
             start = k / 4 - .060
-            width = .120 / per_corner
-            spans.extend((start + i * width, start + (i + 1) * width) for i in range(per_corner))
+            # 转台上角部折线间距略有变化；固定种子，折数与圆弧两端不动。
+            weights = [rng.uniform(.87, 1.13) for _ in range(per_corner)]
+            total = sum(weights)
+            for weight in weights:
+                end = start + .120 * weight / total
+                spans.append((start, end))
+                start = end
     else:
         for face in (1, 3):
             spans.extend(((face + a) / 4, (face + b) / 4) for a, b in ((.210, .300), (.705, .795)))
@@ -148,9 +173,9 @@ def stations(shape, count, seed=5039):
     for a, b in spans:
         plain(start, a)
         width = b - a
-        amp = rng.uniform(.92, 1.08)
+        amp = rng.uniform(.83, 1.09) if shape in CORNER_CUPS else rng.uniform(.92, 1.08)
         slant = rng.uniform(-.020, .020) * width
-        for q, t, rad, crimp in CREASE:
+        for q, t, rad, crimp in (CORNER_CREASE if shape in CORNER_CUPS else CREASE):
             lip_crimp = math.exp(-((q - .68) / .205)**2) * math.sin(math.pi * q)
             # 折峰和折谷进入卷管时压在一起。沿管的参数仍单调，不会翻出三角形纸片。
             if q <= .59:
@@ -163,6 +188,10 @@ def stations(shape, count, seed=5039):
                                   slant * math.sin(math.pi * q), q in (.625, .718), lip_crimp, (mouth - q) * width, math.sin(math.pi * q)**2))
         start = b
     plain(start, origin + 1)
+    # xy 的 q 从杯口上方看逆时针递增，CREASE 的外层折峰也伸向 +q。
+    # 镜像纸带位置和沿边位移，让外层折峰压向顺时针，厚度、绕面法线和 UV 顺序保持一致。
+    if direction == "clockwise":
+        result = [replace(s, q=-s.q, shift=-s.shift, lean=-s.lean, gather=-s.gather) for s in result]
     result = sorted((replace(s, q=s.q % 1) for s in result), key=lambda s:s.q)
     if shape != "round-rolled-rim":
         for seam in (0, .25, .5, .75):
@@ -188,6 +217,7 @@ class Patch:
     uv: list = field(default_factory=list)
     detail: list = field(default_factory=list)
     sharp_edges: set = field(default_factory=set)
+    optical_points: list = field(default_factory=list)
 
 
 ATLAS = {
@@ -200,26 +230,103 @@ ATLAS = {
 class Form:
     def __init__(self, part, appearance, shape):
         self.d = Dimensions.read(part, appearance, shape)
-        self.st = stations(shape, fact(part, "pleatCount"))
+        self.st = stations(shape, fact(part, "pleatCount"), per_corner=fact(part, "pleatsPerCorner"),
+                           direction=fact(part, "pleatDirectionTopView"))
         self.skin = fact(part, "paperThicknessMm") or min(self.d.base) * .0035
         self.rw = fact(part, "rimWidthMm") or min(self.d.top) * .014
         self.rh = fact(part, "rimThicknessMm") or self.rw * .83
         self.box = shape == "box"
         self.round = shape == "round-rolled-rim"
+        self.corner_cup = shape in CORNER_CUPS
+        self.seen_edges = {}
+        self.seen_rows = {}
+        if (shape == "square-rolled-rim" and self.d.base == (65, 65) and
+                self.d.top == (85, 85) and self.d.height == 35):
+            # 每条记录是可见折缘在 60% 壁高处的周向坐标，以及随壁高的倾斜。
+            # 两个角来自注册后的 F49、F122。F48、F124 留作独立画面验证。
+            for corner, observed in ((.25, {2: (.2615, -.006), 3: (.2895, -.016)}),
+                                     (.75, {0: (.6967, -.010), 1: (.7257, -.019)})):
+                crests = [s for s in self.st if abs(s.q-corner) < .063 and s.sharp and s.shift > 0]
+                self.seen_edges[corner] = (crests, observed)
+            # 相邻原站点之间补点，让狭窄的压边有独立曲面法线；不增加一道回折。
+            detailed = []
+            for a, b in zip(self.st, self.st[1:]):
+                detailed.append(a)
+                if not any(abs(a.q-anchors[i].q) < .014 for anchors, obs in self.seen_edges.values() for i in obs):
+                    continue
+                count = math.ceil((b.q-a.q)/.00074)
+                for j in range(1, count):
+                    values = {k: mix(getattr(a, k), getattr(b, k), j/count) for k in vars(a) if k != "sharp"}
+                    detailed.append(Station(**values))
+            self.st = [*detailed, self.st[-1]]
         self.patches = []
 
-    def wall_point(self, s, f, inset=0):
+    def wall_angle(self, s, f, grow, join):
+        phase = TAU * (s.q * 5 + .18)
+        bend = .0023*math.sin(phase+2.1*f)+.0010*math.sin(TAU*(11*s.q+.41)-6.2*f)
+        if self.corner_cup:
+            bend *= .47
+        elif self.round:
+            bend *= .76
+        shift = s.shift*grow*(smooth(f/.14) if self.corner_cup else 1)
+        angular = shift+(s.lean+bend*s.bend_weight)*math.sin(math.pi*f)
+        return s.q + angular*(1-join) + s.gather*join
+
+    def seen_edge(self, u, f, grow, join):
+        """在两边切点间单调移动折缘，保留返回段。额外斜率仅用于拟合可见反光。"""
+        corner = .25 if u < .5 else .75
+        if abs(u-corner) > .063:
+            return u, 0, 0
+        key = (corner, f)
+        if key not in self.seen_rows:
+            anchors, observed = self.seen_edges[corner]
+            old = [corner-.063, *[self.wall_angle(s, f, grow, join) for s in anchors], corner+.063]
+            new = old.copy()
+            location_weight = smooth(f/.14)
+            weight = location_weight*(1-smooth((f-.91)/.075))
+            for i, (coordinate, lean) in observed.items():
+                new[i+1] = mix(old[i+1], coordinate+lean*(f-.60), location_weight)
+            self.seen_rows[key] = old, new, [new[i+1] for i in observed], weight
+        old, new, edges, weight = self.seen_rows[key]
+        i = max(0, min(len(old)-2, bisect_right(old, u)-1))
+        mapped = mix(new[i], new[i+1], (u-old[i])/(old[i+1]-old[i]))
+        radius = mix(*self.d.corners, f)-.8*self.rw*f
+        relief = clearance = 0.
+        for j, pos in enumerate(edges):
+            arc = (mapped-pos)*4*math.pi*radius
+            if abs(arc) < 2.5:
+                amplitude = (.30, .72)[j] if corner == .25 else (.83, 1.00)[j]
+                relief += amplitude*(-math.exp(-.5*(arc/.40)**2)+.22*math.exp(-.5*((arc-.83)/.36)**2))
+                clearance = max(clearance, .28*math.exp(-.5*(arc/1.03)**2))
+        return mapped, relief*weight, clearance*weight
+
+    def wall_point(self, s, f, inset=0, optical=False):
         if not self.box:
             grow = .27 + .73 * smooth(f / .78)
             # 折线随纸面弯曲，近底贴平。最后约 3 mm 将叠纸连续收进管底的同一条接线。
-            phase = TAU * (s.q * 5 + .18)
-            bend = (.0023 * math.sin(phase + 2.1 * f) + .0010 * math.sin(TAU * (11 * s.q + .41) - 6.2 * f))
-            if self.round:
-                bend *= .76
-            angular = (s.shift * grow + (s.lean + bend * s.bend_weight) * math.sin(math.pi * f))
             join = smooth((f - .89) / .11)
-            u = s.q + angular * (1 - join) + s.gather * join
-            relief = s.relief * (1.58 if self.round else 1.48) * grow
+            u = self.wall_angle(s, f, grow, join)
+            if self.corner_cup:
+                # 在底圈让角折逐渐贴平，以闭合弧面连接杯底。折谷到折峰保留真实逆行段。
+                depth = smooth(f / .12) * (.46 + .54 * smooth(f / .72))
+                relief = s.relief * depth
+                if self.seen_edges:
+                    u, edge_relief, clearance = self.seen_edge(u, f, grow, join)
+                    # F49 在 x=480–515 px 只有很弱的反光。保留回折并让折唇贴近弧面。
+                    if .213 < s.q < .245:
+                        relief *= 1-.78*smooth((s.q-.213)/.006)*smooth((.245-s.q)/.006)
+                    # 同一 F122 侧光下，左端四个像素行只见微弱的折缘；正前方保留已定位的强线。
+                    if abs(s.q-.50)<.062:
+                        relief *= 1-.80*smooth((.062-abs(s.q-.50))/.008)
+                    # 渲染折缘的反光斜率单独输出为表面法线；实际纸面仅随转角浅幅起伏。
+                    relief += edge_relief if optical else .25*edge_relief
+                    if inset:
+                        inset += .30*clearance
+                if inset:
+                    # 压叠处的内外可见面之间要容纳回折的纸层，白纸内衬才不会穿到外侧。
+                    inset += 1.6 * depth * s.bend_weight * max(0, CORNER_RELIEF_SPAN - self.skin)
+            else:
+                relief = s.relief * (1.58 if self.round else 1.48) * grow
             wall_inset = .80 * self.rw * f - relief
             initial = self.d.xy(f, u, wall_inset + inset)
             contact = self.lip_point(s, -132, back=inset > 0)
@@ -252,7 +359,16 @@ class Form:
             # 压褶留下宽缓的局部压痕，管的外包仍为实测宽厚。
             travel = (degree + 132) / 474
             roll = 1 - .31 * smooth((travel - .78) / .22)
-            if back:
+            if self.corner_cup:
+                # 杯壁向上进入卷管的内下象限，再向上、向外绕卷。外壁连续接管的内圈，
+                # 内衬连续接管的外圈，两面到口沿仍按真实纸厚分开。
+                a = math.radians(96 - degree)
+                # 转过最低点后把下一圈收入至少一个纸厚，给杯壁接入的纸头留出位置。
+                angle_travel = degree + 132
+                wrap_inset = self.skin / (self.rw / 2) + .065
+                roll = 1 - wrap_inset * smooth((angle_travel - 318) / 34) - .065 * smooth((angle_travel - 360) / 114)
+            inner_wrap = not back if self.corner_cup else back
+            if inner_wrap:
                 roll -= self.skin / (self.rw / 2)
             crimp = s.lip_crimp
             wave = .110 * math.sin(TAU * (3 * s.q + .12)) + .060 * math.sin(TAU * (7 * s.q + .46)) + .135 * crimp
@@ -260,7 +376,15 @@ class Form:
             radius = self.rw * .502
             half_h = self.rh * .504
             inset = self.rw / 2 - oval - radius * roll * math.cos(a)
-            x, y = d.xy(1, s.q + s.gather, inset)
+            if self.corner_cup:
+                # 管的最外母线严格沿照片测得的圆角，轻微起伏留在高度和内侧弧面。
+                inset = self.rw / 2 * (1 - roll * math.cos(a)) - .24 * oval * math.sin(a)**2
+                wave *= .48
+            mouth = s.q + s.gather
+            if self.seen_edges:
+                # 已定位的折缘在卷边的接线处继续单调排列，避免靠口一段突然拐回旧位置。
+                mouth = self.seen_edge(mouth,1,1,1)[0]
+            x, y = d.xy(1, mouth, inset)
             return x, y, d.height - half_h + wave + half_h * roll * math.sin(a) * (1 - .025 * crimp)
         travel = (degree + 108) / 448
         # 一整圈以上的卷纸，末端回收入管；返回的一层是同一条纸的另一面。
@@ -304,6 +428,7 @@ class Form:
                 if s.sharp and name in ("Interior", "Exterior"):
                     result.sharp_edges.add((a, a + n))
         self.patches.append(result)
+        return result
 
     def disk(self, name, material, edge, up):
         result = Patch(name, material)
@@ -333,6 +458,8 @@ class Form:
         curl_angles = sorted(set([-108 + 448 * i / 49 for i in range(50)] + [-90, 0, 90, 180, 270]))
         if not self.box:
             curl_angles = sorted(set([-132 + 474 * i / 40 for i in range(41)] + [-90, 0, 90, 180, 270]))
+        if self.corner_cup:
+            curl_angles = sorted(set(curl_angles + [-84, 6, 96, 186, 276]))
         outside = [self.row(lambda s:self.lip_point(s, a)) for a in curl_angles]
         inside = [self.row(lambda s:self.lip_point(s, a, True)) for a in reversed(curl_angles)]
         inner = [self.row(lambda s:self.wall_point(s, f, self.skin)) for f in reversed(levels[1:])]
@@ -343,7 +470,10 @@ class Form:
         floor = self.row(lambda s:bottom(s, 3.3, self.skin * 2.4))
         self.disk("Underside", "PaperExterior", underside, False)
         self.strip("Foot", "PaperExterior", [underside, outer[0]])
-        self.strip("Exterior", "PaperExterior", [*outer, outside[0]], "wall")
+        exterior = self.strip("Exterior", "PaperExterior", [*outer, outside[0]], "wall")
+        if self.seen_edges:
+            exterior.optical_points = [self.wall_point(s,f,optical=True) for f in levels for s in self.st]
+            exterior.optical_points.extend(outside[0])
         self.strip("Rim", "RolledEdge", outside + inside)
         if not self.box:
             # 内壁折向平底时有连续弧面，反光条在此自然转弯。过渡半径仅用于外观。
@@ -366,9 +496,9 @@ class Form:
             return [(min(p[i] for p in v), max(p[i] for p in v)) for i in (0, 1)]
         bottom_bounds, top_bounds = bounds(base), bounds(top)
         peak = max(p[2] for p in top)
-        for patch in self.patches:
+        def fitted(points):
             adjusted = []
-            for x, y, z in patch.points:
+            for x, y, z in points:
                 f = smooth(z / (self.d.height * .85))
                 xy = []
                 for i, c in enumerate((x, y)):
@@ -377,4 +507,8 @@ class Form:
                         return (c - (hi + lo) / 2) * size[i] / (hi - lo)
                     xy.append(mix(calibrate(self.d.base, bottom_bounds), calibrate(self.d.top, top_bounds), f))
                 adjusted.append((*xy, z * self.d.height / peak))
-            patch.points = adjusted
+            return adjusted
+        for patch in self.patches:
+            patch.points = fitted(patch.points)
+            if patch.optical_points:
+                patch.optical_points = fitted(patch.optical_points)

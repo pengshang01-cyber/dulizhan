@@ -598,5 +598,15 @@
     "name": "m19-rectangular-box",
     "path": "/products/cake-boxes/rectangular-coated-paper-boxes/",
     "milestones": ["M19"]
+  },
+  {
+    "name": "square-body",
+    "path": "/zh/products/rolled-rim-baking-cups/pet-coated-square-rolled-rim-cups/",
+    "milestones": ["M21"]
+  },
+  {
+    "name": "rectangular-body",
+    "path": "/products/rolled-rim-baking-cups/pet-coated-rectangular-rolled-rim-cups/",
+    "milestones": ["M21"]
   }
 ]

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="280" viewBox="0 0 860 280" role="img" aria-labelledby="heading description">
+  <title id="heading">方杯沿两条相对直边中点展开后的量尺端点</title>
+  <desc id="description">从左到右依次是裁切边 A、起卷处 B、底折 C、底折 D、起卷处 E、裁切边 F。B 到 E 包含两段直壁，C 到 D 只量杯底。</desc>
+  <rect width="860" height="280" fill="#faf7f1"/>
+  <g font-family="Microsoft YaHei, sans-serif" fill="#30271f" text-anchor="middle">
+    <text x="430" y="36" font-size="23">方杯展平 · 一条直边的中点到对边的中点</text>
+    <g stroke="#81786f">
+      <path fill="#e7cfb1" d="M45 97h65v42H45z M750 97h65v42h-65z"/>
+      <path fill="#cfe1de" d="M110 97h160v42H110z M590 97h160v42H590z"/>
+      <path fill="white" d="M270 97h320v42H270z"/>
+    </g>
+    <g font-size="15"><text x="77" y="123">卷边</text><text x="190" y="123">侧壁</text><text x="430" y="123">杯底</text><text x="670" y="123">侧壁</text><text x="782" y="123">卷边</text></g>
+    <g font-size="19" font-weight="bold"><text x="45" y="86">A</text><text x="110" y="86">B</text><text x="270" y="86">C</text><text x="590" y="86">D</text><text x="750" y="86">E</text><text x="815" y="86">F</text></g>
+    <path d="M110 157v10h640v-10" fill="none" stroke="#246460" stroke-width="2"/>
+    <text x="430" y="188" fill="#246460" font-size="17">① B 到 E · 侧壁 + 杯底 + 侧壁</text>
+    <path d="M270 199v10h320v-10" fill="none" stroke="#8e492d" stroke-width="2"/>
+    <text x="430" y="231" fill="#8e492d" font-size="17">② C 到 D · 两条底折之间</text>
+    <text x="430" y="265" font-size="14" fill="#675a49">示意图只用来确认端点。纸面朝上，尺子沿同一条直线。</text>
+  </g>
+</svg>

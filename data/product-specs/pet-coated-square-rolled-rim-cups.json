@@ -44,11 +44,13 @@
           },
           "baseCornerRadiusMm": {
             "status": "missing",
-            "value": null
+            "value": null,
+            "note": "工厂本轮跳过成杯外圆角量测，见 docs/reviews/M21/measure-request.md。"
           },
           "topCornerRadiusMm": {
             "status": "missing",
-            "value": null
+            "value": null,
+            "note": "工厂本轮跳过成杯外圆角量测，见 docs/reviews/M21/measure-request.md。"
           }
         },
         "pleatCount": {
@@ -131,12 +133,27 @@
             }
           ],
           "source": "workbook-67"
+        },
+        "pleatsPerCorner": {
+          "status": "verified",
+          "value": 5,
+          "source": "factory-corner-count-m19"
+        },
+        "pleatDirectionTopView": {
+          "status": "missing",
+          "value": null,
+          "note": "仅长方杯核实了俯视叠向，方杯未实测。"
         }
       },
       "hasLid": {
         "status": "verified",
         "value": true,
-        "source": "workbook-67"
+        "source": "m21-square-lid-match"
+      },
+      "seatedHeightMm": {
+        "status": "verified",
+        "value": 52,
+        "source": "m21-square-lid-seated"
       },
       "lid": {
         "geometry": {
@@ -151,12 +168,14 @@
             "source": "workbook-71"
           },
           "topLengthMm": {
-            "status": "missing",
-            "value": null
+            "status": "verified",
+            "value": 74,
+            "source": "m21-square-lid-top"
           },
           "topWidthMm": {
-            "status": "missing",
-            "value": null
+            "status": "verified",
+            "value": 74,
+            "source": "m21-square-lid-top"
           },
           "heightMm": {
             "status": "verified",
@@ -245,6 +264,45 @@
           ],
           "source": "workbook-71"
         }
+      },
+      "forming": {
+        "outerWallAtStraightMm": {
+          "squareSide": {
+            "status": "verified",
+            "value": 33,
+            "source": "m21-factory-remeasurement"
+          }
+        },
+        "rimPaperAtStraightMm": {
+          "squareSide": {
+            "status": "verified",
+            "value": 10,
+            "source": "m21-factory-remeasurement"
+          }
+        },
+        "samplesSharingMold": {
+          "status": "verified",
+          "value": ["square-lid", "square-natural"],
+          "source": "m21-factory-measurements"
+        },
+        "paperStocks": {
+          "status": "verified",
+          "value": ["natural", "white"],
+          "source": "m21-factory-measurements"
+        },
+        "printSide": {
+          "status": "verified",
+          "value": "outside",
+          "source": "m21-factory-measurements"
+        },
+        "outerCutBoundsMm": {
+          "status": "verified",
+          "value": {
+            "length": 161,
+            "width": 161
+          },
+          "source": "m21-factory-cutting-die"
+        }
       }
     }
   ],
@@ -268,8 +326,39 @@
         "note": "网站色板用于视觉参考，未提供经核准的色值"
       },
       "display": {
-        "hex": "#cececc",
-        "reference": "标准实拍 05 精修，去背景主体算术平均"
+        "hex": "#b59767",
+        "reference": "方杯 F49、F122 平直内外壁的漫反射区；以 F153 未印白纸校正色偏并保留白参考原始亮度，在共用虚拟棚灯和曝光下拟合显示材质 RGB。内外同用本色原纸。取样位置及与渲染的 ΔE00 见 scripts/blender/m21_color_check.py。"
+      },
+      "liningDisplay": {
+        "hex": "#b59767",
+        "reference": "方杯 F49、F122 平直内外壁的漫反射区；以 F153 未印白纸校正色偏并保留白参考原始亮度，在共用虚拟棚灯和曝光下拟合显示材质 RGB。内外同用本色原纸。取样位置及与渲染的 ΔE00 见 scripts/blender/m21_color_check.py。"
+      }
+    },
+    {
+      "name": {
+        "status": "verified",
+        "value": {
+          "en": "White paper",
+          "zh": "白色原纸"
+        },
+        "source": "m21-factory-measurements"
+      },
+      "code": {
+        "status": "missing",
+        "value": null
+      },
+      "hex": {
+        "status": "missing",
+        "value": null,
+        "note": "工厂未提供标准色号或核准的 HEX。"
+      },
+      "display": {
+        "hex": "#c4c4c4",
+        "reference": "来自长方杯白底印粉 F153 的未印白纸内壁。保留原亮度校正色偏（RGB 170/172/169 对应中性 171），在统一虚拟棚灯与曝光下拟合白纸材质。独立白色款引用同一白纸参考，未另有实拍校验。见 scripts/blender/m21_color_check.py。"
+      },
+      "liningDisplay": {
+        "hex": "#c4c4c4",
+        "reference": "来自长方杯白底印粉 F153 的未印白纸内壁。保留原亮度校正色偏（RGB 170/172/169 对应中性 171），在统一虚拟棚灯与曝光下拟合白纸材质。独立白色款引用同一白纸参考，未另有实拍校验。见 scripts/blender/m21_color_check.py。"
       }
     }
   ],
@@ -277,8 +366,9 @@
     {
       "part": "body",
       "available": {
-        "status": "pending",
-        "value": null
+        "status": "verified",
+        "value": true,
+        "source": "m21-factory-measurements"
       },
       "maxColors": {
         "status": "pending",
@@ -454,18 +544,38 @@
       "number": "12",
       "angle": "rotation",
       "files": {
-        "status": "missing",
+        "status": "pending",
         "value": null,
-        "note": "现有实拍无可核实的完整、有序一圈帧列或视频"
+        "note": "已有 M21 转台视频，起始角度与完整一圈仍待核对，见 docs/reviews/M21.md。"
       }
     }
   ],
   "rotation": {
     "status": "missing",
     "value": null,
-    "note": "工厂确认没有原视频或有编号的完整一圈帧，改用现有多角度实拍"
+    "note": "M21 已收到转台视频，尚无经过等角校核的 24 张网页旋转帧。"
   },
   "sources": [
+    {
+      "id": "m21-square-lid-seated",
+      "kind": "measurement",
+      "reference": "工厂实测 M21 第三轮。透明 PET 配盖（规格表第 93 行）扣紧在方杯上，杯底平放，从台面垂直量至盖顶最高点为 52 mm。"
+    },
+    {
+      "id": "m21-square-lid-top",
+      "kind": "measurement",
+      "reference": "工厂实测 M21 第三轮。从拆下的方杯透明配盖正上方测量顶面平直段，量点为两侧开始向下弯的地方。"
+    },
+    {
+      "id": "m21-factory-remeasurement",
+      "kind": "measurement",
+      "reference": "2026-12-01 工厂重新测量方杯，在直边正中用软尺贴完整杯子的外壁，从杯底边缘量到卷边下沿。卷边另摊平，从纸带与杯壁之间的折痕量到裁切边。工厂确认采用手量值，保留与刀模的差数做效果图。未取得本轮带尺原照。此前的纸片读数作废。"
+    },
+    {
+      "id": "m21-square-lid-match",
+      "kind": "measurement",
+      "reference": "M21 第三轮工厂认样：带盖方杯视频中的透明盖为 Sheet1 第 93 行 PET 配盖，原表尺寸来源 workbook-71。"
+    },
     {
       "id": "factory-measurements-2026-11-27",
       "kind": "measurement",
@@ -535,6 +645,16 @@
       "id": "factory-corner-count-m19",
       "kind": "measurement",
       "reference": "工厂第二轮核对实物，四个圆角各五道压褶，四条直边平整。标准拍摄 01、05、07 号。"
+    },
+    {
+      "id": "m21-factory-measurements",
+      "kind": "measurement",
+      "reference": "docs/reviews/M21/measure-request.md · 2026-11-30 厂方 S1–S4。带盖、本色样杯的杯身均与 M18 同模。方杯用本色或白色原纸，常规外印；S2 两处圆角未量。方杯视频与帧号见 docs/reviews/M21.md。"
+    },
+    {
+      "id": "m21-factory-cutting-die",
+      "kind": "spec-sheet",
+      "reference": "工厂《正方形++长方形卷口杯刀膜(1).pdf》第 1 页；SHA-256 2be312d25f26844bd8269968129f2d0d1175f455762c7da0cf4c45408ac6fd88。外长、外宽取黑色闭合裁切路径中心线包围盒，按 72 pt/in 换算。黑色外框准确，蓝色内框可调整。见 docs/reviews/M21.md。"
     }
   ],
   "modelAppearance": {
@@ -542,8 +662,65 @@
       "en": "Natural kraft",
       "zh": "本色"
     },
-    "note": "显示色来自照片，非色号。标准套图取去背景后的主体像素算术平均，图册色样取独立样杯的未印刷部位。 圆角轮廓比例参考 03 俯视与 04 仰视，仅供建模。",
-    "topCornerFraction": 0.23,
-    "baseCornerFraction": 0.18
+    "note": "照片测得，非实测。M18 03 俯视按杯口 85 mm、04 仰视按杯底 65 mm 定标；四角中值用于杯身展示，范围包括轮廓定位变化。原纸显示色来自 M21 视频内壁，详情见颜色记录。",
+    "cornerRadiusMm": {
+      "top": {
+        "value": 24.8,
+        "rangeMm": [23.3, 25.95],
+        "source": "photo-03"
+      },
+      "base": {
+        "value": 13.5,
+        "rangeMm": [12.35, 14.8],
+        "source": "photo-04"
+      }
+    }
+  },
+  "blank": {
+    "variant": "65x65x35",
+    "shape": "rounded-square",
+    "lengthMm": {
+      "value": 161,
+      "status": "verified",
+      "source": "m21-factory-cutting-die"
+    },
+    "widthMm": {
+      "value": 161,
+      "status": "verified",
+      "source": "m21-factory-cutting-die"
+    },
+    "cutPathMm": [
+      ["M", 62.1058, 160.57],
+      ["C", 61.6994, 160.1692, 61.2987, 159.7766, 60.9092, 159.3984],
+      ["C", 45.5478, 158.4544, 31.0695, 151.9054, 20.0836, 140.9199],
+      ["C", 9.0978, 129.9341, 2.5492, 115.4557, 1.6051, 100.094],
+      ["C", 1.227, 99.7052, 0.834, 99.3041, 0.4336, 98.8977],
+      ["L", 0.0, 98.4578],
+      ["L", 0.1199, 59.7521],
+      ["L", 1.8126, 58.4122],
+      ["C", 3.2752, 44.0115, 9.749, 30.4236, 20.0865, 20.0861],
+      ["C", 30.4236, 9.7487, 44.0115, 3.2752, 58.4122, 1.8122],
+      ["L", 59.7521, 0.1199],
+      ["L", 98.4582, 0.0],
+      ["L", 98.8981, 0.4336],
+      ["C", 99.3041, 0.8343, 99.7052, 1.227, 100.094, 1.6051],
+      ["C", 130.8365, 3.4957, 156.0826, 27.77, 159.191, 58.4122],
+      ["L", 160.8836, 59.7521],
+      ["L", 161.0039, 98.4578],
+      ["L", 160.57, 98.8977],
+      ["C", 160.1692, 99.3041, 159.7766, 99.7052, 159.3984, 100.094],
+      ["C", 157.5079, 130.8368, 133.2336, 156.0826, 102.5913, 159.1913],
+      ["L", 101.2515, 160.8843],
+      ["L", 62.5457, 161.0035],
+      ["L", 62.1058, 160.57],
+      ["Z"]
+    ],
+    "printSide": {
+      "status": "verified",
+      "value": "outside",
+      "source": "m21-factory-measurements"
+    },
+    "registrationStatus": "pending",
+    "previewLayout": "keep-measured-lengths"
   }
 }

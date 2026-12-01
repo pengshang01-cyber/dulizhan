@@ -22,6 +22,9 @@ const photos = available
 const comparison = available.find((view) => view.sizeComparison);
 const images = comparison ? [...photos, comparison] : photos;
 const { colors, variants } = modelOptions(spec, locale);
+const hasStackPhoto = spec.photos.some(
+  (photo) => photo.angle === "stack" && photo.files.status === "verified",
+);
 const posterAlt = t("model.poster", locale, { product: title });
 const media = [
   { src: poster, alt: posterAlt, label: t("model.tab", locale) },
@@ -30,13 +33,21 @@ const media = [
     alt: confirmedLocalized(view.alt, locale) ?? title,
     label: view.sizeComparison
       ? t("products.sizeComparison", locale)
-      : t(i === 0 ? "model.photo" : "model.stack", locale),
+      : t(
+          i === 0
+            ? "model.photo"
+            : hasStackPhoto
+              ? "model.stack"
+              : "model.anotherAngle",
+          locale,
+        ),
   })),
 ];
 ---
 
 <article
   data-model-gallery
+  data-model-shape={spec.shape}
   data-status="poster"
   data-load-error={t("model.fallback", locale)}
   data-ar-error={t("model.arFailed", locale)}
@@ -190,13 +201,36 @@ const media = [
             class="min-h-10 rounded-control border border-line bg-white px-2 text-sm text-ink"
           >
             {colors.map((c) => (
-              <option value={c.hex} selected={c.selected}>
+              <option
+                value={c.hex}
+                data-lining={c.liningHex}
+                selected={c.selected}
+              >
                 {c.label}
               </option>
             ))}
           </select>
         </label>
       )}
+      {spec.shape === "square-rolled-rim" &&
+        spec.variants.some((v) => v.hasLid.value) && (
+          <label
+            hidden
+            class="grid min-w-0 gap-1 text-xs font-semibold text-ink-soft"
+          >
+            {t("model.lid", locale)}
+            <select
+              data-model-lid
+              class="min-h-10 rounded-control border border-line bg-white px-2 text-sm text-ink"
+            >
+              <option value="closed">{t("model.lidClosed", locale)}</option>
+              <option value="open">{t("model.lidOpen", locale)}</option>
+              <option value="hidden" selected>
+                {t("model.lidHidden", locale)}
+              </option>
+            </select>
+          </label>
+        )}
     </div>
     <a
       data-model-quicklook

@@ -16,6 +16,8 @@ interface Primitive {
   material: number;
 }
 interface Document {
+  scenes: { nodes: number[] }[];
+  scene?: number;
   extensionsRequired: string[];
   bufferViews: {
     byteOffset?: number;
@@ -34,19 +36,23 @@ interface Document {
     mesh?: number;
     children?: number[];
     translation?: number[];
+    rotation?: number[];
+    scale?: number[];
+    matrix?: number[];
     extras?: { surface: string; uvLayout: string };
   }[];
   meshes: { name: string; primitives: Primitive[] }[];
   images: { bufferView: number; mimeType: string }[];
   materials: {
     name: string;
-    normalTexture?: { texCoord: number };
+    normalTexture?: { texCoord: number; scale?: number };
     pbrMetallicRoughness: {
       baseColorFactor?: number[];
       roughnessFactor?: number;
       metallicFactor?: number;
     };
     extensions?: {
+      KHR_materials_transmission?: { transmissionFactor?: number };
       KHR_materials_clearcoat?: {
         clearcoatFactor?: number;
         clearcoatRoughnessFactor?: number;
@@ -96,8 +102,12 @@ export async function readModel(path: string) {
   const surfaces = new Map<string, Surface>();
   for (const mesh of gltf.meshes) {
     const prim = mesh.primitives[0];
-    const floats = (name: string) =>
-      new Float32Array(buffer(prim.attributes[name]));
+    const floats = (name: string) => {
+      const index = prim.attributes[name];
+      return index === undefined
+        ? new Float32Array()
+        : new Float32Array(buffer(index));
+    };
     const ind = buffer(prim.indices);
     surfaces.set(mesh.name, {
       name: mesh.name,
@@ -138,6 +148,85 @@ export function bounds(p: Float32Array, atHeight?: number) {
     top: hi[1] * 1000,
   };
 }
+
+/** 在俯视投影中，用两条直边与 45° 对角支撑线之差 (2 − √2)R 反算四处外圆角。 */
+export function cornerRadiiMm(surface: Surface, atHeight?: number) {
+  const p = surface.positions;
+  return [
+    [1, 1],
+    [1, -1],
+    [-1, 1],
+    [-1, -1],
+  ].map(([sx, sz]) => {
+    let sideX = -Infinity,
+      sideZ = -Infinity,
+      diagonal = -Infinity;
+    for (let i = 0; i < p.length; i += 3) {
+      if (atHeight !== undefined && Math.abs(p[i + 1] - atHeight) > 1e-6)
+        continue;
+      const x = sx * p[i],
+        z = sz * p[i + 2];
+      sideX = Math.max(sideX, x);
+      sideZ = Math.max(sideZ, z);
+      diagonal = Math.max(diagonal, x + z);
+    }
+    return ((sideX + sideZ - diagonal) * 1000) / (2 - Math.SQRT2);
+  });
+}
+
+/** 水平面切过两侧三角形，检查内衬是否穿出印刷外壁。封闭网格也可能局部穿插。 */
+export function wallCrossingsAtHeight(
+  exterior: Surface,
+  lining: Surface,
+  height: number,
+) {
+  type Point = [number, number];
+  function cuts(surface: Surface) {
+    const { positions: p, indices } = surface;
+    const segments: [Point, Point][] = [];
+    for (let i = 0; i < indices.length; i += 3) {
+      const points: Point[] = [];
+      for (let j = 0; j < 3; j++) {
+        const a = 3 * indices[i + j],
+          b = 3 * indices[i + ((j + 1) % 3)];
+        if (p[a + 1] > height === p[b + 1] > height) continue;
+        const t = (height - p[a + 1]) / (p[b + 1] - p[a + 1]);
+        points.push([
+          p[a] + t * (p[b] - p[a]),
+          p[a + 2] + t * (p[b + 2] - p[a + 2]),
+        ]);
+      }
+      if (points.length === 2) segments.push([points[0], points[1]]);
+    }
+    return segments;
+  }
+  function side(a: Point, b: Point, p: Point) {
+    return (b[0] - a[0]) * (p[1] - a[1]) - (b[1] - a[1]) * (p[0] - a[0]);
+  }
+  // 共用的卷管接线会切出同一个端点。按网格焊接精度排除数值舍入导致的接触。
+  function across(a: Point, b: Point, c: Point, d: Point, tolerance: number) {
+    const x = side(a, b, c),
+      y = side(a, b, d);
+    return (
+      (x > tolerance && y < -tolerance) || (y > tolerance && x < -tolerance)
+    );
+  }
+  const outer = cuts(exterior),
+    inner = cuts(lining);
+  if (!outer.length || !inner.length)
+    throw new Error("Wall section misses the paper");
+  let crossings = 0;
+  for (const [a, b] of outer) {
+    const tolerance = 1e-7 * Math.hypot(b[0] - a[0], b[1] - a[1]);
+    for (const [c, d] of inner)
+      if (
+        across(a, b, c, d, tolerance) &&
+        across(c, d, a, b, 1e-7 * Math.hypot(d[0] - c[0], d[1] - c[1]))
+      )
+        crossings++;
+  }
+  return crossings;
+}
 const pointKey = (p: Float32Array, i: number) =>
   [p[i], p[i + 1], p[i + 2]].map((x) => Math.round(x * 1e7)).join("/");
 /** Count physical edge uses after welding the render-only seams for normals and UVs. */
@@ -170,7 +259,8 @@ export function edgeUses(surfaces: Surface[]) {
 export function foldedSection(
   surface: Surface,
   height: number,
-  cornerCenter = 0,
+  centerX = 0,
+  centerZ = centerX,
 ) {
   const { positions: p, indices } = surface;
   const levels = new Set<number>();
@@ -204,14 +294,14 @@ export function foldedSection(
   let current = first,
     last = "";
   // 相对于当前圆角的圆心测量切向位移，平边沿其直线方向测量。
-  const outside = (v: number) =>
-    v - Math.max(-cornerCenter, Math.min(cornerCenter, v));
+  const outside = (v: number, center: number) =>
+    v - Math.max(-center, Math.min(center, v));
   do {
     const next = [...graph.get(current)!].find((k) => k !== last)!;
     const [x, z] = points.get(current)!,
       [nx, nz] = points.get(next)!;
-    const rx = outside((x + nx) / 2),
-      rz = outside((z + nz) / 2);
+    const rx = outside((x + nx) / 2, centerX),
+      rz = outside((z + nz) / 2, centerZ);
     increments.push(((nz - z) * rx - (nx - x) * rz) / (rx * rx + rz * rz));
     phases.push(Math.atan2(z, x));
     outline.push([x, z]);
@@ -234,18 +324,57 @@ export function foldedSection(
   );
   const corners = [0, 0, 0, 0];
   let flatFolds = 0;
-  if (cornerCenter) {
+  let clockwiseFolds = 0;
+  const foldDepthsMm: number[] = [];
+  if (centerX && centerZ) {
     for (const index of peaks) {
       const [x, z] = outline[index];
-      if (Math.abs(x) <= cornerCenter || Math.abs(z) <= cornerCenter)
+      if (Math.abs(x) <= centerX || Math.abs(z) <= centerZ) {
         flatFolds++;
-      else corners[(x < 0 ? 1 : 0) + (z < 0 ? 2 : 0)]++;
+        continue;
+      }
+      corners[(x < 0 ? 1 : 0) + (z < 0 ? 2 : 0)]++;
+      let end = (index + 1) % outline.length;
+      while (end !== index && backwards[end]) end = (end + 1) % outline.length;
+      const [ex, ez] = outline[end];
+      const ax = outside(x, centerX),
+        az = outside(z, centerZ);
+      const bx = outside(ex, centerX),
+        bz = outside(ez, centerZ);
+      // 通过回折的角平分线量同一条径向线上最外层、最内层的间距，消除圆角自身的曲率。
+      const originX = Math.sign(x) * centerX,
+        originZ = Math.sign(z) * centerZ;
+      const dx = ax / Math.hypot(ax, az) + bx / Math.hypot(bx, bz);
+      const dz = az / Math.hypot(ax, az) + bz / Math.hypot(bx, bz);
+      const length = Math.hypot(dx, dz);
+      const hits: number[] = [];
+      for (let i = 0; i < outline.length; i++) {
+        const [x0, z0] = outline[i],
+          [x1, z1] = outline[(i + 1) % outline.length];
+        const a = (x0 - originX) * dz - (z0 - originZ) * dx;
+        const b = (x1 - originX) * dz - (z1 - originZ) * dx;
+        if (a > 0 === b > 0) continue;
+        const t = a / (a - b);
+        const radius =
+          ((x0 - originX + t * (x1 - x0)) * dx +
+            (z0 - originZ + t * (z1 - z0)) * dz) /
+          length;
+        if (radius > 0) hits.push(radius);
+      }
+      if (hits.length >= 3)
+        foldDepthsMm.push((Math.max(...hits) - Math.min(...hits)) * 1000);
+      // 从靠内的折谷指向外层折峰；俯视 glTF 时，+X 向右、+Z 向下。
+      const cross = ax * bz - az * bx;
+      if ((Math.hypot(ax, az) < Math.hypot(bx, bz) ? cross : -cross) > 0)
+        clockwiseFolds++;
     }
   }
   return {
     heightMm: y * 1000,
     corners,
     flatFolds,
+    clockwiseFolds,
+    foldDepthsMm,
     folds: crests.length,
     minPitch: Math.min(...pitches),
     maxPitch: Math.max(...pitches),

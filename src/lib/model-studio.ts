@@ -3,9 +3,8 @@ import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
 import { MeshoptDecoder } from "three/addons/libs/meshopt_decoder.module.js";
 import { TrackballControls } from "three/addons/controls/TrackballControls.js";
 import { RoomEnvironment } from "three/addons/environments/RoomEnvironment.js";
+import { removableLid, type LidPosition } from "./model-lid";
 
-// 45° azimuth and 45° elevation. The catalogue poster uses the same reset pose.
-const initialView = new THREE.Vector3(1, Math.SQRT2, 1).normalize();
 const vertical = new THREE.Vector3(0, 1, 0);
 function disposeModel(model: THREE.Object3D) {
   const materials = new Set<THREE.Material>(),
@@ -24,7 +23,17 @@ function disposeModel(model: THREE.Object3D) {
   materials.forEach((m) => m.dispose());
   textures.forEach((t) => t.dispose());
 }
-export function createStudio(canvas: HTMLCanvasElement) {
+export function createStudio(canvas: HTMLCanvasElement, shape?: string) {
+  const paperCup =
+    shape === "square-rolled-rim" || shape === "rectangular-rolled-rim";
+  // 方杯 F49 与长方杯 F153 的斜俯机位能同时看清外壁和杯口。封面与复位共用此视角。
+  const initialView = paperCup
+    ? new THREE.Vector3().setFromSphericalCoords(
+        1,
+        THREE.MathUtils.degToRad(shape === "square-rolled-rim" ? 56 : 64),
+        THREE.MathUtils.degToRad(shape === "square-rolled-rim" ? 41 : 37),
+      )
+    : new THREE.Vector3(1, Math.SQRT2, 1).normalize();
   const renderer = new THREE.WebGLRenderer({
     canvas,
     antialias: true,
@@ -32,7 +41,9 @@ export function createStudio(canvas: HTMLCanvasElement) {
     powerPreference: "low-power",
   });
   renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
-  renderer.toneMapping = THREE.ACESFilmicToneMapping;
+  renderer.toneMapping = paperCup
+    ? THREE.NeutralToneMapping
+    : THREE.ACESFilmicToneMapping;
   renderer.toneMappingExposure = 0.94;
   renderer.shadowMap.enabled = true;
   renderer.shadowMap.type = THREE.PCFShadowMap;
@@ -43,7 +54,9 @@ export function createStudio(canvas: HTMLCanvasElement) {
   // 影棚条形柔光箱与低位反光板让卷管与内壁随旋转掠过高光。与背景一起预滤成一个环境贴图。
   const stripGeometry = new THREE.PlaneGeometry();
   const stripMaterial = new THREE.MeshBasicMaterial({
-    color: new THREE.Color(15.5, 15.0, 14.3),
+    color: paperCup
+      ? new THREE.Color(5, 5, 5)
+      : new THREE.Color(15.5, 15.0, 14.3),
     side: THREE.DoubleSide,
   });
   for (const [x, y, z, w, h] of [
@@ -59,16 +72,26 @@ export function createStudio(canvas: HTMLCanvasElement) {
   }
   const env = pmrem.fromScene(room, 0.012);
   scene.environment = env.texture;
-  scene.environmentIntensity = 0.58;
+  scene.environmentIntensity = paperCup ? 0.33 : 0.58;
   room.dispose();
   pmrem.dispose();
-  const ambient = new THREE.HemisphereLight(0xfffaf3, 0xf9f7f3, 0.82);
-  const light = new THREE.DirectionalLight(0xfff7eb, 2.05);
+  const ambient = new THREE.HemisphereLight(
+    0xfffaf3,
+    0xf9f7f3,
+    paperCup ? 1 : 0.82,
+  );
+  const light = new THREE.DirectionalLight(
+    paperCup ? 0xffffff : 0xfff7eb,
+    paperCup ? 1.65 : 2.05,
+  );
   light.castShadow = true;
   light.shadow.mapSize.set(1024, 1024);
   light.shadow.normalBias = 0.0001;
-  const fill = new THREE.DirectionalLight(0xe7f1ff, 0.55);
-  fill.position.set(2.4, 1.5, -2.8);
+  const fill = new THREE.DirectionalLight(
+    paperCup ? 0xffffff : 0xe7f1ff,
+    paperCup ? 0.82 : 0.55,
+  );
+  fill.position.set(2.4, 1.5, paperCup ? 3.4 : -2.8);
   // 模拟影棚下方白色反光板，转到底部时仍可分辨白纸与卷起的脚边。
   const bounce = new THREE.DirectionalLight(0xfffcf7, 1.45);
   bounce.position.set(-0.32, -2.8, 0.38);
@@ -104,6 +127,8 @@ export function createStudio(canvas: HTMLCanvasElement) {
   controls.keys.fill("");
   const loader = new GLTFLoader().setMeshoptDecoder(MeshoptDecoder);
   let model: THREE.Group | undefined;
+  let moveLid: ReturnType<typeof removableLid>;
+  let lidPosition: LidPosition = "hidden";
   let ticket = 0,
     frame = 0,
     engaged = false,
@@ -242,7 +267,29 @@ export function createStudio(canvas: HTMLCanvasElement) {
     }
     model = next;
     scene.add(model);
-    const bounds = new THREE.Box3().setFromObject(model);
+    moveLid = shape === "square-rolled-rim" ? removableLid(model) : undefined;
+    lidPosition = "hidden";
+    moveLid?.(lidPosition);
+    fitModel();
+    model.traverse((obj) => {
+      if (obj instanceof THREE.Mesh) {
+        obj.castShadow = !(
+          obj.material instanceof THREE.MeshPhysicalMaterial &&
+          obj.material.transmission > 0
+        );
+        obj.receiveShadow = true;
+      }
+    });
+    reset();
+    return true;
+  }
+  function fitModel() {
+    if (!model) return;
+    const body =
+      moveLid && lidPosition === "hidden"
+        ? model.getObjectByName("Body")
+        : undefined;
+    const bounds = new THREE.Box3().setFromObject(body ?? model);
     const size = bounds.getSize(new THREE.Vector3());
     const sphere = bounds.getBoundingSphere(new THREE.Sphere());
     focus = sphere.center.clone();
@@ -263,22 +310,34 @@ export function createStudio(canvas: HTMLCanvasElement) {
       far: span * 8,
     });
     light.shadow.camera.updateProjectionMatrix();
-    model.traverse((obj) => {
-      if (obj instanceof THREE.Mesh) {
-        obj.castShadow = true;
-        obj.receiveShadow = true;
-      }
-    });
     controls.minDistance = distance * 0.35;
     controls.maxDistance = distance * 3.7;
     shadow.scale.set(size.x * 1.55, size.z * 1.55, 1);
-    reset();
-    return true;
   }
-  function color(hex: string) {
+  function setLid(position: LidPosition) {
+    if (!moveLid || lidPosition === position) return;
+    const offset = camera.position.clone().sub(controls.target);
+    const previousDistance = distance;
+    moveLid(position);
+    lidPosition = position;
+    fitModel();
+    controls.target.copy(focus);
+    camera.position
+      .copy(focus)
+      .addScaledVector(offset, distance / previousDistance);
+    controls.update();
+    invalidate();
+  }
+  function color(hex: string, liningHex?: string) {
     model?.traverse((obj) => {
-      if (obj instanceof THREE.Mesh && obj.material.name === "PaperExterior")
-        obj.material.color.set(hex);
+      if (!(obj instanceof THREE.Mesh)) return;
+      const material = obj.material;
+      if (material.name === "PaperExterior") material.color.set(hex);
+      else if (
+        liningHex &&
+        (material.name === "PaperLining" || material.name === "RolledEdge")
+      )
+        material.color.set(liningHex);
     });
     invalidate();
   }
@@ -318,6 +377,10 @@ export function createStudio(canvas: HTMLCanvasElement) {
     reset,
     zoom,
     color,
+    get hasLid() {
+      return Boolean(moveLid);
+    },
+    setLid,
     setView,
     render,
     dispose,

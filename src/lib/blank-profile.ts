@@ -4,7 +4,8 @@ import {
   type ProductTechnicalSpec,
 } from "./product-technical-schema.ts";
 export function sheetProfile(spec: ProductTechnicalSpec): Sheet {
-  const b = spec.blank!;
+  const b = spec.blank;
+  if (b?.shape !== "circle") throw new Error("此排版器需要圆形纸片");
   const body = spec.variants.find((v) => v.id === b.variant)!.body;
   return {
     radius: b.zonesMm.rimEnd,

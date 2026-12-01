@@ -11,4 +11,5 @@ dist/
 docs/reviews/**/lighthouse/
 .lighthouseci/
 data-import/local/
+/data-import/video-frames/
 scripts/blender/__pycache__/

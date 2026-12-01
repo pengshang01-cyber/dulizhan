@@ -53,6 +53,10 @@ const packageOption = z.strictObject({
 const part = z.strictObject({
   geometry,
   pleatCount: fact(quantity),
+  pleatsPerCorner: fact(z.number().int().positive()).optional(),
+  pleatDirectionTopView: fact(
+    z.enum(["clockwise", "counterclockwise"]),
+  ).optional(),
   rimWidthMm: measurement,
   rimThicknessMm: measurement,
   paperThicknessMm: measurement,
@@ -111,41 +115,95 @@ const rotationFrame = z
   .string()
   .regex(/^\/product-media\/[a-z0-9-]+\/rotation\/\d{2}\.webp$/);
 
+const displayColor = z.strictObject({
+  hex: z.string().regex(/^#[0-9a-fA-F]{6}$/),
+  reference: text,
+});
+
+// 照片定标所得的外圆角只服务于外观模型，和 geometry 中工厂实测的半径分开。
+const photoRadius = z.strictObject({
+  value: positive,
+  rangeMm: z.tuple([positive, positive]),
+  source: id,
+});
+
+// 工厂的模具与用纸依据按规格登记。原片外接尺寸不足以推导成杯半径或可用的印刷展开图。
+const straightMidpoints = z.strictObject({
+  squareSide: measurement.optional(),
+  longSide: measurement.optional(),
+  shortSide: measurement.optional(),
+});
+const forming = z.strictObject({
+  samplesSharingMold: fact(z.array(id).min(2)),
+  paperStocks: fact(z.array(z.enum(["natural", "white"])).min(1)),
+  printSide: fact(z.enum(["outside", "inside"])),
+  outerCutBoundsMm: fact(z.strictObject({ length: positive, width: positive })),
+  rimPaperAtStraightMm: straightMidpoints.optional(),
+  outerWallAtStraightMm: straightMidpoints.optional(),
+  wallPaperAtStraightMm: straightMidpoints.optional(),
+  betweenRimStartsMm: straightMidpoints.optional(),
+  unrolledCutSpanMm: straightMidpoints.optional(),
+});
+
+const circleBlank = z.strictObject({
+  variant: id,
+  shape: z.literal("circle"),
+  diameterMm: measurement,
+  sectorStartsTurns: z.array(z.number().min(0).lt(1)).min(1),
+  zonesMm: z.strictObject({
+    bottomEnd: positive,
+    wallEnd: positive,
+    rimEnd: positive,
+  }),
+  printSide: z.strictObject({
+    value: z.enum(["outside", "inside"]),
+    status: z.enum(["pending", "confirmed"]),
+  }),
+  margins: z.strictObject({
+    bleedMm: nonNegative,
+    safetyMm: nonNegative,
+    status: z.enum(["pending", "confirmed"]),
+  }),
+});
+
+// 原始刀模以左上为毫米坐标原点，保留贝塞尔转接和刀口短直段。
+const xy = z.number();
+const dieCommand = z.union([
+  z.tuple([z.literal("M"), xy, xy]),
+  z.tuple([z.literal("L"), xy, xy]),
+  z.tuple([z.literal("C"), xy, xy, xy, xy, xy, xy]),
+  z.tuple([z.literal("Z")]),
+]);
+const cornerBlank = z.strictObject({
+  variant: id,
+  shape: z.enum(["rounded-square", "rounded-rectangle"]),
+  lengthMm: measurement,
+  widthMm: measurement,
+  cutPathMm: z.array(dieCommand).min(5),
+  printSide: fact(z.enum(["outside", "inside"])),
+  registrationStatus: z.enum(["pending", "verified"]),
+  previewLayout: z.literal("keep-measured-lengths").optional(),
+  registrationSource: id.optional(),
+});
+export type CornerBlank = z.infer<typeof cornerBlank>;
+
 export const productTechnicalSchema = z.strictObject({
   $schema: z.literal("./schema.json"),
   version: z.literal(1),
   slug: id,
   shape,
-  blank: z
-    .strictObject({
-      variant: id,
-      shape: z.literal("circle"),
-      diameterMm: measurement,
-      sectorStartsTurns: z.array(z.number().min(0).lt(1)).min(1),
-      zonesMm: z.strictObject({
-        bottomEnd: positive,
-        wallEnd: positive,
-        rimEnd: positive,
-      }),
-      printSide: z.strictObject({
-        value: z.enum(["outside", "inside"]),
-        status: z.enum(["pending", "confirmed"]),
-      }),
-      margins: z.strictObject({
-        bleedMm: nonNegative,
-        safetyMm: nonNegative,
-        status: z.enum(["pending", "confirmed"]),
-      }),
-    })
-    .optional(),
+  blank: z.discriminatedUnion("shape", [circleBlank, cornerBlank]).optional(),
   photographedVariant: fact(id),
   modelAppearance: z
     .strictObject({
       sampleColor: bilingual,
       note: text,
-      // 这两个比例记录俯视照片的轮廓，只用于展示，不写入 geometry 的实测半径。
+      // 缺少可定标轮廓的端面沿用已有外观比例；可量的端面使用下面带来源的毫米值。
       topCornerFraction: z.number().min(0).max(0.5).optional(),
       baseCornerFraction: z.number().min(0).max(0.5).optional(),
+      cornerRadiusMm: z
+        .strictObject({ top: photoRadius, base: photoRadius.optional() })
+        .optional(),
     })
     .optional(),
   variants: z
@@ -154,8 +212,10 @@ export const productTechnicalSchema = z.strictObject({
         id,
         label: bilingual,
         body: part,
+        forming: forming.optional(),
         hasLid: fact(z.boolean()),
         lid: part.nullable(),
+        seatedHeightMm: measurement.optional(),
       }),
     )
     .min(1),
@@ -164,12 +224,8 @@ export const productTechnicalSchema = z.strictObject({
       name: fact(bilingual),
       code: fact(text),
       hex: fact(z.string().regex(/^#[0-9a-fA-F]{6}$/)),
-      display: z
-        .strictObject({
-          hex: z.string().regex(/^#[0-9a-fA-F]{6}$/),
-          reference: text,
-        })
-        .optional(),
+      display: displayColor.optional(),
+      liningDisplay: displayColor.optional(),
     }),
   ),
   printAreas: z.array(
@@ -209,7 +265,27 @@ export function parseProductTechnicalSpec(input: unknown) {
   const ids = new Set(spec.variants.map(({ id }) => id));
   const photographed = verifiedValue(spec.photographedVariant);
   const frames = verifiedValue(spec.rotation);
-  if (spec.blank) {
+  const photoRadii = spec.modelAppearance?.cornerRadiusMm;
+  if (photoRadii) {
+    for (const entry of Object.values(photoRadii)) {
+      const [min, max] = entry.rangeMm;
+      if (
+        entry.value < min ||
+        entry.value > max ||
+        !spec.sources.some((s) => s.id === entry.source && s.kind === "photo")
+      )
+        throw new Error("外观圆角必须有照片来源且落在量测范围内：" + spec.slug);
+    }
+  }
+  for (const { body } of spec.variants) {
+    const perCorner = verifiedValue(body.pleatsPerCorner);
+    if (
+      perCorner !== undefined &&
+      verifiedValue(body.pleatCount) !== 4 * perCorner
+    )
+      throw new Error("四角的压褶数与总褶数不符：" + spec.slug);
+  }
+  if (spec.blank?.shape === "circle") {
     const b = spec.blank,
       v = spec.variants.find((v) => v.id === b.variant);
     const g = v?.body.geometry,
@@ -234,6 +310,55 @@ export function parseProductTechnicalSpec(input: unknown) {
       b.margins.bleedMm > outer
     )
       throw new Error("原料纸片与规格分区不符：" + spec.slug);
+  } else if (spec.blank) {
+    const b = spec.blank;
+    const v = spec.variants.find(({ id }) => id === b.variant);
+    const reference = verifiedValue(v?.forming?.outerCutBoundsMm);
+    const length = verifiedValue(b.lengthMm);
+    const width = verifiedValue(b.widthMm);
+    const path = b.cutPathMm;
+    if (b.previewLayout === "keep-measured-lengths") {
+      const straightSides =
+        b.shape === "rounded-square"
+          ? (["squareSide"] as const)
+          : (["longSide", "shortSide"] as const);
+      if (
+        straightSides.some(
+          (side) =>
+            !verifiedValue(v?.forming?.outerWallAtStraightMm?.[side]) ||
+            !verifiedValue(v?.forming?.rimPaperAtStraightMm?.[side]),
+        )
+      ) {
+        throw new Error("手量效果图缺少杯壁或卷边尺寸：" + spec.slug);
+      }
+    }
+    const starts = path.filter(([op]) => op === "M").length;
+    const closes = path.filter(([op]) => op === "Z").length;
+    if (
+      b.registrationStatus === "verified" &&
+      !spec.sources.some(
+        (s) => s.id === b.registrationSource && s.kind === "measurement",
+      )
+    ) {
+      throw new Error("整杯走纸配准须有工厂实测来源：" + spec.slug);
+    }
+    if (
+      !reference ||
+      !length ||
+      !width ||
+      length !== reference.length ||
+      width !== reference.width ||
+      (b.shape === "rounded-square"
+        ? spec.shape !== "square-rolled-rim" || length !== width
+        : spec.shape !== "rectangular-rolled-rim" || length <= width) ||
+      verifiedValue(b.printSide) !== verifiedValue(v?.forming?.printSide) ||
+      path[0]?.[0] !== "M" ||
+      path.at(-1)?.[0] !== "Z" ||
+      starts !== 1 ||
+      closes !== 1
+    ) {
+      throw new Error("裁切轮廓与规格资料不一致：" + spec.slug);
+    }
   }
   if (
     sources.size !== spec.sources.length ||

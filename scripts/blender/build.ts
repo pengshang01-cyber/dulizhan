@@ -19,6 +19,24 @@ const work = join(root, ".astro", "model-studio-blender");
 const input = join(root, "data", "product-specs");
 const only = process.argv.find((a) => a.startsWith("--only="))?.slice(7);
 if (only && !/^[a-z0-9-]+$/.test(only)) throw new Error("产品标识无效");
+function hasSeparateLid(doc: {
+  scene: number;
+  scenes: { nodes: number[] }[];
+  nodes: { name?: string; mesh?: number; children?: number[] }[];
+  meshes: { primitives: unknown[] }[];
+}) {
+  const roots = doc.scenes[doc.scene]?.nodes ?? [];
+  function hasMesh(i: number): boolean {
+    const node = doc.nodes[i];
+    return (
+      (node.mesh !== undefined &&
+        doc.meshes[node.mesh].primitives.length > 0) ||
+      (node.children ?? []).some(hasMesh)
+    );
+  }
+  return roots.some((i) => doc.nodes[i].name === "Lid" && hasMesh(i));
+}
+
 async function blenderExecutable() {
   if (process.env.BLENDER_PATH) return process.env.BLENDER_PATH;
   if (process.platform === "win32") {
@@ -94,7 +112,6 @@ try {
         from = join(stage, output);
       const bytes = await compressModel(await readFile(from));
       if (
-        bytes.length > 3_000_000 ||
         bytes.toString("ascii", 0, 4) !== "glTF" ||
         bytes.readUInt32LE(8) !== bytes.length
       )
@@ -102,6 +119,8 @@ try {
       const gltf = JSON.parse(
         bytes.toString("utf8", 20, 20 + bytes.readUInt32LE(12)),
       );
+      if (bytes.length > (hasSeparateLid(gltf) ? 4_000_000 : 3_000_000))
+        throw new Error("GLB 体积不符合要求：" + output);
       if (
         !gltf.extensionsRequired?.includes("EXT_meshopt_compression") ||
         !gltf.materials.some(
