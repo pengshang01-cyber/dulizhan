@@ -19,6 +19,12 @@ export function setupModelGallery(root: HTMLElement) {
   const panels = Array.from(
     root.querySelectorAll<HTMLElement>("[data-model-panel]"),
   );
+  const modelIndex = panels.findIndex(
+    (panel) => panel.dataset.modelPanel === "model",
+  );
+  const photoIndex = panels.findIndex((panel) =>
+    panel.hasAttribute("data-first-photo"),
+  );
   let studio: ModelStudio | undefined,
     selected = 0,
     loading = false,
@@ -33,8 +39,8 @@ export function setupModelGallery(root: HTMLElement) {
       p.hidden = idx !== i;
     });
     tabs.forEach((b, idx) => b.setAttribute("aria-pressed", String(idx === i)));
-    group.hidden = i !== 0 || !studio;
-    studio?.setActive(i === 0 && !document.hidden);
+    group.hidden = i !== modelIndex || !studio;
+    studio?.setActive(i === modelIndex && !document.hidden);
   }
   function releaseAR() {
     arRevision++;
@@ -70,10 +76,10 @@ export function setupModelGallery(root: HTMLElement) {
     releaseAR();
     canvas.hidden = true;
     root.dataset.status = "fallback";
-    tabs[0]!.hidden = true;
+    tabs[modelIndex]!.hidden = true;
     start.hidden = true;
     message.textContent = root.dataset.loadError ?? "";
-    select(1);
+    if (selected === modelIndex) select(photoIndex);
   }
   function options() {
     if (!studio) return;
@@ -105,11 +111,11 @@ export function setupModelGallery(root: HTMLElement) {
       studio = createStudio(canvas, root.dataset.modelShape);
       if (!(await studio.load(variant.value)) || destroyed) return;
       start.hidden = true;
-      group.hidden = selected !== 0;
-      studio.setActive(selected === 0);
+      group.hidden = selected !== modelIndex;
+      studio.setActive(selected === modelIndex && !document.hidden);
       root.dataset.status = "ready";
       options();
-      if (selected === 0) canvas.focus({ preventScroll: true });
+      if (selected === modelIndex) canvas.focus({ preventScroll: true });
       if (navigator.maxTouchPoints > 0 && window.isSecureContext) {
         if (quick.relList.supports?.("ar")) {
           arMode = "quick";
@@ -139,7 +145,7 @@ export function setupModelGallery(root: HTMLElement) {
   tabs.forEach((tab, i) =>
     tab.addEventListener("click", () => {
       select(i);
-      if (i === 0 && !studio) void open();
+      if (i === modelIndex && !studio) void open();
     }),
   );
   get("model-reset").addEventListener("click", () => studio?.reset());
@@ -192,7 +198,7 @@ export function setupModelGallery(root: HTMLElement) {
     fallback();
   });
   document.addEventListener("visibilitychange", () =>
-    studio?.setActive(!document.hidden && selected === 0),
+    studio?.setActive(!document.hidden && selected === modelIndex),
   );
   window.addEventListener("pagehide", (event) => {
     if (!event.persisted) {

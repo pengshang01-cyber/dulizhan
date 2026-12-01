@@ -39,7 +39,7 @@ try {
           waitUntil: "domcontentloaded",
         });
         assert.equal(response?.status(), 200);
-        const start = page.locator("[data-model-start]");
+        const start = page.locator('[data-view-kind="model"]');
         await start.scrollIntoViewIfNeeded();
         assert.equal(
           await page.evaluate(

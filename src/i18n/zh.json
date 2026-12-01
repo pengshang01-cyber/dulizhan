@@ -994,6 +994,7 @@
   "model.poster": "{product}三维渲染图",
   "model.tab": "3D 模型",
   "model.photo": "产品实拍",
+  "model.mainImage": "产品主图",
   "model.stack": "叠放实拍",
   "model.anotherAngle": "其他角度",
   "model.open": "查看 3D 模型",

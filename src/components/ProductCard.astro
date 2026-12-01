@@ -20,7 +20,7 @@ const { data } = product;
 const { locale = "en" } = Astro.props;
 const category = await getProductCategory(data.category);
 const { image, alt } = data.images[0]!;
-const poster = modelPoster(data.slug);
+const poster = data.photoFirst ? undefined : modelPoster(data.slug);
 const cover = poster ?? image;
 const placeholder = cover.src.includes("placeholder");
 const inquiryEntry = inquiryProduct(data, locale);

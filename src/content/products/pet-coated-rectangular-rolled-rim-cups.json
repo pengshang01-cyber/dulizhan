@@ -10,12 +10,13 @@
     "en": "PET-Coated Rectangular Rolled-Rim Cups made from PET-coated paper.",
     "zh": "PET 淋膜长方形卷口杯，材质为 PET 淋膜纸。"
   },
+  "photoFirst": true,
   "images": [
     {
-      "image": "../../assets/images/products/pet-coated-rectangular-rolled-rim-cups-01.webp",
+      "image": "../../assets/images/products/pet-coated-rectangular-rolled-rim-cups-white.webp",
       "alt": {
-        "en": "PET-Coated Rectangular Rolled-Rim Cups — white rectangular cup at an angle",
-        "zh": "PET 淋膜长方形卷口杯，白色长方杯斜视"
+        "en": "White PET-coated rectangular baking cup with a rolled rim",
+        "zh": "白色 PET 淋膜长方形卷口杯产品图"
       }
     },
     {

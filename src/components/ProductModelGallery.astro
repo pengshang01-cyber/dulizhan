@@ -10,15 +10,22 @@ interface Props {
   spec: ProductTechnicalSpec;
   images: ProductData["images"];
   poster: ImageMetadata;
+  photoFirst?: boolean;
   locale: Locale;
   title: string;
 }
-const { spec, images: available, poster, locale, title } = Astro.props;
-const photos = available
-  .filter(
-    (view) => !view.scene && !view.technicalDrawing && !view.sizeComparison,
-  )
-  .slice(0, 2);
+const {
+  spec,
+  images: available,
+  poster,
+  photoFirst = false,
+  locale,
+  title,
+} = Astro.props;
+const productPhotos = available.filter(
+  (view) => !view.scene && !view.technicalDrawing && !view.sizeComparison,
+);
+const photos = photoFirst ? productPhotos : productPhotos.slice(0, 2);
 const comparison = available.find((view) => view.sizeComparison);
 const images = comparison ? [...photos, comparison] : photos;
 const { colors, variants } = modelOptions(spec, locale);
@@ -26,23 +33,30 @@ const hasStackPhoto = spec.photos.some(
   (photo) => photo.angle === "stack" && photo.files.status === "verified",
 );
 const posterAlt = t("model.poster", locale, { product: title });
-const media = [
-  { src: poster, alt: posterAlt, label: t("model.tab", locale) },
-  ...images.map((view, i) => ({
+const modelView = {
+  kind: "model",
+  src: poster,
+  alt: posterAlt,
+  label: t("model.tab", locale),
+};
+const photoViews = images.map((view, i) => {
+  const alt = confirmedLocalized(view.alt, locale) ?? title;
+  let label = alt;
+  if (view.sizeComparison) label = t("products.sizeComparison", locale);
+  else if (i === 0)
+    label = t(photoFirst ? "model.mainImage" : "model.photo", locale);
+  else if (!photoFirst)
+    label = t(hasStackPhoto ? "model.stack" : "model.anotherAngle", locale);
+  return {
+    kind: view.sizeComparison ? "comparison" : "photo",
     src: view.image,
-    alt: confirmedLocalized(view.alt, locale) ?? title,
-    label: view.sizeComparison
-      ? t("products.sizeComparison", locale)
-      : t(
-          i === 0
-            ? "model.photo"
-            : hasStackPhoto
-              ? "model.stack"
-              : "model.anotherAngle",
-          locale,
-        ),
-  })),
-];
+    alt,
+    label,
+  };
+});
+const media = [...photoViews];
+media.splice(photoFirst ? photos.length : 0, 0, modelView);
+const firstPhoto = media.findIndex((view) => view.kind === "photo");
 ---
 
 <article
@@ -55,8 +69,13 @@ const media = [
   class="min-w-0"
 >
   <div class="relative overflow-hidden rounded-panel border border-line bg-paper">
-    {media.map(({ src, alt }, i) => (
-      <figure data-model-panel hidden={i !== 0} class="relative m-0">
+    {media.map(({ kind, src, alt }, i) => (
+      <figure
+        data-model-panel={kind}
+        data-first-photo={i === firstPhoto ? "" : undefined}
+        hidden={i !== 0}
+        class="relative m-0"
+      >
         <Image
           src={src}
           alt={alt}
@@ -67,7 +86,7 @@ const media = [
           format="webp"
           class="block aspect-square w-full object-contain"
         />
-        {i === 0 && (
+        {kind === "model" && (
           <>
             <canvas
               data-model-canvas
@@ -99,7 +118,7 @@ const media = [
             </button>
           </>
         )}
-        {images[i - 1]?.sizeComparison && (
+        {kind === "comparison" && (
           <figcaption class="border-t border-line bg-white px-4 py-2 text-sm text-ink-soft">
             {alt}
           </figcaption>
@@ -116,10 +135,11 @@ const media = [
     class="mt-3 grid grid-cols-4 gap-2"
     aria-label={t("products.galleryViews", locale)}
   >
-    {media.map(({ src, label }, i) => (
+    {media.map(({ kind, src, label }, i) => (
       <button
         type="button"
         data-model-tab={i}
+        data-view-kind={kind}
         aria-pressed={i === 0}
         class="min-w-0 rounded-control border border-line bg-white p-1 text-ink-soft hover:border-copper aria-pressed:border-copper aria-pressed:text-copper-dark"
       >
@@ -257,7 +277,7 @@ const media = [
       [data-model-gallery] [data-model-start] {
         display: none !important;
       }
-      [data-model-gallery] [data-model-panel]:nth-child(2) {
+      [data-model-gallery] [data-first-photo] {
         display: block !important;
       }
     </style>

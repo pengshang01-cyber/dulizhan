@@ -524,6 +524,7 @@ async function run() {
   if (!planOnly) {
     async function existingContent(path: string): Promise<{
       draft?: boolean;
+      photoFirst?: boolean;
       image?: string;
       imageAlt?: unknown;
       images?: unknown[];
@@ -557,10 +558,11 @@ async function run() {
     }
     for (const entry of entries) {
       const path = `src/content/products/${entry.slug}.json`;
-      const { draft, images } = await existingContent(path);
+      const { draft, images, photoFirst } = await existingContent(path);
       await json(path, {
         ...entry,
         images: images?.length ? images : entry.images,
+        photoFirst,
         draft,
       });
     }

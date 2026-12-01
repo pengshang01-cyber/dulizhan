@@ -10,12 +10,20 @@
     "en": "PET-Coated Round Rolled-Rim Baking Cups made from PET-coated paper.",
     "zh": "PET 淋膜圆形卷口杯，材质为 PET 淋膜纸。"
   },
+  "photoFirst": true,
   "images": [
     {
-      "image": "../../assets/images/products/m19/pet-coated-round-rolled-rim-baking-cups/three-quarter.webp",
+      "image": "../../assets/images/products/pet-coated-round-rolled-rim-baking-cups-5039-white.webp",
       "alt": {
-        "en": "5039 PET-coated cup seen from above at an angle",
-        "zh": "5039 PET 淋膜卷口杯斜俯视"
+        "en": "White 5039 PET-coated round rolled-rim baking cup",
+        "zh": "5039 白色 PET 淋膜圆形卷口杯产品图"
+      }
+    },
+    {
+      "image": "../../assets/images/products/pet-coated-round-rolled-rim-baking-cups-5039-kraft.webp",
+      "alt": {
+        "en": "Natural kraft 5039 PET-coated round rolled-rim baking cup",
+        "zh": "5039 牛皮色 PET 淋膜圆形卷口杯产品图"
       }
     },
     {
