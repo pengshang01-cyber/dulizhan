@@ -93,7 +93,7 @@ async function localMail(page: Page, origin: string, out: string) {
     );
     await form.locator("button[type=submit]").click();
     const response = await sent;
-    assert.equal(response.status(), 200, await response.text());
+    assert.equal(response.status(), 200);
     await page.waitForURL("**/thank-you/");
     assert(message);
     const files = message.attachments;
