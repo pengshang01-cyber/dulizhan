@@ -68,7 +68,6 @@
       "topLengthMm": 85,
       "topWidthMm": 85,
       "material": { "en": "Greaseproof paper", "zh": "防油纸" },
-      "paperWeight": 80,
       "unitWeight": "2.2 g",
       "packages": [
         {
@@ -98,7 +97,8 @@
             "cartonSpec": "55 × 41 × 46"
           }
         ]
-      }
+      },
+      "paperWeight": 80
     }
   ],
   "colors": [

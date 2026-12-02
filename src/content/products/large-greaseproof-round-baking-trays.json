@@ -50,7 +50,6 @@
         "en": "Imported natural greaseproof paper",
         "zh": "进口本色防油纸"
       },
-      "paperWeight": 100,
       "packages": [
         {
           "packaging": {
@@ -64,7 +63,8 @@
           "cartonSpec": "85 × 47 × 47"
         }
       ],
-      "hasLid": false
+      "hasLid": false,
+      "paperWeight": 100
     }
   ],
   "colors": [{ "en": "Natural kraft", "zh": "本色", "swatch": "#be9b70" }],

@@ -27,7 +27,7 @@
     }
   ],
   "material": { "en": "Greaseproof paper", "zh": "防油纸" },
-  "gsm": "TODO_GSM",
+  "gsm": "80 / 100 / 120",
   "sizes": [
     {
       "name": { "en": "90×25 mm", "zh": "90×25 mm" },

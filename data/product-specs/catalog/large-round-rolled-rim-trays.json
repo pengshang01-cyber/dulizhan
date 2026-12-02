@@ -1,0 +1,61 @@
+{
+  "slug": "large-round-rolled-rim-trays",
+  "product": {
+    "en": "Large Round Rolled-Rim Trays",
+    "zh": "大圆盘卷口杯"
+  },
+  "category": "rolled-rim-baking-cups",
+  "categoryName": "卷口杯",
+  "published": true,
+  "family": "trays",
+  "familyName": "圆盘和长方盘",
+  "source": "data-import/confirmed-materials-2026-12.xlsx · 产品规格",
+  "material": {
+    "en": "PET-coated paper",
+    "zh": "PET 淋膜纸"
+  },
+  "appearance": {
+    "outside": "#be9b70",
+    "inside": "#be9b70",
+    "finish": "coated",
+    "insideMetallic": false,
+    "outsideMetallic": false,
+    "colorSource": "采用商品现有色块；没有对应色块时按表中材质示意，非印刷色号。"
+  },
+  "variants": [
+    {
+      "id": "155x35-mm",
+      "label": {
+        "en": "155×35 mm",
+        "zh": "155×35 mm"
+      },
+      "row": 150,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseDiameter": 155.0,
+        "height": 35.0
+      },
+      "dimensionsText": "底径155 高35",
+      "grammageGsm": 110,
+      "thickness": null,
+      "form": "round",
+      "style": "rolled",
+      "modelMm": {
+        "baseX": 155.0,
+        "baseY": 155.0,
+        "topX": 213.9,
+        "topY": 213.9,
+        "height": 35.0
+      },
+      "pleats": 74,
+      "rimMm": 4,
+      "missing": ["请量杯口直径", "请数褶子、量卷边宽度并拍侧面"],
+      "estimated": [
+        "图中采用的底、口、高分别是 155×155、213.9×213.9、35 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 74 道折或花瓣",
+        "卷边宽暂按 4 mm"
+      ],
+      "url": "/models/catalog/large-round-rolled-rim-trays/155x35-mm.glb"
+    }
+  ]
+}

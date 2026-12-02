@@ -1,0 +1,307 @@
+{
+  "slug": "octagonal-paper-bowls",
+  "product": {
+    "en": "Octagonal Paper Bowls",
+    "zh": "八角纸碗"
+  },
+  "category": "paper-bowls-trays",
+  "categoryName": "纸碗与餐盒",
+  "published": true,
+  "family": "bowls",
+  "familyName": "圆碗和八角纸碗",
+  "source": "data-import/confirmed-materials-2026-12.xlsx · 产品规格",
+  "material": {
+    "en": "PE-coated paper",
+    "zh": "PE 淋膜纸"
+  },
+  "appearance": {
+    "outside": "#be9b70",
+    "inside": "#be9b70",
+    "finish": "coated",
+    "insideMetallic": false,
+    "outsideMetallic": false,
+    "colorSource": "采用商品现有色块；没有对应色块时按表中材质示意，非印刷色号。"
+  },
+  "variants": [
+    {
+      "id": "300-ml",
+      "label": {
+        "en": "300 mL",
+        "zh": "300 mL"
+      },
+      "row": 324,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseLength": 90.0,
+        "baseWidth": 90.0,
+        "topLength": 124.0,
+        "topWidth": 124.0,
+        "height": 35.0
+      },
+      "dimensionsText": "底长90 底宽90 口长124 口宽124 高35",
+      "grammageGsm": null,
+      "thickness": null,
+      "form": "octagon",
+      "style": "smooth",
+      "modelMm": {
+        "baseX": 90.0,
+        "baseY": 90.0,
+        "topX": 124.0,
+        "topY": 124.0,
+        "height": 35.0
+      },
+      "pleats": 0,
+      "rimMm": 0,
+      "missing": ["请从正上方拍完整轮廓，旁边放尺子"],
+      "estimated": [
+        "图中采用的底、口、高分别是 90×90、124×124、35 mm；只把工厂表列出的数当作已量值"
+      ],
+      "url": "/models/catalog/octagonal-paper-bowls/300-ml.glb"
+    },
+    {
+      "id": "400-ml",
+      "label": {
+        "en": "400 mL",
+        "zh": "400 mL"
+      },
+      "row": 325,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseLength": 103.0,
+        "baseWidth": 103.0,
+        "topLength": 141.0,
+        "topWidth": 141.0,
+        "height": 35.0
+      },
+      "dimensionsText": "底长103 底宽103 口长141 口宽141 高35",
+      "grammageGsm": null,
+      "thickness": null,
+      "form": "octagon",
+      "style": "smooth",
+      "modelMm": {
+        "baseX": 103.0,
+        "baseY": 103.0,
+        "topX": 141.0,
+        "topY": 141.0,
+        "height": 35.0
+      },
+      "pleats": 0,
+      "rimMm": 0,
+      "missing": ["请从正上方拍完整轮廓，旁边放尺子"],
+      "estimated": [
+        "图中采用的底、口、高分别是 103×103、141×141、35 mm；只把工厂表列出的数当作已量值"
+      ],
+      "url": "/models/catalog/octagonal-paper-bowls/400-ml.glb"
+    },
+    {
+      "id": "500-ml",
+      "label": {
+        "en": "500 mL",
+        "zh": "500 mL"
+      },
+      "row": 326,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseLength": 99.0,
+        "baseWidth": 99.0,
+        "topLength": 141.0,
+        "topWidth": 141.0,
+        "height": 42.0
+      },
+      "dimensionsText": "底长99 底宽99 口长141 口宽141 高42",
+      "grammageGsm": null,
+      "thickness": null,
+      "form": "octagon",
+      "style": "smooth",
+      "modelMm": {
+        "baseX": 99.0,
+        "baseY": 99.0,
+        "topX": 141.0,
+        "topY": 141.0,
+        "height": 42.0
+      },
+      "pleats": 0,
+      "rimMm": 0,
+      "missing": ["请从正上方拍完整轮廓，旁边放尺子"],
+      "estimated": [
+        "图中采用的底、口、高分别是 99×99、141×141、42 mm；只把工厂表列出的数当作已量值"
+      ],
+      "url": "/models/catalog/octagonal-paper-bowls/500-ml.glb"
+    },
+    {
+      "id": "650-ml",
+      "label": {
+        "en": "650 mL",
+        "zh": "650 mL"
+      },
+      "row": 327,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseLength": 110.0,
+        "baseWidth": 110.0,
+        "topLength": 152.0,
+        "topWidth": 152.0,
+        "height": 45.0
+      },
+      "dimensionsText": "底长110 底宽110 口长152 口宽152 高45",
+      "grammageGsm": null,
+      "thickness": null,
+      "form": "octagon",
+      "style": "smooth",
+      "modelMm": {
+        "baseX": 110.0,
+        "baseY": 110.0,
+        "topX": 152.0,
+        "topY": 152.0,
+        "height": 45.0
+      },
+      "pleats": 0,
+      "rimMm": 0,
+      "missing": ["请从正上方拍完整轮廓，旁边放尺子"],
+      "estimated": [
+        "图中采用的底、口、高分别是 110×110、152×152、45 mm；只把工厂表列出的数当作已量值"
+      ],
+      "url": "/models/catalog/octagonal-paper-bowls/650-ml.glb"
+    },
+    {
+      "id": "750-ml",
+      "label": {
+        "en": "750 mL",
+        "zh": "750 mL"
+      },
+      "row": 328,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseLength": 106.0,
+        "baseWidth": 106.0,
+        "topLength": 152.0,
+        "topWidth": 152.0,
+        "height": 54.0
+      },
+      "dimensionsText": "底长106 底宽106 口长152 口宽152 高54",
+      "grammageGsm": null,
+      "thickness": null,
+      "form": "octagon",
+      "style": "smooth",
+      "modelMm": {
+        "baseX": 106.0,
+        "baseY": 106.0,
+        "topX": 152.0,
+        "topY": 152.0,
+        "height": 54.0
+      },
+      "pleats": 0,
+      "rimMm": 0,
+      "missing": ["请从正上方拍完整轮廓，旁边放尺子"],
+      "estimated": [
+        "图中采用的底、口、高分别是 106×106、152×152、54 mm；只把工厂表列出的数当作已量值"
+      ],
+      "url": "/models/catalog/octagonal-paper-bowls/750-ml.glb"
+    },
+    {
+      "id": "1000-ml",
+      "label": {
+        "en": "1000 mL",
+        "zh": "1000 mL"
+      },
+      "row": 329,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseLength": 133.0,
+        "baseWidth": 133.0,
+        "topLength": 178.0,
+        "topWidth": 178.0,
+        "height": 50.0
+      },
+      "dimensionsText": "底长133 底宽133 口长178 口宽178 高50",
+      "grammageGsm": null,
+      "thickness": null,
+      "form": "octagon",
+      "style": "smooth",
+      "modelMm": {
+        "baseX": 133.0,
+        "baseY": 133.0,
+        "topX": 178.0,
+        "topY": 178.0,
+        "height": 50.0
+      },
+      "pleats": 0,
+      "rimMm": 0,
+      "missing": ["请从正上方拍完整轮廓，旁边放尺子"],
+      "estimated": [
+        "图中采用的底、口、高分别是 133×133、178×178、50 mm；只把工厂表列出的数当作已量值"
+      ],
+      "url": "/models/catalog/octagonal-paper-bowls/1000-ml.glb"
+    },
+    {
+      "id": "1200-ml",
+      "label": {
+        "en": "1200 mL",
+        "zh": "1200 mL"
+      },
+      "row": 330,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseLength": 127.0,
+        "baseWidth": 127.0,
+        "topLength": 178.0,
+        "topWidth": 178.0,
+        "height": 60.0
+      },
+      "dimensionsText": "底长127 底宽127 口长178 口宽178 高60",
+      "grammageGsm": null,
+      "thickness": null,
+      "form": "octagon",
+      "style": "smooth",
+      "modelMm": {
+        "baseX": 127.0,
+        "baseY": 127.0,
+        "topX": 178.0,
+        "topY": 178.0,
+        "height": 60.0
+      },
+      "pleats": 0,
+      "rimMm": 0,
+      "missing": ["请从正上方拍完整轮廓，旁边放尺子"],
+      "estimated": [
+        "图中采用的底、口、高分别是 127×127、178×178、60 mm；只把工厂表列出的数当作已量值"
+      ],
+      "url": "/models/catalog/octagonal-paper-bowls/1200-ml.glb"
+    },
+    {
+      "id": "1400-ml",
+      "label": {
+        "en": "1400 mL",
+        "zh": "1400 mL"
+      },
+      "row": 331,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseLength": 154.0,
+        "baseWidth": 154.0,
+        "topLength": 180.0,
+        "topWidth": 180.0,
+        "height": 48.0
+      },
+      "dimensionsText": "底长154 底宽154 口长180 口宽180 高48",
+      "grammageGsm": null,
+      "thickness": null,
+      "form": "octagon",
+      "style": "smooth",
+      "modelMm": {
+        "baseX": 154.0,
+        "baseY": 154.0,
+        "topX": 180.0,
+        "topY": 180.0,
+        "height": 48.0
+      },
+      "pleats": 0,
+      "rimMm": 0,
+      "missing": ["请从正上方拍完整轮廓，旁边放尺子"],
+      "estimated": [
+        "图中采用的底、口、高分别是 154×154、180×180、48 mm；只把工厂表列出的数当作已量值"
+      ],
+      "url": "/models/catalog/octagonal-paper-bowls/1400-ml.glb"
+    }
+  ]
+}

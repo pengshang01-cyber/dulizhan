@@ -1,0 +1,61 @@
+{
+  "slug": "coated-basque-baking-cups",
+  "product": {
+    "en": "Coated Basque Baking Cups",
+    "zh": "巴斯克淋膜纸杯"
+  },
+  "category": "basque-cheesecake-liners",
+  "categoryName": "巴斯克蛋糕纸",
+  "published": true,
+  "family": "basque",
+  "familyName": "巴斯克纸托",
+  "source": "data-import/confirmed-materials-2026-12.xlsx · 产品规格",
+  "material": {
+    "en": "PET-coated paper",
+    "zh": "PET 淋膜纸"
+  },
+  "appearance": {
+    "outside": "#ede4d4",
+    "inside": "#ede4d4",
+    "finish": "coated",
+    "insideMetallic": false,
+    "outsideMetallic": false,
+    "colorSource": "采用商品现有色块；没有对应色块时按表中材质示意，非印刷色号。"
+  },
+  "variants": [
+    {
+      "id": "4-in",
+      "label": {
+        "en": "4 in",
+        "zh": "4 英寸"
+      },
+      "row": 215,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseDiameter": 80.0,
+        "topDiameter": 100.0,
+        "height": 50.0
+      },
+      "dimensionsText": "底径80 口径100 高50",
+      "grammageGsm": 110,
+      "thickness": null,
+      "form": "round",
+      "style": "fluted",
+      "modelMm": {
+        "baseX": 80.0,
+        "baseY": 80.0,
+        "topX": 100.0,
+        "topY": 100.0,
+        "height": 50.0
+      },
+      "pleats": 38,
+      "rimMm": 0,
+      "missing": ["请数褶子并拍杯口和侧面的样子"],
+      "estimated": [
+        "图中采用的底、口、高分别是 80×80、100×100、50 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 38 道折或花瓣"
+      ],
+      "url": "/models/catalog/coated-basque-baking-cups/4-in.glb"
+    }
+  ]
+}

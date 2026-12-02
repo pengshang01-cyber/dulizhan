@@ -1,0 +1,170 @@
+{
+  "slug": "double-sided-gold-round-rolled-rim-cups",
+  "product": {
+    "en": "Double-Sided Gold Round Rolled-Rim Cups",
+    "zh": "双面金圆形卷口杯"
+  },
+  "category": "rolled-rim-baking-cups",
+  "categoryName": "卷口杯",
+  "published": true,
+  "family": "rolled-round",
+  "familyName": "圆形卷口杯",
+  "source": "data-import/confirmed-materials-2026-12.xlsx · 产品规格",
+  "material": {
+    "en": "Double-sided gold PET-coated paper",
+    "zh": "双面金 PET 淋膜纸"
+  },
+  "appearance": {
+    "outside": "#c6a244",
+    "inside": "#c6a244",
+    "finish": "foil",
+    "insideMetallic": true,
+    "outsideMetallic": true,
+    "colorSource": "采用商品现有色块；没有对应色块时按表中材质示意，非印刷色号。"
+  },
+  "variants": [
+    {
+      "id": "3830",
+      "label": {
+        "en": "3830",
+        "zh": "3830"
+      },
+      "row": 145,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseDiameter": 38.0,
+        "topDiameter": 50.0,
+        "height": 30.0
+      },
+      "dimensionsText": "底径38 口径50 高30",
+      "grammageGsm": 110,
+      "thickness": null,
+      "form": "round",
+      "style": "rolled",
+      "modelMm": {
+        "baseX": 38.0,
+        "baseY": 38.0,
+        "topX": 50.0,
+        "topY": 50.0,
+        "height": 30.0
+      },
+      "pleats": 18,
+      "rimMm": 1.45,
+      "missing": ["请数褶子、量卷边宽度并拍侧面"],
+      "estimated": [
+        "图中采用的底、口、高分别是 38×38、50×50、30 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 18 道折或花瓣",
+        "卷边宽暂按 1.45 mm"
+      ],
+      "url": "/models/catalog/double-sided-gold-round-rolled-rim-cups/3830.glb"
+    },
+    {
+      "id": "4435",
+      "label": {
+        "en": "4435",
+        "zh": "4435"
+      },
+      "row": 146,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseDiameter": 44.0,
+        "topDiameter": 58.0,
+        "height": 35.0
+      },
+      "dimensionsText": "底径44 口径58 高35",
+      "grammageGsm": 110,
+      "thickness": null,
+      "form": "round",
+      "style": "rolled",
+      "modelMm": {
+        "baseX": 44.0,
+        "baseY": 44.0,
+        "topX": 58.0,
+        "topY": 58.0,
+        "height": 35.0
+      },
+      "pleats": 21,
+      "rimMm": 1.68,
+      "missing": ["请数褶子、量卷边宽度并拍侧面"],
+      "estimated": [
+        "图中采用的底、口、高分别是 44×44、58×58、35 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 21 道折或花瓣",
+        "卷边宽暂按 1.68 mm"
+      ],
+      "url": "/models/catalog/double-sided-gold-round-rolled-rim-cups/4435.glb"
+    },
+    {
+      "id": "5039",
+      "label": {
+        "en": "5039",
+        "zh": "5039"
+      },
+      "row": 147,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseDiameter": 50.0,
+        "topDiameter": 68.0,
+        "height": 39.0
+      },
+      "dimensionsText": "底径50 口径68 高39",
+      "grammageGsm": 110,
+      "thickness": null,
+      "form": "round",
+      "style": "rolled",
+      "modelMm": {
+        "baseX": 50.0,
+        "baseY": 50.0,
+        "topX": 68.0,
+        "topY": 68.0,
+        "height": 39.0
+      },
+      "pleats": 24,
+      "rimMm": 1.97,
+      "missing": [
+        "请数褶子、量卷边宽度并拍侧面",
+        "请核对配盖的边和扣合后的高度"
+      ],
+      "estimated": [
+        "图中采用的底、口、高分别是 50×50、68×68、39 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 24 道折或花瓣",
+        "卷边宽暂按 1.97 mm"
+      ],
+      "url": "/models/catalog/double-sided-gold-round-rolled-rim-cups/5039.glb"
+    },
+    {
+      "id": "6040",
+      "label": {
+        "en": "6040",
+        "zh": "6040"
+      },
+      "row": 148,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseDiameter": 60.0,
+        "topDiameter": 80.0,
+        "height": 40.0
+      },
+      "dimensionsText": "底径60 口径80 高40",
+      "grammageGsm": 110,
+      "thickness": null,
+      "form": "round",
+      "style": "rolled",
+      "modelMm": {
+        "baseX": 60.0,
+        "baseY": 60.0,
+        "topX": 80.0,
+        "topY": 80.0,
+        "height": 40.0
+      },
+      "pleats": 28,
+      "rimMm": 2.32,
+      "missing": ["请数褶子、量卷边宽度并拍侧面"],
+      "estimated": [
+        "图中采用的底、口、高分别是 60×60、80×80、40 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 28 道折或花瓣",
+        "卷边宽暂按 2.32 mm"
+      ],
+      "url": "/models/catalog/double-sided-gold-round-rolled-rim-cups/6040.glb"
+    }
+  ]
+}

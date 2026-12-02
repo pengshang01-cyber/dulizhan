@@ -3,6 +3,7 @@ import { resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { format, resolveConfig } from "prettier";
 import readWorkbook, { type Row } from "read-excel-file/node";
+import { applyConfirmed, retired } from "./models/confirmed-materials.ts";
 import {
   excludedShops,
   imagePath,
@@ -434,6 +435,7 @@ async function run() {
       root,
       planOnly,
     );
+    await applyConfirmed(root, planOnly);
     console.log(
       JSON.stringify({
         ...summary,
@@ -525,6 +527,7 @@ async function run() {
     async function existingContent(path: string): Promise<{
       draft?: boolean;
       photoFirst?: boolean;
+      showRoughModel?: boolean;
       image?: string;
       imageAlt?: unknown;
       images?: unknown[];
@@ -557,12 +560,15 @@ async function run() {
       });
     }
     for (const entry of entries) {
+      if (retired.has(entry.slug)) continue;
       const path = `src/content/products/${entry.slug}.json`;
-      const { draft, images, photoFirst } = await existingContent(path);
+      const { draft, images, photoFirst, showRoughModel } =
+        await existingContent(path);
       await json(path, {
         ...entry,
         images: images?.length ? images : entry.images,
         photoFirst,
+        showRoughModel,
         draft,
       });
     }

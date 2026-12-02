@@ -1,4 +1,7 @@
 {
+  "model.catalogTitle": "Model by size",
+  "model.catalogNote": "Illustrative 3D model generated from listed dimensions. See a physical sample for details.",
+  "model.forReview": "Factory review · Unconfirmed shape",
   "products.catalogDownload": "Download catalog (PDF)",
   "customizer.sourcePreview": "Original artwork",
   "customizer.cornerGuide": "Centre: base · Shaded corners: hidden folds · Hatching: position unconfirmed",
@@ -448,6 +451,8 @@
   "products.todo.material": "material",
   "products.paperWeight": "Paper weight",
   "products.weightValue": "{value} gsm",
+  "products.weightOptions": "{value} gsm available",
+  "products.paperThickness": "Thickness",
   "products.todo.paperWeight": "paper weight",
   "products.minimumOrder": "Minimum order",
   "products.todo.minimumOrder": "minimum order quantity",

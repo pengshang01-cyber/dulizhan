@@ -1,0 +1,61 @@
+{
+  "slug": "mousse-square-dessert-trays",
+  "product": {
+    "en": "Square Mousse Trays",
+    "zh": "方形慕斯托"
+  },
+  "category": "muffin-molded-cups",
+  "categoryName": "机制杯与马芬杯",
+  "published": true,
+  "family": "molded",
+  "familyName": "机制杯、马芬杯和甜品杯",
+  "source": "data-import/confirmed-materials-2026-12.xlsx · 产品规格",
+  "material": {
+    "en": "PET-laminated cupstock",
+    "zh": "口杯纸加 PET 覆膜"
+  },
+  "appearance": {
+    "outside": "#825f4f",
+    "inside": "#825f4f",
+    "finish": "coated",
+    "insideMetallic": false,
+    "outsideMetallic": false,
+    "colorSource": "采用商品现有色块；没有对应色块时按表中材质示意，非印刷色号。"
+  },
+  "variants": [
+    {
+      "id": "70-x-70-mm",
+      "label": {
+        "en": "70 × 70 mm",
+        "zh": "70 × 70 mm"
+      },
+      "row": 214,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseLength": 70.0,
+        "baseWidth": 70.0,
+        "height": 27.5
+      },
+      "dimensionsText": "底长70 底宽70 高27.5",
+      "grammageGsm": 210,
+      "thickness": null,
+      "form": "rectangle",
+      "style": "smooth",
+      "modelMm": {
+        "baseX": 70.0,
+        "baseY": 70.0,
+        "topX": 91.7,
+        "topY": 91.7,
+        "height": 27.5
+      },
+      "pleats": 0,
+      "rimMm": 0,
+      "missing": ["请量上口的长和宽", "请拍侧边和转角"],
+      "estimated": [
+        "图中采用的底、口、高分别是 70×70、91.7×91.7、27.5 mm；只把工厂表列出的数当作已量值",
+        "转角半径仅作外形示意"
+      ],
+      "url": "/models/catalog/mousse-square-dessert-trays/70-x-70-mm.glb"
+    }
+  ]
+}

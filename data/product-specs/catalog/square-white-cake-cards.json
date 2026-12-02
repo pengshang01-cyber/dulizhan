@@ -1,0 +1,60 @@
+{
+  "slug": "square-white-cake-cards",
+  "product": {
+    "en": "Square White Cake Cards",
+    "zh": "正方形白卡垫"
+  },
+  "category": "cake-boards",
+  "categoryName": "蛋糕底板",
+  "published": true,
+  "family": "boards",
+  "familyName": "蛋糕底板和卡垫",
+  "source": "data-import/confirmed-materials-2026-12.xlsx · 产品规格",
+  "material": {
+    "en": "Food-grade white card",
+    "zh": "食品级白卡"
+  },
+  "appearance": {
+    "outside": "#ffffff",
+    "inside": "#ffffff",
+    "finish": "paper",
+    "insideMetallic": false,
+    "outsideMetallic": false,
+    "colorSource": "采用商品现有色块；没有对应色块时按表中材质示意，非印刷色号。"
+  },
+  "variants": [
+    {
+      "id": "90x90-mm",
+      "label": {
+        "en": "90×90 mm",
+        "zh": "90×90 mm"
+      },
+      "row": 297,
+      "modelLevel": "rough",
+      "listedMm": {
+        "length": 90.0,
+        "width": 90.0
+      },
+      "dimensionsText": "长90 宽90",
+      "grammageGsm": 700,
+      "thickness": null,
+      "form": "rectangle",
+      "style": "smooth",
+      "modelMm": {
+        "baseX": 90.0,
+        "baseY": 90.0,
+        "topX": 90.0,
+        "topY": 90.0,
+        "height": 0.7
+      },
+      "pleats": 0,
+      "rimMm": 0,
+      "missing": ["请量底板有多厚"],
+      "estimated": [
+        "底板厚暂取 0.7 mm，外形按基本轮廓示意",
+        "转角半径仅作外形示意"
+      ],
+      "url": "/models/catalog/square-white-cake-cards/90x90-mm.glb"
+    }
+  ]
+}

@@ -10,8 +10,8 @@
     "en": "Colored Tub-Packed Cupcake Liners for wholesale inquiries.",
     "zh": "彩色桶装蛋糕纸托，欢迎咨询批发。"
   },
-  "material": { "en": "TODO_MATERIAL", "zh": "" },
-  "gsm": "TODO_GSM",
+  "material": { "en": "Baking paper", "zh": "蛋糕纸" },
+  "gsm": 38,
   "images": [
     {
       "image": "../../assets/images/categories/standard-cupcake-liners-placeholder.png"

@@ -10,6 +10,7 @@ import Eyebrow from "../Eyebrow.astro";
 import InquiryForm from "../InquiryForm.astro";
 import ProductCard from "../ProductCard.astro";
 import ProductGallery from "../ProductGallery.astro";
+import CatalogModelViewer from "../CatalogModelViewer.astro";
 import ProductSpecTable from "../ProductSpecTable.astro";
 import ProductTechnicalDetails from "../ProductTechnicalDetails.astro";
 import ProductModelGallery from "../ProductModelGallery.astro";
@@ -138,7 +139,7 @@ const faqs = data.faqs.flatMap(({ q, a }) => {
       aria-labelledby="product-title"
     >
       <div class="min-w-0">
-        {technical?.modelAppearance && poster ? (
+        {pilot && technical?.modelAppearance && poster ? (
           <ProductModelGallery
             spec={technical}
             poster={poster}
@@ -148,8 +149,27 @@ const faqs = data.faqs.flatMap(({ q, a }) => {
             title={title}
           />
         ) : (
-          <ProductGallery locale={locale} images={data.images} title={title} />
+          <ProductGallery
+            locale={locale}
+            images={
+              technical?.modelAppearance && poster && !data.photoFirst
+                ? [
+                    { image: poster, alt: data.title },
+                    ...data.images.filter(
+                      (view) => !view.scene && !view.technicalDrawing,
+                    ),
+                  ]
+                : data.images
+            }
+            title={title}
+          />
         )}
+        <CatalogModelViewer
+          slug={data.slug}
+          locale={locale}
+          title={title}
+          showRough={data.showRoughModel}
+        />
         {pilot && (
           <div class="mt-4 flex flex-wrap items-center gap-3">
             <Button

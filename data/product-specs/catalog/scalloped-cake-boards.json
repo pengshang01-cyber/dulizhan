@@ -1,0 +1,61 @@
+{
+  "slug": "scalloped-cake-boards",
+  "product": {
+    "en": "Smooth Scalloped Cake Boards",
+    "zh": "光面花边蛋糕板"
+  },
+  "category": "cake-boards",
+  "categoryName": "蛋糕底板",
+  "published": true,
+  "family": "boards",
+  "familyName": "蛋糕底板和卡垫",
+  "source": "data-import/confirmed-materials-2026-12.xlsx · 产品规格",
+  "material": {
+    "en": "Gold-film laminated greyboard",
+    "zh": "灰板覆金膜"
+  },
+  "appearance": {
+    "outside": "#888379",
+    "inside": "#c6a244",
+    "finish": "foil",
+    "insideMetallic": true,
+    "outsideMetallic": false,
+    "colorSource": "采用商品现有色块；没有对应色块时按表中材质示意，非印刷色号。"
+  },
+  "variants": [
+    {
+      "id": "3-14-in",
+      "label": {
+        "en": "3–14 in",
+        "zh": "3–14 英寸"
+      },
+      "row": 298,
+      "modelLevel": "rough",
+      "listedMm": {},
+      "dimensionsText": "",
+      "grammageGsm": null,
+      "thickness": {
+        "en": "2 / 3 mm",
+        "zh": "2 / 3 mm"
+      },
+      "form": "scalloped-disc",
+      "style": "smooth",
+      "modelMm": {
+        "baseX": 76.2,
+        "baseY": 76.2,
+        "topX": 76.2,
+        "topY": 76.2,
+        "height": 2.0
+      },
+      "pleats": 0,
+      "rimMm": 0,
+      "missing": [
+        "请确认这一系列每个直径",
+        "请指定要看的底板厚度",
+        "请俯拍整张底板，旁边放尺子"
+      ],
+      "estimated": ["底板厚暂取 2 mm，外形按基本轮廓示意"],
+      "url": "/models/catalog/scalloped-cake-boards/3-14-in.glb"
+    }
+  ]
+}

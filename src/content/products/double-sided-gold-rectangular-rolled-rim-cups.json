@@ -68,7 +68,6 @@
         "en": "Double-sided gold PET-coated paper",
         "zh": "双面金 PET 淋膜纸"
       },
-      "paperWeight": 110,
       "packages": [
         {
           "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
@@ -97,7 +96,8 @@
             "cartonSpec": "58 × 35 × 43"
           }
         ]
-      }
+      },
+      "paperWeight": 110
     }
   ],
   "colors": [{ "en": "Gold", "zh": "金色", "swatch": "#c6a244" }],

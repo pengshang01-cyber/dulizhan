@@ -1,0 +1,126 @@
+{
+  "slug": "round-parchment-air-fryer-liners",
+  "product": {
+    "en": "Round Parchment Air Fryer Liners",
+    "zh": "圆形硅油空气炸锅纸"
+  },
+  "category": "air-fryer-liners",
+  "categoryName": "空气炸锅纸",
+  "published": true,
+  "family": "air-fryer",
+  "familyName": "空气炸锅纸",
+  "source": "data-import/confirmed-materials-2026-12.xlsx · 产品规格",
+  "material": {
+    "en": "Silicone-coated parchment",
+    "zh": "硅油纸"
+  },
+  "appearance": {
+    "outside": "#be9b70",
+    "inside": "#be9b70",
+    "finish": "coated",
+    "insideMetallic": false,
+    "outsideMetallic": false,
+    "colorSource": "采用商品现有色块；没有对应色块时按表中材质示意，非印刷色号。"
+  },
+  "variants": [
+    {
+      "id": "6-in",
+      "label": {
+        "en": "6 in",
+        "zh": "6 英寸"
+      },
+      "row": 284,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseDiameter": 160.0,
+        "height": 45.0
+      },
+      "dimensionsText": "底径160 高45",
+      "grammageGsm": 40,
+      "thickness": null,
+      "form": "round",
+      "style": "fluted",
+      "modelMm": {
+        "baseX": 160.0,
+        "baseY": 160.0,
+        "topX": 220.8,
+        "topY": 220.8,
+        "height": 45.0
+      },
+      "pleats": 72,
+      "rimMm": 0,
+      "missing": ["请量杯口直径", "请数褶子并拍杯口和侧面的样子"],
+      "estimated": [
+        "图中采用的底、口、高分别是 160×160、220.8×220.8、45 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 72 道折或花瓣"
+      ],
+      "url": "/models/catalog/round-parchment-air-fryer-liners/6-in.glb"
+    },
+    {
+      "id": "8-in",
+      "label": {
+        "en": "8 in",
+        "zh": "8 英寸"
+      },
+      "row": 285,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseDiameter": 200.0,
+        "height": 45.0
+      },
+      "dimensionsText": "底径200 高45",
+      "grammageGsm": 40,
+      "thickness": null,
+      "form": "round",
+      "style": "fluted",
+      "modelMm": {
+        "baseX": 200.0,
+        "baseY": 200.0,
+        "topX": 276.0,
+        "topY": 276.0,
+        "height": 45.0
+      },
+      "pleats": 72,
+      "rimMm": 0,
+      "missing": ["请量杯口直径", "请数褶子并拍杯口和侧面的样子"],
+      "estimated": [
+        "图中采用的底、口、高分别是 200×200、276×276、45 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 72 道折或花瓣"
+      ],
+      "url": "/models/catalog/round-parchment-air-fryer-liners/8-in.glb"
+    },
+    {
+      "id": "9-in",
+      "label": {
+        "en": "9 in",
+        "zh": "9 英寸"
+      },
+      "row": 286,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseDiameter": 230.0,
+        "height": 45.0
+      },
+      "dimensionsText": "底径230 高45",
+      "grammageGsm": 40,
+      "thickness": null,
+      "form": "round",
+      "style": "fluted",
+      "modelMm": {
+        "baseX": 230.0,
+        "baseY": 230.0,
+        "topX": 317.4,
+        "topY": 317.4,
+        "height": 45.0
+      },
+      "pleats": 72,
+      "rimMm": 0,
+      "missing": ["请量杯口直径", "请数褶子并拍杯口和侧面的样子"],
+      "estimated": [
+        "图中采用的底、口、高分别是 230×230、317.4×317.4、45 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 72 道折或花瓣"
+      ],
+      "url": "/models/catalog/round-parchment-air-fryer-liners/9-in.glb"
+    }
+  ]
+}

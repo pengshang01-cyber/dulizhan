@@ -24,7 +24,6 @@
     }
   ],
   "material": { "en": "PE-coated paper", "zh": "PE 淋膜纸" },
-  "gsm": "260–300",
   "sizes": [
     {
       "name": { "en": "No. 1", "zh": "1号" },

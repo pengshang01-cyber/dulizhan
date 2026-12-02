@@ -1,0 +1,57 @@
+{
+  "slug": "leaf-shaped-gold-cake-cards",
+  "product": {
+    "en": "Leaf-Shaped Gold Cake Cards",
+    "zh": "树叶形金卡垫"
+  },
+  "category": "cake-boards",
+  "categoryName": "蛋糕底板",
+  "published": true,
+  "family": "boards",
+  "familyName": "蛋糕底板和卡垫",
+  "source": "data-import/confirmed-materials-2026-12.xlsx · 产品规格",
+  "material": {
+    "en": "Gold card",
+    "zh": "金卡纸"
+  },
+  "appearance": {
+    "outside": "#c6a244",
+    "inside": "#c6a244",
+    "finish": "foil",
+    "insideMetallic": true,
+    "outsideMetallic": true,
+    "colorSource": "采用商品现有色块；没有对应色块时按表中材质示意，非印刷色号。"
+  },
+  "variants": [
+    {
+      "id": "110x75-mm",
+      "label": {
+        "en": "110×75 mm",
+        "zh": "110×75 mm"
+      },
+      "row": 309,
+      "modelLevel": "rough",
+      "listedMm": {
+        "length": 110.0,
+        "width": 75.0
+      },
+      "dimensionsText": "长110 宽75",
+      "grammageGsm": 700,
+      "thickness": null,
+      "form": "leaf",
+      "style": "smooth",
+      "modelMm": {
+        "baseX": 110.0,
+        "baseY": 75.0,
+        "topX": 110.0,
+        "topY": 75.0,
+        "height": 0.7
+      },
+      "pleats": 0,
+      "rimMm": 0,
+      "missing": ["请量底板有多厚", "请俯拍整张底板，旁边放尺子"],
+      "estimated": ["底板厚暂取 0.7 mm，外形按基本轮廓示意"],
+      "url": "/models/catalog/leaf-shaped-gold-cake-cards/110x75-mm.glb"
+    }
+  ]
+}

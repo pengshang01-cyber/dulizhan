@@ -1,0 +1,129 @@
+{
+  "slug": "corrugated-cake-boxes",
+  "product": {
+    "en": "Corrugated Paper Cake Boxes",
+    "zh": "长方形瓦楞纸盒"
+  },
+  "category": "cake-boxes",
+  "categoryName": "蛋糕盒与包装盒",
+  "published": true,
+  "family": "boxes",
+  "familyName": "纸盒和带盖纸托",
+  "source": "data-import/confirmed-materials-2026-12.xlsx · 产品规格",
+  "material": {
+    "en": "Corrugated board",
+    "zh": "瓦楞纸"
+  },
+  "appearance": {
+    "outside": "#be9b70",
+    "inside": "#be9b70",
+    "finish": "paper",
+    "insideMetallic": false,
+    "outsideMetallic": false,
+    "colorSource": "采用商品现有色块；没有对应色块时按表中材质示意，非印刷色号。"
+  },
+  "variants": [
+    {
+      "id": "150x65x50-mm",
+      "label": {
+        "en": "150×65×50 mm",
+        "zh": "150×65×50 mm"
+      },
+      "row": 310,
+      "modelLevel": "rough",
+      "listedMm": {
+        "height": 50.0,
+        "length": 150.0,
+        "width": 65.0
+      },
+      "dimensionsText": "高50 长150 宽65",
+      "grammageGsm": 240,
+      "thickness": null,
+      "form": "rectangle",
+      "style": "smooth",
+      "modelMm": {
+        "baseX": 114.706,
+        "baseY": 49.706,
+        "topX": 150.0,
+        "topY": 65.0,
+        "height": 50.0
+      },
+      "pleats": 0,
+      "rimMm": 0,
+      "missing": ["请量底部的长和宽"],
+      "estimated": [
+        "图中采用的底、口、高分别是 114.706×49.706、150×65、50 mm；只把工厂表列出的数当作已量值",
+        "转角半径仅作外形示意"
+      ],
+      "url": "/models/catalog/corrugated-cake-boxes/150x65x50-mm.glb"
+    },
+    {
+      "id": "175x75x50-mm",
+      "label": {
+        "en": "175×75×50 mm",
+        "zh": "175×75×50 mm"
+      },
+      "row": 311,
+      "modelLevel": "rough",
+      "listedMm": {
+        "height": 50.0,
+        "length": 175.0,
+        "width": 75.0
+      },
+      "dimensionsText": "高50 长175 宽75",
+      "grammageGsm": 240,
+      "thickness": null,
+      "form": "rectangle",
+      "style": "smooth",
+      "modelMm": {
+        "baseX": 133.824,
+        "baseY": 57.353,
+        "topX": 175.0,
+        "topY": 75.0,
+        "height": 50.0
+      },
+      "pleats": 0,
+      "rimMm": 0,
+      "missing": ["请量底部的长和宽"],
+      "estimated": [
+        "图中采用的底、口、高分别是 133.824×57.353、175×75、50 mm；只把工厂表列出的数当作已量值",
+        "转角半径仅作外形示意"
+      ],
+      "url": "/models/catalog/corrugated-cake-boxes/175x75x50-mm.glb"
+    },
+    {
+      "id": "200x65x52-mm",
+      "label": {
+        "en": "200×65×52 mm",
+        "zh": "200×65×52 mm"
+      },
+      "row": 312,
+      "modelLevel": "rough",
+      "listedMm": {
+        "height": 52.0,
+        "length": 200.0,
+        "width": 65.0
+      },
+      "dimensionsText": "高52 长200 宽65",
+      "grammageGsm": 240,
+      "thickness": null,
+      "form": "rectangle",
+      "style": "smooth",
+      "modelMm": {
+        "baseX": 152.941,
+        "baseY": 49.706,
+        "topX": 200.0,
+        "topY": 65.0,
+        "height": 52.0
+      },
+      "pleats": 0,
+      "rimMm": 0,
+      "missing": ["请量底部的长和宽"],
+      "estimated": [
+        "图中采用的底、口、高分别是 152.941×49.706、200×65、52 mm；只把工厂表列出的数当作已量值",
+        "转角半径仅作外形示意"
+      ],
+      "url": "/models/catalog/corrugated-cake-boxes/200x65x52-mm.glb"
+    }
+  ]
+}

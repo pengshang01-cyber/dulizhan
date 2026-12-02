@@ -1,0 +1,328 @@
+{
+  "slug": "greaseproof-tulip-baking-cups",
+  "product": {
+    "en": "Greaseproof Tulip Baking Cups",
+    "zh": "防油纸郁金香杯"
+  },
+  "category": "tulip-shaped-baking-cups",
+  "categoryName": "造型纸杯",
+  "published": true,
+  "family": "petals",
+  "familyName": "郁金香和莲花等尖瓣杯",
+  "source": "data-import/confirmed-materials-2026-12.xlsx · 产品规格",
+  "material": {
+    "en": "Greaseproof paper",
+    "zh": "防油纸"
+  },
+  "appearance": {
+    "outside": "#ffffff",
+    "inside": "#ffffff",
+    "finish": "paper",
+    "insideMetallic": false,
+    "outsideMetallic": false,
+    "colorSource": "采用商品现有色块；没有对应色块时按表中材质示意，非印刷色号。"
+  },
+  "variants": [
+    {
+      "id": "110",
+      "label": {
+        "en": "110",
+        "zh": "110"
+      },
+      "row": 180,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseDiameter": 35.0,
+        "topDiameter": 65.0
+      },
+      "dimensionsText": "底径35 口径65",
+      "grammageGsm": "40 / 50 / 60",
+      "thickness": null,
+      "form": "round",
+      "style": "petal",
+      "modelMm": {
+        "baseX": 35.0,
+        "baseY": 35.0,
+        "topX": 65.0,
+        "topY": 65.0,
+        "height": 60.0
+      },
+      "pleats": 4,
+      "rimMm": 0,
+      "missing": ["请拍顶部，并量花尖和凹处的高度"],
+      "estimated": [
+        "图中采用的底、口、高分别是 35×35、65×65、60 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 4 道折或花瓣"
+      ],
+      "url": "/models/catalog/greaseproof-tulip-baking-cups/110.glb"
+    },
+    {
+      "id": "140-50x70-mm",
+      "label": {
+        "en": "140 · 50×70 mm",
+        "zh": "140 · 50×70 mm"
+      },
+      "row": 181,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseDiameter": 50.0,
+        "height": 70.0
+      },
+      "dimensionsText": "底径50 高70",
+      "grammageGsm": "40 / 50 / 60",
+      "thickness": null,
+      "form": "round",
+      "style": "petal",
+      "modelMm": {
+        "baseX": 50.0,
+        "baseY": 50.0,
+        "topX": 69.0,
+        "topY": 69.0,
+        "height": 70.0
+      },
+      "pleats": 4,
+      "rimMm": 0,
+      "missing": ["请量杯口直径", "请拍顶部，并量花尖和凹处的高度"],
+      "estimated": [
+        "图中采用的底、口、高分别是 50×50、69×69、70 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 4 道折或花瓣"
+      ],
+      "url": "/models/catalog/greaseproof-tulip-baking-cups/140-50x70-mm.glb"
+    },
+    {
+      "id": "150",
+      "label": {
+        "en": "150",
+        "zh": "150"
+      },
+      "row": 182,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseDiameter": 50.0,
+        "topDiameter": 80.0
+      },
+      "dimensionsText": "底径50 口径80",
+      "grammageGsm": "40 / 50 / 60",
+      "thickness": null,
+      "form": "round",
+      "style": "petal",
+      "modelMm": {
+        "baseX": 50.0,
+        "baseY": 50.0,
+        "topX": 80.0,
+        "topY": 80.0,
+        "height": 80.0
+      },
+      "pleats": 4,
+      "rimMm": 0,
+      "missing": ["请拍顶部，并量花尖和凹处的高度"],
+      "estimated": [
+        "图中采用的底、口、高分别是 50×50、80×80、80 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 4 道折或花瓣"
+      ],
+      "url": "/models/catalog/greaseproof-tulip-baking-cups/150.glb"
+    },
+    {
+      "id": "160",
+      "label": {
+        "en": "160",
+        "zh": "160"
+      },
+      "row": 183,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseDiameter": 50.0,
+        "height": 85.0
+      },
+      "dimensionsText": "底径50 高85",
+      "grammageGsm": "40 / 50 / 60",
+      "thickness": null,
+      "form": "round",
+      "style": "petal",
+      "modelMm": {
+        "baseX": 50.0,
+        "baseY": 50.0,
+        "topX": 69.0,
+        "topY": 69.0,
+        "height": 85.0
+      },
+      "pleats": 4,
+      "rimMm": 0,
+      "missing": ["请量杯口直径", "请拍顶部，并量花尖和凹处的高度"],
+      "estimated": [
+        "图中采用的底、口、高分别是 50×50、69×69、85 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 4 道折或花瓣"
+      ],
+      "url": "/models/catalog/greaseproof-tulip-baking-cups/160.glb"
+    },
+    {
+      "id": "175-50x100-mm",
+      "label": {
+        "en": "175 · 50×100 mm",
+        "zh": "175 · 50×100 mm"
+      },
+      "row": 184,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseDiameter": 50.0,
+        "height": 100.0
+      },
+      "dimensionsText": "底径50 高100",
+      "grammageGsm": "40 / 50 / 60",
+      "thickness": null,
+      "form": "round",
+      "style": "petal",
+      "modelMm": {
+        "baseX": 50.0,
+        "baseY": 50.0,
+        "topX": 69.0,
+        "topY": 69.0,
+        "height": 100.0
+      },
+      "pleats": 4,
+      "rimMm": 0,
+      "missing": ["请量杯口直径", "请拍顶部，并量花尖和凹处的高度"],
+      "estimated": [
+        "图中采用的底、口、高分别是 50×50、69×69、100 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 4 道折或花瓣"
+      ],
+      "url": "/models/catalog/greaseproof-tulip-baking-cups/175-50x100-mm.glb"
+    },
+    {
+      "id": "175-60x95-mm",
+      "label": {
+        "en": "175 · 60×95 mm",
+        "zh": "175 · 60×95 mm"
+      },
+      "row": 185,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseDiameter": 60.0,
+        "height": 95.0
+      },
+      "dimensionsText": "底径60 高95",
+      "grammageGsm": "40 / 50 / 60",
+      "thickness": null,
+      "form": "round",
+      "style": "petal",
+      "modelMm": {
+        "baseX": 60.0,
+        "baseY": 60.0,
+        "topX": 82.8,
+        "topY": 82.8,
+        "height": 95.0
+      },
+      "pleats": 4,
+      "rimMm": 0,
+      "missing": ["请量杯口直径", "请拍顶部，并量花尖和凹处的高度"],
+      "estimated": [
+        "图中采用的底、口、高分别是 60×60、82.8×82.8、95 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 4 道折或花瓣"
+      ],
+      "url": "/models/catalog/greaseproof-tulip-baking-cups/175-60x95-mm.glb"
+    },
+    {
+      "id": "165",
+      "label": {
+        "en": "165",
+        "zh": "165"
+      },
+      "row": 186,
+      "modelLevel": "rough",
+      "listedMm": {},
+      "dimensionsText": "",
+      "grammageGsm": "40 / 50 / 60",
+      "thickness": null,
+      "form": "round",
+      "style": "petal",
+      "modelMm": {
+        "baseX": 50.0,
+        "baseY": 50.0,
+        "topX": 69.0,
+        "topY": 69.0,
+        "height": 39.0
+      },
+      "pleats": 4,
+      "rimMm": 0,
+      "missing": [
+        "请量底径",
+        "请量杯口直径",
+        "请量总高",
+        "请拍顶部，并量花尖和凹处的高度"
+      ],
+      "estimated": [
+        "图中采用的底、口、高分别是 50×50、69×69、39 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 4 道折或花瓣"
+      ],
+      "url": "/models/catalog/greaseproof-tulip-baking-cups/165.glb"
+    },
+    {
+      "id": "170",
+      "label": {
+        "en": "170",
+        "zh": "170"
+      },
+      "row": 187,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseDiameter": 60.0,
+        "topDiameter": 100.0
+      },
+      "dimensionsText": "底径60 口径100",
+      "grammageGsm": "40 / 50 / 60",
+      "thickness": null,
+      "form": "round",
+      "style": "petal",
+      "modelMm": {
+        "baseX": 60.0,
+        "baseY": 60.0,
+        "topX": 100.0,
+        "topY": 100.0,
+        "height": 90.0
+      },
+      "pleats": 4,
+      "rimMm": 0,
+      "missing": ["请拍顶部，并量花尖和凹处的高度"],
+      "estimated": [
+        "图中采用的底、口、高分别是 60×60、100×100、90 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 4 道折或花瓣"
+      ],
+      "url": "/models/catalog/greaseproof-tulip-baking-cups/170.glb"
+    },
+    {
+      "id": "175",
+      "label": {
+        "en": "175",
+        "zh": "175"
+      },
+      "row": 188,
+      "modelLevel": "rough",
+      "listedMm": {},
+      "dimensionsText": "",
+      "grammageGsm": "40 / 50 / 60",
+      "thickness": null,
+      "form": "round",
+      "style": "petal",
+      "modelMm": {
+        "baseX": 50.0,
+        "baseY": 50.0,
+        "topX": 69.0,
+        "topY": 69.0,
+        "height": 39.0
+      },
+      "pleats": 4,
+      "rimMm": 0,
+      "missing": [
+        "请量底径",
+        "请量杯口直径",
+        "请量总高",
+        "请拍顶部，并量花尖和凹处的高度"
+      ],
+      "estimated": [
+        "图中采用的底、口、高分别是 50×50、69×69、39 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 4 道折或花瓣"
+      ],
+      "url": "/models/catalog/greaseproof-tulip-baking-cups/175.glb"
+    }
+  ]
+}

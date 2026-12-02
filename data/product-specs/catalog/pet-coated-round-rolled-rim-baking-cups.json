@@ -1,0 +1,268 @@
+{
+  "slug": "pet-coated-round-rolled-rim-baking-cups",
+  "product": {
+    "en": "PET-Coated Round Rolled-Rim Baking Cups",
+    "zh": "PET 淋膜圆形卷口杯"
+  },
+  "category": "rolled-rim-baking-cups",
+  "categoryName": "卷口杯",
+  "published": true,
+  "family": "rolled-round",
+  "familyName": "圆形卷口杯",
+  "source": "data-import/confirmed-materials-2026-12.xlsx · 产品规格",
+  "material": {
+    "en": "PET-coated paper",
+    "zh": "PET 淋膜纸"
+  },
+  "appearance": {
+    "outside": "#b5a1cb",
+    "inside": "#b5a1cb",
+    "finish": "coated",
+    "insideMetallic": false,
+    "outsideMetallic": false,
+    "colorSource": "采用商品现有色块；没有对应色块时按表中材质示意，非印刷色号。"
+  },
+  "variants": [
+    {
+      "id": "2525",
+      "label": {
+        "en": "2525",
+        "zh": "2525"
+      },
+      "row": 115,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseDiameter": 25.0,
+        "topDiameter": 35.0,
+        "height": 25.0
+      },
+      "dimensionsText": "底径25 口径35 高25",
+      "grammageGsm": 110,
+      "thickness": null,
+      "form": "round",
+      "style": "rolled",
+      "modelMm": {
+        "baseX": 25.0,
+        "baseY": 25.0,
+        "topX": 35.0,
+        "topY": 35.0,
+        "height": 25.0
+      },
+      "pleats": 12,
+      "rimMm": 1.01,
+      "missing": ["请数褶子、量卷边宽度并拍侧面"],
+      "estimated": [
+        "图中采用的底、口、高分别是 25×25、35×35、25 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 12 道折或花瓣",
+        "卷边宽暂按 1.01 mm"
+      ],
+      "url": "/models/catalog/pet-coated-round-rolled-rim-baking-cups/2525.glb"
+    },
+    {
+      "id": "3830",
+      "label": {
+        "en": "3830",
+        "zh": "3830"
+      },
+      "row": 116,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseDiameter": 38.0,
+        "topDiameter": 50.0,
+        "height": 30.0
+      },
+      "dimensionsText": "底径38 口径50 高30",
+      "grammageGsm": 110,
+      "thickness": null,
+      "form": "round",
+      "style": "rolled",
+      "modelMm": {
+        "baseX": 38.0,
+        "baseY": 38.0,
+        "topX": 50.0,
+        "topY": 50.0,
+        "height": 30.0
+      },
+      "pleats": 18,
+      "rimMm": 1.45,
+      "missing": ["请数褶子、量卷边宽度并拍侧面"],
+      "estimated": [
+        "图中采用的底、口、高分别是 38×38、50×50、30 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 18 道折或花瓣",
+        "卷边宽暂按 1.45 mm"
+      ],
+      "url": "/models/catalog/pet-coated-round-rolled-rim-baking-cups/3830.glb"
+    },
+    {
+      "id": "4435",
+      "label": {
+        "en": "4435",
+        "zh": "4435"
+      },
+      "row": 117,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseDiameter": 44.0,
+        "topDiameter": 58.0,
+        "height": 35.0
+      },
+      "dimensionsText": "底径44 口径58 高35",
+      "grammageGsm": 110,
+      "thickness": null,
+      "form": "round",
+      "style": "rolled",
+      "modelMm": {
+        "baseX": 44.0,
+        "baseY": 44.0,
+        "topX": 58.0,
+        "topY": 58.0,
+        "height": 35.0
+      },
+      "pleats": 21,
+      "rimMm": 1.68,
+      "missing": ["请数褶子、量卷边宽度并拍侧面"],
+      "estimated": [
+        "图中采用的底、口、高分别是 44×44、58×58、35 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 21 道折或花瓣",
+        "卷边宽暂按 1.68 mm"
+      ],
+      "url": "/models/catalog/pet-coated-round-rolled-rim-baking-cups/4435.glb"
+    },
+    {
+      "id": "5039",
+      "label": {
+        "en": "5039",
+        "zh": "5039"
+      },
+      "row": 118,
+      "modelLevel": "refined",
+      "listedMm": {
+        "baseDiameter": 50.0,
+        "topDiameter": 69.0,
+        "height": 39.0
+      },
+      "dimensionsText": "底径50 口径69 高39",
+      "grammageGsm": 110,
+      "thickness": null,
+      "form": "round",
+      "style": "rolled",
+      "modelMm": {
+        "baseX": 50.0,
+        "baseY": 50.0,
+        "topX": 69.0,
+        "topY": 69.0,
+        "height": 39.0
+      },
+      "pleats": null,
+      "rimMm": null,
+      "missing": [],
+      "estimated": [],
+      "url": "/models/pet-coated-round-rolled-rim-baking-cups/5039.glb"
+    },
+    {
+      "id": "6040",
+      "label": {
+        "en": "6040",
+        "zh": "6040"
+      },
+      "row": 119,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseDiameter": 60.0,
+        "topDiameter": 80.0,
+        "height": 40.0
+      },
+      "dimensionsText": "底径60 口径80 高40",
+      "grammageGsm": 110,
+      "thickness": null,
+      "form": "round",
+      "style": "rolled",
+      "modelMm": {
+        "baseX": 60.0,
+        "baseY": 60.0,
+        "topX": 80.0,
+        "topY": 80.0,
+        "height": 40.0
+      },
+      "pleats": 28,
+      "rimMm": 2.32,
+      "missing": ["请数褶子、量卷边宽度并拍侧面"],
+      "estimated": [
+        "图中采用的底、口、高分别是 60×60、80×80、40 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 28 道折或花瓣",
+        "卷边宽暂按 2.32 mm"
+      ],
+      "url": "/models/catalog/pet-coated-round-rolled-rim-baking-cups/6040.glb"
+    },
+    {
+      "id": "7540",
+      "label": {
+        "en": "7540",
+        "zh": "7540"
+      },
+      "row": 120,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseDiameter": 75.0,
+        "topDiameter": 90.0,
+        "height": 40.0
+      },
+      "dimensionsText": "底径75 口径90 高40",
+      "grammageGsm": 110,
+      "thickness": null,
+      "form": "round",
+      "style": "rolled",
+      "modelMm": {
+        "baseX": 75.0,
+        "baseY": 75.0,
+        "topX": 90.0,
+        "topY": 90.0,
+        "height": 40.0
+      },
+      "pleats": 33,
+      "rimMm": 2.61,
+      "missing": ["请数褶子、量卷边宽度并拍侧面"],
+      "estimated": [
+        "图中采用的底、口、高分别是 75×75、90×90、40 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 33 道折或花瓣",
+        "卷边宽暂按 2.61 mm"
+      ],
+      "url": "/models/catalog/pet-coated-round-rolled-rim-baking-cups/7540.glb"
+    },
+    {
+      "id": "8928",
+      "label": {
+        "en": "8928",
+        "zh": "8928"
+      },
+      "row": 121,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseDiameter": 89.0,
+        "topDiameter": 103.0,
+        "height": 28.0
+      },
+      "dimensionsText": "底径89 口径103 高28",
+      "grammageGsm": 110,
+      "thickness": null,
+      "form": "round",
+      "style": "rolled",
+      "modelMm": {
+        "baseX": 89.0,
+        "baseY": 89.0,
+        "topX": 103.0,
+        "topY": 103.0,
+        "height": 28.0
+      },
+      "pleats": 39,
+      "rimMm": 2.99,
+      "missing": ["请数褶子、量卷边宽度并拍侧面"],
+      "estimated": [
+        "图中采用的底、口、高分别是 89×89、103×103、28 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 39 道折或花瓣",
+        "卷边宽暂按 2.99 mm"
+      ],
+      "url": "/models/catalog/pet-coated-round-rolled-rim-baking-cups/8928.glb"
+    }
+  ]
+}

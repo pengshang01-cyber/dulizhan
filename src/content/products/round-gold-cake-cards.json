@@ -55,7 +55,6 @@
       "shape": "round",
       "diameterMm": 90,
       "material": { "en": "Food-grade white card", "zh": "食品级白卡" },
-      "paperWeight": 700,
       "packages": [
         {
           "packaging": {
@@ -70,14 +69,14 @@
           "cartonSpec": "48 × 47 × 19"
         }
       ],
-      "hasLid": false
+      "hasLid": false,
+      "paperWeight": 700
     },
     {
       "name": { "en": "TODO_SIZE_NAME", "zh": "" },
       "shape": "round",
       "diameterMm": 80,
       "material": { "en": "Food-grade white card", "zh": "食品级白卡" },
-      "paperWeight": 700,
       "packages": [
         {
           "packaging": {
@@ -92,7 +91,8 @@
           "cartonSpec": "51 × 35 × 19.5"
         }
       ],
-      "hasLid": false
+      "hasLid": false,
+      "paperWeight": 700
     }
   ],
   "colors": [{ "en": "Gold", "zh": "金色", "swatch": "#c6a244" }],

@@ -4,7 +4,7 @@
   "category": "cupcake-liners.json",
   "title": { "en": "Printed Cupcake Liners", "zh": "印花蛋糕纸托" },
   "summary": {
-    "en": "Printed Cupcake Liners made from cake liner paper.",
+    "en": "Printed Cupcake Liners made from baking paper.",
     "zh": "印花蛋糕纸托，材质为 蛋糕纸。"
   },
   "images": [
@@ -23,7 +23,7 @@
       }
     }
   ],
-  "material": { "en": "Cake liner paper", "zh": "蛋糕纸" },
+  "material": { "en": "Baking paper", "zh": "蛋糕纸" },
   "gsm": 40,
   "sizes": [
     {
@@ -31,8 +31,7 @@
       "baseDiameterMm": 25,
       "heightMm": 17.5,
       "shape": "round",
-      "material": { "en": "Cake liner paper", "zh": "蛋糕纸" },
-      "paperWeight": 40,
+      "material": { "en": "Baking paper", "zh": "蛋糕纸" },
       "packages": [
         {
           "packaging": {
@@ -48,15 +47,15 @@
           "cartonWeight": "10.65 kg",
           "cartonSpec": "37 × 37 × 36"
         }
-      ]
+      ],
+      "paperWeight": 40
     },
     {
       "name": { "en": "6.5 cm blank", "zh": "6.5 cm 展开规格" },
       "baseDiameterMm": 25,
       "heightMm": 20,
       "shape": "round",
-      "material": { "en": "Cake liner paper", "zh": "蛋糕纸" },
-      "paperWeight": 40,
+      "material": { "en": "Baking paper", "zh": "蛋糕纸" },
       "packages": [
         {
           "packaging": {
@@ -72,15 +71,15 @@
           "cartonWeight": "7.2 kg",
           "cartonSpec": "50 × 31 × 19.5"
         }
-      ]
+      ],
+      "paperWeight": 40
     },
     {
       "name": { "en": "7 cm blank", "zh": "7 cm 展开规格" },
       "baseDiameterMm": 35,
       "heightMm": 17.5,
       "shape": "round",
-      "material": { "en": "Cake liner paper", "zh": "蛋糕纸" },
-      "paperWeight": 40,
+      "material": { "en": "Baking paper", "zh": "蛋糕纸" },
       "packages": [
         {
           "packaging": {
@@ -96,15 +95,15 @@
           "cartonWeight": "7.7 kg",
           "cartonSpec": "47 × 32 × 24"
         }
-      ]
+      ],
+      "paperWeight": 40
     },
     {
       "name": { "en": "7.5 cm blank", "zh": "7.5 cm 展开规格" },
       "baseDiameterMm": 35,
       "heightMm": 20,
       "shape": "round",
-      "material": { "en": "Cake liner paper", "zh": "蛋糕纸" },
-      "paperWeight": 40,
+      "material": { "en": "Baking paper", "zh": "蛋糕纸" },
       "packages": [
         {
           "packaging": {
@@ -120,15 +119,15 @@
           "cartonWeight": "8.65 kg",
           "cartonSpec": "51 × 32 × 25"
         }
-      ]
+      ],
+      "paperWeight": 40
     },
     {
       "name": { "en": "8 cm blank", "zh": "8 cm 展开规格" },
       "baseDiameterMm": 35,
       "heightMm": 22.5,
       "shape": "round",
-      "material": { "en": "Cake liner paper", "zh": "蛋糕纸" },
-      "paperWeight": 40,
+      "material": { "en": "Baking paper", "zh": "蛋糕纸" },
       "packages": [
         {
           "packaging": {
@@ -144,15 +143,15 @@
           "cartonWeight": "9.8 kg",
           "cartonSpec": "51 × 32 × 25"
         }
-      ]
+      ],
+      "paperWeight": 40
     },
     {
       "name": { "en": "9 cm blank", "zh": "9 cm 展开规格" },
       "baseDiameterMm": 40,
       "heightMm": 25,
       "shape": "round",
-      "material": { "en": "Cake liner paper", "zh": "蛋糕纸" },
-      "paperWeight": 40,
+      "material": { "en": "Baking paper", "zh": "蛋糕纸" },
       "packages": [
         {
           "packaging": {
@@ -168,15 +167,15 @@
           "cartonWeight": "12.3 kg",
           "cartonSpec": "58 × 35.5 × 29.5"
         }
-      ]
+      ],
+      "paperWeight": 40
     },
     {
       "name": { "en": "10 cm blank", "zh": "10 cm 展开规格" },
       "baseDiameterMm": 45,
       "heightMm": 27.5,
       "shape": "round",
-      "material": { "en": "Cake liner paper", "zh": "蛋糕纸" },
-      "paperWeight": 40,
+      "material": { "en": "Baking paper", "zh": "蛋糕纸" },
       "packages": [
         {
           "packaging": {
@@ -192,15 +191,15 @@
           "cartonWeight": "15.8 kg",
           "cartonSpec": "64 × 35 × 32"
         }
-      ]
+      ],
+      "paperWeight": 40
     },
     {
       "name": { "en": "10.5 cm blank", "zh": "10.5 cm 展开规格" },
       "baseDiameterMm": 45,
       "heightMm": 30,
       "shape": "round",
-      "material": { "en": "Cake liner paper", "zh": "蛋糕纸" },
-      "paperWeight": 40,
+      "material": { "en": "Baking paper", "zh": "蛋糕纸" },
       "packages": [
         {
           "packaging": {
@@ -216,15 +215,15 @@
           "cartonWeight": "16.5 kg",
           "cartonSpec": "67.5 × 35 × 33 cm"
         }
-      ]
+      ],
+      "paperWeight": 40
     },
     {
       "name": { "en": "11 cm blank", "zh": "11 cm 展开规格" },
       "baseDiameterMm": 50,
       "heightMm": 30,
       "shape": "round",
-      "material": { "en": "Cake liner paper", "zh": "蛋糕纸" },
-      "paperWeight": 40,
+      "material": { "en": "Baking paper", "zh": "蛋糕纸" },
       "packages": [
         {
           "packaging": {
@@ -250,15 +249,15 @@
           "packSize": "7.5 × 7.5 × 6.5 cm",
           "cartonWeight": "9.65 kg"
         }
-      ]
+      ],
+      "paperWeight": 40
     },
     {
       "name": { "en": "11.5 cm blank", "zh": "11.5 cm 展开规格" },
       "baseDiameterMm": 50,
       "heightMm": 32.5,
       "shape": "round",
-      "material": { "en": "Cake liner paper", "zh": "蛋糕纸" },
-      "paperWeight": 40,
+      "material": { "en": "Baking paper", "zh": "蛋糕纸" },
       "packages": [
         {
           "packaging": {
@@ -274,15 +273,15 @@
           "cartonWeight": "20.4 kg",
           "cartonSpec": "72.5 × 37 × 37"
         }
-      ]
+      ],
+      "paperWeight": 40
     },
     {
       "name": { "en": "12 cm blank", "zh": "12 cm 展开规格" },
       "baseDiameterMm": 50,
       "heightMm": 35,
       "shape": "round",
-      "material": { "en": "Cake liner paper", "zh": "蛋糕纸" },
-      "paperWeight": 40,
+      "material": { "en": "Baking paper", "zh": "蛋糕纸" },
       "packages": [
         {
           "packaging": {
@@ -298,15 +297,15 @@
           "cartonWeight": "21.3 kg",
           "cartonSpec": "72.5 × 37 × 37"
         }
-      ]
+      ],
+      "paperWeight": 40
     },
     {
       "name": { "en": "13 cm blank", "zh": "13 cm 展开规格" },
       "baseDiameterMm": 50,
       "heightMm": 40,
       "shape": "round",
-      "material": { "en": "Cake liner paper", "zh": "蛋糕纸" },
-      "paperWeight": 40,
+      "material": { "en": "Baking paper", "zh": "蛋糕纸" },
       "packages": [
         {
           "packaging": {
@@ -318,7 +317,8 @@
             "zh": "1000 只 × 40 条"
           }
         }
-      ]
+      ],
+      "paperWeight": 40
     }
   ],
   "colors": [],
@@ -326,7 +326,7 @@
   "customizable": "TODO_CUSTOMIZABLE",
   "seoTitle": { "en": "Printed Cupcake Liners", "zh": "印花蛋糕纸托" },
   "seoDescription": {
-    "en": "Printed Cupcake Liners made from cake liner paper.",
+    "en": "Printed Cupcake Liners made from baking paper.",
     "zh": "印花蛋糕纸托，材质为 蛋糕纸。"
   },
   "featured": false,

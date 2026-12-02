@@ -1,0 +1,138 @@
+{
+  "slug": "pet-coated-scalloped-rim-cups",
+  "product": {
+    "en": "PET-Coated Scalloped-Rim Cups",
+    "zh": "PET 淋膜花边杯"
+  },
+  "category": "tulip-shaped-baking-cups",
+  "categoryName": "造型纸杯",
+  "published": true,
+  "family": "scalloped",
+  "familyName": "花边和造型杯",
+  "source": "data-import/confirmed-materials-2026-12.xlsx · 产品规格",
+  "material": {
+    "en": "PET-coated paper",
+    "zh": "PET 淋膜纸"
+  },
+  "appearance": {
+    "outside": "#be9b70",
+    "inside": "#be9b70",
+    "finish": "coated",
+    "insideMetallic": false,
+    "outsideMetallic": false,
+    "colorSource": "采用商品现有色块；没有对应色块时按表中材质示意，非印刷色号。"
+  },
+  "variants": [
+    {
+      "id": "4435",
+      "label": {
+        "en": "4435",
+        "zh": "4435"
+      },
+      "row": 167,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseDiameter": 44.0,
+        "height": 35.0
+      },
+      "dimensionsText": "底径44 高35",
+      "grammageGsm": 110,
+      "thickness": null,
+      "form": "round",
+      "style": "scallop",
+      "modelMm": {
+        "baseX": 44.0,
+        "baseY": 44.0,
+        "topX": 60.72,
+        "topY": 60.72,
+        "height": 35.0
+      },
+      "pleats": 8,
+      "rimMm": 0,
+      "missing": [
+        "请量杯口直径",
+        "请数褶子并拍杯口和侧面的样子",
+        "请拍顶部，并量花尖和凹处的高度"
+      ],
+      "estimated": [
+        "图中采用的底、口、高分别是 44×44、60.72×60.72、35 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 8 道折或花瓣"
+      ],
+      "url": "/models/catalog/pet-coated-scalloped-rim-cups/4435.glb"
+    },
+    {
+      "id": "5040",
+      "label": {
+        "en": "5040",
+        "zh": "5040"
+      },
+      "row": 168,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseDiameter": 50.0,
+        "height": 40.0
+      },
+      "dimensionsText": "底径50 高40",
+      "grammageGsm": 110,
+      "thickness": null,
+      "form": "round",
+      "style": "scallop",
+      "modelMm": {
+        "baseX": 50.0,
+        "baseY": 50.0,
+        "topX": 69.0,
+        "topY": 69.0,
+        "height": 40.0
+      },
+      "pleats": 8,
+      "rimMm": 0,
+      "missing": [
+        "请量杯口直径",
+        "请数褶子并拍杯口和侧面的样子",
+        "请拍顶部，并量花尖和凹处的高度"
+      ],
+      "estimated": [
+        "图中采用的底、口、高分别是 50×50、69×69、40 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 8 道折或花瓣"
+      ],
+      "url": "/models/catalog/pet-coated-scalloped-rim-cups/5040.glb"
+    },
+    {
+      "id": "5045",
+      "label": {
+        "en": "5045",
+        "zh": "5045"
+      },
+      "row": 169,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseDiameter": 50.0,
+        "height": 45.0
+      },
+      "dimensionsText": "底径50 高45",
+      "grammageGsm": 110,
+      "thickness": null,
+      "form": "round",
+      "style": "scallop",
+      "modelMm": {
+        "baseX": 50.0,
+        "baseY": 50.0,
+        "topX": 69.0,
+        "topY": 69.0,
+        "height": 45.0
+      },
+      "pleats": 8,
+      "rimMm": 0,
+      "missing": [
+        "请量杯口直径",
+        "请数褶子并拍杯口和侧面的样子",
+        "请拍顶部，并量花尖和凹处的高度"
+      ],
+      "estimated": [
+        "图中采用的底、口、高分别是 50×50、69×69、45 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 8 道折或花瓣"
+      ],
+      "url": "/models/catalog/pet-coated-scalloped-rim-cups/5045.glb"
+    }
+  ]
+}

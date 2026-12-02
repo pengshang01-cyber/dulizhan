@@ -7,7 +7,7 @@
     "zh": "硅油纸巴斯克纸托"
   },
   "summary": {
-    "en": "Parchment Basque Cheesecake Liners made from Silicone-coated paper.",
+    "en": "Parchment Basque Cheesecake Liners made from silicone-coated parchment.",
     "zh": "硅油纸巴斯克纸托，材质为 硅油纸。"
   },
   "images": [
@@ -49,7 +49,7 @@
       "scene": "display"
     }
   ],
-  "material": { "en": "Silicone-coated paper", "zh": "硅油纸" },
+  "material": { "en": "Silicone-coated parchment", "zh": "硅油纸" },
   "gsm": 40,
   "sizes": [
     {
@@ -59,8 +59,7 @@
       "shape": "round",
       "topWideMm": 80,
       "topNarrowMm": 70,
-      "material": { "en": "Silicone-coated paper", "zh": "硅油纸" },
-      "paperWeight": 40,
+      "material": { "en": "Silicone-coated parchment", "zh": "硅油纸" },
       "unitWeight": "0.4 g",
       "packages": [
         {
@@ -75,7 +74,8 @@
           "cartonSpec": "40 × 40 × 40"
         }
       ],
-      "hasLid": false
+      "hasLid": false,
+      "paperWeight": 40
     },
     {
       "name": { "en": "3 in · Low edge", "zh": "3 英寸矮边" },
@@ -88,8 +88,7 @@
       "baseDiameterMm": 65,
       "heightMm": 50,
       "shape": "round",
-      "material": { "en": "Silicone-coated paper", "zh": "硅油纸" },
-      "paperWeight": 40,
+      "material": { "en": "Silicone-coated parchment", "zh": "硅油纸" },
       "packages": [
         {
           "packaging": {
@@ -102,15 +101,15 @@
           }
         }
       ],
-      "hasLid": false
+      "hasLid": false,
+      "paperWeight": 40
     },
     {
       "name": { "en": "3.5 in", "zh": "3.5 英寸" },
       "baseDiameterMm": 85,
       "heightMm": 45,
       "shape": "round",
-      "material": { "en": "Silicone-coated paper", "zh": "硅油纸" },
-      "paperWeight": 40,
+      "material": { "en": "Silicone-coated parchment", "zh": "硅油纸" },
       "packages": [
         {
           "packaging": {
@@ -127,15 +126,15 @@
           "cartonSpec": "67.5 × 35 × 33 cm"
         }
       ],
-      "hasLid": false
+      "hasLid": false,
+      "paperWeight": 40
     },
     {
       "name": { "en": "4 in", "zh": "4 英寸" },
       "baseDiameterMm": 95,
       "heightMm": 45,
       "shape": "round",
-      "material": { "en": "Silicone-coated paper", "zh": "硅油纸" },
-      "paperWeight": 40,
+      "material": { "en": "Silicone-coated parchment", "zh": "硅油纸" },
       "packages": [
         {
           "packaging": {
@@ -149,7 +148,8 @@
           "cartonSpec": "44 × 32 × 46.5 cm"
         }
       ],
-      "hasLid": false
+      "hasLid": false,
+      "paperWeight": 40
     },
     {
       "name": { "en": "4 in · Tall", "zh": "4 英寸加高" },
@@ -162,8 +162,7 @@
       "baseDiameterMm": 115,
       "heightMm": 55,
       "shape": "round",
-      "material": { "en": "Silicone-coated paper", "zh": "硅油纸" },
-      "paperWeight": 40,
+      "material": { "en": "Silicone-coated parchment", "zh": "硅油纸" },
       "packages": [
         {
           "packaging": {
@@ -177,15 +176,15 @@
           "cartonSpec": "63 × 43 × 49.5 cm"
         }
       ],
-      "hasLid": false
+      "hasLid": false,
+      "paperWeight": 40
     },
     {
       "name": { "en": "6 in", "zh": "6 英寸" },
       "baseDiameterMm": 135,
       "heightMm": 65,
       "shape": "round",
-      "material": { "en": "Silicone-coated paper", "zh": "硅油纸" },
-      "paperWeight": 40,
+      "material": { "en": "Silicone-coated parchment", "zh": "硅油纸" },
       "packages": [
         {
           "packaging": {
@@ -199,15 +198,15 @@
           "cartonSpec": "63 × 43 × 49.5 cm"
         }
       ],
-      "hasLid": false
+      "hasLid": false,
+      "paperWeight": 40
     },
     {
       "name": { "en": "8 in", "zh": "8 英寸" },
       "baseDiameterMm": 185,
       "heightMm": 75,
       "shape": "round",
-      "material": { "en": "Silicone-coated paper", "zh": "硅油纸" },
-      "paperWeight": 40,
+      "material": { "en": "Silicone-coated parchment", "zh": "硅油纸" },
       "packages": [
         {
           "packaging": {
@@ -221,7 +220,8 @@
           "cartonSpec": "75 × 50 × 37 cm"
         }
       ],
-      "hasLid": false
+      "hasLid": false,
+      "paperWeight": 40
     }
   ],
   "colors": [
@@ -239,7 +239,7 @@
     "zh": "硅油纸巴斯克纸托"
   },
   "seoDescription": {
-    "en": "Parchment Basque Cheesecake Liners made from Silicone-coated paper.",
+    "en": "Parchment Basque Cheesecake Liners made from silicone-coated parchment.",
     "zh": "硅油纸巴斯克纸托，材质为 硅油纸。"
   },
   "featured": false,

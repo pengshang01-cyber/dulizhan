@@ -70,7 +70,7 @@
         "grammageGsm": {
           "status": "verified",
           "value": 230,
-          "source": "workbook-4"
+          "source": "factory-dec-317"
         },
         "unitWeightG": {
           "status": "verified",
@@ -80,10 +80,10 @@
         "material": {
           "status": "verified",
           "value": {
-            "en": "Bamboo-pulp PE-coated paper / Kraft PE-coated paper",
-            "zh": "竹浆 PE 淋膜纸 / 牛皮 PE 淋膜纸"
+            "en": "PE-coated bamboo-pulp or kraft paper",
+            "zh": "竹浆 / 牛皮 PE 淋膜纸"
           },
-          "source": "workbook-4"
+          "source": "factory-dec-317"
         },
         "coating": {
           "status": "verified",
@@ -299,7 +299,7 @@
         "grammageGsm": {
           "status": "verified",
           "value": 230,
-          "source": "workbook-6"
+          "source": "factory-dec-318"
         },
         "unitWeightG": {
           "status": "verified",
@@ -309,10 +309,10 @@
         "material": {
           "status": "verified",
           "value": {
-            "en": "Bamboo-pulp PE-coated paper / Kraft PE-coated paper",
-            "zh": "竹浆 PE 淋膜纸 / 牛皮 PE 淋膜纸"
+            "en": "PE-coated bamboo-pulp or kraft paper",
+            "zh": "竹浆 / 牛皮 PE 淋膜纸"
           },
-          "source": "workbook-6"
+          "source": "factory-dec-318"
         },
         "coating": {
           "status": "verified",
@@ -777,6 +777,16 @@
       "id": "photo-09",
       "kind": "photo",
       "reference": "D:/独立站资料/标准拍摄/长方形淋膜纸盒/c3671d6bf4226a7be3a1eb10680e782a.jpg"
+    },
+    {
+      "id": "factory-dec-317",
+      "kind": "spec-sheet",
+      "reference": "产品材料尺寸确认表 / 产品规格，第 317 行"
+    },
+    {
+      "id": "factory-dec-318",
+      "kind": "spec-sheet",
+      "reference": "产品材料尺寸确认表 / 产品规格，第 318 行"
     }
   ],
   "modelAppearance": {

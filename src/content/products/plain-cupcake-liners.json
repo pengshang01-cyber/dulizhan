@@ -4,7 +4,7 @@
   "category": "cupcake-liners.json",
   "title": { "en": "Plain Cupcake Liners", "zh": "普通蛋糕纸托" },
   "summary": {
-    "en": "Plain Cupcake Liners made from Cake liner paper.",
+    "en": "Plain Cupcake Liners made from baking paper.",
     "zh": "普通蛋糕纸托，材质为 蛋糕纸。"
   },
   "images": [
@@ -23,7 +23,7 @@
       }
     }
   ],
-  "material": { "en": "Cake liner paper", "zh": "蛋糕纸" },
+  "material": { "en": "Baking paper", "zh": "蛋糕纸" },
   "gsm": 38,
   "sizes": [
     {
@@ -31,8 +31,7 @@
       "baseDiameterMm": 25,
       "heightMm": 17.5,
       "shape": "round",
-      "material": { "en": "Cake liner paper", "zh": "蛋糕纸" },
-      "paperWeight": 38,
+      "material": { "en": "Baking paper", "zh": "蛋糕纸" },
       "packages": [
         {
           "packaging": {
@@ -47,15 +46,15 @@
           "cartonSpec": "32 × 19 × 16"
         }
       ],
-      "hasLid": false
+      "hasLid": false,
+      "paperWeight": 38
     },
     {
       "name": { "en": "8 cm blank", "zh": "8 cm 展开规格" },
       "baseDiameterMm": 35,
       "heightMm": 22.5,
       "shape": "round",
-      "material": { "en": "Cake liner paper", "zh": "蛋糕纸" },
-      "paperWeight": 38,
+      "material": { "en": "Baking paper", "zh": "蛋糕纸" },
       "packages": [
         {
           "packaging": {
@@ -69,15 +68,15 @@
           "cartonSpec": "26 × 24 × 11"
         }
       ],
-      "hasLid": false
+      "hasLid": false,
+      "paperWeight": 38
     },
     {
       "name": { "en": "9 cm blank", "zh": "9 cm 展开规格" },
       "baseDiameterMm": 40,
       "heightMm": 25,
       "shape": "round",
-      "material": { "en": "Cake liner paper", "zh": "蛋糕纸" },
-      "paperWeight": 38,
+      "material": { "en": "Baking paper", "zh": "蛋糕纸" },
       "packages": [
         {
           "packaging": { "en": "450 pcs × 10 packs", "zh": "450 只 × 10 条" },
@@ -89,15 +88,15 @@
           "cartonSpec": "28 × 26 × 12"
         }
       ],
-      "hasLid": false
+      "hasLid": false,
+      "paperWeight": 38
     },
     {
       "name": { "en": "10.5 cm blank", "zh": "10.5 cm 展开规格" },
       "baseDiameterMm": 45,
       "heightMm": 30,
       "shape": "round",
-      "material": { "en": "Cake liner paper", "zh": "蛋糕纸" },
-      "paperWeight": 38,
+      "material": { "en": "Baking paper", "zh": "蛋糕纸" },
       "packages": [
         {
           "packaging": { "en": "450 pcs × 10 packs", "zh": "450 只 × 10 条" },
@@ -108,15 +107,15 @@
           "cartonSpec": "33 × 25 × 13"
         }
       ],
-      "hasLid": false
+      "hasLid": false,
+      "paperWeight": 38
     },
     {
       "name": { "en": "12 cm blank", "zh": "12 cm 展开规格" },
       "baseDiameterMm": 50,
       "heightMm": 35,
       "shape": "round",
-      "material": { "en": "Cake liner paper", "zh": "蛋糕纸" },
-      "paperWeight": 38,
+      "material": { "en": "Baking paper", "zh": "蛋糕纸" },
       "packages": [
         {
           "packaging": { "en": "450 pcs × 10 packs", "zh": "450 只 × 10 条" },
@@ -128,7 +127,8 @@
           "cartonSpec": "36 × 30 × 13.5"
         }
       ],
-      "hasLid": false
+      "hasLid": false,
+      "paperWeight": 38
     }
   ],
   "colors": [],
@@ -136,7 +136,7 @@
   "customizable": "TODO_CUSTOMIZABLE",
   "seoTitle": { "en": "Plain Cupcake Liners", "zh": "普通蛋糕纸托" },
   "seoDescription": {
-    "en": "Plain Cupcake Liners made from Cake liner paper.",
+    "en": "Plain Cupcake Liners made from baking paper.",
     "zh": "普通蛋糕纸托，材质为 蛋糕纸。"
   },
   "featured": false,

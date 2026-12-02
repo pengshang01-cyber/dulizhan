@@ -1,0 +1,258 @@
+{
+  "slug": "coated-round-cups",
+  "product": {
+    "en": "Coated Round Baking Cups",
+    "zh": "圆形淋膜纸杯"
+  },
+  "category": "pet-coated-baking-cups",
+  "categoryName": "淋膜纸杯",
+  "published": true,
+  "family": "coated",
+  "familyName": "淋膜造型纸杯",
+  "source": "data-import/confirmed-materials-2026-12.xlsx · 产品规格",
+  "material": {
+    "en": "PET-coated paper",
+    "zh": "PET 淋膜纸"
+  },
+  "appearance": {
+    "outside": "#ede4d4",
+    "inside": "#ede4d4",
+    "finish": "coated",
+    "insideMetallic": false,
+    "outsideMetallic": false,
+    "colorSource": "采用商品现有色块；没有对应色块时按表中材质示意，非印刷色号。"
+  },
+  "variants": [
+    {
+      "id": "50x25-mm",
+      "label": {
+        "en": "50×25 mm",
+        "zh": "50×25 mm"
+      },
+      "row": 72,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseDiameter": 50.0,
+        "height": 25.0
+      },
+      "dimensionsText": "底径50 高25",
+      "grammageGsm": 110,
+      "thickness": null,
+      "form": "round",
+      "style": "fluted",
+      "modelMm": {
+        "baseX": 50.0,
+        "baseY": 50.0,
+        "topX": 69.0,
+        "topY": 69.0,
+        "height": 25.0
+      },
+      "pleats": 24,
+      "rimMm": 0,
+      "missing": ["请量杯口直径", "请数褶子并拍杯口和侧面的样子"],
+      "estimated": [
+        "图中采用的底、口、高分别是 50×50、69×69、25 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 24 道折或花瓣"
+      ],
+      "url": "/models/catalog/coated-round-cups/50x25-mm.glb"
+    },
+    {
+      "id": "70x25-mm",
+      "label": {
+        "en": "70×25 mm",
+        "zh": "70×25 mm"
+      },
+      "row": 73,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseDiameter": 70.0,
+        "height": 25.0
+      },
+      "dimensionsText": "底径70 高25",
+      "grammageGsm": 110,
+      "thickness": null,
+      "form": "round",
+      "style": "fluted",
+      "modelMm": {
+        "baseX": 70.0,
+        "baseY": 70.0,
+        "topX": 96.6,
+        "topY": 96.6,
+        "height": 25.0
+      },
+      "pleats": 34,
+      "rimMm": 0,
+      "missing": ["请量杯口直径", "请数褶子并拍杯口和侧面的样子"],
+      "estimated": [
+        "图中采用的底、口、高分别是 70×70、96.6×96.6、25 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 34 道折或花瓣"
+      ],
+      "url": "/models/catalog/coated-round-cups/70x25-mm.glb"
+    },
+    {
+      "id": "115x27-5-mm",
+      "label": {
+        "en": "115×27.5 mm",
+        "zh": "115×27.5 mm"
+      },
+      "row": 74,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseDiameter": 115.0,
+        "height": 27.5
+      },
+      "dimensionsText": "底径115 高27.5",
+      "grammageGsm": 110,
+      "thickness": null,
+      "form": "round",
+      "style": "fluted",
+      "modelMm": {
+        "baseX": 115.0,
+        "baseY": 115.0,
+        "topX": 158.7,
+        "topY": 158.7,
+        "height": 27.5
+      },
+      "pleats": 55,
+      "rimMm": 0,
+      "missing": ["请量杯口直径", "请数褶子并拍杯口和侧面的样子"],
+      "estimated": [
+        "图中采用的底、口、高分别是 115×115、158.7×158.7、27.5 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 55 道折或花瓣"
+      ],
+      "url": "/models/catalog/coated-round-cups/115x27-5-mm.glb"
+    },
+    {
+      "id": "135x45-mm",
+      "label": {
+        "en": "135×45 mm",
+        "zh": "135×45 mm"
+      },
+      "row": 75,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseDiameter": 135.0,
+        "height": 45.0
+      },
+      "dimensionsText": "底径135 高45",
+      "grammageGsm": 110,
+      "thickness": null,
+      "form": "round",
+      "style": "fluted",
+      "modelMm": {
+        "baseX": 135.0,
+        "baseY": 135.0,
+        "topX": 186.3,
+        "topY": 186.3,
+        "height": 45.0
+      },
+      "pleats": 65,
+      "rimMm": 0,
+      "missing": ["请量杯口直径", "请数褶子并拍杯口和侧面的样子"],
+      "estimated": [
+        "图中采用的底、口、高分别是 135×135、186.3×186.3、45 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 65 道折或花瓣"
+      ],
+      "url": "/models/catalog/coated-round-cups/135x45-mm.glb"
+    },
+    {
+      "id": "160x45-mm",
+      "label": {
+        "en": "160×45 mm",
+        "zh": "160×45 mm"
+      },
+      "row": 76,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseDiameter": 160.0,
+        "height": 45.0
+      },
+      "dimensionsText": "底径160 高45",
+      "grammageGsm": 110,
+      "thickness": null,
+      "form": "round",
+      "style": "fluted",
+      "modelMm": {
+        "baseX": 160.0,
+        "baseY": 160.0,
+        "topX": 220.8,
+        "topY": 220.8,
+        "height": 45.0
+      },
+      "pleats": 72,
+      "rimMm": 0,
+      "missing": ["请量杯口直径", "请数褶子并拍杯口和侧面的样子"],
+      "estimated": [
+        "图中采用的底、口、高分别是 160×160、220.8×220.8、45 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 72 道折或花瓣"
+      ],
+      "url": "/models/catalog/coated-round-cups/160x45-mm.glb"
+    },
+    {
+      "id": "40x25-mm",
+      "label": {
+        "en": "40×25 mm",
+        "zh": "40×25 mm"
+      },
+      "row": 77,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseDiameter": 40.0,
+        "height": 25.0
+      },
+      "dimensionsText": "底径40 高25",
+      "grammageGsm": 110,
+      "thickness": null,
+      "form": "round",
+      "style": "fluted",
+      "modelMm": {
+        "baseX": 40.0,
+        "baseY": 40.0,
+        "topX": 55.2,
+        "topY": 55.2,
+        "height": 25.0
+      },
+      "pleats": 19,
+      "rimMm": 0,
+      "missing": ["请量杯口直径", "请数褶子并拍杯口和侧面的样子"],
+      "estimated": [
+        "图中采用的底、口、高分别是 40×40、55.2×55.2、25 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 19 道折或花瓣"
+      ],
+      "url": "/models/catalog/coated-round-cups/40x25-mm.glb"
+    },
+    {
+      "id": "80x30-mm",
+      "label": {
+        "en": "80×30 mm",
+        "zh": "80×30 mm"
+      },
+      "row": 78,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseDiameter": 80.0,
+        "height": 30.0
+      },
+      "dimensionsText": "底径80 高30",
+      "grammageGsm": 110,
+      "thickness": null,
+      "form": "round",
+      "style": "fluted",
+      "modelMm": {
+        "baseX": 80.0,
+        "baseY": 80.0,
+        "topX": 110.4,
+        "topY": 110.4,
+        "height": 30.0
+      },
+      "pleats": 38,
+      "rimMm": 0,
+      "missing": ["请量杯口直径", "请数褶子并拍杯口和侧面的样子"],
+      "estimated": [
+        "图中采用的底、口、高分别是 80×80、110.4×110.4、30 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 38 道折或花瓣"
+      ],
+      "url": "/models/catalog/coated-round-cups/80x30-mm.glb"
+    }
+  ]
+}

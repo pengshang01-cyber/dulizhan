@@ -25,7 +25,6 @@
       "baseWidthMm": 70,
       "heightMm": 27.5,
       "material": { "en": "Cupstock", "zh": "口杯纸" },
-      "paperWeight": 210,
       "packages": [
         {
           "packaging": {
@@ -39,7 +38,8 @@
         }
       ],
       "hasLid": false,
-      "name": { "en": "70 × 70 mm", "zh": "70 × 70 mm" }
+      "name": { "en": "70 × 70 mm", "zh": "70 × 70 mm" },
+      "paperWeight": 210
     }
   ],
   "colors": [{ "en": "Gold", "zh": "金色", "swatch": "#c6a244" }],

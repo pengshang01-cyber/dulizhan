@@ -1,0 +1,105 @@
+{
+  "slug": "square-coated-paper-boxes",
+  "product": {
+    "en": "Square Coated Paper Cake Boxes",
+    "zh": "正方形淋膜纸盒"
+  },
+  "category": "cake-boxes",
+  "categoryName": "蛋糕盒与包装盒",
+  "published": true,
+  "family": "boxes",
+  "familyName": "纸盒和带盖纸托",
+  "source": "data-import/confirmed-materials-2026-12.xlsx · 产品规格",
+  "material": {
+    "en": "PE-coated bamboo-pulp or kraft paper",
+    "zh": "竹浆 / 牛皮 PE 淋膜纸"
+  },
+  "appearance": {
+    "outside": "#be9b70",
+    "inside": "#be9b70",
+    "finish": "coated",
+    "insideMetallic": false,
+    "outsideMetallic": false,
+    "colorSource": "采用商品现有色块；没有对应色块时按表中材质示意，非印刷色号。"
+  },
+  "variants": [
+    {
+      "id": "mini",
+      "label": {
+        "en": "Mini",
+        "zh": "迷你"
+      },
+      "row": 315,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseLength": 65.0,
+        "baseWidth": 65.0,
+        "topLength": 85.0,
+        "topWidth": 85.0,
+        "height": 35.0
+      },
+      "dimensionsText": "底长65 底宽65 口长85 口宽85 高35",
+      "grammageGsm": 230,
+      "thickness": null,
+      "form": "rectangle",
+      "style": "smooth",
+      "modelMm": {
+        "baseX": 65.0,
+        "baseY": 65.0,
+        "topX": 85.0,
+        "topY": 85.0,
+        "height": 35.0
+      },
+      "pleats": 0,
+      "rimMm": 0,
+      "missing": [
+        "请拍转角怎样折、盒口朝上拍一张",
+        "请核对配盖的边和扣合后的高度"
+      ],
+      "estimated": [
+        "图中采用的底、口、高分别是 65×65、85×85、35 mm；只把工厂表列出的数当作已量值",
+        "转角半径仅作外形示意"
+      ],
+      "url": "/models/catalog/square-coated-paper-boxes/mini.glb"
+    },
+    {
+      "id": "large",
+      "label": {
+        "en": "Large",
+        "zh": "大号"
+      },
+      "row": 316,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseLength": 95.0,
+        "baseWidth": 95.0,
+        "topLength": 130.0,
+        "topWidth": 130.0,
+        "height": 50.0
+      },
+      "dimensionsText": "底长95 底宽95 口长130 口宽130 高50",
+      "grammageGsm": 230,
+      "thickness": null,
+      "form": "rectangle",
+      "style": "smooth",
+      "modelMm": {
+        "baseX": 95.0,
+        "baseY": 95.0,
+        "topX": 130.0,
+        "topY": 130.0,
+        "height": 50.0
+      },
+      "pleats": 0,
+      "rimMm": 0,
+      "missing": [
+        "请拍转角怎样折、盒口朝上拍一张",
+        "请核对配盖的边和扣合后的高度"
+      ],
+      "estimated": [
+        "图中采用的底、口、高分别是 95×95、130×130、50 mm；只把工厂表列出的数当作已量值",
+        "转角半径仅作外形示意"
+      ],
+      "url": "/models/catalog/square-coated-paper-boxes/large.glb"
+    }
+  ]
+}

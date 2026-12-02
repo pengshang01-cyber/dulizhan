@@ -60,7 +60,6 @@
         "en": "Double-sided gold PET-coated paper",
         "zh": "双面金 PET 淋膜纸"
       },
-      "paperWeight": 110,
       "unitWeight": "2.5 g",
       "packages": [
         {
@@ -87,7 +86,8 @@
             "cartonSpec": "55 × 41 × 46"
           }
         ]
-      }
+      },
+      "paperWeight": 110
     }
   ],
   "colors": [{ "en": "Gold", "zh": "金色", "swatch": "#c6a244" }],

@@ -1,0 +1,61 @@
+{
+  "slug": "large-greaseproof-round-baking-trays",
+  "product": {
+    "en": "Large Greaseproof Round Baking Trays",
+    "zh": "大号防油纸圆盘"
+  },
+  "category": "basque-cheesecake-liners",
+  "categoryName": "巴斯克蛋糕纸",
+  "published": true,
+  "family": "trays",
+  "familyName": "圆盘和长方盘",
+  "source": "data-import/confirmed-materials-2026-12.xlsx · 产品规格",
+  "material": {
+    "en": "Imported natural greaseproof paper",
+    "zh": "进口本色防油纸"
+  },
+  "appearance": {
+    "outside": "#be9b70",
+    "inside": "#be9b70",
+    "finish": "paper",
+    "insideMetallic": false,
+    "outsideMetallic": false,
+    "colorSource": "采用商品现有色块；没有对应色块时按表中材质示意，非印刷色号。"
+  },
+  "variants": [
+    {
+      "id": "8-in",
+      "label": {
+        "en": "8 in",
+        "zh": "8 英寸"
+      },
+      "row": 230,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseDiameter": 190.0,
+        "topDiameter": 230.0,
+        "height": 55.0
+      },
+      "dimensionsText": "底径190 口径230 高55",
+      "grammageGsm": 100,
+      "thickness": null,
+      "form": "round",
+      "style": "fluted",
+      "modelMm": {
+        "baseX": 190.0,
+        "baseY": 190.0,
+        "topX": 230.0,
+        "topY": 230.0,
+        "height": 55.0
+      },
+      "pleats": 72,
+      "rimMm": 0,
+      "missing": ["请数褶子并拍杯口和侧面的样子"],
+      "estimated": [
+        "图中采用的底、口、高分别是 190×190、230×230、55 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 72 道折或花瓣"
+      ],
+      "url": "/models/catalog/large-greaseproof-round-baking-trays/8-in.glb"
+    }
+  ]
+}

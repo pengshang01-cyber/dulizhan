@@ -7,7 +7,7 @@
     "zh": "印花蛋糕纸托补充规格"
   },
   "summary": {
-    "en": "Printed Cupcake Liners — Additional Sizes made from Cake liner paper.",
+    "en": "Printed Cupcake Liners — Additional Sizes made from baking paper.",
     "zh": "印花蛋糕纸托补充规格，材质为 蛋糕纸。"
   },
   "images": [
@@ -26,7 +26,7 @@
       }
     }
   ],
-  "material": { "en": "Cake liner paper", "zh": "蛋糕纸" },
+  "material": { "en": "Baking paper", "zh": "蛋糕纸" },
   "gsm": 40,
   "sizes": [
     {
@@ -34,8 +34,7 @@
       "baseDiameterMm": 35,
       "heightMm": 25,
       "shape": "round",
-      "material": { "en": "Cake liner paper", "zh": "蛋糕纸" },
-      "paperWeight": 40,
+      "material": { "en": "Baking paper", "zh": "蛋糕纸" },
       "packages": [
         {
           "packaging": {
@@ -51,15 +50,15 @@
           "cartonWeight": "12.7 kg",
           "cartonSpec": "58 × 35 × 27"
         }
-      ]
+      ],
+      "paperWeight": 40
     },
     {
       "name": { "en": "9.5 cm blank", "zh": "9.5 cm 展开规格" },
       "baseDiameterMm": 40,
       "heightMm": 27.5,
       "shape": "round",
-      "material": { "en": "Cake liner paper", "zh": "蛋糕纸" },
-      "paperWeight": 40,
+      "material": { "en": "Baking paper", "zh": "蛋糕纸" },
       "packages": [
         {
           "packaging": {
@@ -75,15 +74,15 @@
           "cartonWeight": "14.1 kg",
           "cartonSpec": "58 × 35.5 × 29"
         }
-      ]
+      ],
+      "paperWeight": 40
     },
     {
       "name": { "en": "12.5 cm blank", "zh": "12.5 cm 展开规格" },
       "baseDiameterMm": 50,
       "heightMm": 37.5,
       "shape": "round",
-      "material": { "en": "Cake liner paper", "zh": "蛋糕纸" },
-      "paperWeight": 40,
+      "material": { "en": "Baking paper", "zh": "蛋糕纸" },
       "packages": [
         {
           "packaging": {
@@ -95,7 +94,8 @@
             "zh": "1000 只 × 40 条"
           }
         }
-      ]
+      ],
+      "paperWeight": 40
     }
   ],
   "colors": [],
@@ -106,7 +106,7 @@
     "zh": "印花蛋糕纸托补充规格"
   },
   "seoDescription": {
-    "en": "Printed Cupcake Liners — Additional Sizes made from Cake liner paper.",
+    "en": "Printed Cupcake Liners — Additional Sizes made from baking paper.",
     "zh": "印花蛋糕纸托补充规格，材质为 蛋糕纸。"
   },
   "featured": false,

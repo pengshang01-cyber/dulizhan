@@ -1,0 +1,324 @@
+{
+  "slug": "parchment-basque-cheesecake-liners",
+  "product": {
+    "en": "Parchment Basque Cheesecake Liners",
+    "zh": "硅油纸巴斯克纸托"
+  },
+  "category": "basque-cheesecake-liners",
+  "categoryName": "巴斯克蛋糕纸",
+  "published": true,
+  "family": "basque",
+  "familyName": "巴斯克纸托",
+  "source": "data-import/confirmed-materials-2026-12.xlsx · 产品规格",
+  "material": {
+    "en": "Silicone-coated parchment",
+    "zh": "硅油纸"
+  },
+  "appearance": {
+    "outside": "#be9b70",
+    "inside": "#be9b70",
+    "finish": "coated",
+    "insideMetallic": false,
+    "outsideMetallic": false,
+    "colorSource": "采用商品现有色块；没有对应色块时按表中材质示意，非印刷色号。"
+  },
+  "variants": [
+    {
+      "id": "2-5-in-mini",
+      "label": {
+        "en": "2.5 in · Mini",
+        "zh": "2.5 英寸迷你"
+      },
+      "row": 216,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseDiameter": 58.0,
+        "height": 25.0
+      },
+      "dimensionsText": "底径58 高25",
+      "grammageGsm": 40,
+      "thickness": null,
+      "form": "round",
+      "style": "fluted",
+      "modelMm": {
+        "baseX": 58.0,
+        "baseY": 58.0,
+        "topX": 80.04,
+        "topY": 80.04,
+        "height": 25.0
+      },
+      "pleats": 28,
+      "rimMm": 0,
+      "missing": ["请量杯口直径", "请数褶子并拍杯口和侧面的样子"],
+      "estimated": [
+        "图中采用的底、口、高分别是 58×58、80.04×80.04、25 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 28 道折或花瓣"
+      ],
+      "url": "/models/catalog/parchment-basque-cheesecake-liners/2-5-in-mini.glb"
+    },
+    {
+      "id": "3-in-low-edge",
+      "label": {
+        "en": "3 in · Low edge",
+        "zh": "3 英寸矮边"
+      },
+      "row": 217,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseDiameter": 65.0,
+        "height": 40.0
+      },
+      "dimensionsText": "底径65 高40",
+      "grammageGsm": 40,
+      "thickness": null,
+      "form": "round",
+      "style": "fluted",
+      "modelMm": {
+        "baseX": 65.0,
+        "baseY": 65.0,
+        "topX": 89.7,
+        "topY": 89.7,
+        "height": 40.0
+      },
+      "pleats": 31,
+      "rimMm": 0,
+      "missing": ["请量杯口直径", "请数褶子并拍杯口和侧面的样子"],
+      "estimated": [
+        "图中采用的底、口、高分别是 65×65、89.7×89.7、40 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 31 道折或花瓣"
+      ],
+      "url": "/models/catalog/parchment-basque-cheesecake-liners/3-in-low-edge.glb"
+    },
+    {
+      "id": "3-in",
+      "label": {
+        "en": "3 in",
+        "zh": "3 英寸"
+      },
+      "row": 218,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseDiameter": 65.0,
+        "height": 50.0
+      },
+      "dimensionsText": "底径65 高50",
+      "grammageGsm": 40,
+      "thickness": null,
+      "form": "round",
+      "style": "fluted",
+      "modelMm": {
+        "baseX": 65.0,
+        "baseY": 65.0,
+        "topX": 89.7,
+        "topY": 89.7,
+        "height": 50.0
+      },
+      "pleats": 31,
+      "rimMm": 0,
+      "missing": ["请量杯口直径", "请数褶子并拍杯口和侧面的样子"],
+      "estimated": [
+        "图中采用的底、口、高分别是 65×65、89.7×89.7、50 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 31 道折或花瓣"
+      ],
+      "url": "/models/catalog/parchment-basque-cheesecake-liners/3-in.glb"
+    },
+    {
+      "id": "3-5-in",
+      "label": {
+        "en": "3.5 in",
+        "zh": "3.5 英寸"
+      },
+      "row": 219,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseDiameter": 85.0,
+        "height": 45.0
+      },
+      "dimensionsText": "底径85 高45",
+      "grammageGsm": 40,
+      "thickness": null,
+      "form": "round",
+      "style": "fluted",
+      "modelMm": {
+        "baseX": 85.0,
+        "baseY": 85.0,
+        "topX": 117.3,
+        "topY": 117.3,
+        "height": 45.0
+      },
+      "pleats": 41,
+      "rimMm": 0,
+      "missing": ["请量杯口直径", "请数褶子并拍杯口和侧面的样子"],
+      "estimated": [
+        "图中采用的底、口、高分别是 85×85、117.3×117.3、45 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 41 道折或花瓣"
+      ],
+      "url": "/models/catalog/parchment-basque-cheesecake-liners/3-5-in.glb"
+    },
+    {
+      "id": "4-in",
+      "label": {
+        "en": "4 in",
+        "zh": "4 英寸"
+      },
+      "row": 220,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseDiameter": 95.0,
+        "height": 45.0
+      },
+      "dimensionsText": "底径95 高45",
+      "grammageGsm": 40,
+      "thickness": null,
+      "form": "round",
+      "style": "fluted",
+      "modelMm": {
+        "baseX": 95.0,
+        "baseY": 95.0,
+        "topX": 131.1,
+        "topY": 131.1,
+        "height": 45.0
+      },
+      "pleats": 46,
+      "rimMm": 0,
+      "missing": ["请量杯口直径", "请数褶子并拍杯口和侧面的样子"],
+      "estimated": [
+        "图中采用的底、口、高分别是 95×95、131.1×131.1、45 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 46 道折或花瓣"
+      ],
+      "url": "/models/catalog/parchment-basque-cheesecake-liners/4-in.glb"
+    },
+    {
+      "id": "4-in-tall",
+      "label": {
+        "en": "4 in · Tall",
+        "zh": "4 英寸加高"
+      },
+      "row": 221,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseDiameter": 95.0,
+        "height": 55.0
+      },
+      "dimensionsText": "底径95 高55",
+      "grammageGsm": 40,
+      "thickness": null,
+      "form": "round",
+      "style": "fluted",
+      "modelMm": {
+        "baseX": 95.0,
+        "baseY": 95.0,
+        "topX": 131.1,
+        "topY": 131.1,
+        "height": 55.0
+      },
+      "pleats": 46,
+      "rimMm": 0,
+      "missing": ["请量杯口直径", "请数褶子并拍杯口和侧面的样子"],
+      "estimated": [
+        "图中采用的底、口、高分别是 95×95、131.1×131.1、55 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 46 道折或花瓣"
+      ],
+      "url": "/models/catalog/parchment-basque-cheesecake-liners/4-in-tall.glb"
+    },
+    {
+      "id": "5-in",
+      "label": {
+        "en": "5 in",
+        "zh": "5 英寸"
+      },
+      "row": 222,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseDiameter": 115.0,
+        "height": 55.0
+      },
+      "dimensionsText": "底径115 高55",
+      "grammageGsm": 40,
+      "thickness": null,
+      "form": "round",
+      "style": "fluted",
+      "modelMm": {
+        "baseX": 115.0,
+        "baseY": 115.0,
+        "topX": 158.7,
+        "topY": 158.7,
+        "height": 55.0
+      },
+      "pleats": 55,
+      "rimMm": 0,
+      "missing": ["请量杯口直径", "请数褶子并拍杯口和侧面的样子"],
+      "estimated": [
+        "图中采用的底、口、高分别是 115×115、158.7×158.7、55 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 55 道折或花瓣"
+      ],
+      "url": "/models/catalog/parchment-basque-cheesecake-liners/5-in.glb"
+    },
+    {
+      "id": "6-in",
+      "label": {
+        "en": "6 in",
+        "zh": "6 英寸"
+      },
+      "row": 223,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseDiameter": 135.0,
+        "height": 65.0
+      },
+      "dimensionsText": "底径135 高65",
+      "grammageGsm": 40,
+      "thickness": null,
+      "form": "round",
+      "style": "fluted",
+      "modelMm": {
+        "baseX": 135.0,
+        "baseY": 135.0,
+        "topX": 186.3,
+        "topY": 186.3,
+        "height": 65.0
+      },
+      "pleats": 65,
+      "rimMm": 0,
+      "missing": ["请量杯口直径", "请数褶子并拍杯口和侧面的样子"],
+      "estimated": [
+        "图中采用的底、口、高分别是 135×135、186.3×186.3、65 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 65 道折或花瓣"
+      ],
+      "url": "/models/catalog/parchment-basque-cheesecake-liners/6-in.glb"
+    },
+    {
+      "id": "8-in",
+      "label": {
+        "en": "8 in",
+        "zh": "8 英寸"
+      },
+      "row": 224,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseDiameter": 185.0,
+        "height": 75.0
+      },
+      "dimensionsText": "底径185 高75",
+      "grammageGsm": 40,
+      "thickness": null,
+      "form": "round",
+      "style": "fluted",
+      "modelMm": {
+        "baseX": 185.0,
+        "baseY": 185.0,
+        "topX": 255.3,
+        "topY": 255.3,
+        "height": 75.0
+      },
+      "pleats": 72,
+      "rimMm": 0,
+      "missing": ["请量杯口直径", "请数褶子并拍杯口和侧面的样子"],
+      "estimated": [
+        "图中采用的底、口、高分别是 185×185、255.3×255.3、75 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 72 道折或花瓣"
+      ],
+      "url": "/models/catalog/parchment-basque-cheesecake-liners/8-in.glb"
+    }
+  ]
+}

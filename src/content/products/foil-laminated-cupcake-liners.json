@@ -4,7 +4,7 @@
   "category": "cupcake-liners.json",
   "title": { "en": "Foil-Laminated Cupcake Liners", "zh": "铝箔复合纸托" },
   "summary": {
-    "en": "Foil-Laminated Cupcake Liners made from Aluminum foil composite paper.",
+    "en": "Foil-Laminated Cupcake Liners made from foil-laminated paper.",
     "zh": "铝箔复合纸托，材质为 铝箔复合纸。"
   },
   "images": [
@@ -30,7 +30,7 @@
       }
     }
   ],
-  "material": { "en": "Aluminum foil composite paper", "zh": "铝箔复合纸" },
+  "material": { "en": "Foil-laminated paper", "zh": "铝箔复合纸" },
   "gsm": 60,
   "sizes": [
     {
@@ -38,8 +38,7 @@
       "baseDiameterMm": 25,
       "heightMm": 17.5,
       "shape": "round",
-      "material": { "en": "Aluminum foil composite paper", "zh": "铝箔复合纸" },
-      "paperWeight": 60,
+      "material": { "en": "Foil-laminated paper", "zh": "铝箔复合纸" },
       "packages": [
         {
           "packaging": {
@@ -48,7 +47,8 @@
           }
         }
       ],
-      "hasLid": false
+      "hasLid": false,
+      "paperWeight": 60
     },
     {
       "name": { "en": "6.5 cm blank", "zh": "6.5 cm 展开规格" },
@@ -61,8 +61,7 @@
       "baseDiameterMm": 30,
       "heightMm": 20,
       "shape": "round",
-      "material": { "en": "Aluminum foil composite paper", "zh": "铝箔复合纸" },
-      "paperWeight": 60,
+      "material": { "en": "Foil-laminated paper", "zh": "铝箔复合纸" },
       "packages": [
         {
           "packaging": {
@@ -71,15 +70,15 @@
           }
         }
       ],
-      "hasLid": false
+      "hasLid": false,
+      "paperWeight": 60
     },
     {
       "name": { "en": "7.5 cm blank", "zh": "7.5 cm 展开规格" },
       "baseDiameterMm": 35,
       "heightMm": 20,
       "shape": "round",
-      "material": { "en": "Aluminum foil composite paper", "zh": "铝箔复合纸" },
-      "paperWeight": 60,
+      "material": { "en": "Foil-laminated paper", "zh": "铝箔复合纸" },
       "packages": [
         {
           "packaging": {
@@ -88,15 +87,15 @@
           }
         }
       ],
-      "hasLid": false
+      "hasLid": false,
+      "paperWeight": 60
     },
     {
       "name": { "en": "8 cm blank", "zh": "8 cm 展开规格" },
       "baseDiameterMm": 35,
       "heightMm": 22.5,
       "shape": "round",
-      "material": { "en": "Aluminum foil composite paper", "zh": "铝箔复合纸" },
-      "paperWeight": 60,
+      "material": { "en": "Foil-laminated paper", "zh": "铝箔复合纸" },
       "packages": [
         {
           "packaging": {
@@ -105,15 +104,15 @@
           }
         }
       ],
-      "hasLid": false
+      "hasLid": false,
+      "paperWeight": 60
     },
     {
       "name": { "en": "9 cm blank", "zh": "9 cm 展开规格" },
       "baseDiameterMm": 40,
       "heightMm": 25,
       "shape": "round",
-      "material": { "en": "Aluminum foil composite paper", "zh": "铝箔复合纸" },
-      "paperWeight": 60,
+      "material": { "en": "Foil-laminated paper", "zh": "铝箔复合纸" },
       "packages": [
         {
           "packaging": {
@@ -122,15 +121,15 @@
           }
         }
       ],
-      "hasLid": false
+      "hasLid": false,
+      "paperWeight": 60
     },
     {
       "name": { "en": "10 cm blank", "zh": "10 cm 展开规格" },
       "baseDiameterMm": 45,
       "heightMm": 27.5,
       "shape": "round",
-      "material": { "en": "Aluminum foil composite paper", "zh": "铝箔复合纸" },
-      "paperWeight": 60,
+      "material": { "en": "Foil-laminated paper", "zh": "铝箔复合纸" },
       "packages": [
         {
           "packaging": {
@@ -139,15 +138,15 @@
           }
         }
       ],
-      "hasLid": false
+      "hasLid": false,
+      "paperWeight": 60
     },
     {
       "name": { "en": "10.5 cm blank", "zh": "10.5 cm 展开规格" },
       "baseDiameterMm": 45,
       "heightMm": 30,
       "shape": "round",
-      "material": { "en": "Aluminum foil composite paper", "zh": "铝箔复合纸" },
-      "paperWeight": 60,
+      "material": { "en": "Foil-laminated paper", "zh": "铝箔复合纸" },
       "packages": [
         {
           "packaging": {
@@ -156,15 +155,15 @@
           }
         }
       ],
-      "hasLid": false
+      "hasLid": false,
+      "paperWeight": 60
     },
     {
       "name": { "en": "11 cm blank", "zh": "11 cm 展开规格" },
       "baseDiameterMm": 50,
       "heightMm": 30,
       "shape": "round",
-      "material": { "en": "Aluminum foil composite paper", "zh": "铝箔复合纸" },
-      "paperWeight": 60,
+      "material": { "en": "Foil-laminated paper", "zh": "铝箔复合纸" },
       "packages": [
         {
           "packaging": {
@@ -181,15 +180,15 @@
           "cartonSpec": "44 × 35 × 37 cm"
         }
       ],
-      "hasLid": false
+      "hasLid": false,
+      "paperWeight": 60
     },
     {
       "name": { "en": "11.5 cm blank", "zh": "11.5 cm 展开规格" },
       "baseDiameterMm": 50,
       "heightMm": 32.5,
       "shape": "round",
-      "material": { "en": "Aluminum foil composite paper", "zh": "铝箔复合纸" },
-      "paperWeight": 60,
+      "material": { "en": "Foil-laminated paper", "zh": "铝箔复合纸" },
       "packages": [
         {
           "packaging": {
@@ -198,15 +197,15 @@
           }
         }
       ],
-      "hasLid": false
+      "hasLid": false,
+      "paperWeight": 60
     },
     {
       "name": { "en": "12 cm blank", "zh": "12 cm 展开规格" },
       "baseDiameterMm": 50,
       "heightMm": 35,
       "shape": "round",
-      "material": { "en": "Aluminum foil composite paper", "zh": "铝箔复合纸" },
-      "paperWeight": 60,
+      "material": { "en": "Foil-laminated paper", "zh": "铝箔复合纸" },
       "packages": [
         {
           "packaging": {
@@ -215,7 +214,8 @@
           }
         }
       ],
-      "hasLid": false
+      "hasLid": false,
+      "paperWeight": 60
     },
     {
       "name": { "en": "13 cm blank", "zh": "13 cm 展开规格" },
@@ -243,7 +243,7 @@
   },
   "seoTitle": { "en": "Foil-Laminated Cupcake Liners", "zh": "铝箔复合纸托" },
   "seoDescription": {
-    "en": "Foil-Laminated Cupcake Liners made from Aluminum foil composite paper.",
+    "en": "Foil-Laminated Cupcake Liners made from foil-laminated paper.",
     "zh": "铝箔复合纸托，材质为 铝箔复合纸。"
   },
   "featured": false,

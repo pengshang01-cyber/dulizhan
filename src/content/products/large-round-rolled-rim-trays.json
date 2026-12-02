@@ -55,7 +55,6 @@
       "heightMm": 35,
       "shape": "round",
       "material": { "en": "PET-coated paper", "zh": "PET 淋膜纸" },
-      "paperWeight": 110,
       "unitWeight": "4.7 g",
       "packages": [
         {
@@ -67,7 +66,8 @@
           "cartonSpec": "70 × 31 × 40"
         }
       ],
-      "hasLid": false
+      "hasLid": false,
+      "paperWeight": 110
     }
   ],
   "colors": [{ "en": "Natural kraft", "zh": "本色", "swatch": "#be9b70" }],

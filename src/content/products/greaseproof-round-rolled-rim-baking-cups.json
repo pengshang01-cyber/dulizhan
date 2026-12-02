@@ -74,7 +74,6 @@
       "topDiameterMm": 50,
       "shape": "round",
       "material": { "en": "Greaseproof paper", "zh": "防油纸" },
-      "paperWeight": 80,
       "unitWeight": "0.7 g",
       "packages": [
         {
@@ -89,7 +88,8 @@
           "cartonSpec": "32 × 28 × 27"
         }
       ],
-      "hasLid": false
+      "hasLid": false,
+      "paperWeight": 80
     },
     {
       "name": { "en": "4435", "zh": "4435" },
@@ -98,7 +98,6 @@
       "topDiameterMm": 58,
       "shape": "round",
       "material": { "en": "Greaseproof paper", "zh": "防油纸" },
-      "paperWeight": 80,
       "unitWeight": "1 g",
       "packages": [
         {
@@ -113,7 +112,8 @@
           "cartonSpec": "36 × 32 × 31"
         }
       ],
-      "hasLid": false
+      "hasLid": false,
+      "paperWeight": 80
     },
     {
       "name": { "en": "5039", "zh": "5039" },
@@ -122,7 +122,6 @@
       "topDiameterMm": 68,
       "shape": "round",
       "material": { "en": "Greaseproof paper", "zh": "防油纸" },
-      "paperWeight": 80,
       "unitWeight": "1.3 g",
       "packages": [
         {
@@ -134,7 +133,8 @@
           "cartonSpec": "43 × 33 × 35"
         }
       ],
-      "hasLid": true
+      "hasLid": true,
+      "paperWeight": 80
     },
     {
       "name": { "en": "6040", "zh": "6040" },
@@ -143,7 +143,6 @@
       "topDiameterMm": 80,
       "shape": "round",
       "material": { "en": "Greaseproof paper", "zh": "防油纸" },
-      "paperWeight": 80,
       "unitWeight": "1.5 g",
       "packages": [
         {
@@ -155,7 +154,8 @@
           "cartonSpec": "49 × 30 × 41"
         }
       ],
-      "hasLid": false
+      "hasLid": false,
+      "paperWeight": 80
     }
   ],
   "colors": [

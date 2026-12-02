@@ -1,0 +1,61 @@
+{
+  "slug": "square-molded-baking-cups",
+  "product": {
+    "en": "Square Molded Baking Cups",
+    "zh": "正方机制杯"
+  },
+  "category": "muffin-molded-cups",
+  "categoryName": "机制杯与马芬杯",
+  "published": true,
+  "family": "molded",
+  "familyName": "机制杯、马芬杯和甜品杯",
+  "source": "data-import/confirmed-materials-2026-12.xlsx · 产品规格",
+  "material": {
+    "en": "PE-coated cupstock",
+    "zh": "PE 淋膜口杯纸"
+  },
+  "appearance": {
+    "outside": "#ede4d4",
+    "inside": "#ede4d4",
+    "finish": "coated",
+    "insideMetallic": false,
+    "outsideMetallic": false,
+    "colorSource": "采用商品现有色块；没有对应色块时按表中材质示意，非印刷色号。"
+  },
+  "variants": [
+    {
+      "id": "48x48x49-mm",
+      "label": {
+        "en": "48×48×49 mm",
+        "zh": "48×48×49 mm"
+      },
+      "row": 196,
+      "modelLevel": "rough",
+      "listedMm": {
+        "height": 49.0,
+        "length": 48.0,
+        "width": 48.0
+      },
+      "dimensionsText": "高49 长48 宽48",
+      "grammageGsm": 260,
+      "thickness": null,
+      "form": "rectangle",
+      "style": "smooth",
+      "modelMm": {
+        "baseX": 36.706,
+        "baseY": 36.706,
+        "topX": 48.0,
+        "topY": 48.0,
+        "height": 49.0
+      },
+      "pleats": 0,
+      "rimMm": 0,
+      "missing": ["请量底部的长和宽", "请拍侧边和转角"],
+      "estimated": [
+        "图中采用的底、口、高分别是 36.706×36.706、48×48、49 mm；只把工厂表列出的数当作已量值",
+        "转角半径仅作外形示意"
+      ],
+      "url": "/models/catalog/square-molded-baking-cups/48x48x49-mm.glb"
+    }
+  ]
+}

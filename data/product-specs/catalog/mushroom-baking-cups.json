@@ -1,0 +1,102 @@
+{
+  "slug": "mushroom-baking-cups",
+  "product": {
+    "en": "PET-Coated Mushroom Baking Cups",
+    "zh": "PET 淋膜蘑菇杯"
+  },
+  "category": "tulip-shaped-baking-cups",
+  "categoryName": "造型纸杯",
+  "published": true,
+  "family": "scalloped",
+  "familyName": "花边和造型杯",
+  "source": "data-import/confirmed-materials-2026-12.xlsx · 产品规格",
+  "material": {
+    "en": "PET-coated paper",
+    "zh": "PET 淋膜纸"
+  },
+  "appearance": {
+    "outside": "#ffffff",
+    "inside": "#ffffff",
+    "finish": "coated",
+    "insideMetallic": false,
+    "outsideMetallic": false,
+    "colorSource": "采用商品现有色块；没有对应色块时按表中材质示意，非印刷色号。"
+  },
+  "variants": [
+    {
+      "id": "large",
+      "label": {
+        "en": "Large",
+        "zh": "大号"
+      },
+      "row": 177,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseDiameter": 45.0,
+        "topDiameter": 85.0,
+        "height": 45.0
+      },
+      "dimensionsText": "底径45 口径85 高45",
+      "grammageGsm": 195,
+      "thickness": null,
+      "form": "round",
+      "style": "scallop",
+      "modelMm": {
+        "baseX": 45.0,
+        "baseY": 45.0,
+        "topX": 85.0,
+        "topY": 85.0,
+        "height": 45.0
+      },
+      "pleats": 8,
+      "rimMm": 0,
+      "missing": [
+        "请拍顶部，并量花尖和凹处的高度",
+        "请拍侧面和顶部的特殊外形",
+        "请核对配盖的边和扣合后的高度"
+      ],
+      "estimated": [
+        "图中采用的底、口、高分别是 45×45、85×85、45 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 8 道折或花瓣"
+      ],
+      "url": "/models/catalog/mushroom-baking-cups/large.glb"
+    },
+    {
+      "id": "48x38-mm",
+      "label": {
+        "en": "48×38 mm",
+        "zh": "48×38 mm"
+      },
+      "row": 178,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseDiameter": 48.0,
+        "height": 38.0
+      },
+      "dimensionsText": "底径48 高38",
+      "grammageGsm": 110,
+      "thickness": null,
+      "form": "round",
+      "style": "scallop",
+      "modelMm": {
+        "baseX": 48.0,
+        "baseY": 48.0,
+        "topX": 66.24,
+        "topY": 66.24,
+        "height": 38.0
+      },
+      "pleats": 8,
+      "rimMm": 0,
+      "missing": [
+        "请量杯口直径",
+        "请拍顶部，并量花尖和凹处的高度",
+        "请拍侧面和顶部的特殊外形"
+      ],
+      "estimated": [
+        "图中采用的底、口、高分别是 48×48、66.24×66.24、38 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 8 道折或花瓣"
+      ],
+      "url": "/models/catalog/mushroom-baking-cups/48x38-mm.glb"
+    }
+  ]
+}

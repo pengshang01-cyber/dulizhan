@@ -1,0 +1,62 @@
+{
+  "slug": "colored-tub-packed-cupcake-liners",
+  "product": {
+    "en": "Colored Tub-Packed Cupcake Liners",
+    "zh": "彩色桶装蛋糕纸托"
+  },
+  "category": "cupcake-liners",
+  "categoryName": "蛋糕纸托",
+  "published": false,
+  "family": "pleated",
+  "familyName": "带褶蛋糕纸托",
+  "source": "data-import/confirmed-materials-2026-12.xlsx · 产品规格",
+  "material": {
+    "en": "Baking paper",
+    "zh": "蛋糕纸"
+  },
+  "appearance": {
+    "outside": "#ede4d4",
+    "inside": "#ede4d4",
+    "finish": "paper",
+    "insideMetallic": false,
+    "outsideMetallic": false,
+    "colorSource": "采用商品现有色块；没有对应色块时按表中材质示意，非印刷色号。"
+  },
+  "variants": [
+    {
+      "id": "11-cm",
+      "label": {
+        "en": "11 cm",
+        "zh": "11 厘米"
+      },
+      "row": 69,
+      "modelLevel": "rough",
+      "listedMm": {},
+      "dimensionsText": "",
+      "grammageGsm": 38,
+      "thickness": null,
+      "form": "round",
+      "style": "fluted",
+      "modelMm": {
+        "baseX": 50.0,
+        "baseY": 50.0,
+        "topX": 69.0,
+        "topY": 69.0,
+        "height": 39.0
+      },
+      "pleats": 24,
+      "rimMm": 0,
+      "missing": [
+        "请量底径",
+        "请量杯口直径",
+        "请量总高",
+        "请数褶子并拍杯口和侧面的样子"
+      ],
+      "estimated": [
+        "图中采用的底、口、高分别是 50×50、69×69、39 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 24 道折或花瓣"
+      ],
+      "url": "/models/catalog/colored-tub-packed-cupcake-liners/11-cm.glb"
+    }
+  ]
+}

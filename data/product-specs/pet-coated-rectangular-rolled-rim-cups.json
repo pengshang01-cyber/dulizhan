@@ -76,7 +76,7 @@
         "grammageGsm": {
           "status": "verified",
           "value": 110,
-          "source": "workbook-72"
+          "source": "factory-dec-133"
         },
         "unitWeightG": {
           "status": "missing",
@@ -88,7 +88,7 @@
             "en": "PET-coated paper",
             "zh": "PET 淋膜纸"
           },
-          "source": "m21-factory-measurements"
+          "source": "factory-dec-133"
         },
         "coating": {
           "status": "verified",
@@ -601,6 +601,11 @@
       "id": "factory-paper-ink",
       "kind": "measurement",
       "reference": "工厂确认这款可用白色原纸和本色原纸，本色原纸可印白墨。"
+    },
+    {
+      "id": "factory-dec-133",
+      "kind": "spec-sheet",
+      "reference": "产品材料尺寸确认表 / 产品规格，第 133 行"
     }
   ],
   "modelAppearance": {

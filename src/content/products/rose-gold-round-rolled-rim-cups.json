@@ -26,8 +26,11 @@
       }
     }
   ],
-  "material": { "en": "TODO_MATERIAL", "zh": "" },
-  "gsm": "TODO_GSM",
+  "material": {
+    "en": "Single-sided rose-gold PET-coated paper",
+    "zh": "单面玫瑰金 PET 淋膜纸"
+  },
+  "gsm": 110,
   "sizes": [{ "name": { "en": "TODO_SIZE_NAME", "zh": "" } }],
   "colors": [{ "en": "Rose gold", "zh": "玫瑰金", "swatch": "#c58591" }],
   "patterns": [],

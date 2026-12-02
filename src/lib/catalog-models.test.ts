@@ -1,0 +1,98 @@
+import { standardErrors } from "../../scripts/models/catalog-inspect.ts";
+import { readFileSync, readdirSync } from "node:fs";
+import { join } from "node:path";
+import { describe, expect, it } from "vitest";
+import {
+  catalogChoices,
+  reviewBuild,
+  type CatalogVariant,
+} from "./catalog-models.ts";
+import { factoryRows } from "../../scripts/models/confirmed-materials.ts";
+type Variant = CatalogVariant & {
+  row: number;
+  estimated: string[];
+  missing: string[];
+  grammageGsm: number | string | null;
+};
+const dir = "data/product-specs/catalog";
+const docs = readdirSync(dir).map(
+  (f) =>
+    JSON.parse(readFileSync(join(dir, f), "utf8")) as {
+      slug: string;
+      material: { zh: string };
+      variants: Variant[];
+    },
+);
+const sizes = docs.flatMap((d) => d.variants);
+describe("工厂逐规格确认表", () => {
+  it("347 行都只出现一次，开窗盒和三款停产品不建模", () => {
+    expect(sizes.map((v) => v.row).sort((a, b) => a - b)).toEqual(
+      Array.from({ length: 347 }, (_, i) => i + 2),
+    );
+    expect(docs).toHaveLength(123);
+    expect(docs.some((d) => d.slug === "window-cake-boxes")).toBe(false);
+    expect(sizes.filter((v) => v.modelLevel === "refined")).toHaveLength(3);
+  });
+  it("表上的材料和克重逐项一致，空白不会变成范围", async () => {
+    const byRow = new Map((await factoryRows(".")).map((r) => [r.row, r]));
+    expect([...byRow.values()].filter((r) => !r.weightCell)).toHaveLength(23);
+    for (const d of docs) {
+      const p = JSON.parse(
+        readFileSync("src/content/products/" + d.slug + ".json", "utf8"),
+      );
+      for (const [i, v] of d.variants.entries()) {
+        const r = byRow.get(v.row)!;
+        expect(d.material.zh).toBe(r.material.zh);
+        expect(v.grammageGsm).toBe(r.grade);
+        expect(p.sizes[i].paperWeight ?? p.gsm ?? null).toBe(r.grade);
+        expect(p.sizes[i].thickness ?? null).toEqual(r.thickness);
+      }
+    }
+  });
+  it("粗模列明缺什么，公开只显示标准模，预览单独打开", () => {
+    for (const v of sizes.filter((v) => v.modelLevel === "rough")) {
+      expect(v.missing.length).toBeGreaterThan(0);
+      expect(v.estimated.length).toBeGreaterThan(0);
+    }
+    expect(
+      catalogChoices(sizes).every((v) => v.modelLevel === "standard"),
+    ).toBe(true);
+    expect(catalogChoices(sizes, true)).toEqual(
+      catalogChoices(sizes, false, true),
+    );
+    expect(
+      reviewBuild({
+        WORKERS_CI_BRANCH: "main",
+        WORKERS_CI: "1",
+        MODEL_REVIEW_BUILD: "1",
+      }),
+    ).toBe(false);
+    expect(reviewBuild({ WORKERS_CI_BRANCH: "m31-all-3d-models" })).toBe(true);
+  });
+  it("新规格都是可加载的压缩实尺寸模型，精修款沿用原文件", () => {
+    for (const v of sizes) {
+      const buf = readFileSync("public" + v.url);
+      expect(buf.toString("utf8", 0, 4)).toBe("glTF");
+      if (v.modelLevel === "refined") {
+        expect(v.url).not.toContain("/catalog/");
+        continue;
+      }
+      expect(buf.length).toBeLessThanOrEqual(400000);
+      const doc = JSON.parse(
+        buf.toString("utf8", 20, 20 + buf.readUInt32LE(12)),
+      );
+      expect(doc.extensionsRequired).toContain("EXT_meshopt_compression");
+      expect(doc.meshes.length).toBeGreaterThan(0);
+    }
+  });
+  it("解开交付的标准模型逐个比对杯口、杯底、高或纸张长宽，误差不超过一毫米", async () => {
+    const errors = await Promise.all(
+      sizes
+        .filter((v) => v.modelLevel === "standard")
+        .map((v) =>
+          standardErrors(v as Variant & Parameters<typeof standardErrors>[0]),
+        ),
+    );
+    expect(Math.max(...errors)).toBeLessThanOrEqual(1);
+  });
+});

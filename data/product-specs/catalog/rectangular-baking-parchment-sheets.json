@@ -1,0 +1,267 @@
+{
+  "slug": "rectangular-baking-parchment-sheets",
+  "product": {
+    "en": "Rectangular Baking Parchment Sheets",
+    "zh": "长方形硅油纸片"
+  },
+  "category": "baking-wrapping-paper",
+  "categoryName": "烘焙用纸",
+  "published": true,
+  "family": "sheets",
+  "familyName": "平张烘焙纸",
+  "source": "data-import/confirmed-materials-2026-12.xlsx · 产品规格",
+  "material": {
+    "en": "Silicone-coated parchment",
+    "zh": "硅油纸"
+  },
+  "appearance": {
+    "outside": "#ffffff",
+    "inside": "#ffffff",
+    "finish": "coated",
+    "insideMetallic": false,
+    "outsideMetallic": false,
+    "colorSource": "采用商品现有色块；没有对应色块时按表中材质示意，非印刷色号。"
+  },
+  "variants": [
+    {
+      "id": "28x38-cm",
+      "label": {
+        "en": "28×38 cm",
+        "zh": "28×38 cm"
+      },
+      "row": 253,
+      "modelLevel": "standard",
+      "listedMm": {
+        "length": 280.0,
+        "width": 380.0
+      },
+      "dimensionsText": "长28cm 宽38cm",
+      "grammageGsm": 40,
+      "thickness": null,
+      "form": "rectangle",
+      "style": "smooth",
+      "modelMm": {
+        "baseX": 280.0,
+        "baseY": 380.0,
+        "topX": 280.0,
+        "topY": 380.0,
+        "height": 0.0
+      },
+      "pleats": 0,
+      "rimMm": 0,
+      "missing": [],
+      "estimated": [],
+      "url": "/models/catalog/rectangular-baking-parchment-sheets/28x38-cm.glb"
+    },
+    {
+      "id": "23x33-cm",
+      "label": {
+        "en": "23×33 cm",
+        "zh": "23×33 cm"
+      },
+      "row": 254,
+      "modelLevel": "standard",
+      "listedMm": {
+        "length": 230.0,
+        "width": 330.0
+      },
+      "dimensionsText": "长23cm 宽33cm",
+      "grammageGsm": 40,
+      "thickness": null,
+      "form": "rectangle",
+      "style": "smooth",
+      "modelMm": {
+        "baseX": 230.0,
+        "baseY": 330.0,
+        "topX": 230.0,
+        "topY": 330.0,
+        "height": 0.0
+      },
+      "pleats": 0,
+      "rimMm": 0,
+      "missing": [],
+      "estimated": [],
+      "url": "/models/catalog/rectangular-baking-parchment-sheets/23x33-cm.glb"
+    },
+    {
+      "id": "20x30-cm",
+      "label": {
+        "en": "20×30 cm",
+        "zh": "20×30 cm"
+      },
+      "row": 255,
+      "modelLevel": "standard",
+      "listedMm": {
+        "length": 200.0,
+        "width": 300.0
+      },
+      "dimensionsText": "长20cm 宽30cm",
+      "grammageGsm": 40,
+      "thickness": null,
+      "form": "rectangle",
+      "style": "smooth",
+      "modelMm": {
+        "baseX": 200.0,
+        "baseY": 300.0,
+        "topX": 200.0,
+        "topY": 300.0,
+        "height": 0.0
+      },
+      "pleats": 0,
+      "rimMm": 0,
+      "missing": [],
+      "estimated": [],
+      "url": "/models/catalog/rectangular-baking-parchment-sheets/20x30-cm.glb"
+    },
+    {
+      "id": "25x35-cm",
+      "label": {
+        "en": "25×35 cm",
+        "zh": "25×35 cm"
+      },
+      "row": 256,
+      "modelLevel": "standard",
+      "listedMm": {
+        "length": 250.0,
+        "width": 350.0
+      },
+      "dimensionsText": "长25cm 宽35cm",
+      "grammageGsm": 40,
+      "thickness": null,
+      "form": "rectangle",
+      "style": "smooth",
+      "modelMm": {
+        "baseX": 250.0,
+        "baseY": 350.0,
+        "topX": 250.0,
+        "topY": 350.0,
+        "height": 0.0
+      },
+      "pleats": 0,
+      "rimMm": 0,
+      "missing": [],
+      "estimated": [],
+      "url": "/models/catalog/rectangular-baking-parchment-sheets/25x35-cm.glb"
+    },
+    {
+      "id": "30x40-cm",
+      "label": {
+        "en": "30×40 cm",
+        "zh": "30×40 cm"
+      },
+      "row": 257,
+      "modelLevel": "standard",
+      "listedMm": {
+        "length": 300.0,
+        "width": 400.0
+      },
+      "dimensionsText": "长30cm 宽40cm",
+      "grammageGsm": 40,
+      "thickness": null,
+      "form": "rectangle",
+      "style": "smooth",
+      "modelMm": {
+        "baseX": 300.0,
+        "baseY": 400.0,
+        "topX": 300.0,
+        "topY": 400.0,
+        "height": 0.0
+      },
+      "pleats": 0,
+      "rimMm": 0,
+      "missing": [],
+      "estimated": [],
+      "url": "/models/catalog/rectangular-baking-parchment-sheets/30x40-cm.glb"
+    },
+    {
+      "id": "40x60-cm",
+      "label": {
+        "en": "40×60 cm",
+        "zh": "40×60 cm"
+      },
+      "row": 258,
+      "modelLevel": "standard",
+      "listedMm": {
+        "length": 400.0,
+        "width": 600.0
+      },
+      "dimensionsText": "长40cm 宽60cm",
+      "grammageGsm": 40,
+      "thickness": null,
+      "form": "rectangle",
+      "style": "smooth",
+      "modelMm": {
+        "baseX": 400.0,
+        "baseY": 600.0,
+        "topX": 400.0,
+        "topY": 600.0,
+        "height": 0.0
+      },
+      "pleats": 0,
+      "rimMm": 0,
+      "missing": [],
+      "estimated": [],
+      "url": "/models/catalog/rectangular-baking-parchment-sheets/40x60-cm.glb"
+    },
+    {
+      "id": "50x70-cm",
+      "label": {
+        "en": "50×70 cm",
+        "zh": "50×70 cm"
+      },
+      "row": 259,
+      "modelLevel": "standard",
+      "listedMm": {
+        "length": 500.0,
+        "width": 700.0
+      },
+      "dimensionsText": "长50cm 宽70cm",
+      "grammageGsm": 40,
+      "thickness": null,
+      "form": "rectangle",
+      "style": "smooth",
+      "modelMm": {
+        "baseX": 500.0,
+        "baseY": 700.0,
+        "topX": 500.0,
+        "topY": 700.0,
+        "height": 0.0
+      },
+      "pleats": 0,
+      "rimMm": 0,
+      "missing": [],
+      "estimated": [],
+      "url": "/models/catalog/rectangular-baking-parchment-sheets/50x70-cm.glb"
+    },
+    {
+      "id": "60x80-cm",
+      "label": {
+        "en": "60×80 cm",
+        "zh": "60×80 cm"
+      },
+      "row": 260,
+      "modelLevel": "standard",
+      "listedMm": {
+        "length": 600.0,
+        "width": 800.0
+      },
+      "dimensionsText": "长60cm 宽80cm",
+      "grammageGsm": 40,
+      "thickness": null,
+      "form": "rectangle",
+      "style": "smooth",
+      "modelMm": {
+        "baseX": 600.0,
+        "baseY": 800.0,
+        "topX": 600.0,
+        "topY": 800.0,
+        "height": 0.0
+      },
+      "pleats": 0,
+      "rimMm": 0,
+      "missing": [],
+      "estimated": [],
+      "url": "/models/catalog/rectangular-baking-parchment-sheets/60x80-cm.glb"
+    }
+  ]
+}

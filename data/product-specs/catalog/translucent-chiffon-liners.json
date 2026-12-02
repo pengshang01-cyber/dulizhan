@@ -1,0 +1,62 @@
+{
+  "slug": "translucent-chiffon-liners",
+  "product": {
+    "en": "Translucent Chiffon Cake Liners",
+    "zh": "半透明雪芳杯"
+  },
+  "category": "cupcake-liners",
+  "categoryName": "蛋糕纸托",
+  "published": true,
+  "family": "pleated",
+  "familyName": "带褶蛋糕纸托",
+  "source": "data-import/confirmed-materials-2026-12.xlsx · 产品规格",
+  "material": {
+    "en": "Translucent paper",
+    "zh": "半透明纸"
+  },
+  "appearance": {
+    "outside": "#ffffff",
+    "inside": "#ffffff",
+    "finish": "translucent",
+    "insideMetallic": false,
+    "outsideMetallic": false,
+    "colorSource": "采用商品现有色块；没有对应色块时按表中材质示意，非印刷色号。"
+  },
+  "variants": [
+    {
+      "id": "100-x-50-mm",
+      "label": {
+        "en": "100 × 50 mm",
+        "zh": "100 × 50 mm"
+      },
+      "row": 10,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseLength": 100.0,
+        "baseWidth": 50.0,
+        "height": 35.0
+      },
+      "dimensionsText": "底长100 底宽50 高35",
+      "grammageGsm": 24,
+      "thickness": null,
+      "form": "rectangle",
+      "style": "fluted",
+      "modelMm": {
+        "baseX": 100.0,
+        "baseY": 50.0,
+        "topX": 131.0,
+        "topY": 65.5,
+        "height": 35.0
+      },
+      "pleats": 24,
+      "rimMm": 0,
+      "missing": ["请量上口的长和宽", "请数褶子并拍杯口和侧面的样子"],
+      "estimated": [
+        "图中采用的底、口、高分别是 100×50、131×65.5、35 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 24 道折或花瓣",
+        "转角半径仅作外形示意"
+      ],
+      "url": "/models/catalog/translucent-chiffon-liners/100-x-50-mm.glb"
+    }
+  ]
+}

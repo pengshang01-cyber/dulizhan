@@ -1,0 +1,207 @@
+{
+  "slug": "square-greaseproof-paper-sheets",
+  "product": {
+    "en": "Square Greaseproof Paper Sheets",
+    "zh": "正方形防油纸片"
+  },
+  "category": "baking-wrapping-paper",
+  "categoryName": "烘焙用纸",
+  "published": false,
+  "family": "sheets",
+  "familyName": "平张烘焙纸",
+  "source": "data-import/confirmed-materials-2026-12.xlsx · 产品规格",
+  "material": {
+    "en": "Greaseproof paper",
+    "zh": "防油纸"
+  },
+  "appearance": {
+    "outside": "#ffffff",
+    "inside": "#ffffff",
+    "finish": "paper",
+    "insideMetallic": false,
+    "outsideMetallic": false,
+    "colorSource": "采用商品现有色块；没有对应色块时按表中材质示意，非印刷色号。"
+  },
+  "variants": [
+    {
+      "id": "15x15-cm",
+      "label": {
+        "en": "15×15 cm",
+        "zh": "15×15 cm"
+      },
+      "row": 261,
+      "modelLevel": "standard",
+      "listedMm": {
+        "length": 150.0,
+        "width": 150.0
+      },
+      "dimensionsText": "长15cm 宽15cm",
+      "grammageGsm": 40,
+      "thickness": null,
+      "form": "rectangle",
+      "style": "smooth",
+      "modelMm": {
+        "baseX": 150.0,
+        "baseY": 150.0,
+        "topX": 150.0,
+        "topY": 150.0,
+        "height": 0.0
+      },
+      "pleats": 0,
+      "rimMm": 0,
+      "missing": [],
+      "estimated": [],
+      "url": "/models/catalog/square-greaseproof-paper-sheets/15x15-cm.glb"
+    },
+    {
+      "id": "18x18-cm",
+      "label": {
+        "en": "18×18 cm",
+        "zh": "18×18 cm"
+      },
+      "row": 262,
+      "modelLevel": "standard",
+      "listedMm": {
+        "length": 180.0,
+        "width": 180.0
+      },
+      "dimensionsText": "长18cm 宽18cm",
+      "grammageGsm": 40,
+      "thickness": null,
+      "form": "rectangle",
+      "style": "smooth",
+      "modelMm": {
+        "baseX": 180.0,
+        "baseY": 180.0,
+        "topX": 180.0,
+        "topY": 180.0,
+        "height": 0.0
+      },
+      "pleats": 0,
+      "rimMm": 0,
+      "missing": [],
+      "estimated": [],
+      "url": "/models/catalog/square-greaseproof-paper-sheets/18x18-cm.glb"
+    },
+    {
+      "id": "20x20-cm",
+      "label": {
+        "en": "20×20 cm",
+        "zh": "20×20 cm"
+      },
+      "row": 263,
+      "modelLevel": "standard",
+      "listedMm": {
+        "length": 200.0,
+        "width": 200.0
+      },
+      "dimensionsText": "长20cm 宽20cm",
+      "grammageGsm": 40,
+      "thickness": null,
+      "form": "rectangle",
+      "style": "smooth",
+      "modelMm": {
+        "baseX": 200.0,
+        "baseY": 200.0,
+        "topX": 200.0,
+        "topY": 200.0,
+        "height": 0.0
+      },
+      "pleats": 0,
+      "rimMm": 0,
+      "missing": [],
+      "estimated": [],
+      "url": "/models/catalog/square-greaseproof-paper-sheets/20x20-cm.glb"
+    },
+    {
+      "id": "22x22-cm",
+      "label": {
+        "en": "22×22 cm",
+        "zh": "22×22 cm"
+      },
+      "row": 264,
+      "modelLevel": "standard",
+      "listedMm": {
+        "length": 220.0,
+        "width": 220.0
+      },
+      "dimensionsText": "长22cm 宽22cm",
+      "grammageGsm": 40,
+      "thickness": null,
+      "form": "rectangle",
+      "style": "smooth",
+      "modelMm": {
+        "baseX": 220.0,
+        "baseY": 220.0,
+        "topX": 220.0,
+        "topY": 220.0,
+        "height": 0.0
+      },
+      "pleats": 0,
+      "rimMm": 0,
+      "missing": [],
+      "estimated": [],
+      "url": "/models/catalog/square-greaseproof-paper-sheets/22x22-cm.glb"
+    },
+    {
+      "id": "25x25-cm",
+      "label": {
+        "en": "25×25 cm",
+        "zh": "25×25 cm"
+      },
+      "row": 265,
+      "modelLevel": "standard",
+      "listedMm": {
+        "length": 250.0,
+        "width": 250.0
+      },
+      "dimensionsText": "长25cm 宽25cm",
+      "grammageGsm": 40,
+      "thickness": null,
+      "form": "rectangle",
+      "style": "smooth",
+      "modelMm": {
+        "baseX": 250.0,
+        "baseY": 250.0,
+        "topX": 250.0,
+        "topY": 250.0,
+        "height": 0.0
+      },
+      "pleats": 0,
+      "rimMm": 0,
+      "missing": [],
+      "estimated": [],
+      "url": "/models/catalog/square-greaseproof-paper-sheets/25x25-cm.glb"
+    },
+    {
+      "id": "30x30-cm",
+      "label": {
+        "en": "30×30 cm",
+        "zh": "30×30 cm"
+      },
+      "row": 266,
+      "modelLevel": "standard",
+      "listedMm": {
+        "length": 300.0,
+        "width": 300.0
+      },
+      "dimensionsText": "长30cm 宽30cm",
+      "grammageGsm": 40,
+      "thickness": null,
+      "form": "rectangle",
+      "style": "smooth",
+      "modelMm": {
+        "baseX": 300.0,
+        "baseY": 300.0,
+        "topX": 300.0,
+        "topY": 300.0,
+        "height": 0.0
+      },
+      "pleats": 0,
+      "rimMm": 0,
+      "missing": [],
+      "estimated": [],
+      "url": "/models/catalog/square-greaseproof-paper-sheets/30x30-cm.glb"
+    }
+  ]
+}

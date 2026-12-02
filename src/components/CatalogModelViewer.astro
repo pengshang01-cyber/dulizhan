@@ -1,0 +1,107 @@
+---
+import { t, type Locale } from "../i18n/utils";
+import {
+  catalogChoices,
+  reviewBuild,
+  type CatalogVariant,
+} from "../lib/catalog-models";
+interface Props {
+  slug: string;
+  locale: Locale;
+  title: string;
+  showRough?: boolean;
+}
+const { slug, locale, title, showRough = false } = Astro.props;
+const files = import.meta.glob<{ default: { variants: CatalogVariant[] } }>(
+  "../../data/product-specs/catalog/*.json",
+);
+const page = files["../../data/product-specs/catalog/" + slug + ".json"];
+const variants = page ? (await page()).default.variants : [];
+const available = catalogChoices(variants, showRough);
+const pending = reviewBuild(process.env)
+  ? catalogChoices(variants, true, true).filter((v) => !available.includes(v))
+  : [];
+---
+
+{(available.length > 0 || pending.length > 0) && (
+  <section
+    id="catalog-models"
+    data-catalog-viewer
+    data-visible={available.length}
+    data-review-options={
+      pending.length
+        ? JSON.stringify(
+            pending.map((v) => ({
+              id: v.id,
+              label: v.label[locale],
+              url: v.url,
+            })),
+          )
+        : undefined
+    }
+    data-error={t("model.fallback", locale)}
+    data-loading={t("model.loading", locale)}
+    hidden={!available.length}
+    class="my-5 border border-line bg-white p-4 sm:p-5"
+  >
+    <h2 class="font-display text-2xl text-coffee">
+      {t("model.catalogTitle", locale)}
+    </h2>
+    <p class="mt-2 text-sm text-ink-soft">{t("model.catalogNote", locale)}</p>
+    <p data-review-label hidden class="mt-2 font-semibold text-copper">
+      {t("model.forReview", locale)}
+    </p>
+    <div class="mt-4 flex flex-wrap items-end gap-3">
+      <label class="grid gap-1 text-sm">
+        {t("model.variant", locale)}
+        <select
+          data-model-choices
+          class="max-w-full border border-line bg-white px-2 py-2"
+        >
+          {available.map((v) => (
+            <option value={v.url}>{v.label[locale] || v.label.en}</option>
+          ))}
+        </select>
+      </label>
+      <button
+        type="button"
+        data-catalog-open
+        class="min-h-11 bg-coffee px-4 font-semibold text-white"
+      >
+        {t("model.open", locale)}
+      </button>
+    </div>
+    <div data-catalog-stage hidden class="mt-3">
+      <canvas
+        data-catalog-canvas
+        tabindex="0"
+        width="640"
+        height="480"
+        aria-label={t("model.canvasHelp", locale, { product: title })}
+        class="block aspect-[4/3] h-auto w-full touch-none"
+      ></canvas>
+      <div class="mt-2 flex flex-wrap gap-2">
+        {[
+          ["reset", "model.reset"],
+          ["in", "model.zoomIn"],
+          ["out", "model.zoomOut"],
+        ].map(([op, key]) => (
+          <button
+            type="button"
+            data-action={op}
+            class="min-h-10 border border-line px-3 text-sm"
+          >
+            {t(key!, locale)}
+          </button>
+        ))}
+      </div>
+    </div>
+    <p role="status" class="mt-1 text-sm" data-model-status></p>
+  </section>
+)}
+<script>
+  import { setupCatalogViewer } from "../lib/catalog-viewer";
+  document
+    .querySelectorAll<HTMLElement>("[data-catalog-viewer]")
+    .forEach(setupCatalogViewer);
+</script>

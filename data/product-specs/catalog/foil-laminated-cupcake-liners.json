@@ -1,0 +1,423 @@
+{
+  "slug": "foil-laminated-cupcake-liners",
+  "product": {
+    "en": "Foil-Laminated Cupcake Liners",
+    "zh": "铝箔复合纸托"
+  },
+  "category": "cupcake-liners",
+  "categoryName": "蛋糕纸托",
+  "published": true,
+  "family": "pleated",
+  "familyName": "带褶蛋糕纸托",
+  "source": "data-import/confirmed-materials-2026-12.xlsx · 产品规格",
+  "material": {
+    "en": "Foil-laminated paper",
+    "zh": "铝箔复合纸"
+  },
+  "appearance": {
+    "outside": "#c6a244",
+    "inside": "#c6a244",
+    "finish": "foil",
+    "insideMetallic": true,
+    "outsideMetallic": true,
+    "colorSource": "采用商品现有色块；没有对应色块时按表中材质示意，非印刷色号。"
+  },
+  "variants": [
+    {
+      "id": "6-cm-blank",
+      "label": {
+        "en": "6 cm blank",
+        "zh": "6 cm 展开规格"
+      },
+      "row": 56,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseDiameter": 25.0,
+        "height": 17.5
+      },
+      "dimensionsText": "底径25 高17.5",
+      "grammageGsm": 60,
+      "thickness": null,
+      "form": "round",
+      "style": "fluted",
+      "modelMm": {
+        "baseX": 25.0,
+        "baseY": 25.0,
+        "topX": 34.5,
+        "topY": 34.5,
+        "height": 17.5
+      },
+      "pleats": 12,
+      "rimMm": 0,
+      "missing": ["请量杯口直径", "请数褶子并拍杯口和侧面的样子"],
+      "estimated": [
+        "图中采用的底、口、高分别是 25×25、34.5×34.5、17.5 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 12 道折或花瓣"
+      ],
+      "url": "/models/catalog/foil-laminated-cupcake-liners/6-cm-blank.glb"
+    },
+    {
+      "id": "6-5-cm-blank",
+      "label": {
+        "en": "6.5 cm blank",
+        "zh": "6.5 cm 展开规格"
+      },
+      "row": 57,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseDiameter": 25.0,
+        "height": 20.0
+      },
+      "dimensionsText": "底径25 高20",
+      "grammageGsm": 60,
+      "thickness": null,
+      "form": "round",
+      "style": "fluted",
+      "modelMm": {
+        "baseX": 25.0,
+        "baseY": 25.0,
+        "topX": 34.5,
+        "topY": 34.5,
+        "height": 20.0
+      },
+      "pleats": 12,
+      "rimMm": 0,
+      "missing": ["请量杯口直径", "请数褶子并拍杯口和侧面的样子"],
+      "estimated": [
+        "图中采用的底、口、高分别是 25×25、34.5×34.5、20 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 12 道折或花瓣"
+      ],
+      "url": "/models/catalog/foil-laminated-cupcake-liners/6-5-cm-blank.glb"
+    },
+    {
+      "id": "7-cm-blank",
+      "label": {
+        "en": "7 cm blank",
+        "zh": "7 cm 展开规格"
+      },
+      "row": 58,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseDiameter": 30.0,
+        "height": 20.0
+      },
+      "dimensionsText": "底径30 高20",
+      "grammageGsm": 60,
+      "thickness": null,
+      "form": "round",
+      "style": "fluted",
+      "modelMm": {
+        "baseX": 30.0,
+        "baseY": 30.0,
+        "topX": 41.4,
+        "topY": 41.4,
+        "height": 20.0
+      },
+      "pleats": 14,
+      "rimMm": 0,
+      "missing": ["请量杯口直径", "请数褶子并拍杯口和侧面的样子"],
+      "estimated": [
+        "图中采用的底、口、高分别是 30×30、41.4×41.4、20 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 14 道折或花瓣"
+      ],
+      "url": "/models/catalog/foil-laminated-cupcake-liners/7-cm-blank.glb"
+    },
+    {
+      "id": "7-5-cm-blank",
+      "label": {
+        "en": "7.5 cm blank",
+        "zh": "7.5 cm 展开规格"
+      },
+      "row": 59,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseDiameter": 35.0,
+        "height": 20.0
+      },
+      "dimensionsText": "底径35 高20",
+      "grammageGsm": 60,
+      "thickness": null,
+      "form": "round",
+      "style": "fluted",
+      "modelMm": {
+        "baseX": 35.0,
+        "baseY": 35.0,
+        "topX": 48.3,
+        "topY": 48.3,
+        "height": 20.0
+      },
+      "pleats": 17,
+      "rimMm": 0,
+      "missing": ["请量杯口直径", "请数褶子并拍杯口和侧面的样子"],
+      "estimated": [
+        "图中采用的底、口、高分别是 35×35、48.3×48.3、20 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 17 道折或花瓣"
+      ],
+      "url": "/models/catalog/foil-laminated-cupcake-liners/7-5-cm-blank.glb"
+    },
+    {
+      "id": "8-cm-blank",
+      "label": {
+        "en": "8 cm blank",
+        "zh": "8 cm 展开规格"
+      },
+      "row": 60,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseDiameter": 35.0,
+        "height": 22.5
+      },
+      "dimensionsText": "底径35 高22.5",
+      "grammageGsm": 60,
+      "thickness": null,
+      "form": "round",
+      "style": "fluted",
+      "modelMm": {
+        "baseX": 35.0,
+        "baseY": 35.0,
+        "topX": 48.3,
+        "topY": 48.3,
+        "height": 22.5
+      },
+      "pleats": 17,
+      "rimMm": 0,
+      "missing": ["请量杯口直径", "请数褶子并拍杯口和侧面的样子"],
+      "estimated": [
+        "图中采用的底、口、高分别是 35×35、48.3×48.3、22.5 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 17 道折或花瓣"
+      ],
+      "url": "/models/catalog/foil-laminated-cupcake-liners/8-cm-blank.glb"
+    },
+    {
+      "id": "9-cm-blank",
+      "label": {
+        "en": "9 cm blank",
+        "zh": "9 cm 展开规格"
+      },
+      "row": 61,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseDiameter": 40.0,
+        "height": 25.0
+      },
+      "dimensionsText": "底径40 高25",
+      "grammageGsm": 60,
+      "thickness": null,
+      "form": "round",
+      "style": "fluted",
+      "modelMm": {
+        "baseX": 40.0,
+        "baseY": 40.0,
+        "topX": 55.2,
+        "topY": 55.2,
+        "height": 25.0
+      },
+      "pleats": 19,
+      "rimMm": 0,
+      "missing": ["请量杯口直径", "请数褶子并拍杯口和侧面的样子"],
+      "estimated": [
+        "图中采用的底、口、高分别是 40×40、55.2×55.2、25 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 19 道折或花瓣"
+      ],
+      "url": "/models/catalog/foil-laminated-cupcake-liners/9-cm-blank.glb"
+    },
+    {
+      "id": "10-cm-blank",
+      "label": {
+        "en": "10 cm blank",
+        "zh": "10 cm 展开规格"
+      },
+      "row": 62,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseDiameter": 45.0,
+        "height": 27.5
+      },
+      "dimensionsText": "底径45 高27.5",
+      "grammageGsm": 60,
+      "thickness": null,
+      "form": "round",
+      "style": "fluted",
+      "modelMm": {
+        "baseX": 45.0,
+        "baseY": 45.0,
+        "topX": 62.1,
+        "topY": 62.1,
+        "height": 27.5
+      },
+      "pleats": 22,
+      "rimMm": 0,
+      "missing": ["请量杯口直径", "请数褶子并拍杯口和侧面的样子"],
+      "estimated": [
+        "图中采用的底、口、高分别是 45×45、62.1×62.1、27.5 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 22 道折或花瓣"
+      ],
+      "url": "/models/catalog/foil-laminated-cupcake-liners/10-cm-blank.glb"
+    },
+    {
+      "id": "10-5-cm-blank",
+      "label": {
+        "en": "10.5 cm blank",
+        "zh": "10.5 cm 展开规格"
+      },
+      "row": 63,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseDiameter": 45.0,
+        "height": 30.0
+      },
+      "dimensionsText": "底径45 高30",
+      "grammageGsm": 60,
+      "thickness": null,
+      "form": "round",
+      "style": "fluted",
+      "modelMm": {
+        "baseX": 45.0,
+        "baseY": 45.0,
+        "topX": 62.1,
+        "topY": 62.1,
+        "height": 30.0
+      },
+      "pleats": 22,
+      "rimMm": 0,
+      "missing": ["请量杯口直径", "请数褶子并拍杯口和侧面的样子"],
+      "estimated": [
+        "图中采用的底、口、高分别是 45×45、62.1×62.1、30 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 22 道折或花瓣"
+      ],
+      "url": "/models/catalog/foil-laminated-cupcake-liners/10-5-cm-blank.glb"
+    },
+    {
+      "id": "11-cm-blank",
+      "label": {
+        "en": "11 cm blank",
+        "zh": "11 cm 展开规格"
+      },
+      "row": 64,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseDiameter": 50.0,
+        "height": 30.0
+      },
+      "dimensionsText": "底径50 高30",
+      "grammageGsm": 60,
+      "thickness": null,
+      "form": "round",
+      "style": "fluted",
+      "modelMm": {
+        "baseX": 50.0,
+        "baseY": 50.0,
+        "topX": 69.0,
+        "topY": 69.0,
+        "height": 30.0
+      },
+      "pleats": 24,
+      "rimMm": 0,
+      "missing": ["请量杯口直径", "请数褶子并拍杯口和侧面的样子"],
+      "estimated": [
+        "图中采用的底、口、高分别是 50×50、69×69、30 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 24 道折或花瓣"
+      ],
+      "url": "/models/catalog/foil-laminated-cupcake-liners/11-cm-blank.glb"
+    },
+    {
+      "id": "11-5-cm-blank",
+      "label": {
+        "en": "11.5 cm blank",
+        "zh": "11.5 cm 展开规格"
+      },
+      "row": 65,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseDiameter": 50.0,
+        "height": 32.5
+      },
+      "dimensionsText": "底径50 高32.5",
+      "grammageGsm": 60,
+      "thickness": null,
+      "form": "round",
+      "style": "fluted",
+      "modelMm": {
+        "baseX": 50.0,
+        "baseY": 50.0,
+        "topX": 69.0,
+        "topY": 69.0,
+        "height": 32.5
+      },
+      "pleats": 24,
+      "rimMm": 0,
+      "missing": ["请量杯口直径", "请数褶子并拍杯口和侧面的样子"],
+      "estimated": [
+        "图中采用的底、口、高分别是 50×50、69×69、32.5 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 24 道折或花瓣"
+      ],
+      "url": "/models/catalog/foil-laminated-cupcake-liners/11-5-cm-blank.glb"
+    },
+    {
+      "id": "12-cm-blank",
+      "label": {
+        "en": "12 cm blank",
+        "zh": "12 cm 展开规格"
+      },
+      "row": 66,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseDiameter": 50.0,
+        "height": 35.0
+      },
+      "dimensionsText": "底径50 高35",
+      "grammageGsm": 60,
+      "thickness": null,
+      "form": "round",
+      "style": "fluted",
+      "modelMm": {
+        "baseX": 50.0,
+        "baseY": 50.0,
+        "topX": 69.0,
+        "topY": 69.0,
+        "height": 35.0
+      },
+      "pleats": 24,
+      "rimMm": 0,
+      "missing": ["请量杯口直径", "请数褶子并拍杯口和侧面的样子"],
+      "estimated": [
+        "图中采用的底、口、高分别是 50×50、69×69、35 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 24 道折或花瓣"
+      ],
+      "url": "/models/catalog/foil-laminated-cupcake-liners/12-cm-blank.glb"
+    },
+    {
+      "id": "13-cm-blank",
+      "label": {
+        "en": "13 cm blank",
+        "zh": "13 cm 展开规格"
+      },
+      "row": 67,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseDiameter": 50.0,
+        "height": 40.0
+      },
+      "dimensionsText": "底径50 高40",
+      "grammageGsm": 60,
+      "thickness": null,
+      "form": "round",
+      "style": "fluted",
+      "modelMm": {
+        "baseX": 50.0,
+        "baseY": 50.0,
+        "topX": 69.0,
+        "topY": 69.0,
+        "height": 40.0
+      },
+      "pleats": 24,
+      "rimMm": 0,
+      "missing": ["请量杯口直径", "请数褶子并拍杯口和侧面的样子"],
+      "estimated": [
+        "图中采用的底、口、高分别是 50×50、69×69、40 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 24 道折或花瓣"
+      ],
+      "url": "/models/catalog/foil-laminated-cupcake-liners/13-cm-blank.glb"
+    }
+  ]
+}

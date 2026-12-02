@@ -4,7 +4,7 @@
   "category": "cupcake-liners.json",
   "title": { "en": "Oblong Paper Cake Liners", "zh": "磨堡纸托" },
   "summary": {
-    "en": "Oblong Paper Cake Liners made from cake liner paper.",
+    "en": "Oblong Paper Cake Liners made from baking paper.",
     "zh": "磨堡纸托，材质为 蛋糕纸。"
   },
   "images": [
@@ -23,7 +23,7 @@
       }
     }
   ],
-  "material": { "en": "Cake liner paper", "zh": "蛋糕纸" },
+  "material": { "en": "Baking paper", "zh": "蛋糕纸" },
   "gsm": 40,
   "sizes": [
     {
@@ -42,7 +42,7 @@
   "packaging": { "en": "1000 pcs/pack × 50 packs", "zh": "1000 个/包 × 50 包" },
   "seoTitle": { "en": "Oblong Paper Cake Liners", "zh": "磨堡纸托" },
   "seoDescription": {
-    "en": "Oblong Paper Cake Liners made from cake liner paper.",
+    "en": "Oblong Paper Cake Liners made from baking paper.",
     "zh": "磨堡纸托，材质为 蛋糕纸。"
   },
   "featured": false,

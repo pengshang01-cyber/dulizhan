@@ -1,0 +1,163 @@
+{
+  "slug": "rectangular-molded-baking-cups",
+  "product": {
+    "en": "Rectangular Molded Baking Cups",
+    "zh": "长方机制杯"
+  },
+  "category": "muffin-molded-cups",
+  "categoryName": "机制杯与马芬杯",
+  "published": true,
+  "family": "molded",
+  "familyName": "机制杯、马芬杯和甜品杯",
+  "source": "data-import/confirmed-materials-2026-12.xlsx · 产品规格",
+  "material": {
+    "en": "PE-coated cupstock",
+    "zh": "PE 淋膜口杯纸"
+  },
+  "appearance": {
+    "outside": "#ede4d4",
+    "inside": "#ede4d4",
+    "finish": "coated",
+    "insideMetallic": false,
+    "outsideMetallic": false,
+    "colorSource": "采用商品现有色块；没有对应色块时按表中材质示意，非印刷色号。"
+  },
+  "variants": [
+    {
+      "id": "small",
+      "label": {
+        "en": "Small",
+        "zh": "小号"
+      },
+      "row": 205,
+      "modelLevel": "rough",
+      "listedMm": {
+        "height": 33.0,
+        "length": 80.0,
+        "width": 30.0
+      },
+      "dimensionsText": "高33 长80 宽30",
+      "grammageGsm": 260,
+      "thickness": null,
+      "form": "rectangle",
+      "style": "smooth",
+      "modelMm": {
+        "baseX": 61.176,
+        "baseY": 22.941,
+        "topX": 80.0,
+        "topY": 30.0,
+        "height": 33.0
+      },
+      "pleats": 0,
+      "rimMm": 0,
+      "missing": ["请量底部的长和宽", "请拍侧边和转角"],
+      "estimated": [
+        "图中采用的底、口、高分别是 61.176×22.941、80×30、33 mm；只把工厂表列出的数当作已量值",
+        "转角半径仅作外形示意"
+      ],
+      "url": "/models/catalog/rectangular-molded-baking-cups/small.glb"
+    },
+    {
+      "id": "medium-small",
+      "label": {
+        "en": "Medium-small",
+        "zh": "中小号"
+      },
+      "row": 206,
+      "modelLevel": "rough",
+      "listedMm": {
+        "height": 30.0,
+        "length": 90.0,
+        "width": 50.0
+      },
+      "dimensionsText": "高30 长90 宽50",
+      "grammageGsm": 260,
+      "thickness": null,
+      "form": "rectangle",
+      "style": "smooth",
+      "modelMm": {
+        "baseX": 68.824,
+        "baseY": 38.235,
+        "topX": 90.0,
+        "topY": 50.0,
+        "height": 30.0
+      },
+      "pleats": 0,
+      "rimMm": 0,
+      "missing": ["请量底部的长和宽", "请拍侧边和转角"],
+      "estimated": [
+        "图中采用的底、口、高分别是 68.824×38.235、90×50、30 mm；只把工厂表列出的数当作已量值",
+        "转角半径仅作外形示意"
+      ],
+      "url": "/models/catalog/rectangular-molded-baking-cups/medium-small.glb"
+    },
+    {
+      "id": "medium",
+      "label": {
+        "en": "Medium",
+        "zh": "中号"
+      },
+      "row": 207,
+      "modelLevel": "rough",
+      "listedMm": {
+        "height": 38.0,
+        "length": 110.0,
+        "width": 49.0
+      },
+      "dimensionsText": "高38 长110 宽49",
+      "grammageGsm": 260,
+      "thickness": null,
+      "form": "rectangle",
+      "style": "smooth",
+      "modelMm": {
+        "baseX": 84.118,
+        "baseY": 37.471,
+        "topX": 110.0,
+        "topY": 49.0,
+        "height": 38.0
+      },
+      "pleats": 0,
+      "rimMm": 0,
+      "missing": ["请量底部的长和宽", "请拍侧边和转角"],
+      "estimated": [
+        "图中采用的底、口、高分别是 84.118×37.471、110×49、38 mm；只把工厂表列出的数当作已量值",
+        "转角半径仅作外形示意"
+      ],
+      "url": "/models/catalog/rectangular-molded-baking-cups/medium.glb"
+    },
+    {
+      "id": "large",
+      "label": {
+        "en": "Large",
+        "zh": "大号"
+      },
+      "row": 208,
+      "modelLevel": "rough",
+      "listedMm": {
+        "height": 38.0,
+        "length": 140.0,
+        "width": 49.0
+      },
+      "dimensionsText": "高38 长140 宽49",
+      "grammageGsm": 260,
+      "thickness": null,
+      "form": "rectangle",
+      "style": "smooth",
+      "modelMm": {
+        "baseX": 107.059,
+        "baseY": 37.471,
+        "topX": 140.0,
+        "topY": 49.0,
+        "height": 38.0
+      },
+      "pleats": 0,
+      "rimMm": 0,
+      "missing": ["请量底部的长和宽", "请拍侧边和转角"],
+      "estimated": [
+        "图中采用的底、口、高分别是 107.059×37.471、140×49、38 mm；只把工厂表列出的数当作已量值",
+        "转角半径仅作外形示意"
+      ],
+      "url": "/models/catalog/rectangular-molded-baking-cups/large.glb"
+    }
+  ]
+}

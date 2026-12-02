@@ -65,7 +65,6 @@
       "topWideMm": 75,
       "topNarrowMm": 55,
       "material": { "en": "Greaseproof paper", "zh": "防油纸" },
-      "paperWeight": 80,
       "packages": [
         {
           "packaging": { "en": "30 pcs / OPP bag", "zh": "30 只 / OPP 袋" },
@@ -79,7 +78,8 @@
           "cartonSpec": "75 × 35 × 37.5 cm"
         }
       ],
-      "hasLid": false
+      "hasLid": false,
+      "paperWeight": 80
     }
   ],
   "colors": [
