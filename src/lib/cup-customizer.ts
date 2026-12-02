@@ -30,6 +30,7 @@ import {
   releaseQuote,
 } from "./design-storage";
 import { isPrintProduct } from "./print-products";
+import { completedTracking } from "./analytics";
 import type { LidPosition } from "./model-lid";
 import { artworkPicker } from "./artwork-picker";
 import { printModel } from "./blank-model";
@@ -555,18 +556,18 @@ export async function setup(dialog: HTMLDialogElement) {
       });
       checkBytes(files);
       const id = crypto.randomUUID();
-      const previous = getItems().find(
-        (item) => item.slug === product,
-      )?.designId;
+      const previous = getItems().find((item) => item.slug === product);
       await saveQuote(id, files, product);
       if (!addItem({ ...entry, designId: id })) {
         await releaseQuote({ slug: product, designId: id });
         throw Error("storage");
       }
-      if (previous)
-        await releaseQuote({ slug: product, designId: previous }).catch(
-          () => {},
-        );
+      if (!previous) completedTracking(add, "add_to_inquiry");
+      if (previous?.designId)
+        await releaseQuote({
+          slug: product,
+          designId: previous.designId,
+        }).catch(() => {});
       get("[data-next]").hidden = false;
       msg.textContent = copy("added");
     } catch (e) {

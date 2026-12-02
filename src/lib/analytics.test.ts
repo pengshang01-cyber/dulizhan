@@ -125,6 +125,7 @@ describe("event mapping", () => {
     (name) => {
       const source = [
         "wechat_copy",
+        "customizer_open",
         "add_to_inquiry",
         "generate_lead",
       ].includes(name)

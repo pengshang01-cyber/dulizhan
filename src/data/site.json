@@ -98,9 +98,6 @@
       }
     }
   ],
-  "analytics": {
-    "gaMeasurementId": "TODO_GA_MEASUREMENT_ID"
-  },
   "allowIndexing": true,
   "email": "sales@junbeili.com",
   "phone": "+86 189 8862 4435",

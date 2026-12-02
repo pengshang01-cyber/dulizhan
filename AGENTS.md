@@ -18,7 +18,7 @@
 | 图片 | `astro:assets`（自动出 WebP、懒加载） |
 | 表单后端 | `src/worker/index.ts` 处理 POST `/api/inquiry` 与 www 兜底跳转；`wrangler.jsonc` 配置 Worker 优先处理请求，其余静态请求交给 ASSETS；Cloudflare Turnstile + 蜜罐防垃圾，Resend 发送双语询盘邮件 |
 | 部署 | Cloudflare Workers 静态资源；Workers Builds 从 GitHub main 自动构建，构建命令 `npm run build`，部署命令 `npx wrangler deploy` |
-| 统计 | GA4（ID 唯一来源 src/data/site.json → analytics.gaMeasurementId；有效 ID 且访客同意后才加载） |
+| 统计 | GA4（公开构建变量 PUBLIC_GA4_ID 填写有效编号且访客同意后才加载） |
 | SEO | `@astrojs/sitemap`、每页 meta、JSON-LD 结构化数据 |
 | 语言 | Node 20+，TypeScript strict |
 
@@ -38,7 +38,7 @@
 8. **按审核意见修改时：** 在同一分支上提交，提交信息以 `review-fix:` 开头，并在报告末尾的“修改记录”追加本轮改了什么。
 9. **双语字段与界面文字。** 所有面向访客的内容字段使用 `{ en, zh }`，en 必填（可 TODO），zh 选填；通过 `localized(value, locale)` 读取，中文缺失 / 空白回退英文。博客正文使用独立的 bodyEn / bodyZh：中文正文留空时不生成中文文章，不回退英文正文；草稿不生成页面、列表或 sitemap。数字、尺寸、克重、图片、型号、slug 共用一份。固定界面文案、按钮、标签、提示、aria / alt 都集中在 `src/i18n/en.json` / `zh.json` 并经 `t(key, locale)` 读取，组件中不硬编码访客文案。英文位于根路径，中文位于 `/zh/`，共用接收 locale 的页面组件和同一询价存储；站内链接随语言生成。代码注释和审核报告用中文。
 10. 移动端优先：每个页面必须在 375px 宽度下不溢出、不横向滚动。
-11. **统计与隐私。** GA ID 只从 site.json 的 analytics.gaMeasurementId 读取；无有效 ID 时不渲染 Cookie 横幅或设置入口；未配置、未同意或存储异常时不加载 GA。事件只传语言等非个人信息；完成类事件必须在业务成功后发出。所有新页面遵循双语 SEO，JSON-LD 不允许 TODO 或编造资料，提交前执行 seo:check、links:check；内部链接和锚点必须可达。
+11. **统计与隐私。** 从公开构建变量 `PUBLIC_GA4_ID` 读取衡量 ID。无有效 ID 时隐藏 Cookie 横幅和设置入口。未同意或存储异常时不加载 GA。事件只传语言等非个人信息，完成类事件在操作成功后发送。所有新页面遵循双语 SEO，JSON-LD 只写已确认的资料。提交前执行 seo:check、links:check，确保站内链接和锚点可用。
 12. **上线前禁止收录。** `site.json` 的 `allowIndexing` 默认 false；构建统一生成 robots.txt 与 `_headers`，页面 meta 同步。M8 保持关闭，资料齐全后由工厂通过 CMS 开启；不得只修改其中一个输出来绕过开关。
 13. **处理任何产品图片前必须先读** [产品图片工作室](docs/skills/product-image-studio/SKILL.md)，按其中的保真、用途、逐图验收和出处记录要求执行。
 14. **跟工厂沟通一律用简单中文。** 说清楚是哪只杯、哪条边、从哪里量到哪里，数字写上单位。遇到照片看不清或尺寸对不上的地方，一次只问一个问题，在对应实拍照片的副本上画箭头。解释图案位置时，直接说“纸片上的哪一块最后到了杯子的哪里”。
