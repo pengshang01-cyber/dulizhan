@@ -4,7 +4,7 @@ import {
   optionalLocalizedText,
   optionalMeasurement,
   paperWeight,
-} from "./content-fields";
+} from "./content-fields.ts";
 
 const unit = z.preprocess(
   (value) => (value === "" || value === null ? undefined : value),

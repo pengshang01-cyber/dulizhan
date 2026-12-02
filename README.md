@@ -14,6 +14,10 @@ npm test
 
 ## Local development
 
+### 下载中英文产品目录
+
+产品中心和页脚都能下载当前语言的 PDF。工厂在内容后台更新产品后，每次网站构建都会先重做目录，包含当前公开的产品。目录最后的二维码进入同一语言的询盘表单。要单独生成两份文件，可以运行 `npm run catalog:build`，结果在 `public/catalog/`。GitHub 检查、Cloudflare 发布和本地开发都使用同一条生成命令。
+
 Use the Node.js version in `.node-version`.
 
 ```sh
