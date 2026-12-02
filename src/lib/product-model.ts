@@ -1,4 +1,5 @@
 import type { ImageMetadata } from "astro";
+import { modelPosterPaths } from "./model-poster-paths";
 import { confirmedLocalized, type Locale } from "../i18n/utils";
 import {
   verifiedValue,
@@ -10,10 +11,9 @@ const covers = import.meta.glob<ImageMetadata>(
   { eager: true, import: "default" },
 );
 export function modelPoster(slug: string) {
-  return (
-    covers["/src/assets/images/products/m21/" + slug + "/poster.webp"] ??
-    covers["/src/assets/images/products/m19/" + slug + "/poster.webp"]
-  );
+  for (const path of modelPosterPaths(slug)) {
+    if (covers[path]) return covers[path];
+  }
 }
 export function modelOptions(spec: ProductTechnicalSpec, locale: Locale) {
   const appearance = spec.modelAppearance!;
