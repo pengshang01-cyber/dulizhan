@@ -1,0 +1,45 @@
+---
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import CupCustomizer from "../../../components/CupCustomizer.astro";
+import { CUP } from "../../../lib/blank-design";
+import { getImage } from "astro:assets";
+import { modelPoster } from "../../../lib/product-model";
+import { technicalSpec } from "../../../lib/product-technical";
+import { getProducts, inquiryProduct } from "../../../lib/products";
+import { t, type Locale } from "../../../i18n/utils";
+
+export async function getStaticPaths() {
+  const product = (await getProducts()).find(({ data }) => data.slug === CUP);
+  if (!product) return [];
+  return (["en", "zh"] as const).map((locale) => ({
+    params: { lang: locale === "en" ? undefined : "zh" },
+    props: { product, locale },
+  }));
+}
+const { product, locale } = Astro.props;
+const spec = technicalSpec(CUP)!;
+const poster = modelPoster(CUP);
+const posterUrl =
+  poster && (await getImage({ src: poster, width: 416, format: "webp" })).src;
+const lang = locale as Locale;
+---
+
+<BaseLayout
+  locale={lang}
+  editorOnly
+  noindex
+  title={t("customizer.pageTitle", lang)}
+  description={t("customizer.pageDescription", lang)}
+>
+  <Fragment slot="head">
+    {posterUrl && (
+      <link rel="preload" as="image" fetchpriority="high" href={posterUrl} />
+    )}
+  </Fragment>
+  <CupCustomizer
+    spec={spec}
+    entry={inquiryProduct(product.data, lang)}
+    locale={lang}
+    standalone
+  />
+</BaseLayout>

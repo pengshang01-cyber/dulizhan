@@ -4,15 +4,18 @@ import { canvasOf } from "./blank-canvas";
 import { phoneProofLight } from "./phone-proof-light";
 import type { Side } from "./blank-design";
 export async function printModel(
-  canvas: HTMLCanvasElement,
+  canvas: HTMLCanvasElement | OffscreenCanvas,
   modelUrl: string,
-  art: HTMLCanvasElement,
+  art: HTMLCanvasElement | OffscreenCanvas,
   shape?: string,
+  viewport?: { width: number; height: number; pixelRatio: number },
+  printQuality = false,
 ) {
   const compactRound =
     shape === "round-rolled-rim" &&
     modelUrl.endsWith("/5039.glb") &&
-    window.matchMedia("(max-width: 600px)").matches;
+    !printQuality &&
+    (!!viewport || window.matchMedia("(max-width: 600px)").matches);
   const [light, bytes] = compactRound
     ? await Promise.all([
         phoneProofLight(),
@@ -23,7 +26,7 @@ export async function printModel(
         ),
       ])
     : [undefined, undefined];
-  const viewer = createStudio(canvas, shape, "paper-proof", light);
+  const viewer = createStudio(canvas, shape, "paper-proof", light, viewport);
   // Wait for the artwork before drawing the first cup, avoiding a second shader compilation.
   viewer.setActive(false);
   try {
@@ -164,12 +167,17 @@ export async function printModel(
   }
   return {
     printSide,
-    prepare: () => viewer.renderer.compileAsync(viewer.scene, viewer.camera),
+    prepare: async () => {
+      await viewer.renderer.compileAsync(viewer.scene, viewer.camera);
+    },
     lid: viewer.setLid,
     refresh,
     capture,
     reset: viewer.reset,
     setView: viewer.setView,
+    orbit: viewer.orbit,
+    zoom: viewer.zoom,
+    resize: viewer.resize,
     active: viewer.setActive,
     dispose() {
       for (const [mesh, mat] of originals) mesh.material = mat;

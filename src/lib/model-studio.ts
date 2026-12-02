@@ -24,15 +24,17 @@ function disposeModel(model: THREE.Object3D) {
   textures.forEach((t) => t.dispose());
 }
 export function createStudio(
-  canvas: HTMLCanvasElement,
+  canvas: HTMLCanvasElement | OffscreenCanvas,
   shape?: string,
   lighting: "gallery" | "paper-proof" = "gallery",
-  bakedLight?: THREE.CubeTexture,
+  bakedLight?: THREE.Texture,
+  viewport?: { width: number; height: number; pixelRatio: number },
 ) {
+  const element = viewport ? undefined : (canvas as HTMLCanvasElement);
   const paperCup =
     shape === "square-rolled-rim" || shape === "rectangular-rolled-rim";
   const proof = lighting === "paper-proof";
-  const compact = window.matchMedia("(max-width: 600px)").matches;
+  const compact = !!viewport || window.matchMedia("(max-width: 600px)").matches;
   const neutralLights = paperCup || proof;
   // 方杯 F49 与长方杯 F153 的斜俯机位能同时看清外壁和杯口。封面与复位共用此视角。
   const initialView = paperCup
@@ -48,7 +50,9 @@ export function createStudio(
     alpha: true,
     powerPreference: "low-power",
   });
-  renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+  renderer.setPixelRatio(
+    Math.min(viewport?.pixelRatio ?? (window.devicePixelRatio || 1), 2),
+  );
   // 平纸片按屏幕颜色绘制；成杯打样共用 M21 的中性灯光和亮度曲线。
   renderer.toneMapping = neutralLights
     ? THREE.NeutralToneMapping
@@ -83,7 +87,9 @@ export function createStudio(
   const bounce = new THREE.DirectionalLight(0xfffcf7, 1.45);
   bounce.position.set(-0.32, -2.8, 0.38);
   scene.add(ambient, light, light.target, fill, bounce);
-  const shadowCanvas = document.createElement("canvas");
+  const shadowCanvas = viewport
+    ? new OffscreenCanvas(128, 128)
+    : document.createElement("canvas");
   shadowCanvas.width = shadowCanvas.height = 128;
   const ctx = shadowCanvas.getContext("2d")!;
   const grad = ctx.createRadialGradient(64, 64, 1, 64, 64, 63);
@@ -105,7 +111,7 @@ export function createStudio(
   scene.add(shadow);
   const camera = new THREE.PerspectiveCamera(32, 1, 0.0008, 5);
   camera.position.copy(initialView).multiplyScalar(0.34);
-  const controls = new TrackballControls(camera, canvas);
+  const controls = new TrackballControls(camera, element ?? null);
   controls.noPan = true;
   controls.staticMoving = true;
   controls.rotateSpeed = 2.5;
@@ -163,16 +169,16 @@ export function createStudio(
     invalidate();
   });
   const resize = () => {
-    const { width, height: h } = canvas.getBoundingClientRect();
+    const { width, height: h } = viewport ?? element!.getBoundingClientRect();
     if (width < 2 || h < 2) return;
     renderer.setSize(width, h, false);
     camera.aspect = width / h;
     camera.updateProjectionMatrix();
-    controls.handleResize();
+    if (element) controls.handleResize();
     invalidate();
   };
-  const observer = new ResizeObserver(resize);
-  observer.observe(canvas);
+  const observer = element ? new ResizeObserver(resize) : undefined;
+  if (element) observer?.observe(element);
   resize();
   function setView(x: number, y: number, z: number) {
     const direction = new THREE.Vector3(x, y, z).normalize();
@@ -240,7 +246,18 @@ export function createStudio(
     controls.update();
     invalidate();
   }
-  canvas.addEventListener("keydown", keyboard);
+  function orbit(horizontal: number, vertical: number) {
+    const offset = camera.position.clone().sub(controls.target);
+    const right = new THREE.Vector3(1, 0, 0).applyQuaternion(camera.quaternion);
+    offset
+      .applyAxisAngle(camera.up, horizontal)
+      .applyAxisAngle(right, vertical);
+    camera.up.applyAxisAngle(right, vertical);
+    camera.position.copy(controls.target).add(offset);
+    controls.update();
+    invalidate();
+  }
+  element?.addEventListener("keydown", keyboard);
   async function load(url: string, bytes?: ArrayBuffer) {
     const sequence = ++ticket;
     const asset = bytes
@@ -350,9 +367,9 @@ export function createStudio(
     disposed = true;
     ticket++;
     cancelAnimationFrame(frame);
-    observer.disconnect();
-    canvas.removeEventListener("keydown", keyboard);
-    controls.dispose();
+    observer?.disconnect();
+    element?.removeEventListener("keydown", keyboard);
+    if (element) controls.dispose();
     if (model) disposeModel(model);
     env?.dispose();
     bakedLight?.dispose();
@@ -370,6 +387,8 @@ export function createStudio(
     load,
     reset,
     zoom,
+    orbit,
+    resize,
     color,
     get hasLid() {
       return Boolean(moveLid);

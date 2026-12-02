@@ -3,9 +3,7 @@ import url from "../assets/lighting/5039-studio.bin?url";
 
 // Each face uses one neutral light channel. Restore all six reflection levels so
 // the rolled edge and the paper keep their original, different highlights.
-export async function phoneProofLight(): Promise<
-  THREE.CubeTexture | undefined
-> {
+export async function phoneProofLight(): Promise<THREE.Texture | undefined> {
   try {
     const response = await fetch(url);
     if (!response.ok || !response.body) return;
@@ -18,10 +16,13 @@ export async function phoneProofLight(): Promise<
     const colors = Uint16Array.from({ length: 256 }, (_, value) =>
       THREE.DataUtils.toHalfFloat(Math.expm1((value * Math.log(129)) / 255)),
     );
-    const mips: THREE.CubeTexture[] = [];
+    const faces = Array.from({ length: 6 }, () => ({
+      width: size,
+      height: size,
+      mipmaps: [] as THREE.CompressedTextureMipmap[],
+    }));
     for (let level = 0; level < levels; level++) {
       const side = size >> level;
-      const faces: THREE.DataTexture[] = [];
       for (let face = 0; face < 6; face++) {
         const rgba = new Uint16Array(side * side * 4);
         for (let y = 0; y < side; y++) {
@@ -33,21 +34,14 @@ export async function phoneProofLight(): Promise<
             rgba[index + 3] = 0x3c00;
           }
         }
-        faces.push(
-          new THREE.DataTexture(
-            rgba,
-            side,
-            side,
-            THREE.RGBAFormat,
-            THREE.HalfFloatType,
-          ),
-        );
+        faces[face]!.mipmaps.push({ data: rgba, width: side, height: side });
       }
-      mips.push(new THREE.CubeTexture(faces));
     }
     if (offset !== bytes.length) return;
-    const cube = mips.shift()!;
-    cube.mipmaps = mips;
+    // Three expects a prefiltered file to include the sharpest mip (level zero)
+    // in every face, just like its file-backed HDR environment loader.
+    const cube: THREE.Texture = new THREE.CompressedCubeTexture(faces);
+    cube.format = THREE.RGBAFormat;
     cube.generateMipmaps = false;
     cube.type = THREE.HalfFloatType;
     cube.colorSpace = THREE.LinearSRGBColorSpace;
