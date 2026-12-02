@@ -15,7 +15,7 @@
 ## 2. 在 CMS 开启收录
 
 1. 登录 Pages CMS，打开本仓库的“网站设置”。确认“网站域名”为 `https://junbeili.com`。
-2. 找到“访问统计”下方的“允许搜索引擎收录”开关（`allowIndexing`），打开并点 **保存 / Save**。
+2. 找到“允许搜索引擎收录”开关（`allowIndexing`），打开并点 **保存 / Save**。
 3. 保存后通常约 **1–2 分钟**生效，以 **Cloudflare → Workers & Pages → dulizhan → Builds** 中对应的生产构建和部署成功为准。刷新正式站的 [robots.txt](https://junbeili.com/robots.txt)，应显示 `Allow: /` 和正式 [sitemap 地址](https://junbeili.com/sitemap-index.xml)。
 
 ## 3. 提交 Google 和 Bing sitemap
@@ -27,7 +27,7 @@
 
 ## 4. 配置流量统计和 AI 搜索抓取
 
-- 如需启用统计且还未填写，进入 Google Analytics 的 **管理 → 数据流 → Web**，打开正式站的数据流，复制以 `G-` 开头的衡量 ID。在 Pages CMS **网站设置 → 访问统计 → GA4 衡量 ID** 粘贴并保存。部署后用浏览器接受统计 Cookie，在 GA4 实时报告核对是否有访问。 [Google 衡量 ID 说明](https://support.google.com/analytics/answer/12270356)
+- 如需启用统计，打开 Google Analytics → 管理 → 数据流 → Web，复制 `G-` 开头的编号。在 Cloudflare → Workers & Pages → dulizhan → Settings → Build → Build variables and secrets 添加 `PUBLIC_GA4_ID`，粘贴编号，保存并重新构建部署。接受统计 Cookie 后，在 GA4 实时报告中查看自己的访问。[Google 衡量 ID 说明](https://support.google.com/analytics/answer/12270356)
 - 在 **Cloudflare → junbeili.com → AI Crawl Control → Security → Crawlers** 检查希望被其搜索收录的 AI 爬虫，将 **Action** 设为 **Allow**。核对没有全站拦截这些爬虫的安全规则，也没有 Cloudflare 托管 robots.txt 为这些搜索爬虫额外添加禁止规则。站点发布的 robots.txt 按 CMS 的收录开关控制抓取。 [Cloudflare 爬虫设置说明](https://developers.cloudflare.com/ai-crawl-control/features/manage-ai-crawlers/)
 
 ## 5. 开放后自检
