@@ -90,19 +90,17 @@ describe("inquiry payload validation", () => {
       expect(item).not.toHaveProperty("sku");
     expect(JSON.stringify(result)).not.toContain("TODO");
   });
-  it.each([
-    "name",
-    "email",
-    "country",
-    "message",
-    "sourceUrl",
-    "turnstileToken",
-  ])("requires %s", (field) => {
-    expect(validateInquiryPayload({ ...payload, [field]: "" })).toMatchObject({
-      ok: false,
-      fields: { [field]: "required" },
-    });
-  });
+  it.each(["email", "message", "sourceUrl", "turnstileToken"])(
+    "requires %s",
+    (field) => {
+      expect(validateInquiryPayload({ ...payload, [field]: "" })).toMatchObject(
+        {
+          ok: false,
+          fields: { [field]: "required" },
+        },
+      );
+    },
+  );
   it.each([
     ["name", "x".repeat(INQUIRY_LIMITS.name + 1)],
     ["message", "x".repeat(INQUIRY_LIMITS.message + 1)],
@@ -665,6 +663,45 @@ describe("Worker inquiry API", () => {
 });
 
 describe("inquiry email", () => {
+  it.each([
+    [
+      "en",
+      "[EN] New Inquiry: buyer@example.com - Not provided - 0",
+      "Country: Not provided",
+    ],
+    [
+      "zh",
+      "[中文] 新询盘：buyer@example.com - 未填写 - 0",
+      "国家或地区: 未填写",
+    ],
+  ] as const)(
+    "formats a minimal %s inquiry with the usual subject and field rows",
+    (locale, subject, countryRow) => {
+      const result = validateInquiryPayload({
+        email: payload.email,
+        message: payload.message,
+        items: [],
+        samples: false,
+        locale,
+        sourceUrl: payload.sourceUrl,
+        utm: {},
+        turnstileToken: payload.turnstileToken,
+      });
+      expect(result.ok).toBe(true);
+      if (!result.ok) throw new Error("Expected a valid inquiry");
+      expect(result.data.name).toBe("");
+      expect(result.data.country).toBe("");
+      const mail = buildInquiryEmail(
+        result.data,
+        new Date("2026-12-02T08:00:00Z"),
+      );
+      expect(mail.subject).toBe(subject);
+      expect(mail.text.split("\n")).toContain(countryRow);
+      expect(mail.html).not.toContain(" ()");
+      expect(mail.text).toContain(payload.message);
+      expect(mail.html).toContain(payload.email);
+    },
+  );
   it("renders Chinese subject, all business fields and blank quantities", () => {
     const mail = buildInquiryEmail(
       { ...payload, company: "", country: "CN", locale: "zh" },

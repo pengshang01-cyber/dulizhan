@@ -158,6 +158,14 @@ const linkClass = "rounded-control hover:text-copper";
           © {new Date().getUTCFullYear()} {company}
         </p>
       )}
+      <a
+        href={`/catalog/junbeili-${locale}.pdf`}
+        download
+        data-track="catalog_download"
+        class={linkClass}
+      >
+        {t("products.catalogDownload", locale)}
+      </a>
       <a href={localePath("/privacy-policy/", locale)} class={linkClass}>
         {t("site.privacyPolicy", locale)}
       </a>

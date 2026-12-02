@@ -1,0 +1,50 @@
+name: 网站体检
+
+on:
+  schedule:
+    - cron: "17 2 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: weekly-site-health
+  cancel-in-progress: false
+
+jobs:
+  live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: 检查网站、询盘入口和证书
+        timeout-minutes: 20
+        run: python3 scripts/site_health.py "$RUNNER_TEMP/site-health.md"
+      - name: 将体检结果写入运行摘要
+        if: always()
+        run: |
+          if [ -f "$RUNNER_TEMP/site-health.md" ]; then
+            cat "$RUNNER_TEMP/site-health.md" >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - name: 新建或更新故障记录
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          report="$RUNNER_TEMP/site-health.md"
+          if [ ! -s "$report" ]; then
+            echo '网站体检没有跑完。请打开下面的运行记录，修复第一个报错的步骤后重新运行。' > "$report"
+          fi
+          printf '\n[本次运行记录](%s/%s/actions/runs/%s)\n' "$GITHUB_SERVER_URL" "$GH_REPO" "$GITHUB_RUN_ID" >> "$report"
+          title='网站体检发现问题，请检查'
+          issue=$(gh issue list --state open --search "\"$title\" in:title" --json title,number --jq 'map(select(.title == "网站体检发现问题，请检查")) | first | .number // empty')
+          if [ -n "$issue" ]; then
+            gh issue edit "$issue" --body-file "$report"
+          else
+            gh issue create --title "$title" --body-file "$report"
+          fi

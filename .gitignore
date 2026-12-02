@@ -1,4 +1,6 @@
 node_modules/
+/public/catalog/junbeili-en.pdf
+/public/catalog/junbeili-zh.pdf
 .astro/
 dist/
 .env

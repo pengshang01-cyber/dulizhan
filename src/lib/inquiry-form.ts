@@ -69,6 +69,22 @@ export function inquiryUtm(url: URL): Record<string, string> {
   );
 }
 
+export async function readInquiryResponse(response: Response): Promise<{
+  ok?: boolean;
+  code?: string;
+  fields?: Record<string, string>;
+}> {
+  const body = await response.json().catch(() => null);
+  if (body && typeof body === "object") return body;
+  // 大附件或服务暂时离线时，托管平台有时返回网页而非表单的 JSON。
+  const fallback: Record<number, string> = {
+    413: "payload_too_large",
+    502: "delivery_failed",
+    503: "unavailable",
+  };
+  return { ok: false, code: fallback[response.status] ?? "generic" };
+}
+
 export function initializeInquiryForms() {
   document
     .querySelectorAll<HTMLFormElement>("form[data-inquiry-form]")
@@ -377,14 +393,13 @@ export function initializeInquiryForms() {
             body: requestBody,
             signal: AbortSignal.timeout(designs.length ? 120000 : 30000),
           });
-          const body: {
-            ok?: boolean;
-            code?: string;
-            fields?: Record<string, string>;
-          } = await response.json();
+          const body = await readInquiryResponse(response);
           if (!response.ok || body.ok !== true) {
             showError(body.code ?? "generic");
-            if (body.fields) fieldErrors(body.fields);
+            if (body.fields) {
+              fields.disabled = false;
+              fieldErrors(body.fields);
+            }
             resetVerification();
             return;
           }

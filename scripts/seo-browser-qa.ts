@@ -128,15 +128,12 @@ export async function verifySeoBrowser(destination: URL) {
           (window as unknown as { __m6GoogleStub?: boolean }).__m6GoogleStub,
         ),
       );
-      // 目录入口在 M26 上线。此处检验同一 data-track 约定，不下载文件。
-      await page.evaluate(() => {
-        const link = document.createElement("a");
-        link.href = "#";
-        link.dataset.track = "catalog_download";
-        document.body.append(link);
-        link.click();
-        link.remove();
-      });
+      const catalog = page.locator('main a[data-track="catalog_download"]');
+      assert.equal(
+        await catalog.getAttribute("href"),
+        `/catalog/junbeili-${locale}.pdf`,
+      );
+      await catalog.click();
       const add = page.locator("[data-inquiry-slug]").first();
       await add.click();
       await page.waitForFunction(
@@ -185,7 +182,7 @@ export async function verifySeoBrowser(destination: URL) {
       const form = page.locator("[data-inquiry-form]");
       await form.locator("[data-form-submit]").click();
       await form
-        .locator('[data-field-error="name"]')
+        .locator('[data-field-error="email"]')
         .waitFor({ state: "visible" });
       assert.equal(
         events.filter((entry) => entry[1] === "generate_lead").length,

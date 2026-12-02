@@ -36,6 +36,30 @@
     "featured": false
   },
   {
+    "topic": "Ordering",
+    "q": {
+      "en": "How can I check how many pieces are packed in a carton?",
+      "zh": "怎么查一箱装多少只？"
+    },
+    "a": {
+      "en": "Select your size on the product page and look for the packaging table. Where we have the figures, we list the bag count, carton quantity and outer dimensions for that size. If a row is missing, send us the product name and size so we can check.",
+      "zh": "先在产品页找到所选规格，再看包装表。已有资料的规格会列出每袋数量、每箱装量和外箱尺寸。如果您选的规格没有列出，请发产品名和尺寸，我们帮您核对。"
+    },
+    "featured": false
+  },
+  {
+    "topic": "Ordering",
+    "q": {
+      "en": "Can I compare stock and printed versions in one inquiry?",
+      "zh": "可以一次询问现货款和印刷定制款吗？"
+    },
+    "a": {
+      "en": "Yes. Tell us the size and which items need printing. We can check the order quantity for each version separately. If you have a target quantity, note whether it is per design or for the whole order.",
+      "zh": "可以。请写清所需尺寸和哪几款要印图案，我们会分别核对现货款和印刷款的起订要求。已有预计数量时，也请注明是每个花样的数量还是整单总数。"
+    },
+    "featured": false
+  },
+  {
     "topic": "Samples",
     "q": {
       "en": "Can I request a sample before placing a bulk order?",
@@ -56,6 +80,18 @@
     "a": {
       "en": "We confirm sample timing and costs for your request. Sample lead time: {{site.sampleLeadTime}}. Sample policy: {{site.sampleCost}}.",
       "zh": "我们会根据您的需求确认打样周期和费用。打样周期：{{site.sampleLeadTime}}。样品政策：{{site.sampleCost}}。"
+    },
+    "featured": false
+  },
+  {
+    "topic": "Samples",
+    "q": {
+      "en": "What should I send when asking for a sample to test in my pan?",
+      "zh": "想拿样品试模具，需要发什么？"
+    },
+    "a": {
+      "en": "Send us the product link and the dimensions of the pan cavity, including its base and depth. If the cake must also fit a particular box, tell us the clearance you need above it. We can use these details to check the sample size with you.",
+      "zh": "请发产品链接、模具凹位的底部尺寸和深度。如果糕点还要装入指定盒子，请说明上方要留多少空间，方便我们核对样品规格。"
     },
     "featured": false
   },
@@ -90,8 +126,20 @@
       "zh": "付款方式是什么？"
     },
     "a": {
-      "en": "We confirm payment arrangements in your quotation. Payment terms: {{site.paymentTerms}}.",
-      "zh": "我们会在报价时与您确认付款安排。付款方式：{{site.paymentTerms}}。"
+      "en": "Our usual payment terms are {{site.paymentTerms}}. We confirm the payment arrangements in your quotation.",
+      "zh": "常规付款安排为{{site.paymentTerms}}。我们会在报价时与您核对这笔订单的付款安排。"
+    },
+    "featured": false
+  },
+  {
+    "topic": "Shipping & Payment",
+    "q": {
+      "en": "What information helps you check freight for my order?",
+      "zh": "核对运费时需要提供什么？"
+    },
+    "a": {
+      "en": "We need the product, size, estimated quantity and delivery city or port. If you need delivery to an address, include the postal code where applicable. We can then check the packing and shipping options for that destination.",
+      "zh": "请告诉我们产品、规格、预计数量，以及收货城市或港口。如果需要送货到指定地址，有邮编也请附上。我们会按目的地核对装箱和运输方案。"
     },
     "featured": false
   },
@@ -144,14 +192,38 @@
     "featured": false
   },
   {
+    "topic": "Customization",
+    "q": {
+      "en": "Which files can I use for an online print preview?",
+      "zh": "在线预览印刷效果支持哪些文件？"
+    },
+    "a": {
+      "en": "Our cup designer can preview PNG, JPG, SVG, PDF and PDF-compatible AI artwork. For a multipage PDF, select the page you want to print. EPS, PSD and CDR can travel with a design inquiry as original files. To see one of these on the cup, export a PDF or PNG copy for the preview.",
+      "zh": "在线杯身设计支持 PNG、JPG、SVG、PDF 和兼容 PDF 的 AI 稿。多页 PDF 可以选要印的一页。EPS、PSD 和 CDR 原稿可以随设计询价附上；若想在杯子上预览，请另外导出一份 PDF 或 PNG。"
+    },
+    "featured": false
+  },
+  {
+    "topic": "Customization",
+    "q": {
+      "en": "How do I show a white logo on natural-colour paper?",
+      "zh": "本色纸上的白色标志怎么预览？"
+    },
+    "a": {
+      "en": "On cups with our online designer, choose natural paper and turn on White ink underlay. Without white ink, white areas show the paper colour. Send the design with your inquiry so we can check the final colour and placement on the proof.",
+      "zh": "在可以在线设计的杯款里，先选本色原纸，再打开“白墨打底”。没开白墨时，图案的白色部分会显示纸的本色。请随询价发来设计，最终颜色和位置以确认稿为准。"
+    },
+    "featured": false
+  },
+  {
     "topic": "Quality & Safety",
     "q": {
       "en": "How can I check food-contact requirements?",
       "zh": "如何确认食品接触相关要求？"
     },
     "a": {
-      "en": "We use food-grade, grease-resistant paper. Tell us your market and intended use, and we'll share the relevant material documents.",
-      "zh": "我们采用食品级防油纸。请告诉我们销售市场和产品用途，我们会提供相关材质资料。"
+      "en": "We use food-grade paper for our paper baking cups. Send us the product name, the food it will hold and your destination market. We’ll check the material for that model and which documents we can share for your review.",
+      "zh": "我们的烘焙纸杯采用食品级纸材。请提供产品名称、用来装什么食品，以及销售市场。我们会核对该款实际用纸，并确认可以提供哪些材料文件供您查看。"
     },
     "featured": true
   },
