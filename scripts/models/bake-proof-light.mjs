@@ -2,7 +2,10 @@
 // Run once with Playwright's Chromium installed. CHROME_PATH can select a local Chrome.
 import { chromium } from "playwright";
 import { build } from "esbuild";
-import { fileURLToPath } from "node:url";
+import { fileURLToPath, URL } from "node:url";
+import { Buffer } from "node:buffer";
+import process from "node:process";
+import console from "node:console";
 import { mkdir, writeFile } from "node:fs/promises";
 import { gzipSync } from "node:zlib";
 
@@ -56,7 +59,7 @@ const browser = await chromium.launch({
 try {
   const page = await browser.newPage();
   await page.addScriptTag({ content: outputFiles[0].text });
-  const bytes = Buffer.from(await page.evaluate(() => window.bake()), "base64");
+  const bytes = Buffer.from(await page.evaluate("window.bake()"), "base64");
   const dir = new URL("../../src/assets/lighting/", import.meta.url);
   await mkdir(dir, { recursive: true });
   const file = new URL("5039-studio.bin", dir);

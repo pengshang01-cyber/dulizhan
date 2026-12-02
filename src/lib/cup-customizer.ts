@@ -50,10 +50,16 @@ export async function setup(dialog: HTMLDialogElement) {
     string
   >;
   const pixelWidth = Math.ceil((sheet.radius * 2 * 300) / 25.4);
+  const phoneRound =
+    dialog.dataset.variant === "5039" &&
+    matchMedia("(max-width: 600px)").matches;
+  const initialWidth = phoneRound ? 512 : pixelWidth;
   const flat = get<HTMLCanvasElement>("[data-flat]"),
     art = canvasOf(
-      pixelWidth,
-      Math.ceil(((sheet.corner?.height ?? sheet.radius * 2) * 300) / 25.4),
+      initialWidth,
+      phoneRound
+        ? initialWidth
+        : Math.ceil(((sheet.corner?.height ?? sheet.radius * 2) * 300) / 25.4),
     ),
     msg = get("[data-message]"),
     add = get<HTMLButtonElement>("[data-add]");
@@ -178,6 +184,9 @@ export async function setup(dialog: HTMLDialogElement) {
       cacheKey = key;
       ink = original ? prepareInk(original.original, design) : undefined;
       pale = !!ink && hasPaleInk(ink);
+    }
+    if (phoneRound && (ink || busy) && art.width !== pixelWidth) {
+      art.width = art.height = pixelWidth;
     }
     const { coverage, count, maxStretch } = drawArtwork(
       sheet,
