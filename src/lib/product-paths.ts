@@ -1,5 +1,6 @@
 import type { GetStaticPaths } from "astro";
 import { getProducts, getVisibleCategories } from "./products";
+import { relatedProducts } from "./related-products";
 export const getCategoryPaths = (async () => {
   const products = await getProducts();
   return (await getVisibleCategories()).map((category) => ({
@@ -16,13 +17,7 @@ export const getProductPaths = (async () => {
     params: { category: product.data.category, slug: product.data.slug },
     props: {
       product,
-      related: products
-        .filter(
-          (item) =>
-            item.data.category === product.data.category &&
-            item.data.slug !== product.data.slug,
-        )
-        .slice(0, 4),
+      related: relatedProducts(product, products),
     },
   }));
 }) satisfies GetStaticPaths;

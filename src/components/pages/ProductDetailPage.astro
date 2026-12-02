@@ -45,6 +45,10 @@ const category = await getProductCategory(data.category);
 const categoryLabel = confirmedLocalized(category.label, locale) ?? category.id;
 const inquiryEntry = inquiryProduct(data, locale);
 const title = inquiryEntry.title;
+const quoteHref = localePath(
+  "/contact/?product=" + encodeURIComponent(data.slug) + "#quote",
+  locale,
+);
 const technical = technicalSpec(data.slug);
 const pilot =
   technical?.blank && technical.basePaper && isPrintProduct(data.slug);
@@ -66,15 +70,12 @@ const {
 const labels = (
   fields: typeof columns | typeof lidColumns | typeof packageColumns,
 ) => fields.map(([field, label]) => [field, t(label, locale)] as const);
-const customization =
-  typeof data.customizable === "boolean"
-    ? t(
-        data.customizable
-          ? "products.customizationAvailable"
-          : "products.customizationUnavailable",
-        locale,
-      )
-    : undefined;
+let customizationAnswer = "products.customizationUnconfirmed";
+if (pilot) customizationAnswer = "products.customizationPreview";
+else if (data.customizable === true)
+  customizationAnswer = "products.customizationAvailable";
+else if (data.customizable === false)
+  customizationAnswer = "products.customizationUnavailable";
 const colors = data.colors.flatMap((value) => {
   const label = confirmedLocalized(value, locale);
   return label ? [{ label, swatch: value.swatch }] : [];
@@ -106,6 +107,7 @@ const faqs = data.faqs.flatMap(({ q, a }) => {
 <BaseLayout
   locale={locale}
   {...productMeta(data, locale)}
+  mobileQuoteHref={quoteHref}
   og={poster ? { image: poster.src } : undefined}
   structuredData={{
     ...productData(
@@ -201,13 +203,7 @@ const faqs = data.faqs.flatMap(({ q, a }) => {
           {t("products.askPricing", locale)}
         </p>
         <div class="mt-5 flex flex-wrap gap-3">
-          <Button
-            data-track="quote_button_click"
-            href={localePath(
-              "/contact/?product=" + encodeURIComponent(data.slug) + "#quote",
-              locale,
-            )}
-          >
+          <Button data-track="quote_button_click" href={quoteHref}>
             {t("products.getQuote", locale)}
           </Button>
           <AddToInquiryButton
@@ -285,70 +281,51 @@ const faqs = data.faqs.flatMap(({ q, a }) => {
       </section>
     )}
 
-    {(colors.length > 0 ||
-      patterns.length > 0 ||
-      customization ||
-      data.moreColorsOnRequest) && (
+    {(colors.length > 0 || patterns.length > 0 || data.moreColorsOnRequest) && (
       <section
-        class="mt-10 grid gap-5 lg:grid-cols-[2fr_1fr]"
+        class="mt-10 min-w-0 rounded-panel border border-line bg-white p-5"
         aria-label={t("products.availableOptions", locale)}
       >
-        {(colors.length > 0 ||
-          patterns.length > 0 ||
-          data.moreColorsOnRequest) && (
-          <div class="min-w-0 rounded-panel border border-line bg-white p-5">
-            <h2 class="font-display text-card-title font-normal">
-              {t(
-                colors.length > 0 ? "products.colors" : "products.patterns",
-                locale,
-              )}
-            </h2>
-            {colors.length > 0 && (
-              <ul
-                data-color-options
-                class="mt-4 flex flex-wrap gap-2.5 text-sm text-ink-soft"
-              >
-                {colors.map(({ label, swatch }) => (
-                  <li class="flex items-center gap-2 rounded-control border border-line px-2.5 py-1.5">
-                    <span
-                      aria-hidden="true"
-                      class:list={[
-                        "block size-5 shrink-0 rounded-control border border-ink/25",
-                        !swatch && "border-dashed",
-                      ]}
-                      style={swatch ? { backgroundColor: swatch } : undefined}
-                    />
-                    <span class="wrap-anywhere">{label}</span>
-                  </li>
-                ))}
-              </ul>
-            )}
-            {patterns.length > 0 && (
-              <ul
-                class="mt-3 grid gap-2 text-sm leading-relaxed text-ink-soft"
-                aria-label={t("products.patterns", locale)}
-              >
-                {patterns.map((value) => (
-                  <li>{value}</li>
-                ))}
-              </ul>
-            )}
-            {data.moreColorsOnRequest && (
-              <p class="mt-4 text-sm leading-relaxed text-ink-soft">
-                {t("products.moreColorsOnRequest", locale)}
-              </p>
-            )}
-          </div>
+        <h2 class="font-display text-card-title font-normal">
+          {t(
+            colors.length > 0 ? "products.colors" : "products.patterns",
+            locale,
+          )}
+        </h2>
+        {colors.length > 0 && (
+          <ul
+            data-color-options
+            class="mt-4 flex flex-wrap gap-2.5 text-sm text-ink-soft"
+          >
+            {colors.map(({ label, swatch }) => (
+              <li class="flex items-center gap-2 rounded-control border border-line px-2.5 py-1.5">
+                <span
+                  aria-hidden="true"
+                  class:list={[
+                    "block size-5 shrink-0 rounded-control border border-ink/25",
+                    !swatch && "border-dashed",
+                  ]}
+                  style={swatch ? { backgroundColor: swatch } : undefined}
+                />
+                <span class="wrap-anywhere">{label}</span>
+              </li>
+            ))}
+          </ul>
         )}
-        {customization && (
-          <div class="min-w-0 rounded-panel border border-line bg-white p-5">
-            <h2 class="font-display text-card-title font-normal">
-              {t("products.customization", locale)}
-            </h2>
-            <p class="mt-3 text-sm leading-relaxed text-ink-soft">
-              {customization}
-            </p>
-          </div>
+        {patterns.length > 0 && (
+          <ul
+            class="mt-3 grid gap-2 text-sm leading-relaxed text-ink-soft"
+            aria-label={t("products.patterns", locale)}
+          >
+            {patterns.map((value) => (
+              <li>{value}</li>
+            ))}
+          </ul>
+        )}
+        {data.moreColorsOnRequest && (
+          <p class="mt-4 text-sm leading-relaxed text-ink-soft">
+            {t("products.moreColorsOnRequest", locale)}
+          </p>
         )}
       </section>
     )}
@@ -378,6 +355,29 @@ const faqs = data.faqs.flatMap(({ q, a }) => {
       </section>
     )}
 
+    <section
+      class="mt-12 rounded-panel border border-line bg-white p-6 sm:p-8"
+      aria-labelledby="product-customization-title"
+    >
+      <h2
+        id="product-customization-title"
+        class="font-display text-card-title font-normal"
+      >
+        {t("products.customization", locale)}
+      </h2>
+      <p class="my-4 max-w-2xl text-sm leading-relaxed text-ink-soft">
+        {t(customizationAnswer, locale)}
+      </p>
+      {pilot ? (
+        <Button variant="secondary" data-customize-cup aria-haspopup="dialog">
+          {t("customizer.open", locale)}
+        </Button>
+      ) : (
+        <Button variant="secondary" href={localePath("/custom/", locale)}>
+          {t("products.seeCustomServices", locale)}
+        </Button>
+      )}
+    </section>
     {related.length > 0 && (
       <section
         class="mt-14 border-t border-line pt-10"

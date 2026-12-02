@@ -856,7 +856,7 @@ try {
           await form.locator("[data-form-submit]").click();
           if (route.formState === "validation") {
             await form
-              .locator('[data-field-error="name"]')
+              .locator('[data-field-error="email"]')
               .waitFor({ state: "visible" });
           } else {
             await form

@@ -52,14 +52,17 @@ content:
     fields:
       - name: blank
         label: 原料纸片
+        description: 编辑 5039 杯用的圆纸片设置。
         type: object
         fields:
           - name: printSide
             label: 印刷面
+            description: 填写纸片哪一面印图，以及工厂是否已经确认。
             type: object
             fields:
               - name: value
                 label: 默认印刷面
+                description: 按工厂确认的做法，选择图案最终朝杯外还是杯内。
                 type: select
                 required: true
                 options:
@@ -68,6 +71,7 @@ content:
                     - { value: inside, label: 内壁及杯底内侧 }
               - name: status
                 label: 工厂核实状态
+                description: 与工厂核对后选“工厂已确认”，其余情况选“待工厂确认”。
                 type: select
                 required: true
                 options:
@@ -192,10 +196,12 @@ content:
             fields:
               - name: en
                 label: 图片说明（英文）
+                description: 用英文说明图中能看见的产品或场景。
                 type: string
                 required: true
               - name: zh
                 label: 图片说明（中文）
+                description: 选填。用中文填写同一内容，留空时网站显示英文。
                 type: string
                 default: ""
           - name: sizeComparison
@@ -212,9 +218,9 @@ content:
             type: select
             options:
               values:
-                - name: closeup
+                - value: closeup
                   label: 使用中特写
-                - name: display
+                - value: display
                   label: 商业陈列
       - name: material
         label: 材质
@@ -274,15 +280,15 @@ content:
             type: select
             options:
               values:
-                - name: round
+                - value: round
                   label: 圆形
-                - name: rectangular
+                - value: rectangular
                   label: 方形或长方形
-                - name: sheet
+                - value: sheet
                   label: 纸片、垫纸或底板
-                - name: roll
+                - value: roll
                   label: 纸卷
-                - name: shaped
+                - value: shaped
                   label: 异形杯或盘
           - &m11-diameterMm
             name: diameterMm
@@ -418,10 +424,12 @@ content:
             fields:
               - name: en
                 label: 该规格材质（英文）
+                description: 用英文填写该规格已确认的材质名称。
                 type: string
                 required: true
               - name: zh
                 label: 该规格材质（中文）
+                description: 选填。用中文填写同一内容，留空时网站显示英文。
                 type: string
           - &m11-sizePaperWeight
             name: paperWeight
@@ -441,10 +449,12 @@ content:
             fields:
               - name: en
                 label: 补充说明（英文）
+                description: 用英文补充该规格需要单独说明的内容。
                 type: string
                 required: true
               - name: zh
                 label: 补充说明（中文）
+                description: 选填。用中文填写同一内容，留空时网站显示英文。
                 type: string
           - &m11-packages
             name: packages
@@ -460,10 +470,12 @@ content:
                 fields:
                   - name: en
                     label: 包装方式（英文）
+                    description: 用英文填写这一规格的包装方式。
                     type: string
                     required: true
                   - name: zh
                     label: 包装方式（中文）
+                    description: 选填。用中文填写同一内容，留空时网站显示英文。
                     type: string
               - name: cartonLoading
                 label: 装箱方式
@@ -472,10 +484,12 @@ content:
                 fields:
                   - name: en
                     label: 装箱方式（英文）
+                    description: 用英文填写这一规格每箱有多少包或多少个。
                     type: string
                     required: true
                   - name: zh
                     label: 装箱方式（中文）
+                    description: 选填。用中文填写同一内容，留空时网站显示英文。
                     type: string
               - name: packWeight
                 label: 单包重量
@@ -581,11 +595,11 @@ content:
         default: TODO_CUSTOMIZATION_OPTIONS
         options:
           values:
-            - name: "true"
+            - value: "true"
               label: 支持定制
-            - name: "false"
+            - value: "false"
               label: 不支持定制
-            - name: TODO_CUSTOMIZATION_OPTIONS
+            - value: TODO_CUSTOMIZATION_OPTIONS
               label: 待工厂确认
       - name: moq
         label: 最小起订量
@@ -846,10 +860,12 @@ content:
         fields:
           - name: en
             label: 分类封面说明（英文）
+            description: 用英文简述封面里展示的产品。
             type: string
             required: true
           - name: zh
             label: 分类封面说明（中文）
+            description: 选填。用中文填写同一内容，留空时网站显示英文。
             type: string
             default: ""
       - *a1
@@ -884,10 +900,12 @@ content:
         fields:
           - name: en
             label: 文章标题（英文）
+            description: 用英文填写标题，写清主题。
             type: string
             required: true
           - name: zh
             label: 文章标题（中文）
+            description: 选填。用中文填写同一内容，留空时网站显示英文。
             type: string
             default: ""
       - name: description
@@ -898,10 +916,12 @@ content:
         fields:
           - name: en
             label: 文章简介（英文）
+            description: 用一两句英文介绍主要内容。
             type: text
             required: true
           - name: zh
             label: 文章简介（中文）
+            description: 选填。用中文填写同一内容，留空时网站显示英文。
             type: text
             default: ""
       - name: date
@@ -934,10 +954,12 @@ content:
         fields:
           - name: en
             label: 标签（英文）
+            description: 用一个简短的英文词或短语概括文章主题。
             type: string
             required: true
           - name: zh
             label: 标签（中文）
+            description: 选填。用中文填写同一内容，留空时网站显示英文。
             type: string
             default: ""
       - name: relatedProducts
@@ -1078,10 +1100,12 @@ content:
         fields:
           - name: en
             label: 首页主图说明（英文）
+            description: 用英文简述首页主图里展示的内容。
             type: string
             required: true
           - name: zh
             label: 首页主图说明（中文）
+            description: 选填。用中文填写同一内容，留空时网站显示英文。
             type: string
             default: ""
       - name: aboutGallery
@@ -1105,10 +1129,12 @@ content:
             fields:
               - name: en
                 label: 图片说明（英文）
+                description: 用英文说明照片或标志展示的内容。
                 type: string
                 required: true
               - name: zh
                 label: 图片说明（中文）
+                description: 选填。用中文填写同一内容，留空时网站显示英文。
                 type: string
                 default: ""
       - name: factoryProfile
@@ -1142,10 +1168,12 @@ content:
             fields:
               - name: en
                 label: 主要出口地区（英文）
+                description: 用英文填写一个已确认的出口地区。
                 type: string
                 required: true
               - name: zh
                 label: 主要出口地区（中文）
+                description: 选填。用中文填写同一内容，留空时网站显示英文。
                 type: string
           - name: qualityControl
             label: 质检说明
@@ -1154,10 +1182,12 @@ content:
             fields:
               - name: en
                 label: 质检说明（英文）
+                description: 用英文说明工厂实际检查什么、怎样检查。
                 type: text
                 required: true
               - name: zh
                 label: 质检说明（中文）
+                description: 选填。用中文填写同一内容，留空时网站显示英文。
                 type: text
           - name: tradeShowPhotos
             label: 展会照片
@@ -1167,6 +1197,7 @@ content:
             fields:
               - name: image
                 label: 图片
+                description: 上传可以公开展示的展会现场照片。
                 type: image
                 required: true
                 options:
@@ -1175,13 +1206,16 @@ content:
                 label: 图片说明
                 description: 填写展会或客户的已确认名称。
                 type: object
+                required: true
                 fields:
                   - name: en
                     label: 图片说明（英文）
+                    description: 用英文说明照片或标志展示的内容。
                     type: string
                     required: true
                   - name: zh
                     label: 图片说明（中文）
+                    description: 选填。用中文填写同一内容，留空时网站显示英文。
                     type: string
           - name: clientLogos
             label: 合作客户 Logo
@@ -1191,6 +1225,7 @@ content:
             fields:
               - name: image
                 label: 图片
+                description: 上传客户已同意公开的品牌标志。
                 type: image
                 required: true
                 options:
@@ -1199,13 +1234,16 @@ content:
                 label: 图片说明
                 description: 填写展会或客户的已确认名称。
                 type: object
+                required: true
                 fields:
                   - name: en
                     label: 图片说明（英文）
+                    description: 用英文说明照片或标志展示的内容。
                     type: string
                     required: true
                   - name: zh
                     label: 图片说明（中文）
+                    description: 选填。用中文填写同一内容，留空时网站显示英文。
                     type: string
       - name: factoryVideoPoster
         label: 工厂视频封面
@@ -1213,15 +1251,6 @@ content:
         type: image
         options:
           media: site
-      - name: analytics
-        label: 访问统计
-        description: 可选统计，只在访客同意 Cookie 后加载。
-        type: object
-        fields:
-          - name: gaMeasurementId
-            label: GA4 衡量 ID
-            description: Google Analytics 衡量 ID，以 G- 开头；未配置时留空或保留 TODO 占位。
-            type: string
       - name: allowIndexing
         label: 允许搜索引擎收录
         description: 默认关闭。工厂核对资料后开启并保存，构建部署成功后允许抓取、生成 sitemap 并移除全站禁止收录响应头。
@@ -1424,8 +1453,8 @@ content:
         default: []
         fields:
           - name: value
-            label: 数字或数值文字
-            description: 两种语言共用，只填工厂确认的数值；未知时保留 TODO_ 占位。
+            label: 显示数值（文字）
+            description: 以文字保存。成立年份填 2002；逗号和加号也要保留，例如 8,000,000 或 30+。
             type: string
             required: true
           - name: label
@@ -1531,15 +1560,15 @@ content:
         required: true
         options:
           values:
-            - name: Ordering
+            - value: Ordering
               label: 下单
-            - name: Samples
+            - value: Samples
               label: 样品
-            - name: Shipping & Payment
+            - value: Shipping & Payment
               label: 运输与付款
-            - name: Customization
+            - value: Customization
               label: 定制
-            - name: Quality & Safety
+            - value: Quality & Safety
               label: 质量与安全
       - name: q
         label: 问题
@@ -1591,17 +1620,17 @@ content:
         type: select
         options:
           values:
-            - name: inquiry
+            - value: inquiry
               label: 沟通需求
-            - name: mockup
+            - value: mockup
               label: 设计稿
-            - name: sample
+            - value: sample
               label: 打样
-            - name: approval
+            - value: approval
               label: 确认样品
-            - name: production
+            - value: production
               label: 量产
-            - name: delivery
+            - value: delivery
               label: 交付
       - name: title
         label: 步骤名称
@@ -1644,15 +1673,18 @@ content:
     fields:
       - name: title
         label: 示例名称
+        description: 填写设计示例的名称，说明客户可以定制什么。
         type: object
         required: true
         fields:
           - name: en
             label: 示例名称（英文）
+            description: 用英文填写标题，写清主题。
             type: string
             required: true
           - name: zh
             label: 示例名称（中文）
+            description: 选填。用中文填写同一内容，留空时网站显示英文。
             type: string
       - name: description
         label: 示例说明
@@ -1662,10 +1694,12 @@ content:
         fields:
           - name: en
             label: 示例说明（英文）
+            description: 用一两句英文介绍主要内容。
             type: text
             required: true
           - name: zh
             label: 示例说明（中文）
+            description: 选填。用中文填写同一内容，留空时网站显示英文。
             type: text
       - name: image
         label: 示例图
@@ -1680,10 +1714,12 @@ content:
         fields:
           - name: en
             label: 图片说明（英文）
+            description: 用英文说明图中能看见的产品或场景。
             type: string
             required: true
           - name: zh
             label: 图片说明（中文）
+            description: 选填。用中文填写同一内容，留空时网站显示英文。
             type: string
   - name: team
     label: 团队

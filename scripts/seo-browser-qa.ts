@@ -12,18 +12,18 @@ export async function verifySeoBrowser(destination: URL) {
   const original = await readFile(new URL("src/data/site.json", root), "utf8");
   const fixture = {
     ...JSON.parse(original),
-    analytics: { gaMeasurementId: "G-TEST123" },
     email: "test@example.test",
     phone: "+10000000000",
     whatsappNumber: "+10000000000",
     wechatId: "PREVIEW_ONLY_NOT_A_WECHAT_ID",
-    wechatQr: "../assets/images/site/wechat-qr-placeholder.png",
+    wechatQr: "../assets/images/site/wechat-qr.png",
   };
   await build({
     root: fileURLToPath(root),
     outDir: fileURLToPath(outDir),
     logLevel: "warn",
     vite: {
+      define: { "import.meta.env.PUBLIC_GA4_ID": JSON.stringify("G-TEST123") },
       plugins: [
         {
           name: "m6-analytics-fixture",
@@ -42,11 +42,14 @@ export async function verifySeoBrowser(destination: URL) {
     server: { host: "127.0.0.1", port: 0 },
   });
   const origin = `http://127.0.0.1:${server.port}`;
-  const browser = await chromium.launch();
+  const browser = await chromium.launch({
+    executablePath: process.env.CHROME_PATH || undefined,
+  });
   const results: Record<string, unknown>[] = [];
   try {
     for (const locale of ["en", "zh"] as const) {
       const context = await browser.newContext();
+      context.setDefaultTimeout(15_000);
       const page = await context.newPage();
       const requests: string[] = [];
       const events: unknown[][] = [];
@@ -120,6 +123,17 @@ export async function verifySeoBrowser(destination: URL) {
         await page.keyboard.press("Escape");
       }
       await page.goto(origin + path + "/products/");
+      await page.waitForFunction(() =>
+        Boolean(
+          (window as unknown as { __m6GoogleStub?: boolean }).__m6GoogleStub,
+        ),
+      );
+      const catalog = page.locator('main a[data-track="catalog_download"]');
+      assert.equal(
+        await catalog.getAttribute("href"),
+        `/catalog/junbeili-${locale}.pdf`,
+      );
+      await catalog.click();
       const add = page.locator("[data-inquiry-slug]").first();
       await add.click();
       await page.waitForFunction(
@@ -144,6 +158,14 @@ export async function verifySeoBrowser(destination: URL) {
       );
       await add.click();
       let sendSuccess = false;
+      await page.goto(
+        origin +
+          path +
+          "/products/rolled-rim-baking-cups/pet-coated-round-rolled-rim-baking-cups/",
+      );
+      await page.locator("[data-customize-cup]").first().click();
+      await page.locator("#cup-customizer[open]").waitFor();
+      await page.locator("#cup-customizer [data-close]").click();
       await page.route("**/api/inquiry", (route) =>
         route.fulfill({
           status: sendSuccess ? 200 : 503,
@@ -155,11 +177,12 @@ export async function verifySeoBrowser(destination: URL) {
       );
       await page.goto(
         origin + path + "/contact/?from=inquiry&utm_source=m6-test",
+        { waitUntil: "domcontentloaded" },
       );
       const form = page.locator("[data-inquiry-form]");
       await form.locator("[data-form-submit]").click();
       await form
-        .locator('[data-field-error="name"]')
+        .locator('[data-field-error="email"]')
         .waitFor({ state: "visible" });
       assert.equal(
         events.filter((entry) => entry[1] === "generate_lead").length,
@@ -201,6 +224,12 @@ export async function verifySeoBrowser(destination: URL) {
         1,
       );
       const captured = events.filter((entry) => entry[0] === "event");
+      for (const name of ["catalog_download", "customizer_open"])
+        assert.equal(
+          captured.filter((entry) => entry[1] === name).length,
+          1,
+          name,
+        );
       for (const event of captured) {
         assert.equal((event[2] as { language: string }).language, locale);
         assert.ok(!JSON.stringify(event).includes("buyer@example.test"));
@@ -227,6 +256,7 @@ export async function verifySeoBrowser(destination: URL) {
     }
     for (const scenario of ["unconfigured", "storage-unavailable"] as const) {
       const context = await browser.newContext();
+      context.setDefaultTimeout(15_000);
       const page = await context.newPage();
       const requests: string[] = [];
       await interceptGoogle(page, requests, []);
@@ -282,7 +312,7 @@ export async function verifySeoBrowser(destination: URL) {
       ) + "\n",
     );
     console.log(
-      "M6 browser QA: consent, rejection, revocation, all 8 event mappings, lead success/failure, no ID and storage failure passed.",
+      "Analytics browser QA passed: consent choices, contact, catalog, customizer, inquiry events, no ID and storage failure.",
     );
   } finally {
     await browser.close();

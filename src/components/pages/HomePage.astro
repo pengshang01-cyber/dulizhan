@@ -72,7 +72,10 @@ interface Props {
 }
 ---
 
-<BaseLayout locale={locale}>
+<BaseLayout
+  locale={locale}
+  mobileQuoteHref={localePath("/contact/#quote", locale)}
+>
   <section id="home-hero" aria-labelledby="hero-title">
     <Container
       class:list={[

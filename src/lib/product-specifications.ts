@@ -1,6 +1,6 @@
 import type { SiteConfig } from "../config/site";
-import { confirmedLocalized, t, type Locale } from "../i18n/utils";
-import { confirmedText } from "./placeholders";
+import { confirmedLocalized, t, type Locale } from "../i18n/utils.ts";
+import { confirmedText } from "./placeholders.ts";
 import type { ProductData } from "./products";
 
 const fieldLabels = [
@@ -89,7 +89,7 @@ function pair(length?: number | string, width?: number | string, unit = "mm") {
     return `${length} × ${width} ${unit}`;
 }
 
-function dimensionCells(size: Dimensions, locale: Locale) {
+export function dimensionCells(size: Dimensions, locale: Locale) {
   const weight = confirmedText(size.paperWeight);
   const roll = size.shape === "roll";
   const sheet = size.shape === "sheet";

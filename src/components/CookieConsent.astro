@@ -1,5 +1,5 @@
 ---
-import { site } from "../config/site";
+import { analyticsId } from "../config/analytics";
 import { t, type Locale } from "../i18n/utils";
 import { localePath } from "../i18n/routing";
 interface Props {
@@ -13,7 +13,7 @@ const buttonClass =
 <section
   hidden
   data-cookie-consent
-  data-ga-id={site.analytics.gaMeasurementId}
+  data-ga-id={analyticsId}
   aria-labelledby="cookie-title"
   class="fixed inset-x-3 bottom-3 z-40 mx-auto max-w-5xl rounded-panel border border-line bg-white p-5 text-ink shadow-panel sm:inset-x-6 sm:bottom-6 sm:p-6"
 >

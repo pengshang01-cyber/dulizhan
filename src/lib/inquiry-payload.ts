@@ -99,10 +99,10 @@ export function validateInquiryPayload(
     return normalized;
   };
   const data: InquiryPayload = {
-    name: text("name", true),
+    name: text("name"),
     email: text("email", true),
     company: text("company"),
-    country: text("country", true),
+    country: text("country"),
     phone: text("phone"),
     wechatId: text("wechatId"),
     productInterest: text("productInterest"),

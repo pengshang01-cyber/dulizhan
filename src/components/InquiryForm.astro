@@ -30,7 +30,7 @@ const fields = [
   {
     name: "name",
     type: "text",
-    required: true,
+    required: false,
     autocomplete: "name",
     max: INQUIRY_LIMITS.name,
   },
@@ -118,6 +118,10 @@ const contactFields =
             id={"quote-" + name}
             name={name}
             type={type}
+            inputmode={type === "email" ? "email" : undefined}
+            autocapitalize={type === "email" ? "none" : "words"}
+            spellcheck={type === "email" ? false : undefined}
+            enterkeyhint="next"
             autocomplete={autocomplete}
             required={required}
             maxlength={max}
@@ -134,12 +138,12 @@ const contactFields =
       ))}
       <div class="min-w-0">
         <label for="quote-country" class="block text-sm font-semibold">
-          {t("form.country", locale)} <span aria-hidden="true">*</span>
+          {t("form.country", locale)}
         </label>
         <select
           id="quote-country"
           name="country"
-          required
+          autocomplete="country"
           aria-describedby="quote-country-error"
           class="mt-2 w-full"
         >
@@ -164,6 +168,10 @@ const contactFields =
             id={"quote-" + name}
             name={name}
             type={name === "phone" ? "tel" : "text"}
+            inputmode={name === "phone" ? "tel" : "text"}
+            autocapitalize="none"
+            spellcheck="false"
+            enterkeyhint="next"
             autocomplete={name === "phone" ? "tel" : "off"}
             maxlength={
               name === "phone" ? INQUIRY_LIMITS.phone : INQUIRY_LIMITS.wechatId
