@@ -1,5 +1,7 @@
 ---
 import { t, type Locale } from "../i18n/utils";
+import { getImage } from "astro:assets";
+import { modelPoster } from "../lib/product-model";
 import { localePath } from "../i18n/routing";
 import { modes } from "../lib/blank-design";
 import { sheetProfile } from "../lib/blank-profile";
@@ -25,6 +27,9 @@ const url = templateBase(spec.slug, locale),
 const sheetLabel = sheet.corner
   ? sheet.corner.width + " × " + sheet.corner.height
   : width;
+const cover = variant === "5039" ? modelPoster(spec.slug) : undefined;
+const waitingImage =
+  cover && (await getImage({ src: cover, width: 416, format: "webp" })).src;
 const numbers = [
   ["widthMm", 2, width],
   ["rotationDeg", -180, 180],
@@ -47,6 +52,7 @@ const numbers = [
   data-shape={spec.shape}
   data-variant={variant}
   data-model-url={"/models/" + spec.slug + "/" + variant + ".glb"}
+  style={waitingImage ? `--waiting-cup: url("${waitingImage}")` : undefined}
 >
   <header class="top">
     <h2 id="cup-config-title">
@@ -361,6 +367,9 @@ const numbers = [
   }
   .preview [data-formed] {
     background: #f5f2ee;
+  }
+  dialog[open]:not([data-model-state="ready"]) [data-formed] {
+    background: #f5f2ee var(--waiting-cup, none) center / contain no-repeat;
   }
   .preview p,
   .view-tools,

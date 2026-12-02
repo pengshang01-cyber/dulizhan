@@ -2,7 +2,7 @@ import * as THREE from "three";
 import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
 import { MeshoptDecoder } from "three/addons/libs/meshopt_decoder.module.js";
 import { TrackballControls } from "three/addons/controls/TrackballControls.js";
-import { RoomEnvironment } from "three/addons/environments/RoomEnvironment.js";
+import { studioLight } from "./studio-light";
 import { removableLid, type LidPosition } from "./model-lid";
 
 const vertical = new THREE.Vector3(0, 1, 0);
@@ -27,6 +27,7 @@ export function createStudio(
   canvas: HTMLCanvasElement,
   shape?: string,
   lighting: "gallery" | "paper-proof" = "gallery",
+  bakedLight?: THREE.CubeTexture,
 ) {
   const paperCup =
     shape === "square-rolled-rim" || shape === "rectangular-rolled-rim";
@@ -56,32 +57,9 @@ export function createStudio(
   renderer.shadowMap.type = THREE.PCFShadowMap;
   const scene = new THREE.Scene();
   scene.background = new THREE.Color(0xf5f2ee);
-  const pmrem = new THREE.PMREMGenerator(renderer),
-    room = new RoomEnvironment();
-  // 影棚条形柔光箱与低位反光板让卷管与内壁随旋转掠过高光。与背景一起预滤成一个环境贴图。
-  const stripGeometry = new THREE.PlaneGeometry();
-  const stripMaterial = new THREE.MeshBasicMaterial({
-    color: neutralLights
-      ? new THREE.Color(5, 5, 5)
-      : new THREE.Color(15.5, 15.0, 14.3),
-    side: THREE.DoubleSide,
-  });
-  for (const [x, y, z, w, h] of [
-    [-5.8, 11, -5.8, 3.0, 9.0],
-    [1.6, 15, 0.5, 2.8, 9.0],
-    [3.2, 0.8, 4.5, 1.3, 3.5],
-  ] as const) {
-    const strip = new THREE.Mesh(stripGeometry, stripMaterial);
-    strip.position.set(x, y, z);
-    strip.scale.set(w, h, 1);
-    strip.lookAt(0, 3.5, 0);
-    room.add(strip);
-  }
-  const env = pmrem.fromScene(room, 0.012);
-  scene.environment = env.texture;
+  const env = bakedLight ? undefined : studioLight(renderer, neutralLights);
+  scene.environment = bakedLight ?? env!.texture;
   scene.environmentIntensity = neutralLights ? 0.33 : 0.58;
-  room.dispose();
-  pmrem.dispose();
   const ambient = new THREE.HemisphereLight(
     proof ? 0xffffff : 0xfffaf3,
     proof ? 0xffffff : 0xf9f7f3,
@@ -261,9 +239,15 @@ export function createStudio(
     invalidate();
   }
   canvas.addEventListener("keydown", keyboard);
-  async function load(url: string) {
+  async function load(url: string, bytes?: ArrayBuffer) {
     const sequence = ++ticket;
-    const next = (await loader.loadAsync(url)).scene;
+    const asset = bytes
+      ? await loader.parseAsync(
+          bytes,
+          new URL(".", new URL(url, location.href)).href,
+        )
+      : await loader.loadAsync(url);
+    const next = asset.scene;
     if (disposed || sequence !== ticket) {
       disposeModel(next);
       return false;
@@ -368,7 +352,8 @@ export function createStudio(
     canvas.removeEventListener("keydown", keyboard);
     controls.dispose();
     if (model) disposeModel(model);
-    env.dispose();
+    env?.dispose();
+    bakedLight?.dispose();
     light.shadow.dispose();
     shadow.geometry.dispose();
     shadowMaterial.dispose();

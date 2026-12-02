@@ -33,7 +33,7 @@ import { isPrintProduct } from "./print-products";
 import { completedTracking } from "./analytics";
 import type { LidPosition } from "./model-lid";
 import { artworkPicker } from "./artwork-picker";
-import { printModel } from "./blank-model";
+import type { printModel } from "./blank-model";
 import { addItem, getItems, type InquiryProduct } from "./inquiry";
 export async function setup(dialog: HTMLDialogElement) {
   const get = <T extends HTMLElement = HTMLElement>(selector: string) =>
@@ -215,6 +215,9 @@ export async function setup(dialog: HTMLDialogElement) {
     get("[data-count]").textContent = ink
       ? copy("actualCount", { n: count })
       : "";
+    updateModel();
+  }
+  function updateModel() {
     if (model) {
       const materialKey = design.printSide + design.background;
       if (lastSide !== materialKey) {
@@ -257,11 +260,13 @@ export async function setup(dialog: HTMLDialogElement) {
         : "fileError",
     );
   }
-  const readyModel = printModel(
-    get<HTMLCanvasElement>("[data-formed]"),
-    dialog.dataset.modelUrl!,
-    art,
-    dialog.dataset.shape,
+  const readyModel = import("./blank-model").then(({ printModel }) =>
+    printModel(
+      get<HTMLCanvasElement>("[data-formed]"),
+      dialog.dataset.modelUrl!,
+      art,
+      dialog.dataset.shape,
+    ),
   );
   // 先绑定失败处理，加载本地草稿和 GPU 模型可以独立完成。
   const modelResult = readyModel.then(
@@ -538,7 +543,11 @@ export async function setup(dialog: HTMLDialogElement) {
         });
       if (logo) files.logo = logo;
       if (production) files.production = production;
-      const proofs = model.capture();
+      const proofs = await model.capture(
+        design.printSide,
+        design.basePaper,
+        design.background,
+      );
       const paper = flatProof(
         flat,
         design.variant + " · " + copy("proofTitle"),
@@ -591,11 +600,13 @@ export async function setup(dialog: HTMLDialogElement) {
     attributeFilter: ["open"],
   });
   model = await modelResult;
-  dialog.dataset.modelState = model ? "ready" : "unavailable";
   if (model) {
-    model.active(dialog.open);
     initialPose();
-    draw();
+    updateModel();
+    await model.prepare();
+    model.active(dialog.open);
+    model.refresh();
+    dialog.dataset.modelState = "ready";
     msg.textContent = copy(
       !storageOk
         ? "storage"
@@ -604,6 +615,7 @@ export async function setup(dialog: HTMLDialogElement) {
           : "ready",
     );
   } else {
+    dialog.dataset.modelState = "unavailable";
     msg.textContent = copy("unavailable");
     add.disabled = true;
   }
