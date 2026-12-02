@@ -165,11 +165,11 @@ Cloudflare 的构建日志检查部署问题；Resend 的发送日志检查是�
 
 ## SEO、统计与 Cookie 配置
 
-在 Pages CMS 的“网站设置 → 访问统计 → GA4 衡量 ID”填写以 `G-` 开头的 Google Analytics 衡量 ID，保存并等待构建部署。唯一来源是 `src/data/site.json → analytics.gaMeasurementId`；不再使用旧的 PUBLIC_GA_ID 构建变量，已有后台变量可移除。衡量 ID 是公开标识，不是 API 密钥；不要在此处填写服务密钥。为 TODO 或空时，网站完全不加载 GA，也不显示 Cookie 横幅、页脚及隐私页的 Cookie 设置入口；填写有效 ID 后恢复以下同意流程。
+打开 Cloudflare → Workers & Pages → dulizhan → Settings → Build → Build variables and secrets，新增公开变量 `PUBLIC_GA4_ID`，填入 Google Analytics 提供的 `G-` 开头的编号。保存后重新构建部署。留空或编号格式有误时，统计、Cookie 横幅和设置入口都会关闭。[Cloudflare 构建设置](https://developers.cloudflare.com/workers/ci-cd/builds/configuration/)。
 
 已配置有效 ID 时，首次访问提供“接受 / 拒绝”两个同等样式的按钮。未同意时不加载 Google 脚本、不发送统计请求；接受后才加载。选择保存在本地 `analytics-consent:v1`，两种语言共用；存储读写失败时保持拒绝。可从页脚或隐私政策里的“Cookie 设置”重新选择；撤回后停用事件发送、删除本站可访问的 GA Cookie，之后访问不再加载 GA。询价单和发送询盘不依赖是否接受统计。[Google 基础同意模式说明](https://developers.google.com/tag-platform/security/concepts/consent-mode#basic_consent_mode)
 
-统计事件为 whatsapp_click、wechat_open、wechat_copy、email_click、phone_click、quote_button_click、add_to_inquiry、generate_lead，每项带 language=en / zh。复制微信号成功、实际加入产品、询盘成功提交才记录对应完成事件；移出产品、字段校验失败、API 失败不计为转化。事件不携带姓名、邮箱、电话、微信号或留言；页面浏览地址去除 query/hash，推广参数仍按 M5 逻辑随询盘邮件发送。
+访客同意后，成功提交询盘记作 `generate_lead`，新产品加入询价单记作 `add_to_inquiry`，点击目录下载链接记作 `catalog_download`，打开定制器记作 `customizer_open`。已有产品换设计稿不会重复计入加入次数。联系方式和报价入口沿用 `whatsapp_click`、`wechat_open`、`wechat_copy`、`email_click`、`phone_click`、`quote_button_click`。这些事件只附页面语言 `en` 或 `zh`。
 
 **GA4 在中国大陆基本无法稳定使用，国内访客数据会缺失。** 不应把 GA4 报表视为国内流量总量；以后可另行接入百度统计，已记录为 PLAN 后续可选，本阶段不实现。
 

@@ -265,6 +265,8 @@ const numbers = [
   </div>
 </dialog>
 <script>
+  import { completedTracking } from "../lib/analytics";
+
   const dialog = document.querySelector<HTMLDialogElement>("#cup-customizer");
   if (dialog) {
     let loading: Promise<void> | undefined;
@@ -274,7 +276,10 @@ const numbers = [
       "[data-customize-cup]",
     ))
       button.addEventListener("click", () => {
-        if (!dialog.open) dialog.showModal();
+        if (!dialog.open) {
+          dialog.showModal();
+          completedTracking(dialog, "customizer_open");
+        }
         if (!loading)
           loading = import("../lib/cup-customizer")
             .then((m) => m.setup(dialog))

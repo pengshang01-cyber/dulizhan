@@ -8,12 +8,15 @@ export const trackedEvents = [
   "email_click",
   "phone_click",
   "quote_button_click",
+  "catalog_download",
+  "customizer_open",
   "add_to_inquiry",
   "generate_lead",
 ] as const;
 export type TrackedEvent = (typeof trackedEvents)[number];
 export type EventSource = "click" | "completion";
 const completionEvents: readonly string[] = [
+  "customizer_open",
   "wechat_copy",
   "add_to_inquiry",
   "generate_lead",
