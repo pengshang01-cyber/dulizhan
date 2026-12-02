@@ -32,6 +32,7 @@ export function createStudio(
   const paperCup =
     shape === "square-rolled-rim" || shape === "rectangular-rolled-rim";
   const proof = lighting === "paper-proof";
+  const compact = window.matchMedia("(max-width: 600px)").matches;
   const neutralLights = paperCup || proof;
   // 方杯 F49 与长方杯 F153 的斜俯机位能同时看清外壁和杯口。封面与复位共用此视角。
   const initialView = paperCup
@@ -70,7 +71,8 @@ export function createStudio(
     neutralLights ? 1.65 : 2.05,
   );
   light.castShadow = true;
-  light.shadow.mapSize.set(1024, 1024);
+  const shadowSize = compact ? 512 : 1024;
+  light.shadow.mapSize.set(shadowSize, shadowSize);
   light.shadow.normalBias = 0.0001;
   const fill = new THREE.DirectionalLight(
     neutralLights ? 0xffffff : 0xe7f1ff,

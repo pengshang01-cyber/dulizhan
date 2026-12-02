@@ -27,13 +27,13 @@ const links = [
   aria-label={t("categories.navigation", locale)}
   class="max-w-full overflow-x-auto"
 >
-  <ul class="flex w-max min-w-full flex-nowrap gap-2 pb-1 sm:w-auto sm:flex-wrap">
+  <ul class="flex w-max min-w-full flex-nowrap gap-2 pb-1 sm:grid sm:w-auto sm:grid-cols-[repeat(auto-fit,minmax(10rem,1fr))]">
     {links.map(({ id, label, href }) => (
       <li class="shrink-0">
         <a
           href={localePath(href, locale)}
           aria-current={current === id ? "page" : undefined}
-          class="inline-flex min-h-11 items-center rounded-control border border-line bg-white px-3 py-2 text-xs font-semibold whitespace-nowrap text-ink-soft transition-colors hover:border-copper hover:text-copper aria-[current=page]:border-coffee aria-[current=page]:bg-coffee aria-[current=page]:text-white"
+          class="inline-flex min-h-11 items-center rounded-control border border-line bg-white px-3 py-2 text-xs font-semibold whitespace-nowrap text-ink-soft transition-colors hover:border-copper hover:text-copper focus-visible:outline-2 focus-visible:-outline-offset-4 focus-visible:outline-coffee aria-[current=page]:border-coffee aria-[current=page]:bg-coffee aria-[current=page]:text-white aria-[current=page]:focus-visible:outline-cream sm:h-full sm:w-full sm:justify-center sm:py-1 sm:text-center sm:whitespace-normal"
         >
           {label}
         </a>

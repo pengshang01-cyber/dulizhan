@@ -33,7 +33,9 @@ const current = unlocalizedPath(Astro.url.pathname).replace(/\/?$/, "/");
           src={logoImage}
           alt=""
           width={256}
-          format="png"
+          widths={[96, 144, 192, 256]}
+          sizes="(min-width: 64rem) 134px, 90px"
+          format="webp"
           loading="eager"
           data-site-logo
           class="h-12 w-auto shrink-0 object-contain lg:h-18"
@@ -117,3 +119,17 @@ const current = unlocalizedPath(Astro.url.pathname).replace(/\/?$/, "/");
     </div>
   </Container>
 </header>
+
+<script>
+  const menu = document.querySelector<HTMLDetailsElement>("[data-mobile-menu]");
+  menu?.addEventListener("keydown", (event) => {
+    if (event.key !== "Escape" || !menu.open) return;
+    menu.open = false;
+    menu.querySelector("summary")?.focus();
+  });
+  menu?.addEventListener("focusout", (event) => {
+    if (menu.open && !menu.contains(event.relatedTarget as Node | null)) {
+      menu.open = false;
+    }
+  });
+</script>
