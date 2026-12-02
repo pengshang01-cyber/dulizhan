@@ -71,7 +71,7 @@ describe("inquiry list", () => {
 
   it("excludes unlisted products from saved items, add actions and restored pages", async () => {
     vi.stubGlobal("document", {
-      documentElement: { dataset: { inquirySlugs: first.slug } },
+      body: { dataset: { inquirySlugs: first.slug } },
     });
     const saved = [
       { ...second, quantity: 23 },
@@ -91,7 +91,7 @@ describe("inquiry list", () => {
 
   it("honors an explicitly empty published catalog", async () => {
     vi.stubGlobal("document", {
-      documentElement: { dataset: { inquirySlugs: "" } },
+      body: { dataset: { inquirySlugs: "" } },
     });
     storage.setItem(key, JSON.stringify([{ ...first, quantity: null }]));
     const store = await import("./inquiry");
