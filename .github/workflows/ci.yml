@@ -26,3 +26,5 @@ jobs:
       - run: npm test
       - run: npm run seo:check
       - run: npm run links:check
+      - name: 验证体检脚本
+        run: python3 -B scripts/test_site_health.py
