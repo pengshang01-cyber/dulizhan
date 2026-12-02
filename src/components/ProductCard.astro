@@ -14,8 +14,9 @@ import { modelPoster } from "../lib/product-model";
 interface Props {
   locale?: Locale;
   product: Product;
+  priority?: boolean;
 }
-const { product } = Astro.props;
+const { product, priority = false } = Astro.props;
 const { data } = product;
 const { locale = "en" } = Astro.props;
 const category = await getProductCategory(data.category);
@@ -49,7 +50,8 @@ const size = sizeSummary(data.sizes, locale);
       widths={[320, 640, 960]}
       sizes="(min-width: 80rem) 24rem, (min-width: 64rem) 31vw, (min-width: 640px) 46vw, calc(100vw - 2.5rem)"
       format="webp"
-      loading="lazy"
+      loading={priority ? "eager" : "lazy"}
+      fetchpriority={priority ? "high" : undefined}
       class:list={[
         "aspect-[5/4] w-full rounded-t-panel",
         placeholder ? "object-cover" : "bg-white object-contain",
@@ -65,7 +67,7 @@ const size = sizeSummary(data.sizes, locale);
     )}
   </div>
   <div class="flex flex-1 flex-col p-5 sm:p-6">
-    <p class="text-[0.625rem] leading-relaxed font-semibold tracking-[0.12em] wrap-anywhere text-muted uppercase">
+    <p class="text-[0.625rem] leading-relaxed font-semibold tracking-[0.12em] wrap-anywhere text-ink-soft uppercase">
       {inquiryEntry.sku && inquiryEntry.sku + " / "}
       {confirmedLocalized(category.label, locale) ?? category.id}
     </p>

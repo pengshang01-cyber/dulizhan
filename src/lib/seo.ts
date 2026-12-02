@@ -7,7 +7,7 @@ import { configuredOrigin } from "./indexing";
 export { confirmedText, configuredOrigin };
 
 export function permanentlyNoindex(path: string) {
-  return /^\/(?:zh\/)?(?:inquiry|thank-you|styleguide|404(?:\.html)?)\/?$/.test(
+  return /^\/(?:zh\/)?(?:inquiry|thank-you|styleguide|customize\/5039|404(?:\.html)?)\/?$/.test(
     path,
   );
 }
