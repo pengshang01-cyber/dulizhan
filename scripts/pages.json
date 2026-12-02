@@ -612,7 +612,17 @@
   {
     "name": "rolled-rim-category",
     "path": "/zh/products/rolled-rim-baking-cups/",
-    "milestones": ["M24"]
+    "milestones": ["M24", "M24.1"]
+  },
+  {
+    "name": "single-gold-round",
+    "path": "/products/rolled-rim-baking-cups/single-sided-gold-round-rolled-rim-cups/",
+    "milestones": ["M24.1"]
+  },
+  {
+    "name": "printed-rectangular-tray",
+    "path": "/zh/products/rolled-rim-baking-cups/large-rectangular-rolled-rim-trays/",
+    "milestones": ["M24.1"]
   },
   {
     "name": "round-5039",

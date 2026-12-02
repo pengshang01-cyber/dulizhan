@@ -106,7 +106,9 @@ if (
 const previewAddress =
   milestone === "M9.1"
     ? process.env.M9_PREVIEW_URL
-    : process.env[`${milestone}_PREVIEW_URL`];
+    : milestone === "M24.1"
+      ? process.env.M24_1_PREVIEW_URL
+      : process.env[`${milestone}_PREVIEW_URL`];
 const externalPreview = previewAddress ? new URL(previewAddress) : undefined;
 if (
   externalPreview &&
@@ -127,6 +129,7 @@ if (
     "M20.1",
     "M21",
     "M24",
+    "M24.1",
   ].includes(milestone) ||
     externalPreview.protocol !== "https:" ||
     !externalPreview.hostname.endsWith(".workers.dev") ||
@@ -166,6 +169,7 @@ try {
           "M20.1",
           "M21",
           "M24",
+          "M24.1",
         ].includes(milestone)
       )
         return Boolean(milestones?.includes(milestone));
@@ -889,9 +893,17 @@ try {
         if (["M5", "M6", "M7", "M7b"].includes(milestone)) {
           await page.evaluate(() => window.scrollTo(0, 0));
         }
-        if (milestone === "M24" && route.name !== "rolled-rim-category") {
-          const gallery = page.locator("[data-model-gallery]");
-          await gallery.locator("[data-first-photo]:visible img").waitFor();
+        const photoReview = milestone === "M24" || milestone === "M24.1";
+        if (photoReview && route.name !== "rolled-rim-category") {
+          const gallery = page
+            .locator("[data-model-gallery], [data-product-gallery]")
+            .first();
+          await gallery
+            .locator(
+              "[data-first-photo]:visible img, [data-gallery-panel]:visible img",
+            )
+            .first()
+            .evaluate(async (image: HTMLImageElement) => image.decode());
           await gallery.evaluate((element) => {
             const header = document.querySelector("header");
             const offset = (header?.getBoundingClientRect().height ?? 0) + 12;
@@ -902,7 +914,7 @@ try {
         await page.screenshot({
           fullPage:
             milestone !== "M21" &&
-            (milestone !== "M24" || route.name === "rolled-rim-category"),
+            (!photoReview || route.name === "rolled-rim-category"),
           path: fileURLToPath(new URL(filename, destination)),
         });
         console.log(`docs/reviews/${milestone}/${filename}`);
