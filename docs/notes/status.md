@@ -1,6 +1,6 @@
 # 当前状态
 
-更新：2026-12-01
+更新：2026-12-02
 
 - M8 已通过 PR #15 合并，正式域名为 `https://junbeili.com`。
 - M9 已通过 PR #16 合并，M9.1 已通过 PR #17 合并。[M9 PR](https://github.com/pengshang01-cyber/dulizhan/pull/16) · [M9.1 PR](https://github.com/pengshang01-cyber/dulizhan/pull/17)
@@ -36,3 +36,5 @@
 - [PR #32](https://github.com/pengshang01-cyber/dulizhan/pull/32) 供工厂审核。原大小核查 21 张，保留 5 张；卷口杯 16 款现有 4 款使用新主图。全厂拍摄表包含 127 款，按现有照片随时核对。[审核修改](../reviews/M24.1.md#审核修改) · [拍摄清单](../../data-import/shooting-list.xlsx)
 
 - M24.1 已合并。工厂拍摄期间按 M22、M23、M25、M26、M27、M28 分别交付；每项结果以对应的 docs/reviews 报告为准。
+
+- M31 已开 [PR #46](https://github.com/pengshang01-cyber/dulizhan/pull/46)，工厂可用 [总览和精修清单](../reviews/M31.md) 核对各规格。

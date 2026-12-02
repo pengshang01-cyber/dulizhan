@@ -95,4 +95,22 @@ describe("工厂逐规格确认表", () => {
     );
     expect(Math.max(...errors)).toBeLessThanOrEqual(1);
   });
+  it("单面金的外壁取实际外壁色块，内壁取金色", () => {
+    for (const doc of docs.filter((d) => d.material.zh.includes("单面金"))) {
+      const rec = JSON.parse(
+        readFileSync(join(dir, doc.slug + ".json"), "utf8"),
+      );
+      const product = JSON.parse(
+        readFileSync("src/content/products/" + doc.slug + ".json", "utf8"),
+      );
+      expect(rec.appearance.inside).toBe(
+        product.colors.find((c: { zh: string }) => c.zh === "金色内壁").swatch,
+      );
+      expect(rec.appearance.outside).toBe(
+        product.colors.find((c: { zh: string }) => c.zh.includes("外壁"))
+          .swatch,
+      );
+      expect(rec.appearance.outsideMetallic).toBe(false);
+    }
+  });
 });

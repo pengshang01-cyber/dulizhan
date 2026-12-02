@@ -15,7 +15,7 @@
     "zh": "单面金 PET 淋膜纸"
   },
   "appearance": {
-    "outside": "#c6a244",
+    "outside": "#ffffff",
     "inside": "#c6a244",
     "finish": "foil",
     "insideMetallic": true,

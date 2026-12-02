@@ -1,6 +1,21 @@
 // 使用电脑表格工具提供的库；网站构建和访客无需安装。
 import { readFile, writeFile } from "node:fs/promises";
 import process from "node:process";
+import { existsSync } from "node:fs";
+import readWorkbook from "read-excel-file/node";
+const output =
+  process.env.REFINE_OUTPUT ?? "data-import/model-refine-list.xlsx";
+const opinions = new Map();
+if (existsSync(output)) {
+  const sheet = (await readWorkbook(output)).find(
+    (s) => s.sheet === "逐规格精修",
+  );
+  if (!sheet || sheet.data[4]?.[11] !== "工厂意见")
+    throw Error("旧精修表的列已改变，请保留原文件核对。");
+  for (const row of sheet.data.slice(5))
+    if (row[11] != null)
+      opinions.set(JSON.stringify([row[3], row[4]]), row[11]);
+}
 const { Workbook, SpreadsheetFile } = await import(
   process.env.ARTIFACT_TOOL_MODULE || "@oai/artifact-tool"
 );
@@ -12,7 +27,7 @@ const book = Workbook.create(),
 sheet.showGridLines = false;
 const last = rows.length + 5;
 sheet.getRange("A1:M1").merge();
-sheet.getRange("A1").values = [["模型精修清单  /  347 个规格"]];
+sheet.getRange("A1").values = [["模型精修清单  /  " + rows.length + " 个规格"]];
 sheet.getRange("A2:M2").merge();
 sheet.getRange("A2").values = [
   ["按优先级从上往下看。黄色栏留给工厂填，工厂确认表的行号在最后一栏。"],
@@ -52,7 +67,7 @@ sheet.getRange("A6:M" + last).values = rows.map((v) => [
   v.estimated,
   v.request,
   v.shots,
-  null,
+  opinions.get(JSON.stringify([v.name, v.size])) ?? null,
   v.row,
 ]);
 const widths = [9, 13, 28, 34, 29, 10, 40, 31, 64, 52, 49, 40, 15];
@@ -90,7 +105,7 @@ for (let i = 0; i < rows.length; i++) {
 sheet.getRange("L6:L" + last).format.fill = "#FFF2BF";
 sheet.freezePanes.freezeRows(5);
 const file = await SpreadsheetFile.exportXlsx(book);
-await file.save("data-import/model-refine-list.xlsx");
+await file.save(output);
 const preview = await book.render({
   sheetName: "逐规格精修",
   range: "A1:M9",

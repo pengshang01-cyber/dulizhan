@@ -8,7 +8,7 @@
 
 本部分由 npm run todo:report 自动生成，重新运行会更新此区域，保留下方人工上线检查项。示例格式仅供填写参考，**不是已经确认的工厂资料**。
 
-扫描 148 个 JSON 文件；307 个待补文字 / 参数字段；27 处占位图片引用；1 个空图片位；0 个示例产品。
+扫描 155 个 JSON 文件；245 个待补文字 / 参数字段；23 处占位图片引用；1 个空图片位；0 个示例产品。
 
 中文栏通常选填，留空回退英文；博客中文正文例外，留空不生成中文文章。无产品分类当前隐藏，其封面可在启用该类前补齐。
 
@@ -130,7 +130,6 @@
 | 在 CMS 中填写的位置 | 当前占位 | 填什么 / 示例格式 |
 | --- | --- | --- |
 | 产品型号 | TODO_SKU_COATED_BASQUE_BAKING_CUPS | 工厂真实型号；示例 TODO-001 不能直接上线 |
-| 纸张克重 | TODO_GSM | 填已确认的克重（例如 110）、范围（260–300）或选项（24 / 31 / 40），无需写单位 |
 | 是否支持定制 | TODO_CUSTOMIZABLE | 按实际产品选择支持 / 不支持 |
 
 ### 产品 → 船型淋膜纸杯（src/content/products/coated-boat-cups.json）
@@ -138,7 +137,6 @@
 | 在 CMS 中填写的位置 | 当前占位 | 填什么 / 示例格式 |
 | --- | --- | --- |
 | 产品型号 | TODO_SKU_COATED_BOAT_CUPS | 工厂真实型号；示例 TODO-001 不能直接上线 |
-| 纸张克重 | TODO_GSM | 填已确认的克重（例如 110）、范围（260–300）或选项（24 / 31 / 40），无需写单位 |
 | 是否支持定制 | TODO_CUSTOMIZABLE | 按实际产品选择支持 / 不支持 |
 
 ### 产品 → 圆形淋膜纸杯（src/content/products/coated-round-cups.json）
@@ -146,7 +144,6 @@
 | 在 CMS 中填写的位置 | 当前占位 | 填什么 / 示例格式 |
 | --- | --- | --- |
 | 产品型号 | TODO_SKU_COATED_ROUND_CUPS | 工厂真实型号；示例 TODO-001 不能直接上线 |
-| 纸张克重 | TODO_GSM | 填已确认的克重（例如 110）、范围（260–300）或选项（24 / 31 / 40），无需写单位 |
 | 是否支持定制 | TODO_CUSTOMIZABLE | 按实际产品选择支持 / 不支持 |
 
 ### 产品 → 彩色防油蛋糕纸托（src/content/products/colored-greaseproof-cupcake-liners.json）
@@ -154,15 +151,6 @@
 | 在 CMS 中填写的位置 | 当前占位 | 填什么 / 示例格式 |
 | --- | --- | --- |
 | 产品型号 | TODO_SKU_COLORED_GREASEPROOF_CUPCAKE_LINERS | 工厂真实型号；示例 TODO-001 不能直接上线 |
-| 纸张克重 | TODO_GSM | 填已确认的克重（例如 110）、范围（260–300）或选项（24 / 31 / 40），无需写单位 |
-| 是否支持定制 | TODO_CUSTOMIZABLE | 按实际产品选择支持 / 不支持 |
-
-### 产品 → 彩色花边蛋糕纸托（src/content/products/colored-scalloped-cupcake-liners.json）
-
-| 在 CMS 中填写的位置 | 当前占位 | 填什么 / 示例格式 |
-| --- | --- | --- |
-| 产品型号 | TODO_SKU_COLORED_SCALLOPED_CUPCAKE_LINERS | 工厂真实型号；示例 TODO-001 不能直接上线 |
-| 纸张克重 | TODO_GSM | 填已确认的克重（例如 110）、范围（260–300）或选项（24 / 31 / 40），无需写单位 |
 | 是否支持定制 | TODO_CUSTOMIZABLE | 按实际产品选择支持 / 不支持 |
 
 ### 产品 → 彩色桶装蛋糕纸托（src/content/products/colored-tub-packed-cupcake-liners.json）
@@ -170,8 +158,6 @@
 | 在 CMS 中填写的位置 | 当前占位 | 填什么 / 示例格式 |
 | --- | --- | --- |
 | 产品型号 | TODO_SKU_COLORED_TUB_PACKED_CUPCAKE_LINERS | 工厂真实型号；示例 TODO-001 不能直接上线 |
-| 材质 → 英文 | TODO_MATERIAL | [Paper type], [coating / treatment]；写清纸张与处理方式 |
-| 纸张克重 | TODO_GSM | 填已确认的克重（例如 110）、范围（260–300）或选项（24 / 31 / 40），无需写单位 |
 | 是否支持定制 | TODO_CUSTOMIZABLE | 按实际产品选择支持 / 不支持 |
 
 ### 产品 → 瓦楞蛋糕板（src/content/products/corrugated-cake-boards.json）
@@ -179,7 +165,6 @@
 | 在 CMS 中填写的位置 | 当前占位 | 填什么 / 示例格式 |
 | --- | --- | --- |
 | 产品型号 | TODO_SKU_CORRUGATED_CAKE_BOARDS | 工厂真实型号；示例 TODO-001 不能直接上线 |
-| 纸张克重 | TODO_GSM | 填已确认的克重（例如 110）、范围（260–300）或选项（24 / 31 / 40），无需写单位 |
 
 ### 产品 → 长方形瓦楞纸盒（src/content/products/corrugated-cake-boxes.json）
 
@@ -235,8 +220,6 @@
 | 在 CMS 中填写的位置 | 当前占位 | 填什么 / 示例格式 |
 | --- | --- | --- |
 | 产品型号 | TODO_SKU_DYED_CUPCAKE_LINERS | 工厂真实型号；示例 TODO-001 不能直接上线 |
-| 材质 → 英文 | TODO_MATERIAL | [Paper type], [coating / treatment]；写清纸张与处理方式 |
-| 纸张克重 | TODO_GSM | 填已确认的克重（例如 110）、范围（260–300）或选项（24 / 31 / 40），无需写单位 |
 | 是否支持定制 | TODO_CUSTOMIZABLE | 按实际产品选择支持 / 不支持 |
 
 ### 产品 → 火焰纸杯（src/content/products/flame-paper-baking-cups.json）
@@ -251,8 +234,6 @@
 | 在 CMS 中填写的位置 | 当前占位 | 填什么 / 示例格式 |
 | --- | --- | --- |
 | 产品型号 | TODO_SKU_FLOWER_SHAPED_BAKING_CUPS | 工厂真实型号；示例 TODO-001 不能直接上线 |
-| 材质 → 英文 | TODO_MATERIAL | [Paper type], [coating / treatment]；写清纸张与处理方式 |
-| 纸张克重 | TODO_GSM | 填已确认的克重（例如 110）、范围（260–300）或选项（24 / 31 / 40），无需写单位 |
 | 尺寸规格 → 第 1 项 → 名称 → 英文 | TODO_SIZE_NAME | 规格名称写 [工厂规格名]；尺寸数字分别填对应 mm 栏 |
 | 是否支持定制 | TODO_CUSTOMIZABLE | 按实际产品选择支持 / 不支持 |
 
@@ -275,8 +256,6 @@
 | 在 CMS 中填写的位置 | 当前占位 | 填什么 / 示例格式 |
 | --- | --- | --- |
 | 产品型号 | TODO_SKU_FOUR_COLOR_CUPCAKE_LINERS | 工厂真实型号；示例 TODO-001 不能直接上线 |
-| 材质 → 英文 | TODO_MATERIAL | [Paper type], [coating / treatment]；写清纸张与处理方式 |
-| 纸张克重 | TODO_GSM | 填已确认的克重（例如 110）、范围（260–300）或选项（24 / 31 / 40），无需写单位 |
 | 是否支持定制 | TODO_CUSTOMIZABLE | 按实际产品选择支持 / 不支持 |
 
 ### 产品 → 细长条金卡垫（src/content/products/gold-cake-card-strips.json）
@@ -312,8 +291,6 @@
 | 在 CMS 中填写的位置 | 当前占位 | 填什么 / 示例格式 |
 | --- | --- | --- |
 | 产品型号 | TODO_SKU_GOLD_TUB_PACKED_CUPCAKE_LINERS | 工厂真实型号；示例 TODO-001 不能直接上线 |
-| 材质 → 英文 | TODO_MATERIAL | [Paper type], [coating / treatment]；写清纸张与处理方式 |
-| 纸张克重 | TODO_GSM | 填已确认的克重（例如 110）、范围（260–300）或选项（24 / 31 / 40），无需写单位 |
 | 是否支持定制 | TODO_CUSTOMIZABLE | 按实际产品选择支持 / 不支持 |
 
 ### 产品 → 防油蛋糕纸托（src/content/products/greaseproof-cupcake-liners.json）
@@ -356,7 +333,6 @@
 | 在 CMS 中填写的位置 | 当前占位 | 填什么 / 示例格式 |
 | --- | --- | --- |
 | 产品型号 | TODO_SKU_GREASEPROOF_ROUND_ROLLED_RIM_TRAYS | 工厂真实型号；示例 TODO-001 不能直接上线 |
-| 纸张克重 | TODO_GSM | 填已确认的克重（例如 110）、范围（260–300）或选项（24 / 31 / 40），无需写单位 |
 | 是否支持定制 | TODO_CUSTOMIZABLE | 按实际产品选择支持 / 不支持 |
 
 ### 产品 → 防油纸花边杯（src/content/products/greaseproof-scalloped-rim-cups.json）
@@ -378,7 +354,6 @@
 | 在 CMS 中填写的位置 | 当前占位 | 填什么 / 示例格式 |
 | --- | --- | --- |
 | 产品型号 | TODO_SKU_GREASEPROOF_TULIP_BAKING_CUPS | 工厂真实型号；示例 TODO-001 不能直接上线 |
-| 纸张克重 | TODO_GSM | 填已确认的克重（例如 110）、范围（260–300）或选项（24 / 31 / 40），无需写单位 |
 | 是否支持定制 | TODO_CUSTOMIZABLE | 按实际产品选择支持 / 不支持 |
 
 ### 产品 → 六角杯（src/content/products/hexagonal-baking-cups.json）
@@ -386,8 +361,6 @@
 | 在 CMS 中填写的位置 | 当前占位 | 填什么 / 示例格式 |
 | --- | --- | --- |
 | 产品型号 | TODO_SKU_HEXAGONAL_BAKING_CUPS | 工厂真实型号；示例 TODO-001 不能直接上线 |
-| 材质 → 英文 | TODO_MATERIAL | [Paper type], [coating / treatment]；写清纸张与处理方式 |
-| 纸张克重 | TODO_GSM | 填已确认的克重（例如 110）、范围（260–300）或选项（24 / 31 / 40），无需写单位 |
 | 是否支持定制 | TODO_CUSTOMIZABLE | 按实际产品选择支持 / 不支持 |
 
 ### 产品 → 牛皮色机制杯（src/content/products/kraft-look-molded-baking-cups.json）
@@ -423,8 +396,6 @@
 | 在 CMS 中填写的位置 | 当前占位 | 填什么 / 示例格式 |
 | --- | --- | --- |
 | 产品型号 | TODO_SKU_LEAF_SHAPED_GOLD_CAKE_CARDS | 工厂真实型号；示例 TODO-001 不能直接上线 |
-| 材质 → 英文 | TODO_MATERIAL | [Paper type], [coating / treatment]；写清纸张与处理方式 |
-| 纸张克重 | TODO_GSM | 填已确认的克重（例如 110）、范围（260–300）或选项（24 / 31 / 40），无需写单位 |
 | 是否支持定制 | TODO_CUSTOMIZABLE | 按实际产品选择支持 / 不支持 |
 
 ### 产品 → 莲花杯（src/content/products/lotus-baking-cups.json）
@@ -432,7 +403,6 @@
 | 在 CMS 中填写的位置 | 当前占位 | 填什么 / 示例格式 |
 | --- | --- | --- |
 | 产品型号 | TODO_SKU_LOTUS_BAKING_CUPS | 工厂真实型号；示例 TODO-001 不能直接上线 |
-| 纸张克重 | TODO_GSM | 填已确认的克重（例如 110）、范围（260–300）或选项（24 / 31 / 40），无需写单位 |
 | 是否支持定制 | TODO_CUSTOMIZABLE | 按实际产品选择支持 / 不支持 |
 
 ### 产品 → 金银色机制杯（src/content/products/metallic-molded-baking-cups.json）
@@ -456,22 +426,11 @@
 | 产品型号 | TODO_SKU_MOUSSE_SQUARE_DESSERT_TRAYS | 工厂真实型号；示例 TODO-001 不能直接上线 |
 | 是否支持定制 | TODO_CUSTOMIZABLE | 按实际产品选择支持 / 不支持 |
 
-### 产品 → 玛芬卷口杯（src/content/products/muffin-rolled-rim-baking-cups.json）
-
-| 在 CMS 中填写的位置 | 当前占位 | 填什么 / 示例格式 |
-| --- | --- | --- |
-| 产品型号 | TODO_SKU_MUFFIN_ROLLED_RIM_BAKING_CUPS | 工厂真实型号；示例 TODO-001 不能直接上线 |
-| 材质 → 英文 | TODO_MATERIAL | [Paper type], [coating / treatment]；写清纸张与处理方式 |
-| 纸张克重 | TODO_GSM | 填已确认的克重（例如 110）、范围（260–300）或选项（24 / 31 / 40），无需写单位 |
-| 尺寸规格 → 第 1 项 → 名称 → 英文 | TODO_SIZE_NAME | 规格名称写 [工厂规格名]；尺寸数字分别填对应 mm 栏 |
-| 是否支持定制 | TODO_CUSTOMIZABLE | 按实际产品选择支持 / 不支持 |
-
 ### 产品 → PET 淋膜蘑菇杯（src/content/products/mushroom-baking-cups.json）
 
 | 在 CMS 中填写的位置 | 当前占位 | 填什么 / 示例格式 |
 | --- | --- | --- |
 | 产品型号 | TODO_SKU_MUSHROOM_BAKING_CUPS | 工厂真实型号；示例 TODO-001 不能直接上线 |
-| 纸张克重 | TODO_GSM | 填已确认的克重（例如 110）、范围（260–300）或选项（24 / 31 / 40），无需写单位 |
 | 是否支持定制 | TODO_CUSTOMIZABLE | 按实际产品选择支持 / 不支持 |
 
 ### 产品 → 蘑菇杯配套盖（src/content/products/mushroom-cup-lids.json）
@@ -479,7 +438,6 @@
 | 在 CMS 中填写的位置 | 当前占位 | 填什么 / 示例格式 |
 | --- | --- | --- |
 | 产品型号 | TODO_SKU_MUSHROOM_CUP_LIDS | 工厂真实型号；示例 TODO-001 不能直接上线 |
-| 纸张克重 | TODO_GSM | 填已确认的克重（例如 110）、范围（260–300）或选项（24 / 31 / 40），无需写单位 |
 | 是否支持定制 | TODO_CUSTOMIZABLE | 按实际产品选择支持 / 不支持 |
 
 ### 产品 → 本色蛋糕纸托（src/content/products/natural-color-cupcake-liners.json）
@@ -487,8 +445,6 @@
 | 在 CMS 中填写的位置 | 当前占位 | 填什么 / 示例格式 |
 | --- | --- | --- |
 | 产品型号 | TODO_SKU_NATURAL_COLOR_CUPCAKE_LINERS | 工厂真实型号；示例 TODO-001 不能直接上线 |
-| 材质 → 英文 | TODO_MATERIAL | [Paper type], [coating / treatment]；写清纸张与处理方式 |
-| 纸张克重 | TODO_GSM | 填已确认的克重（例如 110）、范围（260–300）或选项（24 / 31 / 40），无需写单位 |
 | 是否支持定制 | TODO_CUSTOMIZABLE | 按实际产品选择支持 / 不支持 |
 
 ### 产品 → 磨堡纸托（src/content/products/oblong-cake-liners.json）
@@ -517,7 +473,6 @@
 | 在 CMS 中填写的位置 | 当前占位 | 填什么 / 示例格式 |
 | --- | --- | --- |
 | 产品型号 | TODO_SKU_PAPER_DESSERT_CUP_LIDS | 工厂真实型号；示例 TODO-001 不能直接上线 |
-| 纸张克重 | TODO_GSM | 填已确认的克重（例如 110）、范围（260–300）或选项（24 / 31 / 40），无需写单位 |
 | 是否支持定制 | TODO_CUSTOMIZABLE | 按实际产品选择支持 / 不支持 |
 
 ### 产品 → 纸质甜品杯（src/content/products/paper-dessert-cups.json）
@@ -671,8 +626,6 @@
 | 在 CMS 中填写的位置 | 当前占位 | 填什么 / 示例格式 |
 | --- | --- | --- |
 | 产品型号 | TODO_SKU_RECTANGULAR_MOLDED_BAKING_CUPS | 工厂真实型号；示例 TODO-001 不能直接上线 |
-| 材质 → 英文 | TODO_MATERIAL | [Paper type], [coating / treatment]；写清纸张与处理方式 |
-| 纸张克重 | TODO_GSM | 填已确认的克重（例如 110）、范围（260–300）或选项（24 / 31 / 40），无需写单位 |
 | 是否支持定制 | TODO_CUSTOMIZABLE | 按实际产品选择支持 / 不支持 |
 
 ### 产品 → 长方形纸盒盖（src/content/products/rectangular-paper-box-lids.json）
@@ -680,7 +633,6 @@
 | 在 CMS 中填写的位置 | 当前占位 | 填什么 / 示例格式 |
 | --- | --- | --- |
 | 产品型号 | TODO_SKU_RECTANGULAR_PAPER_BOX_LIDS | 工厂真实型号；示例 TODO-001 不能直接上线 |
-| 纸张克重 | TODO_GSM | 填已确认的克重（例如 110）、范围（260–300）或选项（24 / 31 / 40），无需写单位 |
 | 是否支持定制 | TODO_CUSTOMIZABLE | 按实际产品选择支持 / 不支持 |
 
 ### 产品 → 长方形纸塑盒（src/content/products/rectangular-paper-trays-with-lids.json）
@@ -709,8 +661,6 @@
 | 在 CMS 中填写的位置 | 当前占位 | 填什么 / 示例格式 |
 | --- | --- | --- |
 | 产品型号 | TODO_SKU_ROLLED_EDGE_BASQUE_LINERS | 工厂真实型号；示例 TODO-001 不能直接上线 |
-| 材质 → 英文 | TODO_MATERIAL | [Paper type], [coating / treatment]；写清纸张与处理方式 |
-| 纸张克重 | TODO_GSM | 填已确认的克重（例如 110）、范围（260–300）或选项（24 / 31 / 40），无需写单位 |
 | 是否支持定制 | TODO_CUSTOMIZABLE | 按实际产品选择支持 / 不支持 |
 
 ### 产品 → 防油纸翻边巴斯克纸托（src/content/products/rolled-edge-greaseproof-basque-liners.json）
@@ -732,8 +682,6 @@
 | 在 CMS 中填写的位置 | 当前占位 | 填什么 / 示例格式 |
 | --- | --- | --- |
 | 产品型号 | TODO_SKU_ROSE_GOLD_ROUND_ROLLED_RIM_CUPS | 工厂真实型号；示例 TODO-001 不能直接上线 |
-| 材质 → 英文 | TODO_MATERIAL | [Paper type], [coating / treatment]；写清纸张与处理方式 |
-| 纸张克重 | TODO_GSM | 填已确认的克重（例如 110）、范围（260–300）或选项（24 / 31 / 40），无需写单位 |
 | 尺寸规格 → 第 1 项 → 名称 → 英文 | TODO_SIZE_NAME | 规格名称写 [工厂规格名]；尺寸数字分别填对应 mm 栏 |
 | 是否支持定制 | TODO_CUSTOMIZABLE | 按实际产品选择支持 / 不支持 |
 
@@ -772,7 +720,6 @@
 | 在 CMS 中填写的位置 | 当前占位 | 填什么 / 示例格式 |
 | --- | --- | --- |
 | 产品型号 | TODO_SKU_ROUND_PET_DESSERT_INSERTS | 工厂真实型号；示例 TODO-001 不能直接上线 |
-| 纸张克重 | TODO_GSM | 填已确认的克重（例如 110）、范围（260–300）或选项（24 / 31 / 40），无需写单位 |
 | 是否支持定制 | TODO_CUSTOMIZABLE | 按实际产品选择支持 / 不支持 |
 
 ### 产品 → 圆角郁金香纸杯（src/content/products/rounded-tulip-baking-cups.json）
@@ -787,16 +734,12 @@
 | 在 CMS 中填写的位置 | 当前占位 | 填什么 / 示例格式 |
 | --- | --- | --- |
 | 产品型号 | TODO_SKU_SCALLOPED_CAKE_BOARDS | 工厂真实型号；示例 TODO-001 不能直接上线 |
-| 材质 → 英文 | TODO_MATERIAL | [Paper type], [coating / treatment]；写清纸张与处理方式 |
-| 纸张克重 | TODO_GSM | 填已确认的克重（例如 110）、范围（260–300）或选项（24 / 31 / 40），无需写单位 |
 
 ### 产品 → 单色蛋糕纸托（src/content/products/single-color-cupcake-liners.json）
 
 | 在 CMS 中填写的位置 | 当前占位 | 填什么 / 示例格式 |
 | --- | --- | --- |
 | 产品型号 | TODO_SKU_SINGLE_COLOR_CUPCAKE_LINERS | 工厂真实型号；示例 TODO-001 不能直接上线 |
-| 材质 → 英文 | TODO_MATERIAL | [Paper type], [coating / treatment]；写清纸张与处理方式 |
-| 纸张克重 | TODO_GSM | 填已确认的克重（例如 110）、范围（260–300）或选项（24 / 31 / 40），无需写单位 |
 | 是否支持定制 | TODO_CUSTOMIZABLE | 按实际产品选择支持 / 不支持 |
 
 ### 产品 → 单面金火焰杯（src/content/products/single-sided-gold-flame-cups.json）
@@ -838,8 +781,6 @@
 | 在 CMS 中填写的位置 | 当前占位 | 填什么 / 示例格式 |
 | --- | --- | --- |
 | 产品型号 | TODO_SKU_SOLID_COLOR_CUPCAKE_LINERS | 工厂真实型号；示例 TODO-001 不能直接上线 |
-| 材质 → 英文 | TODO_MATERIAL | [Paper type], [coating / treatment]；写清纸张与处理方式 |
-| 纸张克重 | TODO_GSM | 填已确认的克重（例如 110）、范围（260–300）或选项（24 / 31 / 40），无需写单位 |
 | 是否支持定制 | TODO_CUSTOMIZABLE | 按实际产品选择支持 / 不支持 |
 
 ### 产品 → 正方形硅油纸片（src/content/products/square-baking-parchment-sheets.json）
@@ -880,8 +821,6 @@
 | 在 CMS 中填写的位置 | 当前占位 | 填什么 / 示例格式 |
 | --- | --- | --- |
 | 产品型号 | TODO_SKU_SQUARE_MOLDED_BAKING_CUPS | 工厂真实型号；示例 TODO-001 不能直接上线 |
-| 材质 → 英文 | TODO_MATERIAL | [Paper type], [coating / treatment]；写清纸张与处理方式 |
-| 纸张克重 | TODO_GSM | 填已确认的克重（例如 110）、范围（260–300）或选项（24 / 31 / 40），无需写单位 |
 | 是否支持定制 | TODO_CUSTOMIZABLE | 按实际产品选择支持 / 不支持 |
 
 ### 产品 → 正方形纸盒盖（src/content/products/square-paper-box-lids.json）
@@ -889,7 +828,6 @@
 | 在 CMS 中填写的位置 | 当前占位 | 填什么 / 示例格式 |
 | --- | --- | --- |
 | 产品型号 | TODO_SKU_SQUARE_PAPER_BOX_LIDS | 工厂真实型号；示例 TODO-001 不能直接上线 |
-| 纸张克重 | TODO_GSM | 填已确认的克重（例如 110）、范围（260–300）或选项（24 / 31 / 40），无需写单位 |
 | 是否支持定制 | TODO_CUSTOMIZABLE | 按实际产品选择支持 / 不支持 |
 
 ### 产品 → 正方形纸托（src/content/products/square-paper-liners.json）
@@ -918,7 +856,6 @@
 | 在 CMS 中填写的位置 | 当前占位 | 填什么 / 示例格式 |
 | --- | --- | --- |
 | 产品型号 | TODO_SKU_SQUARE_PET_DESSERT_INSERTS | 工厂真实型号；示例 TODO-001 不能直接上线 |
-| 纸张克重 | TODO_GSM | 填已确认的克重（例如 110）、范围（260–300）或选项（24 / 31 / 40），无需写单位 |
 | 是否支持定制 | TODO_CUSTOMIZABLE | 按实际产品选择支持 / 不支持 |
 
 ### 产品 → 正方形三明治包装纸（src/content/products/square-sandwich-wrapping-paper.json）
@@ -960,7 +897,6 @@
 | 在 CMS 中填写的位置 | 当前占位 | 填什么 / 示例格式 |
 | --- | --- | --- |
 | 产品型号 | TODO_SKU_TRANSLUCENT_CUPCAKE_LINERS | 工厂真实型号；示例 TODO-001 不能直接上线 |
-| 纸张克重 | TODO_GSM | 填已确认的克重（例如 110）、范围（260–300）或选项（24 / 31 / 40），无需写单位 |
 
 ### 产品 → 半透明磨堡杯（src/content/products/translucent-oblong-liners.json）
 
@@ -1000,8 +936,6 @@
 | 在 CMS 中填写的位置 | 当前占位 | 填什么 / 示例格式 |
 | --- | --- | --- |
 | 产品型号 | TODO_SKU_WHITE_CUPCAKE_LINERS | 工厂真实型号；示例 TODO-001 不能直接上线 |
-| 材质 → 英文 | TODO_MATERIAL | [Paper type], [coating / treatment]；写清纸张与处理方式 |
-| 纸张克重 | TODO_GSM | 填已确认的克重（例如 110）、范围（260–300）或选项（24 / 31 / 40），无需写单位 |
 | 是否支持定制 | TODO_CUSTOMIZABLE | 按实际产品选择支持 / 不支持 |
 
 ### 产品 → 白色防油蛋糕纸托（src/content/products/white-greaseproof-cupcake-liners.json）
@@ -1009,15 +943,6 @@
 | 在 CMS 中填写的位置 | 当前占位 | 填什么 / 示例格式 |
 | --- | --- | --- |
 | 产品型号 | TODO_SKU_WHITE_GREASEPROOF_CUPCAKE_LINERS | 工厂真实型号；示例 TODO-001 不能直接上线 |
-| 纸张克重 | TODO_GSM | 填已确认的克重（例如 110）、范围（260–300）或选项（24 / 31 / 40），无需写单位 |
-| 是否支持定制 | TODO_CUSTOMIZABLE | 按实际产品选择支持 / 不支持 |
-
-### 产品 → 白色花边蛋糕纸托（src/content/products/white-scalloped-cupcake-liners.json）
-
-| 在 CMS 中填写的位置 | 当前占位 | 填什么 / 示例格式 |
-| --- | --- | --- |
-| 产品型号 | TODO_SKU_WHITE_SCALLOPED_CUPCAKE_LINERS | 工厂真实型号；示例 TODO-001 不能直接上线 |
-| 纸张克重 | TODO_GSM | 填已确认的克重（例如 110）、范围（260–300）或选项（24 / 31 / 40），无需写单位 |
 | 是否支持定制 | TODO_CUSTOMIZABLE | 按实际产品选择支持 / 不支持 |
 
 ### 产品 → 开窗蛋糕盒（src/content/products/window-cake-boxes.json）
@@ -1027,12 +952,29 @@
 | 产品型号 | TODO_SKU_WINDOW_CAKE_BOXES | 工厂真实型号；示例 TODO-001 不能直接上线 |
 | 是否支持定制 | TODO_CUSTOMIZABLE | 按实际产品选择支持 / 不支持 |
 
-### 资讯文章 → 蛋糕纸托尺寸对照表：如何选择合适的烘焙纸杯（src/content/blog/cupcake-liner-sizes-chart.json）
+### 资讯文章 → 空气炸锅纸怎么选，用前要注意什么（src/content/blog/air-fryer-paper-liner-safety.json）
 
-| 在 CMS 中填写的位置 | 当前占位 | 填什么 / 示例格式 |
-| --- | --- | --- |
-| 正文（英文） | [TODO]（正文提纲，发布前核实） | 按提纲补充经核实的英文正文，逐个替换 [TODO]；确认图片和链接后再关闭草稿 |
-| 正文（中文） | [TODO]（正文提纲，发布前核实） | 补充与英文对应的完整中文正文，逐个替换 [TODO]；不准备发布中文时留空 |
+未发现 TODO 文字；请在正式上线前核对现有内容。
+
+### 资讯文章 → 烘焙包装怎么核对每包数量、装箱数和报价单位（src/content/blog/bakery-packaging-packs-and-carton-counts.json）
+
+未发现 TODO 文字；请在正式上线前核对现有内容。
+
+### 资讯文章 → 烘焙纸选预裁纸还是纸卷？按托盘和用量来选（src/content/blog/baking-parchment-sheets-or-rolls.json）
+
+未发现 TODO 文字；请在正式上线前核对现有内容。
+
+### 资讯文章 → 蛋糕底板和小卡垫怎么选：先看承托和取用（src/content/blog/cake-boards-and-dessert-cards-buyers-guide.json）
+
+未发现 TODO 文字；请在正式上线前核对现有内容。
+
+### 资讯文章 → 蛋糕纸托尺寸怎么选：用底径、杯口和高度配烤盘（src/content/blog/cupcake-liner-sizes-chart.json）
+
+未发现 TODO 文字；请在正式上线前核对现有内容。
+
+### 资讯文章 → 定制印刷烘焙杯怎样从图稿做到交货（src/content/blog/custom-printed-baking-cups-from-artwork-to-delivery.json）
+
+未发现 TODO 文字；请在正式上线前核对现有内容。
 
 ### 资讯文章 → 如何向工厂定制印刷蛋糕纸托（src/content/blog/custom-printed-cupcake-liners.json）
 
@@ -1040,6 +982,26 @@
 | --- | --- | --- |
 | 正文（英文） | [TODO]（正文提纲，发布前核实） | 按提纲补充经核实的英文正文，逐个替换 [TODO]；确认图片和链接后再关闭草稿 |
 | 正文（中文） | [TODO]（正文提纲，发布前核实） | 补充与英文对应的完整中文正文，逐个替换 [TODO]；不准备发布中文时留空 |
+
+### 资讯文章 → 防油纸托和普通纸托怎么选（src/content/blog/greaseproof-vs-standard-cupcake-liners.json）
+
+未发现 TODO 文字；请在正式上线前核对现有内容。
+
+### 资讯文章 → 卷口杯为什么能放在平烤盘上烤（src/content/blog/how-rolled-rim-baking-cups-stand-up.json）
+
+未发现 TODO 文字；请在正式上线前核对现有内容。
+
+### 资讯文章 → 蛋糕盒怎么选：把成品、底托和盒盖一起量（src/content/blog/how-to-choose-a-cake-box.json）
+
+未发现 TODO 文字；请在正式上线前核对现有内容。
+
+### 资讯文章 → 淋膜杯和不淋膜纸杯，哪种适合你的点心？（src/content/blog/pet-coated-or-uncoated-baking-cups.json）
+
+未发现 TODO 文字；请在正式上线前核对现有内容。
+
+### 资讯文章 → 纸杯、纸盒和底板运输时怎么少压坏（src/content/blog/reduce-shipping-damage-to-bakery-packaging.json）
+
+未发现 TODO 文字；请在正式上线前核对现有内容。
 
 ### 待替换图片与实拍资料
 
@@ -1049,7 +1011,6 @@
 | --- | --- | --- |
 | 网站设置 → 工厂视频封面（目前为空） | 从“网站资料图片”上传 | 工厂视频封面，可选；建议 1280 × 720；留空沿用已配置视频的 YouTube 缩略图 |
 | 产品 → 彩色防油蛋糕纸托 → 产品图片 → 第 1 项 → 图片 | ../../assets/images/categories/standard-cupcake-liners-placeholder.png | 暂时隐藏。补真实产品图并移除占位图，建议 1200 × 1200，再关闭隐藏开关 |
-| 产品 → 彩色花边蛋糕纸托 → 产品图片 → 第 1 项 → 图片 | ../../assets/images/categories/standard-cupcake-liners-placeholder.png | 暂时隐藏。补真实产品图并移除占位图，建议 1200 × 1200，再关闭隐藏开关 |
 | 产品 → 彩色桶装蛋糕纸托 → 产品图片 → 第 1 项 → 图片 | ../../assets/images/categories/standard-cupcake-liners-placeholder.png | 暂时隐藏。补真实产品图并移除占位图，建议 1200 × 1200，再关闭隐藏开关 |
 | 产品 → 瓦楞蛋糕板 → 产品图片 → 第 1 项 → 图片 | ../../assets/images/categories/specialty-packaging-placeholder.png | 暂时隐藏。补真实产品图并移除占位图，建议 1200 × 1200，再关闭隐藏开关 |
 | 产品 → 双面淋膜火焰纸杯 → 产品图片 → 第 1 项 → 图片 | ../../assets/images/categories/tulip-baking-cups-placeholder.png | 暂时隐藏。补真实产品图并移除占位图，建议 1200 × 1200，再关闭隐藏开关 |
@@ -1060,7 +1021,6 @@
 | 产品 → 金色印花正方形卷口杯 → 产品图片 → 第 1 项 → 图片 | ../../assets/images/categories/rolled-rim-baking-cups-placeholder.png | 暂时隐藏。补真实产品图并移除占位图，建议 1200 × 1200，再关闭隐藏开关 |
 | 产品 → 金色桶装蛋糕纸托 → 产品图片 → 第 1 项 → 图片 | ../../assets/images/categories/standard-cupcake-liners-placeholder.png | 暂时隐藏。补真实产品图并移除占位图，建议 1200 × 1200，再关闭隐藏开关 |
 | 产品 → 防油纸花边杯 → 产品图片 → 第 1 项 → 图片 | ../../assets/images/categories/tulip-baking-cups-placeholder.png | 暂时隐藏。补真实产品图并移除占位图，建议 1200 × 1200，再关闭隐藏开关 |
-| 产品 → 玛芬卷口杯 → 产品图片 → 第 1 项 → 图片 | ../../assets/images/categories/muffin-cups-placeholder.png | 暂时隐藏。补真实产品图并移除占位图，建议 1200 × 1200，再关闭隐藏开关 |
 | 产品 → 立体机制杯 → 产品图片 → 第 1 项 → 图片 | ../../assets/images/categories/muffin-cups-placeholder.png | 暂时隐藏。补真实产品图并移除占位图，建议 1200 × 1200，再关闭隐藏开关 |
 | 产品 → 长方形防油纸片 → 产品图片 → 第 1 项 → 图片 | ../../assets/images/categories/greaseproof-cupcake-liners-placeholder.png | 暂时隐藏。补真实产品图并移除占位图，建议 1200 × 1200，再关闭隐藏开关 |
 | 产品 → 长方形三明治包装纸 → 产品图片 → 第 1 项 → 图片 | ../../assets/images/categories/greaseproof-cupcake-liners-placeholder.png | 暂时隐藏。补真实产品图并移除占位图，建议 1200 × 1200，再关闭隐藏开关 |
@@ -1072,8 +1032,6 @@
 | 产品 → 正方形三明治包装纸 → 产品图片 → 第 1 项 → 图片 | ../../assets/images/categories/greaseproof-cupcake-liners-placeholder.png | 暂时隐藏。补真实产品图并移除占位图，建议 1200 × 1200，再关闭隐藏开关 |
 | 产品 → 半透明磨堡杯 → 产品图片 → 第 1 项 → 图片 | ../../assets/images/categories/standard-cupcake-liners-placeholder.png | 暂时隐藏。补真实产品图并移除占位图，建议 1200 × 1200，再关闭隐藏开关 |
 | 产品 → 白色防油蛋糕纸托 → 产品图片 → 第 1 项 → 图片 | ../../assets/images/categories/standard-cupcake-liners-placeholder.png | 暂时隐藏。补真实产品图并移除占位图，建议 1200 × 1200，再关闭隐藏开关 |
-| 产品 → 白色花边蛋糕纸托 → 产品图片 → 第 1 项 → 图片 | ../../assets/images/categories/standard-cupcake-liners-placeholder.png | 暂时隐藏。补真实产品图并移除占位图，建议 1200 × 1200，再关闭隐藏开关 |
-| 资讯文章 → 蛋糕纸托尺寸对照表：如何选择合适的烘焙纸杯 → 文章封面 | ../../assets/images/blog/blog-cover-placeholder.png | 与文章对应的真实照片或已核对示意图；建议 1600 × 900，草稿发布前替换 |
 | 资讯文章 → 如何向工厂定制印刷蛋糕纸托 → 文章封面 | ../../assets/images/blog/blog-cover-placeholder.png | 与文章对应的真实照片或已核对示意图；建议 1600 × 900，草稿发布前替换 |
 
 备注：页面图片统一在上述 CMS 菜单上传。首页主图、工厂图库及默认分享图为空时省略，Logo 为空时保留图标与文字。视频封面可选，留空用 YouTube 缩略图。微信二维码与证书缺失时按现有规则隐藏。文章两篇示例保持草稿，正文中的 [TODO] 在正式发布前逐项核实。

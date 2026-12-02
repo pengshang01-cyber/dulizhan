@@ -18,17 +18,23 @@ def save(path,value):
 def prepare():
     rows=read(WORK/"catalog-rows.json")
     groups=defaultdict(list)
-    for row in rows:groups[row["name"]].append(row)
+    for row in rows:
+        groups[row["name"]].append(row)
     records=[]
     for path in sorted((ROOT/"src/content/products").glob("*.json")):
-        p=read(path);slug=p["slug"]
-        if slug=="window-cake-boxes":continue
+        p=read(path)
+        slug=p["slug"]
+        if slug=="window-cake-boxes":
+            continue
         source=groups.pop(p["title"]["zh"])
         cat=p["category"].removesuffix(".json")
-        f=family(cat,slug);variants=[];ids=set()
+        f=family(cat,slug)
+        variants=[]
+        ids=set()
         for row,size in zip(source,p["sizes"],strict=True):
             v=make_variant(row,p,size,f)
-            if v["id"] in ids:v["id"]+="-row-"+str(row["row"])
+            if v["id"] in ids:
+                v["id"]+="-row-"+str(row["row"])
             ids.add(v["id"])
             refined=v["modelLevel"]=="refined"
             v["url"]=f"/models/{'' if refined else 'catalog/'}{slug}/{v['id']}.glb"
@@ -37,7 +43,8 @@ def prepare():
             "published":not p.get("draft",False),"family":f,"familyName":FAMILIES[f],
             "source":"data-import/confirmed-materials-2026-12.xlsx · 产品规格","material":source[0]["material"],
             "appearance":appearance(p,source[0]),"variants":variants}
-        save(OUTPUT/(slug+".json"),record);records.append(record)
+        save(OUTPUT/(slug+".json"),record)
+        records.append(record)
         tech=ROOT/"data/product-specs"/(slug+".json")
         if tech.exists():
             detail=read(tech)
@@ -47,13 +54,19 @@ def prepare():
                 detail["sources"]=[s for s in detail["sources"] if s["id"]!=source_id]
                 detail["sources"].append({"id":source_id,"kind":"spec-sheet","reference":"产品材料尺寸确认表 / 产品规格，第 "+str(at["row"])+" 行"})
                 spec["body"]["material"]={"status":"verified","value":at["material"],"source":source_id}
-                if isinstance(at["grade"],(int,float)):spec["body"]["grammageGsm"]={"status":"verified","value":at["grade"],"source":source_id}
-                elif at["grade"] is None:spec["body"]["grammageGsm"]={"status":"missing","value":None}
-                else:raise ValueError("精修款有多个克重，需要分别登记")
+                if isinstance(at["grade"],(int,float)):
+                    spec["body"]["grammageGsm"]={"status":"verified","value":at["grade"],"source":source_id}
+                elif at["grade"] is None:
+                    spec["body"]["grammageGsm"]={"status":"missing","value":None}
+                else:
+                    raise ValueError("精修款有多个克重，需要分别登记")
             save(tech,detail)
-    if groups:raise ValueError(list(groups))
+    if groups:
+        raise ValueError(list(groups))
     result=Counter(v["modelLevel"] for r in records for v in r["variants"])
-    if sum(result.values())!=len(rows):raise ValueError("规格没对齐")
+    if sum(result.values())!=len(rows):
+        raise ValueError("规格没对齐")
     save(WORK/"m31-index.json",records)
     print(dict(result),len(records),len({r["family"] for r in records}))
-if __name__=="__main__":prepare()
+if __name__=="__main__":
+    prepare()

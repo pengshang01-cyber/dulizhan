@@ -101,7 +101,7 @@ const products = defineCollection({
         ),
       material: localizedText,
       gsm: paperWeight.nullish(),
-      showRoughModel: z.boolean().optional(),
+      showRoughModel: z.boolean().default(false),
       sizes: z.array(productSizeFields).min(1),
       colors: z.array(colorFields).default([]),
       moreColorsOnRequest: z.boolean().optional(),

@@ -4,53 +4,86 @@ from collections import Counter
 from html import escape
 import argparse,base64,json,gzip,subprocess,io,textwrap
 from PIL import Image,ImageDraw,ImageFont
-ROOT=Path(__file__).resolve().parents[2];WORK=ROOT/"data-import/local/series";OUT=ROOT/"docs/reviews/M31"
+ROOT=Path(__file__).resolve().parents[2]
+WORK=ROOT/"data-import/local/series"
+OUT=ROOT/"docs/reviews/M31"
 HOST="https://m31-all-3d-models-dulizhan.pengshang01.workers.dev"
 LEVELS={"rough":"粗模","standard":"标准","refined":"精修"}
-def read(p):return json.loads(p.read_text(encoding="utf8"))
-def b64(data):return base64.b64encode(data).decode()
-def dimensions(v):return v["dimensionsText"] or "工厂表暂无尺寸"
+def read(p):
+    return json.loads(p.read_text(encoding="utf8"))
+def b64(data):
+    return base64.b64encode(data).decode()
+def dimensions(v):
+    return v["dimensionsText"] or "工厂表暂无尺寸"
 def font(size,bold=False):
     paths=["C:/Windows/Fonts/msyhbd.ttc" if bold else "C:/Windows/Fonts/msyh.ttc","/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc"]
     return ImageFont.truetype(next(p for p in paths if Path(p).exists()),size)
 def wrapped(d,point,text,typ,color,length=310,lines=3):
-    x,y=point;s="";out=[]
+    x,y=point
+    s=""
+    out=[]
     for ch in text:
-        if d.textlength(s+ch,font=typ)>length:out.append(s);s=""
+        if d.textlength(s+ch,font=typ)>length:
+            out.append(s)
+            s=""
         s+=ch
-    if s:out.append(s)
-    for i,line in enumerate(out[:lines]):d.text((x,y+i*(typ.size+3)),line+(("…") if i==lines-1 and len(out)>lines else ""),font=typ,fill=color)
+    if s:
+        out.append(s)
+    for i,line in enumerate(out[:lines]):
+        d.text((x,y+i*(typ.size+3)),line+(("…") if i==lines-1 and len(out)>lines else ""),font=typ,fill=color)
 
 def main(base):
     OUT.mkdir(parents=True,exist_ok=True)
-    records=read(WORK/"m31-index.json");records.sort(key=lambda p:min(v["row"] for v in p["variants"]))
+    records=read(WORK/"m31-index.json")
+    records.sort(key=lambda p:min(v["row"] for v in p["variants"]))
     grouped={}
     for p in records:
         grouped.setdefault((p["family"],p["familyName"]),[]).extend((p,v) for v in p["variants"])
     levels=Counter(v["modelLevel"] for p in records for v in p["variants"])
     w,cols,cw,ch=1600,5,312,212
     h=120+sum(52+((len(items)+cols-1)//cols)*ch for items in grouped.values())
-    im=Image.new("RGB",(w,h),"#F1F3EF");d=ImageDraw.Draw(im);regular=font(15);small=font(13);bold=font(17,True)
-    d.rectangle((0,0,w,105),fill="#183E38");d.text((25,12),"俊焙利  /  全款模型审核",font=font(32,True),fill="white")
+    im=Image.new("RGB",(w,h),"#F1F3EF")
+    d=ImageDraw.Draw(im)
+    regular=font(15)
+    small=font(13)
+    bold=font(17,True)
+    d.rectangle((0,0,w,105),fill="#183E38")
+    d.text((25,12),"俊焙利  /  全款模型审核",font=font(32,True),fill="white")
     d.text((27,63),f"347 个规格   ·   精修 {levels['refined']}   /   标准 {levels['standard']}   /   粗模 {levels['rough']}    |    米黄色为待工厂核对",font=font(18),fill="#E0E9DF")
-    pos=115;parts=[];familyrows=[];scopeRows=[]
+    pos=115
+    parts=[]
+    familyrows=[]
+    scopeRows=[]
     for (_,name),items in grouped.items():
-        d.text((22,pos+5),name+"   /   "+str(len(items))+" 个规格",font=font(22,True),fill="#1F4941");pos+=52
+        d.text((22,pos+5),name+"   /   "+str(len(items))+" 个规格",font=font(22,True),fill="#1F4941")
+        pos+=52
         parts.append('<section><h2>'+escape(name)+' <small>'+str(len(items))+' 个规格</small></h2><div class="grid">')
         familyrows.append("| "+name+" | "+str(len(items))+" | "+"、".join(dict.fromkeys(p["product"]["zh"] for p,v in items))+" |")
         for i,(p,v) in enumerate(items):
-            row=v["row"];slug=p["slug"];kind=v["modelLevel"];level=LEVELS[kind];color={"rough":"#F4DFB9","standard":"#D4E6EF","refined":"#CBE2D6"}[kind]
+            row=v["row"]
+            slug=p["slug"]
+            kind=v["modelLevel"]
+            level=LEVELS[kind]
+            color={"rough":"#F4DFB9","standard":"#D4E6EF","refined":"#CBE2D6"}[kind]
             jpg=(WORK/"thumbs"/(str(row)+".jpg")).read_bytes()
-            x=16+i%cols*cw;y=pos+i//cols*ch;d.rounded_rectangle((x,y,x+cw-6,y+ch-6),radius=5,fill="#FFFFFF")
-            photo=Image.open(io.BytesIO(jpg));photo.thumbnail((176,111));im.paste(photo,(x+3,y+3));d.rectangle((x+198,y+12,x+273,y+42),fill=color)
-            d.text((x+214,y+15),level,font=bold,fill="#283A36");d.text((x+12,y+115),p["product"]["zh"],font=bold,fill="#20332D")
+            x=16+i%cols*cw
+            y=pos+i//cols*ch
+            d.rounded_rectangle((x,y,x+cw-6,y+ch-6),radius=5,fill="#FFFFFF")
+            photo=Image.open(io.BytesIO(jpg))
+            photo.thumbnail((176,111))
+            im.paste(photo,(x+3,y+3))
+            d.rectangle((x+198,y+12,x+273,y+42),fill=color)
+            d.text((x+214,y+15),level,font=bold,fill="#283A36")
+            d.text((x+12,y+115),p["product"]["zh"],font=bold,fill="#20332D")
             wrapped(d,(x+12,y+141),v["label"]["zh"]+"  ·  "+dimensions(v),regular,"#34483F",286,2)
             note="；".join(v["missing"])
             wrapped(d,(x+12,y+183),note or ("沿用工厂已审核模型" if kind=="refined" else "按表中尺寸生成"),small,"#855A32" if note else "#4C655B",284,1)
-            title=escape(p["product"]["zh"]);desc=escape(v["label"]["zh"]+" · "+dimensions(v))
+            title=escape(p["product"]["zh"])
+            desc=escape(v["label"]["zh"]+" · "+dimensions(v))
             img='<img loading="lazy" width="220" height="160" src="data:image/jpeg;base64,'+b64(jpg)+'" alt="'+title+'">'
             parts.append(f'<article id="r{row}" data-level="{kind}"><button type="button" data-url="{escape(v["url"])}" data-row="{row}" data-title="{title} · {escape(v["label"]["zh"])}" aria-label="转动查看{title}">{img}</button><span class="badge">{level}</span><h3>{title}</h3><p>{desc}</p><p class="note">{escape(note or ("沿用已审核模型" if kind=="refined" else "尺寸已核对"))}</p></article>')
-        pos+=((len(items)+cols-1)//cols)*ch;parts.append('</div></section>')
+        pos+=((len(items)+cols-1)//cols)*ch
+        parts.append('</div></section>')
     im.save(OUT/"models overview.png".replace(" ","-"),optimize=True)
     js=b64(gzip.compress((WORK/"review-studio.txt").read_bytes(),mtime=0))
     pre='''<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>俊焙利工厂模型审核总览</title><meta name="description" content="逐规格核对产品外形、尺寸和仍需补充的资料，可转动查看每个模型。"><meta name="robots" content="noindex,nofollow"><link rel="canonical" href="HOST/factory-models/"><link rel="alternate" hreflang="zh-CN" href="HOST/factory-models/"><style>*{box-sizing:border-box}body{margin:0;font:16px/1.5 system-ui,sans-serif;color:#243e37;background:#f2f4f0}header{background:#183e38;color:white;padding:2rem max(4vw,20px)}main{padding:0 4vw 3rem}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(205px,1fr));gap:12px}article{background:white;padding:12px;border:1px solid #ced8d0}article button{display:block;border:0;background:#f5f2ee;width:100%;cursor:pointer}img{max-width:100%;height:auto}h3{font-size:1rem;margin:6px 0}p{margin:5px 0}small,.note{font-size:.85rem}.badge{padding:.12rem .6rem;background:#d4e6ef}article[data-level=rough] .badge{background:#f4dfb9}article[data-level=refined] .badge{background:#cbe2d6}dialog{width:min(650px,95vw);border:1px solid #82988e}canvas{width:100%;height:auto;aspect-ratio:4/3;touch-action:none;display:block}dialog button,select{padding:.5rem 1rem}dialog::backdrop{background:#17352ec0}.bar{margin:1rem 0}button:focus-visible{outline:3px solid #946741}</style></head><body><header><h1>工厂模型审核总览</h1><p>347 个规格 · 点产品图可以转动、放大。米黄色的粗模待核对，默认对访客隐藏。</p></header><main><label class="bar">只看 <select id="filter"><option value="">全部档次</option><option value="rough">粗模</option><option value="standard">标准</option><option value="refined">精修</option></select></label>'''.replace("HOST",HOST)
@@ -69,10 +102,15 @@ if(/^#r[0-9]+$/.test(location.hash)){const b=document.querySelector(location.has
     data=io.BytesIO(subprocess.run(git,input="".join(base+":"+p+"\n" for p in oldpaths).encode(),capture_output=True,check=True).stdout)
     lines=["# 工厂材料和克重逐行对照","",f"旧资料来自 `{base}`。纸张克重为 g/m²；毫米表示厚度。空项在网站隐藏。","","| 确认表行 | 产品与规格 | 旧材料 → 确认材料 | 旧克重 → 确认克重 | 确认厚度 |","| ---: | --- | --- | --- | --- |"]
     for p in records:
-        length=int(data.readline().split()[-1]);old=json.loads(data.read(length));data.read(1)
+        length=int(data.readline().split()[-1])
+        old=json.loads(data.read(length))
+        data.read(1)
         for v,s in zip(p["variants"],old["sizes"],strict=True):
-            before=s.get("paperWeight") or old.get("gsm");mat=(s.get("material") or old.get("material") or {}).get("zh","")
+            before=s.get("paperWeight") or old.get("gsm")
+            mat=(s.get("material") or old.get("material") or {}).get("zh","")
             lines.append(f"| {v['row']} | {p['product']['zh']} · {v['label']['zh']} | {mat or '空'} → {p['material']['zh']} | {before or '空'} → {v['grammageGsm'] or '空'} | {(v['thickness'] or {}).get('zh','—')} |")
     (OUT/"data-changes.md").write_text("\n".join(lines)+"\n",encoding="utf8")
 if __name__=="__main__":
-    arg=argparse.ArgumentParser();arg.add_argument("--base",default="07e41a1");main(arg.parse_args().base)
+    arg=argparse.ArgumentParser()
+    arg.add_argument("--base",default="07e41a1")
+    main(arg.parse_args().base)
