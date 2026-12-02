@@ -57,7 +57,7 @@
     "qrcode-generator": "2.0.4",
     "read-excel-file": "9.3.20",
     "sharp": "0.35.5",
-    "typescript": "6.0.3",
+    "typescript": "7.0.2",
     "typescript-eslint": "8.72.2",
     "vitest": "5.1.0",
     "wrangler": "4.163.0",
