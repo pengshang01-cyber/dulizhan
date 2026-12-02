@@ -1,0 +1,89 @@
+import { readFileSync, readdirSync } from "node:fs";
+import { basename } from "node:path";
+import { describe, expect, it } from "vitest";
+import { catalogCover, loadCatalog, sizeLines } from "./data.ts";
+
+describe("print catalogue", () => {
+  it.each(["en", "zh"] as const)(
+    "includes each published product once and links to its own language (%s)",
+    (locale) => {
+      const catalog = loadCatalog(locale);
+      const folder = new URL("../../src/content/products/", import.meta.url);
+      const live = readdirSync(folder)
+        .filter((f) => f.endsWith(".json"))
+        .flatMap((file) => {
+          const p = JSON.parse(readFileSync(new URL(file, folder), "utf8"));
+          return p.draft ? [] : [p.slug as string];
+        });
+      const listed = catalog.categories.flatMap((c) => c.products);
+      expect(listed.map((p) => p.slug).sort()).toEqual(live.sort());
+      expect(catalog.categories.every((c) => c.products.length)).toBe(true);
+      expect(JSON.stringify(catalog)).not.toMatch(/TODO_|\[TODO|placeholder/i);
+      expect(new URL(catalog.contactUrl).pathname).toBe(
+        locale === "en" ? "/contact/" : "/zh/contact/",
+      );
+      expect(new URL(catalog.contactUrl).hash).toBe("#quote");
+      for (const c of catalog.categories)
+        for (const p of c.products) {
+          expect(new URL(p.href).pathname).toBe(
+            `${locale === "zh" ? "/zh" : ""}/products/${c.id}/${p.slug}/`,
+          );
+        }
+    },
+  );
+
+  it("honours photo-first and uses the listed model poster when a primary photo isn't requested", () => {
+    const product = {
+      slug: "pet-coated-square-rolled-rim-cups",
+      images: [
+        "../../assets/images/products/greaseproof-cupcake-liners-01.webp",
+      ],
+    };
+    expect(basename(catalogCover({ ...product, photoFirst: true }))).toBe(
+      "greaseproof-cupcake-liners-01.webp",
+    );
+    expect(basename(catalogCover(product))).toBe("poster.webp");
+    expect(() =>
+      catalogCover({
+        slug: "test",
+        images: ["../../assets/../../data/site.json"],
+      }),
+    ).toThrow();
+  });
+
+  it("preserves measured variants, mixed roll units and separate lid dimensions, omitting unconfirmed text", () => {
+    const lines = sizeLines(
+      [
+        {
+          name: { en: "Roll", zh: "纸卷" },
+          shape: "roll",
+          width: "30",
+          widthUnit: "cm",
+          length: 5,
+          lengthUnit: "m",
+        },
+        {
+          name: { en: "Square", zh: "方杯" },
+          shape: "rectangular",
+          baseLengthMm: 65,
+          baseWidthMm: 65,
+          heightMm: 35,
+          hasLid: true,
+          lid: {
+            shape: "rectangular",
+            topLengthMm: 74,
+            topWidthMm: 74,
+            heightMm: 25,
+          },
+        },
+        { name: { en: "TODO_SIZE" } },
+      ],
+      "zh",
+    );
+    expect(lines).toEqual([
+      "纸卷 — 宽 30 cm · 长 5 m",
+      "方杯 — 底 65 × 65 mm · 高 35 mm",
+      "方杯 — 配套盖子 — 口 74 × 74 mm · 高 25 mm",
+    ]);
+  });
+});

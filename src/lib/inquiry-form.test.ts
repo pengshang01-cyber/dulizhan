@@ -1,9 +1,34 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 
-import { inquiryUtm } from "./inquiry-form";
+import { inquiryUtm, readInquiryResponse } from "./inquiry-form";
 import { COUNTRY_CODES } from "./inquiry-countries";
 import en from "../i18n/en.json";
 import zh from "../i18n/zh.json";
+
+describe("inquiry submission errors", () => {
+  it.each([
+    [413, "payload_too_large"],
+    [503, "unavailable"],
+    [502, "delivery_failed"],
+  ] as const)(
+    "offers the matching recovery step for a non-JSON %i response",
+    async (status, code) => {
+      expect(
+        await readInquiryResponse(new Response("Please try again", { status })),
+      ).toEqual({ ok: false, code });
+    },
+  );
+  it("retains field errors from the Worker", async () => {
+    const failure = {
+      ok: false,
+      code: "validation_error",
+      fields: { email: "invalid" },
+    };
+    expect(
+      await readInquiryResponse(Response.json(failure, { status: 400 })),
+    ).toEqual(failure);
+  });
+});
 
 class Script extends EventTarget {
   src = "";

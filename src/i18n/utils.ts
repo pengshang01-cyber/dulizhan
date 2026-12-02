@@ -1,6 +1,6 @@
-import en from "./en.json";
-import zh from "./zh.json";
-import { confirmedText } from "../lib/placeholders";
+import en from "./en.json" with { type: "json" };
+import zh from "./zh.json" with { type: "json" };
+import { confirmedText } from "../lib/placeholders.ts";
 
 export type Locale = "en" | "zh";
 export interface LocalizedValue {
