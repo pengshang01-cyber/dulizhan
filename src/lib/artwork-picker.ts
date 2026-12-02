@@ -44,12 +44,13 @@ export function artworkPicker(
       seq = ++thumbVersion;
     if (!current || wrapper.hidden) return;
     const first = Math.floor(((selected ?? 1) - 1) / 6) * 6 + 1;
-    thumbs.replaceChildren();
+    const buttons = document.createDocumentFragment();
     for (let n = first; n <= Math.min(first + 5, current.pages); n++) {
       const c = await current.thumbnail(n).catch(() => undefined);
       if (seq !== thumbVersion || current !== pdf) return;
       const btn = document.createElement("button");
       btn.type = "button";
+      btn.dataset.pageNumber = String(n);
       btn.setAttribute("aria-pressed", String(n === selected));
       btn.setAttribute("aria-label", label("page", { n }));
       if (c) btn.append(c);
@@ -58,8 +59,18 @@ export function artworkPicker(
         select.value = String(n);
         select.dispatchEvent(new Event("change"));
       };
-      thumbs.append(btn);
+      buttons.append(btn);
     }
+    const focused = document.activeElement;
+    const page =
+      focused instanceof HTMLButtonElement && thumbs.contains(focused)
+        ? focused.dataset.pageNumber
+        : undefined;
+    thumbs.replaceChildren(buttons);
+    if (page)
+      thumbs
+        .querySelector<HTMLButtonElement>(`[data-page-number="${page}"]`)
+        ?.focus({ preventScroll: true });
   }
   function render(width: number, force = false) {
     const doc = pdf,
