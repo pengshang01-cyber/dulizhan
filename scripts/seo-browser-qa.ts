@@ -123,6 +123,11 @@ export async function verifySeoBrowser(destination: URL) {
         await page.keyboard.press("Escape");
       }
       await page.goto(origin + path + "/products/");
+      await page.waitForFunction(() =>
+        Boolean(
+          (window as unknown as { __m6GoogleStub?: boolean }).__m6GoogleStub,
+        ),
+      );
       // 目录入口在 M26 上线。此处检验同一 data-track 约定，不下载文件。
       await page.evaluate(() => {
         const link = document.createElement("a");
@@ -132,11 +137,6 @@ export async function verifySeoBrowser(destination: URL) {
         link.click();
         link.remove();
       });
-      await page.waitForFunction(() =>
-        Boolean(
-          (window as unknown as { __m6GoogleStub?: boolean }).__m6GoogleStub,
-        ),
-      );
       const add = page.locator("[data-inquiry-slug]").first();
       await add.click();
       await page.waitForFunction(
@@ -180,6 +180,7 @@ export async function verifySeoBrowser(destination: URL) {
       );
       await page.goto(
         origin + path + "/contact/?from=inquiry&utm_source=m6-test",
+        { waitUntil: "domcontentloaded" },
       );
       const form = page.locator("[data-inquiry-form]");
       await form.locator("[data-form-submit]").click();
