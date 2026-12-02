@@ -33,7 +33,7 @@ const replyTime = confirmedLocalized(site.replyTime, locale);
     <div class="mt-8 max-w-2xl rounded-panel border border-line bg-white p-6 sm:p-8">
       {replyTime && (
         <div>
-          <h2 class="text-xs font-bold tracking-[0.12em] text-ink-soft uppercase">
+          <h2 class="text-xs font-bold tracking-[0.12em] text-muted uppercase">
             {t("thankYou.replyTime", locale)}
           </h2>
           <p class="mt-3 text-lg leading-relaxed">{replyTime}</p>
@@ -72,3 +72,9 @@ const replyTime = confirmedLocalized(site.replyTime, locale);
     </section>
   )}
 </BaseLayout>
+
+<style>
+  h2.text-muted {
+    color: var(--color-ink-soft);
+  }
+</style>
