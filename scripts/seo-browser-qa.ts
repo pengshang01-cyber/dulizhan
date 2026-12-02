@@ -159,7 +159,7 @@ export async function verifySeoBrowser(destination: URL) {
       const form = page.locator("[data-inquiry-form]");
       await form.locator("[data-form-submit]").click();
       await form
-        .locator('[data-field-error="name"]')
+        .locator('[data-field-error="email"]')
         .waitFor({ state: "visible" });
       assert.equal(
         events.filter((entry) => entry[1] === "generate_lead").length,

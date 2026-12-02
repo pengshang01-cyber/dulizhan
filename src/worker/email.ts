@@ -142,9 +142,11 @@ export function buildInquiryEmail(
       ? rolledRimCategory.label[data.locale]
       : id,
   );
-  const country =
-    new Intl.DisplayNames([data.locale], { type: "region" }).of(data.country) ??
-    data.country;
+  const country = data.country
+    ? (new Intl.DisplayNames([data.locale], { type: "region" }).of(
+        data.country,
+      ) ?? data.country)
+    : copy.none;
   const quantityRanges: Record<string, string> = {
     "under-10000": "< 10,000",
     "10000-49999": "10,000–49,999",
@@ -155,7 +157,7 @@ export function buildInquiryEmail(
     [copy.name, data.name],
     [copy.email, data.email],
     [copy.company, data.company],
-    [copy.country, `${country} (${data.country})`],
+    [copy.country, data.country ? `${country} (${data.country})` : copy.none],
     [copy.phone, data.phone],
     [copy.wechatId, data.wechatId],
     [
@@ -180,7 +182,7 @@ export function buildInquiryEmail(
   ]).size;
   // 即使以后放宽字段校验，也不允许用户换行进入邮件主题。
   const subject =
-    `${copy.subject}${data.company || data.name} - ${country} - ${count}`.replace(
+    `${copy.subject}${data.company || data.name || data.email} - ${country} - ${count}`.replace(
       /[\r\n]/g,
       " ",
     );
