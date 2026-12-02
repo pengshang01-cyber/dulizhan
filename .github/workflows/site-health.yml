@@ -4,8 +4,6 @@ on:
   schedule:
     - cron: "17 2 * * 1"
   workflow_dispatch:
-  pull_request:
-    types: [ready_for_review]
 
 permissions:
   contents: read
@@ -17,21 +15,12 @@ concurrency:
 
 jobs:
   live:
-    if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository && github.head_ref == 'm22-1-weekly-check'
-    strategy:
-      fail-fast: false
-      matrix:
-        kind: [normal, drill]
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - name: 仅在测试机增加一个不存在的分类
-        if: matrix.kind == 'drill'
-        run: |
-          printf '%s\n' '{"category":"weekly-check-exercise-m22-1.json"}' > src/content/products/health-check-exercise.json
       - name: 检查网站、询盘入口和证书
         timeout-minutes: 20
         run: python3 scripts/site_health.py "$RUNNER_TEMP/site-health.md"
@@ -46,15 +35,14 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
-          ISSUE_TITLE: ${{ matrix.kind == 'drill' && '【演练】网站体检发现测试链接无法打开（M22.1）' || '网站体检发现问题，请检查' }}
         run: |
           report="$RUNNER_TEMP/site-health.md"
           if [ ! -s "$report" ]; then
             echo '网站体检没有跑完。请打开下面的运行记录，修复第一个报错的步骤后重新运行。' > "$report"
           fi
           printf '\n[本次运行记录](%s/%s/actions/runs/%s)\n' "$GITHUB_SERVER_URL" "$GH_REPO" "$GITHUB_RUN_ID" >> "$report"
-          title="$ISSUE_TITLE"
-          issue=$(gh issue list --state open --search "\"$title\" in:title" --json title,number | jq -r --arg title "$title" 'map(select(.title == $title)) | first | .number // empty')
+          title='网站体检发现问题，请检查'
+          issue=$(gh issue list --state open --search "\"$title\" in:title" --json title,number --jq 'map(select(.title == "网站体检发现问题，请检查")) | first | .number // empty')
           if [ -n "$issue" ]; then
             gh issue edit "$issue" --body-file "$report"
           else
