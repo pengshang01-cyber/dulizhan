@@ -38,3 +38,5 @@
 - M24.1 已合并。工厂拍摄期间按 M22、M23、M25、M26、M27、M28 分别交付；每项结果以对应的 docs/reviews 报告为准。
 
 - M31 已开 [PR #46](https://github.com/pengshang01-cyber/dulizhan/pull/46)，工厂可用 [总览和精修清单](../reviews/M31.md) 核对各规格。
+
+- M31.1 已在同一个 PR #46 提供纸托、圆形淋膜杯、圆形卷口杯的[七款样板照片对照](../reviews/M31.1/samples.md)。124 个规格的用褶数、尺寸和估算依据见[审核报告](../reviews/M31.md#m311-按褶数重建)。
