@@ -1,4 +1,8 @@
 {
+  "model.measuredFolds": "{count} 道褶",
+  "model.usualFolds": "常用约 {count} 道褶",
+  "model.estimatedFolds": "暂估 {count} 道褶",
+  "model.estimatedMouth": "杯口大小为估算",
   "model.catalogTitle": "按规格看模型",
   "model.catalogNote": "3D 示意模型，按规格尺寸生成，细节以实物为准。",
   "model.forReview": "工厂审核 · 此款外形待确认",

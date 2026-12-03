@@ -12,6 +12,12 @@ type Variant = CatalogVariant & {
   row: number;
   estimated: string[];
   missing: string[];
+  pleatPlan?: {
+    count: number;
+    group: string;
+    sourceKind: string;
+    hasSizeEvidence: boolean;
+  };
   grammageGsm: number | string | null;
 };
 const dir = "data/product-specs/catalog";
@@ -31,7 +37,31 @@ describe("工厂逐规格确认表", () => {
     );
     expect(docs).toHaveLength(123);
     expect(docs.some((d) => d.slug === "window-cake-boxes")).toBe(false);
-    expect(sizes.filter((v) => v.modelLevel === "refined")).toHaveLength(3);
+    expect(
+      sizes.filter((v) => !v.url.startsWith("/models/catalog/")),
+    ).toHaveLength(3);
+  });
+  it("七个样板采用工厂给的褶数，缺口径的样板保留标准档", () => {
+    for (const [row, count, level] of [
+      [22, 40, "standard"],
+      [79, 30, "standard"],
+      [116, 13, "refined"],
+      [117, 18, "refined"],
+      [118, 24, "refined"],
+      [119, 24, "refined"],
+      [121, 29, "refined"],
+    ] as const) {
+      const v = sizes.find((s) => s.row === row)!;
+      expect(v.pleatPlan?.count).toBe(count);
+      expect(v.modelLevel).toBe(level);
+    }
+    for (const v of sizes.filter((s) => s.pleatPlan)) {
+      expect(v.modelLevel).not.toBe("rough");
+      if (["nearest-base", "missing-base"].includes(v.pleatPlan!.sourceKind)) {
+        expect(v.modelLevel).toBe("standard");
+        expect(v.missing).toContain("请数一下褶子");
+      }
+    }
   });
   it("表上的材料和克重逐项一致，空白不会变成范围", async () => {
     const byRow = new Map((await factoryRows(".")).map((r) => [r.row, r]));
@@ -49,17 +79,27 @@ describe("工厂逐规格确认表", () => {
       }
     }
   });
-  it("粗模列明缺什么，公开只显示标准模，预览单独打开", () => {
+  it("粗模列明缺什么，公开显示标准和精修规格，预览单独打开", () => {
     for (const v of sizes.filter((v) => v.modelLevel === "rough")) {
       expect(v.missing.length).toBeGreaterThan(0);
       expect(v.estimated.length).toBeGreaterThan(0);
     }
-    expect(
-      catalogChoices(sizes).every((v) => v.modelLevel === "standard"),
-    ).toBe(true);
-    expect(catalogChoices(sizes, true)).toEqual(
-      catalogChoices(sizes, false, true),
+    expect(catalogChoices(sizes)).toEqual(
+      sizes.filter(
+        (v) =>
+          v.modelLevel !== "rough" &&
+          v.pleatPlan?.hasSizeEvidence !== false &&
+          v.url.startsWith("/models/catalog/"),
+      ),
     );
+    expect(catalogChoices(sizes, false, true)).toEqual(
+      sizes.filter((v) => v.url.startsWith("/models/catalog/")),
+    );
+    expect(
+      catalogChoices(sizes, true).filter(
+        (v) => v.pleatPlan?.hasSizeEvidence === false,
+      ),
+    ).toEqual([]);
     expect(
       reviewBuild({
         WORKERS_CI_BRANCH: "main",
@@ -73,11 +113,17 @@ describe("工厂逐规格确认表", () => {
     for (const v of sizes) {
       const buf = readFileSync("public" + v.url);
       expect(buf.toString("utf8", 0, 4)).toBe("glTF");
-      if (v.modelLevel === "refined") {
-        expect(v.url).not.toContain("/catalog/");
+      if (!v.url.startsWith("/models/catalog/")) {
+        expect(v.modelLevel).toBe("refined");
         continue;
       }
-      expect(buf.length).toBeLessThanOrEqual(400000);
+      const limit =
+        v.pleatPlan?.group === "liner"
+          ? 1_500_000
+          : v.pleatPlan
+            ? 1_000_000
+            : 400_000;
+      expect(buf.length).toBeLessThanOrEqual(limit);
       const doc = JSON.parse(
         buf.toString("utf8", 20, 20 + buf.readUInt32LE(12)),
       );
@@ -88,7 +134,12 @@ describe("工厂逐规格确认表", () => {
   it("解开交付的标准模型逐个比对杯口、杯底、高或纸张长宽，误差不超过一毫米", async () => {
     const errors = await Promise.all(
       sizes
-        .filter((v) => v.modelLevel === "standard")
+        .filter(
+          (v) =>
+            v.url.startsWith("/models/catalog/") &&
+            v.modelLevel !== "rough" &&
+            v.pleatPlan?.hasSizeEvidence !== false,
+        )
         .map((v) =>
           standardErrors(v as Variant & Parameters<typeof standardErrors>[0]),
         ),

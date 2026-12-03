@@ -8,11 +8,35 @@ import { applyConfirmed } from "./confirmed-materials.ts";
 import { compressModel } from "../blender/compress.ts";
 const root = fileURLToPath(new URL("../../", import.meta.url)),
   work = join(root, "data-import/local/series");
+const args = process.argv.slice(2);
+const rowsArg = args.find((arg) => /^--rows=\d+(,\d+)*$/.test(arg));
+const pleatsOnly = args.includes("--pleats");
+if (args.length && !(args.length === 1 && (rowsArg || pleatsOnly)))
+  throw Error("请选择 --rows=行号,行号 或 --pleats。");
+const rows = rowsArg
+  ? new Set(rowsArg.slice("--rows=".length).split(",").map(Number))
+  : undefined;
+const subset = !!rows || pleatsOnly;
 await mkdir(work, { recursive: true });
-await writeFile(
-  join(work, "catalog-rows.json"),
-  JSON.stringify(await applyConfirmed(root)),
-);
+if (!subset)
+  await writeFile(
+    join(work, "catalog-rows.json"),
+    JSON.stringify(await applyConfirmed(root)),
+  );
+if (subset) {
+  const index = JSON.parse(
+    await readFile(join(work, "m31-index.json"), "utf8"),
+  ) as {
+    variants: { row: number; pleatPlan?: object }[];
+  }[];
+  const covered = new Set(
+    index.flatMap((p) =>
+      p.variants.filter((v) => v.pleatPlan).map((v) => v.row),
+    ),
+  );
+  if (!covered.size || (rows && [...rows].some((row) => !covered.has(row))))
+    throw Error("请先按本轮褶数生成所选规格的数据，再生成模型。");
+}
 let exe = process.env.BLENDER_PATH;
 if (!exe && process.platform === "win32") {
   const dir = join(
@@ -52,6 +76,8 @@ const run = spawnSync(
       BLENDER_USER_RESOURCES: join(work, "blender-settings"),
       PYTHONDONTWRITEBYTECODE: "1",
       PYTHONUTF8: "1",
+      M311_SELECTED_ROWS: rows ? [...rows].join(",") : "",
+      M311_PLEATS_ONLY: pleatsOnly ? "1" : "",
     },
   },
 );
@@ -61,28 +87,44 @@ const records = JSON.parse(
   await readFile(join(work, "m31-index.json"), "utf8"),
 ) as {
   slug: string;
-  variants: { row: number; id: string; modelLevel: string; url: string }[];
+  variants: {
+    row: number;
+    id: string;
+    url: string;
+    pleatPlan?: { group: string };
+  }[];
 }[];
 let count = 0,
   bytes = 0;
 for (const p of records) {
-  for (const path of [
-    join(root, "data/product-specs/catalog", p.slug + ".json"),
-    join(root, "data/product-specs", p.slug + ".json"),
-  ]) {
-    if (existsSync(path))
-      await writeFile(
-        path,
-        await format(await readFile(path, "utf8"), { filepath: path }),
-      );
-  }
+  if (!subset)
+    for (const path of [
+      join(root, "data/product-specs/catalog", p.slug + ".json"),
+      join(root, "data/product-specs", p.slug + ".json"),
+    ]) {
+      if (existsSync(path))
+        await writeFile(
+          path,
+          await format(await readFile(path, "utf8"), { filepath: path }),
+        );
+    }
   for (const v of p.variants) {
-    if (v.modelLevel === "refined") continue;
+    if (
+      (rows && !rows.has(v.row)) ||
+      (pleatsOnly && !v.pleatPlan) ||
+      !v.url.startsWith("/models/catalog/")
+    )
+      continue;
     const out = join(root, "public", v.url),
       raw = await readFile(join(work, "raw-models", p.slug, v.id + ".glb"));
     const data = await compressModel(raw);
-    if (data.length > 400000)
-      throw Error("模型超过 400 KB：" + p.slug + "/" + v.id);
+    const limit = v.pleatPlan
+      ? v.pleatPlan.group === "liner"
+        ? 1500000
+        : 1000000
+      : 400000;
+    if (data.length > limit)
+      throw Error(`模型超过 ${limit / 1000} KB：${p.slug}/${v.id}`);
     await mkdir(dirname(out), { recursive: true });
     await writeFile(out, data);
     count++;

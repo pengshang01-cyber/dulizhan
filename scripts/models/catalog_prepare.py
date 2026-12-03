@@ -2,6 +2,7 @@
 from pathlib import Path
 from collections import defaultdict, Counter
 import json
+import os
 from catalog_shapes import FAMILIES, family, make_variant, appearance
 
 ROOT=Path(__file__).resolve().parents[2]
@@ -12,11 +13,19 @@ def read(path):
     return json.loads(path.read_text(encoding="utf-8-sig"))
 
 def save(path,value):
+    if path.exists() and read(path)==value:
+        return
     path.parent.mkdir(parents=True,exist_ok=True)
     path.write_text(json.dumps(value,ensure_ascii=False,indent=2)+"\n",encoding="utf8")
 
 def prepare():
+    # 样板只更新指定行；单独核对全表时只在不入库的工作目录写出方案。
+    plan_only=os.environ.get("M311_PLAN_ONLY")=="1"
+    requested=os.environ.get("M311_PILOT_ROWS","")
+    pilot_rows={int(value) for value in requested.split(",")} if requested and not plan_only else set()
     rows=read(WORK/"catalog-rows.json")
+    if pilot_rows.difference(row["row"] for row in rows):
+        raise ValueError("样板行号不在工厂确认表内")
     groups=defaultdict(list)
     for row in rows:
         groups[row["name"]].append(row)
@@ -31,22 +40,31 @@ def prepare():
         f=family(cat,slug)
         variants=[]
         ids=set()
+        out=OUTPUT/(slug+".json")
+        existing={v["row"]:v for v in read(out)["variants"]} if pilot_rows and out.exists() else {}
         for row,size in zip(source,p["sizes"],strict=True):
-            v=make_variant(row,p,size,f)
+            selected=not pilot_rows or row["row"] in pilot_rows
+            if not selected and row["row"] in existing:
+                v=existing[row["row"]]
+                variants.append(v)
+                ids.add(v["id"])
+                continue
+            v=make_variant(row,p,size,f,rebuild_pleats=selected)
             if v["id"] in ids:
                 v["id"]+="-row-"+str(row["row"])
             ids.add(v["id"])
-            refined=v["modelLevel"]=="refined"
-            v["url"]=f"/models/{'' if refined else 'catalog/'}{slug}/{v['id']}.glb"
+            stock=row["refined"]
+            v["url"]=f"/models/{'' if stock else 'catalog/'}{slug}/{v['id']}.glb"
             variants.append(v)
         record={"slug":slug,"product":p["title"],"category":cat,"categoryName":source[0]["category"],
             "published":not p.get("draft",False),"family":f,"familyName":FAMILIES[f],
             "source":"data-import/confirmed-materials-2026-12.xlsx · 产品规格","material":source[0]["material"],
             "appearance":appearance(p,source[0]),"variants":variants}
-        save(OUTPUT/(slug+".json"),record)
+        if not plan_only and (not pilot_rows or any(v["row"] in pilot_rows for v in variants)):
+            save(out,record)
         records.append(record)
         tech=ROOT/"data/product-specs"/(slug+".json")
-        if tech.exists():
+        if tech.exists() and not plan_only and not pilot_rows:
             detail=read(tech)
             for spec in detail["variants"]:
                 at=next(r for r in source if spec["label"]["zh"]==r["size"])
@@ -66,7 +84,7 @@ def prepare():
     result=Counter(v["modelLevel"] for r in records for v in r["variants"])
     if sum(result.values())!=len(rows):
         raise ValueError("规格没对齐")
-    save(WORK/"m31-index.json",records)
+    save(WORK/("m311-plan.json" if plan_only else "m31-index.json"),records)
     print(dict(result),len(records),len({r["family"] for r in records}))
 if __name__=="__main__":
     prepare()

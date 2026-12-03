@@ -2,6 +2,14 @@ export type CatalogVariant = {
   id: string;
   label: { en: string; zh: string };
   url: string;
+  pleatPlan?: {
+    hasSizeEvidence: boolean;
+    count: number;
+    sourceKind: string;
+    group: string;
+  };
+  form?: string;
+  listedMm?: { topDiameter?: number };
   modelLevel: "rough" | "standard" | "refined";
 };
 export function catalogChoices(
@@ -11,7 +19,9 @@ export function catalogChoices(
 ) {
   return variants.filter(
     (v) =>
-      v.modelLevel === "standard" ||
+      (v.modelLevel === "standard" &&
+        (v.pleatPlan?.hasSizeEvidence !== false || review)) ||
+      (v.modelLevel === "refined" && v.url.startsWith("/models/catalog/")) ||
       (v.modelLevel === "rough" && (showRough || review)),
   );
 }

@@ -1,11 +1,13 @@
 """按各家族共用的成型方式造网格。坐标在计算时为毫米，写入 Blender 时为米。"""
 from pathlib import Path
 from math import sin,cos,pi,hypot
-import json,bpy
+import json,os,sys,bpy
 
 ROOT=Path(__file__).resolve().parents[2]
 TEMP=ROOT/"data-import/local/series"
 TAU=2*pi
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from folded_catalog_mesh import add_grain_uv, paper_grain, pleated_mesh
 
 def boundary(form,s,angle,rx,ry):
     """每个角和四个轴向极值都落在采样点上。"""
@@ -150,7 +152,7 @@ def srgb(value):
     x=value/255
     return x/12.92 if x<=.04045 else ((x+.055)/1.055)**2.4
 
-def material(record,side):
+def material(record,side,grain=None):
     app=record["appearance"]
     raw=app[side].lstrip("#")
     rgba=[srgb(int(raw[i:i+2],16)) for i in (0,2,4)]+[1]
@@ -166,18 +168,43 @@ def material(record,side):
     if clear or app["finish"]=="translucent":
         mat.surface_render_method="BLENDED"
     mat.use_backface_culling=False
+    if grain is not None:
+        if app["finish"]=="coated":
+            bs.inputs["Roughness"].default_value=.245 if side=="outside" else .165
+            bs.inputs["Coat Weight"].default_value=.68 if side=="outside" else .84
+            bs.inputs["Coat Roughness"].default_value=.17 if side=="outside" else .105
+        texture=mat.node_tree.nodes.new("ShaderNodeTexImage")
+        texture.image=grain
+        normal=mat.node_tree.nodes.new("ShaderNodeNormalMap")
+        normal.inputs["Strength"].default_value=.15 if app["finish"]=="coated" else .24
+        mat.node_tree.links.new(texture.outputs["Color"],normal.inputs["Color"])
+        mat.node_tree.links.new(normal.outputs["Normal"],bs.inputs["Normal"])
+        mat.use_backface_culling=True
     return mat
 
 def build():
     records=json.loads((TEMP/"m31-index.json").read_text(encoding="utf8"))
     audit=[]
     bpy.ops.wm.read_factory_settings(use_empty=True)
+    selected={int(row) for row in os.environ.get("M311_SELECTED_ROWS","").split(",") if row}
+    pleats_only=os.environ.get("M311_PLEATS_ONLY")=="1"
+    grain_file=TEMP/"m311-paper-grain.png"
+    paper_grain(grain_file)
+    grain=bpy.data.images.load(str(grain_file))
+    grain.colorspace_settings.name="Non-Color"
     for rec in records:
-        mats=[material(rec,s) for s in ("outside","inside")]
+        material_sets={}
         for v in rec["variants"]:
-            if v["modelLevel"]=="refined":
+            if selected and v["row"] not in selected or not v["url"].startswith("/models/catalog/"):
                 continue
-            m=rings(v,rec["family"] in ("sheets","boards"))
+            folded=bool(v.get("pleatPlan"))
+            if pleats_only and not folded:
+                continue
+            if folded not in material_sets:
+                material_sets[folded]=[material(rec,s,grain if folded else None) for s in ("outside","inside")]
+            mats=material_sets[folded]
+            metallic_lining=rec["appearance"]["insideMetallic"] and not rec["appearance"]["outsideMetallic"]
+            m=pleated_mesh(v,Mesh,boundary,metallic_lining) if folded else rings(v,rec["family"] in ("sheets","boards"))
             mesh=bpy.data.meshes.new("paper")
             mesh.from_pydata(m.verts,[],m.faces)
             mesh.update()
@@ -187,26 +214,37 @@ def build():
                 mesh.materials.append(mat)
             for face,index in zip(mesh.polygons,m.materials):
                 face.material_index=index
+                if folded:
+                    face.use_smooth=face.index in m.smooth
+            if folded:
+                add_grain_uv(mesh,v["modelMm"]["height"]/1000)
             dest=TEMP/"raw-models"/rec["slug"]/(v["id"]+".glb")
             dest.parent.mkdir(parents=True,exist_ok=True)
-            bpy.ops.export_scene.gltf(filepath=str(dest),export_format="GLB",export_yup=True,export_texcoords=False,export_cameras=False,export_animations=False,export_extras=False)
+            bpy.ops.export_scene.gltf(filepath=str(dest),export_format="GLB",export_yup=True,export_texcoords=folded,export_cameras=False,export_animations=False,export_extras=False)
             axes=list(zip(*m.verts))
             bounds=[round((max(a)-min(a))*1000,3) for a in axes]
             d=v["modelMm"]
             expected=[max(d["baseX"],d["topX"]),max(d["baseY"],d["topY"]),d["height"]]
             error=max(abs(a-b) for a,b in zip(bounds,expected))
-            if v["modelLevel"]=="standard" and error>1:
+            if (folded or v["modelLevel"]=="standard") and error>1:
                 raise ValueError((rec["slug"],v["id"],bounds,expected))
             audit.append({"row":v["row"],"bounds":bounds,"errorMm":round(error,3)})
             bpy.data.objects.remove(obj,do_unlink=True)
             bpy.data.meshes.remove(mesh)
-        for mat in mats:
-            bpy.data.materials.remove(mat)
-    (TEMP/"model-bounds.json").write_text(json.dumps(audit),encoding="utf8")
+        for mats in material_sets.values():
+            for mat in mats:
+                bpy.data.materials.remove(mat)
+    bounds_path=TEMP/"model-bounds.json"
+    if (selected or pleats_only) and bounds_path.exists():
+        by_row={r["row"]:r for r in json.loads(bounds_path.read_text(encoding="utf8"))}
+        by_row.update({r["row"]:r for r in audit})
+        bounds_path.write_text(json.dumps(sorted(by_row.values(),key=lambda r:r["row"])),encoding="utf8")
+    else:
+        bounds_path.write_text(json.dumps(audit),encoding="utf8")
     print("M31 Blender exports:",len(audit))
 if __name__=="__main__":
-    import sys
     sys.path.insert(0,str(ROOT/"scripts/models"))
-    from catalog_prepare import prepare
-    prepare()
+    if not os.environ.get("M311_SELECTED_ROWS") and os.environ.get("M311_PLEATS_ONLY")!="1":
+        from catalog_prepare import prepare
+        prepare()
     build()

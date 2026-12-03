@@ -294,7 +294,7 @@
         "zh": "11 cm 展开规格"
       },
       "row": 22,
-      "modelLevel": "rough",
+      "modelLevel": "standard",
       "listedMm": {
         "baseDiameter": 50.0,
         "height": 30.0
@@ -307,17 +307,27 @@
       "modelMm": {
         "baseX": 50.0,
         "baseY": 50.0,
-        "topX": 69.0,
-        "topY": 69.0,
+        "topX": 64.615,
+        "topY": 64.615,
         "height": 30.0
       },
-      "pleats": 24,
+      "pleats": 40,
       "rimMm": 0,
-      "missing": ["请量杯口直径", "请数褶子并拍杯口和侧面的样子"],
+      "missing": ["请量杯口直径", "请拍一张能看清杯口和侧面褶子的近照"],
       "estimated": [
-        "图中采用的底、口、高分别是 50×50、69×69、30 mm；只把工厂表列出的数当作已量值",
-        "周向暂画 24 道折或花瓣"
+        "杯口未量，暂按 5039 侧壁向外张开的角度画成 64.615 mm。",
+        "褶子压下去多深尚未测量，按 5039 的比例并区分薄纸托、淋膜杯和卷口杯。"
       ],
+      "pleatPlan": {
+        "group": "liner",
+        "count": 40,
+        "sourceKind": "factory-family",
+        "factorySource": "工厂 2026-12-03 口头确认",
+        "basis": "工厂给的常见范围是 38–40 道，这次按 40 道画。",
+        "referenceSpec": null,
+        "stockModel": false,
+        "hasSizeEvidence": true
+      },
       "url": "/models/catalog/greaseproof-cupcake-liners/11-cm-blank.glb"
     },
     {

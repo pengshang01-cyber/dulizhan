@@ -17,6 +17,22 @@ const files = import.meta.glob<{ default: { variants: CatalogVariant[] } }>(
 );
 const page = files["../../data/product-specs/catalog/" + slug + ".json"];
 const variants = page ? (await page()).default.variants : [];
+function sizeLabel(v: CatalogVariant) {
+  const parts = [v.label[locale] || v.label.en];
+  if (v.pleatPlan) {
+    const { count, sourceKind } = v.pleatPlan;
+    const label =
+      sourceKind === "factory-spec"
+        ? "model.measuredFolds"
+        : sourceKind === "factory-family"
+          ? "model.usualFolds"
+          : "model.estimatedFolds";
+    parts.push(t(label, locale, { count }));
+    if (v.form === "round" && !v.listedMm?.topDiameter)
+      parts.push(t("model.estimatedMouth", locale));
+  }
+  return parts.join(" · ");
+}
 const available = catalogChoices(variants, showRough);
 const pending = reviewBuild(process.env)
   ? catalogChoices(variants, true, true).filter((v) => !available.includes(v))
@@ -33,7 +49,7 @@ const pending = reviewBuild(process.env)
         ? JSON.stringify(
             pending.map((v) => ({
               id: v.id,
-              label: v.label[locale],
+              label: sizeLabel(v),
               url: v.url,
             })),
           )
@@ -59,7 +75,7 @@ const pending = reviewBuild(process.env)
           class="max-w-full border border-line bg-white px-2 py-2"
         >
           {available.map((v) => (
-            <option value={v.url}>{v.label[locale] || v.label.en}</option>
+            <option value={v.url}>{sizeLabel(v)}</option>
           ))}
         </select>
       </label>

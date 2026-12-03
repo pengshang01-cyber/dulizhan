@@ -1,4 +1,8 @@
 {
+  "model.measuredFolds": "{count} pleats",
+  "model.usualFolds": "Usually about {count} pleats",
+  "model.estimatedFolds": "Estimated {count} pleats",
+  "model.estimatedMouth": "Estimated opening",
   "model.catalogTitle": "Model by size",
   "model.catalogNote": "Illustrative 3D model generated from listed dimensions. See a physical sample for details.",
   "model.forReview": "Factory review · Unconfirmed shape",

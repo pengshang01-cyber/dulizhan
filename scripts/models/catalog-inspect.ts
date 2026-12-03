@@ -11,6 +11,7 @@ type RecordGeometry = {
     height: number;
   };
   listedMm: Record<string, number>;
+  pleatPlan?: { group: string };
 };
 type Doc = {
   bufferViews: {
@@ -61,13 +62,24 @@ export async function standardErrors(v: RecordGeometry) {
         coords[i + 2]! * 1000,
       ]);
   }
-  const span = (pts: number[][], axis: number) =>
-    Math.max(...pts.map((p) => p[axis]!)) -
-    Math.min(...pts.map((p) => p[axis]!));
-  const low = Math.min(...points.map((p) => p[1]!)),
-    high = Math.max(...points.map((p) => p[1]!)),
-    base = points.filter((p) => p[1]! <= low + 0.01),
-    top = points.filter((p) => p[1]! >= high - 0.01);
+  function bounds(pts: number[][], axis: number) {
+    let min = Infinity,
+      max = -Infinity;
+    for (const p of pts) {
+      min = Math.min(min, p[axis]!);
+      max = Math.max(max, p[axis]!);
+    }
+    return { min, max };
+  }
+  const span = (pts: number[][], axis: number) => {
+    const { min, max } = bounds(pts, axis);
+    return max - min;
+  };
+  const { min: low, max: high } = bounds(points, 1);
+  // A wavy lip or rolled tube reaches its widest point just below its crest.
+  const mouthDepth = v.pleatPlan ? (high - low) * 0.15 : 0.01;
+  const base = points.filter((p) => p[1]! <= low + 0.01),
+    top = points.filter((p) => p[1]! >= high - mouthDepth);
   const d = v.listedMm,
     checked: [number | undefined, number][] = [
       [d.baseDiameter ?? d.baseLength, span(base, 0)],

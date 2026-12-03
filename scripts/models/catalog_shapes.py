@@ -1,5 +1,6 @@
 """按工厂表逐行取尺寸；成杯尺寸、建模估算和工厂要补的资料分开保存。"""
 import re
+from catalog_pleats import apply_pleats, pleat_group
 
 
 FAMILIES = {
@@ -77,10 +78,11 @@ def appearance(p, row):
             "insideMetallic":metallic,"outsideMetallic":metallic and not any(x in mat for x in ["单面","灰板"]),
             "colorSource":"玫瑰金采用该款已有色块，另一面暂画成素纸，待工厂核对。" if "玫瑰金" in mat else "采用商品现有色块；没有对应色块时按表中材质示意，非印刷色号。"}
 
-def make_variant(row,p,size,f):
+def make_variant(row,p,size,f,rebuild_pleats=True):
     slug=p["slug"]
     values=dimensions(row["dimensions"])
     form=outline(f,slug,row["shape"])
+    group=pleat_group(f,form) if rebuild_pleats else None
     if f=="boards" and "corrugated" in slug and not values:
         form="round"
     if f=="sheets" and form=="rectangle":
@@ -153,11 +155,13 @@ def make_variant(row,p,size,f):
     if f in ("rolled-round","rolled-square") or "rolled-rim" in slug:
         style="rolled"
         rim=round(min(4,2*min(xx,yy)/69),2)
-        pleats=5 if form=="rectangle" and abs(xx-yy)<1 else 4 if form=="rectangle" else max(8,round(24*(bx+xx)/119))
+        if not group:
+            pleats=5 if form=="rectangle" and abs(xx-yy)<1 else 4 if form=="rectangle" else max(8,round(24*(bx+xx)/119))
         gap("请数褶子、量卷边宽度并拍侧面")
     elif f in ("pleated","air-fryer","basque","pet-inserts","coated") or any(k in slug for k in ("fluted","muffin","greaseproof-round-baking","scalloped-rim")):
         style="fluted"
-        pleats=max(8,min(72,round(24*min(bx,by)/50)))
+        if not group:
+            pleats=max(8,min(72,round(24*min(bx,by)/50)))
         gap("请数褶子并拍杯口和侧面的样子")
     if f=="petals" or f=="scalloped":
         style="petal" if f=="petals" else "scallop"
@@ -204,6 +208,7 @@ def make_variant(row,p,size,f):
             assumed.append("转角半径仅作外形示意")
         if style=="lid":
             assumed.append("盖顶暂按裙边的 80% 收窄，卡扣未量")
-    return {"id":size_id,"label":name,"row":row["row"],"modelLevel":level,"listedMm":measured,"dimensionsText":row["dimensions"],
+    variant={"id":size_id,"label":name,"row":row["row"],"modelLevel":level,"listedMm":measured,"dimensionsText":row["dimensions"],
             "grammageGsm":row["grade"],"thickness":row["thickness"],"form":form,"style":style,"modelMm":dims,"pleats":pleats if level!="refined" else None,
             "rimMm":rim if level!="refined" else None,"missing":[] if level=="refined" else gaps,"estimated":[] if level=="refined" else assumed}
+    return apply_pleats(variant,group,bool(row["refined"])) if group else variant
