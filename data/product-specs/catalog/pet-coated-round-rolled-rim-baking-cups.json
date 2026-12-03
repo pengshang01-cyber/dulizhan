@@ -30,7 +30,7 @@
         "zh": "2525"
       },
       "row": 115,
-      "modelLevel": "rough",
+      "modelLevel": "standard",
       "listedMm": {
         "baseDiameter": 25.0,
         "topDiameter": 35.0,
@@ -48,14 +48,28 @@
         "topY": 35.0,
         "height": 25.0
       },
-      "pleats": 12,
+      "pleats": 13,
       "rimMm": 1.01,
-      "missing": ["请数褶子、量卷边宽度并拍侧面"],
-      "estimated": [
-        "图中采用的底、口、高分别是 25×25、35×35、25 mm；只把工厂表列出的数当作已量值",
-        "周向暂画 12 道折或花瓣",
-        "卷边宽暂按 1.01 mm"
+      "missing": [
+        "请数一下褶子",
+        "请量一下卷边有多宽",
+        "请拍一张能看清杯口和侧面褶子的近照"
       ],
+      "estimated": [
+        "底径 25 mm 最接近 3830 的 38 mm，暂借它的褶数。",
+        "褶子压下去多深尚未测量，按 5039 的比例并区分薄纸托、淋膜杯和卷口杯。",
+        "卷边暂按 5039 的宽度等比画成 1.01 mm。"
+      ],
+      "pleatPlan": {
+        "group": "rolled",
+        "count": 13,
+        "sourceKind": "nearest-base",
+        "factorySource": "工厂 2026-12-03 口头确认",
+        "basis": "底径 25 mm 最接近 3830 的 38 mm，暂借它的褶数。",
+        "referenceSpec": "3830",
+        "stockModel": false,
+        "hasSizeEvidence": true
+      },
       "url": "/models/catalog/pet-coated-round-rolled-rim-baking-cups/2525.glb"
     },
     {
@@ -238,7 +252,7 @@
         "zh": "7540"
       },
       "row": 120,
-      "modelLevel": "rough",
+      "modelLevel": "standard",
       "listedMm": {
         "baseDiameter": 75.0,
         "topDiameter": 90.0,
@@ -256,14 +270,28 @@
         "topY": 90.0,
         "height": 40.0
       },
-      "pleats": 33,
+      "pleats": 29,
       "rimMm": 2.61,
-      "missing": ["请数褶子、量卷边宽度并拍侧面"],
-      "estimated": [
-        "图中采用的底、口、高分别是 75×75、90×90、40 mm；只把工厂表列出的数当作已量值",
-        "周向暂画 33 道折或花瓣",
-        "卷边宽暂按 2.61 mm"
+      "missing": [
+        "请数一下褶子",
+        "请量一下卷边有多宽",
+        "请拍一张能看清杯口和侧面褶子的近照"
       ],
+      "estimated": [
+        "底径 75 mm 最接近 8928 的 89 mm，暂借它的褶数。",
+        "褶子压下去多深尚未测量，按 5039 的比例并区分薄纸托、淋膜杯和卷口杯。",
+        "卷边暂按 5039 的宽度等比画成 2.61 mm。"
+      ],
+      "pleatPlan": {
+        "group": "rolled",
+        "count": 29,
+        "sourceKind": "nearest-base",
+        "factorySource": "工厂 2026-12-03 口头确认",
+        "basis": "底径 75 mm 最接近 8928 的 89 mm，暂借它的褶数。",
+        "referenceSpec": "8928",
+        "stockModel": false,
+        "hasSizeEvidence": true
+      },
       "url": "/models/catalog/pet-coated-round-rolled-rim-baking-cups/7540.glb"
     },
     {

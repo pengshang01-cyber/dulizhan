@@ -30,7 +30,7 @@
         "zh": "11 厘米"
       },
       "row": 69,
-      "modelLevel": "rough",
+      "modelLevel": "standard",
       "listedMm": {},
       "dimensionsText": "",
       "grammageGsm": 38,
@@ -44,18 +44,29 @@
         "topY": 69.0,
         "height": 39.0
       },
-      "pleats": 24,
+      "pleats": 40,
       "rimMm": 0,
       "missing": [
         "请量底径",
         "请量杯口直径",
         "请量总高",
-        "请数褶子并拍杯口和侧面的样子"
+        "请拍一张能看清杯口和侧面褶子的近照"
       ],
       "estimated": [
-        "图中采用的底、口、高分别是 50×50、69×69、39 mm；只把工厂表列出的数当作已量值",
-        "周向暂画 24 道折或花瓣"
+        "杯口未量，暂按 5039 侧壁向外张开的角度画成 69 mm。",
+        "缺成杯尺寸，画图暂借 5039 的底径和高度；不能用这张图判断实物大小。",
+        "褶子压下去多深尚未测量，按 5039 的比例并区分薄纸托、淋膜杯和卷口杯。"
       ],
+      "pleatPlan": {
+        "group": "liner",
+        "count": 40,
+        "sourceKind": "factory-family",
+        "factorySource": "工厂 2026-12-03 口头确认",
+        "basis": "工厂给的常见范围是 38–40 道，这次按 40 道画。",
+        "referenceSpec": null,
+        "stockModel": false,
+        "hasSizeEvidence": false
+      },
       "url": "/models/catalog/colored-tub-packed-cupcake-liners/11-cm.glb"
     }
   ]

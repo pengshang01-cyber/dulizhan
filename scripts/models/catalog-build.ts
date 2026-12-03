@@ -24,11 +24,18 @@ if (!subset)
     JSON.stringify(await applyConfirmed(root)),
   );
 if (subset) {
-  const index = JSON.parse(
-    await readFile(join(work, "m31-index.json"), "utf8"),
-  ) as {
-    variants: { row: number; pleatPlan?: object }[];
-  }[];
+  const catalog = join(root, "data/product-specs/catalog");
+  const index = await Promise.all(
+    (await readdir(catalog))
+      .filter((file) => file.endsWith(".json"))
+      .sort()
+      .map(
+        async (file) =>
+          JSON.parse(await readFile(join(catalog, file), "utf8")) as {
+            variants: { row: number; pleatPlan?: object }[];
+          },
+      ),
+  );
   const covered = new Set(
     index.flatMap((p) =>
       p.variants.filter((v) => v.pleatPlan).map((v) => v.row),
@@ -36,6 +43,7 @@ if (subset) {
   );
   if (!covered.size || (rows && [...rows].some((row) => !covered.has(row))))
     throw Error("请先按本轮褶数生成所选规格的数据，再生成模型。");
+  await writeFile(join(work, "m31-index.json"), JSON.stringify(index));
 }
 let exe = process.env.BLENDER_PATH;
 if (!exe && process.platform === "win32") {

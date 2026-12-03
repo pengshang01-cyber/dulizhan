@@ -30,7 +30,7 @@
         "zh": "6 cm 展开规格"
       },
       "row": 26,
-      "modelLevel": "rough",
+      "modelLevel": "standard",
       "listedMm": {
         "baseDiameter": 25.0,
         "height": 17.5
@@ -43,17 +43,27 @@
       "modelMm": {
         "baseX": 25.0,
         "baseY": 25.0,
-        "topX": 34.5,
-        "topY": 34.5,
+        "topX": 33.526,
+        "topY": 33.526,
         "height": 17.5
       },
-      "pleats": 12,
+      "pleats": 40,
       "rimMm": 0,
-      "missing": ["请量杯口直径", "请数褶子并拍杯口和侧面的样子"],
+      "missing": ["请量杯口直径", "请拍一张能看清杯口和侧面褶子的近照"],
       "estimated": [
-        "图中采用的底、口、高分别是 25×25、34.5×34.5、17.5 mm；只把工厂表列出的数当作已量值",
-        "周向暂画 12 道折或花瓣"
+        "杯口未量，暂按 5039 侧壁向外张开的角度画成 33.526 mm。",
+        "褶子压下去多深尚未测量，按 5039 的比例并区分薄纸托、淋膜杯和卷口杯。"
       ],
+      "pleatPlan": {
+        "group": "liner",
+        "count": 40,
+        "sourceKind": "factory-family",
+        "factorySource": "工厂 2026-12-03 口头确认",
+        "basis": "工厂给的常见范围是 38–40 道，这次按 40 道画。",
+        "referenceSpec": null,
+        "stockModel": false,
+        "hasSizeEvidence": true
+      },
       "url": "/models/catalog/printed-cupcake-liners/6-cm-blank.glb"
     },
     {
@@ -63,7 +73,7 @@
         "zh": "6.5 cm 展开规格"
       },
       "row": 27,
-      "modelLevel": "rough",
+      "modelLevel": "standard",
       "listedMm": {
         "baseDiameter": 25.0,
         "height": 20.0
@@ -76,17 +86,27 @@
       "modelMm": {
         "baseX": 25.0,
         "baseY": 25.0,
-        "topX": 34.5,
-        "topY": 34.5,
+        "topX": 34.744,
+        "topY": 34.744,
         "height": 20.0
       },
-      "pleats": 12,
+      "pleats": 40,
       "rimMm": 0,
-      "missing": ["请量杯口直径", "请数褶子并拍杯口和侧面的样子"],
+      "missing": ["请量杯口直径", "请拍一张能看清杯口和侧面褶子的近照"],
       "estimated": [
-        "图中采用的底、口、高分别是 25×25、34.5×34.5、20 mm；只把工厂表列出的数当作已量值",
-        "周向暂画 12 道折或花瓣"
+        "杯口未量，暂按 5039 侧壁向外张开的角度画成 34.744 mm。",
+        "褶子压下去多深尚未测量，按 5039 的比例并区分薄纸托、淋膜杯和卷口杯。"
       ],
+      "pleatPlan": {
+        "group": "liner",
+        "count": 40,
+        "sourceKind": "factory-family",
+        "factorySource": "工厂 2026-12-03 口头确认",
+        "basis": "工厂给的常见范围是 38–40 道，这次按 40 道画。",
+        "referenceSpec": null,
+        "stockModel": false,
+        "hasSizeEvidence": true
+      },
       "url": "/models/catalog/printed-cupcake-liners/6-5-cm-blank.glb"
     },
     {
@@ -96,7 +116,7 @@
         "zh": "7 cm 展开规格"
       },
       "row": 28,
-      "modelLevel": "rough",
+      "modelLevel": "standard",
       "listedMm": {
         "baseDiameter": 35.0,
         "height": 17.5
@@ -109,17 +129,27 @@
       "modelMm": {
         "baseX": 35.0,
         "baseY": 35.0,
-        "topX": 48.3,
-        "topY": 48.3,
+        "topX": 43.526,
+        "topY": 43.526,
         "height": 17.5
       },
-      "pleats": 17,
+      "pleats": 40,
       "rimMm": 0,
-      "missing": ["请量杯口直径", "请数褶子并拍杯口和侧面的样子"],
+      "missing": ["请量杯口直径", "请拍一张能看清杯口和侧面褶子的近照"],
       "estimated": [
-        "图中采用的底、口、高分别是 35×35、48.3×48.3、17.5 mm；只把工厂表列出的数当作已量值",
-        "周向暂画 17 道折或花瓣"
+        "杯口未量，暂按 5039 侧壁向外张开的角度画成 43.526 mm。",
+        "褶子压下去多深尚未测量，按 5039 的比例并区分薄纸托、淋膜杯和卷口杯。"
       ],
+      "pleatPlan": {
+        "group": "liner",
+        "count": 40,
+        "sourceKind": "factory-family",
+        "factorySource": "工厂 2026-12-03 口头确认",
+        "basis": "工厂给的常见范围是 38–40 道，这次按 40 道画。",
+        "referenceSpec": null,
+        "stockModel": false,
+        "hasSizeEvidence": true
+      },
       "url": "/models/catalog/printed-cupcake-liners/7-cm-blank.glb"
     },
     {
@@ -129,7 +159,7 @@
         "zh": "7.5 cm 展开规格"
       },
       "row": 29,
-      "modelLevel": "rough",
+      "modelLevel": "standard",
       "listedMm": {
         "baseDiameter": 35.0,
         "height": 20.0
@@ -142,17 +172,27 @@
       "modelMm": {
         "baseX": 35.0,
         "baseY": 35.0,
-        "topX": 48.3,
-        "topY": 48.3,
+        "topX": 44.744,
+        "topY": 44.744,
         "height": 20.0
       },
-      "pleats": 17,
+      "pleats": 40,
       "rimMm": 0,
-      "missing": ["请量杯口直径", "请数褶子并拍杯口和侧面的样子"],
+      "missing": ["请量杯口直径", "请拍一张能看清杯口和侧面褶子的近照"],
       "estimated": [
-        "图中采用的底、口、高分别是 35×35、48.3×48.3、20 mm；只把工厂表列出的数当作已量值",
-        "周向暂画 17 道折或花瓣"
+        "杯口未量，暂按 5039 侧壁向外张开的角度画成 44.744 mm。",
+        "褶子压下去多深尚未测量，按 5039 的比例并区分薄纸托、淋膜杯和卷口杯。"
       ],
+      "pleatPlan": {
+        "group": "liner",
+        "count": 40,
+        "sourceKind": "factory-family",
+        "factorySource": "工厂 2026-12-03 口头确认",
+        "basis": "工厂给的常见范围是 38–40 道，这次按 40 道画。",
+        "referenceSpec": null,
+        "stockModel": false,
+        "hasSizeEvidence": true
+      },
       "url": "/models/catalog/printed-cupcake-liners/7-5-cm-blank.glb"
     },
     {
@@ -162,7 +202,7 @@
         "zh": "8 cm 展开规格"
       },
       "row": 30,
-      "modelLevel": "rough",
+      "modelLevel": "standard",
       "listedMm": {
         "baseDiameter": 35.0,
         "height": 22.5
@@ -175,17 +215,27 @@
       "modelMm": {
         "baseX": 35.0,
         "baseY": 35.0,
-        "topX": 48.3,
-        "topY": 48.3,
+        "topX": 45.962,
+        "topY": 45.962,
         "height": 22.5
       },
-      "pleats": 17,
+      "pleats": 40,
       "rimMm": 0,
-      "missing": ["请量杯口直径", "请数褶子并拍杯口和侧面的样子"],
+      "missing": ["请量杯口直径", "请拍一张能看清杯口和侧面褶子的近照"],
       "estimated": [
-        "图中采用的底、口、高分别是 35×35、48.3×48.3、22.5 mm；只把工厂表列出的数当作已量值",
-        "周向暂画 17 道折或花瓣"
+        "杯口未量，暂按 5039 侧壁向外张开的角度画成 45.962 mm。",
+        "褶子压下去多深尚未测量，按 5039 的比例并区分薄纸托、淋膜杯和卷口杯。"
       ],
+      "pleatPlan": {
+        "group": "liner",
+        "count": 40,
+        "sourceKind": "factory-family",
+        "factorySource": "工厂 2026-12-03 口头确认",
+        "basis": "工厂给的常见范围是 38–40 道，这次按 40 道画。",
+        "referenceSpec": null,
+        "stockModel": false,
+        "hasSizeEvidence": true
+      },
       "url": "/models/catalog/printed-cupcake-liners/8-cm-blank.glb"
     },
     {
@@ -195,7 +245,7 @@
         "zh": "9 cm 展开规格"
       },
       "row": 31,
-      "modelLevel": "rough",
+      "modelLevel": "standard",
       "listedMm": {
         "baseDiameter": 40.0,
         "height": 25.0
@@ -208,17 +258,27 @@
       "modelMm": {
         "baseX": 40.0,
         "baseY": 40.0,
-        "topX": 55.2,
-        "topY": 55.2,
+        "topX": 52.179,
+        "topY": 52.179,
         "height": 25.0
       },
-      "pleats": 19,
+      "pleats": 40,
       "rimMm": 0,
-      "missing": ["请量杯口直径", "请数褶子并拍杯口和侧面的样子"],
+      "missing": ["请量杯口直径", "请拍一张能看清杯口和侧面褶子的近照"],
       "estimated": [
-        "图中采用的底、口、高分别是 40×40、55.2×55.2、25 mm；只把工厂表列出的数当作已量值",
-        "周向暂画 19 道折或花瓣"
+        "杯口未量，暂按 5039 侧壁向外张开的角度画成 52.179 mm。",
+        "褶子压下去多深尚未测量，按 5039 的比例并区分薄纸托、淋膜杯和卷口杯。"
       ],
+      "pleatPlan": {
+        "group": "liner",
+        "count": 40,
+        "sourceKind": "factory-family",
+        "factorySource": "工厂 2026-12-03 口头确认",
+        "basis": "工厂给的常见范围是 38–40 道，这次按 40 道画。",
+        "referenceSpec": null,
+        "stockModel": false,
+        "hasSizeEvidence": true
+      },
       "url": "/models/catalog/printed-cupcake-liners/9-cm-blank.glb"
     },
     {
@@ -228,7 +288,7 @@
         "zh": "10 cm 展开规格"
       },
       "row": 32,
-      "modelLevel": "rough",
+      "modelLevel": "standard",
       "listedMm": {
         "baseDiameter": 45.0,
         "height": 27.5
@@ -241,17 +301,27 @@
       "modelMm": {
         "baseX": 45.0,
         "baseY": 45.0,
-        "topX": 62.1,
-        "topY": 62.1,
+        "topX": 58.397,
+        "topY": 58.397,
         "height": 27.5
       },
-      "pleats": 22,
+      "pleats": 40,
       "rimMm": 0,
-      "missing": ["请量杯口直径", "请数褶子并拍杯口和侧面的样子"],
+      "missing": ["请量杯口直径", "请拍一张能看清杯口和侧面褶子的近照"],
       "estimated": [
-        "图中采用的底、口、高分别是 45×45、62.1×62.1、27.5 mm；只把工厂表列出的数当作已量值",
-        "周向暂画 22 道折或花瓣"
+        "杯口未量，暂按 5039 侧壁向外张开的角度画成 58.397 mm。",
+        "褶子压下去多深尚未测量，按 5039 的比例并区分薄纸托、淋膜杯和卷口杯。"
       ],
+      "pleatPlan": {
+        "group": "liner",
+        "count": 40,
+        "sourceKind": "factory-family",
+        "factorySource": "工厂 2026-12-03 口头确认",
+        "basis": "工厂给的常见范围是 38–40 道，这次按 40 道画。",
+        "referenceSpec": null,
+        "stockModel": false,
+        "hasSizeEvidence": true
+      },
       "url": "/models/catalog/printed-cupcake-liners/10-cm-blank.glb"
     },
     {
@@ -261,7 +331,7 @@
         "zh": "10.5 cm 展开规格"
       },
       "row": 33,
-      "modelLevel": "rough",
+      "modelLevel": "standard",
       "listedMm": {
         "baseDiameter": 45.0,
         "height": 30.0
@@ -274,17 +344,27 @@
       "modelMm": {
         "baseX": 45.0,
         "baseY": 45.0,
-        "topX": 62.1,
-        "topY": 62.1,
+        "topX": 59.615,
+        "topY": 59.615,
         "height": 30.0
       },
-      "pleats": 22,
+      "pleats": 40,
       "rimMm": 0,
-      "missing": ["请量杯口直径", "请数褶子并拍杯口和侧面的样子"],
+      "missing": ["请量杯口直径", "请拍一张能看清杯口和侧面褶子的近照"],
       "estimated": [
-        "图中采用的底、口、高分别是 45×45、62.1×62.1、30 mm；只把工厂表列出的数当作已量值",
-        "周向暂画 22 道折或花瓣"
+        "杯口未量，暂按 5039 侧壁向外张开的角度画成 59.615 mm。",
+        "褶子压下去多深尚未测量，按 5039 的比例并区分薄纸托、淋膜杯和卷口杯。"
       ],
+      "pleatPlan": {
+        "group": "liner",
+        "count": 40,
+        "sourceKind": "factory-family",
+        "factorySource": "工厂 2026-12-03 口头确认",
+        "basis": "工厂给的常见范围是 38–40 道，这次按 40 道画。",
+        "referenceSpec": null,
+        "stockModel": false,
+        "hasSizeEvidence": true
+      },
       "url": "/models/catalog/printed-cupcake-liners/10-5-cm-blank.glb"
     },
     {
@@ -294,7 +374,7 @@
         "zh": "11 cm 展开规格"
       },
       "row": 34,
-      "modelLevel": "rough",
+      "modelLevel": "standard",
       "listedMm": {
         "baseDiameter": 50.0,
         "height": 30.0
@@ -307,17 +387,27 @@
       "modelMm": {
         "baseX": 50.0,
         "baseY": 50.0,
-        "topX": 69.0,
-        "topY": 69.0,
+        "topX": 64.615,
+        "topY": 64.615,
         "height": 30.0
       },
-      "pleats": 24,
+      "pleats": 40,
       "rimMm": 0,
-      "missing": ["请量杯口直径", "请数褶子并拍杯口和侧面的样子"],
+      "missing": ["请量杯口直径", "请拍一张能看清杯口和侧面褶子的近照"],
       "estimated": [
-        "图中采用的底、口、高分别是 50×50、69×69、30 mm；只把工厂表列出的数当作已量值",
-        "周向暂画 24 道折或花瓣"
+        "杯口未量，暂按 5039 侧壁向外张开的角度画成 64.615 mm。",
+        "褶子压下去多深尚未测量，按 5039 的比例并区分薄纸托、淋膜杯和卷口杯。"
       ],
+      "pleatPlan": {
+        "group": "liner",
+        "count": 40,
+        "sourceKind": "factory-family",
+        "factorySource": "工厂 2026-12-03 口头确认",
+        "basis": "工厂给的常见范围是 38–40 道，这次按 40 道画。",
+        "referenceSpec": null,
+        "stockModel": false,
+        "hasSizeEvidence": true
+      },
       "url": "/models/catalog/printed-cupcake-liners/11-cm-blank.glb"
     },
     {
@@ -327,7 +417,7 @@
         "zh": "11.5 cm 展开规格"
       },
       "row": 35,
-      "modelLevel": "rough",
+      "modelLevel": "standard",
       "listedMm": {
         "baseDiameter": 50.0,
         "height": 32.5
@@ -340,17 +430,27 @@
       "modelMm": {
         "baseX": 50.0,
         "baseY": 50.0,
-        "topX": 69.0,
-        "topY": 69.0,
+        "topX": 65.833,
+        "topY": 65.833,
         "height": 32.5
       },
-      "pleats": 24,
+      "pleats": 40,
       "rimMm": 0,
-      "missing": ["请量杯口直径", "请数褶子并拍杯口和侧面的样子"],
+      "missing": ["请量杯口直径", "请拍一张能看清杯口和侧面褶子的近照"],
       "estimated": [
-        "图中采用的底、口、高分别是 50×50、69×69、32.5 mm；只把工厂表列出的数当作已量值",
-        "周向暂画 24 道折或花瓣"
+        "杯口未量，暂按 5039 侧壁向外张开的角度画成 65.833 mm。",
+        "褶子压下去多深尚未测量，按 5039 的比例并区分薄纸托、淋膜杯和卷口杯。"
       ],
+      "pleatPlan": {
+        "group": "liner",
+        "count": 40,
+        "sourceKind": "factory-family",
+        "factorySource": "工厂 2026-12-03 口头确认",
+        "basis": "工厂给的常见范围是 38–40 道，这次按 40 道画。",
+        "referenceSpec": null,
+        "stockModel": false,
+        "hasSizeEvidence": true
+      },
       "url": "/models/catalog/printed-cupcake-liners/11-5-cm-blank.glb"
     },
     {
@@ -360,7 +460,7 @@
         "zh": "12 cm 展开规格"
       },
       "row": 36,
-      "modelLevel": "rough",
+      "modelLevel": "standard",
       "listedMm": {
         "baseDiameter": 50.0,
         "height": 35.0
@@ -373,17 +473,27 @@
       "modelMm": {
         "baseX": 50.0,
         "baseY": 50.0,
-        "topX": 69.0,
-        "topY": 69.0,
+        "topX": 67.051,
+        "topY": 67.051,
         "height": 35.0
       },
-      "pleats": 24,
+      "pleats": 40,
       "rimMm": 0,
-      "missing": ["请量杯口直径", "请数褶子并拍杯口和侧面的样子"],
+      "missing": ["请量杯口直径", "请拍一张能看清杯口和侧面褶子的近照"],
       "estimated": [
-        "图中采用的底、口、高分别是 50×50、69×69、35 mm；只把工厂表列出的数当作已量值",
-        "周向暂画 24 道折或花瓣"
+        "杯口未量，暂按 5039 侧壁向外张开的角度画成 67.051 mm。",
+        "褶子压下去多深尚未测量，按 5039 的比例并区分薄纸托、淋膜杯和卷口杯。"
       ],
+      "pleatPlan": {
+        "group": "liner",
+        "count": 40,
+        "sourceKind": "factory-family",
+        "factorySource": "工厂 2026-12-03 口头确认",
+        "basis": "工厂给的常见范围是 38–40 道，这次按 40 道画。",
+        "referenceSpec": null,
+        "stockModel": false,
+        "hasSizeEvidence": true
+      },
       "url": "/models/catalog/printed-cupcake-liners/12-cm-blank.glb"
     },
     {
@@ -393,7 +503,7 @@
         "zh": "13 cm 展开规格"
       },
       "row": 37,
-      "modelLevel": "rough",
+      "modelLevel": "standard",
       "listedMm": {
         "baseDiameter": 50.0,
         "height": 40.0
@@ -406,17 +516,27 @@
       "modelMm": {
         "baseX": 50.0,
         "baseY": 50.0,
-        "topX": 69.0,
-        "topY": 69.0,
+        "topX": 69.487,
+        "topY": 69.487,
         "height": 40.0
       },
-      "pleats": 24,
+      "pleats": 40,
       "rimMm": 0,
-      "missing": ["请量杯口直径", "请数褶子并拍杯口和侧面的样子"],
+      "missing": ["请量杯口直径", "请拍一张能看清杯口和侧面褶子的近照"],
       "estimated": [
-        "图中采用的底、口、高分别是 50×50、69×69、40 mm；只把工厂表列出的数当作已量值",
-        "周向暂画 24 道折或花瓣"
+        "杯口未量，暂按 5039 侧壁向外张开的角度画成 69.487 mm。",
+        "褶子压下去多深尚未测量，按 5039 的比例并区分薄纸托、淋膜杯和卷口杯。"
       ],
+      "pleatPlan": {
+        "group": "liner",
+        "count": 40,
+        "sourceKind": "factory-family",
+        "factorySource": "工厂 2026-12-03 口头确认",
+        "basis": "工厂给的常见范围是 38–40 道，这次按 40 道画。",
+        "referenceSpec": null,
+        "stockModel": false,
+        "hasSizeEvidence": true
+      },
       "url": "/models/catalog/printed-cupcake-liners/13-cm-blank.glb"
     }
   ]

@@ -73,7 +73,7 @@
         "zh": "75×25 mm"
       },
       "row": 80,
-      "modelLevel": "rough",
+      "modelLevel": "standard",
       "listedMm": {
         "baseDiameter": 75.0,
         "height": 25.0
@@ -86,17 +86,27 @@
       "modelMm": {
         "baseX": 75.0,
         "baseY": 75.0,
-        "topX": 103.5,
-        "topY": 103.5,
+        "topX": 87.179,
+        "topY": 87.179,
         "height": 25.0
       },
-      "pleats": 36,
+      "pleats": 30,
       "rimMm": 0,
-      "missing": ["请量杯口直径", "请数褶子并拍杯口和侧面的样子"],
+      "missing": ["请量杯口直径", "请拍一张能看清杯口和侧面褶子的近照"],
       "estimated": [
-        "图中采用的底、口、高分别是 75×75、103.5×103.5、25 mm；只把工厂表列出的数当作已量值",
-        "周向暂画 36 道折或花瓣"
+        "杯口未量，暂按 5039 侧壁向外张开的角度画成 87.179 mm。",
+        "褶子压下去多深尚未测量，按 5039 的比例并区分薄纸托、淋膜杯和卷口杯。"
       ],
+      "pleatPlan": {
+        "group": "coated",
+        "count": 30,
+        "sourceKind": "factory-family",
+        "factorySource": "工厂 2026-12-03 口头确认",
+        "basis": "工厂说这类圆形淋膜杯一般约 30 道，这次按 30 道画。",
+        "referenceSpec": null,
+        "stockModel": false,
+        "hasSizeEvidence": true
+      },
       "url": "/models/catalog/pet-coated-round-cups/75x25-mm.glb"
     },
     {
@@ -106,7 +116,7 @@
         "zh": "60×30 mm"
       },
       "row": 81,
-      "modelLevel": "rough",
+      "modelLevel": "standard",
       "listedMm": {
         "baseDiameter": 60.0,
         "height": 30.0
@@ -119,17 +129,27 @@
       "modelMm": {
         "baseX": 60.0,
         "baseY": 60.0,
-        "topX": 82.8,
-        "topY": 82.8,
+        "topX": 74.615,
+        "topY": 74.615,
         "height": 30.0
       },
-      "pleats": 29,
+      "pleats": 30,
       "rimMm": 0,
-      "missing": ["请量杯口直径", "请数褶子并拍杯口和侧面的样子"],
+      "missing": ["请量杯口直径", "请拍一张能看清杯口和侧面褶子的近照"],
       "estimated": [
-        "图中采用的底、口、高分别是 60×60、82.8×82.8、30 mm；只把工厂表列出的数当作已量值",
-        "周向暂画 29 道折或花瓣"
+        "杯口未量，暂按 5039 侧壁向外张开的角度画成 74.615 mm。",
+        "褶子压下去多深尚未测量，按 5039 的比例并区分薄纸托、淋膜杯和卷口杯。"
       ],
+      "pleatPlan": {
+        "group": "coated",
+        "count": 30,
+        "sourceKind": "factory-family",
+        "factorySource": "工厂 2026-12-03 口头确认",
+        "basis": "工厂说这类圆形淋膜杯一般约 30 道，这次按 30 道画。",
+        "referenceSpec": null,
+        "stockModel": false,
+        "hasSizeEvidence": true
+      },
       "url": "/models/catalog/pet-coated-round-cups/60x30-mm.glb"
     },
     {
@@ -139,7 +159,7 @@
         "zh": "50×35 mm"
       },
       "row": 82,
-      "modelLevel": "rough",
+      "modelLevel": "standard",
       "listedMm": {
         "baseDiameter": 50.0,
         "height": 35.0
@@ -152,17 +172,27 @@
       "modelMm": {
         "baseX": 50.0,
         "baseY": 50.0,
-        "topX": 69.0,
-        "topY": 69.0,
+        "topX": 67.051,
+        "topY": 67.051,
         "height": 35.0
       },
-      "pleats": 24,
+      "pleats": 30,
       "rimMm": 0,
-      "missing": ["请量杯口直径", "请数褶子并拍杯口和侧面的样子"],
+      "missing": ["请量杯口直径", "请拍一张能看清杯口和侧面褶子的近照"],
       "estimated": [
-        "图中采用的底、口、高分别是 50×50、69×69、35 mm；只把工厂表列出的数当作已量值",
-        "周向暂画 24 道折或花瓣"
+        "杯口未量，暂按 5039 侧壁向外张开的角度画成 67.051 mm。",
+        "褶子压下去多深尚未测量，按 5039 的比例并区分薄纸托、淋膜杯和卷口杯。"
       ],
+      "pleatPlan": {
+        "group": "coated",
+        "count": 30,
+        "sourceKind": "factory-family",
+        "factorySource": "工厂 2026-12-03 口头确认",
+        "basis": "工厂说这类圆形淋膜杯一般约 30 道，这次按 30 道画。",
+        "referenceSpec": null,
+        "stockModel": false,
+        "hasSizeEvidence": true
+      },
       "url": "/models/catalog/pet-coated-round-cups/50x35-mm.glb"
     },
     {
@@ -172,7 +202,7 @@
         "zh": "85×25 mm"
       },
       "row": 83,
-      "modelLevel": "rough",
+      "modelLevel": "standard",
       "listedMm": {
         "baseDiameter": 85.0,
         "height": 25.0
@@ -185,17 +215,27 @@
       "modelMm": {
         "baseX": 85.0,
         "baseY": 85.0,
-        "topX": 117.3,
-        "topY": 117.3,
+        "topX": 97.179,
+        "topY": 97.179,
         "height": 25.0
       },
-      "pleats": 41,
+      "pleats": 30,
       "rimMm": 0,
-      "missing": ["请量杯口直径", "请数褶子并拍杯口和侧面的样子"],
+      "missing": ["请量杯口直径", "请拍一张能看清杯口和侧面褶子的近照"],
       "estimated": [
-        "图中采用的底、口、高分别是 85×85、117.3×117.3、25 mm；只把工厂表列出的数当作已量值",
-        "周向暂画 41 道折或花瓣"
+        "杯口未量，暂按 5039 侧壁向外张开的角度画成 97.179 mm。",
+        "褶子压下去多深尚未测量，按 5039 的比例并区分薄纸托、淋膜杯和卷口杯。"
       ],
+      "pleatPlan": {
+        "group": "coated",
+        "count": 30,
+        "sourceKind": "factory-family",
+        "factorySource": "工厂 2026-12-03 口头确认",
+        "basis": "工厂说这类圆形淋膜杯一般约 30 道，这次按 30 道画。",
+        "referenceSpec": null,
+        "stockModel": false,
+        "hasSizeEvidence": true
+      },
       "url": "/models/catalog/pet-coated-round-cups/85x25-mm.glb"
     },
     {
@@ -205,7 +245,7 @@
         "zh": "70×30 mm"
       },
       "row": 84,
-      "modelLevel": "rough",
+      "modelLevel": "standard",
       "listedMm": {
         "baseDiameter": 70.0,
         "height": 30.0
@@ -218,17 +258,27 @@
       "modelMm": {
         "baseX": 70.0,
         "baseY": 70.0,
-        "topX": 96.6,
-        "topY": 96.6,
+        "topX": 84.615,
+        "topY": 84.615,
         "height": 30.0
       },
-      "pleats": 34,
+      "pleats": 30,
       "rimMm": 0,
-      "missing": ["请量杯口直径", "请数褶子并拍杯口和侧面的样子"],
+      "missing": ["请量杯口直径", "请拍一张能看清杯口和侧面褶子的近照"],
       "estimated": [
-        "图中采用的底、口、高分别是 70×70、96.6×96.6、30 mm；只把工厂表列出的数当作已量值",
-        "周向暂画 34 道折或花瓣"
+        "杯口未量，暂按 5039 侧壁向外张开的角度画成 84.615 mm。",
+        "褶子压下去多深尚未测量，按 5039 的比例并区分薄纸托、淋膜杯和卷口杯。"
       ],
+      "pleatPlan": {
+        "group": "coated",
+        "count": 30,
+        "sourceKind": "factory-family",
+        "factorySource": "工厂 2026-12-03 口头确认",
+        "basis": "工厂说这类圆形淋膜杯一般约 30 道，这次按 30 道画。",
+        "referenceSpec": null,
+        "stockModel": false,
+        "hasSizeEvidence": true
+      },
       "url": "/models/catalog/pet-coated-round-cups/70x30-mm.glb"
     },
     {
@@ -238,7 +288,7 @@
         "zh": "80×25 mm"
       },
       "row": 85,
-      "modelLevel": "rough",
+      "modelLevel": "standard",
       "listedMm": {
         "baseDiameter": 80.0,
         "height": 25.0
@@ -251,17 +301,27 @@
       "modelMm": {
         "baseX": 80.0,
         "baseY": 80.0,
-        "topX": 110.4,
-        "topY": 110.4,
+        "topX": 92.179,
+        "topY": 92.179,
         "height": 25.0
       },
-      "pleats": 38,
+      "pleats": 30,
       "rimMm": 0,
-      "missing": ["请量杯口直径", "请数褶子并拍杯口和侧面的样子"],
+      "missing": ["请量杯口直径", "请拍一张能看清杯口和侧面褶子的近照"],
       "estimated": [
-        "图中采用的底、口、高分别是 80×80、110.4×110.4、25 mm；只把工厂表列出的数当作已量值",
-        "周向暂画 38 道折或花瓣"
+        "杯口未量，暂按 5039 侧壁向外张开的角度画成 92.179 mm。",
+        "褶子压下去多深尚未测量，按 5039 的比例并区分薄纸托、淋膜杯和卷口杯。"
       ],
+      "pleatPlan": {
+        "group": "coated",
+        "count": 30,
+        "sourceKind": "factory-family",
+        "factorySource": "工厂 2026-12-03 口头确认",
+        "basis": "工厂说这类圆形淋膜杯一般约 30 道，这次按 30 道画。",
+        "referenceSpec": null,
+        "stockModel": false,
+        "hasSizeEvidence": true
+      },
       "url": "/models/catalog/pet-coated-round-cups/80x25-mm.glb"
     },
     {
@@ -271,7 +331,7 @@
         "zh": "90×27.5 mm"
       },
       "row": 86,
-      "modelLevel": "rough",
+      "modelLevel": "standard",
       "listedMm": {
         "baseDiameter": 90.0,
         "height": 27.5
@@ -284,17 +344,27 @@
       "modelMm": {
         "baseX": 90.0,
         "baseY": 90.0,
-        "topX": 124.2,
-        "topY": 124.2,
+        "topX": 103.397,
+        "topY": 103.397,
         "height": 27.5
       },
-      "pleats": 43,
+      "pleats": 30,
       "rimMm": 0,
-      "missing": ["请量杯口直径", "请数褶子并拍杯口和侧面的样子"],
+      "missing": ["请量杯口直径", "请拍一张能看清杯口和侧面褶子的近照"],
       "estimated": [
-        "图中采用的底、口、高分别是 90×90、124.2×124.2、27.5 mm；只把工厂表列出的数当作已量值",
-        "周向暂画 43 道折或花瓣"
+        "杯口未量，暂按 5039 侧壁向外张开的角度画成 103.397 mm。",
+        "褶子压下去多深尚未测量，按 5039 的比例并区分薄纸托、淋膜杯和卷口杯。"
       ],
+      "pleatPlan": {
+        "group": "coated",
+        "count": 30,
+        "sourceKind": "factory-family",
+        "factorySource": "工厂 2026-12-03 口头确认",
+        "basis": "工厂说这类圆形淋膜杯一般约 30 道，这次按 30 道画。",
+        "referenceSpec": null,
+        "stockModel": false,
+        "hasSizeEvidence": true
+      },
       "url": "/models/catalog/pet-coated-round-cups/90x27-5-mm.glb"
     },
     {
@@ -304,7 +374,7 @@
         "zh": "80×30 mm"
       },
       "row": 87,
-      "modelLevel": "rough",
+      "modelLevel": "standard",
       "listedMm": {
         "baseDiameter": 80.0,
         "height": 30.0
@@ -317,17 +387,27 @@
       "modelMm": {
         "baseX": 80.0,
         "baseY": 80.0,
-        "topX": 110.4,
-        "topY": 110.4,
+        "topX": 94.615,
+        "topY": 94.615,
         "height": 30.0
       },
-      "pleats": 38,
+      "pleats": 30,
       "rimMm": 0,
-      "missing": ["请量杯口直径", "请数褶子并拍杯口和侧面的样子"],
+      "missing": ["请量杯口直径", "请拍一张能看清杯口和侧面褶子的近照"],
       "estimated": [
-        "图中采用的底、口、高分别是 80×80、110.4×110.4、30 mm；只把工厂表列出的数当作已量值",
-        "周向暂画 38 道折或花瓣"
+        "杯口未量，暂按 5039 侧壁向外张开的角度画成 94.615 mm。",
+        "褶子压下去多深尚未测量，按 5039 的比例并区分薄纸托、淋膜杯和卷口杯。"
       ],
+      "pleatPlan": {
+        "group": "coated",
+        "count": 30,
+        "sourceKind": "factory-family",
+        "factorySource": "工厂 2026-12-03 口头确认",
+        "basis": "工厂说这类圆形淋膜杯一般约 30 道，这次按 30 道画。",
+        "referenceSpec": null,
+        "stockModel": false,
+        "hasSizeEvidence": true
+      },
       "url": "/models/catalog/pet-coated-round-cups/80x30-mm.glb"
     },
     {
@@ -337,7 +417,7 @@
         "zh": "90×32.5 mm"
       },
       "row": 88,
-      "modelLevel": "rough",
+      "modelLevel": "standard",
       "listedMm": {
         "baseDiameter": 90.0,
         "height": 32.5
@@ -350,17 +430,27 @@
       "modelMm": {
         "baseX": 90.0,
         "baseY": 90.0,
-        "topX": 124.2,
-        "topY": 124.2,
+        "topX": 105.833,
+        "topY": 105.833,
         "height": 32.5
       },
-      "pleats": 43,
+      "pleats": 30,
       "rimMm": 0,
-      "missing": ["请量杯口直径", "请数褶子并拍杯口和侧面的样子"],
+      "missing": ["请量杯口直径", "请拍一张能看清杯口和侧面褶子的近照"],
       "estimated": [
-        "图中采用的底、口、高分别是 90×90、124.2×124.2、32.5 mm；只把工厂表列出的数当作已量值",
-        "周向暂画 43 道折或花瓣"
+        "杯口未量，暂按 5039 侧壁向外张开的角度画成 105.833 mm。",
+        "褶子压下去多深尚未测量，按 5039 的比例并区分薄纸托、淋膜杯和卷口杯。"
       ],
+      "pleatPlan": {
+        "group": "coated",
+        "count": 30,
+        "sourceKind": "factory-family",
+        "factorySource": "工厂 2026-12-03 口头确认",
+        "basis": "工厂说这类圆形淋膜杯一般约 30 道，这次按 30 道画。",
+        "referenceSpec": null,
+        "stockModel": false,
+        "hasSizeEvidence": true
+      },
       "url": "/models/catalog/pet-coated-round-cups/90x32-5-mm.glb"
     },
     {
@@ -370,7 +460,7 @@
         "zh": "90×30 mm"
       },
       "row": 89,
-      "modelLevel": "rough",
+      "modelLevel": "standard",
       "listedMm": {
         "baseDiameter": 90.0,
         "height": 30.0
@@ -383,17 +473,27 @@
       "modelMm": {
         "baseX": 90.0,
         "baseY": 90.0,
-        "topX": 124.2,
-        "topY": 124.2,
+        "topX": 104.615,
+        "topY": 104.615,
         "height": 30.0
       },
-      "pleats": 43,
+      "pleats": 30,
       "rimMm": 0,
-      "missing": ["请量杯口直径", "请数褶子并拍杯口和侧面的样子"],
+      "missing": ["请量杯口直径", "请拍一张能看清杯口和侧面褶子的近照"],
       "estimated": [
-        "图中采用的底、口、高分别是 90×90、124.2×124.2、30 mm；只把工厂表列出的数当作已量值",
-        "周向暂画 43 道折或花瓣"
+        "杯口未量，暂按 5039 侧壁向外张开的角度画成 104.615 mm。",
+        "褶子压下去多深尚未测量，按 5039 的比例并区分薄纸托、淋膜杯和卷口杯。"
       ],
+      "pleatPlan": {
+        "group": "coated",
+        "count": 30,
+        "sourceKind": "factory-family",
+        "factorySource": "工厂 2026-12-03 口头确认",
+        "basis": "工厂说这类圆形淋膜杯一般约 30 道，这次按 30 道画。",
+        "referenceSpec": null,
+        "stockModel": false,
+        "hasSizeEvidence": true
+      },
       "url": "/models/catalog/pet-coated-round-cups/90x30-mm.glb"
     },
     {
@@ -403,7 +503,7 @@
         "zh": "90×35 mm"
       },
       "row": 90,
-      "modelLevel": "rough",
+      "modelLevel": "standard",
       "listedMm": {
         "baseDiameter": 90.0,
         "height": 35.0
@@ -416,17 +516,27 @@
       "modelMm": {
         "baseX": 90.0,
         "baseY": 90.0,
-        "topX": 124.2,
-        "topY": 124.2,
+        "topX": 107.051,
+        "topY": 107.051,
         "height": 35.0
       },
-      "pleats": 43,
+      "pleats": 30,
       "rimMm": 0,
-      "missing": ["请量杯口直径", "请数褶子并拍杯口和侧面的样子"],
+      "missing": ["请量杯口直径", "请拍一张能看清杯口和侧面褶子的近照"],
       "estimated": [
-        "图中采用的底、口、高分别是 90×90、124.2×124.2、35 mm；只把工厂表列出的数当作已量值",
-        "周向暂画 43 道折或花瓣"
+        "杯口未量，暂按 5039 侧壁向外张开的角度画成 107.051 mm。",
+        "褶子压下去多深尚未测量，按 5039 的比例并区分薄纸托、淋膜杯和卷口杯。"
       ],
+      "pleatPlan": {
+        "group": "coated",
+        "count": 30,
+        "sourceKind": "factory-family",
+        "factorySource": "工厂 2026-12-03 口头确认",
+        "basis": "工厂说这类圆形淋膜杯一般约 30 道，这次按 30 道画。",
+        "referenceSpec": null,
+        "stockModel": false,
+        "hasSizeEvidence": true
+      },
       "url": "/models/catalog/pet-coated-round-cups/90x35-mm.glb"
     },
     {
@@ -436,7 +546,7 @@
         "zh": "120×50 mm"
       },
       "row": 91,
-      "modelLevel": "rough",
+      "modelLevel": "standard",
       "listedMm": {
         "baseDiameter": 120.0,
         "height": 50.0
@@ -449,17 +559,27 @@
       "modelMm": {
         "baseX": 120.0,
         "baseY": 120.0,
-        "topX": 165.6,
-        "topY": 165.6,
+        "topX": 144.359,
+        "topY": 144.359,
         "height": 50.0
       },
-      "pleats": 58,
+      "pleats": 30,
       "rimMm": 0,
-      "missing": ["请量杯口直径", "请数褶子并拍杯口和侧面的样子"],
+      "missing": ["请量杯口直径", "请拍一张能看清杯口和侧面褶子的近照"],
       "estimated": [
-        "图中采用的底、口、高分别是 120×120、165.6×165.6、50 mm；只把工厂表列出的数当作已量值",
-        "周向暂画 58 道折或花瓣"
+        "杯口未量，暂按 5039 侧壁向外张开的角度画成 144.359 mm。",
+        "褶子压下去多深尚未测量，按 5039 的比例并区分薄纸托、淋膜杯和卷口杯。"
       ],
+      "pleatPlan": {
+        "group": "coated",
+        "count": 30,
+        "sourceKind": "factory-family",
+        "factorySource": "工厂 2026-12-03 口头确认",
+        "basis": "工厂说这类圆形淋膜杯一般约 30 道，这次按 30 道画。",
+        "referenceSpec": null,
+        "stockModel": false,
+        "hasSizeEvidence": true
+      },
       "url": "/models/catalog/pet-coated-round-cups/120x50-mm.glb"
     },
     {
@@ -469,7 +589,7 @@
         "zh": "45×30 mm"
       },
       "row": 92,
-      "modelLevel": "rough",
+      "modelLevel": "standard",
       "listedMm": {
         "baseDiameter": 45.0,
         "height": 30.0
@@ -482,17 +602,27 @@
       "modelMm": {
         "baseX": 45.0,
         "baseY": 45.0,
-        "topX": 62.1,
-        "topY": 62.1,
+        "topX": 59.615,
+        "topY": 59.615,
         "height": 30.0
       },
-      "pleats": 22,
+      "pleats": 30,
       "rimMm": 0,
-      "missing": ["请量杯口直径", "请数褶子并拍杯口和侧面的样子"],
+      "missing": ["请量杯口直径", "请拍一张能看清杯口和侧面褶子的近照"],
       "estimated": [
-        "图中采用的底、口、高分别是 45×45、62.1×62.1、30 mm；只把工厂表列出的数当作已量值",
-        "周向暂画 22 道折或花瓣"
+        "杯口未量，暂按 5039 侧壁向外张开的角度画成 59.615 mm。",
+        "褶子压下去多深尚未测量，按 5039 的比例并区分薄纸托、淋膜杯和卷口杯。"
       ],
+      "pleatPlan": {
+        "group": "coated",
+        "count": 30,
+        "sourceKind": "factory-family",
+        "factorySource": "工厂 2026-12-03 口头确认",
+        "basis": "工厂说这类圆形淋膜杯一般约 30 道，这次按 30 道画。",
+        "referenceSpec": null,
+        "stockModel": false,
+        "hasSizeEvidence": true
+      },
       "url": "/models/catalog/pet-coated-round-cups/45x30-mm.glb"
     },
     {
@@ -502,7 +632,7 @@
         "zh": "85×30 mm"
       },
       "row": 93,
-      "modelLevel": "rough",
+      "modelLevel": "standard",
       "listedMm": {
         "baseDiameter": 85.0,
         "height": 30.0
@@ -515,17 +645,27 @@
       "modelMm": {
         "baseX": 85.0,
         "baseY": 85.0,
-        "topX": 117.3,
-        "topY": 117.3,
+        "topX": 99.615,
+        "topY": 99.615,
         "height": 30.0
       },
-      "pleats": 41,
+      "pleats": 30,
       "rimMm": 0,
-      "missing": ["请量杯口直径", "请数褶子并拍杯口和侧面的样子"],
+      "missing": ["请量杯口直径", "请拍一张能看清杯口和侧面褶子的近照"],
       "estimated": [
-        "图中采用的底、口、高分别是 85×85、117.3×117.3、30 mm；只把工厂表列出的数当作已量值",
-        "周向暂画 41 道折或花瓣"
+        "杯口未量，暂按 5039 侧壁向外张开的角度画成 99.615 mm。",
+        "褶子压下去多深尚未测量，按 5039 的比例并区分薄纸托、淋膜杯和卷口杯。"
       ],
+      "pleatPlan": {
+        "group": "coated",
+        "count": 30,
+        "sourceKind": "factory-family",
+        "factorySource": "工厂 2026-12-03 口头确认",
+        "basis": "工厂说这类圆形淋膜杯一般约 30 道，这次按 30 道画。",
+        "referenceSpec": null,
+        "stockModel": false,
+        "hasSizeEvidence": true
+      },
       "url": "/models/catalog/pet-coated-round-cups/85x30-mm.glb"
     },
     {
@@ -535,7 +675,7 @@
         "zh": "135×60 mm"
       },
       "row": 94,
-      "modelLevel": "rough",
+      "modelLevel": "standard",
       "listedMm": {
         "baseDiameter": 135.0,
         "height": 60.0
@@ -548,17 +688,27 @@
       "modelMm": {
         "baseX": 135.0,
         "baseY": 135.0,
-        "topX": 186.3,
-        "topY": 186.3,
+        "topX": 164.231,
+        "topY": 164.231,
         "height": 60.0
       },
-      "pleats": 65,
+      "pleats": 30,
       "rimMm": 0,
-      "missing": ["请量杯口直径", "请数褶子并拍杯口和侧面的样子"],
+      "missing": ["请量杯口直径", "请拍一张能看清杯口和侧面褶子的近照"],
       "estimated": [
-        "图中采用的底、口、高分别是 135×135、186.3×186.3、60 mm；只把工厂表列出的数当作已量值",
-        "周向暂画 65 道折或花瓣"
+        "杯口未量，暂按 5039 侧壁向外张开的角度画成 164.231 mm。",
+        "褶子压下去多深尚未测量，按 5039 的比例并区分薄纸托、淋膜杯和卷口杯。"
       ],
+      "pleatPlan": {
+        "group": "coated",
+        "count": 30,
+        "sourceKind": "factory-family",
+        "factorySource": "工厂 2026-12-03 口头确认",
+        "basis": "工厂说这类圆形淋膜杯一般约 30 道，这次按 30 道画。",
+        "referenceSpec": null,
+        "stockModel": false,
+        "hasSizeEvidence": true
+      },
       "url": "/models/catalog/pet-coated-round-cups/135x60-mm.glb"
     },
     {
@@ -568,7 +718,7 @@
         "zh": "30×20 mm"
       },
       "row": 95,
-      "modelLevel": "rough",
+      "modelLevel": "standard",
       "listedMm": {
         "baseDiameter": 30.0,
         "height": 20.0
@@ -581,17 +731,27 @@
       "modelMm": {
         "baseX": 30.0,
         "baseY": 30.0,
-        "topX": 41.4,
-        "topY": 41.4,
+        "topX": 39.744,
+        "topY": 39.744,
         "height": 20.0
       },
-      "pleats": 14,
+      "pleats": 30,
       "rimMm": 0,
-      "missing": ["请量杯口直径", "请数褶子并拍杯口和侧面的样子"],
+      "missing": ["请量杯口直径", "请拍一张能看清杯口和侧面褶子的近照"],
       "estimated": [
-        "图中采用的底、口、高分别是 30×30、41.4×41.4、20 mm；只把工厂表列出的数当作已量值",
-        "周向暂画 14 道折或花瓣"
+        "杯口未量，暂按 5039 侧壁向外张开的角度画成 39.744 mm。",
+        "褶子压下去多深尚未测量，按 5039 的比例并区分薄纸托、淋膜杯和卷口杯。"
       ],
+      "pleatPlan": {
+        "group": "coated",
+        "count": 30,
+        "sourceKind": "factory-family",
+        "factorySource": "工厂 2026-12-03 口头确认",
+        "basis": "工厂说这类圆形淋膜杯一般约 30 道，这次按 30 道画。",
+        "referenceSpec": null,
+        "stockModel": false,
+        "hasSizeEvidence": true
+      },
       "url": "/models/catalog/pet-coated-round-cups/30x20-mm.glb"
     },
     {
@@ -601,7 +761,7 @@
         "zh": "30×30 mm"
       },
       "row": 96,
-      "modelLevel": "rough",
+      "modelLevel": "standard",
       "listedMm": {
         "baseDiameter": 30.0,
         "height": 30.0
@@ -614,17 +774,27 @@
       "modelMm": {
         "baseX": 30.0,
         "baseY": 30.0,
-        "topX": 41.4,
-        "topY": 41.4,
+        "topX": 44.615,
+        "topY": 44.615,
         "height": 30.0
       },
-      "pleats": 14,
+      "pleats": 30,
       "rimMm": 0,
-      "missing": ["请量杯口直径", "请数褶子并拍杯口和侧面的样子"],
+      "missing": ["请量杯口直径", "请拍一张能看清杯口和侧面褶子的近照"],
       "estimated": [
-        "图中采用的底、口、高分别是 30×30、41.4×41.4、30 mm；只把工厂表列出的数当作已量值",
-        "周向暂画 14 道折或花瓣"
+        "杯口未量，暂按 5039 侧壁向外张开的角度画成 44.615 mm。",
+        "褶子压下去多深尚未测量，按 5039 的比例并区分薄纸托、淋膜杯和卷口杯。"
       ],
+      "pleatPlan": {
+        "group": "coated",
+        "count": 30,
+        "sourceKind": "factory-family",
+        "factorySource": "工厂 2026-12-03 口头确认",
+        "basis": "工厂说这类圆形淋膜杯一般约 30 道，这次按 30 道画。",
+        "referenceSpec": null,
+        "stockModel": false,
+        "hasSizeEvidence": true
+      },
       "url": "/models/catalog/pet-coated-round-cups/30x30-mm.glb"
     },
     {
@@ -634,7 +804,7 @@
         "zh": "17 cm · 115 × 27.5 mm"
       },
       "row": 97,
-      "modelLevel": "rough",
+      "modelLevel": "standard",
       "listedMm": {
         "baseDiameter": 115.0,
         "height": 27.5
@@ -647,17 +817,27 @@
       "modelMm": {
         "baseX": 115.0,
         "baseY": 115.0,
-        "topX": 158.7,
-        "topY": 158.7,
+        "topX": 128.397,
+        "topY": 128.397,
         "height": 27.5
       },
-      "pleats": 55,
+      "pleats": 30,
       "rimMm": 0,
-      "missing": ["请量杯口直径", "请数褶子并拍杯口和侧面的样子"],
+      "missing": ["请量杯口直径", "请拍一张能看清杯口和侧面褶子的近照"],
       "estimated": [
-        "图中采用的底、口、高分别是 115×115、158.7×158.7、27.5 mm；只把工厂表列出的数当作已量值",
-        "周向暂画 55 道折或花瓣"
+        "杯口未量，暂按 5039 侧壁向外张开的角度画成 128.397 mm。",
+        "褶子压下去多深尚未测量，按 5039 的比例并区分薄纸托、淋膜杯和卷口杯。"
       ],
+      "pleatPlan": {
+        "group": "coated",
+        "count": 30,
+        "sourceKind": "factory-family",
+        "factorySource": "工厂 2026-12-03 口头确认",
+        "basis": "工厂说这类圆形淋膜杯一般约 30 道，这次按 30 道画。",
+        "referenceSpec": null,
+        "stockModel": false,
+        "hasSizeEvidence": true
+      },
       "url": "/models/catalog/pet-coated-round-cups/17-cm-115-x-27-5-mm.glb"
     },
     {
@@ -667,7 +847,7 @@
         "zh": "12 cm · 70 × 25 mm"
       },
       "row": 98,
-      "modelLevel": "rough",
+      "modelLevel": "standard",
       "listedMm": {
         "baseDiameter": 70.0,
         "height": 25.0
@@ -680,17 +860,27 @@
       "modelMm": {
         "baseX": 70.0,
         "baseY": 70.0,
-        "topX": 96.6,
-        "topY": 96.6,
+        "topX": 82.179,
+        "topY": 82.179,
         "height": 25.0
       },
-      "pleats": 34,
+      "pleats": 30,
       "rimMm": 0,
-      "missing": ["请量杯口直径", "请数褶子并拍杯口和侧面的样子"],
+      "missing": ["请量杯口直径", "请拍一张能看清杯口和侧面褶子的近照"],
       "estimated": [
-        "图中采用的底、口、高分别是 70×70、96.6×96.6、25 mm；只把工厂表列出的数当作已量值",
-        "周向暂画 34 道折或花瓣"
+        "杯口未量，暂按 5039 侧壁向外张开的角度画成 82.179 mm。",
+        "褶子压下去多深尚未测量，按 5039 的比例并区分薄纸托、淋膜杯和卷口杯。"
       ],
+      "pleatPlan": {
+        "group": "coated",
+        "count": 30,
+        "sourceKind": "factory-family",
+        "factorySource": "工厂 2026-12-03 口头确认",
+        "basis": "工厂说这类圆形淋膜杯一般约 30 道，这次按 30 道画。",
+        "referenceSpec": null,
+        "stockModel": false,
+        "hasSizeEvidence": true
+      },
       "url": "/models/catalog/pet-coated-round-cups/12-cm-70-x-25-mm.glb"
     },
     {
@@ -700,7 +890,7 @@
         "zh": "10 cm · 50 × 25 mm"
       },
       "row": 99,
-      "modelLevel": "rough",
+      "modelLevel": "standard",
       "listedMm": {
         "baseDiameter": 50.0,
         "height": 25.0
@@ -713,17 +903,27 @@
       "modelMm": {
         "baseX": 50.0,
         "baseY": 50.0,
-        "topX": 69.0,
-        "topY": 69.0,
+        "topX": 62.179,
+        "topY": 62.179,
         "height": 25.0
       },
-      "pleats": 24,
+      "pleats": 30,
       "rimMm": 0,
-      "missing": ["请量杯口直径", "请数褶子并拍杯口和侧面的样子"],
+      "missing": ["请量杯口直径", "请拍一张能看清杯口和侧面褶子的近照"],
       "estimated": [
-        "图中采用的底、口、高分别是 50×50、69×69、25 mm；只把工厂表列出的数当作已量值",
-        "周向暂画 24 道折或花瓣"
+        "杯口未量，暂按 5039 侧壁向外张开的角度画成 62.179 mm。",
+        "褶子压下去多深尚未测量，按 5039 的比例并区分薄纸托、淋膜杯和卷口杯。"
       ],
+      "pleatPlan": {
+        "group": "coated",
+        "count": 30,
+        "sourceKind": "factory-family",
+        "factorySource": "工厂 2026-12-03 口头确认",
+        "basis": "工厂说这类圆形淋膜杯一般约 30 道，这次按 30 道画。",
+        "referenceSpec": null,
+        "stockModel": false,
+        "hasSizeEvidence": true
+      },
       "url": "/models/catalog/pet-coated-round-cups/10-cm-50-x-25-mm.glb"
     },
     {
@@ -733,7 +933,7 @@
         "zh": "22.5 cm · 135 × 45 mm"
       },
       "row": 100,
-      "modelLevel": "rough",
+      "modelLevel": "standard",
       "listedMm": {
         "baseDiameter": 135.0,
         "height": 45.0
@@ -746,17 +946,27 @@
       "modelMm": {
         "baseX": 135.0,
         "baseY": 135.0,
-        "topX": 186.3,
-        "topY": 186.3,
+        "topX": 156.923,
+        "topY": 156.923,
         "height": 45.0
       },
-      "pleats": 65,
+      "pleats": 30,
       "rimMm": 0,
-      "missing": ["请量杯口直径", "请数褶子并拍杯口和侧面的样子"],
+      "missing": ["请量杯口直径", "请拍一张能看清杯口和侧面褶子的近照"],
       "estimated": [
-        "图中采用的底、口、高分别是 135×135、186.3×186.3、45 mm；只把工厂表列出的数当作已量值",
-        "周向暂画 65 道折或花瓣"
+        "杯口未量，暂按 5039 侧壁向外张开的角度画成 156.923 mm。",
+        "褶子压下去多深尚未测量，按 5039 的比例并区分薄纸托、淋膜杯和卷口杯。"
       ],
+      "pleatPlan": {
+        "group": "coated",
+        "count": 30,
+        "sourceKind": "factory-family",
+        "factorySource": "工厂 2026-12-03 口头确认",
+        "basis": "工厂说这类圆形淋膜杯一般约 30 道，这次按 30 道画。",
+        "referenceSpec": null,
+        "stockModel": false,
+        "hasSizeEvidence": true
+      },
       "url": "/models/catalog/pet-coated-round-cups/22-5-cm-135-x-45-mm.glb"
     }
   ]

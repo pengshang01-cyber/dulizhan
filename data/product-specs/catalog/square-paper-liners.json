@@ -30,7 +30,7 @@
         "zh": "45×45×25 mm"
       },
       "row": 48,
-      "modelLevel": "rough",
+      "modelLevel": "standard",
       "listedMm": {
         "height": 25.0,
         "length": 45.0,
@@ -48,14 +48,24 @@
         "topY": 45.0,
         "height": 25.0
       },
-      "pleats": 17,
+      "pleats": 40,
       "rimMm": 0,
-      "missing": ["请量底部的长和宽", "请数褶子并拍杯口和侧面的样子"],
+      "missing": ["请量底部的长和宽", "请拍一张能看清杯口和侧面褶子的近照"],
       "estimated": [
-        "图中采用的底、口、高分别是 34.412×34.412、45×45、25 mm；只把工厂表列出的数当作已量值",
-        "周向暂画 17 道折或花瓣",
-        "转角半径仅作外形示意"
+        "转角半径仅作外形示意",
+        "表中只写长宽时用作外框。底部或杯口缺尺寸的地方沿用同形纸托的示意比例。",
+        "褶子压下去多深尚未测量，按 5039 的比例并区分薄纸托、淋膜杯和卷口杯。"
       ],
+      "pleatPlan": {
+        "group": "liner",
+        "count": 40,
+        "sourceKind": "factory-family",
+        "factorySource": "工厂 2026-12-03 口头确认",
+        "basis": "工厂给的常见范围是 38–40 道，这次按 40 道画。",
+        "referenceSpec": null,
+        "stockModel": false,
+        "hasSizeEvidence": true
+      },
       "url": "/models/catalog/square-paper-liners/45x45x25-mm.glb"
     },
     {
@@ -65,7 +75,7 @@
         "zh": "60×60×30 mm"
       },
       "row": 49,
-      "modelLevel": "rough",
+      "modelLevel": "standard",
       "listedMm": {
         "height": 30.0,
         "length": 60.0,
@@ -83,14 +93,24 @@
         "topY": 60.0,
         "height": 30.0
       },
-      "pleats": 22,
+      "pleats": 40,
       "rimMm": 0,
-      "missing": ["请量底部的长和宽", "请数褶子并拍杯口和侧面的样子"],
+      "missing": ["请量底部的长和宽", "请拍一张能看清杯口和侧面褶子的近照"],
       "estimated": [
-        "图中采用的底、口、高分别是 45.882×45.882、60×60、30 mm；只把工厂表列出的数当作已量值",
-        "周向暂画 22 道折或花瓣",
-        "转角半径仅作外形示意"
+        "转角半径仅作外形示意",
+        "表中只写长宽时用作外框。底部或杯口缺尺寸的地方沿用同形纸托的示意比例。",
+        "褶子压下去多深尚未测量，按 5039 的比例并区分薄纸托、淋膜杯和卷口杯。"
       ],
+      "pleatPlan": {
+        "group": "liner",
+        "count": 40,
+        "sourceKind": "factory-family",
+        "factorySource": "工厂 2026-12-03 口头确认",
+        "basis": "工厂给的常见范围是 38–40 道，这次按 40 道画。",
+        "referenceSpec": null,
+        "stockModel": false,
+        "hasSizeEvidence": true
+      },
       "url": "/models/catalog/square-paper-liners/60x60x30-mm.glb"
     }
   ]

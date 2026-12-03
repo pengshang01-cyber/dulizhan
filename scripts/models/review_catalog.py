@@ -36,9 +36,14 @@ def main(base):
     OUT.mkdir(parents=True,exist_ok=True)
     records=read(WORK/"m31-index.json")
     records.sort(key=lambda p:min(v["row"] for v in p["variants"]))
-    grouped={}
+    labels={"liner":"带褶蛋糕纸托","coated":"圆形淋膜杯","rolled":"圆形卷口杯"}
+    grouped={("m311-"+key,name):[] for key,name in labels.items()}
     for p in records:
-        grouped.setdefault((p["family"],p["familyName"]),[]).extend((p,v) for v in p["variants"])
+        for v in p["variants"]:
+            group=(v.get("pleatPlan") or {}).get("group")
+            key=("m311-"+group,labels[group]) if group else (p["family"],p["familyName"])
+            grouped.setdefault(key,[]).append((p,v))
+    grouped={key:value for key,value in grouped.items() if value}
     levels=Counter(v["modelLevel"] for p in records for v in p["variants"])
     w,cols,cw,ch=1600,5,312,212
     h=120+sum(52+((len(items)+cols-1)//cols)*ch for items in grouped.values())
@@ -64,6 +69,9 @@ def main(base):
             slug=p["slug"]
             kind=v["modelLevel"]
             level=LEVELS[kind]
+            plan=v.get("pleatPlan") or {}
+            source={"factory-spec":"工厂按型号数过","factory-family":"工厂给的常用数","nearest-base":"按相近底径估算","missing-base":"无底径，暂估"}.get(plan.get("sourceKind"),"")
+            fold_label=f'{plan["count"]} 道褶 · {source}' if plan else ""
             color={"rough":"#F4DFB9","standard":"#D4E6EF","refined":"#CBE2D6"}[kind]
             jpg=(WORK/"thumbs"/(str(row)+".jpg")).read_bytes()
             x=16+i%cols*cw
@@ -74,14 +82,21 @@ def main(base):
             im.paste(photo,(x+3,y+3))
             d.rectangle((x+198,y+12,x+273,y+42),fill=color)
             d.text((x+214,y+15),level,font=bold,fill="#283A36")
+            if plan:
+                d.text((x+183,y+53),str(plan["count"])+" 道褶",font=bold,fill="#233D34")
+                d.text((x+181,y+79),source,font=small,fill="#5A645A")
             d.text((x+12,y+115),p["product"]["zh"],font=bold,fill="#20332D")
             wrapped(d,(x+12,y+141),v["label"]["zh"]+"  ·  "+dimensions(v),regular,"#34483F",286,2)
             note="；".join(v["missing"])
-            wrapped(d,(x+12,y+183),note or ("沿用工厂已审核模型" if kind=="refined" else "按表中尺寸生成"),small,"#855A32" if note else "#4C655B",284,1)
+            status=note or ("沿用工厂已审核模型" if not v["url"].startswith("/models/catalog/") else "按表中尺寸生成")
+            if plan and not plan["hasSizeEvidence"]:
+                status="暂无成杯尺寸，仅供工厂查看。" + status
+            wrapped(d,(x+12,y+183),status,small,"#855A32" if note else "#4C655B",284,1)
             title=escape(p["product"]["zh"])
             desc=escape(v["label"]["zh"]+" · "+dimensions(v))
             img='<img loading="lazy" width="220" height="160" src="data:image/jpeg;base64,'+b64(jpg)+'" alt="'+title+'">'
-            parts.append(f'<article id="r{row}" data-level="{kind}"><button type="button" data-url="{escape(v["url"])}" data-row="{row}" data-title="{title} · {escape(v["label"]["zh"])}" aria-label="转动查看{title}">{img}</button><span class="badge">{level}</span><h3>{title}</h3><p>{desc}</p><p class="note">{escape(note or ("沿用已审核模型" if kind=="refined" else "尺寸已核对"))}</p></article>')
+            folds_html='<p>'+escape(fold_label)+'</p>' if fold_label else ''
+            parts.append(f'<article id="r{row}" data-level="{kind}"><button type="button" data-url="{escape(v["url"])}" data-row="{row}" data-title="{title} · {escape(v["label"]["zh"])}" aria-label="转动查看{title}">{img}</button><span class="badge">{level}</span><h3>{title}</h3><p>{desc}</p>{folds_html}<p class="note">{escape(status)}</p></article>')
         pos+=((len(items)+cols-1)//cols)*ch
         parts.append('</div></section>')
     im.save(OUT/"models overview.png".replace(" ","-"),optimize=True)

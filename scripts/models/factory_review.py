@@ -3,7 +3,7 @@ from pathlib import Path
 from collections import defaultdict,Counter
 from zipfile import ZipFile
 from tempfile import NamedTemporaryFile
-import re,json,os
+import re,json,os,argparse
 from xml.etree import ElementTree as ET
 from xml.sax.saxutils import escape
 ROOT=Path(__file__).resolve().parents[2]
@@ -34,13 +34,16 @@ def summary():
     for p in records:
         for v in p["variants"]:
             level=v["modelLevel"]
-            rank=5 if level=="refined" else 4 if not p["published"] else 1 if p["category"]=="rolled-rim-baking-cups" else 2 if stats[p["category"]]>=5 else 3
+            plan=v.get("pleatPlan") or {}
+            stock=not v["url"].startswith("/models/catalog/")
+            rank=5 if stock else 4 if not p["published"] else 1 if p["category"]=="rolled-rim-baking-cups" else 2 if stats[p["category"]]>=5 else 3
             grade=v["grammageGsm"]
             grade=(str(grade)+" g/m²") if grade is not None else (v["thickness"] or {}).get("zh","")
             result.append({"priority":rank,"family":p["familyName"],"category":p["categoryName"],"name":p["product"]["zh"],"size":v["label"]["zh"],
                 "level":LEVEL[level],"dims":v["dimensionsText"] or "表里没有尺寸","status":"在售" if p["published"] else "暂时隐藏","material":p["material"]["zh"],"grade":grade,
                 "estimated":"；".join(v["estimated"]) or "无","request":"；".join(v["missing"]) or ("已有精修款，暂不补拍" if level=="refined" else "要做精修时，拍一张平视和一张带尺的照片"),
-                "shots":shots(p["family"]) if level=="rough" else "—" if level=="refined" else "02 平视、08 带尺","row":v["row"]})
+                "shots":shots(p["family"]) if level=="rough" or (plan and not stock) else "—" if stock else "02 平视、08 带尺",
+                "pleats":plan.get("count"), "pleatSource":plan.get("basis",""), "row":v["row"]})
     return sorted(result,key=lambda x:(x["priority"],x["row"]))
 
 def update_shooting(rows):
@@ -123,6 +126,10 @@ def update_shooting(rows):
                 out.writestr(info,raw)
         os.replace(name,path)
 if __name__=="__main__":
+    args=argparse.ArgumentParser()
+    args.add_argument("--refine-only",action="store_true")
+    options=args.parse_args()
     rows=summary()
     (WORK/"refine-rows.json").write_text(json.dumps(rows,ensure_ascii=False),encoding="utf8")
-    update_shooting(rows)
+    if not options.refine_only:
+        update_shooting(rows)

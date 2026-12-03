@@ -30,7 +30,7 @@
         "zh": "8.5 cm 展开规格"
       },
       "row": 43,
-      "modelLevel": "rough",
+      "modelLevel": "standard",
       "listedMm": {
         "baseDiameter": 35.0,
         "height": 25.0
@@ -43,17 +43,27 @@
       "modelMm": {
         "baseX": 35.0,
         "baseY": 35.0,
-        "topX": 48.3,
-        "topY": 48.3,
+        "topX": 47.179,
+        "topY": 47.179,
         "height": 25.0
       },
-      "pleats": 17,
+      "pleats": 40,
       "rimMm": 0,
-      "missing": ["请量杯口直径", "请数褶子并拍杯口和侧面的样子"],
+      "missing": ["请量杯口直径", "请拍一张能看清杯口和侧面褶子的近照"],
       "estimated": [
-        "图中采用的底、口、高分别是 35×35、48.3×48.3、25 mm；只把工厂表列出的数当作已量值",
-        "周向暂画 17 道折或花瓣"
+        "杯口未量，暂按 5039 侧壁向外张开的角度画成 47.179 mm。",
+        "褶子压下去多深尚未测量，按 5039 的比例并区分薄纸托、淋膜杯和卷口杯。"
       ],
+      "pleatPlan": {
+        "group": "liner",
+        "count": 40,
+        "sourceKind": "factory-family",
+        "factorySource": "工厂 2026-12-03 口头确认",
+        "basis": "工厂给的常见范围是 38–40 道，这次按 40 道画。",
+        "referenceSpec": null,
+        "stockModel": false,
+        "hasSizeEvidence": true
+      },
       "url": "/models/catalog/printed-liner-extra-sizes/8-5-cm-blank.glb"
     },
     {
@@ -63,7 +73,7 @@
         "zh": "9.5 cm 展开规格"
       },
       "row": 44,
-      "modelLevel": "rough",
+      "modelLevel": "standard",
       "listedMm": {
         "baseDiameter": 40.0,
         "height": 27.5
@@ -76,17 +86,27 @@
       "modelMm": {
         "baseX": 40.0,
         "baseY": 40.0,
-        "topX": 55.2,
-        "topY": 55.2,
+        "topX": 53.397,
+        "topY": 53.397,
         "height": 27.5
       },
-      "pleats": 19,
+      "pleats": 40,
       "rimMm": 0,
-      "missing": ["请量杯口直径", "请数褶子并拍杯口和侧面的样子"],
+      "missing": ["请量杯口直径", "请拍一张能看清杯口和侧面褶子的近照"],
       "estimated": [
-        "图中采用的底、口、高分别是 40×40、55.2×55.2、27.5 mm；只把工厂表列出的数当作已量值",
-        "周向暂画 19 道折或花瓣"
+        "杯口未量，暂按 5039 侧壁向外张开的角度画成 53.397 mm。",
+        "褶子压下去多深尚未测量，按 5039 的比例并区分薄纸托、淋膜杯和卷口杯。"
       ],
+      "pleatPlan": {
+        "group": "liner",
+        "count": 40,
+        "sourceKind": "factory-family",
+        "factorySource": "工厂 2026-12-03 口头确认",
+        "basis": "工厂给的常见范围是 38–40 道，这次按 40 道画。",
+        "referenceSpec": null,
+        "stockModel": false,
+        "hasSizeEvidence": true
+      },
       "url": "/models/catalog/printed-liner-extra-sizes/9-5-cm-blank.glb"
     },
     {
@@ -96,7 +116,7 @@
         "zh": "12.5 cm 展开规格"
       },
       "row": 45,
-      "modelLevel": "rough",
+      "modelLevel": "standard",
       "listedMm": {
         "baseDiameter": 50.0,
         "height": 37.5
@@ -109,17 +129,27 @@
       "modelMm": {
         "baseX": 50.0,
         "baseY": 50.0,
-        "topX": 69.0,
-        "topY": 69.0,
+        "topX": 68.269,
+        "topY": 68.269,
         "height": 37.5
       },
-      "pleats": 24,
+      "pleats": 40,
       "rimMm": 0,
-      "missing": ["请量杯口直径", "请数褶子并拍杯口和侧面的样子"],
+      "missing": ["请量杯口直径", "请拍一张能看清杯口和侧面褶子的近照"],
       "estimated": [
-        "图中采用的底、口、高分别是 50×50、69×69、37.5 mm；只把工厂表列出的数当作已量值",
-        "周向暂画 24 道折或花瓣"
+        "杯口未量，暂按 5039 侧壁向外张开的角度画成 68.269 mm。",
+        "褶子压下去多深尚未测量，按 5039 的比例并区分薄纸托、淋膜杯和卷口杯。"
       ],
+      "pleatPlan": {
+        "group": "liner",
+        "count": 40,
+        "sourceKind": "factory-family",
+        "factorySource": "工厂 2026-12-03 口头确认",
+        "basis": "工厂给的常见范围是 38–40 道，这次按 40 道画。",
+        "referenceSpec": null,
+        "stockModel": false,
+        "hasSizeEvidence": true
+      },
       "url": "/models/catalog/printed-liner-extra-sizes/12-5-cm-blank.glb"
     }
   ]

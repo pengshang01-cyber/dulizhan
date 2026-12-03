@@ -10,7 +10,10 @@ await mkdir(out, { recursive: true });
 const products = JSON.parse(
   await readFile("data-import/local/series/m31-index.json", "utf8"),
 );
-const families = [...new Set(products.map((p) => p.family))].sort(),
+const pleatsOnly = process.argv.includes("--pleats");
+const families = pleatsOnly
+    ? ["liner", "coated", "rolled"]
+    : [...new Set(products.map((p) => p.family))].sort(),
   rows = [],
   evidence = [];
 const browser = await chromium.launch({
@@ -25,14 +28,24 @@ const browser = await chromium.launch({
 try {
   for (const fam of families) {
     const options = products
-      .filter((p) => p.family === fam && p.published)
+      .filter((p) => (pleatsOnly || p.family === fam) && p.published)
       .flatMap((p) =>
         p.variants
-          .filter((v) => v.modelLevel !== "refined")
+          .filter(
+            (v) =>
+              v.url.startsWith("/models/catalog/") &&
+              (pleatsOnly
+                ? v.pleatPlan?.group === fam && v.pleatPlan.hasSizeEvidence
+                : true),
+          )
           .map((v) => ({ p, v })),
       );
     options.sort(
       (a, b) =>
+        (pleatsOnly
+          ? Number([22, 79, 116].includes(b.v.row)) -
+            Number([22, 79, 116].includes(a.v.row))
+          : 0) ||
         (a.v.modelLevel === "rough") - (b.v.modelLevel === "rough") ||
         Boolean(b.v.dimensionsText) - Boolean(a.v.dimensionsText) ||
         a.v.row - b.v.row,
@@ -101,7 +114,11 @@ try {
         " · " +
         v.label.zh +
         " | " +
-        (v.modelLevel === "rough" ? "工厂查看粗模" : "公开标准模") +
+        {
+          rough: "工厂查看粗模",
+          standard: "公开标准模型",
+          refined: "公开精修模型",
+        }[v.modelLevel] +
         " | [桌面](" +
         fam +
         "-desktop.jpg) | [375px](" +

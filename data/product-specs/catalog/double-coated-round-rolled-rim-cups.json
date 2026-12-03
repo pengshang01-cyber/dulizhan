@@ -30,7 +30,7 @@
         "zh": "38×30 mm · 口径 50 mm"
       },
       "row": 126,
-      "modelLevel": "rough",
+      "modelLevel": "refined",
       "listedMm": {
         "baseDiameter": 38.0,
         "topDiameter": 50.0,
@@ -48,14 +48,23 @@
         "topY": 50.0,
         "height": 30.0
       },
-      "pleats": 18,
+      "pleats": 13,
       "rimMm": 1.45,
-      "missing": ["请数褶子、量卷边宽度并拍侧面"],
+      "missing": ["请量一下卷边有多宽", "请拍一张能看清杯口和侧面褶子的近照"],
       "estimated": [
-        "图中采用的底、口、高分别是 38×38、50×50、30 mm；只把工厂表列出的数当作已量值",
-        "周向暂画 18 道折或花瓣",
-        "卷边宽暂按 1.45 mm"
+        "褶子压下去多深尚未测量，按 5039 的比例并区分薄纸托、淋膜杯和卷口杯。",
+        "卷边暂按 5039 的宽度等比画成 1.45 mm。"
       ],
+      "pleatPlan": {
+        "group": "rolled",
+        "count": 13,
+        "sourceKind": "factory-spec",
+        "factorySource": "工厂 2026-12-03 口头确认",
+        "basis": "工厂按 3830 规格确认。",
+        "referenceSpec": "3830",
+        "stockModel": false,
+        "hasSizeEvidence": true
+      },
       "url": "/models/catalog/double-coated-round-rolled-rim-cups/38x30-mm-top-50-mm.glb"
     },
     {
@@ -65,7 +74,7 @@
         "zh": "44×35 mm · 口径 58 mm"
       },
       "row": 127,
-      "modelLevel": "rough",
+      "modelLevel": "refined",
       "listedMm": {
         "baseDiameter": 44.0,
         "topDiameter": 58.0,
@@ -83,14 +92,23 @@
         "topY": 58.0,
         "height": 35.0
       },
-      "pleats": 21,
+      "pleats": 18,
       "rimMm": 1.68,
-      "missing": ["请数褶子、量卷边宽度并拍侧面"],
+      "missing": ["请量一下卷边有多宽", "请拍一张能看清杯口和侧面褶子的近照"],
       "estimated": [
-        "图中采用的底、口、高分别是 44×44、58×58、35 mm；只把工厂表列出的数当作已量值",
-        "周向暂画 21 道折或花瓣",
-        "卷边宽暂按 1.68 mm"
+        "褶子压下去多深尚未测量，按 5039 的比例并区分薄纸托、淋膜杯和卷口杯。",
+        "卷边暂按 5039 的宽度等比画成 1.68 mm。"
       ],
+      "pleatPlan": {
+        "group": "rolled",
+        "count": 18,
+        "sourceKind": "factory-spec",
+        "factorySource": "工厂 2026-12-03 口头确认",
+        "basis": "工厂按 4435 规格确认。",
+        "referenceSpec": "4435",
+        "stockModel": false,
+        "hasSizeEvidence": true
+      },
       "url": "/models/catalog/double-coated-round-rolled-rim-cups/44x35-mm-top-58-mm.glb"
     },
     {
@@ -100,7 +118,7 @@
         "zh": "50×39 mm · 口径 68 mm"
       },
       "row": 128,
-      "modelLevel": "rough",
+      "modelLevel": "refined",
       "listedMm": {
         "baseDiameter": 50.0,
         "topDiameter": 68.0,
@@ -120,12 +138,21 @@
       },
       "pleats": 24,
       "rimMm": 1.97,
-      "missing": ["请数褶子、量卷边宽度并拍侧面"],
+      "missing": ["请量一下卷边有多宽", "请拍一张能看清杯口和侧面褶子的近照"],
       "estimated": [
-        "图中采用的底、口、高分别是 50×50、68×68、39 mm；只把工厂表列出的数当作已量值",
-        "周向暂画 24 道折或花瓣",
-        "卷边宽暂按 1.97 mm"
+        "褶子压下去多深尚未测量，按 5039 的比例并区分薄纸托、淋膜杯和卷口杯。",
+        "卷边暂按 5039 的宽度等比画成 1.97 mm。"
       ],
+      "pleatPlan": {
+        "group": "rolled",
+        "count": 24,
+        "sourceKind": "factory-spec",
+        "factorySource": "工厂 2026-12-03 口头确认",
+        "basis": "工厂按 5039 规格确认。",
+        "referenceSpec": "5039",
+        "stockModel": false,
+        "hasSizeEvidence": true
+      },
       "url": "/models/catalog/double-coated-round-rolled-rim-cups/50x39-mm-top-68-mm.glb"
     }
   ]

@@ -46,6 +46,16 @@ class CatalogPleatsTest(unittest.TestCase):
             self.assertGreater(span(lip,2),1.5*top/69)
             self.assertGreater(span([(hypot(x,y),) for x,y,_ in lip],0),1.5*top/69)
 
+    def test_single_sided_foil_wraps_over_rim(self):
+        v = cup("rolled",13,38,50,30)
+        paper = rolled_rows(v)
+        foil = rolled_rows(v,metallic_lining=True)
+        self.assertEqual(foil[:11],paper[:11])
+        self.assertTrue(all(side==1 for _,side in foil[11:]))
+        # 白色外壁不被金色内衬穿过，单面金的口圈露出与里侧相同的金面。
+        for (x,y,_),(a,b,_) in zip(foil[-5][0],paper[-5][0]):
+            self.assertLess(hypot(x,y),hypot(a,b))
+
 
 if __name__=="__main__":
     unittest.main()
