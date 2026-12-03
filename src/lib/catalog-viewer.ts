@@ -4,19 +4,30 @@ export function setupCatalogViewer(root: HTMLElement) {
     open = root.querySelector<HTMLButtonElement>("[data-catalog-open]")!;
   const stage = root.querySelector<HTMLElement>("[data-catalog-stage]")!,
     canvas = stage.querySelector("canvas")!,
-    status = root.querySelector<HTMLElement>("[data-model-status]")!;
+    status = root.querySelector<HTMLElement>("[data-model-status]")!,
+    sizeNote = root.querySelector<HTMLElement>("[data-size-note-output]")!;
   const review = new URLSearchParams(location.search).get("model-review");
   if (review && root.dataset.reviewOptions) {
     const extra = JSON.parse(root.dataset.reviewOptions) as {
       id: string;
       url: string;
       label: string;
+      note: string;
     }[];
-    for (const v of extra)
-      items.add(new Option(v.label, v.url, false, v.id === review));
+    for (const v of extra) {
+      const option = new Option(v.label, v.url, false, v.id === review);
+      option.dataset.sizeNote = v.note;
+      items.add(option);
+    }
     root.hidden = false;
     root.querySelector<HTMLElement>("[data-review-label]")!.hidden = false;
   }
+  function updateSizeNote() {
+    const note = items.selectedOptions[0]?.dataset.sizeNote ?? "";
+    sizeNote.textContent = note;
+    sizeNote.hidden = !note;
+  }
+  updateSizeNote();
   let studio: ModelStudio | undefined,
     sequence = 0;
   async function show() {
@@ -48,6 +59,7 @@ export function setupCatalogViewer(root: HTMLElement) {
   }
   open.addEventListener("click", () => void show());
   items.addEventListener("change", () => {
+    updateSizeNote();
     if (studio || root.dataset.catalogState === "loading") void show();
   });
   stage.addEventListener("click", (e) => {

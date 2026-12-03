@@ -17,8 +17,8 @@ const files = import.meta.glob<{ default: { variants: CatalogVariant[] } }>(
 );
 const page = files["../../data/product-specs/catalog/" + slug + ".json"];
 const variants = page ? (await page()).default.variants : [];
-function sizeLabel(v: CatalogVariant) {
-  const parts = [v.label[locale] || v.label.en];
+function sizeNote(v: CatalogVariant) {
+  const parts: string[] = [];
   if (v.pleatPlan) {
     const { count, sourceKind } = v.pleatPlan;
     const label =
@@ -34,6 +34,7 @@ function sizeLabel(v: CatalogVariant) {
   return parts.join(" · ");
 }
 const available = catalogChoices(variants, showRough);
+const initialNote = available[0] ? sizeNote(available[0]) : "";
 const pending = reviewBuild(process.env)
   ? catalogChoices(variants, true, true).filter((v) => !available.includes(v))
   : [];
@@ -49,7 +50,8 @@ const pending = reviewBuild(process.env)
         ? JSON.stringify(
             pending.map((v) => ({
               id: v.id,
-              label: sizeLabel(v),
+              label: v.label[locale] || v.label.en,
+              note: sizeNote(v),
               url: v.url,
             })),
           )
@@ -72,10 +74,13 @@ const pending = reviewBuild(process.env)
         {t("model.variant", locale)}
         <select
           data-model-choices
-          class="max-w-full border border-line bg-white px-2 py-2"
+          aria-describedby="catalog-model-size-note"
+          class="min-w-0 max-w-full border border-line bg-white px-2 py-2"
         >
           {available.map((v) => (
-            <option value={v.url}>{sizeLabel(v)}</option>
+            <option value={v.url} data-size-note={sizeNote(v)}>
+              {v.label[locale] || v.label.en}
+            </option>
           ))}
         </select>
       </label>
@@ -87,6 +92,15 @@ const pending = reviewBuild(process.env)
         {t("model.open", locale)}
       </button>
     </div>
+    <p
+      id="catalog-model-size-note"
+      data-size-note-output
+      hidden={!initialNote}
+      aria-live="polite"
+      class="mt-2 text-sm text-ink-soft"
+    >
+      {initialNote}
+    </p>
     <div data-catalog-stage hidden class="mt-3">
       <canvas
         data-catalog-canvas
