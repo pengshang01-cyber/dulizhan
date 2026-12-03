@@ -84,11 +84,17 @@ try {
         s.scrollIntoView({ block: "center", behavior: "instant" }),
       );
       await tab.evaluate(() => globalThis.document.fonts.ready);
-      const overflow = await tab.evaluate(
-        () =>
-          globalThis.document.documentElement.scrollWidth >
-          globalThis.innerWidth + 1,
-      );
+      const overflow = await tab.evaluate((viewportWidth) => {
+        const select = globalThis.document.querySelector(
+          "[data-model-choices]",
+        );
+        const card = globalThis.document.querySelector("#catalog-models");
+        return (
+          globalThis.document.documentElement.scrollWidth > viewportWidth + 1 ||
+          select.getBoundingClientRect().right >
+            card.getBoundingClientRect().right
+        );
+      }, width);
       if (overflow) throw Error("页面横向溢出 " + path);
       await tab.screenshot({
         path: join(out, fam + "-" + mode + ".jpg"),
