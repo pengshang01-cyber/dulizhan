@@ -8,6 +8,7 @@ export type CatalogVariant = {
     sourceKind: string;
     group: string;
   };
+  photoModel?: { photo: string; count: number; iou: number };
   form?: string;
   listedMm?: { topDiameter?: number };
   modelLevel: "rough" | "standard" | "refined";

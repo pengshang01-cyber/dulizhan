@@ -15,4 +15,4 @@ docs/reviews/**/lighthouse/
 data-import/local/
 /data-import/video-frames/
 scripts/blender/__pycache__/
-scripts/models/__pycache__/
+scripts/models/**/__pycache__/

@@ -40,3 +40,5 @@
 - M31 已开 [PR #46](https://github.com/pengshang01-cyber/dulizhan/pull/46)，工厂可用 [总览和精修清单](../reviews/M31.md) 核对各规格。
 
 - M31.1 已在同一个 PR #46 提供纸托、圆形淋膜杯、圆形卷口杯的[七款样板照片对照](../reviews/M31.1/samples.md)。124 个规格的用褶数、尺寸和估算依据见[审核报告](../reviews/M31.md#m311-按褶数重建)。
+
+- M32 继续使用 PR #46。六款淋膜纸杯的照片、带尺读数、已通过的模型和待补规格见 [M32 审核](../reviews/M32.md)。

@@ -12,6 +12,7 @@ type RecordGeometry = {
   };
   listedMm: Record<string, number>;
   pleatPlan?: { group: string };
+  photoModel?: { listedPlane?: string };
 };
 type Doc = {
   bufferViews: {
@@ -86,8 +87,8 @@ export async function standardErrors(v: RecordGeometry) {
       [d.baseDiameter ?? d.baseWidth, span(base, 2)],
       [d.topDiameter ?? d.topLength, span(top, 0)],
       [d.topDiameter ?? d.topWidth, span(top, 2)],
-      [d.length, span(points, 0)],
-      [d.width, span(points, 2)],
+      [d.length, span(v.photoModel?.listedPlane === "base" ? base : points, 0)],
+      [d.width, span(v.photoModel?.listedPlane === "base" ? base : points, 2)],
       [d.height, high - low],
     ];
   const errors = checked.flatMap(([expected, actual]) =>

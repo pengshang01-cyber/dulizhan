@@ -100,7 +100,7 @@
         "zh": "45×45×25 mm"
       },
       "row": 104,
-      "modelLevel": "rough",
+      "modelLevel": "refined",
       "listedMm": {
         "height": 25.0,
         "length": 45.0,
@@ -112,21 +112,26 @@
       "form": "rectangle",
       "style": "fluted",
       "modelMm": {
-        "baseX": 34.412,
-        "baseY": 34.412,
-        "topX": 45.0,
-        "topY": 45.0,
-        "height": 25.0
+        "baseX": 45,
+        "baseY": 45,
+        "topX": 61,
+        "topY": 65,
+        "height": 25
       },
-      "pleats": 17,
+      "pleats": 24,
       "rimMm": 0,
-      "missing": ["请量底部的长和宽", "请数褶子并拍杯口和侧面的样子"],
+      "missing": ["有机会补一张尺贴杯口的正俯视，用来核实张开后的口宽。"],
       "estimated": [
-        "图中采用的底、口、高分别是 34.412×34.412、45×45、25 mm；只把工厂表列出的数当作已量值",
-        "周向暂画 17 道折或花瓣",
-        "转角半径仅作外形示意"
+        "薄口张开后两向约61、65 mm（按照片估）",
+        "转角大小、单折深浅与单层纸厚"
       ],
-      "url": "/models/catalog/pet-coated-square-cups/45x45x25-mm.glb"
+      "url": "/models/catalog/pet-coated-square-cups/45x45x25-mm.glb",
+      "photoModel": {
+        "photo": "04-01",
+        "count": 24,
+        "iou": 0.9297,
+        "listedPlane": "base"
+      }
     }
   ]
 }

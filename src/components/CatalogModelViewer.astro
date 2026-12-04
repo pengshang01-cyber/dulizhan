@@ -19,7 +19,11 @@ const page = files["../../data/product-specs/catalog/" + slug + ".json"];
 const variants = page ? (await page()).default.variants : [];
 function sizeNote(v: CatalogVariant) {
   const parts: string[] = [];
-  if (v.pleatPlan) {
+  if (v.photoModel) {
+    parts.push(t("model.photoFolds", locale, { count: v.photoModel.count }));
+    if (v.form === "round" && !v.listedMm?.topDiameter)
+      parts.push(t("model.estimatedMouth", locale));
+  } else if (v.pleatPlan) {
     const { count, sourceKind } = v.pleatPlan;
     const label =
       sourceKind === "factory-spec"

@@ -1,5 +1,6 @@
 {
   "model.measuredFolds": "{count} pleats",
+  "model.photoFolds": "{count} pleats counted in factory photos",
   "model.usualFolds": "Usually about {count} pleats",
   "model.estimatedFolds": "Estimated {count} pleats",
   "model.estimatedMouth": "Estimated opening",

@@ -30,7 +30,7 @@
         "zh": "125×75×30 mm"
       },
       "row": 101,
-      "modelLevel": "rough",
+      "modelLevel": "refined",
       "listedMm": {
         "height": 30.0,
         "length": 125.0,
@@ -48,18 +48,20 @@
         "topY": 75.0,
         "height": 30.0
       },
-      "pleats": 28,
+      "pleats": 17,
       "rimMm": 0,
-      "missing": [
-        "请量底部的长和宽",
-        "请数褶子并拍杯口和侧面的样子",
-        "请从正上方拍完整轮廓，旁边放尺子"
-      ],
+      "missing": ["请在杯口正上方标明 125 × 75 mm 的两个量点，另量平底长宽。"],
       "estimated": [
-        "图中采用的底、口、高分别是 95.588×57.353、125×75、30 mm；只把工厂表列出的数当作已量值",
-        "周向暂画 28 道折或花瓣"
+        "暂把表里的长、宽用作口部最大尺寸，长宽量点待工厂确认。",
+        "底部采用原模型约 95.6 × 57.4 mm。",
+        "角的圆弧、褶深和起伏从照片观察得到，未量纸厚。"
       ],
-      "url": "/models/catalog/pet-coated-triangular-cups/125x75x30-mm.glb"
+      "url": "/models/catalog/pet-coated-triangular-cups/125x75x30-mm.glb",
+      "photoModel": {
+        "photo": "03-07",
+        "count": 17,
+        "iou": 0.93012
+      }
     }
   ]
 }

@@ -73,7 +73,7 @@ sheet.getRange("A6:O" + last).values = rows.map((v) => [
   v.dims,
   v.material + (v.grade ? " · " + v.grade : ""),
   v.estimated,
-  v.request,
+  [v.request, v.photoReview].filter(Boolean).join("\n"),
   v.shots,
   opinions.has(v.row) ? [...opinions.get(v.row)].join("\n") : null,
   v.row,

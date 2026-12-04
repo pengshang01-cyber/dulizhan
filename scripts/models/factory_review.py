@@ -24,6 +24,8 @@ def shots(f):
     return "02 平视、03 俯视、08 带尺"
 
 def summary():
+    from m32.catalog_update import photo_rows
+    reviewed=photo_rows()
     records=read(WORK/"m31-index.json")
     stats=Counter()
     for p in records:
@@ -44,6 +46,17 @@ def summary():
                 "estimated":"；".join(v["estimated"]) or "无","request":"；".join(v["missing"]) or ("已有精修款，暂不补拍" if level=="refined" else "要做精修时，拍一张平视和一张带尺的照片"),
                 "shots":shots(p["family"]) if level=="rough" or (plan and not stock) else "—" if stock else "02 平视、08 带尺",
                 "pleats":plan.get("count"), "pleatSource":plan.get("basis",""), "row":v["row"]})
+            spec=reviewed.get(v["row"])
+            if spec:
+                entry=result[-1]
+                if spec["passed"]:
+                    entry["pleats"]=v["photoModel"]["count"]
+                    entry["pleatSource"]=f'工厂照片 {spec["photo"]}。'+spec["folds"]
+                    entry["shots"]="—" if not spec.get("missing") else shots(p["family"])
+                entry["request"]=spec.get("missing") or "本次照片已核过，暂不需要补拍"
+                entry["photoReview"]=spec["comment"]
+                if not spec["passed"]:
+                    entry["photoReview"]+=" 规格或外形未核实，保留原档。"
     return sorted(result,key=lambda x:(x["priority"],x["row"]))
 
 def update_shooting(rows):

@@ -23,6 +23,8 @@ def prepare():
     plan_only=os.environ.get("M311_PLAN_ONLY")=="1"
     requested=os.environ.get("M311_PILOT_ROWS","")
     pilot_rows={int(value) for value in requested.split(",")} if requested and not plan_only else set()
+    from m32.catalog_update import photo_rows, apply_photo_review
+    reviewed=photo_rows()
     rows=read(WORK/"catalog-rows.json")
     if pilot_rows.difference(row["row"] for row in rows):
         raise ValueError("样板行号不在工厂确认表内")
@@ -55,6 +57,7 @@ def prepare():
             ids.add(v["id"])
             stock=row["refined"]
             v["url"]=f"/models/{'' if stock else 'catalog/'}{slug}/{v['id']}.glb"
+            apply_photo_review(v,reviewed.get(v["row"]))
             variants.append(v)
         record={"slug":slug,"product":p["title"],"category":cat,"categoryName":source[0]["category"],
             "published":not p.get("draft",False),"family":f,"familyName":FAMILIES[f],

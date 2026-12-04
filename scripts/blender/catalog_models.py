@@ -197,14 +197,23 @@ def build():
         for v in rec["variants"]:
             if selected and v["row"] not in selected or not v["url"].startswith("/models/catalog/"):
                 continue
-            folded=bool(v.get("pleatPlan"))
+            folded=bool(v.get("pleatPlan") or v.get("photoModel"))
             if pleats_only and not folded:
                 continue
             if folded not in material_sets:
                 material_sets[folded]=[material(rec,s,grain if folded else None) for s in ("outside","inside")]
             mats=material_sets[folded]
             metallic_lining=rec["appearance"]["insideMetallic"] and not rec["appearance"]["outsideMetallic"]
-            m=pleated_mesh(v,Mesh,boundary,metallic_lining) if folded else rings(v,rec["family"] in ("sheets","boards"))
+            if v.get("photoModel") and v["form"]=="triangle":
+                from m32_triangle import triangle_mesh
+                m=triangle_mesh(v,Mesh)
+            elif v.get("photoModel") and v["form"] in ("rectangle","leaf"):
+                from m32.square_leaf import photo_mesh
+                m=photo_mesh(v,Mesh)
+            elif folded:
+                m=pleated_mesh(v,Mesh,boundary,metallic_lining)
+            else:
+                m=rings(v,rec["family"] in ("sheets","boards"))
             mesh=bpy.data.meshes.new("paper")
             mesh.from_pydata(m.verts,[],m.faces)
             mesh.update()
@@ -212,10 +221,11 @@ def build():
             bpy.context.collection.objects.link(obj)
             for mat in mats:
                 mesh.materials.append(mat)
+            smooth=getattr(m,"smooth",set())
             for face,index in zip(mesh.polygons,m.materials):
                 face.material_index=index
                 if folded:
-                    face.use_smooth=face.index in m.smooth
+                    face.use_smooth=face.index in smooth
             if folded:
                 add_grain_uv(mesh,v["modelMm"]["height"]/1000)
             dest=TEMP/"raw-models"/rec["slug"]/(v["id"]+".glb")

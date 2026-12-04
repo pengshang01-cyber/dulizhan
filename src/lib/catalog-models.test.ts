@@ -63,6 +63,40 @@ describe("工厂逐规格确认表", () => {
       }
     }
   });
+  it("六款 34 个规格逐个有记录，只有能对应实物并通过轮廓检查的才使用新模型", () => {
+    type Evidence = {
+      row: number;
+      match: boolean;
+      passed: boolean;
+      photo?: string;
+      iou?: number;
+      foldCount?: number;
+    };
+    const groups = JSON.parse(
+      readFileSync("data-import/m32-photo-review.json", "utf8"),
+    ) as { specs: Evidence[] }[];
+    const checked = groups.flatMap((g) => g.specs);
+    expect(groups).toHaveLength(6);
+    expect(new Set(checked.map((s) => s.row)).size).toBe(34);
+    expect(checked.some((s) => s.passed)).toBe(true);
+    for (const s of checked) {
+      const v = sizes.find((v) => v.row === s.row)!;
+      if (s.passed) {
+        expect(s.match).toBe(true);
+        expect(s.iou).toBeGreaterThanOrEqual(0.92);
+        expect(v.photoModel).toMatchObject({
+          count: s.foldCount,
+          photo: s.photo,
+          iou: s.iou,
+        });
+        expect(v.modelLevel).toBe("refined");
+        expect(catalogChoices([v])).toEqual([v]);
+      } else {
+        expect(v.photoModel).toBeUndefined();
+        expect(v.modelLevel).toBe(s.row <= 100 ? "standard" : "rough");
+      }
+    }
+  });
   it("表上的材料和克重逐项一致，空白不会变成范围", async () => {
     const byRow = new Map((await factoryRows(".")).map((r) => [r.row, r]));
     expect([...byRow.values()].filter((r) => !r.weightCell)).toHaveLength(23);
@@ -120,7 +154,7 @@ describe("工厂逐规格确认表", () => {
       const limit =
         v.pleatPlan?.group === "liner"
           ? 1_500_000
-          : v.pleatPlan
+          : v.pleatPlan || v.photoModel
             ? 1_000_000
             : 400_000;
       expect(buf.length).toBeLessThanOrEqual(limit);

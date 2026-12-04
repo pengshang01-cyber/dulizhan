@@ -32,13 +32,17 @@ if (subset) {
       .map(
         async (file) =>
           JSON.parse(await readFile(join(catalog, file), "utf8")) as {
-            variants: { row: number; pleatPlan?: object }[];
+            variants: {
+              row: number;
+              pleatPlan?: object;
+              photoModel?: object;
+            }[];
           },
       ),
   );
   const covered = new Set(
     index.flatMap((p) =>
-      p.variants.filter((v) => v.pleatPlan).map((v) => v.row),
+      p.variants.filter((v) => v.pleatPlan || v.photoModel).map((v) => v.row),
     ),
   );
   if (!covered.size || (rows && [...rows].some((row) => !covered.has(row))))
@@ -100,6 +104,7 @@ const records = JSON.parse(
     id: string;
     url: string;
     pleatPlan?: { group: string };
+    photoModel?: object;
   }[];
 }[];
 let count = 0,
@@ -126,11 +131,13 @@ for (const p of records) {
     const out = join(root, "public", v.url),
       raw = await readFile(join(work, "raw-models", p.slug, v.id + ".glb"));
     const data = await compressModel(raw);
-    const limit = v.pleatPlan
-      ? v.pleatPlan.group === "liner"
-        ? 1500000
-        : 1000000
-      : 400000;
+    const limit = v.photoModel
+      ? 1000000
+      : v.pleatPlan
+        ? v.pleatPlan.group === "liner"
+          ? 1500000
+          : 1000000
+        : 400000;
     if (data.length > limit)
       throw Error(`模型超过 ${limit / 1000} KB：${p.slug}/${v.id}`);
     await mkdir(dirname(out), { recursive: true });
