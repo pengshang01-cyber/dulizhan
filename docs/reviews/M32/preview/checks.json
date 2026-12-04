@@ -1,0 +1,72 @@
+{
+  "base": "https://m31-all-3d-models-dulizhan.pengshang01.workers.dev/",
+  "cards": 34,
+  "results": [
+    {
+      "path": "/zh/products/pet-coated-baking-cups/pet-coated-triangular-cups/",
+      "screen": "desktop",
+      "width": 1440,
+      "frame": "点击后显示模型",
+      "row": 101,
+      "model": "/models/catalog/pet-coated-triangular-cups/125x75x30-mm.glb",
+      "beforeClick": 0,
+      "afterClick": 1,
+      "bytes": 78640
+    },
+    {
+      "path": "/zh/products/pet-coated-baking-cups/pet-coated-triangular-cups/",
+      "screen": "mobile",
+      "width": 375,
+      "frame": "点击后显示模型",
+      "row": 101,
+      "model": "/models/catalog/pet-coated-triangular-cups/125x75x30-mm.glb",
+      "beforeClick": 0,
+      "afterClick": 1,
+      "bytes": 78640
+    },
+    {
+      "path": "/zh/products/pet-coated-baking-cups/pet-coated-square-cups/",
+      "screen": "desktop",
+      "width": 1440,
+      "frame": "点击后显示模型",
+      "row": 104,
+      "model": "/models/catalog/pet-coated-square-cups/45x45x25-mm.glb",
+      "beforeClick": 0,
+      "afterClick": 1,
+      "bytes": 210408
+    },
+    {
+      "path": "/zh/products/pet-coated-baking-cups/pet-coated-square-cups/",
+      "screen": "mobile",
+      "width": 375,
+      "frame": "点击后显示模型",
+      "row": 104,
+      "model": "/models/catalog/pet-coated-square-cups/45x45x25-mm.glb",
+      "beforeClick": 0,
+      "afterClick": 1,
+      "bytes": 210408
+    },
+    {
+      "path": "/zh/products/pet-coated-baking-cups/pet-coated-rectangular-cups/",
+      "screen": "desktop",
+      "width": 1440,
+      "frame": "普通页面，粗模已隐藏",
+      "row": 114,
+      "model": null,
+      "beforeClick": 0,
+      "afterClick": 0,
+      "bytes": 0
+    },
+    {
+      "path": "/zh/products/pet-coated-baking-cups/pet-coated-rectangular-cups/",
+      "screen": "mobile",
+      "width": 375,
+      "frame": "普通页面，粗模已隐藏",
+      "row": 114,
+      "model": null,
+      "beforeClick": 0,
+      "afterClick": 0,
+      "bytes": 0
+    }
+  ]
+}
