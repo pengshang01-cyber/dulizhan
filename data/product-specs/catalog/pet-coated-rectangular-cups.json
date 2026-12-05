@@ -1,0 +1,97 @@
+{
+  "slug": "pet-coated-rectangular-cups",
+  "product": {
+    "en": "PET-Coated Rectangular Baking Cups",
+    "zh": "PET 淋膜长方形纸杯"
+  },
+  "category": "pet-coated-baking-cups",
+  "categoryName": "淋膜纸杯",
+  "published": true,
+  "family": "coated",
+  "familyName": "淋膜造型纸杯",
+  "source": "data-import/confirmed-materials-2026-12.xlsx · 产品规格",
+  "material": {
+    "en": "PET-coated paper",
+    "zh": "PET 淋膜纸"
+  },
+  "appearance": {
+    "outside": "#be9b70",
+    "inside": "#be9b70",
+    "finish": "coated",
+    "insideMetallic": false,
+    "outsideMetallic": false,
+    "colorSource": "采用商品现有色块；没有对应色块时按表中材质示意，非印刷色号。"
+  },
+  "variants": [
+    {
+      "id": "180x80x55-mm",
+      "label": {
+        "en": "180×80×55 mm",
+        "zh": "180×80×55 mm"
+      },
+      "row": 113,
+      "modelLevel": "rough",
+      "listedMm": {
+        "height": 55.0,
+        "length": 180.0,
+        "width": 80.0
+      },
+      "dimensionsText": "高55 长180 宽80",
+      "grammageGsm": 110,
+      "thickness": null,
+      "form": "rectangle",
+      "style": "fluted",
+      "modelMm": {
+        "baseX": 137.647,
+        "baseY": 61.176,
+        "topX": 180.0,
+        "topY": 80.0,
+        "height": 55.0
+      },
+      "pleats": 29,
+      "rimMm": 0,
+      "missing": ["请量底部的长和宽", "请数褶子并拍杯口和侧面的样子"],
+      "estimated": [
+        "图中采用的底、口、高分别是 137.647×61.176、180×80、55 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 29 道折或花瓣",
+        "转角半径仅作外形示意"
+      ],
+      "url": "/models/catalog/pet-coated-rectangular-cups/180x80x55-mm.glb"
+    },
+    {
+      "id": "70x50x25-mm",
+      "label": {
+        "en": "70×50×25 mm",
+        "zh": "70×50×25 mm"
+      },
+      "row": 114,
+      "modelLevel": "rough",
+      "listedMm": {
+        "height": 25.0,
+        "length": 70.0,
+        "width": 50.0
+      },
+      "dimensionsText": "高25 长70 宽50",
+      "grammageGsm": 110,
+      "thickness": null,
+      "form": "rectangle",
+      "style": "fluted",
+      "modelMm": {
+        "baseX": 53.529,
+        "baseY": 38.235,
+        "topX": 70.0,
+        "topY": 50.0,
+        "height": 25.0
+      },
+      "pleats": 18,
+      "rimMm": 0,
+      "missing": ["请量底部的长和宽", "请数褶子并拍杯口和侧面的样子"],
+      "estimated": [
+        "图中采用的底、口、高分别是 53.529×38.235、70×50、25 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 18 道折或花瓣",
+        "转角半径仅作外形示意"
+      ],
+      "url": "/models/catalog/pet-coated-rectangular-cups/70x50x25-mm.glb"
+    }
+  ]
+}

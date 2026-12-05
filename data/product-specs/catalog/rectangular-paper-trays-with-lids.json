@@ -1,0 +1,66 @@
+{
+  "slug": "rectangular-paper-trays-with-lids",
+  "product": {
+    "en": "Rectangular Paper Trays with Lids",
+    "zh": "长方形纸塑盒"
+  },
+  "category": "cake-boxes",
+  "categoryName": "蛋糕盒与包装盒",
+  "published": true,
+  "family": "boxes",
+  "familyName": "纸盒和带盖纸托",
+  "source": "data-import/confirmed-materials-2026-12.xlsx · 产品规格",
+  "material": {
+    "en": "PET-coated paper",
+    "zh": "PET 淋膜纸"
+  },
+  "appearance": {
+    "outside": "#ffffff",
+    "inside": "#ffffff",
+    "finish": "coated",
+    "insideMetallic": false,
+    "outsideMetallic": false,
+    "colorSource": "采用商品现有色块；没有对应色块时按表中材质示意，非印刷色号。"
+  },
+  "variants": [
+    {
+      "id": "175-x-70-mm",
+      "label": {
+        "en": "175 × 70 mm",
+        "zh": "175 × 70 mm"
+      },
+      "row": 314,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseLength": 175.0,
+        "baseWidth": 70.0,
+        "topLength": 190.0,
+        "topWidth": 85.0,
+        "height": 35.0
+      },
+      "dimensionsText": "底长175 底宽70 口长190 口宽85 高35",
+      "grammageGsm": 230,
+      "thickness": null,
+      "form": "rectangle",
+      "style": "smooth",
+      "modelMm": {
+        "baseX": 175.0,
+        "baseY": 70.0,
+        "topX": 190.0,
+        "topY": 85.0,
+        "height": 35.0
+      },
+      "pleats": 0,
+      "rimMm": 0,
+      "missing": [
+        "请拍转角怎样折、盒口朝上拍一张",
+        "请核对配盖的边和扣合后的高度"
+      ],
+      "estimated": [
+        "图中采用的底、口、高分别是 175×70、190×85、35 mm；只把工厂表列出的数当作已量值",
+        "转角半径仅作外形示意"
+      ],
+      "url": "/models/catalog/rectangular-paper-trays-with-lids/175-x-70-mm.glb"
+    }
+  ]
+}

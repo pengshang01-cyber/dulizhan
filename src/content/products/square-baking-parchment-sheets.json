@@ -4,7 +4,7 @@
   "category": "baking-wrapping-paper.json",
   "title": { "en": "Square Baking Parchment Sheets", "zh": "正方形硅油纸片" },
   "summary": {
-    "en": "Square Baking Parchment Sheets made from silicone-coated parchment paper.",
+    "en": "Square Baking Parchment Sheets made from silicone-coated parchment.",
     "zh": "正方形硅油纸片，材质为 硅油纸。"
   },
   "images": [
@@ -23,7 +23,7 @@
       }
     }
   ],
-  "material": { "en": "Silicone-coated parchment paper", "zh": "硅油纸" },
+  "material": { "en": "Silicone-coated parchment", "zh": "硅油纸" },
   "gsm": 40,
   "sizes": [
     {
@@ -87,7 +87,7 @@
     "zh": "正方形硅油纸片"
   },
   "seoDescription": {
-    "en": "Square Baking Parchment Sheets made from silicone-coated parchment paper.",
+    "en": "Square Baking Parchment Sheets made from silicone-coated parchment.",
     "zh": "正方形硅油纸片，材质为 硅油纸。"
   },
   "featured": false,

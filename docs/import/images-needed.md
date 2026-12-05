@@ -53,12 +53,10 @@
 | `metallic-molded-baking-cups`                   | 金银烫金机制杯       | Metallic Molded Baking Cups                   | 机制杯         | `E:\1688店铺图\机制杯`         |
 | `paper-dessert-cups`                            | 纸质甜品杯           | Paper Dessert Cups                            | 泡芙杯         | `E:\1688店铺图\泡芙杯`         |
 | `paper-dessert-cup-lids`                        | 甜品纸杯配套盖       | Lids for Paper Dessert Cups                   | 泡芙杯         | `E:\1688店铺图\泡芙杯`         |
-| `coated-round-cups`                             | 圆形淋膜纸杯         | Coated Round Baking Cups                      | 淋膜杯         | `E:\1688店铺图\淋膜杯`         |
 | `pet-coated-round-cups`                         | PET 淋膜圆形纸杯     | PET-Coated Round Baking Cups                  | 淋膜杯         | `E:\1688店铺图\淋膜杯`         |
 | `pet-coated-triangular-cups`                    | PET 淋膜三角形纸杯   | PET-Coated Triangular Baking Cups             | 淋膜杯         | `E:\1688店铺图\淋膜杯`         |
 | `pet-coated-square-cups`                        | PET 淋膜正方形纸杯   | PET-Coated Square Baking Cups                 | 淋膜杯         | `E:\1688店铺图\淋膜杯`         |
 | `pet-coated-leaf-cups`                          | PET 淋膜树叶形纸杯   | PET-Coated Leaf-Shaped Baking Cups            | 淋膜杯         | `E:\1688店铺图\淋膜杯`         |
-| `coated-boat-cups`                              | 船型淋膜纸杯         | Coated Boat-Shaped Baking Cups                | 淋膜杯         | `E:\1688店铺图\淋膜杯`         |
 | `pet-coated-boat-cups`                          | PET 淋膜船型纸杯     | PET-Coated Boat-Shaped Baking Cups            | 淋膜杯         | `E:\1688店铺图\淋膜杯`         |
 | `pet-coated-rectangular-cups`                   | PET 淋膜长方形纸杯   | PET-Coated Rectangular Baking Cups            | 淋膜杯         | `E:\1688店铺图\淋膜杯`         |
 | `flame-paper-baking-cups`                       | 火焰纸杯             | Flame-Shaped Baking Cups                      | 火焰杯         | `E:\1688店铺图\火焰杯`         |

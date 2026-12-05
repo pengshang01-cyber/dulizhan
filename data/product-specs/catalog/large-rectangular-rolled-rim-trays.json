@@ -1,0 +1,65 @@
+{
+  "slug": "large-rectangular-rolled-rim-trays",
+  "product": {
+    "en": "Large Rectangular Rolled-Rim Trays",
+    "zh": "大长方卷口杯"
+  },
+  "category": "rolled-rim-baking-cups",
+  "categoryName": "卷口杯",
+  "published": true,
+  "family": "trays",
+  "familyName": "圆盘和长方盘",
+  "source": "data-import/confirmed-materials-2026-12.xlsx · 产品规格",
+  "material": {
+    "en": "PET-coated paper",
+    "zh": "PET 淋膜纸"
+  },
+  "appearance": {
+    "outside": "#be9b70",
+    "inside": "#be9b70",
+    "finish": "coated",
+    "insideMetallic": false,
+    "outsideMetallic": false,
+    "colorSource": "采用商品现有色块；没有对应色块时按表中材质示意，非印刷色号。"
+  },
+  "variants": [
+    {
+      "id": "157x56x56-mm",
+      "label": {
+        "en": "157×56×56 mm",
+        "zh": "157×56×56 mm"
+      },
+      "row": 153,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseLength": 157.0,
+        "baseWidth": 56.0,
+        "topLength": 190.0,
+        "topWidth": 90.0,
+        "height": 56.0
+      },
+      "dimensionsText": "底长157 底宽56 口长190 口宽90 高56",
+      "grammageGsm": 110,
+      "thickness": null,
+      "form": "rectangle",
+      "style": "rolled",
+      "modelMm": {
+        "baseX": 157.0,
+        "baseY": 56.0,
+        "topX": 190.0,
+        "topY": 90.0,
+        "height": 56.0
+      },
+      "pleats": 4,
+      "rimMm": 2.61,
+      "missing": ["请数褶子、量卷边宽度并拍侧面"],
+      "estimated": [
+        "图中采用的底、口、高分别是 157×56、190×90、56 mm；只把工厂表列出的数当作已量值",
+        "转角每处暂画 4 折",
+        "卷边宽暂按 2.61 mm",
+        "转角半径仅作外形示意"
+      ],
+      "url": "/models/catalog/large-rectangular-rolled-rim-trays/157x56x56-mm.glb"
+    }
+  ]
+}

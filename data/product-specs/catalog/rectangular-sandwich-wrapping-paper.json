@@ -1,0 +1,87 @@
+{
+  "slug": "rectangular-sandwich-wrapping-paper",
+  "product": {
+    "en": "Rectangular Sandwich Wrapping Paper",
+    "zh": "长方形三明治包装纸"
+  },
+  "category": "baking-wrapping-paper",
+  "categoryName": "烘焙用纸",
+  "published": false,
+  "family": "sheets",
+  "familyName": "平张烘焙纸",
+  "source": "data-import/confirmed-materials-2026-12.xlsx · 产品规格",
+  "material": {
+    "en": "PE-coated paper",
+    "zh": "PE 淋膜纸"
+  },
+  "appearance": {
+    "outside": "#ede4d4",
+    "inside": "#ede4d4",
+    "finish": "coated",
+    "insideMetallic": false,
+    "outsideMetallic": false,
+    "colorSource": "采用商品现有色块；没有对应色块时按表中材质示意，非印刷色号。"
+  },
+  "variants": [
+    {
+      "id": "28x38-cm",
+      "label": {
+        "en": "28×38 cm",
+        "zh": "28×38 cm"
+      },
+      "row": 278,
+      "modelLevel": "standard",
+      "listedMm": {
+        "length": 280.0,
+        "width": 380.0
+      },
+      "dimensionsText": "长28cm 宽38cm",
+      "grammageGsm": 40,
+      "thickness": null,
+      "form": "rectangle",
+      "style": "smooth",
+      "modelMm": {
+        "baseX": 280.0,
+        "baseY": 380.0,
+        "topX": 280.0,
+        "topY": 380.0,
+        "height": 0.0
+      },
+      "pleats": 0,
+      "rimMm": 0,
+      "missing": [],
+      "estimated": [],
+      "url": "/models/catalog/rectangular-sandwich-wrapping-paper/28x38-cm.glb"
+    },
+    {
+      "id": "30x40-cm",
+      "label": {
+        "en": "30×40 cm",
+        "zh": "30×40 cm"
+      },
+      "row": 279,
+      "modelLevel": "standard",
+      "listedMm": {
+        "length": 300.0,
+        "width": 400.0
+      },
+      "dimensionsText": "长30cm 宽40cm",
+      "grammageGsm": 40,
+      "thickness": null,
+      "form": "rectangle",
+      "style": "smooth",
+      "modelMm": {
+        "baseX": 300.0,
+        "baseY": 400.0,
+        "topX": 300.0,
+        "topY": 400.0,
+        "height": 0.0
+      },
+      "pleats": 0,
+      "rimMm": 0,
+      "missing": [],
+      "estimated": [],
+      "url": "/models/catalog/rectangular-sandwich-wrapping-paper/30x40-cm.glb"
+    }
+  ]
+}

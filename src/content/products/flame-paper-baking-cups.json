@@ -41,7 +41,6 @@
       "lowHeightMm": 47,
       "highHeightMm": 73,
       "material": { "en": "PET-coated paper", "zh": "PET 淋膜纸" },
-      "paperWeight": 110,
       "unitWeight": "2.1 g",
       "packages": [
         {
@@ -53,7 +52,8 @@
           "cartonSpec": "75 × 33 × 40"
         }
       ],
-      "hasLid": false
+      "hasLid": false,
+      "paperWeight": 110
     }
   ],
   "colors": [

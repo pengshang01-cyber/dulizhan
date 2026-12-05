@@ -1,0 +1,64 @@
+{
+  "slug": "greaseproof-scalloped-rim-cups",
+  "product": {
+    "en": "Greaseproof Scalloped-Rim Cups",
+    "zh": "防油纸花边杯"
+  },
+  "category": "tulip-shaped-baking-cups",
+  "categoryName": "造型纸杯",
+  "published": false,
+  "family": "scalloped",
+  "familyName": "花边和造型杯",
+  "source": "data-import/confirmed-materials-2026-12.xlsx · 产品规格",
+  "material": {
+    "en": "Greaseproof paper",
+    "zh": "防油纸"
+  },
+  "appearance": {
+    "outside": "#be9b70",
+    "inside": "#be9b70",
+    "finish": "paper",
+    "insideMetallic": false,
+    "outsideMetallic": false,
+    "colorSource": "采用商品现有色块；没有对应色块时按表中材质示意，非印刷色号。"
+  },
+  "variants": [
+    {
+      "id": "50x45-mm",
+      "label": {
+        "en": "50×45 mm",
+        "zh": "50×45 mm"
+      },
+      "row": 171,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseDiameter": 50.0,
+        "topDiameter": 85.0,
+        "height": 45.0
+      },
+      "dimensionsText": "底径50 口径85 高45",
+      "grammageGsm": 80,
+      "thickness": null,
+      "form": "round",
+      "style": "scallop",
+      "modelMm": {
+        "baseX": 50.0,
+        "baseY": 50.0,
+        "topX": 85.0,
+        "topY": 85.0,
+        "height": 45.0
+      },
+      "pleats": 8,
+      "rimMm": 0,
+      "missing": [
+        "请数褶子并拍杯口和侧面的样子",
+        "请拍顶部，并量花尖和凹处的高度"
+      ],
+      "estimated": [
+        "图中采用的底、口、高分别是 50×50、85×85、45 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 8 道折或花瓣"
+      ],
+      "url": "/models/catalog/greaseproof-scalloped-rim-cups/50x45-mm.glb"
+    }
+  ]
+}

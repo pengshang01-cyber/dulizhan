@@ -1,3 +1,4 @@
+import { currentProductSlug } from "./merged-products";
 import { COUNTRY_CODES } from "./inquiry-countries";
 import { confirmedText } from "./placeholders";
 
@@ -106,7 +107,7 @@ export function validateInquiryPayload(
     phone: text("phone"),
     wechatId: text("wechatId"),
     productInterest: text("productInterest"),
-    productSlug: text("productSlug"),
+    productSlug: currentProductSlug(text("productSlug")),
     productTitle: confirmedText(text("productTitle")),
     quantity: text("quantity"),
     message: text("message", true),
@@ -168,15 +169,15 @@ export function validateInquiryPayload(
             Number.isSafeInteger(item.quantity) &&
             item.quantity > 0
           )) ||
-        seen.has(item.slug)
+        seen.has(currentProductSlug(item.slug))
       ) {
         fields.items = "invalid";
         break;
       }
-      seen.add(item.slug);
+      seen.add(currentProductSlug(item.slug));
       const sku = confirmedText(item.sku);
       data.items.push({
-        slug: item.slug,
+        slug: currentProductSlug(item.slug),
         ...(sku ? { sku } : {}),
         title: confirmedText(item.title) ?? item.slug,
         category: item.category,

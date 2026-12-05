@@ -4,8 +4,8 @@
   "category": "pet-dessert-inserts.json",
   "title": { "en": "Round PET Dessert Inserts", "zh": "圆形 PET 塑料托" },
   "summary": {
-    "en": "Round PET Dessert Inserts made from PET.",
-    "zh": "圆形 PET 塑料托，材质为 PET。"
+    "en": "Round clear PET sheet Dessert Inserts made from PET.",
+    "zh": "圆形 PET 透明片（塑料） 塑料托，材质为 PET。"
   },
   "images": [
     {
@@ -23,50 +23,56 @@
       }
     }
   ],
-  "material": { "en": "PET", "zh": "PET" },
-  "gsm": "TODO_GSM",
+  "material": { "en": "Clear PET sheet", "zh": "PET 透明片（塑料）" },
   "sizes": [
     {
       "name": { "en": "50×30 mm", "zh": "50×30 mm" },
       "baseDiameterMm": 50,
       "heightMm": 30,
-      "shape": "round"
+      "shape": "round",
+      "thickness": { "en": "0.03 mm", "zh": "0.03 mm（3 丝）" }
     },
     {
       "name": { "en": "57×57 mm", "zh": "57×57 mm" },
       "baseDiameterMm": 57,
       "heightMm": 57,
-      "shape": "round"
+      "shape": "round",
+      "thickness": { "en": "0.03 mm", "zh": "0.03 mm（3 丝）" }
     },
     {
       "name": { "en": "57×60 mm", "zh": "57×60 mm" },
       "baseDiameterMm": 57,
       "heightMm": 60,
-      "shape": "round"
+      "shape": "round",
+      "thickness": { "en": "0.03 mm", "zh": "0.03 mm（3 丝）" }
     },
     {
       "name": { "en": "60×25 mm", "zh": "60×25 mm" },
       "baseDiameterMm": 60,
       "heightMm": 25,
-      "shape": "round"
+      "shape": "round",
+      "thickness": { "en": "0.03 mm", "zh": "0.03 mm（3 丝）" }
     },
     {
       "name": { "en": "60×30 mm", "zh": "60×30 mm" },
       "baseDiameterMm": 60,
       "heightMm": 30,
-      "shape": "round"
+      "shape": "round",
+      "thickness": { "en": "0.03 mm", "zh": "0.03 mm（3 丝）" }
     },
     {
       "name": { "en": "75×47.5 mm", "zh": "75×47.5 mm" },
       "baseDiameterMm": 75,
       "heightMm": 47.5,
-      "shape": "round"
+      "shape": "round",
+      "thickness": { "en": "0.03 mm", "zh": "0.03 mm（3 丝）" }
     },
     {
       "name": { "en": "75×62.5 mm", "zh": "75×62.5 mm" },
       "baseDiameterMm": 75,
       "heightMm": 62.5,
-      "shape": "round"
+      "shape": "round",
+      "thickness": { "en": "0.03 mm", "zh": "0.03 mm（3 丝）" }
     }
   ],
   "colors": [{ "en": "Clear", "zh": "透明", "swatch": "#edf3f3" }],
@@ -78,8 +84,8 @@
   },
   "seoTitle": { "en": "Round PET Dessert Inserts", "zh": "圆形 PET 塑料托" },
   "seoDescription": {
-    "en": "Round PET Dessert Inserts made from PET.",
-    "zh": "圆形 PET 塑料托，材质为 PET。"
+    "en": "Round clear PET sheet Dessert Inserts made from PET.",
+    "zh": "圆形 PET 透明片（塑料） 塑料托，材质为 PET。"
   },
   "featured": false,
   "order": 1

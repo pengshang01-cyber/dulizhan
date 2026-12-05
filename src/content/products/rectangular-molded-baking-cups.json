@@ -30,8 +30,8 @@
       }
     }
   ],
-  "material": { "en": "TODO_MATERIAL", "zh": "" },
-  "gsm": "TODO_GSM",
+  "material": { "en": "PE-coated cupstock", "zh": "PE 淋膜口杯纸" },
+  "gsm": 260,
   "sizes": [
     {
       "name": { "en": "Small", "zh": "小号" },

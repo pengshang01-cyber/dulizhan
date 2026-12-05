@@ -1,0 +1,67 @@
+{
+  "slug": "pet-coated-triangular-cups",
+  "product": {
+    "en": "PET-Coated Triangular Baking Cups",
+    "zh": "PET 淋膜三角形纸杯"
+  },
+  "category": "pet-coated-baking-cups",
+  "categoryName": "淋膜纸杯",
+  "published": true,
+  "family": "coated",
+  "familyName": "淋膜造型纸杯",
+  "source": "data-import/confirmed-materials-2026-12.xlsx · 产品规格",
+  "material": {
+    "en": "PET-coated paper",
+    "zh": "PET 淋膜纸"
+  },
+  "appearance": {
+    "outside": "#f5f1eb",
+    "inside": "#f5f1eb",
+    "finish": "coated",
+    "insideMetallic": false,
+    "outsideMetallic": false,
+    "colorSource": "采用商品现有色块；没有对应色块时按表中材质示意，非印刷色号。"
+  },
+  "variants": [
+    {
+      "id": "125x75x30-mm",
+      "label": {
+        "en": "125×75×30 mm",
+        "zh": "125×75×30 mm"
+      },
+      "row": 101,
+      "modelLevel": "refined",
+      "listedMm": {
+        "height": 30.0,
+        "length": 125.0,
+        "width": 75.0
+      },
+      "dimensionsText": "高30 长125 宽75",
+      "grammageGsm": 110,
+      "thickness": null,
+      "form": "triangle",
+      "style": "fluted",
+      "modelMm": {
+        "baseX": 95.588,
+        "baseY": 57.353,
+        "topX": 125.0,
+        "topY": 75.0,
+        "height": 30.0
+      },
+      "pleats": 17,
+      "rimMm": 0,
+      "missing": ["请在杯口正上方标明 125 × 75 mm 的两个量点，另量平底长宽。"],
+      "estimated": [
+        "暂把表里的长、宽用作口部最大尺寸，长宽量点待工厂确认。",
+        "底部采用原模型约 95.6 × 57.4 mm。",
+        "角的圆弧、褶深和起伏从照片观察得到，未量纸厚。"
+      ],
+      "url": "/models/catalog/pet-coated-triangular-cups/125x75x30-mm.glb",
+      "photoModel": {
+        "photo": "03-07",
+        "count": 17,
+        "iou": 0.93012
+      }
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "slug": "mushroom-cup-lids",
+  "product": {
+    "en": "Mushroom Cup Lids",
+    "zh": "蘑菇杯配套盖"
+  },
+  "category": "tulip-shaped-baking-cups",
+  "categoryName": "造型纸杯",
+  "published": true,
+  "family": "lids",
+  "familyName": "配套透明盖",
+  "source": "data-import/confirmed-materials-2026-12.xlsx · 产品规格",
+  "material": {
+    "en": "Clear PET sheet",
+    "zh": "PET 透明片（塑料）"
+  },
+  "appearance": {
+    "outside": "#edf3f3",
+    "inside": "#edf3f3",
+    "finish": "clear-pet",
+    "insideMetallic": false,
+    "outsideMetallic": false,
+    "colorSource": "采用商品现有色块；没有对应色块时按表中材质示意，非印刷色号。"
+  },
+  "variants": [
+    {
+      "id": "88-mm",
+      "label": {
+        "en": "Ø 88 mm",
+        "zh": "直径 88 mm"
+      },
+      "row": 179,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseDiameter": 88.0,
+        "diameter": 88.0,
+        "height": 25.0
+      },
+      "dimensionsText": "底径88 直径88 高25",
+      "grammageGsm": null,
+      "thickness": null,
+      "form": "round",
+      "style": "lid",
+      "modelMm": {
+        "baseX": 88.0,
+        "baseY": 88.0,
+        "topX": 88.0,
+        "topY": 88.0,
+        "height": 25.0
+      },
+      "pleats": 0,
+      "rimMm": 0,
+      "missing": ["请量盖顶和裙边，侧拍盖子的卡口"],
+      "estimated": [
+        "图中采用的底、口、高分别是 88×88、88×88、25 mm；只把工厂表列出的数当作已量值",
+        "盖顶暂按裙边的 80% 收窄，卡扣未量"
+      ],
+      "url": "/models/catalog/mushroom-cup-lids/88-mm.glb"
+    }
+  ]
+}

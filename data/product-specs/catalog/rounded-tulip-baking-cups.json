@@ -1,0 +1,60 @@
+{
+  "slug": "rounded-tulip-baking-cups",
+  "product": {
+    "en": "Rounded Tulip Baking Cups",
+    "zh": "圆角郁金香纸杯"
+  },
+  "category": "tulip-shaped-baking-cups",
+  "categoryName": "造型纸杯",
+  "published": true,
+  "family": "petals",
+  "familyName": "郁金香和莲花等尖瓣杯",
+  "source": "data-import/confirmed-materials-2026-12.xlsx · 产品规格",
+  "material": {
+    "en": "Silicone-coated parchment or greaseproof paper",
+    "zh": "硅油纸 / 防油纸（两种都能做）"
+  },
+  "appearance": {
+    "outside": "#ede4d4",
+    "inside": "#ede4d4",
+    "finish": "coated",
+    "insideMetallic": false,
+    "outsideMetallic": false,
+    "colorSource": "采用商品现有色块；没有对应色块时按表中材质示意，非印刷色号。"
+  },
+  "variants": [
+    {
+      "id": "150",
+      "label": {
+        "en": "150",
+        "zh": "150"
+      },
+      "row": 195,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseDiameter": 50.0,
+        "topDiameter": 75.0
+      },
+      "dimensionsText": "底径50 口径75",
+      "grammageGsm": "40 / 50 / 60",
+      "thickness": null,
+      "form": "round",
+      "style": "petal",
+      "modelMm": {
+        "baseX": 50.0,
+        "baseY": 50.0,
+        "topX": 75.0,
+        "topY": 75.0,
+        "height": 70.0
+      },
+      "pleats": 4,
+      "rimMm": 0,
+      "missing": ["请拍顶部，并量花尖和凹处的高度"],
+      "estimated": [
+        "图中采用的底、口、高分别是 50×50、75×75、70 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 4 道折或花瓣"
+      ],
+      "url": "/models/catalog/rounded-tulip-baking-cups/150.glb"
+    }
+  ]
+}

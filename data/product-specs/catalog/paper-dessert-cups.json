@@ -1,0 +1,153 @@
+{
+  "slug": "paper-dessert-cups",
+  "product": {
+    "en": "Paper Dessert Cups",
+    "zh": "纸质甜品杯"
+  },
+  "category": "tulip-shaped-baking-cups",
+  "categoryName": "造型纸杯",
+  "published": true,
+  "family": "molded",
+  "familyName": "机制杯、马芬杯和甜品杯",
+  "source": "data-import/confirmed-materials-2026-12.xlsx · 产品规格",
+  "material": {
+    "en": "PE-coated cupstock",
+    "zh": "PE 淋膜口杯纸"
+  },
+  "appearance": {
+    "outside": "#ffffff",
+    "inside": "#ffffff",
+    "finish": "coated",
+    "insideMetallic": false,
+    "outsideMetallic": false,
+    "colorSource": "采用商品现有色块；没有对应色块时按表中材质示意，非印刷色号。"
+  },
+  "variants": [
+    {
+      "id": "65",
+      "label": {
+        "en": "65",
+        "zh": "65"
+      },
+      "row": 157,
+      "modelLevel": "standard",
+      "listedMm": {
+        "baseDiameter": 55.0,
+        "topDiameter": 65.0,
+        "height": 40.0
+      },
+      "dimensionsText": "底径55 口径65 高40",
+      "grammageGsm": 210,
+      "thickness": null,
+      "form": "round",
+      "style": "smooth",
+      "modelMm": {
+        "baseX": 55.0,
+        "baseY": 55.0,
+        "topX": 65.0,
+        "topY": 65.0,
+        "height": 40.0
+      },
+      "pleats": 0,
+      "rimMm": 0,
+      "missing": [],
+      "estimated": [],
+      "url": "/models/catalog/paper-dessert-cups/65.glb"
+    },
+    {
+      "id": "75",
+      "label": {
+        "en": "75",
+        "zh": "75"
+      },
+      "row": 158,
+      "modelLevel": "standard",
+      "listedMm": {
+        "baseDiameter": 60.0,
+        "topDiameter": 75.0,
+        "height": 50.0
+      },
+      "dimensionsText": "底径60 口径75 高50",
+      "grammageGsm": 210,
+      "thickness": null,
+      "form": "round",
+      "style": "smooth",
+      "modelMm": {
+        "baseX": 60.0,
+        "baseY": 60.0,
+        "topX": 75.0,
+        "topY": 75.0,
+        "height": 50.0
+      },
+      "pleats": 0,
+      "rimMm": 0,
+      "missing": [],
+      "estimated": [],
+      "url": "/models/catalog/paper-dessert-cups/75.glb"
+    },
+    {
+      "id": "85",
+      "label": {
+        "en": "85",
+        "zh": "85"
+      },
+      "row": 159,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseDiameter": 75.0,
+        "topDiameter": 85.0,
+        "height": 50.0
+      },
+      "dimensionsText": "底径75 口径85 高50",
+      "grammageGsm": 210,
+      "thickness": null,
+      "form": "round",
+      "style": "smooth",
+      "modelMm": {
+        "baseX": 75.0,
+        "baseY": 75.0,
+        "topX": 85.0,
+        "topY": 85.0,
+        "height": 50.0
+      },
+      "pleats": 0,
+      "rimMm": 0,
+      "missing": ["请核对配盖的边和扣合后的高度"],
+      "estimated": [
+        "图中采用的底、口、高分别是 75×75、85×85、50 mm；只把工厂表列出的数当作已量值"
+      ],
+      "url": "/models/catalog/paper-dessert-cups/85.glb"
+    },
+    {
+      "id": "95",
+      "label": {
+        "en": "95",
+        "zh": "95"
+      },
+      "row": 160,
+      "modelLevel": "standard",
+      "listedMm": {
+        "baseDiameter": 80.0,
+        "topDiameter": 95.0,
+        "height": 55.0
+      },
+      "dimensionsText": "底径80 口径95 高55",
+      "grammageGsm": 210,
+      "thickness": null,
+      "form": "round",
+      "style": "smooth",
+      "modelMm": {
+        "baseX": 80.0,
+        "baseY": 80.0,
+        "topX": 95.0,
+        "topY": 95.0,
+        "height": 55.0
+      },
+      "pleats": 0,
+      "rimMm": 0,
+      "missing": [],
+      "estimated": [],
+      "url": "/models/catalog/paper-dessert-cups/95.glb"
+    }
+  ]
+}

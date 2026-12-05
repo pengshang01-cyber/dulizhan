@@ -1,3 +1,4 @@
+import { currentProductSlug } from "./merged-products";
 import { isPrintProduct, type PrintProduct } from "./print-products";
 import { t, type Locale } from "../i18n/utils";
 import { localePath, productHref } from "../i18n/routing";
@@ -154,7 +155,7 @@ export function initializeInquiryForms() {
         new URLSearchParams(window.location.search).get("product") ||
         form.dataset.productSlug ||
         "";
-      const requestedProduct = catalog.get(requestedSlug);
+      const requestedProduct = catalog.get(currentProductSlug(requestedSlug));
       if (requestedProduct) {
         productSlug.value = requestedProduct.slug;
         productSelect.value = requestedProduct.category;

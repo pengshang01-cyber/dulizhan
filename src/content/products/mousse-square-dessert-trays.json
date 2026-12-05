@@ -25,7 +25,6 @@
       "baseWidthMm": 70,
       "heightMm": 27.5,
       "material": { "en": "PET-laminated cupstock", "zh": "口杯纸加 PET 覆膜" },
-      "paperWeight": 210,
       "packages": [
         {
           "packaging": {
@@ -39,7 +38,8 @@
         }
       ],
       "hasLid": false,
-      "name": { "en": "70 × 70 mm", "zh": "70 × 70 mm" }
+      "name": { "en": "70 × 70 mm", "zh": "70 × 70 mm" },
+      "paperWeight": 210
     }
   ],
   "colors": [{ "en": "Brown stripe", "zh": "棕色条纹", "swatch": "#825f4f" }],

@@ -1,0 +1,61 @@
+{
+  "slug": "rolled-edge-parchment-basque-liners",
+  "product": {
+    "en": "Rolled-Edge Parchment Basque Liners",
+    "zh": "硅油纸翻边巴斯克纸托"
+  },
+  "category": "basque-cheesecake-liners",
+  "categoryName": "巴斯克蛋糕纸",
+  "published": true,
+  "family": "basque",
+  "familyName": "巴斯克纸托",
+  "source": "data-import/confirmed-materials-2026-12.xlsx · 产品规格",
+  "material": {
+    "en": "Silicone-coated parchment",
+    "zh": "硅油纸"
+  },
+  "appearance": {
+    "outside": "#be9b70",
+    "inside": "#be9b70",
+    "finish": "coated",
+    "insideMetallic": false,
+    "outsideMetallic": false,
+    "colorSource": "采用商品现有色块；没有对应色块时按表中材质示意，非印刷色号。"
+  },
+  "variants": [
+    {
+      "id": "3-5-in",
+      "label": {
+        "en": "3.5 in",
+        "zh": "3.5 英寸"
+      },
+      "row": 225,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseDiameter": 85.0,
+        "topDiameter": 85.0,
+        "height": 40.0
+      },
+      "dimensionsText": "底径85 口径85 高40",
+      "grammageGsm": 40,
+      "thickness": null,
+      "form": "round",
+      "style": "fluted",
+      "modelMm": {
+        "baseX": 85.0,
+        "baseY": 85.0,
+        "topX": 85.0,
+        "topY": 85.0,
+        "height": 40.0
+      },
+      "pleats": 41,
+      "rimMm": 0,
+      "missing": ["请数褶子并拍杯口和侧面的样子"],
+      "estimated": [
+        "图中采用的底、口、高分别是 85×85、85×85、40 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 41 道折或花瓣"
+      ],
+      "url": "/models/catalog/rolled-edge-parchment-basque-liners/3-5-in.glb"
+    }
+  ]
+}

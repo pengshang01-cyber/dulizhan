@@ -39,7 +39,6 @@
       "heightMm": 32,
       "shape": "round",
       "material": { "en": "PET-coated paper", "zh": "PET 淋膜纸" },
-      "paperWeight": 220,
       "packages": [
         {
           "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
@@ -53,7 +52,8 @@
           "cartonSpec": "54 × 30.5 × 37 cm"
         }
       ],
-      "hasLid": false
+      "hasLid": false,
+      "paperWeight": 220
     },
     {
       "name": { "en": "Medium", "zh": "中号" },
@@ -61,7 +61,6 @@
       "heightMm": 32,
       "shape": "round",
       "material": { "en": "PET-coated paper", "zh": "PET 淋膜纸" },
-      "paperWeight": 220,
       "packages": [
         {
           "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
@@ -71,7 +70,8 @@
           }
         }
       ],
-      "hasLid": false
+      "hasLid": false,
+      "paperWeight": 220
     },
     {
       "name": { "en": "Large", "zh": "大号" },
@@ -79,11 +79,11 @@
       "heightMm": 45,
       "shape": "round",
       "material": { "en": "PET-coated paper", "zh": "PET 淋膜纸" },
-      "paperWeight": 220,
       "packages": [
         { "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" } }
       ],
-      "hasLid": false
+      "hasLid": false,
+      "paperWeight": 220
     }
   ],
   "colors": [

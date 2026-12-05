@@ -1,0 +1,255 @@
+{
+  "slug": "boat-shaped-paper-trays",
+  "product": {
+    "en": "Boat-Shaped Paper Trays",
+    "zh": "船形纸盒"
+  },
+  "category": "paper-bowls-trays",
+  "categoryName": "纸碗与餐盒",
+  "published": true,
+  "family": "boats",
+  "familyName": "船形纸盒",
+  "source": "data-import/confirmed-materials-2026-12.xlsx · 产品规格",
+  "material": {
+    "en": "PE-coated paper",
+    "zh": "PE 淋膜纸"
+  },
+  "appearance": {
+    "outside": "#be9b70",
+    "inside": "#be9b70",
+    "finish": "coated",
+    "insideMetallic": false,
+    "outsideMetallic": false,
+    "colorSource": "采用商品现有色块；没有对应色块时按表中材质示意，非印刷色号。"
+  },
+  "variants": [
+    {
+      "id": "no-1",
+      "label": {
+        "en": "No. 1",
+        "zh": "1号"
+      },
+      "row": 343,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseLength": 73.0,
+        "baseWidth": 47.0,
+        "topLength": 100.0,
+        "topWidth": 75.0,
+        "height": 19.0
+      },
+      "dimensionsText": "底长73 底宽47 口长100 口宽75 高19",
+      "grammageGsm": null,
+      "thickness": null,
+      "form": "boat",
+      "style": "smooth",
+      "modelMm": {
+        "baseX": 73.0,
+        "baseY": 47.0,
+        "topX": 100.0,
+        "topY": 75.0,
+        "height": 19.0
+      },
+      "pleats": 0,
+      "rimMm": 0,
+      "missing": [
+        "请拍转角怎样折、盒口朝上拍一张",
+        "请从正上方拍完整轮廓，旁边放尺子"
+      ],
+      "estimated": [
+        "图中采用的底、口、高分别是 73×47、100×75、19 mm；只把工厂表列出的数当作已量值"
+      ],
+      "url": "/models/catalog/boat-shaped-paper-trays/no-1.glb"
+    },
+    {
+      "id": "no-2",
+      "label": {
+        "en": "No. 2",
+        "zh": "2号"
+      },
+      "row": 344,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseLength": 85.0,
+        "baseWidth": 52.0,
+        "topLength": 130.0,
+        "topWidth": 85.0,
+        "height": 23.0
+      },
+      "dimensionsText": "底长85 底宽52 口长130 口宽85 高23",
+      "grammageGsm": null,
+      "thickness": null,
+      "form": "boat",
+      "style": "smooth",
+      "modelMm": {
+        "baseX": 85.0,
+        "baseY": 52.0,
+        "topX": 130.0,
+        "topY": 85.0,
+        "height": 23.0
+      },
+      "pleats": 0,
+      "rimMm": 0,
+      "missing": [
+        "请拍转角怎样折、盒口朝上拍一张",
+        "请从正上方拍完整轮廓，旁边放尺子"
+      ],
+      "estimated": [
+        "图中采用的底、口、高分别是 85×52、130×85、23 mm；只把工厂表列出的数当作已量值"
+      ],
+      "url": "/models/catalog/boat-shaped-paper-trays/no-2.glb"
+    },
+    {
+      "id": "no-3",
+      "label": {
+        "en": "No. 3",
+        "zh": "3号"
+      },
+      "row": 345,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseLength": 100.0,
+        "baseWidth": 61.0,
+        "topLength": 150.0,
+        "topWidth": 100.0,
+        "height": 25.0
+      },
+      "dimensionsText": "底长100 底宽61 口长150 口宽100 高25",
+      "grammageGsm": null,
+      "thickness": null,
+      "form": "boat",
+      "style": "smooth",
+      "modelMm": {
+        "baseX": 100.0,
+        "baseY": 61.0,
+        "topX": 150.0,
+        "topY": 100.0,
+        "height": 25.0
+      },
+      "pleats": 0,
+      "rimMm": 0,
+      "missing": [
+        "请拍转角怎样折、盒口朝上拍一张",
+        "请从正上方拍完整轮廓，旁边放尺子"
+      ],
+      "estimated": [
+        "图中采用的底、口、高分别是 100×61、150×100、25 mm；只把工厂表列出的数当作已量值"
+      ],
+      "url": "/models/catalog/boat-shaped-paper-trays/no-3.glb"
+    },
+    {
+      "id": "no-4",
+      "label": {
+        "en": "No. 4",
+        "zh": "4号"
+      },
+      "row": 346,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseLength": 138.0,
+        "baseWidth": 88.0,
+        "topLength": 155.0,
+        "topWidth": 105.0,
+        "height": 30.0
+      },
+      "dimensionsText": "底长138 底宽88 口长155 口宽105 高30",
+      "grammageGsm": null,
+      "thickness": null,
+      "form": "boat",
+      "style": "smooth",
+      "modelMm": {
+        "baseX": 138.0,
+        "baseY": 88.0,
+        "topX": 155.0,
+        "topY": 105.0,
+        "height": 30.0
+      },
+      "pleats": 0,
+      "rimMm": 0,
+      "missing": [
+        "请拍转角怎样折、盒口朝上拍一张",
+        "请从正上方拍完整轮廓，旁边放尺子"
+      ],
+      "estimated": [
+        "图中采用的底、口、高分别是 138×88、155×105、30 mm；只把工厂表列出的数当作已量值"
+      ],
+      "url": "/models/catalog/boat-shaped-paper-trays/no-4.glb"
+    },
+    {
+      "id": "no-5",
+      "label": {
+        "en": "No. 5",
+        "zh": "5号"
+      },
+      "row": 347,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseLength": 138.0,
+        "baseWidth": 88.0,
+        "topLength": 205.0,
+        "topWidth": 125.0,
+        "height": 35.0
+      },
+      "dimensionsText": "底长138 底宽88 口长205 口宽125 高35",
+      "grammageGsm": null,
+      "thickness": null,
+      "form": "boat",
+      "style": "smooth",
+      "modelMm": {
+        "baseX": 138.0,
+        "baseY": 88.0,
+        "topX": 205.0,
+        "topY": 125.0,
+        "height": 35.0
+      },
+      "pleats": 0,
+      "rimMm": 0,
+      "missing": [
+        "请拍转角怎样折、盒口朝上拍一张",
+        "请从正上方拍完整轮廓，旁边放尺子"
+      ],
+      "estimated": [
+        "图中采用的底、口、高分别是 138×88、205×125、35 mm；只把工厂表列出的数当作已量值"
+      ],
+      "url": "/models/catalog/boat-shaped-paper-trays/no-5.glb"
+    },
+    {
+      "id": "no-6",
+      "label": {
+        "en": "No. 6",
+        "zh": "6号"
+      },
+      "row": 348,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseLength": 168.0,
+        "baseWidth": 95.0,
+        "topLength": 225.0,
+        "topWidth": 135.0,
+        "height": 50.0
+      },
+      "dimensionsText": "底长168 底宽95 口长225 口宽135 高50",
+      "grammageGsm": null,
+      "thickness": null,
+      "form": "boat",
+      "style": "smooth",
+      "modelMm": {
+        "baseX": 168.0,
+        "baseY": 95.0,
+        "topX": 225.0,
+        "topY": 135.0,
+        "height": 50.0
+      },
+      "pleats": 0,
+      "rimMm": 0,
+      "missing": [
+        "请拍转角怎样折、盒口朝上拍一张",
+        "请从正上方拍完整轮廓，旁边放尺子"
+      ],
+      "estimated": [
+        "图中采用的底、口、高分别是 168×95、225×135、50 mm；只把工厂表列出的数当作已量值"
+      ],
+      "url": "/models/catalog/boat-shaped-paper-trays/no-6.glb"
+    }
+  ]
+}

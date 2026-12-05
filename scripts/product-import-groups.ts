@@ -453,16 +453,10 @@ export const productFamilies: Readonly<Record<string, readonly Family[]>> = {
       "PET 淋膜树叶形纸杯",
     ],
     [
-      /船型.*\|PET/,
+      /船型.*\|(?:PET|淋膜纸)/,
       "pet-coated-boat-cups",
       "PET-Coated Boat-Shaped Baking Cups",
       "PET 淋膜船型纸杯",
-    ],
-    [
-      /船型.*\|淋膜纸/,
-      "coated-boat-cups",
-      "Coated Boat-Shaped Baking Cups",
-      "船型淋膜纸杯",
     ],
     [
       /长方形/,
@@ -471,16 +465,10 @@ export const productFamilies: Readonly<Record<string, readonly Family[]>> = {
       "PET 淋膜长方形纸杯",
     ],
     [
-      /^(?!.*(?:三角|四方|树叶|船型|长方形)).*\|PET/,
+      /^(?!.*(?:三角|四方|树叶|船型|长方形)).*\|(?:PET|淋膜纸)/,
       "pet-coated-round-cups",
       "PET-Coated Round Baking Cups",
       "PET 淋膜圆形纸杯",
-    ],
-    [
-      /^(?!.*(?:三角|四方|树叶|船型|长方形)).*\|淋膜纸/,
-      "coated-round-cups",
-      "Coated Round Baking Cups",
-      "圆形淋膜纸杯",
     ],
   ],
   火焰杯: [

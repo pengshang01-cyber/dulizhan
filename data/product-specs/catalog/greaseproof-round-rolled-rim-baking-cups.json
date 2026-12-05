@@ -1,0 +1,207 @@
+{
+  "slug": "greaseproof-round-rolled-rim-baking-cups",
+  "product": {
+    "en": "Greaseproof Round Rolled-Rim Baking Cups",
+    "zh": "防油纸圆形卷口杯"
+  },
+  "category": "rolled-rim-baking-cups",
+  "categoryName": "卷口杯",
+  "published": true,
+  "family": "rolled-round",
+  "familyName": "圆形卷口杯",
+  "source": "data-import/confirmed-materials-2026-12.xlsx · 产品规格",
+  "material": {
+    "en": "Greaseproof paper",
+    "zh": "防油纸"
+  },
+  "appearance": {
+    "outside": "#ffffff",
+    "inside": "#ffffff",
+    "finish": "paper",
+    "insideMetallic": false,
+    "outsideMetallic": false,
+    "colorSource": "采用商品现有色块；没有对应色块时按表中材质示意，非印刷色号。"
+  },
+  "variants": [
+    {
+      "id": "3830",
+      "label": {
+        "en": "3830",
+        "zh": "3830"
+      },
+      "row": 122,
+      "modelLevel": "refined",
+      "listedMm": {
+        "baseDiameter": 38.0,
+        "topDiameter": 50.0,
+        "height": 30.0
+      },
+      "dimensionsText": "底径38 口径50 高30",
+      "grammageGsm": 80,
+      "thickness": null,
+      "form": "round",
+      "style": "rolled",
+      "modelMm": {
+        "baseX": 38.0,
+        "baseY": 38.0,
+        "topX": 50.0,
+        "topY": 50.0,
+        "height": 30.0
+      },
+      "pleats": 13,
+      "rimMm": 1.45,
+      "missing": ["请量一下卷边有多宽", "请拍一张能看清杯口和侧面褶子的近照"],
+      "estimated": [
+        "褶子压下去多深尚未测量，按 5039 的比例并区分薄纸托、淋膜杯和卷口杯。",
+        "卷边暂按 5039 的宽度等比画成 1.45 mm。"
+      ],
+      "pleatPlan": {
+        "group": "rolled",
+        "count": 13,
+        "sourceKind": "factory-spec",
+        "factorySource": "工厂 2026-12-03 口头确认",
+        "basis": "工厂按 3830 规格确认。",
+        "referenceSpec": "3830",
+        "stockModel": false,
+        "hasSizeEvidence": true
+      },
+      "url": "/models/catalog/greaseproof-round-rolled-rim-baking-cups/3830.glb"
+    },
+    {
+      "id": "4435",
+      "label": {
+        "en": "4435",
+        "zh": "4435"
+      },
+      "row": 123,
+      "modelLevel": "refined",
+      "listedMm": {
+        "baseDiameter": 44.0,
+        "topDiameter": 58.0,
+        "height": 35.0
+      },
+      "dimensionsText": "底径44 口径58 高35",
+      "grammageGsm": 80,
+      "thickness": null,
+      "form": "round",
+      "style": "rolled",
+      "modelMm": {
+        "baseX": 44.0,
+        "baseY": 44.0,
+        "topX": 58.0,
+        "topY": 58.0,
+        "height": 35.0
+      },
+      "pleats": 18,
+      "rimMm": 1.68,
+      "missing": ["请量一下卷边有多宽", "请拍一张能看清杯口和侧面褶子的近照"],
+      "estimated": [
+        "褶子压下去多深尚未测量，按 5039 的比例并区分薄纸托、淋膜杯和卷口杯。",
+        "卷边暂按 5039 的宽度等比画成 1.68 mm。"
+      ],
+      "pleatPlan": {
+        "group": "rolled",
+        "count": 18,
+        "sourceKind": "factory-spec",
+        "factorySource": "工厂 2026-12-03 口头确认",
+        "basis": "工厂按 4435 规格确认。",
+        "referenceSpec": "4435",
+        "stockModel": false,
+        "hasSizeEvidence": true
+      },
+      "url": "/models/catalog/greaseproof-round-rolled-rim-baking-cups/4435.glb"
+    },
+    {
+      "id": "5039",
+      "label": {
+        "en": "5039",
+        "zh": "5039"
+      },
+      "row": 124,
+      "modelLevel": "refined",
+      "listedMm": {
+        "baseDiameter": 50.0,
+        "topDiameter": 68.0,
+        "height": 39.0
+      },
+      "dimensionsText": "底径50 口径68 高39",
+      "grammageGsm": 80,
+      "thickness": null,
+      "form": "round",
+      "style": "rolled",
+      "modelMm": {
+        "baseX": 50.0,
+        "baseY": 50.0,
+        "topX": 68.0,
+        "topY": 68.0,
+        "height": 39.0
+      },
+      "pleats": 24,
+      "rimMm": 1.97,
+      "missing": [
+        "请核对配盖的边和扣合后的高度",
+        "请量一下卷边有多宽",
+        "请拍一张能看清杯口和侧面褶子的近照"
+      ],
+      "estimated": [
+        "褶子压下去多深尚未测量，按 5039 的比例并区分薄纸托、淋膜杯和卷口杯。",
+        "卷边暂按 5039 的宽度等比画成 1.97 mm。"
+      ],
+      "pleatPlan": {
+        "group": "rolled",
+        "count": 24,
+        "sourceKind": "factory-spec",
+        "factorySource": "工厂 2026-12-03 口头确认",
+        "basis": "工厂按 5039 规格确认。",
+        "referenceSpec": "5039",
+        "stockModel": false,
+        "hasSizeEvidence": true
+      },
+      "url": "/models/catalog/greaseproof-round-rolled-rim-baking-cups/5039.glb"
+    },
+    {
+      "id": "6040",
+      "label": {
+        "en": "6040",
+        "zh": "6040"
+      },
+      "row": 125,
+      "modelLevel": "refined",
+      "listedMm": {
+        "baseDiameter": 60.0,
+        "topDiameter": 80.0,
+        "height": 40.0
+      },
+      "dimensionsText": "底径60 口径80 高40",
+      "grammageGsm": 80,
+      "thickness": null,
+      "form": "round",
+      "style": "rolled",
+      "modelMm": {
+        "baseX": 60.0,
+        "baseY": 60.0,
+        "topX": 80.0,
+        "topY": 80.0,
+        "height": 40.0
+      },
+      "pleats": 24,
+      "rimMm": 2.32,
+      "missing": ["请量一下卷边有多宽", "请拍一张能看清杯口和侧面褶子的近照"],
+      "estimated": [
+        "褶子压下去多深尚未测量，按 5039 的比例并区分薄纸托、淋膜杯和卷口杯。",
+        "卷边暂按 5039 的宽度等比画成 2.32 mm。"
+      ],
+      "pleatPlan": {
+        "group": "rolled",
+        "count": 24,
+        "sourceKind": "factory-spec",
+        "factorySource": "工厂 2026-12-03 口头确认",
+        "basis": "工厂按 6040 规格确认。",
+        "referenceSpec": "6040",
+        "stockModel": false,
+        "hasSizeEvidence": true
+      },
+      "url": "/models/catalog/greaseproof-round-rolled-rim-baking-cups/6040.glb"
+    }
+  ]
+}

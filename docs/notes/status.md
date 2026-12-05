@@ -1,6 +1,6 @@
 # 当前状态
 
-更新：2026-12-01
+更新：2026-12-02
 
 - M8 已通过 PR #15 合并，正式域名为 `https://junbeili.com`。
 - M9 已通过 PR #16 合并，M9.1 已通过 PR #17 合并。[M9 PR](https://github.com/pengshang01-cyber/dulizhan/pull/16) · [M9.1 PR](https://github.com/pengshang01-cyber/dulizhan/pull/17)
@@ -36,3 +36,11 @@
 - [PR #32](https://github.com/pengshang01-cyber/dulizhan/pull/32) 供工厂审核。原大小核查 21 张，保留 5 张；卷口杯 16 款现有 4 款使用新主图。全厂拍摄表包含 127 款，按现有照片随时核对。[审核修改](../reviews/M24.1.md#审核修改) · [拍摄清单](../../data-import/shooting-list.xlsx)
 
 - M24.1 已合并。工厂拍摄期间按 M22、M23、M25、M26、M27、M28 分别交付；每项结果以对应的 docs/reviews 报告为准。
+
+- M31 已开 [PR #46](https://github.com/pengshang01-cyber/dulizhan/pull/46)，工厂可用 [总览和精修清单](../reviews/M31.md) 核对各规格。
+
+- M31.1 已在同一个 PR #46 提供纸托、圆形淋膜杯、圆形卷口杯的[七款样板照片对照](../reviews/M31.1/samples.md)。124 个规格的用褶数、尺寸和估算依据见[审核报告](../reviews/M31.md#m311-按褶数重建)。
+
+- M32 继续使用 PR #46。六款淋膜纸杯的照片、带尺读数、已通过的模型和待补规格见 [M32 审核](../reviews/M32.md)。
+
+- M32 两组旧产品已合到 PET 圆杯与船型杯。原先 9 张抠图已撤下。六款杯子的 10 组新图已放进[工厂审核页](../reviews/M32/main-photos/index.html)，网站继续用原先的商品图。

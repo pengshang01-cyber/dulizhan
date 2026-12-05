@@ -24,7 +24,7 @@
     }
   ],
   "material": { "en": "Greaseproof paper", "zh": "防油纸" },
-  "gsm": "40 / 50 / 60",
+  "gsm": 40,
   "sizes": [
     {
       "name": { "en": "6 cm blank", "zh": "6 cm 展开规格" },

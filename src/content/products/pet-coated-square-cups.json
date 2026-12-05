@@ -68,7 +68,6 @@
       "lengthUnit": "mm",
       "widthUnit": "mm",
       "material": { "en": "PET-coated paper", "zh": "PET 淋膜纸" },
-      "paperWeight": 110,
       "packages": [
         {
           "packaging": {
@@ -81,7 +80,8 @@
           }
         }
       ],
-      "hasLid": false
+      "hasLid": false,
+      "paperWeight": 110
     },
     {
       "name": { "en": "80×80×30 mm", "zh": "80×80×30 mm" },
@@ -92,7 +92,6 @@
       "lengthUnit": "mm",
       "widthUnit": "mm",
       "material": { "en": "PET-coated paper", "zh": "PET 淋膜纸" },
-      "paperWeight": 110,
       "packages": [
         {
           "packaging": {
@@ -109,7 +108,8 @@
           "cartonSpec": "51 × 32 × 24"
         }
       ],
-      "hasLid": false
+      "hasLid": false,
+      "paperWeight": 110
     },
     {
       "name": { "en": "45×45×25 mm", "zh": "45×45×25 mm" },
@@ -120,7 +120,6 @@
       "lengthUnit": "mm",
       "widthUnit": "mm",
       "material": { "en": "PET-coated paper", "zh": "PET 淋膜纸" },
-      "paperWeight": 110,
       "packages": [
         {
           "packaging": {
@@ -133,7 +132,8 @@
           }
         }
       ],
-      "hasLid": false
+      "hasLid": false,
+      "paperWeight": 110
     }
   ],
   "colors": [

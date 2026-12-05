@@ -23,8 +23,11 @@
       }
     }
   ],
-  "material": { "en": "TODO_MATERIAL", "zh": "" },
-  "gsm": "TODO_GSM",
+  "material": {
+    "en": "Baking paper or greaseproof paper",
+    "zh": "蛋糕纸 / 防油纸（两种都有）"
+  },
+  "gsm": 38,
   "sizes": [
     {
       "name": { "en": "11 cm", "zh": "11 厘米" },

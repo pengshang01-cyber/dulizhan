@@ -16,16 +16,16 @@
       }
     }
   ],
-  "material": { "en": "TODO_MATERIAL", "zh": "" },
-  "gsm": "TODO_GSM",
+  "material": { "en": "Gold-film laminated greyboard", "zh": "灰板覆金膜" },
   "sizes": [
     {
       "name": { "en": "3–14 in", "zh": "3–14 英寸" },
       "specification": {
-        "en": "Series sizes 3–14 in, thickness 1–12 mm",
-        "zh": "系列尺寸 3–14 英寸，厚度 1–12 mm"
+        "en": "Series sizes 3–14 in",
+        "zh": "系列尺寸 3–14 英寸"
       },
-      "shape": "sheet"
+      "shape": "sheet",
+      "thickness": { "en": "2 / 3 mm", "zh": "2 / 3 mm" }
     }
   ],
   "colors": [],

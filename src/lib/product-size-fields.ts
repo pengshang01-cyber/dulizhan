@@ -45,6 +45,7 @@ const packageFields = z.object({
 });
 
 const itemFields = dimensions.extend({
+  thickness: optionalLocalizedText,
   material: optionalLocalizedText,
   paperWeight: z.preprocess(
     (value) => (value === "" || value === null ? undefined : value),

@@ -1,0 +1,138 @@
+{
+  "slug": "star-fluted-pudding-cups",
+  "product": {
+    "en": "Star-Fluted Pudding Cups",
+    "zh": "星纹布丁杯"
+  },
+  "category": "tulip-shaped-baking-cups",
+  "categoryName": "造型纸杯",
+  "published": true,
+  "family": "scalloped",
+  "familyName": "花边和造型杯",
+  "source": "data-import/confirmed-materials-2026-12.xlsx · 产品规格",
+  "material": {
+    "en": "PET-coated paper",
+    "zh": "PET 淋膜纸"
+  },
+  "appearance": {
+    "outside": "#c6a244",
+    "inside": "#c6a244",
+    "finish": "coated",
+    "insideMetallic": false,
+    "outsideMetallic": false,
+    "colorSource": "采用商品现有色块；没有对应色块时按表中材质示意，非印刷色号。"
+  },
+  "variants": [
+    {
+      "id": "small",
+      "label": {
+        "en": "Small",
+        "zh": "小号"
+      },
+      "row": 154,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseDiameter": 45.0,
+        "height": 32.0
+      },
+      "dimensionsText": "底径45 高32",
+      "grammageGsm": 220,
+      "thickness": null,
+      "form": "round",
+      "style": "scallop",
+      "modelMm": {
+        "baseX": 45.0,
+        "baseY": 45.0,
+        "topX": 62.1,
+        "topY": 62.1,
+        "height": 32.0
+      },
+      "pleats": 8,
+      "rimMm": 0,
+      "missing": [
+        "请量杯口直径",
+        "请数褶子并拍杯口和侧面的样子",
+        "请拍顶部，并量花尖和凹处的高度"
+      ],
+      "estimated": [
+        "图中采用的底、口、高分别是 45×45、62.1×62.1、32 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 8 道折或花瓣"
+      ],
+      "url": "/models/catalog/star-fluted-pudding-cups/small.glb"
+    },
+    {
+      "id": "medium",
+      "label": {
+        "en": "Medium",
+        "zh": "中号"
+      },
+      "row": 155,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseDiameter": 50.0,
+        "height": 32.0
+      },
+      "dimensionsText": "底径50 高32",
+      "grammageGsm": 220,
+      "thickness": null,
+      "form": "round",
+      "style": "scallop",
+      "modelMm": {
+        "baseX": 50.0,
+        "baseY": 50.0,
+        "topX": 69.0,
+        "topY": 69.0,
+        "height": 32.0
+      },
+      "pleats": 8,
+      "rimMm": 0,
+      "missing": [
+        "请量杯口直径",
+        "请数褶子并拍杯口和侧面的样子",
+        "请拍顶部，并量花尖和凹处的高度"
+      ],
+      "estimated": [
+        "图中采用的底、口、高分别是 50×50、69×69、32 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 8 道折或花瓣"
+      ],
+      "url": "/models/catalog/star-fluted-pudding-cups/medium.glb"
+    },
+    {
+      "id": "large",
+      "label": {
+        "en": "Large",
+        "zh": "大号"
+      },
+      "row": 156,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseDiameter": 75.0,
+        "height": 45.0
+      },
+      "dimensionsText": "底径75 高45",
+      "grammageGsm": 220,
+      "thickness": null,
+      "form": "round",
+      "style": "scallop",
+      "modelMm": {
+        "baseX": 75.0,
+        "baseY": 75.0,
+        "topX": 103.5,
+        "topY": 103.5,
+        "height": 45.0
+      },
+      "pleats": 8,
+      "rimMm": 0,
+      "missing": [
+        "请量杯口直径",
+        "请数褶子并拍杯口和侧面的样子",
+        "请拍顶部，并量花尖和凹处的高度"
+      ],
+      "estimated": [
+        "图中采用的底、口、高分别是 75×75、103.5×103.5、45 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 8 道折或花瓣"
+      ],
+      "url": "/models/catalog/star-fluted-pudding-cups/large.glb"
+    }
+  ]
+}

@@ -4,7 +4,7 @@
   "category": "cake-boxes.json",
   "title": { "en": "Corrugated Paper Cake Boxes", "zh": "长方形瓦楞纸盒" },
   "summary": {
-    "en": "Corrugated Paper Cake Boxes made from corrugated paperboard.",
+    "en": "Corrugated Paper Cake Boxes made from corrugated board.",
     "zh": "长方形瓦楞纸盒，材质为 瓦楞纸。"
   },
   "images": [
@@ -23,7 +23,7 @@
       }
     }
   ],
-  "material": { "en": "Corrugated paperboard", "zh": "瓦楞纸" },
+  "material": { "en": "Corrugated board", "zh": "瓦楞纸" },
   "gsm": 240,
   "sizes": [
     {
@@ -63,7 +63,7 @@
   },
   "seoTitle": { "en": "Corrugated Paper Cake Boxes", "zh": "长方形瓦楞纸盒" },
   "seoDescription": {
-    "en": "Corrugated Paper Cake Boxes made from corrugated paperboard.",
+    "en": "Corrugated Paper Cake Boxes made from corrugated board.",
     "zh": "长方形瓦楞纸盒，材质为 瓦楞纸。"
   },
   "featured": false,

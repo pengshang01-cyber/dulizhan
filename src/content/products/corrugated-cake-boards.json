@@ -4,7 +4,7 @@
   "category": "cake-boards.json",
   "title": { "en": "Corrugated Cake Boards", "zh": "瓦楞蛋糕板" },
   "summary": {
-    "en": "Corrugated Cake Boards made from corrugated paperboard.",
+    "en": "Corrugated Cake Boards made from corrugated board.",
     "zh": "瓦楞蛋糕板，材质为 瓦楞纸。"
   },
   "images": [
@@ -12,16 +12,16 @@
       "image": "../../assets/images/categories/specialty-packaging-placeholder.png"
     }
   ],
-  "material": { "en": "Corrugated paperboard", "zh": "瓦楞纸" },
-  "gsm": "TODO_GSM",
+  "material": { "en": "Corrugated board", "zh": "瓦楞纸" },
   "sizes": [
     {
       "name": { "en": "3–14 in", "zh": "3–14 英寸" },
       "specification": {
-        "en": "Series sizes 3–14 in, thickness 1–12 mm",
-        "zh": "系列尺寸 3–14 英寸，厚度 1–12 mm"
+        "en": "Series sizes 3–14 in",
+        "zh": "系列尺寸 3–14 英寸"
       },
-      "shape": "sheet"
+      "shape": "sheet",
+      "thickness": { "en": "3–10 mm", "zh": "3–10 mm" }
     }
   ],
   "colors": [],
@@ -29,7 +29,7 @@
   "customizable": true,
   "seoTitle": { "en": "Corrugated Cake Boards", "zh": "瓦楞蛋糕板" },
   "seoDescription": {
-    "en": "Corrugated Cake Boards made from corrugated paperboard.",
+    "en": "Corrugated Cake Boards made from corrugated board.",
     "zh": "瓦楞蛋糕板，材质为 瓦楞纸。"
   },
   "draft": true,

@@ -1,0 +1,137 @@
+{
+  "slug": "pet-coated-square-cups",
+  "product": {
+    "en": "PET-Coated Square Baking Cups",
+    "zh": "PET 淋膜正方形纸杯"
+  },
+  "category": "pet-coated-baking-cups",
+  "categoryName": "淋膜纸杯",
+  "published": true,
+  "family": "coated",
+  "familyName": "淋膜造型纸杯",
+  "source": "data-import/confirmed-materials-2026-12.xlsx · 产品规格",
+  "material": {
+    "en": "PET-coated paper",
+    "zh": "PET 淋膜纸"
+  },
+  "appearance": {
+    "outside": "#be9b70",
+    "inside": "#be9b70",
+    "finish": "coated",
+    "insideMetallic": false,
+    "outsideMetallic": false,
+    "colorSource": "采用商品现有色块；没有对应色块时按表中材质示意，非印刷色号。"
+  },
+  "variants": [
+    {
+      "id": "60x60x30-mm",
+      "label": {
+        "en": "60×60×30 mm",
+        "zh": "60×60×30 mm"
+      },
+      "row": 102,
+      "modelLevel": "rough",
+      "listedMm": {
+        "height": 30.0,
+        "length": 60.0,
+        "width": 60.0
+      },
+      "dimensionsText": "高30 长60 宽60",
+      "grammageGsm": 110,
+      "thickness": null,
+      "form": "rectangle",
+      "style": "fluted",
+      "modelMm": {
+        "baseX": 45.882,
+        "baseY": 45.882,
+        "topX": 60.0,
+        "topY": 60.0,
+        "height": 30.0
+      },
+      "pleats": 22,
+      "rimMm": 0,
+      "missing": ["请量底部的长和宽", "请数褶子并拍杯口和侧面的样子"],
+      "estimated": [
+        "图中采用的底、口、高分别是 45.882×45.882、60×60、30 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 22 道折或花瓣",
+        "转角半径仅作外形示意"
+      ],
+      "url": "/models/catalog/pet-coated-square-cups/60x60x30-mm.glb"
+    },
+    {
+      "id": "80x80x30-mm",
+      "label": {
+        "en": "80×80×30 mm",
+        "zh": "80×80×30 mm"
+      },
+      "row": 103,
+      "modelLevel": "rough",
+      "listedMm": {
+        "height": 30.0,
+        "length": 80.0,
+        "width": 80.0
+      },
+      "dimensionsText": "高30 长80 宽80",
+      "grammageGsm": 110,
+      "thickness": null,
+      "form": "rectangle",
+      "style": "fluted",
+      "modelMm": {
+        "baseX": 61.176,
+        "baseY": 61.176,
+        "topX": 80.0,
+        "topY": 80.0,
+        "height": 30.0
+      },
+      "pleats": 29,
+      "rimMm": 0,
+      "missing": ["请量底部的长和宽", "请数褶子并拍杯口和侧面的样子"],
+      "estimated": [
+        "图中采用的底、口、高分别是 61.176×61.176、80×80、30 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 29 道折或花瓣",
+        "转角半径仅作外形示意"
+      ],
+      "url": "/models/catalog/pet-coated-square-cups/80x80x30-mm.glb"
+    },
+    {
+      "id": "45x45x25-mm",
+      "label": {
+        "en": "45×45×25 mm",
+        "zh": "45×45×25 mm"
+      },
+      "row": 104,
+      "modelLevel": "refined",
+      "listedMm": {
+        "height": 25.0,
+        "length": 45.0,
+        "width": 45.0
+      },
+      "dimensionsText": "高25 长45 宽45",
+      "grammageGsm": 110,
+      "thickness": null,
+      "form": "rectangle",
+      "style": "fluted",
+      "modelMm": {
+        "baseX": 45,
+        "baseY": 45,
+        "topX": 61,
+        "topY": 65,
+        "height": 25
+      },
+      "pleats": 24,
+      "rimMm": 0,
+      "missing": ["有机会补一张尺贴杯口的正俯视，用来核实张开后的口宽。"],
+      "estimated": [
+        "薄口张开后两向约61、65 mm（按照片估）",
+        "转角大小、单折深浅与单层纸厚"
+      ],
+      "url": "/models/catalog/pet-coated-square-cups/45x45x25-mm.glb",
+      "photoModel": {
+        "photo": "04-01",
+        "count": 24,
+        "iou": 0.9297,
+        "listedPlane": "base"
+      }
+    }
+  ]
+}

@@ -100,3 +100,11 @@ UV0 将同一个纸面点写为圆片在 143 mm 正方形中的归一化坐标�
 模型、效果图和两种语言的模板共用同一套毫米坐标。直边的中间按表中手量值画，从直边转到四个角的位置随实际裁切轮廓过渡。角上每层纸各取自己的图案，被压在下面的部分由外层挡住。卷边单独取外圈纸带，中间多出的纸跳过。角折位置及卷入后的图案分布供看效果，正式印刷仍需实物打样。长方杯本色纸为工厂确认的 110 g/m² PET 淋膜纸，单层厚度仍缺实测。
 
 复做时先运行 `npm run models:build -- --only=<产品网址片段>` 生成相应产品，再运行 `node --experimental-strip-types scripts/build-m21-review-templates.ts`。它调用 Python 3 计算各段位置，`PYTHON` 可指定解释器，随后用 Chromium 输出实际大小的 PDF。在 Blender 后台运行 `scripts/blender/m21_measured_proof.py` 可直接读取网站模型，生成整杯测试图和折内遮挡记录。用 Python 运行 `scripts/blender/m21_proof_sheet.py --font <中文字体> --bold <中文粗体>` 可重排审核总图。[重新测量报告](reviews/M21.md#重新测量)
+
+## M31 按工厂确认表生成各规格模型
+
+材料及克重用 `data-import/confirmed-materials-2026-12.xlsx` 的「产品规格」表。工作表的行号、原始尺寸、建模时用的尺寸和缺少的资料都留在 `data/product-specs/catalog/<产品>.json`。尺寸单位为毫米，交给网页的模型按米保存，保持实际大小。多种克重逐项列出；厚度单独登记。
+
+运行 `npm run models:catalog` 会整理资料、用 Blender 出模型并压缩。已有精修文件只引用。标准模型由测试从交付文件里重新量尺寸。粗模估算了什么在每个规格的 `estimated` 中，仍需工厂提供的资料在 `missing` 中。转为客人可见前先核对同款的全部规格。
+
+审核材料由 `scripts/models/review-thumbs.mjs`、`review_catalog.py` 生成。精修清单按 `factory_review.py` 取得逐行资料，在电脑表格工具中运行 `build-refine-sheet.mjs`。生成清单前保留工厂已填意见；可重复生成的模型与人工填写的意见分开保存。

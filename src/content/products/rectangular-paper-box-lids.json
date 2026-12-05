@@ -4,8 +4,8 @@
   "category": "cake-boxes.json",
   "title": { "en": "Rectangular Paper Box Lids", "zh": "长方形纸盒盖" },
   "summary": {
-    "en": "Rectangular Paper Box Lids made from PET.",
-    "zh": "长方形纸盒盖，材质为 PET。"
+    "en": "Rectangular Paper Box Lids made from clear PET sheet.",
+    "zh": "长方形纸盒盖，材质为 PET 透明片（塑料）。"
   },
   "images": [
     {
@@ -47,8 +47,7 @@
       "scene": "display"
     }
   ],
-  "material": { "en": "PET", "zh": "PET" },
-  "gsm": "TODO_GSM",
+  "material": { "en": "Clear PET sheet", "zh": "PET 透明片（塑料）" },
   "sizes": [
     {
       "name": { "en": "Medium", "zh": "中号" },
@@ -56,7 +55,7 @@
       "shape": "rectangular",
       "baseLengthMm": 195,
       "baseWidthMm": 89,
-      "material": { "en": "PET", "zh": "PET" },
+      "material": { "en": "Clear PET sheet", "zh": "PET 透明片（塑料）" },
       "unitWeight": "7.2 g",
       "packages": [
         {
@@ -71,7 +70,7 @@
       "shape": "rectangular",
       "baseLengthMm": 173,
       "baseWidthMm": 120,
-      "material": { "en": "PET", "zh": "PET" },
+      "material": { "en": "Clear PET sheet", "zh": "PET 透明片（塑料）" },
       "unitWeight": "9.2 g",
       "packages": [
         {
@@ -86,8 +85,8 @@
   "customizable": "TODO_CUSTOMIZABLE",
   "seoTitle": { "en": "Rectangular Paper Box Lids", "zh": "长方形纸盒盖" },
   "seoDescription": {
-    "en": "Rectangular Paper Box Lids made from PET.",
-    "zh": "长方形纸盒盖，材质为 PET。"
+    "en": "Rectangular Paper Box Lids made from clear PET sheet.",
+    "zh": "长方形纸盒盖，材质为 PET 透明片（塑料）。"
   },
   "featured": false,
   "order": 93

@@ -12,8 +12,8 @@
       "image": "../../assets/images/categories/basque-cheesecake-liners-placeholder.png"
     }
   ],
-  "material": { "en": "TODO_MATERIAL", "zh": "" },
-  "gsm": "TODO_GSM",
+  "material": { "en": "Silicone-coated parchment", "zh": "硅油纸" },
+  "gsm": 40,
   "sizes": [
     {
       "name": { "en": "3.5 in", "zh": "3.5 英寸" },

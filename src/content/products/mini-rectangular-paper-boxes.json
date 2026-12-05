@@ -4,8 +4,8 @@
   "category": "cake-boxes.json",
   "title": { "en": "Mini Rectangular Paper Cake Boxes", "zh": "迷你长方纸盒" },
   "summary": {
-    "en": "Mini Rectangular Paper Cake Boxes made from Bamboo-pulp PE-coated paper / Kraft PE-coated paper.",
-    "zh": "迷你长方纸盒，材质为 竹浆 PE 淋膜纸 / 牛皮 PE 淋膜纸。"
+    "en": "Mini Rectangular Paper Cake Boxes made from PE-coated bamboo-pulp or kraft paper.",
+    "zh": "迷你长方纸盒，材质为 竹浆 / 牛皮 PE 淋膜纸。"
   },
   "images": [
     {
@@ -48,8 +48,8 @@
     }
   ],
   "material": {
-    "en": "Bamboo-pulp PE-coated paper / Kraft PE-coated paper",
-    "zh": "竹浆 PE 淋膜纸 / 牛皮 PE 淋膜纸"
+    "en": "PE-coated bamboo-pulp or kraft paper",
+    "zh": "竹浆 / 牛皮 PE 淋膜纸"
   },
   "gsm": 230,
   "sizes": [
@@ -62,10 +62,9 @@
       "topLengthMm": 110,
       "topWidthMm": 65,
       "material": {
-        "en": "Bamboo-pulp PE-coated paper / Kraft PE-coated paper",
-        "zh": "竹浆 PE 淋膜纸 / 牛皮 PE 淋膜纸"
+        "en": "PE-coated bamboo-pulp or kraft paper",
+        "zh": "竹浆 / 牛皮 PE 淋膜纸"
       },
-      "paperWeight": 230,
       "unitWeight": "4.5 g",
       "packages": [
         {
@@ -75,7 +74,8 @@
           "cartonSpec": "55 × 45 × 41.5"
         }
       ],
-      "hasLid": true
+      "hasLid": true,
+      "paperWeight": 230
     }
   ],
   "colors": [{ "en": "Natural kraft", "zh": "本色", "swatch": "#be9b70" }],
@@ -86,8 +86,8 @@
     "zh": "迷你长方纸盒"
   },
   "seoDescription": {
-    "en": "Mini Rectangular Paper Cake Boxes made from Bamboo-pulp PE-coated paper / Kraft PE-coated paper.",
-    "zh": "迷你长方纸盒，材质为 竹浆 PE 淋膜纸 / 牛皮 PE 淋膜纸。"
+    "en": "Mini Rectangular Paper Cake Boxes made from PE-coated bamboo-pulp or kraft paper.",
+    "zh": "迷你长方纸盒，材质为 竹浆 / 牛皮 PE 淋膜纸。"
   },
   "featured": false,
   "order": 92

@@ -4,8 +4,8 @@
   "category": "cake-boxes.json",
   "title": { "en": "Square Paper Box Lids", "zh": "正方形纸盒盖" },
   "summary": {
-    "en": "Square Paper Box Lids made from PET.",
-    "zh": "正方形纸盒盖，材质为 PET。"
+    "en": "Square Paper Box Lids made from clear PET sheet.",
+    "zh": "正方形纸盒盖，材质为 PET 透明片（塑料）。"
   },
   "images": [
     {
@@ -47,8 +47,7 @@
       "scene": "display"
     }
   ],
-  "material": { "en": "PET", "zh": "PET" },
-  "gsm": "TODO_GSM",
+  "material": { "en": "Clear PET sheet", "zh": "PET 透明片（塑料）" },
   "sizes": [
     {
       "name": { "en": "Large", "zh": "大号" },
@@ -56,7 +55,7 @@
       "shape": "rectangular",
       "baseLengthMm": 133,
       "baseWidthMm": 133,
-      "material": { "en": "PET", "zh": "PET" },
+      "material": { "en": "Clear PET sheet", "zh": "PET 透明片（塑料）" },
       "unitWeight": "8.5 g",
       "packages": [
         {
@@ -75,7 +74,7 @@
       "baseLengthMm": 88,
       "baseWidthMm": 88,
       "heightMm": 25,
-      "material": { "en": "PET", "zh": "PET" },
+      "material": { "en": "Clear PET sheet", "zh": "PET 透明片（塑料）" },
       "unitWeight": "3.3 g",
       "packages": [
         {
@@ -90,8 +89,8 @@
   "customizable": "TODO_CUSTOMIZABLE",
   "seoTitle": { "en": "Square Paper Box Lids", "zh": "正方形纸盒盖" },
   "seoDescription": {
-    "en": "Square Paper Box Lids made from PET.",
-    "zh": "正方形纸盒盖，材质为 PET。"
+    "en": "Square Paper Box Lids made from clear PET sheet.",
+    "zh": "正方形纸盒盖，材质为 PET 透明片（塑料）。"
   },
   "featured": false,
   "order": 94

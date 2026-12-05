@@ -1,0 +1,126 @@
+{
+  "slug": "chiffon-cake-paper-molds",
+  "product": {
+    "en": "Chiffon Cake Paper Molds",
+    "zh": "纸质戚风蛋糕模"
+  },
+  "category": "paper-baking-molds",
+  "categoryName": "纸质烤模",
+  "published": true,
+  "family": "molds",
+  "familyName": "纸质戚风模和披萨盘",
+  "source": "data-import/confirmed-materials-2026-12.xlsx · 产品规格",
+  "material": {
+    "en": "PE-coated paper",
+    "zh": "PE 淋膜纸"
+  },
+  "appearance": {
+    "outside": "#ffffff",
+    "inside": "#ffffff",
+    "finish": "coated",
+    "insideMetallic": false,
+    "outsideMetallic": false,
+    "colorSource": "采用商品现有色块；没有对应色块时按表中材质示意，非印刷色号。"
+  },
+  "variants": [
+    {
+      "id": "4-in",
+      "label": {
+        "en": "4 in",
+        "zh": "4 英寸"
+      },
+      "row": 231,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseDiameter": 93.0,
+        "topDiameter": 110.0,
+        "height": 60.0
+      },
+      "dimensionsText": "底径93 口径110 高60",
+      "grammageGsm": null,
+      "thickness": null,
+      "form": "round",
+      "style": "smooth",
+      "modelMm": {
+        "baseX": 93.0,
+        "baseY": 93.0,
+        "topX": 110.0,
+        "topY": 110.0,
+        "height": 60.0
+      },
+      "pleats": 0,
+      "rimMm": 0,
+      "missing": ["请核对侧壁接缝及杯口形状"],
+      "estimated": [
+        "图中采用的底、口、高分别是 93×93、110×110、60 mm；只把工厂表列出的数当作已量值"
+      ],
+      "url": "/models/catalog/chiffon-cake-paper-molds/4-in.glb"
+    },
+    {
+      "id": "6-in",
+      "label": {
+        "en": "6 in",
+        "zh": "6 英寸"
+      },
+      "row": 232,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseDiameter": 145.0,
+        "topDiameter": 165.0,
+        "height": 65.0
+      },
+      "dimensionsText": "底径145 口径165 高65",
+      "grammageGsm": null,
+      "thickness": null,
+      "form": "round",
+      "style": "smooth",
+      "modelMm": {
+        "baseX": 145.0,
+        "baseY": 145.0,
+        "topX": 165.0,
+        "topY": 165.0,
+        "height": 65.0
+      },
+      "pleats": 0,
+      "rimMm": 0,
+      "missing": ["请核对侧壁接缝及杯口形状"],
+      "estimated": [
+        "图中采用的底、口、高分别是 145×145、165×165、65 mm；只把工厂表列出的数当作已量值"
+      ],
+      "url": "/models/catalog/chiffon-cake-paper-molds/6-in.glb"
+    },
+    {
+      "id": "8-in",
+      "label": {
+        "en": "8 in",
+        "zh": "8 英寸"
+      },
+      "row": 233,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseDiameter": 180.0,
+        "topDiameter": 205.0,
+        "height": 60.0
+      },
+      "dimensionsText": "底径180 口径205 高60",
+      "grammageGsm": null,
+      "thickness": null,
+      "form": "round",
+      "style": "smooth",
+      "modelMm": {
+        "baseX": 180.0,
+        "baseY": 180.0,
+        "topX": 205.0,
+        "topY": 205.0,
+        "height": 60.0
+      },
+      "pleats": 0,
+      "rimMm": 0,
+      "missing": ["请核对侧壁接缝及杯口形状"],
+      "estimated": [
+        "图中采用的底、口、高分别是 180×180、205×205、60 mm；只把工厂表列出的数当作已量值"
+      ],
+      "url": "/models/catalog/chiffon-cake-paper-molds/8-in.glb"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "slug": "single-sided-gold-flame-cups",
+  "product": {
+    "en": "Single-Sided Gold Flame Baking Cups",
+    "zh": "单面金火焰杯"
+  },
+  "category": "tulip-shaped-baking-cups",
+  "categoryName": "造型纸杯",
+  "published": true,
+  "family": "petals",
+  "familyName": "郁金香和莲花等尖瓣杯",
+  "source": "data-import/confirmed-materials-2026-12.xlsx · 产品规格",
+  "material": {
+    "en": "Single-sided gold PET-coated paper",
+    "zh": "单面金 PET 淋膜纸"
+  },
+  "appearance": {
+    "outside": "#ffffff",
+    "inside": "#c6a244",
+    "finish": "foil",
+    "insideMetallic": true,
+    "outsideMetallic": false,
+    "colorSource": "采用商品现有色块；没有对应色块时按表中材质示意，非印刷色号。"
+  },
+  "variants": [
+    {
+      "id": "140",
+      "label": {
+        "en": "140",
+        "zh": "140"
+      },
+      "row": 163,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseDiameter": 50.0
+      },
+      "dimensionsText": "底径50",
+      "grammageGsm": 110,
+      "thickness": null,
+      "form": "round",
+      "style": "petal",
+      "modelMm": {
+        "baseX": 50.0,
+        "baseY": 50.0,
+        "topX": 69.0,
+        "topY": 69.0,
+        "height": 73.0
+      },
+      "pleats": 8,
+      "rimMm": 0,
+      "missing": ["请量杯口直径", "请拍顶部，并量花尖和凹处的高度"],
+      "estimated": [
+        "图中采用的底、口、高分别是 50×50、69×69、73 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 8 道折或花瓣"
+      ],
+      "url": "/models/catalog/single-sided-gold-flame-cups/140.glb"
+    }
+  ]
+}

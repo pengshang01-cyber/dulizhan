@@ -55,7 +55,6 @@
       "topLengthMm": 110,
       "topWidthMm": 65,
       "material": { "en": "PET-coated paper", "zh": "PET 淋膜纸" },
-      "paperWeight": 110,
       "packages": [
         {
           "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
@@ -86,7 +85,8 @@
             "cartonSpec": "58 × 35 × 43"
           }
         ]
-      }
+      },
+      "paperWeight": 110
     }
   ],
   "colors": [{ "en": "Natural kraft", "zh": "本色", "swatch": "#be9b70" }],

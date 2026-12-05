@@ -1,0 +1,82 @@
+import type { ModelStudio } from "./model-studio";
+export function setupCatalogViewer(root: HTMLElement) {
+  const items = root.querySelector<HTMLSelectElement>("[data-model-choices]")!,
+    open = root.querySelector<HTMLButtonElement>("[data-catalog-open]")!;
+  const stage = root.querySelector<HTMLElement>("[data-catalog-stage]")!,
+    canvas = stage.querySelector("canvas")!,
+    status = root.querySelector<HTMLElement>("[data-model-status]")!,
+    sizeNote = root.querySelector<HTMLElement>("[data-size-note-output]")!;
+  const review = new URLSearchParams(location.search).get("model-review");
+  if (review && root.dataset.reviewOptions) {
+    const extra = JSON.parse(root.dataset.reviewOptions) as {
+      id: string;
+      url: string;
+      label: string;
+      note: string;
+    }[];
+    for (const v of extra) {
+      const option = new Option(v.label, v.url, false, v.id === review);
+      option.dataset.sizeNote = v.note;
+      items.add(option);
+    }
+    root.hidden = false;
+    root.querySelector<HTMLElement>("[data-review-label]")!.hidden = false;
+  }
+  function updateSizeNote() {
+    const note = items.selectedOptions[0]?.dataset.sizeNote ?? "";
+    sizeNote.textContent = note;
+    sizeNote.hidden = !note;
+  }
+  updateSizeNote();
+  let studio: ModelStudio | undefined,
+    sequence = 0;
+  async function show() {
+    const request = ++sequence;
+    open.disabled = true;
+    root.dataset.catalogState = "loading";
+    status.textContent = root.dataset.loading ?? "";
+    try {
+      const { createStudio } = await import("./model-studio");
+      if (request !== sequence || !root.isConnected) return;
+      stage.hidden = false;
+      studio ??= createStudio(canvas);
+      if (!(await studio.load(items.value)) || request !== sequence) return;
+      open.hidden = true;
+      status.textContent = "";
+      root.dataset.catalogState = "ready";
+      canvas.focus({ preventScroll: true });
+    } catch {
+      if (request !== sequence) return;
+      studio?.dispose();
+      studio = undefined;
+      stage.hidden = true;
+      open.hidden = false;
+      root.dataset.catalogState = "error";
+      status.textContent = root.dataset.error ?? "";
+    } finally {
+      if (request === sequence) open.disabled = false;
+    }
+  }
+  open.addEventListener("click", () => void show());
+  items.addEventListener("change", () => {
+    updateSizeNote();
+    if (studio || root.dataset.catalogState === "loading") void show();
+  });
+  stage.addEventListener("click", (e) => {
+    const op = (e.target as Element).closest<HTMLButtonElement>("[data-action]")
+      ?.dataset.action;
+    if (op === "reset") studio?.reset();
+    else if (op === "in" || op === "out")
+      studio?.zoom(op === "in" ? 1 / 1.16 : 1.16);
+  });
+  window.addEventListener(
+    "pagehide",
+    (e) => {
+      if (!e.persisted) {
+        sequence++;
+        studio?.dispose();
+      }
+    },
+    { once: true },
+  );
+}

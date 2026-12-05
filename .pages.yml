@@ -240,9 +240,8 @@ content:
             default: ""
       - name: gsm
         label: 纸张克重（g/m²）
-        description: 不写单位；可填正数、范围（例如 260–300）或多个选项（例如 24 / 31 / 40），未确认时填 TODO_ 占位。
+        description: 填工厂已核对的每平方米克重。多选用斜线分开，例如 40 / 50 / 60；不同规格用纸不同或尚未确认时留空。
         type: string
-        required: true
         pattern:
           regex: ^(?:TODO_.+|(?=.*[1-9])(?:\d+(?:\.\d+)?|\.\d+)|\d+(?:\.\d+)?(?:\s*[–/-]\s*\d+(?:\.\d+)?)+)$
           message: 请填写正数、范围、多个克重选项或 TODO_ 占位值。
@@ -436,6 +435,23 @@ content:
             label: 该规格纸张克重（g/m²）
             description: 仅此规格适用时填写，不写单位，支持正数、范围或已确认的多个值。
             type: string
+          - name: thickness
+            label: 该规格材料厚度
+            description: 仅填写工厂确认的厚度，保留单位，纸张克重填在上一项。
+            type: object
+            fields:
+              - {
+                  name: en,
+                  label: 厚度（英文）,
+                  description: 含单位，例如 0.03 mm。,
+                  type: string,
+                }
+              - {
+                  name: zh,
+                  label: 厚度（中文）,
+                  description: 含单位，例如 0.03 mm。,
+                  type: string,
+                }
           - &m11-unitWeight
             name: unitWeight
             label: 单个重量
@@ -774,6 +790,11 @@ content:
             description: 选填；中文留空时回退显示英文。
             type: text
             default: ""
+      - name: showRoughModel
+        label: 对访客展示粗模
+        description: 默认关闭。工厂核对外形并同意发布后开启；已确认规格的标准模型单独显示。
+        type: boolean
+        default: false
       - name: draft
         label: 暂时隐藏（不在网站显示）
         description: 缺真实产品图时打开。补齐产品图并移除占位图后，关闭开关、保存并等构建通过即可重新上线。

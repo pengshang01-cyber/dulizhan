@@ -7,8 +7,8 @@
     "en": "Gold Tub-Packed Cupcake Liners for wholesale inquiries.",
     "zh": "金色桶装蛋糕纸托，欢迎咨询批发。"
   },
-  "material": { "en": "TODO_MATERIAL", "zh": "" },
-  "gsm": "TODO_GSM",
+  "material": { "en": "Foil-laminated paper", "zh": "铝箔复合纸" },
+  "gsm": 60,
   "images": [
     {
       "image": "../../assets/images/categories/standard-cupcake-liners-placeholder.png"
