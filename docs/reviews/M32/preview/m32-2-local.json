@@ -1,0 +1,33 @@
+{
+  "base": "local",
+  "date": "2026-12-05",
+  "review": [
+    {
+      "device": "desktop",
+      "viewport": 1440,
+      "http": 200,
+      "errors": [],
+      "rows": 10,
+      "images": 60,
+      "complete": true,
+      "square": true,
+      "crops": true,
+      "documentWidth": 1440,
+      "oldCutout": false
+    },
+    {
+      "device": "mobile",
+      "viewport": 375,
+      "http": 200,
+      "errors": [],
+      "rows": 10,
+      "images": 60,
+      "complete": true,
+      "square": true,
+      "crops": true,
+      "documentWidth": 375,
+      "oldCutout": false
+    }
+  ],
+  "publicProducts": []
+}

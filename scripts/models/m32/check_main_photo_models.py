@@ -1,5 +1,6 @@
 """在实际 GLB 上只调整相机角度和一个统一的缩放值，核对新主图的外形。"""
 from pathlib import Path
+import argparse
 import json
 import subprocess
 import cv2
@@ -9,8 +10,7 @@ from numba import njit
 from PIL import Image
 
 ROOT=Path(__file__).resolve().parents[3]
-WORK=ROOT/'data-import/local/M32/main-photo-work'
-MEDIA=ROOT/'docs/reviews/M32/main-photos/media'
+WORK=ROOT/'data-import/local/M32.2'
 CASES=[('03-05','pet-coated-triangular-cups',101),('04-03','pet-coated-square-cups',104)]
 
 
@@ -34,16 +34,16 @@ def silhouette(points, triangles, height, width):
     return out
 
 
-def measure(photo,slug,row):
+def measure(photo,slug,row,run):
+    stem=f'{photo}-r{run}'
     variants=json.loads((ROOT/'data/product-specs/catalog'/(slug+'.json')).read_text('utf8'))['variants']
     glb=next(v['url'] for v in variants if v['row']==row)
     mesh=WORK/(str(row)+'-actual.json')
     subprocess.run(['node',str(ROOT/'scripts/models/m32/read-review-mesh.mjs'),str(ROOT/'public'/glb.lstrip('/')),str(mesh)],check=True)
     mesh=json.loads(mesh.read_text('utf8')); v=np.asarray(mesh['v']); faces=np.asarray(mesh['f'])
     v=v-(v.max(axis=0)+v.min(axis=0))/2
-    selected=json.loads((WORK/'processed.json').read_text('utf8'))
-    r=next(x for x in selected if x['id']==photo)
-    target=np.array(Image.open(WORK/(photo+'-cut.png')))>127
+    checks=json.loads((WORK/(stem+'-checks.json')).read_text('utf8'))
+    target=np.array(Image.open(WORK/(stem+'-measure.png')))>127
     h,w=target.shape
     scale=214/max(w,h);tw,th=round(w*scale),round(h*scale)
     observed=np.zeros((th+24,tw+24),np.uint8)
@@ -69,21 +69,27 @@ def measure(photo,slug,row):
     orientations=([-90,90] if row==101 else [0,90,180,-90])
     best=None
     for az in orientations:
-        limits=[(az-23,az+23),(12,55),(-8,8),(.94,1.07),(-4,4),(-5,5),(2.4,18)]
+        limits=[(az-18,az+18),(23,37),(-5,5),(.94,1.07),(-4,4),(-5,5),(2.4,18)]
         result=differential_evolution(cost,limits,seed=32,popsize=5,maxiter=19,tol=.0004,polish=False)
         shape=raster(result.x); n=iou(shape)
         if best is None or n>best[0]:best=(n,result.x.tolist(),shape)
     n,params,shape=best
-    # 在实拍留白图上叠实测照片边缘与模型边缘，仅用于工厂核对。
-    source=Image.open(MEDIA/r['filename']).convert('RGB')
-    photoW=1600;photoH=round(1600*h/w)
-    crop=source.crop(((2000-photoW)//2,(2000-photoH)//2,(2000-photoW)//2+photoW,(2000-photoH)//2+photoH)).resize((tw*3,th*3),Image.Resampling.LANCZOS)
+    source=Image.open(WORK/(stem+'.webp')).convert('RGB')
+    crop=source.crop(tuple(checks['box'])).resize((tw*3,th*3),Image.Resampling.LANCZOS)
     display=np.full((observed.shape[0]*3,observed.shape[1]*3,3),255,dtype='uint8');display[36:36+th*3,36:36+tw*3]=np.asarray(crop)
     for mask,color in [(observed,(22,112,207)),(shape,(207,55,28))]:
         con,_=cv2.findContours(mask,cv2.RETR_EXTERNAL,cv2.CHAIN_APPROX_SIMPLE);cv2.drawContours(display,[c*3 for c in con],-1,color,2,cv2.LINE_AA)
-    Image.fromarray(display).save(MEDIA/(photo+'-model.jpg'),quality=92)
-    return dict(id=photo,row=row,model=glb,iou=round(n,4),yaw=round(params[0],2),elevation=round(params[1],2),roll=round(params[2],2),distanceInWidths=round(params[6],2))
+    Image.fromarray(display).save(WORK/(stem+'-model.jpg'),quality=92)
+    return dict(id=photo,attempt=run,row=row,model=glb,iou=round(n,4),yaw=round(params[0],2),elevation=round(params[1],2),roll=round(params[2],2),distanceInWidths=round(params[6],2))
 
 
 if __name__=='__main__':
-    results=[measure(*case) for case in CASES];(WORK/'models.json').write_text(json.dumps(results,indent=2),encoding='utf8');print(results)
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--run',type=int,default=1)
+    parser.add_argument('ids',nargs='*')
+    args=parser.parse_args()
+    for case in CASES:
+        if args.ids and case[0] not in args.ids: continue
+        result=measure(*case,args.run)
+        (WORK/(case[0]+'-r'+str(args.run)+'-model.json')).write_text(json.dumps(result,indent=2),encoding='utf8')
+        print(result,flush=True)
