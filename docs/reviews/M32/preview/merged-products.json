@@ -1,0 +1,59 @@
+{
+  "base": "https://m31-all-3d-models-dulizhan.pengshang01.workers.dev",
+  "review": [
+    {
+      "view": "desktop",
+      "status": 200,
+      "cards": 9,
+      "images": 38,
+      "ready": true,
+      "width": 1440,
+      "errors": []
+    },
+    {
+      "view": "mobile",
+      "status": 200,
+      "cards": 9,
+      "images": 38,
+      "ready": true,
+      "width": 375,
+      "errors": []
+    }
+  ],
+  "redirects": [
+    {
+      "path": "/products/pet-coated-baking-cups/coated-round-cups/",
+      "code": 301,
+      "location": "/products/pet-coated-baking-cups/pet-coated-round-cups/?from=m32-review&size=sample",
+      "target": 200
+    },
+    {
+      "path": "/products/pet-coated-baking-cups/coated-boat-cups/",
+      "code": 301,
+      "location": "/products/pet-coated-baking-cups/pet-coated-boat-cups/?from=m32-review&size=sample",
+      "target": 200
+    },
+    {
+      "path": "/zh/products/pet-coated-baking-cups/coated-round-cups/",
+      "code": 301,
+      "location": "/zh/products/pet-coated-baking-cups/pet-coated-round-cups/?from=m32-review&size=sample",
+      "target": 200
+    },
+    {
+      "path": "/zh/products/pet-coated-baking-cups/coated-boat-cups/",
+      "code": 301,
+      "location": "/zh/products/pet-coated-baking-cups/pet-coated-boat-cups/?from=m32-review&size=sample",
+      "target": 200
+    }
+  ],
+  "catalog": [
+    {
+      "language": "en",
+      "products": 6
+    },
+    {
+      "language": "zh",
+      "products": 6
+    }
+  ]
+}
