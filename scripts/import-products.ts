@@ -155,6 +155,12 @@ export function planGroups(rows: SourceRow[]) {
         `第 ${row.row} 行需确认唯一产品组：${row.title}（匹配 ${candidates?.length ?? 0} 组）`,
       );
     const [, slug, en, zh] = candidates[0];
+    // 工厂已确认这两款旧表中简称“淋膜纸”的记录也是 PET 淋膜纸。
+    const normalized =
+      (slug === "pet-coated-boat-cups" || slug === "pet-coated-round-cups") &&
+      row.material === "淋膜纸"
+        ? { ...row, material: "PET 淋膜纸" }
+        : row;
     const group = groups.get(slug) ?? {
       shop: row.shop,
       category,
@@ -164,10 +170,10 @@ export function planGroups(rows: SourceRow[]) {
     };
     if (
       group.shop !== row.shop ||
-      group.rows.some((item) => item.material !== row.material)
+      group.rows.some((item) => item.material !== normalized.material)
     )
       throw new Error(`产品组混入不同类目或材质：${slug}，第 ${row.row} 行`);
-    group.rows.push(row);
+    group.rows.push(normalized);
     groups.set(slug, group);
     mappings.set(row.row, group);
   }

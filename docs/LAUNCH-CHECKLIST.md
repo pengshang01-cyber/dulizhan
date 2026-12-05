@@ -8,7 +8,7 @@
 
 本部分由 npm run todo:report 自动生成，重新运行会更新此区域，保留下方人工上线检查项。示例格式仅供填写参考，**不是已经确认的工厂资料**。
 
-扫描 155 个 JSON 文件；245 个待补文字 / 参数字段；23 处占位图片引用；1 个空图片位；0 个示例产品。
+扫描 153 个 JSON 文件；241 个待补文字 / 参数字段；23 处占位图片引用；1 个空图片位；0 个示例产品。
 
 中文栏通常选填，留空回退英文；博客中文正文例外，留空不生成中文文章。无产品分类当前隐藏，其封面可在启用该类前补齐。
 
@@ -130,20 +130,6 @@
 | 在 CMS 中填写的位置 | 当前占位 | 填什么 / 示例格式 |
 | --- | --- | --- |
 | 产品型号 | TODO_SKU_COATED_BASQUE_BAKING_CUPS | 工厂真实型号；示例 TODO-001 不能直接上线 |
-| 是否支持定制 | TODO_CUSTOMIZABLE | 按实际产品选择支持 / 不支持 |
-
-### 产品 → 船型淋膜纸杯（src/content/products/coated-boat-cups.json）
-
-| 在 CMS 中填写的位置 | 当前占位 | 填什么 / 示例格式 |
-| --- | --- | --- |
-| 产品型号 | TODO_SKU_COATED_BOAT_CUPS | 工厂真实型号；示例 TODO-001 不能直接上线 |
-| 是否支持定制 | TODO_CUSTOMIZABLE | 按实际产品选择支持 / 不支持 |
-
-### 产品 → 圆形淋膜纸杯（src/content/products/coated-round-cups.json）
-
-| 在 CMS 中填写的位置 | 当前占位 | 填什么 / 示例格式 |
-| --- | --- | --- |
-| 产品型号 | TODO_SKU_COATED_ROUND_CUPS | 工厂真实型号；示例 TODO-001 不能直接上线 |
 | 是否支持定制 | TODO_CUSTOMIZABLE | 按实际产品选择支持 / 不支持 |
 
 ### 产品 → 彩色防油蛋糕纸托（src/content/products/colored-greaseproof-cupcake-liners.json）

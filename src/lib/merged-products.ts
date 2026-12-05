@@ -1,0 +1,17 @@
+const aliases = new Map([
+  ["coated-round-cups", "pet-coated-round-cups"],
+  ["coated-boat-cups", "pet-coated-boat-cups"],
+]);
+
+export function currentProductSlug(slug: string): string {
+  return aliases.get(slug) ?? slug;
+}
+
+export function mergedProductPath(path: string): string | undefined {
+  const hit = /^(\/zh)?\/products\/pet-coated-baking-cups\/([^/]+)\/?$/.exec(
+    path,
+  );
+  if (!hit) return;
+  const slug = aliases.get(hit[2]!);
+  if (slug) return `${hit[1] ?? ""}/products/pet-coated-baking-cups/${slug}/`;
+}

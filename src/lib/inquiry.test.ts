@@ -60,6 +60,29 @@ describe("inquiry list", () => {
     expect(JSON.parse(storage.getItem(key) ?? "null")).toEqual([]);
   });
 
+  it("keeps quantities and links when old cup bookmarks and current items meet", async () => {
+    const old = {
+      ...first,
+      slug: "coated-round-cups",
+      category: "pet-coated-baking-cups",
+    };
+    const current = {
+      ...old,
+      slug: "pet-coated-round-cups",
+      title: "PET-Coated Round Baking Cups",
+    };
+    storage.setItem(
+      key,
+      JSON.stringify([
+        { ...old, quantity: 12 },
+        { ...current, quantity: 20 },
+      ]),
+    );
+    const store = await import("./inquiry");
+    expect(store.getItems()).toEqual([{ ...current, quantity: 32 }]);
+    expect(store.addItem(old)).toBe(false);
+  });
+
   it("restores a saved list in a new page module", async () => {
     const store = await import("./inquiry");
     store.addItem(first);

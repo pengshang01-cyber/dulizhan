@@ -968,6 +968,92 @@
         "hasSizeEvidence": true
       },
       "url": "/models/catalog/pet-coated-round-cups/22-5-cm-135-x-45-mm.glb"
+    },
+    {
+      "id": "160x45-mm",
+      "label": {
+        "en": "160×45 mm",
+        "zh": "160×45 mm"
+      },
+      "row": 76,
+      "modelLevel": "standard",
+      "listedMm": {
+        "baseDiameter": 160.0,
+        "height": 45.0
+      },
+      "dimensionsText": "底径160 高45",
+      "grammageGsm": 110,
+      "thickness": null,
+      "form": "round",
+      "style": "fluted",
+      "modelMm": {
+        "baseX": 160.0,
+        "baseY": 160.0,
+        "topX": 181.923,
+        "topY": 181.923,
+        "height": 45.0
+      },
+      "pleats": 30,
+      "rimMm": 0,
+      "missing": ["请量杯口直径", "请拍一张能看清杯口和侧面褶子的近照"],
+      "estimated": [
+        "杯口未量，暂按 5039 侧壁向外张开的角度画成 181.923 mm。",
+        "褶子压下去多深尚未测量，按 5039 的比例并区分薄纸托、淋膜杯和卷口杯。"
+      ],
+      "pleatPlan": {
+        "group": "coated",
+        "count": 30,
+        "sourceKind": "factory-family",
+        "factorySource": "工厂 2026-12-03 口头确认",
+        "basis": "工厂说这类圆形淋膜杯一般约 30 道，这次按 30 道画。",
+        "referenceSpec": null,
+        "stockModel": false,
+        "hasSizeEvidence": true
+      },
+      "url": "/models/catalog/pet-coated-round-cups/160x45-mm.glb"
+    },
+    {
+      "id": "40x25-mm",
+      "label": {
+        "en": "40×25 mm",
+        "zh": "40×25 mm"
+      },
+      "row": 77,
+      "modelLevel": "standard",
+      "listedMm": {
+        "baseDiameter": 40.0,
+        "height": 25.0
+      },
+      "dimensionsText": "底径40 高25",
+      "grammageGsm": 110,
+      "thickness": null,
+      "form": "round",
+      "style": "fluted",
+      "modelMm": {
+        "baseX": 40.0,
+        "baseY": 40.0,
+        "topX": 52.179,
+        "topY": 52.179,
+        "height": 25.0
+      },
+      "pleats": 30,
+      "rimMm": 0,
+      "missing": ["请量杯口直径", "请拍一张能看清杯口和侧面褶子的近照"],
+      "estimated": [
+        "杯口未量，暂按 5039 侧壁向外张开的角度画成 52.179 mm。",
+        "褶子压下去多深尚未测量，按 5039 的比例并区分薄纸托、淋膜杯和卷口杯。"
+      ],
+      "pleatPlan": {
+        "group": "coated",
+        "count": 30,
+        "sourceKind": "factory-family",
+        "factorySource": "工厂 2026-12-03 口头确认",
+        "basis": "工厂说这类圆形淋膜杯一般约 30 道，这次按 30 道画。",
+        "referenceSpec": null,
+        "stockModel": false,
+        "hasSizeEvidence": true
+      },
+      "url": "/models/catalog/pet-coated-round-cups/40x25-mm.glb"
     }
   ]
 }

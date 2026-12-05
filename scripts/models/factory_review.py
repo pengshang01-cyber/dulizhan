@@ -26,7 +26,7 @@ def shots(f):
 def summary():
     from m32.catalog_update import photo_rows
     reviewed=photo_rows()
-    records=read(WORK/"m31-index.json")
+    records=[read(p) for p in sorted((ROOT/"data/product-specs/catalog").glob("*.json"))]
     stats=Counter()
     for p in records:
         raw=read(ROOT/"src/content/products"/(p["slug"]+".json"))
@@ -97,7 +97,7 @@ def update_shooting(rows):
             if info.filename.endswith("/sheet1.xml"):
                 for col in cells:
                     old=get(col)
-                    new=old.replace("127 款","124 款").replace("25 款","22 款")
+                    new=old.replace("127 款","124 款").replace("124 款","122 款").replace("25 款","22 款")
                     if new!=old:
                         setcell(col+str(rn),new)
                 continue
@@ -129,7 +129,7 @@ def update_shooting(rows):
         if raw!=xml.encode():
             changed=True
             items[n]=(info,xml.encode())
-    if len(seen)!=123:
+    if seen!=set(by):
         raise ValueError(("拍摄品名未对应",set(by)-seen))
     if changed:
         with NamedTemporaryFile(dir=path.parent,suffix=".xlsx",delete=False) as tmp:

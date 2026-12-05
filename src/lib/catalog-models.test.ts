@@ -31,15 +31,49 @@ const docs = readdirSync(dir).map(
 );
 const sizes = docs.flatMap((d) => d.variants);
 describe("工厂逐规格确认表", () => {
-  it("347 行都只出现一次，开窗盒和三款停产品不建模", () => {
+  it("合并后的 340 个编号都只出现一次，开窗盒和三款停产品不建模", () => {
     expect(sizes.map((v) => v.row).sort((a, b) => a - b)).toEqual(
-      Array.from({ length: 347 }, (_, i) => i + 2),
+      Array.from({ length: 347 }, (_, i) => i + 2).filter(
+        (n) => ![72, 73, 74, 75, 78, 106, 107].includes(n),
+      ),
     );
-    expect(docs).toHaveLength(123);
+    expect(docs).toHaveLength(121);
     expect(docs.some((d) => d.slug === "window-cake-boxes")).toBe(false);
     expect(
       sizes.filter((v) => !v.url.startsWith("/models/catalog/")),
     ).toHaveLength(3);
+  });
+  it("圆杯与船型杯各保留一个品名，旧表独有的尺寸和原包装仍能找到", () => {
+    for (const [slug, count] of [
+      ["pet-coated-round-cups", 24],
+      ["pet-coated-boat-cups", 5],
+    ] as const) {
+      const doc = docs.find((p) => p.slug === slug)!;
+      expect(doc.variants).toHaveLength(count);
+      expect(new Set(doc.variants.map((v) => v.id)).size).toBe(count);
+      expect(docs.some((p) => p.slug === slug.slice(4))).toBe(false);
+    }
+    const circular = docs.find((p) => p.slug === "pet-coated-round-cups")!;
+    expect(
+      circular.variants
+        .filter((v) => [76, 77].includes(v.row))
+        .map((v) => v.id),
+    ).toEqual(["160x45-mm", "40x25-mm"]);
+    for (const [slug, id] of [
+      ["pet-coated-round-cups", "80x30-mm"],
+      ["pet-coated-boat-cups", "142x50x25-mm"],
+    ]) {
+      const doc = docs.find((p) => p.slug === slug)!;
+      const i = doc.variants.findIndex((v) => v.id === id);
+      const p = JSON.parse(
+        readFileSync(join("src/content/products", slug + ".json"), "utf8"),
+      );
+      expect(p.sizes[i].packages).toContainEqual(
+        expect.objectContaining({
+          cartonLoading: expect.objectContaining({ en: "200 pcs × 20 packs" }),
+        }),
+      );
+    }
   });
   it("七个样板采用工厂给的褶数，缺口径的样板保留标准档", () => {
     for (const [row, count, level] of [
@@ -63,7 +97,7 @@ describe("工厂逐规格确认表", () => {
       }
     }
   });
-  it("六款 34 个规格逐个有记录，只有能对应实物并通过轮廓检查的才使用新模型", () => {
+  it("六款 36 个规格逐个有记录，只有能对应实物并通过轮廓检查的才使用新模型", () => {
     type Evidence = {
       row: number;
       match: boolean;
@@ -77,7 +111,7 @@ describe("工厂逐规格确认表", () => {
     ) as { specs: Evidence[] }[];
     const checked = groups.flatMap((g) => g.specs);
     expect(groups).toHaveLength(6);
-    expect(new Set(checked.map((s) => s.row)).size).toBe(34);
+    expect(new Set(checked.map((s) => s.row)).size).toBe(36);
     expect(checked.some((s) => s.passed)).toBe(true);
     for (const s of checked) {
       const v = sizes.find((v) => v.row === s.row)!;

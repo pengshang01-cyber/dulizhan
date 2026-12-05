@@ -162,8 +162,8 @@ try {
   );
   const expected = audits.reduce((sum, group) => sum + group.specs.length, 0);
   const cards = await review.locator('article[id^="r"]').count();
-  if (!reviewResponse?.ok() || expected !== 34 || cards !== expected)
-    throw Error("审核页没有完整列出34个规格：" + cards);
+  if (!reviewResponse?.ok() || expected !== 36 || cards !== expected)
+    throw Error("审核页没有完整列出 36 个规格：" + cards);
   await review.close();
   await writeFile(
     join(output, "checks.json"),

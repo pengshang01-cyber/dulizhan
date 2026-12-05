@@ -1,0 +1,360 @@
+[
+  {
+    "id": "02-04",
+    "slug": "pet-coated-round-cups",
+    "title": "白色圆杯",
+    "note": "合照右侧的单只白杯，三只分别取景后选了边缘最清楚的一只。",
+    "filename": "pet-coated-round-cups-white.webp",
+    "native": [
+      1163,
+      824
+    ],
+    "coverage": 80,
+    "sourceSha256": "bed8a1bb0ad012280636abe60cc5a3b9c8f44427b2541eedaaaf2c0199626c02",
+    "original": "3376063ab16f97c590dc794f8e70f53a.jpg",
+    "rawIou": 0.9729,
+    "deltaE": [
+      1.22,
+      1.88,
+      2.35
+    ],
+    "bytes": 77582,
+    "origin": [
+      1782,
+      1439
+    ],
+    "bounds": [
+      69,
+      70,
+      1232,
+      894
+    ],
+    "status": "待认规格",
+    "reason": "白杯合照右侧一只，杯身和底边完整。合照没标型号，请给这只杯标上底径和高度。",
+    "model": null,
+    "colorPatches": {
+      "纸面": 1.44
+    }
+  },
+  {
+    "id": "03-05",
+    "slug": "pet-coated-triangular-cups",
+    "title": "三角杯 · 棕色风车",
+    "note": "长边朝前，杯口、三角杯身和正面风车印花同框。",
+    "filename": "pet-coated-triangular-cups-brown-windmill.webp",
+    "native": [
+      2706,
+      1189
+    ],
+    "coverage": 80,
+    "sourceSha256": "2a07deda978c89f4133335997716a1e3fa8b69c753498fa3bae704c0817ca5ac",
+    "original": "31dd486e733d5fb1c9c75579272b0c3a.jpg",
+    "rawIou": 0.9661,
+    "deltaE": [
+      1.24,
+      2.57,
+      4.87
+    ],
+    "bytes": 97834,
+    "origin": [
+      143,
+      896
+    ],
+    "bounds": [
+      92,
+      79,
+      2798,
+      1268
+    ],
+    "status": "退回",
+    "reason": "正面风车、字母和三个角可见。这张斜拍中，两端和模型对不上，请补同一只杯的平视及斜拍。",
+    "model": {
+      "id": "03-05",
+      "row": 101,
+      "model": "/models/catalog/pet-coated-triangular-cups/125x75x30-mm.glb",
+      "iou": 0.8984,
+      "yaw": -97.13,
+      "elevation": 30.82,
+      "roll": 1.08,
+      "distanceInWidths": 2.48
+    },
+    "colorPatches": {
+      "纸面": 1.72,
+      "印花": 1.34
+    }
+  },
+  {
+    "id": "04-03",
+    "slug": "pet-coated-square-cups",
+    "title": "方杯 · 绿色白花",
+    "note": "小号绿花杯，白花和侧边露出的绿色折尖在原照里可见。",
+    "filename": "pet-coated-square-cups-green-floral.webp",
+    "native": [
+      1168,
+      937
+    ],
+    "coverage": 80,
+    "sourceSha256": "ceee1e6cc8541169b6833a6e00fa1ad6dd673d6522826b4f521635ee1aeb5031",
+    "original": "43e0535f1dbf9ec683c6ce1bfa8fd578.jpg",
+    "rawIou": 0.961,
+    "deltaE": [
+      1.28,
+      1.92,
+      2.4
+    ],
+    "bytes": 132980,
+    "origin": [
+      1023,
+      1284
+    ],
+    "bounds": [
+      77,
+      84,
+      1245,
+      1021
+    ],
+    "status": "已过检查",
+    "reason": "小号绿花方杯，底 45 × 45 mm，高 25 mm。四角的折尖和正面白花均能对回原图。",
+    "model": {
+      "id": "04-03",
+      "row": 104,
+      "model": "/models/catalog/pet-coated-square-cups/45x45x25-mm.glb",
+      "iou": 0.9438,
+      "yaw": 85.04,
+      "elevation": 33.72,
+      "roll": -0.74,
+      "distanceInWidths": 11.22
+    },
+    "colorPatches": {
+      "纸面": 1.28,
+      "印花": 1.36
+    }
+  },
+  {
+    "id": "04-15",
+    "slug": "pet-coated-square-cups",
+    "title": "方杯 · 粉白格",
+    "note": "正面粉白格完整，未将两种花色标成同一尺寸。",
+    "filename": "pet-coated-square-cups-pink-check.webp",
+    "native": [
+      1572,
+      1179
+    ],
+    "coverage": 80,
+    "sourceSha256": "7c13cbe51cda2ee20efd2504f4f38d4e85d97180d8e291b12ed3e55b6ca19e37",
+    "original": "ef8751e4eb90690341bbb141be8097b6.jpg",
+    "rawIou": 0.9725,
+    "deltaE": [
+      1.27,
+      2.02,
+      2.64
+    ],
+    "bytes": 97094,
+    "origin": [
+      702,
+      664
+    ],
+    "bounds": [
+      71,
+      83,
+      1643,
+      1262
+    ],
+    "status": "待认规格",
+    "reason": "粉白格保留。中号和大号同为高 30 mm，请量这只花杯的底边，再定规格。",
+    "model": null,
+    "colorPatches": {
+      "纸面": 1.63,
+      "印花": 1.4
+    }
+  },
+  {
+    "id": "05-04",
+    "slug": "pet-coated-leaf-cups",
+    "title": "树叶杯 · 棕色风车",
+    "note": "保留两端叶尖与两侧的细褶，原照的远侧杯口与转台同色。",
+    "filename": "pet-coated-leaf-cups-brown-windmill.webp",
+    "native": [
+      2052,
+      921
+    ],
+    "coverage": 80,
+    "sourceSha256": "1936443596c5ae7322e8f582f8d6ae9ec37d1ec8f78abc401f70a107c52ac71a",
+    "original": "687a38a531acaa67ca0faf261731b8e7.jpg",
+    "rawIou": 0.9563,
+    "deltaE": [
+      1.16,
+      2.09,
+      2.94
+    ],
+    "bytes": 67392,
+    "origin": [
+      304,
+      1167
+    ],
+    "bounds": [
+      120,
+      97,
+      2172,
+      1018
+    ],
+    "status": "待补拍",
+    "reason": "叶尖和风车可见，后沿与转台接近同色。请把单杯与台面拉开亮度，再拍平视、斜拍和杯口带尺照。",
+    "model": null,
+    "colorPatches": {
+      "纸面": 1.34,
+      "印花": 1.28
+    }
+  },
+  {
+    "id": "07-23",
+    "slug": "pet-coated-boat-cups",
+    "title": "船型杯 · 棕色风车",
+    "note": "杯口向上，保留长直边、两端的褶子和正面的原有文字。",
+    "filename": "pet-coated-boat-cups-brown-windmill.webp",
+    "native": [
+      1798,
+      920
+    ],
+    "coverage": 80,
+    "sourceSha256": "a2afde38e504c24eac9115e54bd5c3c684b5fcfdabb92b954ac2429ae43a2670",
+    "original": "b1cf72f8613cf6b39fe8132c530d6396.jpg",
+    "rawIou": 0.9687,
+    "deltaE": [
+      1.23,
+      2.19,
+      3.05
+    ],
+    "bytes": 108540,
+    "origin": [
+      603,
+      1273
+    ],
+    "bounds": [
+      84,
+      76,
+      1882,
+      996
+    ],
+    "status": "待认规格",
+    "reason": "风车印花和开口方向一致。两款底 142 × 50 mm 的高度不同，请在杯旁注明型号与高度另拍。",
+    "model": null,
+    "colorPatches": {
+      "纸面": 1.32,
+      "印花": 1.02
+    }
+  },
+  {
+    "id": "07-24",
+    "slug": "pet-coated-boat-cups",
+    "title": "船型杯 · 素白",
+    "note": "保留两端褶纹。白色无印花的样品单列。",
+    "filename": "pet-coated-boat-cups-white.webp",
+    "native": [
+      2676,
+      1028
+    ],
+    "coverage": 80,
+    "sourceSha256": "0825ffb4686a0c160aff43023f4a53d1771fe08ba773d2f9a1cb0a884c792edf",
+    "original": "b345d5e9ca6d8c697d144fc7ae5c76be.jpg",
+    "rawIou": 0.9722,
+    "deltaE": [
+      1.21,
+      2.07,
+      2.51
+    ],
+    "bytes": 39976,
+    "origin": [
+      11,
+      774
+    ],
+    "bounds": [
+      106,
+      80,
+      2782,
+      1108
+    ],
+    "status": "待认规格",
+    "reason": "素白款有两个可能的高度，近侧平直杯沿可见。请单独注明这只杯的底长和高度。",
+    "model": null,
+    "colorPatches": {
+      "纸面": 1.81
+    }
+  },
+  {
+    "id": "07-27",
+    "slug": "pet-coated-boat-cups",
+    "title": "船型杯 · 棕格圆点",
+    "note": "保留棕格、圆点和 Sweet Land 字样。",
+    "filename": "pet-coated-boat-cups-brown-check.webp",
+    "native": [
+      1282,
+      651
+    ],
+    "coverage": 80,
+    "sourceSha256": "5e506fbf6e920410c64c741b4fcec92aec07f225ee20e3309516dd9a795cd99e",
+    "original": "d4318e374c42b285fcdc92d3b068365e.jpg",
+    "rawIou": 0.9509,
+    "deltaE": [
+      1.4,
+      2.32,
+      2.93
+    ],
+    "bytes": 143456,
+    "origin": [
+      819,
+      1378
+    ],
+    "bounds": [
+      85,
+      82,
+      1367,
+      733
+    ],
+    "status": "待认规格",
+    "reason": "棕格、圆点和字母保留。这张小杯未能与尺寸表对上，请注明底部长宽。",
+    "model": null,
+    "colorPatches": {
+      "纸面": 1.52,
+      "印花": 1.25
+    }
+  },
+  {
+    "id": "08-09",
+    "slug": "pet-coated-rectangular-cups",
+    "title": "长方杯 · 棕色风车",
+    "note": "按原照保留印字方向，四角折褶及正面长边完整。",
+    "filename": "pet-coated-rectangular-cups-brown-windmill.webp",
+    "native": [
+      1627,
+      1025
+    ],
+    "coverage": 80,
+    "sourceSha256": "9056b604a329ad4c5e2a01da6406c1f85e04b60b090aae842b6e025f44b9bf95",
+    "original": "ba4b0e7158afe96f41abf85189e2a9a7.jpg",
+    "rawIou": 0.9667,
+    "deltaE": [
+      1.32,
+      2.19,
+      2.97
+    ],
+    "bytes": 129838,
+    "origin": [
+      797,
+      1035
+    ],
+    "bounds": [
+      75,
+      80,
+      1702,
+      1105
+    ],
+    "status": "待补拍",
+    "reason": "棕色风车和字母方向保持原样。照片读出的高度与两个规格都有差距，请给这只杯标明型号再拍。",
+    "model": null,
+    "colorPatches": {
+      "纸面": 1.52,
+      "印花": 1.24
+    }
+  }
+]

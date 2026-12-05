@@ -48,6 +48,15 @@ describe("工厂产品导入", () => {
     expect(product("greaseproof-round-rolled-rim-baking-cups").gsm).toBe(80);
   });
 
+  it("旧表简称淋膜纸的圆杯和船型杯回到工厂确认的 PET 品名", () => {
+    for (const [source, slug] of [
+      [159, "pet-coated-round-cups"],
+      [188, "pet-coated-boat-cups"],
+    ] as const) {
+      expect(mappings.get(source)?.slug).toBe(slug);
+      expect(groups.some((g) => g.slug === slug.slice(4))).toBe(false);
+    }
+  });
   it("把报价的起订量与装箱留在对应尺寸，并保留尺寸冲突", () => {
     const gold = product("single-sided-gold-round-rolled-rim-cups");
     expect(gold.sizes.map(({ topDiameterMm }) => topDiameterMm)).toEqual([

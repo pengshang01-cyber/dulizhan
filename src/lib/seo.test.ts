@@ -190,6 +190,8 @@ describe("truthful bilingual SEO", () => {
     "/404.html",
     "/zh/404.html",
     "/zh/404/",
+    "/factory-models/m32/main-photos/",
+    "/factory-models/m32/",
   ])("excludes %s from sitemap", (path) =>
     expect(permanentlyNoindex(path)).toBe(true),
   );

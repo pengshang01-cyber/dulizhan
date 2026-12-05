@@ -70,9 +70,20 @@ export async function factoryRows(root: string) {
     join(root, "data-import/confirmed-materials-2026-12.xlsx"),
   );
   const sheet = book.find((s) => s.sheet === "产品规格");
-  if (!sheet || JSON.stringify(sheet.data[0]) !== JSON.stringify(cells))
+  const header = sheet?.data[0] ?? [];
+  const hasIds = header.at(-1) === "原确认编号";
+  if (
+    !sheet ||
+    JSON.stringify(hasIds ? header.slice(0, -1) : header) !==
+      JSON.stringify(cells)
+  )
     throw Error("工厂表缺列或已改名");
+  const usedIds = new Set<number>();
   return sheet.data.slice(1).map((cells, i): FactoryRow => {
+    const row = hasIds ? Number(cells.at(-1)) : i + 2;
+    if (!Number.isSafeInteger(row) || row < 2 || usedIds.has(row))
+      throw Error("原确认编号缺失或重复：" + row);
+    usedIds.add(row);
     const [
       category,
       name,
@@ -103,7 +114,7 @@ export async function factoryRows(root: string) {
       else throw Error("请核对克重或厚度，第 " + (i + 2) + " 行");
     }
     return {
-      row: i + 2,
+      row,
       category: category!,
       name,
       size: size ?? "",
@@ -135,6 +146,25 @@ type Product = {
   summary: Text;
   seoDescription?: Text;
 };
+// 旧表按店铺品名排列。工厂合并这两款以后，按成品尺寸找到包装记录，再按确认表排。
+function orderMergedCupSizes(sizes: Size[], rows: FactoryRow[]): Size[] {
+  const dimensionKey = (name: string) =>
+    name.replace(/^\d+(?:\.\d+)?\s*cm\s*·\s*/i, "").replace(/\s+/g, "");
+  const bySize = new Map(sizes.map((s) => [dimensionKey(s.name.zh), s]));
+  if (bySize.size !== sizes.length)
+    throw Error("合并的杯子有两条相同尺寸，请检查包装和原料纸规格");
+  return rows.map((row) => {
+    const key = dimensionKey(row.size);
+    const size = bySize.get(key);
+    if (!size)
+      throw Error("找不到原确认编号 " + row.row + " 的尺寸：" + row.size);
+    bySize.delete(key);
+    // 这些规格名只有数字和国际单位；保留表里的展开纸片直径。
+    if (size.name.zh !== row.size) size.name = { en: row.size, zh: row.size };
+    return size;
+  });
+}
+
 export async function applyConfirmed(root: string, planOnly = false) {
   const rows = await factoryRows(root),
     folder = join(root, "src/content/products"),
@@ -149,6 +179,8 @@ export async function applyConfirmed(root: string, planOnly = false) {
     if (!group) continue;
     if (used.has(p.title.zh) || group.length !== p.sizes.length)
       throw Error("规格数量或中文品名不一致：" + p.slug);
+    if (p.slug === "pet-coated-round-cups" || p.slug === "pet-coated-boat-cups")
+      p.sizes = orderMergedCupSizes(p.sizes, group);
     used.add(p.title.zh);
     const material = group[0]!.material;
     if (group.some((r) => r.material.zh !== material.zh))

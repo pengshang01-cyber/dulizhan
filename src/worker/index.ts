@@ -1,3 +1,4 @@
+import { mergedProductPath } from "../lib/merged-products";
 import site from "../data/site.json";
 import { INQUIRY_LIMITS, validateInquiryPayload } from "../lib/inquiry-payload";
 import { buildInquiryEmail } from "./email";
@@ -137,9 +138,12 @@ export async function handleRequest(
   dependencies: InquiryDependencies = {},
 ): Promise<Response> {
   const { hostname, pathname, search } = new URL(request.url);
-  if (hostname === "www.junbeili.com") {
-    const target = new URL("https://junbeili.com");
-    target.pathname = pathname;
+  const mergedPath = mergedProductPath(pathname);
+  if (mergedPath || hostname === "www.junbeili.com") {
+    const target = new URL(
+      hostname === "www.junbeili.com" ? "https://junbeili.com" : request.url,
+    );
+    target.pathname = mergedPath ?? pathname;
     target.search = search;
     return new Response(null, {
       status: 301,
