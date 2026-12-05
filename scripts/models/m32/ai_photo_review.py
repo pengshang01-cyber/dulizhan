@@ -132,7 +132,7 @@ def make_html(rows):
                else '<a href="media/green-front-print.jpg">看左前角的小白点</a>' if k=='04-03' else '')
         fold=r["foldActual"]; paper=r["printCheck"]
         patches="，".join(n+" "+("%.2f"%v["校正后"]) for n,v in choice["color"]["patches"].items())
-        attempts="".join('<li>第 %d 版，颜色最大差值 %.2f%s。</li>'%(a["attempt"],a["maxColor"],"；模型重合 %.2f%%"%(a["model"]["iou"]*100) if a["model"] else "") for a in r["attempts"])
+        attempts="".join('<li>第 %d 版，颜色最大差值 %.2f%s。%s</li>'%(a["attempt"],a["maxColor"],"；模型重合 %.2f%%"%(a["model"]["iou"]*100) if a["model"] else "",esc(a["visualNote"])) for a in r["attempts"])
         articles.append(f'''<article id="p-{k}"><header><div><span>{esc(r["role"])}　{k}</span><h2>{esc(r["name"])}</h2></div><strong>{esc(r["status"])}</strong></header>
 <div class="cols"><section><h3>12 月 4 日原照</h3>{pic(k+"-ref.jpg","原照，截取这一只杯子附近的画面")}{pic(k+"-refs.jpg","这次使用的三张完整原照缩略图")}<p>参考编号　{"、".join(r["refs"])}</p></section>
 <section><h3>新图 · 第 {choice["attempt"]} 版</h3>{pic(k+"-ai.webp",r["name"]+"产品图")}<p>点图看 2048 × 2048 全图。杯子占画面 {choice["widthPercent"]:.0f}%。</p></section>
@@ -154,11 +154,25 @@ def main():
     for r in decisions:
         key=r["id"]; ids=r["refs"]
         r["attempts"]=get_attempts(key,ids,index)
+        for a,note in zip(r["attempts"],r["attemptNotes"],strict=True):
+            a["visualNote"]=note
         selected=next(a for a in r["attempts"] if a["attempt"]==r["selected"])
         r["best"]=selected; stem=key+"-r"+str(r["selected"])
-        if r["status"]=="可交工厂审图" and (not r["foldOK"] or not r["printOK"] or selected["maxColor"]>5 or not selected["model"] or selected["model"]["iou"]<.92):
+        # A product without a verified model may pass once the physical ratios
+        # have a positively identified specification and measured endpoints.
+        ratio=r.get("confirmedRatios")
+        model=selected["model"]
+        shape_ok=(model["iou"]>=.92 if model else
+                  bool(ratio and ratio.get("sourceRow") and ratio.get("measurements")
+                       and 0<=ratio["maxDifferencePercent"]<=5))
+        if r["status"]=="可交工厂审图" and (not r["foldOK"] or not r["printOK"] or selected["maxColor"]>5 or not shape_ok):
             raise ValueError("不满足已列检查的图片被误标合格 "+key)
-        r["shapeShort"]="同规格模型重合 %.2f%%"%(selected["model"]["iou"]*100) if selected["model"] else "同规格比例待确认"
+        if model:
+            r["shapeShort"]="同规格模型重合 %.2f%%"%(model["iou"]*100)
+        elif ratio:
+            r["shapeShort"]="同规格尺寸比例差 %.2f%%"%ratio["maxDifferencePercent"]
+        else:
+            r["shapeShort"]="同规格比例待确认"
         def projected_ratio(box):
             left,top,right,bottom=box
             return (bottom-top)/(right-left)

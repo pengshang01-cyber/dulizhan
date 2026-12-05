@@ -1,0 +1,132 @@
+{
+  "base": "https://m31-all-3d-models-dulizhan.pengshang01.workers.dev",
+  "date": "2026-12-05",
+  "review": [
+    {
+      "device": "desktop",
+      "viewport": 1440,
+      "http": 200,
+      "errors": [],
+      "rows": 10,
+      "images": 60,
+      "complete": true,
+      "square": true,
+      "crops": true,
+      "documentWidth": 1440,
+      "oldCutout": false
+    },
+    {
+      "device": "mobile",
+      "viewport": 375,
+      "http": 200,
+      "errors": [],
+      "rows": 10,
+      "images": 60,
+      "complete": true,
+      "square": true,
+      "crops": true,
+      "documentWidth": 375,
+      "oldCutout": false
+    }
+  ],
+  "publicProducts": [
+    {
+      "path": "/products/pet-coated-baking-cups/pet-coated-round-cups/",
+      "http": 200,
+      "reviewImages": 0
+    },
+    {
+      "path": "/products/pet-coated-baking-cups/pet-coated-triangular-cups/",
+      "http": 200,
+      "reviewImages": 0
+    },
+    {
+      "path": "/products/pet-coated-baking-cups/pet-coated-square-cups/",
+      "http": 200,
+      "reviewImages": 0
+    },
+    {
+      "path": "/products/pet-coated-baking-cups/pet-coated-leaf-cups/",
+      "http": 200,
+      "reviewImages": 0
+    },
+    {
+      "path": "/products/pet-coated-baking-cups/pet-coated-boat-cups/",
+      "http": 200,
+      "reviewImages": 0
+    },
+    {
+      "path": "/products/pet-coated-baking-cups/pet-coated-rectangular-cups/",
+      "http": 200,
+      "reviewImages": 0
+    },
+    {
+      "path": "/zh/products/pet-coated-baking-cups/pet-coated-round-cups/",
+      "http": 200,
+      "reviewImages": 0
+    },
+    {
+      "path": "/zh/products/pet-coated-baking-cups/pet-coated-triangular-cups/",
+      "http": 200,
+      "reviewImages": 0
+    },
+    {
+      "path": "/zh/products/pet-coated-baking-cups/pet-coated-square-cups/",
+      "http": 200,
+      "reviewImages": 0
+    },
+    {
+      "path": "/zh/products/pet-coated-baking-cups/pet-coated-leaf-cups/",
+      "http": 200,
+      "reviewImages": 0
+    },
+    {
+      "path": "/zh/products/pet-coated-baking-cups/pet-coated-boat-cups/",
+      "http": 200,
+      "reviewImages": 0
+    },
+    {
+      "path": "/zh/products/pet-coated-baking-cups/pet-coated-rectangular-cups/",
+      "http": 200,
+      "reviewImages": 0
+    }
+  ],
+  "withdrawn": [
+    {
+      "url": "/factory-models/m32/main-photos/media/pet-coated-round-cups-white.webp",
+      "http": 404
+    },
+    {
+      "url": "/factory-models/m32/main-photos/media/pet-coated-triangular-cups-brown-windmill.webp",
+      "http": 404
+    },
+    {
+      "url": "/factory-models/m32/main-photos/media/pet-coated-square-cups-green-floral.webp",
+      "http": 404
+    },
+    {
+      "url": "/factory-models/m32/main-photos/media/pet-coated-square-cups-pink-check.webp",
+      "http": 404
+    },
+    {
+      "url": "/factory-models/m32/main-photos/media/pet-coated-leaf-cups-brown-windmill.webp",
+      "http": 404
+    },
+    {
+      "url": "/factory-models/m32/main-photos/media/pet-coated-boat-cups-brown-windmill.webp",
+      "http": 404
+    },
+    {
+      "url": "/factory-models/m32/main-photos/media/pet-coated-boat-cups-white.webp",
+      "http": 404
+    },
+    {
+      "url": "/factory-models/m32/main-photos/media/pet-coated-boat-cups-brown-check.webp",
+      "http": 404
+    },
+    {
+      "url": "/factory-models/m32/main-photos/media/pet-coated-rectangular-cups-brown-windmill.webp",
+      "http": 404
+    }
+  ]
+}
