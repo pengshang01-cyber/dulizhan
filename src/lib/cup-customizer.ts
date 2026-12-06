@@ -593,9 +593,9 @@ export async function setup(dialog: HTMLDialogElement) {
   model = await modelResult;
   dialog.dataset.modelState = model ? "ready" : "unavailable";
   if (model) {
-    model.active(dialog.open);
     initialPose();
     draw();
+    model.active(dialog.open);
     msg.textContent = copy(
       !storageOk
         ? "storage"

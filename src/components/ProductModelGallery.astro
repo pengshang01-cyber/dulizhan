@@ -133,6 +133,7 @@ const firstPhoto = media.findIndex((view) => view.kind === "photo");
   ></p>
   <div
     class="mt-3 grid grid-cols-4 gap-2"
+    role="group"
     aria-label={t("products.galleryViews", locale)}
   >
     {media.map(({ kind, src, label }, i) => (
@@ -252,15 +253,16 @@ const firstPhoto = media.findIndex((view) => view.kind === "photo");
           </label>
         )}
     </div>
-    <a
-      data-model-quicklook
-      hidden
-      rel="ar"
-      class="inline-flex min-h-11 items-center rounded-control border border-coffee px-3 font-semibold text-coffee"
-    >
-      <img src={poster.src} alt="" width="1" height="1" class="sr-only" />
-      {t("model.ar", locale)}
-    </a>
+    <template data-model-quicklook-slot>
+      <a
+        data-model-quicklook
+        rel="ar"
+        class="inline-flex min-h-11 items-center rounded-control border border-coffee px-3 font-semibold text-coffee"
+      >
+        <img src={poster.src} alt="" width="1" height="1" class="sr-only" />
+        {t("model.ar", locale)}
+      </a>
+    </template>
     <button
       data-model-xr
       hidden

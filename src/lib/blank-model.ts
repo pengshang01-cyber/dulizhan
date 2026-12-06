@@ -9,6 +9,8 @@ export async function printModel(
   shape?: string,
 ) {
   const viewer = createStudio(canvas, shape, "paper-proof");
+  // 先备好印刷材质，再绘制第一帧，避免依次编译裸杯和印好图案的杯子。
+  viewer.setActive(false);
   try {
     await viewer.load(modelUrl);
   } catch (error) {
@@ -74,7 +76,6 @@ export async function printModel(
       }
       mat.needsUpdate = true;
     }
-    viewer.render();
   }
   function refresh() {
     texture.needsUpdate = true;

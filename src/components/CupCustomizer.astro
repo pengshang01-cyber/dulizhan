@@ -60,7 +60,12 @@ const numbers = [
     <div class="previews">
       <section class="preview">
         <h3>{txt("model")}</h3>
-        <canvas data-formed tabindex="0" aria-label={txt("rotate")}></canvas>
+        <canvas
+          data-formed
+          tabindex="0"
+          aria-label={txt("model")}
+          aria-describedby="cup-view-help"
+        ></canvas>
         {spec.slug === SQUARE && (
           <label class="lid">
             {txt("lid")}{" "}
@@ -72,7 +77,7 @@ const numbers = [
           </label>
         )}
         <div class="view-tools">
-          <span>{txt("rotate")}</span>
+          <span id="cup-view-help">{txt("rotate")}</span>
           <div class="row">
             {(["front", "angle", "bottom"] as const).map((v) => (
               <button type="button" data-pose={v}>
@@ -91,6 +96,7 @@ const numbers = [
         </h3>
         <canvas
           data-flat
+          role="img"
           width="900"
           height="900"
           aria-label={txt(sheet.corner ? "cornerGuide" : "guide")}
@@ -112,7 +118,12 @@ const numbers = [
             <p data-coverage></p>
           </div>
           <figure data-logo-reference hidden>
-            <canvas data-source-preview width="200" height="80"></canvas>
+            <canvas
+              data-source-preview
+              aria-hidden="true"
+              width="200"
+              height="80"
+            ></canvas>
             <figcaption>{txt("sourcePreview")}</figcaption>
           </figure>
         </div>
@@ -441,6 +452,10 @@ const numbers = [
     inset: 0;
     opacity: 0;
     cursor: pointer;
+  }
+  canvas[data-formed]:focus-visible {
+    outline: 2px solid var(--color-copper);
+    outline-offset: -3px;
   }
   .file-choice:focus-within {
     outline: 2px solid var(--color-copper);

@@ -94,7 +94,7 @@ function initialize(): void {
   const slugs =
     typeof document === "undefined"
       ? undefined
-      : document.documentElement.dataset.inquirySlugs;
+      : document.body?.dataset.inquirySlugs;
   if (slugs !== undefined)
     publishedSlugs = new Set(slugs ? slugs.split(" ") : []);
   // localStorage 属性访问也可能抛错；读取失败后只保留当前页面内存。
