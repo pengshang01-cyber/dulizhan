@@ -1,14 +1,17 @@
 {
-  "label": { "en": "PET-Coated Baking Cups", "zh": "淋膜纸杯" },
+  "label": {
+    "en": "PET-Coated Baking Cups",
+    "zh": "淋膜纸杯"
+  },
   "summary": {
     "en": "Coated paper baking cups in round, square, rectangular and shaped profiles.",
     "zh": "圆形、方形、长方形及异形淋膜纸杯。"
   },
-  "image": "../../assets/images/categories/pet-coated-baking-cups-cover.webp",
+  "image": "../../assets/images/products/pet-coated-square-cups-green-white-flowers-m32.webp",
   "order": 2,
   "showOnHome": true,
   "imageAlt": {
-    "en": "PET-Coated Square Baking Cups — patterned square cup at an angle",
-    "zh": "PET 淋膜正方形纸杯，印花方形淋膜杯斜视"
+    "en": "PET-Coated Square Baking Cups, green with white flowers — product image",
+    "zh": "PET 淋膜正方形纸杯（绿底白花）产品图"
   }
 }

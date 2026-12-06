@@ -47,6 +47,7 @@ export const designExamples = z
       title: localizedText,
       description: localizedText,
       image: z.string().nullish(),
+      product: z.string().nullish(),
       alt: optionalLocalizedText,
     }),
   )

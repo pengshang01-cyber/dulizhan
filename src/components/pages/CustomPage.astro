@@ -13,6 +13,7 @@ import Eyebrow from "../Eyebrow.astro";
 import OemOdmDetails from "../OemOdmDetails.astro";
 import QuoteButton from "../QuoteButton.astro";
 import SectionHeading from "../SectionHeading.astro";
+import { getProducts, productHref } from "../../lib/products";
 import { site } from "../../config/site";
 import { customizationCases, designExamples } from "../../lib/content-data";
 import { confirmedLocalized } from "../../i18n/utils";
@@ -76,16 +77,26 @@ const policies = [
     value: confirmedLocalized(value, locale),
   }))
   .filter(({ value }) => value);
+const productBySlug = new Map(
+  (await getProducts()).map(({ data }) => [data.slug, data]),
+);
 const examples = designExamples.flatMap(
-  ({ title, description, image, alt }) => {
+  ({ title, description, image, product, alt }) => {
+    const selected = product ? productBySlug.get(product) : undefined;
+    if (product && !selected && !image) return [];
+    const cover = selected?.images[0];
     const heading = confirmedLocalized(title, locale);
     return heading
       ? [
           {
             heading,
             description: confirmedLocalized(description, locale),
-            image: resolveSiteImage(image),
-            alt: confirmedLocalized(alt, locale) ?? heading,
+            image: resolveSiteImage(image) ?? cover?.image,
+            alt:
+              confirmedLocalized(alt, locale) ??
+              confirmedLocalized(cover?.alt, locale) ??
+              heading,
+            href: selected ? productHref(selected, locale) : undefined,
           },
         ]
       : [];
@@ -207,7 +218,7 @@ interface Props {
           id="design-examples-title"
         />
         <ul class="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-          {examples.map(({ heading, description, image, alt }) => (
+          {examples.map(({ heading, description, image, alt, href }) => (
             <li
               data-design-example
               class="overflow-hidden rounded-panel border border-line bg-white"
@@ -220,7 +231,7 @@ interface Props {
                   sizes="(min-width: 64rem) 30vw, (min-width: 40rem) 45vw, calc(100vw - 2.5rem)"
                   format="webp"
                   loading="lazy"
-                  class="aspect-[4/3] w-full object-cover"
+                  class="aspect-[4/3] w-full bg-white object-contain"
                 />
               )}
               <div class="p-6">
@@ -228,7 +239,17 @@ interface Props {
                   {t("pages.custom.design_example", locale)}
                 </p>
                 <h3 class="mt-2 font-display text-card-title font-normal">
-                  {heading}
+                  {href ? (
+                    <a class="hover:text-copper hover:underline" href={href}>
+                      {heading}
+                      <span class="sr-only">
+                        {" "}
+                        · {t("showcase.product", locale)}
+                      </span>
+                    </a>
+                  ) : (
+                    heading
+                  )}
                 </h3>
                 {description && (
                   <p class="mt-2 text-sm leading-relaxed text-ink-soft">
