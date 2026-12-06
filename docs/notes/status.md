@@ -6,6 +6,8 @@
 
 **2026-12-06 M33 文档交接。** 拍摄人员可直接用[一页指南](../skills/工厂拍摄上手指南.md)。制图和建模规则已分别整理，方法、检查结果和交接记录见 [M33](../reviews/M33.md)。
 
+**2026-12-06 工厂拍摄期间的八项工作。** M34 已有 PR #48。M34.1、M35、M36、M37、M38、M39、M40 分别在 #49 至 #55 等待审核。八项放在一起检查后共 285 页、452 项测试通过。候选图片等工厂选择。问题编号和建议合并顺序在 [M40 汇总](https://github.com/pengshang01-cyber/dulizhan/pull/55)。
+
 - M8 已通过 PR #15 合并，正式域名为 `https://junbeili.com`。
 - M9 已通过 PR #16 合并，M9.1 已通过 PR #17 合并。[M9 PR](https://github.com/pengshang01-cyber/dulizhan/pull/16) · [M9.1 PR](https://github.com/pengshang01-cyber/dulizhan/pull/17)
 - 354 条中纳入 342 条，导入 13 个分类、118 个产品及 339 个尺寸或选项。工厂工作簿移至 `data-import/junbeili-products.xlsx`，导入说明见 `docs/import/`。
