@@ -37,14 +37,6 @@
         "zh": "三角形金卡垫展示杏桃三角慕斯蛋糕"
       },
       "scene": "closeup"
-    },
-    {
-      "image": "../../assets/images/products/triangular-gold-cake-cards-m16-scene-02.webp",
-      "alt": {
-        "en": "Two servings in Triangular Gold Cake Cards on a bakery counter",
-        "zh": "两份杏桃三角慕斯蛋糕使用三角形金卡垫陈列"
-      },
-      "scene": "display"
     }
   ],
   "material": { "en": "Food-grade white card", "zh": "食品级白卡" },
