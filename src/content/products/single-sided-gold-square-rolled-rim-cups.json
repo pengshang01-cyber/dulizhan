@@ -10,6 +10,24 @@
     "en": "Gold inside the square opening frames a single brownie or dessert portion. The outer wall can be selected separately and the rolled corners determine the space the cup occupies in a box.",
     "zh": "单面金正方形卷口杯的金色内面围住单份方块甜点。外壁颜色可另选，卷口转角处的外沿决定了装盒时的占位。"
   },
+  "buyerPoints": [
+    {
+      "en": "Material: Single-sided gold PET-coated paper, 110 g/m².",
+      "zh": "材料：单面金 PET 淋膜纸，110 g/m²。"
+    },
+    {
+      "en": "Base length: 65 mm.",
+      "zh": "底部长：65 mm。"
+    },
+    {
+      "en": "Colors include Gold interior, White exterior, Red exterior, Pink exterior, Brown exterior.",
+      "zh": "颜色可选金色内壁、白色外壁、红色外壁、粉色外壁、棕色外壁。"
+    },
+    {
+      "en": "Finish options shown: gold print.",
+      "zh": "样品外观：金色印花。"
+    }
+  ],
   "images": [
     {
       "image": "../../assets/images/products/single-sided-gold-square-rolled-rim-cups-m15-photo.webp",
@@ -56,10 +74,7 @@
   "gsm": 110,
   "sizes": [
     {
-      "name": {
-        "en": "65×65×35 mm",
-        "zh": "65×65×35 mm"
-      },
+      "name": { "en": "65×65×35 mm", "zh": "65×65×35 mm" },
       "heightMm": 35,
       "shape": "rectangular",
       "baseLengthMm": 65,
@@ -73,14 +88,8 @@
       "unitWeight": "2.4 g",
       "packages": [
         {
-          "packaging": {
-            "en": "50 pcs / OPP bag",
-            "zh": "50 只 / OPP 袋"
-          },
-          "cartonLoading": {
-            "en": "50 pcs × 60 packs",
-            "zh": "50 只 × 60 条"
-          },
+          "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
+          "cartonLoading": { "en": "50 pcs × 60 packs", "zh": "50 只 × 60 条" },
           "packWeight": "120 g",
           "packSize": "8.5 × 8.5 × 19 cm",
           "cartonWeight": "8.25 kg",
@@ -93,17 +102,11 @@
         "baseLengthMm": 88,
         "baseWidthMm": 88,
         "heightMm": 25,
-        "material": {
-          "en": "PET",
-          "zh": "PET"
-        },
+        "material": { "en": "PET", "zh": "PET" },
         "unitWeight": "3.3 g",
         "packages": [
           {
-            "packaging": {
-              "en": "50 pcs / OPP bag",
-              "zh": "50 只 / OPP 袋"
-            },
+            "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
             "cartonLoading": {
               "en": "50 pcs × 60 packs",
               "zh": "50 只 × 60 条"
@@ -116,48 +119,15 @@
     }
   ],
   "colors": [
-    {
-      "en": "Gold interior",
-      "zh": "金色内壁",
-      "swatch": "#c6a244"
-    },
-    {
-      "en": "White exterior",
-      "zh": "白色外壁",
-      "swatch": "#ffffff"
-    },
-    {
-      "en": "Red exterior",
-      "zh": "红色外壁",
-      "swatch": "#c33938"
-    },
-    {
-      "en": "Pink exterior",
-      "zh": "粉色外壁",
-      "swatch": "#d591a8"
-    },
-    {
-      "en": "Brown exterior",
-      "zh": "棕色外壁",
-      "swatch": "#78584b"
-    },
-    {
-      "en": "Blue exterior",
-      "zh": "蓝色外壁",
-      "swatch": "#438eae"
-    },
-    {
-      "en": "Mint green exterior",
-      "zh": "薄荷绿外壁",
-      "swatch": "#71b9a6"
-    }
+    { "en": "Gold interior", "zh": "金色内壁", "swatch": "#c6a244" },
+    { "en": "White exterior", "zh": "白色外壁", "swatch": "#ffffff" },
+    { "en": "Red exterior", "zh": "红色外壁", "swatch": "#c33938" },
+    { "en": "Pink exterior", "zh": "粉色外壁", "swatch": "#d591a8" },
+    { "en": "Brown exterior", "zh": "棕色外壁", "swatch": "#78584b" },
+    { "en": "Blue exterior", "zh": "蓝色外壁", "swatch": "#438eae" },
+    { "en": "Mint green exterior", "zh": "薄荷绿外壁", "swatch": "#71b9a6" }
   ],
-  "patterns": [
-    {
-      "en": "Gold print",
-      "zh": "金色印花"
-    }
-  ],
+  "patterns": [{ "en": "Gold print", "zh": "金色印花" }],
   "customizable": "TODO_CUSTOMIZABLE",
   "packagingDetails": {
     "en": "65×65×35 mm — MOQ 2 cartons",
@@ -172,23 +142,5 @@
     "zh": "单面金正方形卷口杯的金色内面围住单份方块甜点。外壁颜色可另选，卷口转角处的外沿决定了装盒时的占位。"
   },
   "featured": false,
-  "order": 19,
-  "buyerPoints": [
-    {
-      "en": "Material: Single-sided gold PET-coated paper, 110 g/m².",
-      "zh": "材料：单面金 PET 淋膜纸，110 g/m²。"
-    },
-    {
-      "en": "Base length: 65 mm.",
-      "zh": "底部长：65 mm。"
-    },
-    {
-      "en": "Colors include Gold interior, White exterior, Red exterior, Pink exterior, Brown exterior.",
-      "zh": "颜色可选金色内壁、白色外壁、红色外壁、粉色外壁、棕色外壁。"
-    },
-    {
-      "en": "Finish options shown: gold print.",
-      "zh": "样品外观：金色印花。"
-    }
-  ]
+  "order": 19
 }

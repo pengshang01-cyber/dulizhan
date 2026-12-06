@@ -2,14 +2,25 @@
   "sku": "TODO_SKU_STAR_FLUTED_PUDDING_CUPS",
   "slug": "star-fluted-pudding-cups",
   "category": "tulip-shaped-baking-cups.json",
-  "title": {
-    "en": "Star-Fluted Pudding Cups",
-    "zh": "星纹布丁杯"
-  },
+  "title": { "en": "Star-Fluted Pudding Cups", "zh": "星纹布丁杯" },
   "summary": {
     "en": "The fluted profile gives an individual pudding or dessert a star-like outline in the display. Choose the size for the portion and compare the visible finish around the top edge.",
     "zh": "星纹布丁杯以起伏的杯壁围出星纹轮廓，可用于单份布丁或其他甜点。按份量挑大小，再看成品周围露出的杯沿效果。"
   },
+  "buyerPoints": [
+    {
+      "en": "Material: PET-coated paper, 220 g/m².",
+      "zh": "材料：PET 淋膜纸，220 g/m²。"
+    },
+    {
+      "en": "Base diameter: 45–75 mm.",
+      "zh": "底径：45–75 mm。"
+    },
+    {
+      "en": "Colors include Gold, Silver, Dark brown, Turquoise, Pink.",
+      "zh": "颜色可选金色、银色、深棕色、蓝绿色、粉色。"
+    }
+  ],
   "images": [
     {
       "image": "../../assets/images/products/star-fluted-pudding-cups-01.webp",
@@ -33,30 +44,18 @@
       }
     }
   ],
-  "material": {
-    "en": "PET-coated paper",
-    "zh": "PET 淋膜纸"
-  },
+  "material": { "en": "PET-coated paper", "zh": "PET 淋膜纸" },
   "gsm": 220,
   "sizes": [
     {
-      "name": {
-        "en": "Small",
-        "zh": "小号"
-      },
+      "name": { "en": "Small", "zh": "小号" },
       "baseDiameterMm": 45,
       "heightMm": 32,
       "shape": "round",
-      "material": {
-        "en": "PET-coated paper",
-        "zh": "PET 淋膜纸"
-      },
+      "material": { "en": "PET-coated paper", "zh": "PET 淋膜纸" },
       "packages": [
         {
-          "packaging": {
-            "en": "50 pcs / OPP bag",
-            "zh": "50 只 / OPP 袋"
-          },
+          "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
           "cartonLoading": {
             "en": "50 pcs × 100 packs",
             "zh": "50 只 × 100 条"
@@ -71,23 +70,14 @@
       "paperWeight": 220
     },
     {
-      "name": {
-        "en": "Medium",
-        "zh": "中号"
-      },
+      "name": { "en": "Medium", "zh": "中号" },
       "baseDiameterMm": 50,
       "heightMm": 32,
       "shape": "round",
-      "material": {
-        "en": "PET-coated paper",
-        "zh": "PET 淋膜纸"
-      },
+      "material": { "en": "PET-coated paper", "zh": "PET 淋膜纸" },
       "packages": [
         {
-          "packaging": {
-            "en": "50 pcs / OPP bag",
-            "zh": "50 只 / OPP 袋"
-          },
+          "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
           "cartonLoading": {
             "en": "50 pcs × 100 packs",
             "zh": "50 只 × 100 条"
@@ -98,80 +88,29 @@
       "paperWeight": 220
     },
     {
-      "name": {
-        "en": "Large",
-        "zh": "大号"
-      },
+      "name": { "en": "Large", "zh": "大号" },
       "baseDiameterMm": 75,
       "heightMm": 45,
       "shape": "round",
-      "material": {
-        "en": "PET-coated paper",
-        "zh": "PET 淋膜纸"
-      },
+      "material": { "en": "PET-coated paper", "zh": "PET 淋膜纸" },
       "packages": [
-        {
-          "packaging": {
-            "en": "50 pcs / OPP bag",
-            "zh": "50 只 / OPP 袋"
-          }
-        }
+        { "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" } }
       ],
       "hasLid": false,
       "paperWeight": 220
     }
   ],
   "colors": [
-    {
-      "en": "Gold",
-      "zh": "金色",
-      "swatch": "#c6a244"
-    },
-    {
-      "en": "Silver",
-      "zh": "银色",
-      "swatch": "#c0c5ca"
-    },
-    {
-      "en": "Dark brown",
-      "zh": "深棕色",
-      "swatch": "#4b352d"
-    },
-    {
-      "en": "Turquoise",
-      "zh": "蓝绿色",
-      "swatch": "#4fb5b7"
-    },
-    {
-      "en": "Pink",
-      "zh": "粉色",
-      "swatch": "#d591a8"
-    },
-    {
-      "en": "Lavender",
-      "zh": "浅紫色",
-      "swatch": "#b5a1cb"
-    },
-    {
-      "en": "White",
-      "zh": "白色",
-      "swatch": "#ffffff"
-    },
-    {
-      "en": "Yellow-green",
-      "zh": "黄绿色",
-      "swatch": "#aeb63a"
-    },
-    {
-      "en": "Green",
-      "zh": "绿色",
-      "swatch": "#6a9a4b"
-    },
-    {
-      "en": "Red",
-      "zh": "红色",
-      "swatch": "#c33938"
-    }
+    { "en": "Gold", "zh": "金色", "swatch": "#c6a244" },
+    { "en": "Silver", "zh": "银色", "swatch": "#c0c5ca" },
+    { "en": "Dark brown", "zh": "深棕色", "swatch": "#4b352d" },
+    { "en": "Turquoise", "zh": "蓝绿色", "swatch": "#4fb5b7" },
+    { "en": "Pink", "zh": "粉色", "swatch": "#d591a8" },
+    { "en": "Lavender", "zh": "浅紫色", "swatch": "#b5a1cb" },
+    { "en": "White", "zh": "白色", "swatch": "#ffffff" },
+    { "en": "Yellow-green", "zh": "黄绿色", "swatch": "#aeb63a" },
+    { "en": "Green", "zh": "绿色", "swatch": "#6a9a4b" },
+    { "en": "Red", "zh": "红色", "swatch": "#c33938" }
   ],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
@@ -184,19 +123,5 @@
     "zh": "星纹布丁杯以起伏的杯壁围出星纹轮廓，可用于单份布丁或其他甜点。按份量挑大小，再看成品周围露出的杯沿效果。"
   },
   "featured": false,
-  "order": 44,
-  "buyerPoints": [
-    {
-      "en": "Material: PET-coated paper, 220 g/m².",
-      "zh": "材料：PET 淋膜纸，220 g/m²。"
-    },
-    {
-      "en": "Base diameter: 45–75 mm.",
-      "zh": "底径：45–75 mm。"
-    },
-    {
-      "en": "Colors include Gold, Silver, Dark brown, Turquoise, Pink.",
-      "zh": "颜色可选金色、银色、深棕色、蓝绿色、粉色。"
-    }
-  ]
+  "order": 44
 }

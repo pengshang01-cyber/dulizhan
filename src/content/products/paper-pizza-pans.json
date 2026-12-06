@@ -2,14 +2,29 @@
   "sku": "TODO_SKU_PAPER_PIZZA_PANS",
   "slug": "paper-pizza-pans",
   "category": "paper-baking-molds.json",
-  "title": {
-    "en": "Paper Pizza Pans",
-    "zh": "纸质披萨盘"
-  },
+  "title": { "en": "Paper Pizza Pans", "zh": "纸质披萨盘" },
   "summary": {
     "en": "A shallow round paper pan follows the outline of an individual pizza. Match the pizza base to the flat part of the pan, then check the outer edge against the box.",
     "zh": "纸质披萨盘的圆形浅盘适合单份披萨。先让饼底与盘底相配，再用盘的外沿尺寸核对外盒。"
   },
+  "buyerPoints": [
+    {
+      "en": "Material: PET-coated paper, 110 g/m².",
+      "zh": "材料：PET 淋膜纸，110 g/m²。"
+    },
+    {
+      "en": "Base diameter: 115–200 mm.",
+      "zh": "底径：115–200 mm。"
+    },
+    {
+      "en": "Colors include Natural kraft, White with print.",
+      "zh": "颜色可选本色、白底印花。"
+    },
+    {
+      "en": "Finish options shown: plain, printed.",
+      "zh": "样品外观：素色、印花。"
+    }
+  ],
   "images": [
     {
       "image": "../../assets/images/products/paper-pizza-pans-m16-photo.webp",
@@ -42,24 +57,15 @@
       "scene": "closeup"
     }
   ],
-  "material": {
-    "en": "PET-coated paper",
-    "zh": "PET 淋膜纸"
-  },
+  "material": { "en": "PET-coated paper", "zh": "PET 淋膜纸" },
   "gsm": 110,
   "sizes": [
     {
-      "name": {
-        "en": "4 in",
-        "zh": "4 英寸"
-      },
+      "name": { "en": "4 in", "zh": "4 英寸" },
       "baseDiameterMm": 115,
       "heightMm": 25,
       "shape": "round",
-      "material": {
-        "en": "PET-coated paper",
-        "zh": "PET 淋膜纸"
-      },
+      "material": { "en": "PET-coated paper", "zh": "PET 淋膜纸" },
       "packages": [
         {
           "packaging": {
@@ -90,14 +96,8 @@
           "cartonSpec": "67 × 43 × 29"
         },
         {
-          "packaging": {
-            "en": "50 pcs / shrink wrap",
-            "zh": "50 只 / 收缩膜"
-          },
-          "cartonLoading": {
-            "en": "50 pcs × 80 packs",
-            "zh": "50 只 × 80 条"
-          },
+          "packaging": { "en": "50 pcs / shrink wrap", "zh": "50 只 / 收缩膜" },
+          "cartonLoading": { "en": "50 pcs × 80 packs", "zh": "50 只 × 80 条" },
           "packWeight": "103 g",
           "packSize": "14 × 14 × 6.5 cm",
           "cartonWeight": "9.5 kg",
@@ -108,17 +108,11 @@
       "paperWeight": 110
     },
     {
-      "name": {
-        "en": "6 in",
-        "zh": "6 英寸"
-      },
+      "name": { "en": "6 in", "zh": "6 英寸" },
       "baseDiameterMm": 140,
       "heightMm": 20,
       "shape": "round",
-      "material": {
-        "en": "PET-coated paper",
-        "zh": "PET 淋膜纸"
-      },
+      "material": { "en": "PET-coated paper", "zh": "PET 淋膜纸" },
       "packages": [
         {
           "packaging": {
@@ -149,14 +143,8 @@
           "cartonSpec": "76 × 40 × 31"
         },
         {
-          "packaging": {
-            "en": "50 pcs / shrink wrap",
-            "zh": "50 只 / 收缩膜"
-          },
-          "cartonLoading": {
-            "en": "50 pcs × 80 packs",
-            "zh": "50 只 × 80 条"
-          },
+          "packaging": { "en": "50 pcs / shrink wrap", "zh": "50 只 / 收缩膜" },
+          "cartonLoading": { "en": "50 pcs × 80 packs", "zh": "50 只 × 80 条" },
           "packWeight": "128 g",
           "packSize": "15 × 15 × 5.5 cm",
           "cartonWeight": "11.4 kg",
@@ -167,17 +155,11 @@
       "paperWeight": 110
     },
     {
-      "name": {
-        "en": "7 in",
-        "zh": "7 英寸"
-      },
+      "name": { "en": "7 in", "zh": "7 英寸" },
       "baseDiameterMm": 160,
       "heightMm": 25,
       "shape": "round",
-      "material": {
-        "en": "PET-coated paper",
-        "zh": "PET 淋膜纸"
-      },
+      "material": { "en": "PET-coated paper", "zh": "PET 淋膜纸" },
       "packages": [
         {
           "packaging": {
@@ -208,14 +190,8 @@
           "cartonSpec": "67.5 × 35 × 33 cm"
         },
         {
-          "packaging": {
-            "en": "50 pcs / shrink wrap",
-            "zh": "50 只 / 收缩膜"
-          },
-          "cartonLoading": {
-            "en": "50 pcs × 80 packs",
-            "zh": "50 只 × 80 条"
-          },
+          "packaging": { "en": "50 pcs / shrink wrap", "zh": "50 只 / 收缩膜" },
+          "cartonLoading": { "en": "50 pcs × 80 packs", "zh": "50 只 × 80 条" },
           "packWeight": "170 g",
           "packSize": "16.5 × 16.5 × 5.5 cm",
           "cartonWeight": "8.2 kg",
@@ -226,17 +202,11 @@
       "paperWeight": 110
     },
     {
-      "name": {
-        "en": "8 in",
-        "zh": "8 英寸"
-      },
+      "name": { "en": "8 in", "zh": "8 英寸" },
       "baseDiameterMm": 200,
       "heightMm": 25,
       "shape": "round",
-      "material": {
-        "en": "PET-coated paper",
-        "zh": "PET 淋膜纸"
-      },
+      "material": { "en": "PET-coated paper", "zh": "PET 淋膜纸" },
       "packages": [
         {
           "packaging": {
@@ -267,14 +237,8 @@
           "cartonSpec": "75 × 44 × 31"
         },
         {
-          "packaging": {
-            "en": "50 pcs / shrink wrap",
-            "zh": "50 只 / 收缩膜"
-          },
-          "cartonLoading": {
-            "en": "50 pcs × 80 packs",
-            "zh": "50 只 × 80 条"
-          },
+          "packaging": { "en": "50 pcs / shrink wrap", "zh": "50 只 / 收缩膜" },
+          "cartonLoading": { "en": "50 pcs × 80 packs", "zh": "50 只 × 80 条" },
           "packWeight": "265 g",
           "packSize": "22.5 × 22.5 × 5 cm",
           "cartonWeight": "11.4 kg",
@@ -286,26 +250,12 @@
     }
   ],
   "colors": [
-    {
-      "en": "Natural kraft",
-      "zh": "本色",
-      "swatch": "#be9b70"
-    },
-    {
-      "en": "White with print",
-      "zh": "白底印花",
-      "swatch": "#f5f1eb"
-    }
+    { "en": "Natural kraft", "zh": "本色", "swatch": "#be9b70" },
+    { "en": "White with print", "zh": "白底印花", "swatch": "#f5f1eb" }
   ],
   "patterns": [
-    {
-      "en": "Plain",
-      "zh": "素色"
-    },
-    {
-      "en": "Printed",
-      "zh": "印花"
-    }
+    { "en": "Plain", "zh": "素色" },
+    { "en": "Printed", "zh": "印花" }
   ],
   "customizable": "TODO_CUSTOMIZABLE",
   "seoTitle": {
@@ -317,23 +267,5 @@
     "zh": "纸质披萨盘的圆形浅盘适合单份披萨。先让饼底与盘底相配，再用盘的外沿尺寸核对外盒。"
   },
   "featured": false,
-  "order": 43,
-  "buyerPoints": [
-    {
-      "en": "Material: PET-coated paper, 110 g/m².",
-      "zh": "材料：PET 淋膜纸，110 g/m²。"
-    },
-    {
-      "en": "Base diameter: 115–200 mm.",
-      "zh": "底径：115–200 mm。"
-    },
-    {
-      "en": "Colors include Natural kraft, White with print.",
-      "zh": "颜色可选本色、白底印花。"
-    },
-    {
-      "en": "Finish options shown: plain, printed.",
-      "zh": "样品外观：素色、印花。"
-    }
-  ]
+  "order": 43
 }

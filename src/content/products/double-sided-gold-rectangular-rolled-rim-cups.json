@@ -10,6 +10,20 @@
     "en": "The long footprint suits a small loaf or bar, with a rolled rim framing the opening. Gold is visible on the inside and the outside of this rectangular cup.",
     "zh": "双面金长方形卷口杯可盛小条蛋糕或条状点心，开口四周有卷边。杯内和杯外都能看到金色。"
   },
+  "buyerPoints": [
+    {
+      "en": "Material: Double-sided gold PET-coated paper, 110 g/m².",
+      "zh": "材料：双面金 PET 淋膜纸，110 g/m²。"
+    },
+    {
+      "en": "Base length: 80 mm.",
+      "zh": "底部长：80 mm。"
+    },
+    {
+      "en": "Colors include Gold.",
+      "zh": "颜色可选金色。"
+    }
+  ],
   "images": [
     {
       "image": "../../assets/images/products/double-sided-gold-rectangular-rolled-rim-cups-01.webp",
@@ -57,10 +71,7 @@
   "gsm": 110,
   "sizes": [
     {
-      "name": {
-        "en": "80×40×40 mm",
-        "zh": "80×40×40 mm"
-      },
+      "name": { "en": "80×40×40 mm", "zh": "80×40×40 mm" },
       "heightMm": 40,
       "shape": "rectangular",
       "baseLengthMm": 80,
@@ -73,14 +84,8 @@
       },
       "packages": [
         {
-          "packaging": {
-            "en": "50 pcs / OPP bag",
-            "zh": "50 只 / OPP 袋"
-          },
-          "cartonLoading": {
-            "en": "50 pcs × 60 packs",
-            "zh": "50 只 × 60 条"
-          },
+          "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
+          "cartonLoading": { "en": "50 pcs × 60 packs", "zh": "50 只 × 60 条" },
           "packSize": "11 × 6 × 20 cm",
           "cartonSpec": "57 × 37 × 42"
         }
@@ -91,16 +96,10 @@
         "baseLengthMm": 110,
         "baseWidthMm": 65,
         "heightMm": 25,
-        "material": {
-          "en": "PET",
-          "zh": "PET"
-        },
+        "material": { "en": "PET", "zh": "PET" },
         "packages": [
           {
-            "packaging": {
-              "en": "50 pcs / OPP bag",
-              "zh": "50 只 / OPP 袋"
-            },
+            "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
             "cartonLoading": {
               "en": "50 pcs × 60 packs",
               "zh": "50 只 × 60 条"
@@ -115,13 +114,7 @@
       "paperWeight": 110
     }
   ],
-  "colors": [
-    {
-      "en": "Gold",
-      "zh": "金色",
-      "swatch": "#c6a244"
-    }
-  ],
+  "colors": [{ "en": "Gold", "zh": "金色", "swatch": "#c6a244" }],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
   "seoTitle": {
@@ -133,19 +126,5 @@
     "zh": "双面金长方形卷口杯可盛小条蛋糕或条状点心，开口四周有卷边。杯内和杯外都能看到金色。"
   },
   "featured": false,
-  "order": 24,
-  "buyerPoints": [
-    {
-      "en": "Material: Double-sided gold PET-coated paper, 110 g/m².",
-      "zh": "材料：双面金 PET 淋膜纸，110 g/m²。"
-    },
-    {
-      "en": "Base length: 80 mm.",
-      "zh": "底部长：80 mm。"
-    },
-    {
-      "en": "Colors include Gold.",
-      "zh": "颜色可选金色。"
-    }
-  ]
+  "order": 24
 }

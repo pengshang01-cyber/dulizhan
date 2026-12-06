@@ -2,14 +2,25 @@
   "sku": "TODO_SKU_GREASEPROOF_CUPCAKE_LINERS",
   "slug": "greaseproof-cupcake-liners",
   "category": "cupcake-liners.json",
-  "title": {
-    "en": "Greaseproof Cupcake Liners",
-    "zh": "防油蛋糕纸托"
-  },
+  "title": { "en": "Greaseproof Cupcake Liners", "zh": "防油蛋糕纸托" },
   "summary": {
     "en": "These pleated greaseproof liners sit inside the wells of a cupcake pan. For a repeat order, compare the bottom diameter and the side height as well as the flat-paper size.",
     "zh": "这款防油蛋糕纸托可放进连模的模孔，用于单只纸杯蛋糕。复购时同时核对底径、侧壁高度和纸片展开尺寸。"
   },
+  "buyerPoints": [
+    {
+      "en": "Material: Greaseproof paper, 40 g/m².",
+      "zh": "材料：防油纸，40 g/m²。"
+    },
+    {
+      "en": "Base diameter: 25–50 mm.",
+      "zh": "底径：25–50 mm。"
+    },
+    {
+      "en": "Colors include Natural kraft, White, Black, Yellow, Pink.",
+      "zh": "颜色可选本色、白色、黑色、黄色、粉色。"
+    }
+  ],
   "images": [
     {
       "image": "../../assets/images/products/greaseproof-cupcake-liners-01.webp",
@@ -26,167 +37,92 @@
       }
     }
   ],
-  "material": {
-    "en": "Greaseproof paper",
-    "zh": "防油纸"
-  },
+  "material": { "en": "Greaseproof paper", "zh": "防油纸" },
   "gsm": 40,
   "sizes": [
     {
-      "name": {
-        "en": "6 cm blank",
-        "zh": "6 cm 展开规格"
-      },
+      "name": { "en": "6 cm blank", "zh": "6 cm 展开规格" },
       "baseDiameterMm": 25,
       "heightMm": 17.5,
       "shape": "round"
     },
     {
-      "name": {
-        "en": "6.5 cm blank",
-        "zh": "6.5 cm 展开规格"
-      },
+      "name": { "en": "6.5 cm blank", "zh": "6.5 cm 展开规格" },
       "baseDiameterMm": 25,
       "heightMm": 20,
       "shape": "round"
     },
     {
-      "name": {
-        "en": "7 cm blank",
-        "zh": "7 cm 展开规格"
-      },
+      "name": { "en": "7 cm blank", "zh": "7 cm 展开规格" },
       "baseDiameterMm": 35,
       "heightMm": 17.5,
       "shape": "round"
     },
     {
-      "name": {
-        "en": "7.5 cm blank",
-        "zh": "7.5 cm 展开规格"
-      },
+      "name": { "en": "7.5 cm blank", "zh": "7.5 cm 展开规格" },
       "baseDiameterMm": 35,
       "heightMm": 20,
       "shape": "round"
     },
     {
-      "name": {
-        "en": "8 cm blank",
-        "zh": "8 cm 展开规格"
-      },
+      "name": { "en": "8 cm blank", "zh": "8 cm 展开规格" },
       "baseDiameterMm": 35,
       "heightMm": 22.5,
       "shape": "round"
     },
     {
-      "name": {
-        "en": "9 cm blank",
-        "zh": "9 cm 展开规格"
-      },
+      "name": { "en": "9 cm blank", "zh": "9 cm 展开规格" },
       "baseDiameterMm": 40,
       "heightMm": 25,
       "shape": "round"
     },
     {
-      "name": {
-        "en": "10 cm blank",
-        "zh": "10 cm 展开规格"
-      },
+      "name": { "en": "10 cm blank", "zh": "10 cm 展开规格" },
       "baseDiameterMm": 45,
       "heightMm": 27.5,
       "shape": "round"
     },
     {
-      "name": {
-        "en": "10.5 cm blank",
-        "zh": "10.5 cm 展开规格"
-      },
+      "name": { "en": "10.5 cm blank", "zh": "10.5 cm 展开规格" },
       "baseDiameterMm": 45,
       "heightMm": 30,
       "shape": "round"
     },
     {
-      "name": {
-        "en": "11 cm blank",
-        "zh": "11 cm 展开规格"
-      },
+      "name": { "en": "11 cm blank", "zh": "11 cm 展开规格" },
       "baseDiameterMm": 50,
       "heightMm": 30,
       "shape": "round"
     },
     {
-      "name": {
-        "en": "11.5 cm blank",
-        "zh": "11.5 cm 展开规格"
-      },
+      "name": { "en": "11.5 cm blank", "zh": "11.5 cm 展开规格" },
       "baseDiameterMm": 50,
       "heightMm": 32.5,
       "shape": "round"
     },
     {
-      "name": {
-        "en": "12 cm blank",
-        "zh": "12 cm 展开规格"
-      },
+      "name": { "en": "12 cm blank", "zh": "12 cm 展开规格" },
       "baseDiameterMm": 50,
       "heightMm": 35,
       "shape": "round"
     },
     {
-      "name": {
-        "en": "13 cm blank",
-        "zh": "13 cm 展开规格"
-      },
+      "name": { "en": "13 cm blank", "zh": "13 cm 展开规格" },
       "baseDiameterMm": 50,
       "heightMm": 40,
       "shape": "round"
     }
   ],
   "colors": [
-    {
-      "en": "Natural kraft",
-      "zh": "本色",
-      "swatch": "#be9b70"
-    },
-    {
-      "en": "White",
-      "zh": "白色",
-      "swatch": "#ffffff"
-    },
-    {
-      "en": "Black",
-      "zh": "黑色",
-      "swatch": "#28252a"
-    },
-    {
-      "en": "Yellow",
-      "zh": "黄色",
-      "swatch": "#d9b631"
-    },
-    {
-      "en": "Pink",
-      "zh": "粉色",
-      "swatch": "#d591a8"
-    },
-    {
-      "en": "Blue",
-      "zh": "蓝色",
-      "swatch": "#438eae"
-    },
-    {
-      "en": "Red",
-      "zh": "红色",
-      "swatch": "#c33938"
-    },
-    {
-      "en": "Green",
-      "zh": "绿色",
-      "swatch": "#6a9a4b"
-    },
-    {
-      "en": "Orange",
-      "zh": "橙色",
-      "swatch": "#d78232"
-    }
+    { "en": "Natural kraft", "zh": "本色", "swatch": "#be9b70" },
+    { "en": "White", "zh": "白色", "swatch": "#ffffff" },
+    { "en": "Black", "zh": "黑色", "swatch": "#28252a" },
+    { "en": "Yellow", "zh": "黄色", "swatch": "#d9b631" },
+    { "en": "Pink", "zh": "粉色", "swatch": "#d591a8" },
+    { "en": "Blue", "zh": "蓝色", "swatch": "#438eae" },
+    { "en": "Red", "zh": "红色", "swatch": "#c33938" },
+    { "en": "Green", "zh": "绿色", "swatch": "#6a9a4b" },
+    { "en": "Orange", "zh": "橙色", "swatch": "#d78232" }
   ],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
@@ -203,19 +139,5 @@
     "zh": "这款防油蛋糕纸托可放进连模的模孔，用于单只纸杯蛋糕。复购时同时核对底径、侧壁高度和纸片展开尺寸。"
   },
   "featured": false,
-  "order": 75,
-  "buyerPoints": [
-    {
-      "en": "Material: Greaseproof paper, 40 g/m².",
-      "zh": "材料：防油纸，40 g/m²。"
-    },
-    {
-      "en": "Base diameter: 25–50 mm.",
-      "zh": "底径：25–50 mm。"
-    },
-    {
-      "en": "Colors include Natural kraft, White, Black, Yellow, Pink.",
-      "zh": "颜色可选本色、白色、黑色、黄色、粉色。"
-    }
-  ]
+  "order": 75
 }

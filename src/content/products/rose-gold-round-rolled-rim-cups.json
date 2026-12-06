@@ -10,6 +10,20 @@
     "en": "The single-sided rose-gold finish adds a warm metallic face to a round dessert cup. Examine both faces of a sample under display lighting when coordinating it with other packaging.",
     "zh": "单面玫瑰金卷口杯给圆形甜点配上暖色金属纸面。要与其他包装配色时，可在实际陈列光线下分别看样杯两面。"
   },
+  "buyerPoints": [
+    {
+      "en": "Material: Single-sided rose-gold PET-coated paper, 110 g/m².",
+      "zh": "材料：单面玫瑰金 PET 淋膜纸，110 g/m²。"
+    },
+    {
+      "en": "Send the base and opening sizes you need to check the fit before ordering.",
+      "zh": "请把所需底部和开口尺寸发来，订购前可先核对是否合适。"
+    },
+    {
+      "en": "Colors include Rose gold.",
+      "zh": "颜色可选玫瑰金。"
+    }
+  ],
   "images": [
     {
       "image": "../../assets/images/products/rose-gold-round-rolled-rim-cups-01.webp",
@@ -31,21 +45,8 @@
     "zh": "单面玫瑰金 PET 淋膜纸"
   },
   "gsm": 110,
-  "sizes": [
-    {
-      "name": {
-        "en": "TODO_SIZE_NAME",
-        "zh": ""
-      }
-    }
-  ],
-  "colors": [
-    {
-      "en": "Rose gold",
-      "zh": "玫瑰金",
-      "swatch": "#c58591"
-    }
-  ],
+  "sizes": [{ "name": { "en": "TODO_SIZE_NAME", "zh": "" } }],
+  "colors": [{ "en": "Rose gold", "zh": "玫瑰金", "swatch": "#c58591" }],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
   "seoTitle": {
@@ -57,19 +58,5 @@
     "zh": "单面玫瑰金卷口杯给圆形甜点配上暖色金属纸面。要与其他包装配色时，可在实际陈列光线下分别看样杯两面。"
   },
   "featured": false,
-  "order": 29,
-  "buyerPoints": [
-    {
-      "en": "Material: Single-sided rose-gold PET-coated paper, 110 g/m².",
-      "zh": "材料：单面玫瑰金 PET 淋膜纸，110 g/m²。"
-    },
-    {
-      "en": "Send the base and opening sizes you need to check the fit before ordering.",
-      "zh": "请把所需底部和开口尺寸发来，订购前可先核对是否合适。"
-    },
-    {
-      "en": "Colors include Rose gold.",
-      "zh": "颜色可选玫瑰金。"
-    }
-  ]
+  "order": 29
 }

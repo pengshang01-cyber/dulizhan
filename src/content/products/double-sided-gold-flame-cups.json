@@ -10,6 +10,20 @@
     "en": "The pointed rim of this flame cup sits above a dessert, with gold visible on both faces of the paper. Check the height to the tips when choosing a box for the finished portion.",
     "zh": "双面金火焰杯的尖形杯沿围在点心四周，纸面内外都呈金色。装盒时除了看杯底，也要量到杯尖的最高处。"
   },
+  "buyerPoints": [
+    {
+      "en": "Material: Double-sided gold PET-coated paper, 110 g/m².",
+      "zh": "材料：双面金 PET 淋膜纸，110 g/m²。"
+    },
+    {
+      "en": "Base diameter: 50 mm.",
+      "zh": "底径：50 mm。"
+    },
+    {
+      "en": "Colors include Gold.",
+      "zh": "颜色可选金色。"
+    }
+  ],
   "images": [
     {
       "image": "../../assets/images/products/double-sided-gold-flame-cups-01.webp",
@@ -41,10 +55,7 @@
   "gsm": 110,
   "sizes": [
     {
-      "name": {
-        "en": "140",
-        "zh": "140"
-      },
+      "name": { "en": "140", "zh": "140" },
       "baseDiameterMm": 50,
       "shape": "shaped",
       "lowHeightMm": 47,
@@ -56,14 +67,8 @@
       "unitWeight": "2.1 g",
       "packages": [
         {
-          "packaging": {
-            "en": "50 pcs / OPP bag",
-            "zh": "50 只 / OPP 袋"
-          },
-          "cartonLoading": {
-            "en": "50 pcs × 60 packs",
-            "zh": "50 只 × 60 条"
-          },
+          "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
+          "cartonLoading": { "en": "50 pcs × 60 packs", "zh": "50 只 × 60 条" },
           "packWeight": "116 g",
           "packSize": "7.5 × 7.5 × 19 cm",
           "cartonWeight": "7.95 kg",
@@ -74,13 +79,7 @@
       "paperWeight": 110
     }
   ],
-  "colors": [
-    {
-      "en": "Gold",
-      "zh": "金色",
-      "swatch": "#c6a244"
-    }
-  ],
+  "colors": [{ "en": "Gold", "zh": "金色", "swatch": "#c6a244" }],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
   "seoTitle": {
@@ -92,19 +91,5 @@
     "zh": "双面金火焰杯的尖形杯沿围在点心四周，纸面内外都呈金色。装盒时除了看杯底，也要量到杯尖的最高处。"
   },
   "featured": false,
-  "order": 60,
-  "buyerPoints": [
-    {
-      "en": "Material: Double-sided gold PET-coated paper, 110 g/m².",
-      "zh": "材料：双面金 PET 淋膜纸，110 g/m²。"
-    },
-    {
-      "en": "Base diameter: 50 mm.",
-      "zh": "底径：50 mm。"
-    },
-    {
-      "en": "Colors include Gold.",
-      "zh": "颜色可选金色。"
-    }
-  ]
+  "order": 60
 }

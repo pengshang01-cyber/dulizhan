@@ -10,6 +10,24 @@
     "en": "Four flat sides alternate with folded corners on this square PET-coated cup. A square dessert can sit inside the base while the outer faces display the selected pattern.",
     "zh": "PET 淋膜正方形纸杯的四条平边由转角折面连接，适合方块糕点。花色会展示在外壁上，可用成形样杯核对转角效果。"
   },
+  "buyerPoints": [
+    {
+      "en": "Material: PET-coated paper, 110 g/m².",
+      "zh": "材料：PET 淋膜纸，110 g/m²。"
+    },
+    {
+      "en": "Height: 25–30 mm.",
+      "zh": "成形高度：25–30 mm。"
+    },
+    {
+      "en": "Colors include Natural kraft, White with print.",
+      "zh": "颜色可选本色、白底印花。"
+    },
+    {
+      "en": "Custom printing is available. Send your artwork and the size you need.",
+      "zh": "支持定制。询价时请附图稿和所需规格。"
+    }
+  ],
   "images": [
     {
       "image": "../../assets/images/products/pet-coated-square-cups-green-white-flowers-m32.webp",
@@ -195,23 +213,5 @@
   },
   "featured": false,
   "order": 53,
-  "photoFirst": true,
-  "buyerPoints": [
-    {
-      "en": "Material: PET-coated paper, 110 g/m².",
-      "zh": "材料：PET 淋膜纸，110 g/m²。"
-    },
-    {
-      "en": "Height: 25–30 mm.",
-      "zh": "成形高度：25–30 mm。"
-    },
-    {
-      "en": "Colors include Natural kraft, White with print.",
-      "zh": "颜色可选本色、白底印花。"
-    },
-    {
-      "en": "Custom printing is available. Send your artwork and the size you need.",
-      "zh": "支持定制。询价时请附图稿和所需规格。"
-    }
-  ]
+  "photoFirst": true
 }

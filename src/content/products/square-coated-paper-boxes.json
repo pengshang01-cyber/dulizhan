@@ -2,14 +2,25 @@
   "sku": "TODO_SKU_SQUARE_COATED_PAPER_BOXES",
   "slug": "square-coated-paper-boxes",
   "category": "cake-boxes.json",
-  "title": {
-    "en": "Square Coated Paper Cake Boxes",
-    "zh": "正方形淋膜纸盒"
-  },
+  "title": { "en": "Square Coated Paper Cake Boxes", "zh": "正方形淋膜纸盒" },
   "summary": {
     "en": "A square coated-paper box uses similar space in both directions for square or round portions. Select the box format before choosing a lid for the set.",
     "zh": "正方形淋膜纸盒的长宽占位接近，可按方形或圆形食品选盒。先定盒身规格，再选择相配的盖子。"
   },
+  "buyerPoints": [
+    {
+      "en": "Material: PE-coated bamboo-pulp or kraft paper, 230 g/m².",
+      "zh": "材料：竹浆 / 牛皮 PE 淋膜纸，230 g/m²。"
+    },
+    {
+      "en": "Base length: 65–95 mm.",
+      "zh": "底部长：65–95 mm。"
+    },
+    {
+      "en": "Colors include Natural kraft.",
+      "zh": "颜色可选本色。"
+    }
+  ],
   "images": [
     {
       "image": "../../assets/images/products/square-coated-paper-boxes-m16-photo.webp",
@@ -57,10 +68,7 @@
   "gsm": 230,
   "sizes": [
     {
-      "name": {
-        "en": "Mini",
-        "zh": "迷你"
-      },
+      "name": { "en": "Mini", "zh": "迷你" },
       "heightMm": 35,
       "shape": "rectangular",
       "baseLengthMm": 65,
@@ -74,14 +82,8 @@
       "unitWeight": "4.5 g",
       "packages": [
         {
-          "packaging": {
-            "en": "50 pcs / OPP bag",
-            "zh": "50 只 / OPP 袋"
-          },
-          "cartonLoading": {
-            "en": "50 pcs × 60 packs",
-            "zh": "50 只 × 60 条"
-          },
+          "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
+          "cartonLoading": { "en": "50 pcs × 60 packs", "zh": "50 只 × 60 条" },
           "cartonWeight": "15.65 kg",
           "cartonSpec": "52 × 42 × 44"
         }
@@ -92,17 +94,11 @@
         "baseLengthMm": 88,
         "baseWidthMm": 88,
         "heightMm": 25,
-        "material": {
-          "en": "PET",
-          "zh": "PET"
-        },
+        "material": { "en": "PET", "zh": "PET" },
         "unitWeight": "3.3 g",
         "packages": [
           {
-            "packaging": {
-              "en": "50 pcs / OPP bag",
-              "zh": "50 只 / OPP 袋"
-            },
+            "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
             "cartonLoading": {
               "en": "50 pcs × 60 packs",
               "zh": "50 只 × 60 条"
@@ -113,10 +109,7 @@
       "paperWeight": 230
     },
     {
-      "name": {
-        "en": "Large",
-        "zh": "大号"
-      },
+      "name": { "en": "Large", "zh": "大号" },
       "heightMm": 50,
       "shape": "rectangular",
       "baseLengthMm": 95,
@@ -130,14 +123,8 @@
       "unitWeight": "8.7 g",
       "packages": [
         {
-          "packaging": {
-            "en": "50 pcs / OPP bag",
-            "zh": "50 只 / OPP 袋"
-          },
-          "cartonLoading": {
-            "en": "50 pcs × 20 packs",
-            "zh": "50 只 × 20 条"
-          },
+          "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
+          "cartonLoading": { "en": "50 pcs × 20 packs", "zh": "50 只 × 20 条" },
           "packWeight": "611 g",
           "packSize": "16.5 × 12 × 19.5 cm",
           "cartonWeight": "10.45 kg",
@@ -150,17 +137,11 @@
         "baseLengthMm": 133,
         "baseWidthMm": 133,
         "heightMm": 35,
-        "material": {
-          "en": "PET",
-          "zh": "PET"
-        },
+        "material": { "en": "PET", "zh": "PET" },
         "unitWeight": "8.5 g",
         "packages": [
           {
-            "packaging": {
-              "en": "50 pcs / OPP bag",
-              "zh": "50 只 / OPP 袋"
-            },
+            "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
             "cartonLoading": {
               "en": "50 pcs × 20 packs",
               "zh": "50 只 × 20 条"
@@ -175,13 +156,7 @@
       "paperWeight": 230
     }
   ],
-  "colors": [
-    {
-      "en": "Natural kraft",
-      "zh": "本色",
-      "swatch": "#be9b70"
-    }
-  ],
+  "colors": [{ "en": "Natural kraft", "zh": "本色", "swatch": "#be9b70" }],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
   "seoTitle": {
@@ -193,19 +168,5 @@
     "zh": "正方形淋膜纸盒的长宽占位接近，可按方形或圆形食品选盒。先定盒身规格，再选择相配的盖子。"
   },
   "featured": false,
-  "order": 90,
-  "buyerPoints": [
-    {
-      "en": "Material: PE-coated bamboo-pulp or kraft paper, 230 g/m².",
-      "zh": "材料：竹浆 / 牛皮 PE 淋膜纸，230 g/m²。"
-    },
-    {
-      "en": "Base length: 65–95 mm.",
-      "zh": "底部长：65–95 mm。"
-    },
-    {
-      "en": "Colors include Natural kraft.",
-      "zh": "颜色可选本色。"
-    }
-  ]
+  "order": 90
 }

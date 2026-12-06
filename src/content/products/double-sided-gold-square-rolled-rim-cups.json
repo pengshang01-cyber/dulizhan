@@ -10,6 +10,20 @@
     "en": "A square base and rolled top edge frame a brownie or other square portion. Both the inside and the outside show the metallic gold finish.",
     "zh": "双面金正方形卷口杯以方底和卷口围住布朗尼等方块点心。无论从杯内还是杯外看，都能见到金色表面。"
   },
+  "buyerPoints": [
+    {
+      "en": "Material: Double-sided gold PET-coated paper, 110 g/m².",
+      "zh": "材料：双面金 PET 淋膜纸，110 g/m²。"
+    },
+    {
+      "en": "Base length: 65 mm.",
+      "zh": "底部长：65 mm。"
+    },
+    {
+      "en": "Colors include Gold.",
+      "zh": "颜色可选金色。"
+    }
+  ],
   "images": [
     {
       "image": "../../assets/images/products/double-sided-gold-square-rolled-rim-cups-01.webp",
@@ -49,10 +63,7 @@
   "gsm": 110,
   "sizes": [
     {
-      "name": {
-        "en": "65×65×35 mm",
-        "zh": "65×65×35 mm"
-      },
+      "name": { "en": "65×65×35 mm", "zh": "65×65×35 mm" },
       "heightMm": 35,
       "shape": "rectangular",
       "baseLengthMm": 65,
@@ -66,14 +77,8 @@
       "unitWeight": "2.5 g",
       "packages": [
         {
-          "packaging": {
-            "en": "50 pcs / OPP bag",
-            "zh": "50 只 / OPP 袋"
-          },
-          "cartonLoading": {
-            "en": "50 pcs × 60 packs",
-            "zh": "50 只 × 60 条"
-          },
+          "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
+          "cartonLoading": { "en": "50 pcs × 60 packs", "zh": "50 只 × 60 条" },
           "cartonSpec": "52 × 40 × 44"
         }
       ],
@@ -83,17 +88,11 @@
         "baseLengthMm": 88,
         "baseWidthMm": 88,
         "heightMm": 25,
-        "material": {
-          "en": "PET",
-          "zh": "PET"
-        },
+        "material": { "en": "PET", "zh": "PET" },
         "unitWeight": "3.3 g",
         "packages": [
           {
-            "packaging": {
-              "en": "50 pcs / OPP bag",
-              "zh": "50 只 / OPP 袋"
-            },
+            "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
             "cartonLoading": {
               "en": "50 pcs × 60 packs",
               "zh": "50 只 × 60 条"
@@ -105,13 +104,7 @@
       "paperWeight": 110
     }
   ],
-  "colors": [
-    {
-      "en": "Gold",
-      "zh": "金色",
-      "swatch": "#c6a244"
-    }
-  ],
+  "colors": [{ "en": "Gold", "zh": "金色", "swatch": "#c6a244" }],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
   "seoTitle": {
@@ -123,19 +116,5 @@
     "zh": "双面金正方形卷口杯以方底和卷口围住布朗尼等方块点心。无论从杯内还是杯外看，都能见到金色表面。"
   },
   "featured": false,
-  "order": 20,
-  "buyerPoints": [
-    {
-      "en": "Material: Double-sided gold PET-coated paper, 110 g/m².",
-      "zh": "材料：双面金 PET 淋膜纸，110 g/m²。"
-    },
-    {
-      "en": "Base length: 65 mm.",
-      "zh": "底部长：65 mm。"
-    },
-    {
-      "en": "Colors include Gold.",
-      "zh": "颜色可选金色。"
-    }
-  ]
+  "order": 20
 }

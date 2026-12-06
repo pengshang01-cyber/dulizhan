@@ -2,14 +2,25 @@
   "sku": "TODO_SKU_RECTANGULAR_MOLDED_BAKING_CUPS",
   "slug": "rectangular-molded-baking-cups",
   "category": "muffin-molded-cups.json",
-  "title": {
-    "en": "Rectangular Molded Baking Cups",
-    "zh": "长方机制杯"
-  },
+  "title": { "en": "Rectangular Molded Baking Cups", "zh": "长方机制杯" },
   "summary": {
     "en": "A rectangular molded cup suits a small loaf or a line of bite-sized pieces. The long and short edges help distinguish neighbouring sizes that look similar from the side.",
     "zh": "长方机制杯可用于小条蛋糕，或并排放置几块小点心。相邻规格侧面相似时，用杯底长边和短边区分更直观。"
   },
+  "buyerPoints": [
+    {
+      "en": "Material: PE-coated cupstock, 260 g/m².",
+      "zh": "材料：PE 淋膜口杯纸，260 g/m²。"
+    },
+    {
+      "en": "Height: 30–38 mm.",
+      "zh": "成形高度：30–38 mm。"
+    },
+    {
+      "en": "For ordering: the long and short edges help distinguish neighbouring sizes that look similar from the side.",
+      "zh": "配型时可参考：相邻规格侧面相似时，用杯底长边和短边区分更直观。"
+    }
+  ],
   "images": [
     {
       "image": "../../assets/images/products/rectangular-molded-baking-cups-01.webp",
@@ -33,17 +44,11 @@
       }
     }
   ],
-  "material": {
-    "en": "PE-coated cupstock",
-    "zh": "PE 淋膜口杯纸"
-  },
+  "material": { "en": "PE-coated cupstock", "zh": "PE 淋膜口杯纸" },
   "gsm": 260,
   "sizes": [
     {
-      "name": {
-        "en": "Small",
-        "zh": "小号"
-      },
+      "name": { "en": "Small", "zh": "小号" },
       "heightMm": 33,
       "shape": "rectangular",
       "length": 80,
@@ -52,10 +57,7 @@
       "widthUnit": "mm"
     },
     {
-      "name": {
-        "en": "Medium-small",
-        "zh": "中小号"
-      },
+      "name": { "en": "Medium-small", "zh": "中小号" },
       "heightMm": 30,
       "shape": "rectangular",
       "length": 90,
@@ -64,10 +66,7 @@
       "widthUnit": "mm"
     },
     {
-      "name": {
-        "en": "Medium",
-        "zh": "中号"
-      },
+      "name": { "en": "Medium", "zh": "中号" },
       "heightMm": 38,
       "shape": "rectangular",
       "length": 110,
@@ -76,10 +75,7 @@
       "widthUnit": "mm"
     },
     {
-      "name": {
-        "en": "Large",
-        "zh": "大号"
-      },
+      "name": { "en": "Large", "zh": "大号" },
       "heightMm": 38,
       "shape": "rectangular",
       "length": 140,
@@ -105,19 +101,5 @@
   },
   "featured": false,
   "order": 116,
-  "moreColorsOnRequest": true,
-  "buyerPoints": [
-    {
-      "en": "Material: PE-coated cupstock, 260 g/m².",
-      "zh": "材料：PE 淋膜口杯纸，260 g/m²。"
-    },
-    {
-      "en": "Height: 30–38 mm.",
-      "zh": "成形高度：30–38 mm。"
-    },
-    {
-      "en": "For ordering: the long and short edges help distinguish neighbouring sizes that look similar from the side.",
-      "zh": "配型时可参考：相邻规格侧面相似时，用杯底长边和短边区分更直观。"
-    }
-  ]
+  "moreColorsOnRequest": true
 }

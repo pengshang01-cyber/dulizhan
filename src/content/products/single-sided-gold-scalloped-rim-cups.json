@@ -10,6 +10,20 @@
     "en": "A gold inner face is visible inside the scalloped edge of this paper dessert cup. Use a formed sample to compare the outer paper colour with the metallic lining.",
     "zh": "单面金花边杯在波浪形开口内露出金色内壁。把成形杯拿在手里看，更容易区分外壁颜色与金色内面。"
   },
+  "buyerPoints": [
+    {
+      "en": "Material: Single-sided gold PET-coated paper, 110 g/m².",
+      "zh": "材料：单面金 PET 淋膜纸，110 g/m²。"
+    },
+    {
+      "en": "Base diameter: 50 mm.",
+      "zh": "底径：50 mm。"
+    },
+    {
+      "en": "Colors include Gold interior, White exterior, Red exterior, Pink exterior.",
+      "zh": "颜色可选金色内壁、白色外壁、红色外壁、粉色外壁。"
+    }
+  ],
   "images": [
     {
       "image": "../../assets/images/products/single-sided-gold-scalloped-rim-cups-01.webp",
@@ -64,10 +78,7 @@
   "gsm": 110,
   "sizes": [
     {
-      "name": {
-        "en": "5045",
-        "zh": "5045"
-      },
+      "name": { "en": "5045", "zh": "5045" },
       "baseDiameterMm": 50,
       "heightMm": 45,
       "shape": "shaped",
@@ -80,14 +91,8 @@
       "unitWeight": "2.2 g",
       "packages": [
         {
-          "packaging": {
-            "en": "50 pcs / OPP bag",
-            "zh": "50 只 / OPP 袋"
-          },
-          "cartonLoading": {
-            "en": "50 pcs × 60 packs",
-            "zh": "50 只 × 60 条"
-          },
+          "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
+          "cartonLoading": { "en": "50 pcs × 60 packs", "zh": "50 只 × 60 条" },
           "packWeight": "213.5 g",
           "packSize": "8 × 8 × 29.5 cm",
           "cartonWeight": "6.8 kg",
@@ -99,26 +104,10 @@
     }
   ],
   "colors": [
-    {
-      "en": "Gold interior",
-      "zh": "金色内壁",
-      "swatch": "#c6a244"
-    },
-    {
-      "en": "White exterior",
-      "zh": "白色外壁",
-      "swatch": "#ffffff"
-    },
-    {
-      "en": "Red exterior",
-      "zh": "红色外壁",
-      "swatch": "#c33938"
-    },
-    {
-      "en": "Pink exterior",
-      "zh": "粉色外壁",
-      "swatch": "#d591a8"
-    }
+    { "en": "Gold interior", "zh": "金色内壁", "swatch": "#c6a244" },
+    { "en": "White exterior", "zh": "白色外壁", "swatch": "#ffffff" },
+    { "en": "Red exterior", "zh": "红色外壁", "swatch": "#c33938" },
+    { "en": "Pink exterior", "zh": "粉色外壁", "swatch": "#d591a8" }
   ],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
@@ -131,19 +120,5 @@
     "zh": "单面金花边杯在波浪形开口内露出金色内壁。把成形杯拿在手里看，更容易区分外壁颜色与金色内面。"
   },
   "featured": false,
-  "order": 98,
-  "buyerPoints": [
-    {
-      "en": "Material: Single-sided gold PET-coated paper, 110 g/m².",
-      "zh": "材料：单面金 PET 淋膜纸，110 g/m²。"
-    },
-    {
-      "en": "Base diameter: 50 mm.",
-      "zh": "底径：50 mm。"
-    },
-    {
-      "en": "Colors include Gold interior, White exterior, Red exterior, Pink exterior.",
-      "zh": "颜色可选金色内壁、白色外壁、红色外壁、粉色外壁。"
-    }
-  ]
+  "order": 98
 }

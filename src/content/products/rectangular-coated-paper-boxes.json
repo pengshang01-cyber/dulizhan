@@ -10,6 +10,20 @@
     "en": "A coated paper box with a long base suits an oblong bake or a row of small desserts. When ordering the matching lid, give the box size so the rim and skirt can be checked together.",
     "zh": "长方形淋膜纸盒可盛长条糕点或一排小甜点。需要配盖时请同时注明盒身规格，方便核对盒口和盖边。"
   },
+  "buyerPoints": [
+    {
+      "en": "Material: PE-coated bamboo-pulp or kraft paper, 230 g/m².",
+      "zh": "材料：竹浆 / 牛皮 PE 淋膜纸，230 g/m²。"
+    },
+    {
+      "en": "Base length: 128–166 mm.",
+      "zh": "底部长：128–166 mm。"
+    },
+    {
+      "en": "Colors include Natural kraft.",
+      "zh": "颜色可选本色。"
+    }
+  ],
   "images": [
     {
       "image": "../../assets/images/products/m19/rectangular-coated-paper-boxes/three-quarter.webp",
@@ -41,10 +55,7 @@
   "gsm": 230,
   "sizes": [
     {
-      "name": {
-        "en": "Medium",
-        "zh": "中号"
-      },
+      "name": { "en": "Medium", "zh": "中号" },
       "heightMm": 60,
       "shape": "rectangular",
       "baseLengthMm": 166,
@@ -58,14 +69,8 @@
       "unitWeight": "12.1 g",
       "packages": [
         {
-          "packaging": {
-            "en": "50 pcs / OPP bag",
-            "zh": "50 只 / OPP 袋"
-          },
-          "cartonLoading": {
-            "en": "50 pcs × 20 packs",
-            "zh": "50 只 × 20 条"
-          },
+          "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
+          "cartonLoading": { "en": "50 pcs × 20 packs", "zh": "50 只 × 20 条" },
           "cartonWeight": "13.35 kg",
           "cartonSpec": "56 × 45.5 × 39.5"
         }
@@ -78,17 +83,11 @@
         "topLengthMm": 175,
         "topWidthMm": 70,
         "heightMm": 20,
-        "material": {
-          "en": "PET",
-          "zh": "PET"
-        },
+        "material": { "en": "PET", "zh": "PET" },
         "unitWeight": "7.2 g",
         "packages": [
           {
-            "packaging": {
-              "en": "50 pcs / OPP bag",
-              "zh": "50 只 / OPP 袋"
-            },
+            "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
             "cartonLoading": {
               "en": "50 pcs × 20 packs",
               "zh": "50 只 × 20 条"
@@ -99,10 +98,7 @@
       "paperWeight": 230
     },
     {
-      "name": {
-        "en": "Large",
-        "zh": "大号"
-      },
+      "name": { "en": "Large", "zh": "大号" },
       "heightMm": 61,
       "shape": "rectangular",
       "baseLengthMm": 128,
@@ -116,14 +112,8 @@
       "unitWeight": "15.5 g",
       "packages": [
         {
-          "packaging": {
-            "en": "50 pcs / OPP bag",
-            "zh": "50 只 / OPP 袋"
-          },
-          "cartonLoading": {
-            "en": "50 pcs × 20 packs",
-            "zh": "50 只 × 20 条"
-          },
+          "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
+          "cartonLoading": { "en": "50 pcs × 20 packs", "zh": "50 只 × 20 条" },
           "cartonWeight": "13.19 kg",
           "cartonSpec": "56 × 45.5 × 39"
         }
@@ -134,17 +124,11 @@
         "baseLengthMm": 173,
         "baseWidthMm": 120,
         "heightMm": 35,
-        "material": {
-          "en": "PET",
-          "zh": "PET"
-        },
+        "material": { "en": "PET", "zh": "PET" },
         "unitWeight": "9.2 g",
         "packages": [
           {
-            "packaging": {
-              "en": "50 pcs / OPP bag",
-              "zh": "50 只 / OPP 袋"
-            },
+            "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
             "cartonLoading": {
               "en": "50 pcs × 20 packs",
               "zh": "50 只 × 20 条"
@@ -155,13 +139,7 @@
       "paperWeight": 230
     }
   ],
-  "colors": [
-    {
-      "en": "Natural kraft",
-      "zh": "本色",
-      "swatch": "#be9b70"
-    }
-  ],
+  "colors": [{ "en": "Natural kraft", "zh": "本色", "swatch": "#be9b70" }],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
   "seoTitle": {
@@ -173,19 +151,5 @@
     "zh": "长方形淋膜纸盒可盛长条糕点或一排小甜点。需要配盖时请同时注明盒身规格，方便核对盒口和盖边。"
   },
   "featured": false,
-  "order": 91,
-  "buyerPoints": [
-    {
-      "en": "Material: PE-coated bamboo-pulp or kraft paper, 230 g/m².",
-      "zh": "材料：竹浆 / 牛皮 PE 淋膜纸，230 g/m²。"
-    },
-    {
-      "en": "Base length: 128–166 mm.",
-      "zh": "底部长：128–166 mm。"
-    },
-    {
-      "en": "Colors include Natural kraft.",
-      "zh": "颜色可选本色。"
-    }
-  ]
+  "order": 91
 }

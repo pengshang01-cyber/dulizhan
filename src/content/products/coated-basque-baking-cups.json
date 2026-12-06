@@ -2,14 +2,25 @@
   "sku": "TODO_SKU_COATED_BASQUE_BAKING_CUPS",
   "slug": "coated-basque-baking-cups",
   "category": "basque-cheesecake-liners.json",
-  "title": {
-    "en": "Coated Basque Baking Cups",
-    "zh": "巴斯克淋膜纸杯"
-  },
+  "title": { "en": "Coated Basque Baking Cups", "zh": "巴斯克淋膜纸杯" },
   "summary": {
     "en": "A formed PET-coated cup gives a Basque cheesecake its own serving container. Select the listed format and allow room for the top of the finished cake inside its box.",
     "zh": "巴斯克淋膜纸杯可作为单份巴斯克芝士蛋糕的盛装杯。按规格选好杯子后，装盒时还要给成品顶部留出空间。"
   },
+  "buyerPoints": [
+    {
+      "en": "Material: PET-coated paper, 110 g/m².",
+      "zh": "材料：PET 淋膜纸，110 g/m²。"
+    },
+    {
+      "en": "Base diameter: 80 mm.",
+      "zh": "底径：80 mm。"
+    },
+    {
+      "en": "For ordering: select the listed format and allow room for the top of the finished cake inside its box.",
+      "zh": "配型时可参考：按规格选好杯子后，装盒时还要给成品顶部留出空间。"
+    }
+  ],
   "images": [
     {
       "image": "../../assets/images/products/coated-basque-baking-cups-01.webp",
@@ -26,17 +37,11 @@
       }
     }
   ],
-  "material": {
-    "en": "PET-coated paper",
-    "zh": "PET 淋膜纸"
-  },
+  "material": { "en": "PET-coated paper", "zh": "PET 淋膜纸" },
   "gsm": 110,
   "sizes": [
     {
-      "name": {
-        "en": "4 in",
-        "zh": "4 英寸"
-      },
+      "name": { "en": "4 in", "zh": "4 英寸" },
       "baseDiameterMm": 80,
       "heightMm": 50,
       "topDiameterMm": 100,
@@ -55,19 +60,5 @@
     "zh": "巴斯克淋膜纸杯可作为单份巴斯克芝士蛋糕的盛装杯。按规格选好杯子后，装盒时还要给成品顶部留出空间。"
   },
   "featured": false,
-  "order": 36,
-  "buyerPoints": [
-    {
-      "en": "Material: PET-coated paper, 110 g/m².",
-      "zh": "材料：PET 淋膜纸，110 g/m²。"
-    },
-    {
-      "en": "Base diameter: 80 mm.",
-      "zh": "底径：80 mm。"
-    },
-    {
-      "en": "For ordering: select the listed format and allow room for the top of the finished cake inside its box.",
-      "zh": "配型时可参考：按规格选好杯子后，装盒时还要给成品顶部留出空间。"
-    }
-  ]
+  "order": 36
 }

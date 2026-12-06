@@ -10,6 +10,20 @@
     "en": "The shallow proportions of this greaseproof rolled-rim tray suit a flat, round bake. Measure the bottom of the cake and the outside of the rolled edge before choosing its box.",
     "zh": "防油纸圆盘卷口杯的高度较低，适合扁圆糕点。配外盒前先核对糕点底部，再量卷边最外沿。"
   },
+  "buyerPoints": [
+    {
+      "en": "Greaseproof paper is available in 80 / 100 / 120 g/m².",
+      "zh": "防油纸，80 / 100 / 120 g/m² 可选。"
+    },
+    {
+      "en": "Base diameter: 90–150 mm.",
+      "zh": "底径：90–150 mm。"
+    },
+    {
+      "en": "Colors include Natural kraft.",
+      "zh": "颜色可选本色。"
+    }
+  ],
   "images": [
     {
       "image": "../../assets/images/products/greaseproof-round-rolled-rim-trays-01.webp",
@@ -26,17 +40,11 @@
       }
     }
   ],
-  "material": {
-    "en": "Greaseproof paper",
-    "zh": "防油纸"
-  },
+  "material": { "en": "Greaseproof paper", "zh": "防油纸" },
   "gsm": "80 / 100 / 120",
   "sizes": [
     {
-      "name": {
-        "en": "90×25 mm",
-        "zh": "90×25 mm"
-      },
+      "name": { "en": "90×25 mm", "zh": "90×25 mm" },
       "baseDiameterMm": 90,
       "heightMm": 25,
       "topDiameterMm": 111,
@@ -44,10 +52,7 @@
       "paperWeight": "80 / 100 / 120"
     },
     {
-      "name": {
-        "en": "150×35 mm",
-        "zh": "150×35 mm"
-      },
+      "name": { "en": "150×35 mm", "zh": "150×35 mm" },
       "baseDiameterMm": 150,
       "heightMm": 35,
       "topDiameterMm": 175,
@@ -55,13 +60,7 @@
       "paperWeight": "80 / 100 / 120"
     }
   ],
-  "colors": [
-    {
-      "en": "Natural kraft",
-      "zh": "本色",
-      "swatch": "#be9b70"
-    }
-  ],
+  "colors": [{ "en": "Natural kraft", "zh": "本色", "swatch": "#be9b70" }],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
   "packagingDetails": {
@@ -77,19 +76,5 @@
     "zh": "防油纸圆盘卷口杯的高度较低，适合扁圆糕点。配外盒前先核对糕点底部，再量卷边最外沿。"
   },
   "featured": false,
-  "order": 34,
-  "buyerPoints": [
-    {
-      "en": "Greaseproof paper is available in 80 / 100 / 120 g/m².",
-      "zh": "防油纸，80 / 100 / 120 g/m² 可选。"
-    },
-    {
-      "en": "Base diameter: 90–150 mm.",
-      "zh": "底径：90–150 mm。"
-    },
-    {
-      "en": "Colors include Natural kraft.",
-      "zh": "颜色可选本色。"
-    }
-  ]
+  "order": 34
 }

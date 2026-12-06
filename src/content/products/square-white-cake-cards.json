@@ -2,14 +2,25 @@
   "sku": "TODO_SKU_SQUARE_WHITE_CAKE_CARDS",
   "slug": "square-white-cake-cards",
   "category": "cake-boards.json",
-  "title": {
-    "en": "Square White Cake Cards",
-    "zh": "正方形白卡垫"
-  },
+  "title": { "en": "Square White Cake Cards", "zh": "正方形白卡垫" },
   "summary": {
     "en": "This white square card provides a neutral base for an individual dessert or piece of cake. Check the flat area of the portion and the inner width of the destination box together.",
     "zh": "白色方卡垫给单份甜点或蛋糕切件提供素净底面。选型时同时核对点心平底和包装盒的内部宽度。"
   },
+  "buyerPoints": [
+    {
+      "en": "Material: Food-grade white card, 700 g/m².",
+      "zh": "材料：食品级白卡，700 g/m²。"
+    },
+    {
+      "en": "Board length: 90 mm.",
+      "zh": "板长：90 mm。"
+    },
+    {
+      "en": "Colors include White.",
+      "zh": "颜色可选白色。"
+    }
+  ],
   "images": [
     {
       "image": "../../assets/images/products/square-white-cake-cards-m16-photo.webp",
@@ -43,32 +54,20 @@
       "scene": "display"
     }
   ],
-  "material": {
-    "en": "Food-grade white card",
-    "zh": "食品级白卡"
-  },
+  "material": { "en": "Food-grade white card", "zh": "食品级白卡" },
   "gsm": 700,
   "sizes": [
     {
-      "name": {
-        "en": "90×90 mm",
-        "zh": "90×90 mm"
-      },
+      "name": { "en": "90×90 mm", "zh": "90×90 mm" },
       "shape": "sheet",
       "length": 90,
       "width": 90,
       "lengthUnit": "mm",
       "widthUnit": "mm",
-      "material": {
-        "en": "Food-grade white card",
-        "zh": "食品级白卡"
-      },
+      "material": { "en": "Food-grade white card", "zh": "食品级白卡" },
       "packages": [
         {
-          "packaging": {
-            "en": "50 pcs / shrink wrap",
-            "zh": "50 只 / 收缩膜"
-          },
+          "packaging": { "en": "50 pcs / shrink wrap", "zh": "50 只 / 收缩膜" },
           "cartonLoading": {
             "en": "50 pcs × 100 packs",
             "zh": "50 只 × 100 包"
@@ -79,13 +78,7 @@
       "paperWeight": 700
     }
   ],
-  "colors": [
-    {
-      "en": "White",
-      "zh": "白色",
-      "swatch": "#ffffff"
-    }
-  ],
+  "colors": [{ "en": "White", "zh": "白色", "swatch": "#ffffff" }],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
   "seoTitle": {
@@ -97,19 +90,5 @@
     "zh": "白色方卡垫给单份甜点或蛋糕切件提供素净底面。选型时同时核对点心平底和包装盒的内部宽度。"
   },
   "featured": false,
-  "order": 66,
-  "buyerPoints": [
-    {
-      "en": "Material: Food-grade white card, 700 g/m².",
-      "zh": "材料：食品级白卡，700 g/m²。"
-    },
-    {
-      "en": "Board length: 90 mm.",
-      "zh": "板长：90 mm。"
-    },
-    {
-      "en": "Colors include White.",
-      "zh": "颜色可选白色。"
-    }
-  ]
+  "order": 66
 }

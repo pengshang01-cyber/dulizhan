@@ -10,6 +10,20 @@
     "en": "Greaseproof paper forms a narrow rectangular cup with a rolled lip for an oblong dessert. Compare the base and opening separately when matching a cake or takeaway box.",
     "zh": "防油纸长方形卷口杯适合长条甜点，杯口有一圈卷边。配蛋糕或外盒时，分别看底面和开口尺寸。"
   },
+  "buyerPoints": [
+    {
+      "en": "Material: Greaseproof paper, 80 g/m².",
+      "zh": "材料：防油纸，80 g/m²。"
+    },
+    {
+      "en": "Base length: 80 mm.",
+      "zh": "底部长：80 mm。"
+    },
+    {
+      "en": "Colors include White, Pink, Yellow, Blue, Green.",
+      "zh": "颜色可选白色、粉色、黄色、蓝色、绿色。"
+    }
+  ],
   "images": [
     {
       "image": "../../assets/images/products/greaseproof-rectangular-rolled-rim-cups-01.webp",
@@ -50,38 +64,23 @@
       "scene": "display"
     }
   ],
-  "material": {
-    "en": "Greaseproof paper",
-    "zh": "防油纸"
-  },
+  "material": { "en": "Greaseproof paper", "zh": "防油纸" },
   "gsm": 80,
   "sizes": [
     {
-      "name": {
-        "en": "80×40×40 mm",
-        "zh": "80×40×40 mm"
-      },
+      "name": { "en": "80×40×40 mm", "zh": "80×40×40 mm" },
       "heightMm": 40,
       "shape": "rectangular",
       "baseLengthMm": 80,
       "baseWidthMm": 40,
       "topLengthMm": 110,
       "topWidthMm": 65,
-      "material": {
-        "en": "Greaseproof paper",
-        "zh": "防油纸"
-      },
+      "material": { "en": "Greaseproof paper", "zh": "防油纸" },
       "unitWeight": "1.9 g",
       "packages": [
         {
-          "packaging": {
-            "en": "50 pcs / OPP bag",
-            "zh": "50 只 / OPP 袋"
-          },
-          "cartonLoading": {
-            "en": "50 pcs × 60 packs",
-            "zh": "50 只 × 60 条"
-          },
+          "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
+          "cartonLoading": { "en": "50 pcs × 60 packs", "zh": "50 只 × 60 条" },
           "packWeight": "99.5 g",
           "packSize": "11 × 6 × 20 cm",
           "cartonWeight": "6.95 kg",
@@ -94,16 +93,10 @@
         "baseLengthMm": 110,
         "baseWidthMm": 65,
         "heightMm": 25,
-        "material": {
-          "en": "PET",
-          "zh": "PET"
-        },
+        "material": { "en": "PET", "zh": "PET" },
         "packages": [
           {
-            "packaging": {
-              "en": "50 pcs / OPP bag",
-              "zh": "50 只 / OPP 袋"
-            },
+            "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
             "cartonLoading": {
               "en": "50 pcs × 60 packs",
               "zh": "50 只 × 60 条"
@@ -119,51 +112,15 @@
     }
   ],
   "colors": [
-    {
-      "en": "White",
-      "zh": "白色",
-      "swatch": "#ffffff"
-    },
-    {
-      "en": "Pink",
-      "zh": "粉色",
-      "swatch": "#d591a8"
-    },
-    {
-      "en": "Yellow",
-      "zh": "黄色",
-      "swatch": "#d9b631"
-    },
-    {
-      "en": "Blue",
-      "zh": "蓝色",
-      "swatch": "#438eae"
-    },
-    {
-      "en": "Green",
-      "zh": "绿色",
-      "swatch": "#6a9a4b"
-    },
-    {
-      "en": "Orange",
-      "zh": "橙色",
-      "swatch": "#d78232"
-    },
-    {
-      "en": "Red",
-      "zh": "红色",
-      "swatch": "#c33938"
-    },
-    {
-      "en": "Dark brown",
-      "zh": "深棕色",
-      "swatch": "#4b352d"
-    },
-    {
-      "en": "Charcoal",
-      "zh": "炭灰色",
-      "swatch": "#4e5556"
-    }
+    { "en": "White", "zh": "白色", "swatch": "#ffffff" },
+    { "en": "Pink", "zh": "粉色", "swatch": "#d591a8" },
+    { "en": "Yellow", "zh": "黄色", "swatch": "#d9b631" },
+    { "en": "Blue", "zh": "蓝色", "swatch": "#438eae" },
+    { "en": "Green", "zh": "绿色", "swatch": "#6a9a4b" },
+    { "en": "Orange", "zh": "橙色", "swatch": "#d78232" },
+    { "en": "Red", "zh": "红色", "swatch": "#c33938" },
+    { "en": "Dark brown", "zh": "深棕色", "swatch": "#4b352d" },
+    { "en": "Charcoal", "zh": "炭灰色", "swatch": "#4e5556" }
   ],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
@@ -176,19 +133,5 @@
     "zh": "防油纸长方形卷口杯适合长条甜点，杯口有一圈卷边。配蛋糕或外盒时，分别看底面和开口尺寸。"
   },
   "featured": false,
-  "order": 22,
-  "buyerPoints": [
-    {
-      "en": "Material: Greaseproof paper, 80 g/m².",
-      "zh": "材料：防油纸，80 g/m²。"
-    },
-    {
-      "en": "Base length: 80 mm.",
-      "zh": "底部长：80 mm。"
-    },
-    {
-      "en": "Colors include White, Pink, Yellow, Blue, Green.",
-      "zh": "颜色可选白色、粉色、黄色、蓝色、绿色。"
-    }
-  ]
+  "order": 22
 }

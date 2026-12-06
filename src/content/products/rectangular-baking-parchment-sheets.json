@@ -10,145 +10,6 @@
     "en": "These pre-cut parchment rectangles fit production trays and can also sit beneath a pastry in its box. Match both edges to the flat area you want to cover.",
     "zh": "长方形硅油纸片可垫烤盘，也可垫在盒内的点心下方。选购时把纸片的长、宽与需要覆盖的平面分别核对。"
   },
-  "images": [
-    {
-      "image": "../../assets/images/products/rectangular-baking-parchment-sheets-01.webp",
-      "alt": {
-        "en": "Rectangular Baking Parchment Sheets — white rectangular sheet at an angle",
-        "zh": "长方形硅油纸片，白色长方形硅油纸片斜视"
-      }
-    },
-    {
-      "image": "../../assets/images/products/rectangular-baking-parchment-sheets-02.webp",
-      "alt": {
-        "en": "Rectangular Baking Parchment Sheets — rectangular sheet from above",
-        "zh": "长方形硅油纸片，长方形纸片俯视"
-      }
-    }
-  ],
-  "material": {
-    "en": "Silicone-coated parchment",
-    "zh": "硅油纸"
-  },
-  "gsm": 40,
-  "sizes": [
-    {
-      "name": {
-        "en": "28×38 cm",
-        "zh": "28×38 cm"
-      },
-      "shape": "sheet",
-      "length": 28,
-      "width": 38,
-      "lengthUnit": "cm",
-      "widthUnit": "cm"
-    },
-    {
-      "name": {
-        "en": "23×33 cm",
-        "zh": "23×33 cm"
-      },
-      "shape": "sheet",
-      "length": 23,
-      "width": 33,
-      "lengthUnit": "cm",
-      "widthUnit": "cm"
-    },
-    {
-      "name": {
-        "en": "20×30 cm",
-        "zh": "20×30 cm"
-      },
-      "shape": "sheet",
-      "length": 20,
-      "width": 30,
-      "lengthUnit": "cm",
-      "widthUnit": "cm"
-    },
-    {
-      "name": {
-        "en": "25×35 cm",
-        "zh": "25×35 cm"
-      },
-      "shape": "sheet",
-      "length": 25,
-      "width": 35,
-      "lengthUnit": "cm",
-      "widthUnit": "cm"
-    },
-    {
-      "name": {
-        "en": "30×40 cm",
-        "zh": "30×40 cm"
-      },
-      "shape": "sheet",
-      "length": 30,
-      "width": 40,
-      "lengthUnit": "cm",
-      "widthUnit": "cm"
-    },
-    {
-      "name": {
-        "en": "40×60 cm",
-        "zh": "40×60 cm"
-      },
-      "shape": "sheet",
-      "length": 40,
-      "width": 60,
-      "lengthUnit": "cm",
-      "widthUnit": "cm"
-    },
-    {
-      "name": {
-        "en": "50×70 cm",
-        "zh": "50×70 cm"
-      },
-      "shape": "sheet",
-      "length": 50,
-      "width": 70,
-      "lengthUnit": "cm",
-      "widthUnit": "cm"
-    },
-    {
-      "name": {
-        "en": "60×80 cm",
-        "zh": "60×80 cm"
-      },
-      "shape": "sheet",
-      "length": 60,
-      "width": 80,
-      "lengthUnit": "cm",
-      "widthUnit": "cm"
-    }
-  ],
-  "colors": [
-    {
-      "en": "White",
-      "zh": "白色",
-      "swatch": "#ffffff"
-    },
-    {
-      "en": "Natural kraft",
-      "zh": "本色",
-      "swatch": "#be9b70"
-    }
-  ],
-  "patterns": [],
-  "customizable": true,
-  "packaging": {
-    "en": "500 sheets/bag",
-    "zh": "500 张/袋"
-  },
-  "seoTitle": {
-    "en": "Rectangular Baking Parchment Sheets | Junbeili",
-    "zh": "长方形硅油纸片｜俊焙利"
-  },
-  "seoDescription": {
-    "en": "These pre-cut parchment rectangles fit production trays and can also sit beneath a pastry in its box. Match both edges to the flat area you want to cover.",
-    "zh": "长方形硅油纸片可垫烤盘，也可垫在盒内的点心下方。选购时把纸片的长、宽与需要覆盖的平面分别核对。"
-  },
-  "featured": false,
-  "order": 5,
   "buyerPoints": [
     {
       "en": "Material: Silicone-coated parchment, 40 g/m².",
@@ -166,5 +27,106 @@
       "en": "Customization is available. Include your size and design requirements when requesting a quote.",
       "zh": "可定制。询价时请写明所需规格和设计要求。"
     }
-  ]
+  ],
+  "images": [
+    {
+      "image": "../../assets/images/products/rectangular-baking-parchment-sheets-01.webp",
+      "alt": {
+        "en": "Rectangular Baking Parchment Sheets — white rectangular sheet at an angle",
+        "zh": "长方形硅油纸片，白色长方形硅油纸片斜视"
+      }
+    },
+    {
+      "image": "../../assets/images/products/rectangular-baking-parchment-sheets-02.webp",
+      "alt": {
+        "en": "Rectangular Baking Parchment Sheets — rectangular sheet from above",
+        "zh": "长方形硅油纸片，长方形纸片俯视"
+      }
+    }
+  ],
+  "material": { "en": "Silicone-coated parchment", "zh": "硅油纸" },
+  "gsm": 40,
+  "sizes": [
+    {
+      "name": { "en": "28×38 cm", "zh": "28×38 cm" },
+      "shape": "sheet",
+      "length": 28,
+      "width": 38,
+      "lengthUnit": "cm",
+      "widthUnit": "cm"
+    },
+    {
+      "name": { "en": "23×33 cm", "zh": "23×33 cm" },
+      "shape": "sheet",
+      "length": 23,
+      "width": 33,
+      "lengthUnit": "cm",
+      "widthUnit": "cm"
+    },
+    {
+      "name": { "en": "20×30 cm", "zh": "20×30 cm" },
+      "shape": "sheet",
+      "length": 20,
+      "width": 30,
+      "lengthUnit": "cm",
+      "widthUnit": "cm"
+    },
+    {
+      "name": { "en": "25×35 cm", "zh": "25×35 cm" },
+      "shape": "sheet",
+      "length": 25,
+      "width": 35,
+      "lengthUnit": "cm",
+      "widthUnit": "cm"
+    },
+    {
+      "name": { "en": "30×40 cm", "zh": "30×40 cm" },
+      "shape": "sheet",
+      "length": 30,
+      "width": 40,
+      "lengthUnit": "cm",
+      "widthUnit": "cm"
+    },
+    {
+      "name": { "en": "40×60 cm", "zh": "40×60 cm" },
+      "shape": "sheet",
+      "length": 40,
+      "width": 60,
+      "lengthUnit": "cm",
+      "widthUnit": "cm"
+    },
+    {
+      "name": { "en": "50×70 cm", "zh": "50×70 cm" },
+      "shape": "sheet",
+      "length": 50,
+      "width": 70,
+      "lengthUnit": "cm",
+      "widthUnit": "cm"
+    },
+    {
+      "name": { "en": "60×80 cm", "zh": "60×80 cm" },
+      "shape": "sheet",
+      "length": 60,
+      "width": 80,
+      "lengthUnit": "cm",
+      "widthUnit": "cm"
+    }
+  ],
+  "colors": [
+    { "en": "White", "zh": "白色", "swatch": "#ffffff" },
+    { "en": "Natural kraft", "zh": "本色", "swatch": "#be9b70" }
+  ],
+  "patterns": [],
+  "customizable": true,
+  "packaging": { "en": "500 sheets/bag", "zh": "500 张/袋" },
+  "seoTitle": {
+    "en": "Rectangular Baking Parchment Sheets | Junbeili",
+    "zh": "长方形硅油纸片｜俊焙利"
+  },
+  "seoDescription": {
+    "en": "These pre-cut parchment rectangles fit production trays and can also sit beneath a pastry in its box. Match both edges to the flat area you want to cover.",
+    "zh": "长方形硅油纸片可垫烤盘，也可垫在盒内的点心下方。选购时把纸片的长、宽与需要覆盖的平面分别核对。"
+  },
+  "featured": false,
+  "order": 5
 }

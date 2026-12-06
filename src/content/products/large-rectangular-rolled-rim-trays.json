@@ -2,14 +2,25 @@
   "sku": "TODO_SKU_LARGE_RECTANGULAR_ROLLED_RIM_TRAYS",
   "slug": "large-rectangular-rolled-rim-trays",
   "category": "rolled-rim-baking-cups.json",
-  "title": {
-    "en": "Large Rectangular Rolled-Rim Trays",
-    "zh": "大长方卷口杯"
-  },
+  "title": { "en": "Large Rectangular Rolled-Rim Trays", "zh": "大长方卷口杯" },
   "summary": {
     "en": "This long rolled-rim tray follows the outline of a loaf or bar-shaped bake. Compare the length at the base and the clearance at both ends of the serving box.",
     "zh": "大长方卷口杯的形状适合长条蛋糕。选配包装时重点核对杯底长度，以及成品盒两端的余量。"
   },
+  "buyerPoints": [
+    {
+      "en": "Material: PET-coated paper, 110 g/m².",
+      "zh": "材料：PET 淋膜纸，110 g/m²。"
+    },
+    {
+      "en": "Base length: 157 mm.",
+      "zh": "底部长：157 mm。"
+    },
+    {
+      "en": "Colors include Natural kraft.",
+      "zh": "颜色可选本色。"
+    }
+  ],
   "images": [
     {
       "image": "../../assets/images/products/large-rectangular-rolled-rim-trays-m15-photo.webp",
@@ -49,38 +60,23 @@
       "scene": "closeup"
     }
   ],
-  "material": {
-    "en": "PET-coated paper",
-    "zh": "PET 淋膜纸"
-  },
+  "material": { "en": "PET-coated paper", "zh": "PET 淋膜纸" },
   "gsm": 110,
   "sizes": [
     {
-      "name": {
-        "en": "157×56×56 mm",
-        "zh": "157×56×56 mm"
-      },
+      "name": { "en": "157×56×56 mm", "zh": "157×56×56 mm" },
       "heightMm": 56,
       "shape": "rectangular",
       "baseLengthMm": 157,
       "baseWidthMm": 56,
       "topLengthMm": 190,
       "topWidthMm": 90,
-      "material": {
-        "en": "PET-coated paper",
-        "zh": "PET 淋膜纸"
-      },
+      "material": { "en": "PET-coated paper", "zh": "PET 淋膜纸" },
       "unitWeight": "5.5 g",
       "packages": [
         {
-          "packaging": {
-            "en": "50 pcs / OPP bag",
-            "zh": "50 只 / OPP 袋"
-          },
-          "cartonLoading": {
-            "en": "50 pcs × 24 packs",
-            "zh": "50 只 × 24 条"
-          },
+          "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
+          "cartonLoading": { "en": "50 pcs × 24 packs", "zh": "50 只 × 24 条" },
           "packWeight": "275 g",
           "packSize": "18.5 × 9.5 × 25.5 cm",
           "cartonWeight": "6.45 kg",
@@ -91,13 +87,7 @@
       "paperWeight": 110
     }
   ],
-  "colors": [
-    {
-      "en": "Natural kraft",
-      "zh": "本色",
-      "swatch": "#be9b70"
-    }
-  ],
+  "colors": [{ "en": "Natural kraft", "zh": "本色", "swatch": "#be9b70" }],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
   "seoTitle": {
@@ -109,19 +99,5 @@
     "zh": "大长方卷口杯的形状适合长条蛋糕。选配包装时重点核对杯底长度，以及成品盒两端的余量。"
   },
   "featured": false,
-  "order": 35,
-  "buyerPoints": [
-    {
-      "en": "Material: PET-coated paper, 110 g/m².",
-      "zh": "材料：PET 淋膜纸，110 g/m²。"
-    },
-    {
-      "en": "Base length: 157 mm.",
-      "zh": "底部长：157 mm。"
-    },
-    {
-      "en": "Colors include Natural kraft.",
-      "zh": "颜色可选本色。"
-    }
-  ]
+  "order": 35
 }

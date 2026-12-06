@@ -2,14 +2,25 @@
   "sku": "TODO_SKU_ROUND_PET_DESSERT_INSERTS",
   "slug": "round-pet-dessert-inserts",
   "category": "pet-dessert-inserts.json",
-  "title": {
-    "en": "Round PET Dessert Inserts",
-    "zh": "圆形 PET 塑料托"
-  },
+  "title": { "en": "Round PET Dessert Inserts", "zh": "圆形 PET 塑料托" },
   "summary": {
     "en": "The clear round PET insert cradles a cold dessert while allowing the surface below the rim to remain visible. Check the opening and base against both the portion and its outer packaging.",
     "zh": "圆形透明 PET 托可承托冷甜点，方便看见托沿下的糕点外观。选型时把开口和底部同时对照点心及外包装。"
   },
+  "buyerPoints": [
+    {
+      "en": "Material: Clear PET sheet.",
+      "zh": "材料：PET 透明片（塑料）。"
+    },
+    {
+      "en": "Base diameter: 50–75 mm.",
+      "zh": "底径：50–75 mm。"
+    },
+    {
+      "en": "Colors include Clear.",
+      "zh": "颜色可选透明。"
+    }
+  ],
   "images": [
     {
       "image": "../../assets/images/products/round-pet-dessert-inserts-01.webp",
@@ -26,110 +37,59 @@
       }
     }
   ],
-  "material": {
-    "en": "Clear PET sheet",
-    "zh": "PET 透明片（塑料）"
-  },
+  "material": { "en": "Clear PET sheet", "zh": "PET 透明片（塑料）" },
   "sizes": [
     {
-      "name": {
-        "en": "50×30 mm",
-        "zh": "50×30 mm"
-      },
+      "name": { "en": "50×30 mm", "zh": "50×30 mm" },
       "baseDiameterMm": 50,
       "heightMm": 30,
       "shape": "round",
-      "thickness": {
-        "en": "0.03 mm",
-        "zh": "0.03 mm（3 丝）"
-      }
+      "thickness": { "en": "0.03 mm", "zh": "0.03 mm（3 丝）" }
     },
     {
-      "name": {
-        "en": "57×57 mm",
-        "zh": "57×57 mm"
-      },
+      "name": { "en": "57×57 mm", "zh": "57×57 mm" },
       "baseDiameterMm": 57,
       "heightMm": 57,
       "shape": "round",
-      "thickness": {
-        "en": "0.03 mm",
-        "zh": "0.03 mm（3 丝）"
-      }
+      "thickness": { "en": "0.03 mm", "zh": "0.03 mm（3 丝）" }
     },
     {
-      "name": {
-        "en": "57×60 mm",
-        "zh": "57×60 mm"
-      },
+      "name": { "en": "57×60 mm", "zh": "57×60 mm" },
       "baseDiameterMm": 57,
       "heightMm": 60,
       "shape": "round",
-      "thickness": {
-        "en": "0.03 mm",
-        "zh": "0.03 mm（3 丝）"
-      }
+      "thickness": { "en": "0.03 mm", "zh": "0.03 mm（3 丝）" }
     },
     {
-      "name": {
-        "en": "60×25 mm",
-        "zh": "60×25 mm"
-      },
+      "name": { "en": "60×25 mm", "zh": "60×25 mm" },
       "baseDiameterMm": 60,
       "heightMm": 25,
       "shape": "round",
-      "thickness": {
-        "en": "0.03 mm",
-        "zh": "0.03 mm（3 丝）"
-      }
+      "thickness": { "en": "0.03 mm", "zh": "0.03 mm（3 丝）" }
     },
     {
-      "name": {
-        "en": "60×30 mm",
-        "zh": "60×30 mm"
-      },
+      "name": { "en": "60×30 mm", "zh": "60×30 mm" },
       "baseDiameterMm": 60,
       "heightMm": 30,
       "shape": "round",
-      "thickness": {
-        "en": "0.03 mm",
-        "zh": "0.03 mm（3 丝）"
-      }
+      "thickness": { "en": "0.03 mm", "zh": "0.03 mm（3 丝）" }
     },
     {
-      "name": {
-        "en": "75×47.5 mm",
-        "zh": "75×47.5 mm"
-      },
+      "name": { "en": "75×47.5 mm", "zh": "75×47.5 mm" },
       "baseDiameterMm": 75,
       "heightMm": 47.5,
       "shape": "round",
-      "thickness": {
-        "en": "0.03 mm",
-        "zh": "0.03 mm（3 丝）"
-      }
+      "thickness": { "en": "0.03 mm", "zh": "0.03 mm（3 丝）" }
     },
     {
-      "name": {
-        "en": "75×62.5 mm",
-        "zh": "75×62.5 mm"
-      },
+      "name": { "en": "75×62.5 mm", "zh": "75×62.5 mm" },
       "baseDiameterMm": 75,
       "heightMm": 62.5,
       "shape": "round",
-      "thickness": {
-        "en": "0.03 mm",
-        "zh": "0.03 mm（3 丝）"
-      }
+      "thickness": { "en": "0.03 mm", "zh": "0.03 mm（3 丝）" }
     }
   ],
-  "colors": [
-    {
-      "en": "Clear",
-      "zh": "透明",
-      "swatch": "#edf3f3"
-    }
-  ],
+  "colors": [{ "en": "Clear", "zh": "透明", "swatch": "#edf3f3" }],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
   "packaging": {
@@ -145,19 +105,5 @@
     "zh": "圆形透明 PET 托可承托冷甜点，方便看见托沿下的糕点外观。选型时把开口和底部同时对照点心及外包装。"
   },
   "featured": false,
-  "order": 1,
-  "buyerPoints": [
-    {
-      "en": "Material: Clear PET sheet.",
-      "zh": "材料：PET 透明片（塑料）。"
-    },
-    {
-      "en": "Base diameter: 50–75 mm.",
-      "zh": "底径：50–75 mm。"
-    },
-    {
-      "en": "Colors include Clear.",
-      "zh": "颜色可选透明。"
-    }
-  ]
+  "order": 1
 }

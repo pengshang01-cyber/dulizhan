@@ -2,14 +2,25 @@
   "sku": "TODO_SKU_OCTAGONAL_PAPER_BOWLS",
   "slug": "octagonal-paper-bowls",
   "category": "paper-bowls-trays.json",
-  "title": {
-    "en": "Octagonal Paper Bowls",
-    "zh": "八角纸碗"
-  },
+  "title": { "en": "Octagonal Paper Bowls", "zh": "八角纸碗" },
   "summary": {
     "en": "An eight-sided paper bowl frames a salad or dessert portion with flat panels around the opening. Start with the listed capacity and check the footprint of the bowl in your service setup.",
     "zh": "八角纸碗可盛沙拉或甜品，开口周围由八个平边围成。先选标注容量，再核对碗底在餐盘或包装里的占位。"
   },
+  "buyerPoints": [
+    {
+      "en": "Material: PE-coated paper.",
+      "zh": "材料：PE 淋膜纸。"
+    },
+    {
+      "en": "Base length: 90–154 mm.",
+      "zh": "底部长：90–154 mm。"
+    },
+    {
+      "en": "Colors include Natural kraft.",
+      "zh": "颜色可选本色。"
+    }
+  ],
   "images": [
     {
       "image": "../../assets/images/products/octagonal-paper-bowls-01.webp",
@@ -33,16 +44,10 @@
       }
     }
   ],
-  "material": {
-    "en": "PE-coated paper",
-    "zh": "PE 淋膜纸"
-  },
+  "material": { "en": "PE-coated paper", "zh": "PE 淋膜纸" },
   "sizes": [
     {
-      "name": {
-        "en": "300 mL",
-        "zh": "300 mL"
-      },
+      "name": { "en": "300 mL", "zh": "300 mL" },
       "heightMm": 35,
       "shape": "rectangular",
       "baseLengthMm": 90,
@@ -51,10 +56,7 @@
       "topWidthMm": 124
     },
     {
-      "name": {
-        "en": "400 mL",
-        "zh": "400 mL"
-      },
+      "name": { "en": "400 mL", "zh": "400 mL" },
       "heightMm": 35,
       "shape": "rectangular",
       "baseLengthMm": 103,
@@ -63,10 +65,7 @@
       "topWidthMm": 141
     },
     {
-      "name": {
-        "en": "500 mL",
-        "zh": "500 mL"
-      },
+      "name": { "en": "500 mL", "zh": "500 mL" },
       "heightMm": 42,
       "shape": "rectangular",
       "baseLengthMm": 99,
@@ -75,10 +74,7 @@
       "topWidthMm": 141
     },
     {
-      "name": {
-        "en": "650 mL",
-        "zh": "650 mL"
-      },
+      "name": { "en": "650 mL", "zh": "650 mL" },
       "heightMm": 45,
       "shape": "rectangular",
       "baseLengthMm": 110,
@@ -87,10 +83,7 @@
       "topWidthMm": 152
     },
     {
-      "name": {
-        "en": "750 mL",
-        "zh": "750 mL"
-      },
+      "name": { "en": "750 mL", "zh": "750 mL" },
       "heightMm": 54,
       "shape": "rectangular",
       "baseLengthMm": 106,
@@ -99,10 +92,7 @@
       "topWidthMm": 152
     },
     {
-      "name": {
-        "en": "1000 mL",
-        "zh": "1000 mL"
-      },
+      "name": { "en": "1000 mL", "zh": "1000 mL" },
       "heightMm": 50,
       "shape": "rectangular",
       "baseLengthMm": 133,
@@ -111,10 +101,7 @@
       "topWidthMm": 178
     },
     {
-      "name": {
-        "en": "1200 mL",
-        "zh": "1200 mL"
-      },
+      "name": { "en": "1200 mL", "zh": "1200 mL" },
       "heightMm": 60,
       "shape": "rectangular",
       "baseLengthMm": 127,
@@ -123,10 +110,7 @@
       "topWidthMm": 178
     },
     {
-      "name": {
-        "en": "1400 mL",
-        "zh": "1400 mL"
-      },
+      "name": { "en": "1400 mL", "zh": "1400 mL" },
       "heightMm": 48,
       "shape": "rectangular",
       "baseLengthMm": 154,
@@ -135,19 +119,10 @@
       "topWidthMm": 180
     }
   ],
-  "colors": [
-    {
-      "en": "Natural kraft",
-      "zh": "本色",
-      "swatch": "#be9b70"
-    }
-  ],
+  "colors": [{ "en": "Natural kraft", "zh": "本色", "swatch": "#be9b70" }],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
-  "packaging": {
-    "en": "300 pcs",
-    "zh": "300 个"
-  },
+  "packaging": { "en": "300 pcs", "zh": "300 个" },
   "seoTitle": {
     "en": "Octagonal Paper Bowls | Junbeili",
     "zh": "八角纸碗｜俊焙利"
@@ -157,19 +132,5 @@
     "zh": "八角纸碗可盛沙拉或甜品，开口周围由八个平边围成。先选标注容量，再核对碗底在餐盘或包装里的占位。"
   },
   "featured": false,
-  "order": 3,
-  "buyerPoints": [
-    {
-      "en": "Material: PE-coated paper.",
-      "zh": "材料：PE 淋膜纸。"
-    },
-    {
-      "en": "Base length: 90–154 mm.",
-      "zh": "底部长：90–154 mm。"
-    },
-    {
-      "en": "Colors include Natural kraft.",
-      "zh": "颜色可选本色。"
-    }
-  ]
+  "order": 3
 }

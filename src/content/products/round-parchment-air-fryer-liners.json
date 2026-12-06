@@ -10,6 +10,20 @@
     "en": "This round silicone-coated parchment liner follows a circular air-fryer basket. Pick the size by the basket base and follow the appliance maker's directions for using paper liners.",
     "zh": "圆形硅油空气炸锅纸沿圆形篮底放置。按篮底选规格，并按电器厂家的说明使用纸垫。"
   },
+  "buyerPoints": [
+    {
+      "en": "Material: Silicone-coated parchment, 40 g/m².",
+      "zh": "材料：硅油纸，40 g/m²。"
+    },
+    {
+      "en": "Base diameter: 160–230 mm.",
+      "zh": "底径：160–230 mm。"
+    },
+    {
+      "en": "Colors include Natural kraft, White.",
+      "zh": "颜色可选本色、白色。"
+    }
+  ],
   "images": [
     {
       "image": "../../assets/images/products/round-parchment-air-fryer-liners-01.webp",
@@ -26,51 +40,31 @@
       }
     }
   ],
-  "material": {
-    "en": "Silicone-coated parchment",
-    "zh": "硅油纸"
-  },
+  "material": { "en": "Silicone-coated parchment", "zh": "硅油纸" },
   "gsm": 40,
   "sizes": [
     {
-      "name": {
-        "en": "6 in",
-        "zh": "6 英寸"
-      },
+      "name": { "en": "6 in", "zh": "6 英寸" },
       "baseDiameterMm": 160,
       "heightMm": 45,
       "shape": "round"
     },
     {
-      "name": {
-        "en": "8 in",
-        "zh": "8 英寸"
-      },
+      "name": { "en": "8 in", "zh": "8 英寸" },
       "baseDiameterMm": 200,
       "heightMm": 45,
       "shape": "round"
     },
     {
-      "name": {
-        "en": "9 in",
-        "zh": "9 英寸"
-      },
+      "name": { "en": "9 in", "zh": "9 英寸" },
       "baseDiameterMm": 230,
       "heightMm": 45,
       "shape": "round"
     }
   ],
   "colors": [
-    {
-      "en": "Natural kraft",
-      "zh": "本色",
-      "swatch": "#be9b70"
-    },
-    {
-      "en": "White",
-      "zh": "白色",
-      "swatch": "#ffffff"
-    }
+    { "en": "Natural kraft", "zh": "本色", "swatch": "#be9b70" },
+    { "en": "White", "zh": "白色", "swatch": "#ffffff" }
   ],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
@@ -87,19 +81,5 @@
     "zh": "圆形硅油空气炸锅纸沿圆形篮底放置。按篮底选规格，并按电器厂家的说明使用纸垫。"
   },
   "featured": false,
-  "order": 68,
-  "buyerPoints": [
-    {
-      "en": "Material: Silicone-coated parchment, 40 g/m².",
-      "zh": "材料：硅油纸，40 g/m²。"
-    },
-    {
-      "en": "Base diameter: 160–230 mm.",
-      "zh": "底径：160–230 mm。"
-    },
-    {
-      "en": "Colors include Natural kraft, White.",
-      "zh": "颜色可选本色、白色。"
-    }
-  ]
+  "order": 68
 }

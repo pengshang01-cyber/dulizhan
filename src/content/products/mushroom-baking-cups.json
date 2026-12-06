@@ -2,14 +2,25 @@
   "sku": "TODO_SKU_MUSHROOM_BAKING_CUPS",
   "slug": "mushroom-baking-cups",
   "category": "tulip-shaped-baking-cups.json",
-  "title": {
-    "en": "PET-Coated Mushroom Baking Cups",
-    "zh": "PET 淋膜蘑菇杯"
-  },
+  "title": { "en": "PET-Coated Mushroom Baking Cups", "zh": "PET 淋膜蘑菇杯" },
   "summary": {
     "en": "This formed cup is the base of the mushroom-cup family for individually packed desserts. If the display needs a cover, check the matching lid and the height above the filling together.",
     "zh": "蘑菇杯系列可用于单份甜点盛装。要加盖时请一并核对配套盖，以及甜点顶部装饰所需的空间。"
   },
+  "buyerPoints": [
+    {
+      "en": "Material: PET-coated paper. Paper weight varies by size; see the specification table.",
+      "zh": "材料：PET 淋膜纸。各尺寸用纸克重见规格表。"
+    },
+    {
+      "en": "Base diameter: 45–48 mm.",
+      "zh": "底径：45–48 mm。"
+    },
+    {
+      "en": "Colors include White, Black, Red, Pink, Yellow.",
+      "zh": "颜色可选白色、黑色、红色、粉色、黄色。"
+    }
+  ],
   "images": [
     {
       "image": "../../assets/images/products/mushroom-baking-cups-01.webp",
@@ -26,35 +37,20 @@
       }
     }
   ],
-  "material": {
-    "en": "PET-coated paper",
-    "zh": "PET 淋膜纸"
-  },
+  "material": { "en": "PET-coated paper", "zh": "PET 淋膜纸" },
   "sizes": [
     {
-      "name": {
-        "en": "Large",
-        "zh": "大号"
-      },
+      "name": { "en": "Large", "zh": "大号" },
       "baseDiameterMm": 45,
       "heightMm": 45,
       "shape": "round",
       "paperWeight": 195,
       "topDiameterMm": 85,
-      "material": {
-        "en": "PET-coated paper",
-        "zh": "PET 淋膜纸"
-      },
+      "material": { "en": "PET-coated paper", "zh": "PET 淋膜纸" },
       "packages": [
         {
-          "packaging": {
-            "en": "50 pcs / OPP bag",
-            "zh": "50 只 / OPP 袋"
-          },
-          "cartonLoading": {
-            "en": "50 pcs × 60 packs",
-            "zh": "50 只 × 60 条"
-          },
+          "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
+          "cartonLoading": { "en": "50 pcs × 60 packs", "zh": "50 只 × 60 条" },
           "packWeight": "183 g",
           "packSize": "8.5 × 8.5 × 31 cm",
           "cartonWeight": "12.5 kg",
@@ -66,16 +62,10 @@
         "shape": "round",
         "baseDiameterMm": 88,
         "heightMm": 25,
-        "material": {
-          "en": "PET",
-          "zh": "PET"
-        },
+        "material": { "en": "PET", "zh": "PET" },
         "packages": [
           {
-            "packaging": {
-              "en": "50 pcs / OPP bag",
-              "zh": "50 只 / OPP 袋"
-            },
+            "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
             "cartonLoading": {
               "en": "50 pcs × 60 packs",
               "zh": "50 只 × 60 条"
@@ -89,10 +79,7 @@
       }
     },
     {
-      "name": {
-        "en": "48×38 mm",
-        "zh": "48×38 mm"
-      },
+      "name": { "en": "48×38 mm", "zh": "48×38 mm" },
       "baseDiameterMm": 48,
       "heightMm": 38,
       "shape": "round",
@@ -108,46 +95,14 @@
     }
   ],
   "colors": [
-    {
-      "en": "White",
-      "zh": "白色",
-      "swatch": "#ffffff"
-    },
-    {
-      "en": "Black",
-      "zh": "黑色",
-      "swatch": "#28252a"
-    },
-    {
-      "en": "Red",
-      "zh": "红色",
-      "swatch": "#c33938"
-    },
-    {
-      "en": "Pink",
-      "zh": "粉色",
-      "swatch": "#d591a8"
-    },
-    {
-      "en": "Yellow",
-      "zh": "黄色",
-      "swatch": "#d9b631"
-    },
-    {
-      "en": "Green",
-      "zh": "绿色",
-      "swatch": "#6a9a4b"
-    },
-    {
-      "en": "Blue",
-      "zh": "蓝色",
-      "swatch": "#438eae"
-    },
-    {
-      "en": "Lavender",
-      "zh": "浅紫色",
-      "swatch": "#b5a1cb"
-    }
+    { "en": "White", "zh": "白色", "swatch": "#ffffff" },
+    { "en": "Black", "zh": "黑色", "swatch": "#28252a" },
+    { "en": "Red", "zh": "红色", "swatch": "#c33938" },
+    { "en": "Pink", "zh": "粉色", "swatch": "#d591a8" },
+    { "en": "Yellow", "zh": "黄色", "swatch": "#d9b631" },
+    { "en": "Green", "zh": "绿色", "swatch": "#6a9a4b" },
+    { "en": "Blue", "zh": "蓝色", "swatch": "#438eae" },
+    { "en": "Lavender", "zh": "浅紫色", "swatch": "#b5a1cb" }
   ],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
@@ -160,19 +115,5 @@
     "zh": "蘑菇杯系列可用于单份甜点盛装。要加盖时请一并核对配套盖，以及甜点顶部装饰所需的空间。"
   },
   "featured": false,
-  "order": 102,
-  "buyerPoints": [
-    {
-      "en": "Material: PET-coated paper. Paper weight varies by size; see the specification table.",
-      "zh": "材料：PET 淋膜纸。各尺寸用纸克重见规格表。"
-    },
-    {
-      "en": "Base diameter: 45–48 mm.",
-      "zh": "底径：45–48 mm。"
-    },
-    {
-      "en": "Colors include White, Black, Red, Pink, Yellow.",
-      "zh": "颜色可选白色、黑色、红色、粉色、黄色。"
-    }
-  ]
+  "order": 102
 }

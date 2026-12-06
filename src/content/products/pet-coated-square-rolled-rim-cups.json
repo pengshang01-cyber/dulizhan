@@ -11,6 +11,20 @@
     "zh": "PET 淋膜正方形卷口杯的四条直壁在转角处折合。若甜点要配盖展示，选型时需同时核对杯口和杯底。"
   },
   "photoFirst": true,
+  "buyerPoints": [
+    {
+      "en": "Material: PET-coated paper, 110 g/m².",
+      "zh": "材料：PET 淋膜纸，110 g/m²。"
+    },
+    {
+      "en": "Base length: 65 mm.",
+      "zh": "底部长：65 mm。"
+    },
+    {
+      "en": "Colors include Natural kraft.",
+      "zh": "颜色可选本色。"
+    }
+  ],
   "images": [
     {
       "image": "../../assets/images/products/pet-coated-square-rolled-rim-cups-white.webp",
@@ -35,38 +49,23 @@
       "sizeComparison": true
     }
   ],
-  "material": {
-    "en": "PET-coated paper",
-    "zh": "PET 淋膜纸"
-  },
+  "material": { "en": "PET-coated paper", "zh": "PET 淋膜纸" },
   "gsm": 110,
   "sizes": [
     {
-      "name": {
-        "en": "65×65×35 mm",
-        "zh": "65×65×35 mm"
-      },
+      "name": { "en": "65×65×35 mm", "zh": "65×65×35 mm" },
       "heightMm": 35,
       "shape": "rectangular",
       "baseLengthMm": 65,
       "baseWidthMm": 65,
       "topLengthMm": 85,
       "topWidthMm": 85,
-      "material": {
-        "en": "PET-coated paper",
-        "zh": "PET 淋膜纸"
-      },
+      "material": { "en": "PET-coated paper", "zh": "PET 淋膜纸" },
       "unitWeight": "2.3 g",
       "packages": [
         {
-          "packaging": {
-            "en": "50 pcs / OPP bag",
-            "zh": "50 只 / OPP 袋"
-          },
-          "cartonLoading": {
-            "en": "50 pcs × 60 packs",
-            "zh": "50 只 × 60 条"
-          },
+          "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
+          "cartonLoading": { "en": "50 pcs × 60 packs", "zh": "50 只 × 60 条" },
           "packWeight": "116.4 g",
           "packSize": "8.5 × 8.5 × 19 cm",
           "cartonWeight": "8 kg",
@@ -79,17 +78,11 @@
         "baseLengthMm": 88,
         "baseWidthMm": 88,
         "heightMm": 25,
-        "material": {
-          "en": "PET",
-          "zh": "PET"
-        },
+        "material": { "en": "PET", "zh": "PET" },
         "unitWeight": "3.3 g",
         "packages": [
           {
-            "packaging": {
-              "en": "50 pcs / OPP bag",
-              "zh": "50 只 / OPP 袋"
-            },
+            "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
             "cartonLoading": {
               "en": "50 pcs × 60 packs",
               "zh": "50 只 × 60 条"
@@ -103,13 +96,7 @@
       "paperWeight": 110
     }
   ],
-  "colors": [
-    {
-      "en": "Natural kraft",
-      "zh": "本色",
-      "swatch": "#be9b70"
-    }
-  ],
+  "colors": [{ "en": "Natural kraft", "zh": "本色", "swatch": "#be9b70" }],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
   "seoTitle": {
@@ -121,19 +108,5 @@
     "zh": "PET 淋膜正方形卷口杯的四条直壁在转角处折合。若甜点要配盖展示，选型时需同时核对杯口和杯底。"
   },
   "featured": false,
-  "order": 17,
-  "buyerPoints": [
-    {
-      "en": "Material: PET-coated paper, 110 g/m².",
-      "zh": "材料：PET 淋膜纸，110 g/m²。"
-    },
-    {
-      "en": "Base length: 65 mm.",
-      "zh": "底部长：65 mm。"
-    },
-    {
-      "en": "Colors include Natural kraft.",
-      "zh": "颜色可选本色。"
-    }
-  ]
+  "order": 17
 }

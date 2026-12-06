@@ -2,14 +2,25 @@
   "sku": "TODO_SKU_GREASEPROOF_ROUND_BAKING_TRAYS",
   "slug": "greaseproof-round-baking-trays",
   "category": "basque-cheesecake-liners.json",
-  "title": {
-    "en": "Greaseproof Round Baking Trays",
-    "zh": "防油纸大圆盘"
-  },
+  "title": { "en": "Greaseproof Round Baking Trays", "zh": "防油纸大圆盘" },
   "summary": {
     "en": "These round greaseproof-paper trays support a cheesecake or other round bake over a broad base. Compare the actual base of the cake with the tray sizes before ordering by inch label.",
     "zh": "防油纸大圆盘适合承托芝士蛋糕等圆形糕点。按英寸名称下单前，建议用蛋糕实际底径对一下盘底。"
   },
+  "buyerPoints": [
+    {
+      "en": "Material: Imported natural greaseproof paper, 100 g/m².",
+      "zh": "材料：进口本色防油纸，100 g/m²。"
+    },
+    {
+      "en": "Base diameter: 80–165 mm.",
+      "zh": "底径：80–165 mm。"
+    },
+    {
+      "en": "Colors include Natural kraft.",
+      "zh": "颜色可选本色。"
+    }
+  ],
   "images": [
     {
       "image": "../../assets/images/products/greaseproof-round-baking-trays-01.webp",
@@ -49,10 +60,7 @@
   "gsm": 100,
   "sizes": [
     {
-      "name": {
-        "en": "4 in",
-        "zh": "4 英寸"
-      },
+      "name": { "en": "4 in", "zh": "4 英寸" },
       "baseDiameterMm": 80,
       "heightMm": 50,
       "topDiameterMm": 100,
@@ -81,10 +89,7 @@
       "paperWeight": 100
     },
     {
-      "name": {
-        "en": "6 in",
-        "zh": "6 英寸"
-      },
+      "name": { "en": "6 in", "zh": "6 英寸" },
       "baseDiameterMm": 165,
       "heightMm": 55,
       "topDiameterMm": 195,
@@ -99,10 +104,7 @@
             "en": "10 pcs / resealable bag",
             "zh": "10 只 / 自封袋"
           },
-          "cartonLoading": {
-            "en": "10 pcs × 60 bags",
-            "zh": "10 只 × 60 袋"
-          },
+          "cartonLoading": { "en": "10 pcs × 60 bags", "zh": "10 只 × 60 袋" },
           "packWeight": "76 g",
           "packSize": "21 × 21 × 8 cm",
           "cartonWeight": "5.8 kg",
@@ -113,13 +115,7 @@
       "paperWeight": 100
     }
   ],
-  "colors": [
-    {
-      "en": "Natural kraft",
-      "zh": "本色",
-      "swatch": "#be9b70"
-    }
-  ],
+  "colors": [{ "en": "Natural kraft", "zh": "本色", "swatch": "#be9b70" }],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
   "seoTitle": {
@@ -131,19 +127,5 @@
     "zh": "防油纸大圆盘适合承托芝士蛋糕等圆形糕点。按英寸名称下单前，建议用蛋糕实际底径对一下盘底。"
   },
   "featured": false,
-  "order": 117,
-  "buyerPoints": [
-    {
-      "en": "Material: Imported natural greaseproof paper, 100 g/m².",
-      "zh": "材料：进口本色防油纸，100 g/m²。"
-    },
-    {
-      "en": "Base diameter: 80–165 mm.",
-      "zh": "底径：80–165 mm。"
-    },
-    {
-      "en": "Colors include Natural kraft.",
-      "zh": "颜色可选本色。"
-    }
-  ]
+  "order": 117
 }

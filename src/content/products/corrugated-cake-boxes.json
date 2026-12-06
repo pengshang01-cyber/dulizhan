@@ -2,14 +2,25 @@
   "sku": "TODO_SKU_CORRUGATED_CAKE_BOXES",
   "slug": "corrugated-cake-boxes",
   "category": "cake-boxes.json",
-  "title": {
-    "en": "Corrugated Paper Cake Boxes",
-    "zh": "长方形瓦楞纸盒"
-  },
+  "title": { "en": "Corrugated Paper Cake Boxes", "zh": "长方形瓦楞纸盒" },
   "summary": {
     "en": "A rectangular corrugated box encloses an oblong bake or an arranged row of portions. Measure the board or tray that will go inside as well as the cake itself.",
     "zh": "长方形瓦楞纸盒适合长条糕点或排成一列的小份点心。核对内装尺寸时，也要量承托糕点的底板或纸盘。"
   },
+  "buyerPoints": [
+    {
+      "en": "Material: Corrugated board, 240 g/m².",
+      "zh": "材料：瓦楞纸，240 g/m²。"
+    },
+    {
+      "en": "Height: 50–52 mm.",
+      "zh": "成形高度：50–52 mm。"
+    },
+    {
+      "en": "Colors include Natural kraft.",
+      "zh": "颜色可选本色。"
+    }
+  ],
   "images": [
     {
       "image": "../../assets/images/products/corrugated-cake-boxes-01.webp",
@@ -26,17 +37,11 @@
       }
     }
   ],
-  "material": {
-    "en": "Corrugated board",
-    "zh": "瓦楞纸"
-  },
+  "material": { "en": "Corrugated board", "zh": "瓦楞纸" },
   "gsm": 240,
   "sizes": [
     {
-      "name": {
-        "en": "150×65×50 mm",
-        "zh": "150×65×50 mm"
-      },
+      "name": { "en": "150×65×50 mm", "zh": "150×65×50 mm" },
       "heightMm": 50,
       "shape": "rectangular",
       "length": 150,
@@ -45,10 +50,7 @@
       "widthUnit": "mm"
     },
     {
-      "name": {
-        "en": "175×75×50 mm",
-        "zh": "175×75×50 mm"
-      },
+      "name": { "en": "175×75×50 mm", "zh": "175×75×50 mm" },
       "heightMm": 50,
       "shape": "rectangular",
       "length": 175,
@@ -57,10 +59,7 @@
       "widthUnit": "mm"
     },
     {
-      "name": {
-        "en": "200×65×52 mm",
-        "zh": "200×65×52 mm"
-      },
+      "name": { "en": "200×65×52 mm", "zh": "200×65×52 mm" },
       "heightMm": 52,
       "shape": "rectangular",
       "length": 200,
@@ -69,13 +68,7 @@
       "widthUnit": "mm"
     }
   ],
-  "colors": [
-    {
-      "en": "Natural kraft",
-      "zh": "本色",
-      "swatch": "#be9b70"
-    }
-  ],
+  "colors": [{ "en": "Natural kraft", "zh": "本色", "swatch": "#be9b70" }],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
   "packagingDetails": {
@@ -91,19 +84,5 @@
     "zh": "长方形瓦楞纸盒适合长条糕点或排成一列的小份点心。核对内装尺寸时，也要量承托糕点的底板或纸盘。"
   },
   "featured": false,
-  "order": 64,
-  "buyerPoints": [
-    {
-      "en": "Material: Corrugated board, 240 g/m².",
-      "zh": "材料：瓦楞纸，240 g/m²。"
-    },
-    {
-      "en": "Height: 50–52 mm.",
-      "zh": "成形高度：50–52 mm。"
-    },
-    {
-      "en": "Colors include Natural kraft.",
-      "zh": "颜色可选本色。"
-    }
-  ]
+  "order": 64
 }

@@ -2,14 +2,25 @@
   "sku": "TODO_SKU_KRAFT_LOOK_MOLDED_BAKING_CUPS",
   "slug": "kraft-look-molded-baking-cups",
   "category": "muffin-molded-cups.json",
-  "title": {
-    "en": "Kraft-Look Molded Baking Cups",
-    "zh": "牛皮色机制杯"
-  },
+  "title": { "en": "Kraft-Look Molded Baking Cups", "zh": "牛皮色机制杯" },
   "summary": {
     "en": "These molded cups pair a kraft-coloured appearance with the listed coated cupstock. Select the size by the baked portion and compare the paper colour on a sample.",
     "zh": "牛皮色机制杯以本色外观搭配所列的淋膜杯纸。可按单份糕点选大小，再用样杯核对纸面颜色。"
   },
+  "buyerPoints": [
+    {
+      "en": "Material: PE-coated cupstock, 160 g/m².",
+      "zh": "材料：PE 淋膜口杯纸，160 g/m²。"
+    },
+    {
+      "en": "Base diameter: 50–61 mm.",
+      "zh": "底径：50–61 mm。"
+    },
+    {
+      "en": "Colors include Natural color.",
+      "zh": "颜色可选本色。"
+    }
+  ],
   "images": [
     {
       "image": "../../assets/images/products/kraft-look-molded-baking-cups-01.webp",
@@ -26,35 +37,20 @@
       }
     }
   ],
-  "material": {
-    "en": "PE-coated cupstock",
-    "zh": "PE 淋膜口杯纸"
-  },
+  "material": { "en": "PE-coated cupstock", "zh": "PE 淋膜口杯纸" },
   "gsm": 160,
   "sizes": [
     {
-      "name": {
-        "en": "Small",
-        "zh": "小号"
-      },
+      "name": { "en": "Small", "zh": "小号" },
       "baseDiameterMm": 50,
       "heightMm": 45,
       "topDiameterMm": 60,
       "shape": "round",
-      "material": {
-        "en": "PE-coated cupstock",
-        "zh": "PE 淋膜口杯纸"
-      },
+      "material": { "en": "PE-coated cupstock", "zh": "PE 淋膜口杯纸" },
       "packages": [
         {
-          "packaging": {
-            "en": "50 pcs / OPP bag",
-            "zh": "50 只 / OPP 袋"
-          },
-          "cartonLoading": {
-            "en": "50 pcs × 96 packs",
-            "zh": "50 只 × 96 条"
-          },
+          "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
+          "cartonLoading": { "en": "50 pcs × 96 packs", "zh": "50 只 × 96 条" },
           "packWeight": "94 g",
           "packSize": "6 × 6 × 28 cm",
           "cartonWeight": "10.4 kg",
@@ -65,28 +61,16 @@
       "paperWeight": 160
     },
     {
-      "name": {
-        "en": "Medium",
-        "zh": "中号"
-      },
+      "name": { "en": "Medium", "zh": "中号" },
       "baseDiameterMm": 61,
       "heightMm": 55,
       "topDiameterMm": 70,
       "shape": "round",
-      "material": {
-        "en": "PE-coated cupstock",
-        "zh": "PE 淋膜口杯纸"
-      },
+      "material": { "en": "PE-coated cupstock", "zh": "PE 淋膜口杯纸" },
       "packages": [
         {
-          "packaging": {
-            "en": "50 pcs / OPP bag",
-            "zh": "50 只 / OPP 袋"
-          },
-          "cartonLoading": {
-            "en": "50 pcs × 60 packs",
-            "zh": "50 只 × 60 条"
-          },
+          "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
+          "cartonLoading": { "en": "50 pcs × 60 packs", "zh": "50 只 × 60 条" },
           "packWeight": "134 g",
           "packSize": "7 × 7 × 28 cm",
           "cartonWeight": "9.05 kg",
@@ -97,12 +81,7 @@
       "paperWeight": 160
     }
   ],
-  "colors": [
-    {
-      "en": "Natural color",
-      "zh": "本色"
-    }
-  ],
+  "colors": [{ "en": "Natural color", "zh": "本色" }],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
   "seoTitle": {
@@ -115,19 +94,5 @@
   },
   "featured": false,
   "order": 46,
-  "moreColorsOnRequest": true,
-  "buyerPoints": [
-    {
-      "en": "Material: PE-coated cupstock, 160 g/m².",
-      "zh": "材料：PE 淋膜口杯纸，160 g/m²。"
-    },
-    {
-      "en": "Base diameter: 50–61 mm.",
-      "zh": "底径：50–61 mm。"
-    },
-    {
-      "en": "Colors include Natural color.",
-      "zh": "颜色可选本色。"
-    }
-  ]
+  "moreColorsOnRequest": true
 }

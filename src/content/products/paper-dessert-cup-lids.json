@@ -2,14 +2,25 @@
   "sku": "TODO_SKU_PAPER_DESSERT_CUP_LIDS",
   "slug": "paper-dessert-cup-lids",
   "category": "tulip-shaped-baking-cups.json",
-  "title": {
-    "en": "Lids for Paper Dessert Cups",
-    "zh": "甜品纸杯配套盖"
-  },
+  "title": { "en": "Lids for Paper Dessert Cups", "zh": "甜品纸杯配套盖" },
   "summary": {
     "en": "This clear cover belongs to the paper dessert cup range. Send the cup size with the lid request so the two rims can be checked as a pair.",
     "zh": "这款透明盖用于配套甜品纸杯。询价时把使用的纸杯规格一起列出，便于核对杯口和盖边能否扣合。"
   },
+  "buyerPoints": [
+    {
+      "en": "Material: Clear PET sheet.",
+      "zh": "材料：PET 透明片（塑料）。"
+    },
+    {
+      "en": "Listed diameter: 88 mm.",
+      "zh": "所列直径：88 mm。"
+    },
+    {
+      "en": "Colors include Clear.",
+      "zh": "颜色可选透明。"
+    }
+  ],
   "images": [
     {
       "image": "../../assets/images/products/paper-dessert-cup-lids-01.webp",
@@ -26,33 +37,18 @@
       }
     }
   ],
-  "material": {
-    "en": "Clear PET sheet",
-    "zh": "PET 透明片（塑料）"
-  },
+  "material": { "en": "Clear PET sheet", "zh": "PET 透明片（塑料）" },
   "sizes": [
     {
-      "name": {
-        "en": "Ø 88 mm",
-        "zh": "直径 88 mm"
-      },
+      "name": { "en": "Ø 88 mm", "zh": "直径 88 mm" },
       "baseDiameterMm": 88,
       "heightMm": 25,
       "shape": "round",
-      "material": {
-        "en": "Clear PET sheet",
-        "zh": "PET 透明片（塑料）"
-      },
+      "material": { "en": "Clear PET sheet", "zh": "PET 透明片（塑料）" },
       "packages": [
         {
-          "packaging": {
-            "en": "50 pcs / OPP bag",
-            "zh": "50 只 / OPP 袋"
-          },
-          "cartonLoading": {
-            "en": "50 pcs × 60 packs",
-            "zh": "50 只 × 60 条"
-          },
+          "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
+          "cartonLoading": { "en": "50 pcs × 60 packs", "zh": "50 只 × 60 条" },
           "packWeight": "145.3 g",
           "packSize": "8.5 × 8.5 × 22 cm",
           "cartonWeight": "3.5 kg",
@@ -61,13 +57,7 @@
       ]
     }
   ],
-  "colors": [
-    {
-      "en": "Clear",
-      "zh": "透明",
-      "swatch": "#edf3f3"
-    }
-  ],
+  "colors": [{ "en": "Clear", "zh": "透明", "swatch": "#edf3f3" }],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
   "seoTitle": {
@@ -79,19 +69,5 @@
     "zh": "这款透明盖用于配套甜品纸杯。询价时把使用的纸杯规格一起列出，便于核对杯口和盖边能否扣合。"
   },
   "featured": false,
-  "order": 49,
-  "buyerPoints": [
-    {
-      "en": "Material: Clear PET sheet.",
-      "zh": "材料：PET 透明片（塑料）。"
-    },
-    {
-      "en": "Listed diameter: 88 mm.",
-      "zh": "所列直径：88 mm。"
-    },
-    {
-      "en": "Colors include Clear.",
-      "zh": "颜色可选透明。"
-    }
-  ]
+  "order": 49
 }

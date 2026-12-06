@@ -2,14 +2,25 @@
   "sku": "TODO_SKU_LOTUS_BAKING_CUPS",
   "slug": "lotus-baking-cups",
   "category": "tulip-shaped-baking-cups.json",
-  "title": {
-    "en": "Lotus Baking Cups",
-    "zh": "莲花杯"
-  },
+  "title": { "en": "Lotus Baking Cups", "zh": "莲花杯" },
   "summary": {
     "en": "Overlapping paper panels give this lotus cup a layered outline around the pastry. The listed paper choices and sizes let you compare the look of the folds with the cake inside.",
     "zh": "莲花杯用相互叠起的纸片围住糕点，杯口有层次。可按列出的纸种和规格挑样，把蛋糕放进去比较折边效果。"
   },
+  "buyerPoints": [
+    {
+      "en": "Silicone-coated parchment or greaseproof paper is available in 40 / 60 / 75 g/m².",
+      "zh": "硅油纸 / 防油纸（两种都能做），40 / 60 / 75 g/m² 可选。"
+    },
+    {
+      "en": "Base diameter: 50 mm.",
+      "zh": "底径：50 mm。"
+    },
+    {
+      "en": "Colors include White, Natural kraft, Dark brown, Red, Yellow.",
+      "zh": "颜色可选白色、本色、深棕色、红色、黄色。"
+    }
+  ],
   "images": [
     {
       "image": "../../assets/images/products/lotus-baking-cups-m15-photo.webp",
@@ -71,10 +82,7 @@
   "gsm": "40 / 60 / 75",
   "sizes": [
     {
-      "name": {
-        "en": "150",
-        "zh": "150"
-      },
+      "name": { "en": "150", "zh": "150" },
       "baseDiameterMm": 50,
       "topDiameterMm": 95,
       "shape": "shaped",
@@ -86,10 +94,7 @@
       },
       "packages": [
         {
-          "packaging": {
-            "en": "200 pcs / OPP bag",
-            "zh": "200 只 / OPP 袋"
-          },
+          "packaging": { "en": "200 pcs / OPP bag", "zh": "200 只 / OPP 袋" },
           "cartonLoading": {
             "en": "200 pcs × 25 packs",
             "zh": "200 只 × 25 条"
@@ -104,10 +109,7 @@
       "paperWeight": "40 / 60 / 75"
     },
     {
-      "name": {
-        "en": "160 · 50×75 mm",
-        "zh": "160 · 50×75 mm"
-      },
+      "name": { "en": "160 · 50×75 mm", "zh": "160 · 50×75 mm" },
       "baseDiameterMm": 50,
       "heightMm": 75,
       "topDiameterMm": 100,
@@ -123,10 +125,7 @@
       "paperWeight": "40 / 60 / 75"
     },
     {
-      "name": {
-        "en": "160 · 50×90 mm",
-        "zh": "160 · 50×90 mm"
-      },
+      "name": { "en": "160 · 50×90 mm", "zh": "160 · 50×90 mm" },
       "baseDiameterMm": 50,
       "heightMm": 90,
       "topDiameterMm": 110,
@@ -142,10 +141,7 @@
       "paperWeight": "40 / 60 / 75"
     },
     {
-      "name": {
-        "en": "170 · 50×95 mm",
-        "zh": "170 · 50×95 mm"
-      },
+      "name": { "en": "170 · 50×95 mm", "zh": "170 · 50×95 mm" },
       "baseDiameterMm": 50,
       "heightMm": 95,
       "topDiameterMm": 115,
@@ -162,36 +158,12 @@
     }
   ],
   "colors": [
-    {
-      "en": "White",
-      "zh": "白色",
-      "swatch": "#ffffff"
-    },
-    {
-      "en": "Natural kraft",
-      "zh": "本色",
-      "swatch": "#be9b70"
-    },
-    {
-      "en": "Dark brown",
-      "zh": "深棕色",
-      "swatch": "#4b352d"
-    },
-    {
-      "en": "Red",
-      "zh": "红色",
-      "swatch": "#c33938"
-    },
-    {
-      "en": "Yellow",
-      "zh": "黄色",
-      "swatch": "#d9b631"
-    },
-    {
-      "en": "Green",
-      "zh": "绿色",
-      "swatch": "#6a9a4b"
-    }
+    { "en": "White", "zh": "白色", "swatch": "#ffffff" },
+    { "en": "Natural kraft", "zh": "本色", "swatch": "#be9b70" },
+    { "en": "Dark brown", "zh": "深棕色", "swatch": "#4b352d" },
+    { "en": "Red", "zh": "红色", "swatch": "#c33938" },
+    { "en": "Yellow", "zh": "黄色", "swatch": "#d9b631" },
+    { "en": "Green", "zh": "绿色", "swatch": "#6a9a4b" }
   ],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
@@ -204,19 +176,5 @@
     "zh": "莲花杯用相互叠起的纸片围住糕点，杯口有层次。可按列出的纸种和规格挑样，把蛋糕放进去比较折边效果。"
   },
   "featured": false,
-  "order": 101,
-  "buyerPoints": [
-    {
-      "en": "Silicone-coated parchment or greaseproof paper is available in 40 / 60 / 75 g/m².",
-      "zh": "硅油纸 / 防油纸（两种都能做），40 / 60 / 75 g/m² 可选。"
-    },
-    {
-      "en": "Base diameter: 50 mm.",
-      "zh": "底径：50 mm。"
-    },
-    {
-      "en": "Colors include White, Natural kraft, Dark brown, Red, Yellow.",
-      "zh": "颜色可选白色、本色、深棕色、红色、黄色。"
-    }
-  ]
+  "order": 101
 }

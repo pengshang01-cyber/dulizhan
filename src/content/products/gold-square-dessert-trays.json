@@ -2,19 +2,27 @@
   "sku": "TODO_SKU_GOLD_SQUARE_DESSERT_TRAYS",
   "slug": "gold-square-dessert-trays",
   "category": "muffin-molded-cups.json",
-  "title": {
-    "en": "Gold Square Dessert Trays",
-    "zh": "方形金托"
-  },
+  "title": { "en": "Gold Square Dessert Trays", "zh": "方形金托" },
   "summary": {
     "en": "The gold square tray presents an individual pastry on a defined base. Use the flat area of the tray to check that the dessert sits inside its edges.",
     "zh": "方形金托适合陈列单件点心，金色托面勾出底部轮廓。选型时按托底的平整区域核对成品大小。"
   },
-  "material": {
-    "en": "Cupstock",
-    "zh": "口杯纸"
-  },
+  "material": { "en": "Cupstock", "zh": "口杯纸" },
   "gsm": 210,
+  "buyerPoints": [
+    {
+      "en": "Material: Cupstock, 210 g/m².",
+      "zh": "材料：口杯纸，210 g/m²。"
+    },
+    {
+      "en": "Base length: 70 mm.",
+      "zh": "底部长：70 mm。"
+    },
+    {
+      "en": "Colors include Gold.",
+      "zh": "颜色可选金色。"
+    }
+  ],
   "images": [
     {
       "image": "../../assets/images/products/gold-square-dessert-trays-01.webp",
@@ -30,10 +38,7 @@
       "baseLengthMm": 70,
       "baseWidthMm": 70,
       "heightMm": 27.5,
-      "material": {
-        "en": "Cupstock",
-        "zh": "口杯纸"
-      },
+      "material": { "en": "Cupstock", "zh": "口杯纸" },
       "packages": [
         {
           "packaging": {
@@ -47,20 +52,11 @@
         }
       ],
       "hasLid": false,
-      "name": {
-        "en": "70 × 70 mm",
-        "zh": "70 × 70 mm"
-      },
+      "name": { "en": "70 × 70 mm", "zh": "70 × 70 mm" },
       "paperWeight": 210
     }
   ],
-  "colors": [
-    {
-      "en": "Gold",
-      "zh": "金色",
-      "swatch": "#c6a244"
-    }
-  ],
+  "colors": [{ "en": "Gold", "zh": "金色", "swatch": "#c6a244" }],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
   "seoTitle": {
@@ -72,19 +68,5 @@
     "zh": "方形金托适合陈列单件点心，金色托面勾出底部轮廓。选型时按托底的平整区域核对成品大小。"
   },
   "featured": false,
-  "order": 121,
-  "buyerPoints": [
-    {
-      "en": "Material: Cupstock, 210 g/m².",
-      "zh": "材料：口杯纸，210 g/m²。"
-    },
-    {
-      "en": "Base length: 70 mm.",
-      "zh": "底部长：70 mm。"
-    },
-    {
-      "en": "Colors include Gold.",
-      "zh": "颜色可选金色。"
-    }
-  ]
+  "order": 121
 }

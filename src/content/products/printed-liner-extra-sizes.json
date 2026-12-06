@@ -10,6 +10,20 @@
     "en": "These additional printed-liner formats extend the choice of fit around a cupcake. Compare their measurements with the pan and quote the exact size when requesting a matching print.",
     "zh": "这组印花纸托补充了其他尺寸，便于给不同大小的小蛋糕配托。询价时写明所选规格和要配的模孔尺寸，方便核对花色。"
   },
+  "buyerPoints": [
+    {
+      "en": "Material: Baking paper, 40 g/m².",
+      "zh": "材料：蛋糕纸，40 g/m²。"
+    },
+    {
+      "en": "Base diameter: 35–50 mm.",
+      "zh": "底径：35–50 mm。"
+    },
+    {
+      "en": "Choose the print from a formed sample so you can see where the folds interrupt the design.",
+      "zh": "选印花时可看成形样杯，确认哪些图案会收进褶子。"
+    }
+  ],
   "images": [
     {
       "image": "../../assets/images/products/printed-liner-extra-sizes-01.webp",
@@ -26,24 +40,15 @@
       }
     }
   ],
-  "material": {
-    "en": "Baking paper",
-    "zh": "蛋糕纸"
-  },
+  "material": { "en": "Baking paper", "zh": "蛋糕纸" },
   "gsm": 40,
   "sizes": [
     {
-      "name": {
-        "en": "8.5 cm blank",
-        "zh": "8.5 cm 展开规格"
-      },
+      "name": { "en": "8.5 cm blank", "zh": "8.5 cm 展开规格" },
       "baseDiameterMm": 35,
       "heightMm": 25,
       "shape": "round",
-      "material": {
-        "en": "Baking paper",
-        "zh": "蛋糕纸"
-      },
+      "material": { "en": "Baking paper", "zh": "蛋糕纸" },
       "packages": [
         {
           "packaging": {
@@ -63,17 +68,11 @@
       "paperWeight": 40
     },
     {
-      "name": {
-        "en": "9.5 cm blank",
-        "zh": "9.5 cm 展开规格"
-      },
+      "name": { "en": "9.5 cm blank", "zh": "9.5 cm 展开规格" },
       "baseDiameterMm": 40,
       "heightMm": 27.5,
       "shape": "round",
-      "material": {
-        "en": "Baking paper",
-        "zh": "蛋糕纸"
-      },
+      "material": { "en": "Baking paper", "zh": "蛋糕纸" },
       "packages": [
         {
           "packaging": {
@@ -93,17 +92,11 @@
       "paperWeight": 40
     },
     {
-      "name": {
-        "en": "12.5 cm blank",
-        "zh": "12.5 cm 展开规格"
-      },
+      "name": { "en": "12.5 cm blank", "zh": "12.5 cm 展开规格" },
       "baseDiameterMm": 50,
       "heightMm": 37.5,
       "shape": "round",
-      "material": {
-        "en": "Baking paper",
-        "zh": "蛋糕纸"
-      },
+      "material": { "en": "Baking paper", "zh": "蛋糕纸" },
       "packages": [
         {
           "packaging": {
@@ -120,12 +113,7 @@
     }
   ],
   "colors": [],
-  "patterns": [
-    {
-      "en": "Printed",
-      "zh": "印花"
-    }
-  ],
+  "patterns": [{ "en": "Printed", "zh": "印花" }],
   "customizable": "TODO_CUSTOMIZABLE",
   "seoTitle": {
     "en": "Printed Cupcake Liners — Additional Sizes | Junbeili",
@@ -137,19 +125,5 @@
   },
   "featured": false,
   "order": 78,
-  "moreColorsOnRequest": true,
-  "buyerPoints": [
-    {
-      "en": "Material: Baking paper, 40 g/m².",
-      "zh": "材料：蛋糕纸，40 g/m²。"
-    },
-    {
-      "en": "Base diameter: 35–50 mm.",
-      "zh": "底径：35–50 mm。"
-    },
-    {
-      "en": "Choose the print from a formed sample so you can see where the folds interrupt the design.",
-      "zh": "选印花时可看成形样杯，确认哪些图案会收进褶子。"
-    }
-  ]
+  "moreColorsOnRequest": true
 }

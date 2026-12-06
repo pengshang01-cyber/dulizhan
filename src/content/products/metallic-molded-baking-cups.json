@@ -2,14 +2,25 @@
   "sku": "TODO_SKU_METALLIC_MOLDED_BAKING_CUPS",
   "slug": "metallic-molded-baking-cups",
   "category": "muffin-molded-cups.json",
-  "title": {
-    "en": "Metallic Molded Baking Cups",
-    "zh": "金银色机制杯"
-  },
+  "title": { "en": "Metallic Molded Baking Cups", "zh": "金银色机制杯" },
   "summary": {
     "en": "An outer film gives these molded paper cups their gold or silver appearance. Choose the size of the cup independently from the finish used for the display.",
     "zh": "金银色机制杯的金属色外观来自杯纸外侧的膜面。可先按糕点选杯型大小，再分别比较金色和银色陈列效果。"
   },
+  "buyerPoints": [
+    {
+      "en": "Material: PE-coated cupstock with an outer film, 190 g/m².",
+      "zh": "材料：PE 淋膜口杯纸加外覆膜，190 g/m²。"
+    },
+    {
+      "en": "Base diameter: 50–61 mm.",
+      "zh": "底径：50–61 mm。"
+    },
+    {
+      "en": "Colors include Gold, Silver.",
+      "zh": "颜色可选金、银。"
+    }
+  ],
   "images": [
     {
       "image": "../../assets/images/products/metallic-molded-baking-cups-01.webp",
@@ -33,10 +44,7 @@
   "gsm": 190,
   "sizes": [
     {
-      "name": {
-        "en": "Small",
-        "zh": "小号"
-      },
+      "name": { "en": "Small", "zh": "小号" },
       "baseDiameterMm": 50,
       "heightMm": 45,
       "topDiameterMm": 60,
@@ -47,14 +55,8 @@
       },
       "packages": [
         {
-          "packaging": {
-            "en": "50 pcs / OPP bag",
-            "zh": "50 只 / OPP 袋"
-          },
-          "cartonLoading": {
-            "en": "50 pcs × 96 packs",
-            "zh": "50 只 × 96 条"
-          },
+          "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
+          "cartonLoading": { "en": "50 pcs × 96 packs", "zh": "50 只 × 96 条" },
           "cartonSpec": "71 × 31 × 44"
         }
       ],
@@ -62,10 +64,7 @@
       "paperWeight": 190
     },
     {
-      "name": {
-        "en": "Medium",
-        "zh": "中号"
-      },
+      "name": { "en": "Medium", "zh": "中号" },
       "baseDiameterMm": 61,
       "heightMm": 55,
       "topDiameterMm": 70,
@@ -76,14 +75,8 @@
       },
       "packages": [
         {
-          "packaging": {
-            "en": "50 pcs / OPP bag",
-            "zh": "50 只 / OPP 袋"
-          },
-          "cartonLoading": {
-            "en": "50 pcs × 60 packs",
-            "zh": "50 只 × 60 条"
-          },
+          "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
+          "cartonLoading": { "en": "50 pcs × 60 packs", "zh": "50 只 × 60 条" },
           "packWeight": "158 g",
           "packSize": "7 × 7 × 28 cm",
           "cartonWeight": "10.5 kg",
@@ -95,14 +88,8 @@
     }
   ],
   "colors": [
-    {
-      "en": "Gold",
-      "zh": "金"
-    },
-    {
-      "en": "Silver",
-      "zh": "银"
-    }
+    { "en": "Gold", "zh": "金" },
+    { "en": "Silver", "zh": "银" }
   ],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
@@ -116,19 +103,5 @@
   },
   "featured": false,
   "order": 47,
-  "moreColorsOnRequest": true,
-  "buyerPoints": [
-    {
-      "en": "Material: PE-coated cupstock with an outer film, 190 g/m².",
-      "zh": "材料：PE 淋膜口杯纸加外覆膜，190 g/m²。"
-    },
-    {
-      "en": "Base diameter: 50–61 mm.",
-      "zh": "底径：50–61 mm。"
-    },
-    {
-      "en": "Colors include Gold, Silver.",
-      "zh": "颜色可选金、银。"
-    }
-  ]
+  "moreColorsOnRequest": true
 }

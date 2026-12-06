@@ -2,14 +2,25 @@
   "sku": "TODO_SKU_FLOWER_SHAPED_BAKING_CUPS",
   "slug": "flower-shaped-baking-cups",
   "category": "tulip-shaped-baking-cups.json",
-  "title": {
-    "en": "Flower-Shaped Baking Cups",
-    "zh": "花朵杯"
-  },
+  "title": { "en": "Flower-Shaped Baking Cups", "zh": "花朵杯" },
   "summary": {
     "en": "The petal-shaped edge leaves a flower outline around a small dessert. Inspect the open sample from above when choosing how much paper edge to show around the cake.",
     "zh": "花朵杯的花瓣形上沿围成花朵轮廓，适合单份点心展示。选型时可从上方看打开的样杯，确定希望露出多少纸边。"
   },
+  "buyerPoints": [
+    {
+      "en": "Material: Greaseproof paper, 40 g/m².",
+      "zh": "材料：防油纸，40 g/m²。"
+    },
+    {
+      "en": "Send the base and opening sizes you need to check the fit before ordering.",
+      "zh": "请把所需底部和开口尺寸发来，订购前可先核对是否合适。"
+    },
+    {
+      "en": "For ordering: inspect the open sample from above when choosing how much paper edge to show around the cake.",
+      "zh": "配型时可参考：选型时可从上方看打开的样杯，确定希望露出多少纸边。"
+    }
+  ],
   "images": [
     {
       "image": "../../assets/images/products/flower-shaped-baking-cups-01.webp",
@@ -26,19 +37,10 @@
       }
     }
   ],
-  "material": {
-    "en": "Greaseproof paper",
-    "zh": "防油纸"
-  },
+  "material": { "en": "Greaseproof paper", "zh": "防油纸" },
   "gsm": 40,
   "sizes": [
-    {
-      "name": {
-        "en": "TODO_SIZE_NAME",
-        "zh": ""
-      },
-      "shape": "shaped"
-    }
+    { "name": { "en": "TODO_SIZE_NAME", "zh": "" }, "shape": "shaped" }
   ],
   "colors": [],
   "patterns": [],
@@ -52,19 +54,5 @@
     "zh": "花朵杯的花瓣形上沿围成花朵轮廓，适合单份点心展示。选型时可从上方看打开的样杯，确定希望露出多少纸边。"
   },
   "featured": false,
-  "order": 96,
-  "buyerPoints": [
-    {
-      "en": "Material: Greaseproof paper, 40 g/m².",
-      "zh": "材料：防油纸，40 g/m²。"
-    },
-    {
-      "en": "Send the base and opening sizes you need to check the fit before ordering.",
-      "zh": "请把所需底部和开口尺寸发来，订购前可先核对是否合适。"
-    },
-    {
-      "en": "For ordering: inspect the open sample from above when choosing how much paper edge to show around the cake.",
-      "zh": "配型时可参考：选型时可从上方看打开的样杯，确定希望露出多少纸边。"
-    }
-  ]
+  "order": 96
 }

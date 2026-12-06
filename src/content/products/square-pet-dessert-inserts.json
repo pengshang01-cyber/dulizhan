@@ -2,14 +2,25 @@
   "sku": "TODO_SKU_SQUARE_PET_DESSERT_INSERTS",
   "slug": "square-pet-dessert-inserts",
   "category": "pet-dessert-inserts.json",
-  "title": {
-    "en": "Square PET Dessert Inserts",
-    "zh": "方形 PET 塑料托"
-  },
+  "title": { "en": "Square PET Dessert Inserts", "zh": "方形 PET 塑料托" },
   "summary": {
     "en": "These clear PET inserts give a square dessert its own defined pocket. Compare the listed heights as well as the base, especially when the outer box has limited headroom.",
     "zh": "方形透明 PET 托为单份方形甜点提供独立位置。不同规格除了对杯底，也要看托高，尤其是外盒顶部空间较小时。"
   },
+  "buyerPoints": [
+    {
+      "en": "Material: Clear PET sheet.",
+      "zh": "材料：PET 透明片（塑料）。"
+    },
+    {
+      "en": "Height: 30–35 mm.",
+      "zh": "成形高度：30–35 mm。"
+    },
+    {
+      "en": "Colors include Clear.",
+      "zh": "颜色可选透明。"
+    }
+  ],
   "images": [
     {
       "image": "../../assets/images/products/square-pet-dessert-inserts-01.webp",
@@ -26,51 +37,30 @@
       }
     }
   ],
-  "material": {
-    "en": "Clear PET sheet",
-    "zh": "PET 透明片（塑料）"
-  },
+  "material": { "en": "Clear PET sheet", "zh": "PET 透明片（塑料）" },
   "sizes": [
     {
-      "name": {
-        "en": "60×60×30 mm",
-        "zh": "60×60×30 mm"
-      },
+      "name": { "en": "60×60×30 mm", "zh": "60×60×30 mm" },
       "heightMm": 30,
       "shape": "rectangular",
       "length": 60,
       "width": 60,
       "lengthUnit": "mm",
       "widthUnit": "mm",
-      "thickness": {
-        "en": "0.03 mm",
-        "zh": "0.03 mm（3 丝）"
-      }
+      "thickness": { "en": "0.03 mm", "zh": "0.03 mm（3 丝）" }
     },
     {
-      "name": {
-        "en": "60×60×35 mm",
-        "zh": "60×60×35 mm"
-      },
+      "name": { "en": "60×60×35 mm", "zh": "60×60×35 mm" },
       "heightMm": 35,
       "shape": "rectangular",
       "length": 60,
       "width": 60,
       "lengthUnit": "mm",
       "widthUnit": "mm",
-      "thickness": {
-        "en": "0.03 mm",
-        "zh": "0.03 mm（3 丝）"
-      }
+      "thickness": { "en": "0.03 mm", "zh": "0.03 mm（3 丝）" }
     }
   ],
-  "colors": [
-    {
-      "en": "Clear",
-      "zh": "透明",
-      "swatch": "#edf3f3"
-    }
-  ],
+  "colors": [{ "en": "Clear", "zh": "透明", "swatch": "#edf3f3" }],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
   "packaging": {
@@ -86,19 +76,5 @@
     "zh": "方形透明 PET 托为单份方形甜点提供独立位置。不同规格除了对杯底，也要看托高，尤其是外盒顶部空间较小时。"
   },
   "featured": false,
-  "order": 2,
-  "buyerPoints": [
-    {
-      "en": "Material: Clear PET sheet.",
-      "zh": "材料：PET 透明片（塑料）。"
-    },
-    {
-      "en": "Height: 30–35 mm.",
-      "zh": "成形高度：30–35 mm。"
-    },
-    {
-      "en": "Colors include Clear.",
-      "zh": "颜色可选透明。"
-    }
-  ]
+  "order": 2
 }

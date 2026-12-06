@@ -10,6 +10,24 @@
     "en": "The pleated paper wall of this round PET-coated cup opens out around a single cake. Compare the bottom diameter and height for fit, then choose how the print should read across the folds.",
     "zh": "PET 淋膜圆形纸杯的褶壁从底部向杯口张开，可装单只小蛋糕。先按底径和高度配糕点，再看图案跨过褶子后的效果。"
   },
+  "buyerPoints": [
+    {
+      "en": "Material: PET-coated paper, 110 g/m².",
+      "zh": "材料：PET 淋膜纸，110 g/m²。"
+    },
+    {
+      "en": "Base diameter: 30–160 mm.",
+      "zh": "底径：30–160 mm。"
+    },
+    {
+      "en": "Colors include Natural kraft, White with print.",
+      "zh": "颜色可选本色、白底印花。"
+    },
+    {
+      "en": "Custom printing is available. Send your artwork and the size you need.",
+      "zh": "支持定制。询价时请附图稿和所需规格。"
+    }
+  ],
   "images": [
     {
       "image": "../../assets/images/products/pet-coated-round-cups-white-m32.webp",
@@ -723,23 +741,5 @@
   },
   "featured": false,
   "order": 51,
-  "photoFirst": true,
-  "buyerPoints": [
-    {
-      "en": "Material: PET-coated paper, 110 g/m².",
-      "zh": "材料：PET 淋膜纸，110 g/m²。"
-    },
-    {
-      "en": "Base diameter: 30–160 mm.",
-      "zh": "底径：30–160 mm。"
-    },
-    {
-      "en": "Colors include Natural kraft, White with print.",
-      "zh": "颜色可选本色、白底印花。"
-    },
-    {
-      "en": "Custom printing is available. Send your artwork and the size you need.",
-      "zh": "支持定制。询价时请附图稿和所需规格。"
-    }
-  ]
+  "photoFirst": true
 }

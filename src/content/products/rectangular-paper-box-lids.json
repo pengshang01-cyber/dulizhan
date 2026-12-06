@@ -2,14 +2,25 @@
   "sku": "TODO_SKU_RECTANGULAR_PAPER_BOX_LIDS",
   "slug": "rectangular-paper-box-lids",
   "category": "cake-boxes.json",
-  "title": {
-    "en": "Rectangular Paper Box Lids",
-    "zh": "长方形纸盒盖"
-  },
+  "title": { "en": "Rectangular Paper Box Lids", "zh": "长方形纸盒盖" },
   "summary": {
     "en": "These clear rectangular lids let the contents of a matching paper box remain visible. Match the size to the box opening and check headroom above the finished dessert.",
     "zh": "透明长方形纸盒盖可与相配的盒身组合，盖好后仍能看到食品。先对盒口规格，再检查盖顶能否避开成品装饰。"
   },
+  "buyerPoints": [
+    {
+      "en": "Material: Clear PET sheet.",
+      "zh": "材料：PET 透明片（塑料）。"
+    },
+    {
+      "en": "Base length: 173–195 mm.",
+      "zh": "底部长：173–195 mm。"
+    },
+    {
+      "en": "Colors include Clear.",
+      "zh": "颜色可选透明。"
+    }
+  ],
   "images": [
     {
       "image": "../../assets/images/products/rectangular-paper-box-lids-m16-photo.webp",
@@ -50,73 +61,40 @@
       "scene": "display"
     }
   ],
-  "material": {
-    "en": "Clear PET sheet",
-    "zh": "PET 透明片（塑料）"
-  },
+  "material": { "en": "Clear PET sheet", "zh": "PET 透明片（塑料）" },
   "sizes": [
     {
-      "name": {
-        "en": "Medium",
-        "zh": "中号"
-      },
+      "name": { "en": "Medium", "zh": "中号" },
       "heightMm": 25,
       "shape": "rectangular",
       "baseLengthMm": 195,
       "baseWidthMm": 89,
-      "material": {
-        "en": "Clear PET sheet",
-        "zh": "PET 透明片（塑料）"
-      },
+      "material": { "en": "Clear PET sheet", "zh": "PET 透明片（塑料）" },
       "unitWeight": "7.2 g",
       "packages": [
         {
-          "packaging": {
-            "en": "50 pcs / OPP bag",
-            "zh": "50 只 / OPP 袋"
-          },
-          "cartonLoading": {
-            "en": "50 pcs × 20 packs",
-            "zh": "50 只 × 20 条"
-          }
+          "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
+          "cartonLoading": { "en": "50 pcs × 20 packs", "zh": "50 只 × 20 条" }
         }
       ]
     },
     {
-      "name": {
-        "en": "Large",
-        "zh": "大号"
-      },
+      "name": { "en": "Large", "zh": "大号" },
       "heightMm": 35,
       "shape": "rectangular",
       "baseLengthMm": 173,
       "baseWidthMm": 120,
-      "material": {
-        "en": "Clear PET sheet",
-        "zh": "PET 透明片（塑料）"
-      },
+      "material": { "en": "Clear PET sheet", "zh": "PET 透明片（塑料）" },
       "unitWeight": "9.2 g",
       "packages": [
         {
-          "packaging": {
-            "en": "50 pcs / OPP bag",
-            "zh": "50 只 / OPP 袋"
-          },
-          "cartonLoading": {
-            "en": "50 pcs × 20 packs",
-            "zh": "50 只 × 20 条"
-          }
+          "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
+          "cartonLoading": { "en": "50 pcs × 20 packs", "zh": "50 只 × 20 条" }
         }
       ]
     }
   ],
-  "colors": [
-    {
-      "en": "Clear",
-      "zh": "透明",
-      "swatch": "#edf3f3"
-    }
-  ],
+  "colors": [{ "en": "Clear", "zh": "透明", "swatch": "#edf3f3" }],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
   "seoTitle": {
@@ -128,19 +106,5 @@
     "zh": "透明长方形纸盒盖可与相配的盒身组合，盖好后仍能看到食品。先对盒口规格，再检查盖顶能否避开成品装饰。"
   },
   "featured": false,
-  "order": 93,
-  "buyerPoints": [
-    {
-      "en": "Material: Clear PET sheet.",
-      "zh": "材料：PET 透明片（塑料）。"
-    },
-    {
-      "en": "Base length: 173–195 mm.",
-      "zh": "底部长：173–195 mm。"
-    },
-    {
-      "en": "Colors include Clear.",
-      "zh": "颜色可选透明。"
-    }
-  ]
+  "order": 93
 }
