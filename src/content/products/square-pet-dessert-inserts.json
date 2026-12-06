@@ -4,8 +4,8 @@
   "category": "pet-dessert-inserts.json",
   "title": { "en": "Square PET Dessert Inserts", "zh": "方形 PET 塑料托" },
   "summary": {
-    "en": "Square PET Dessert Inserts made from PET.",
-    "zh": "方形 PET 塑料托，材质为 PET。"
+    "en": "Square clear PET sheet Dessert Inserts made from PET.",
+    "zh": "方形 PET 透明片（塑料） 塑料托，材质为 PET。"
   },
   "images": [
     {
@@ -23,8 +23,7 @@
       }
     }
   ],
-  "material": { "en": "PET", "zh": "PET" },
-  "gsm": "TODO_GSM",
+  "material": { "en": "Clear PET sheet", "zh": "PET 透明片（塑料）" },
   "sizes": [
     {
       "name": { "en": "60×60×30 mm", "zh": "60×60×30 mm" },
@@ -33,7 +32,8 @@
       "length": 60,
       "width": 60,
       "lengthUnit": "mm",
-      "widthUnit": "mm"
+      "widthUnit": "mm",
+      "thickness": { "en": "0.03 mm", "zh": "0.03 mm（3 丝）" }
     },
     {
       "name": { "en": "60×60×35 mm", "zh": "60×60×35 mm" },
@@ -42,7 +42,8 @@
       "length": 60,
       "width": 60,
       "lengthUnit": "mm",
-      "widthUnit": "mm"
+      "widthUnit": "mm",
+      "thickness": { "en": "0.03 mm", "zh": "0.03 mm（3 丝）" }
     }
   ],
   "colors": [{ "en": "Clear", "zh": "透明", "swatch": "#edf3f3" }],
@@ -54,8 +55,8 @@
   },
   "seoTitle": { "en": "Square PET Dessert Inserts", "zh": "方形 PET 塑料托" },
   "seoDescription": {
-    "en": "Square PET Dessert Inserts made from PET.",
-    "zh": "方形 PET 塑料托，材质为 PET。"
+    "en": "Square clear PET sheet Dessert Inserts made from PET.",
+    "zh": "方形 PET 透明片（塑料） 塑料托，材质为 PET。"
   },
   "featured": false,
   "order": 2

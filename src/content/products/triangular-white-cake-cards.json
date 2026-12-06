@@ -51,7 +51,6 @@
       "lengthUnit": "mm",
       "widthUnit": "mm",
       "material": { "en": "Food-grade white card", "zh": "食品级白卡" },
-      "paperWeight": 700,
       "packages": [
         {
           "packaging": { "en": "50 pcs / shrink wrap", "zh": "50 只 / 收缩膜" },
@@ -61,7 +60,8 @@
           }
         }
       ],
-      "hasLid": false
+      "hasLid": false,
+      "paperWeight": 700
     }
   ],
   "colors": [{ "en": "White", "zh": "白色", "swatch": "#ffffff" }],

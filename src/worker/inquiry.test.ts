@@ -189,6 +189,27 @@ describe("Worker inquiry API", () => {
   });
   afterEach(() => vi.restoreAllMocks());
 
+  it.each(["", "/zh"])(
+    "permanently redirects both merged cups in %s",
+    async (prefix) => {
+      for (const kind of ["round", "boat"]) {
+        const base = `https://preview.example${prefix}/products/pet-coated-baking-cups/`;
+        for (const suffix of ["", "/"]) {
+          const response = await handleRequest(
+            new Request(
+              base + "coated-" + kind + "-cups" + suffix + "?a=1&a=2",
+            ),
+            environment(),
+          );
+          expect(response.status).toBe(301);
+          expect(response.headers.get("Location")).toBe(
+            base + "pet-coated-" + kind + "-cups/?a=1&a=2",
+          );
+        }
+      }
+    },
+  );
+
   it.each([
     ["/", "GET"],
     ["/zh/contact/?from=inquiry&utm_source=m8%20review", "GET"],

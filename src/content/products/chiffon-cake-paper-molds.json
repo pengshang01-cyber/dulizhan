@@ -31,7 +31,6 @@
     }
   ],
   "material": { "en": "PE-coated paper", "zh": "PE 淋膜纸" },
-  "gsm": "260–300",
   "sizes": [
     {
       "name": { "en": "4 in", "zh": "4 英寸" },

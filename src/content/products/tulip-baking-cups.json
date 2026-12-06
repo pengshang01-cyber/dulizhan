@@ -4,7 +4,7 @@
   "category": "tulip-shaped-baking-cups.json",
   "title": { "en": "Tulip Baking Cups", "zh": "郁金香纸杯" },
   "summary": {
-    "en": "Tulip Baking Cups made from Silicone-coated paper.",
+    "en": "Tulip Baking Cups made from silicone-coated parchment.",
     "zh": "郁金香纸杯，材质为 硅油纸。"
   },
   "images": [
@@ -23,7 +23,7 @@
       }
     }
   ],
-  "material": { "en": "Silicone-coated paper", "zh": "硅油纸" },
+  "material": { "en": "Silicone-coated parchment", "zh": "硅油纸" },
   "gsm": 40,
   "sizes": [
     {
@@ -33,8 +33,7 @@
       "shape": "shaped",
       "lowHeightMm": 60,
       "highHeightMm": 90,
-      "material": { "en": "Silicone-coated paper", "zh": "硅油纸" },
-      "paperWeight": 40,
+      "material": { "en": "Silicone-coated parchment", "zh": "硅油纸" },
       "packages": [
         {
           "packaging": { "en": "200 pcs / OPP bag", "zh": "200 只 / OPP 袋" },
@@ -44,7 +43,8 @@
           }
         }
       ],
-      "hasLid": false
+      "hasLid": false,
+      "paperWeight": 40
     },
     {
       "shape": "shaped",
@@ -52,8 +52,7 @@
       "lowHeightMm": 40,
       "highHeightMm": 60,
       "topDiameterMm": 65,
-      "material": { "en": "Silicone-coated paper", "zh": "硅油纸" },
-      "paperWeight": 40,
+      "material": { "en": "Silicone-coated parchment", "zh": "硅油纸" },
       "packages": [
         {
           "packaging": { "en": "200 pcs / OPP bag", "zh": "200 只 / OPP 袋" },
@@ -64,7 +63,8 @@
         }
       ],
       "hasLid": false,
-      "name": { "en": "110", "zh": "110" }
+      "name": { "en": "110", "zh": "110" },
+      "paperWeight": 40
     },
     {
       "shape": "shaped",
@@ -72,8 +72,7 @@
       "lowHeightMm": 50,
       "highHeightMm": 80,
       "topDiameterMm": 80,
-      "material": { "en": "Silicone-coated paper", "zh": "硅油纸" },
-      "paperWeight": 40,
+      "material": { "en": "Silicone-coated parchment", "zh": "硅油纸" },
       "packages": [
         {
           "packaging": { "en": "200 pcs / OPP bag", "zh": "200 只 / OPP 袋" },
@@ -107,12 +106,12 @@
         }
       ],
       "hasLid": false,
-      "name": { "en": "150", "zh": "150" }
+      "name": { "en": "150", "zh": "150" },
+      "paperWeight": 40
     },
     {
       "shape": "shaped",
-      "material": { "en": "Silicone-coated paper", "zh": "硅油纸" },
-      "paperWeight": 40,
+      "material": { "en": "Silicone-coated parchment", "zh": "硅油纸" },
       "unitWeight": "0.8 g",
       "packages": [
         {
@@ -124,12 +123,12 @@
         }
       ],
       "hasLid": false,
-      "name": { "en": "160", "zh": "160" }
+      "name": { "en": "160", "zh": "160" },
+      "paperWeight": 40
     },
     {
       "shape": "shaped",
-      "material": { "en": "Silicone-coated paper", "zh": "硅油纸" },
-      "paperWeight": 40,
+      "material": { "en": "Silicone-coated parchment", "zh": "硅油纸" },
       "packages": [
         {
           "packaging": { "en": "200 pcs / OPP bag", "zh": "200 只 / OPP 袋" },
@@ -140,12 +139,12 @@
         }
       ],
       "hasLid": false,
-      "name": { "en": "165", "zh": "165" }
+      "name": { "en": "165", "zh": "165" },
+      "paperWeight": 40
     },
     {
       "shape": "shaped",
-      "material": { "en": "Silicone-coated paper", "zh": "硅油纸" },
-      "paperWeight": 40,
+      "material": { "en": "Silicone-coated parchment", "zh": "硅油纸" },
       "packages": [
         {
           "packaging": { "en": "200 pcs / OPP bag", "zh": "200 只 / OPP 袋" },
@@ -156,7 +155,8 @@
         }
       ],
       "hasLid": false,
-      "name": { "en": "175", "zh": "175" }
+      "name": { "en": "175", "zh": "175" },
+      "paperWeight": 40
     }
   ],
   "colors": [],
@@ -164,7 +164,7 @@
   "customizable": "TODO_CUSTOMIZABLE",
   "seoTitle": { "en": "Tulip Baking Cups", "zh": "郁金香纸杯" },
   "seoDescription": {
-    "en": "Tulip Baking Cups made from Silicone-coated paper.",
+    "en": "Tulip Baking Cups made from silicone-coated parchment.",
     "zh": "郁金香纸杯，材质为 硅油纸。"
   },
   "featured": false,

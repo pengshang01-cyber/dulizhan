@@ -33,7 +33,6 @@
       "topDiameterMm": 60,
       "shape": "round",
       "material": { "en": "PE-coated cupstock", "zh": "PE 淋膜口杯纸" },
-      "paperWeight": 160,
       "packages": [
         {
           "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
@@ -44,7 +43,8 @@
           "cartonSpec": "71 × 31 × 44"
         }
       ],
-      "hasLid": false
+      "hasLid": false,
+      "paperWeight": 160
     },
     {
       "name": { "en": "Medium", "zh": "中号" },
@@ -53,7 +53,6 @@
       "topDiameterMm": 70,
       "shape": "round",
       "material": { "en": "PE-coated cupstock", "zh": "PE 淋膜口杯纸" },
-      "paperWeight": 160,
       "packages": [
         {
           "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
@@ -64,7 +63,8 @@
           "cartonSpec": "70 × 31 × 40"
         }
       ],
-      "hasLid": false
+      "hasLid": false,
+      "paperWeight": 160
     }
   ],
   "colors": [{ "en": "Natural color", "zh": "本色" }],

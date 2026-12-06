@@ -11,7 +11,7 @@
     "zh": "彩色防油蛋糕纸托，材质为 彩色防油纸。"
   },
   "material": { "en": "Colored greaseproof paper", "zh": "彩色防油纸" },
-  "gsm": "TODO_GSM",
+  "gsm": 40,
   "images": [
     {
       "image": "../../assets/images/categories/standard-cupcake-liners-placeholder.png"

@@ -4,7 +4,7 @@
   "category": "muffin-molded-cups.json",
   "title": { "en": "Metallic Molded Baking Cups", "zh": "金银色机制杯" },
   "summary": {
-    "en": "Metallic Molded Baking Cups made from PE-coated cupstock with outer film.",
+    "en": "Metallic Molded Baking Cups made from PE-coated cupstock with an outer film.",
     "zh": "金银色机制杯，材质为 PE 淋膜口杯纸加外覆膜。"
   },
   "images": [
@@ -24,7 +24,7 @@
     }
   ],
   "material": {
-    "en": "PE-coated cupstock with outer film",
+    "en": "PE-coated cupstock with an outer film",
     "zh": "PE 淋膜口杯纸加外覆膜"
   },
   "gsm": 190,
@@ -36,10 +36,9 @@
       "topDiameterMm": 60,
       "shape": "round",
       "material": {
-        "en": "PE-coated cupstock with outer film",
+        "en": "PE-coated cupstock with an outer film",
         "zh": "PE 淋膜口杯纸加外覆膜"
       },
-      "paperWeight": 190,
       "packages": [
         {
           "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
@@ -47,7 +46,8 @@
           "cartonSpec": "71 × 31 × 44"
         }
       ],
-      "hasLid": false
+      "hasLid": false,
+      "paperWeight": 190
     },
     {
       "name": { "en": "Medium", "zh": "中号" },
@@ -56,10 +56,9 @@
       "topDiameterMm": 70,
       "shape": "round",
       "material": {
-        "en": "PE-coated cupstock with outer film",
+        "en": "PE-coated cupstock with an outer film",
         "zh": "PE 淋膜口杯纸加外覆膜"
       },
-      "paperWeight": 190,
       "packages": [
         {
           "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
@@ -70,7 +69,8 @@
           "cartonSpec": "70 × 31 × 40"
         }
       ],
-      "hasLid": false
+      "hasLid": false,
+      "paperWeight": 190
     }
   ],
   "colors": [
@@ -81,7 +81,7 @@
   "customizable": "TODO_CUSTOMIZABLE",
   "seoTitle": { "en": "Metallic Molded Baking Cups", "zh": "金银色机制杯" },
   "seoDescription": {
-    "en": "Metallic Molded Baking Cups made from PE-coated cupstock with outer film.",
+    "en": "Metallic Molded Baking Cups made from PE-coated cupstock with an outer film.",
     "zh": "金银色机制杯，材质为 PE 淋膜口杯纸加外覆膜。"
   },
   "featured": false,

@@ -2,12 +2,22 @@
   "sku": "TODO_SKU_PET_COATED_ROUND_CUPS",
   "slug": "pet-coated-round-cups",
   "category": "pet-coated-baking-cups.json",
-  "title": { "en": "PET-Coated Round Baking Cups", "zh": "PET 淋膜圆形纸杯" },
+  "title": {
+    "en": "PET-Coated Round Baking Cups",
+    "zh": "PET 淋膜圆形纸杯"
+  },
   "summary": {
     "en": "PET-Coated Round Baking Cups made from PET-coated paper.",
     "zh": "PET 淋膜圆形纸杯，材质为 PET 淋膜纸。"
   },
   "images": [
+    {
+      "image": "../../assets/images/products/pet-coated-round-cups-white-m32.webp",
+      "alt": {
+        "en": "PET-Coated Round Baking Cups, plain white — product image",
+        "zh": "PET 淋膜圆形纸杯（素白）产品图"
+      }
+    },
     {
       "image": "../../assets/images/products/pet-coated-round-cups-01.webp",
       "alt": {
@@ -28,18 +38,47 @@
         "en": "PET-Coated Round Baking Cups — printed round cup at an angle",
         "zh": "PET 淋膜圆形纸杯，印花圆杯斜视"
       }
+    },
+    {
+      "image": "../../assets/images/products/coated-round-cups-01.webp",
+      "alt": {
+        "en": "PET-Coated Round Baking Cups — white pleated round cup",
+        "zh": "PET 淋膜圆形纸杯，白色折纹圆杯"
+      }
+    },
+    {
+      "image": "../../assets/images/products/coated-round-cups-02.webp",
+      "alt": {
+        "en": "PET-Coated Round Baking Cups — round opening from above",
+        "zh": "PET 淋膜圆形纸杯，圆形开口俯视"
+      }
+    },
+    {
+      "image": "../../assets/images/products/coated-round-cups-03.webp",
+      "alt": {
+        "en": "PET-Coated Round Baking Cups — wide white round cup",
+        "zh": "PET 淋膜圆形纸杯，宽口白色圆杯"
+      }
     }
   ],
-  "material": { "en": "PET-coated paper", "zh": "PET 淋膜纸" },
+  "material": {
+    "en": "PET-coated paper",
+    "zh": "PET 淋膜纸"
+  },
   "gsm": 110,
   "sizes": [
     {
-      "name": { "en": "50×30 mm", "zh": "50×30 mm" },
+      "name": {
+        "en": "50×30 mm",
+        "zh": "50×30 mm"
+      },
       "baseDiameterMm": 50,
       "heightMm": 30,
       "shape": "round",
-      "material": { "en": "PET-coated paper", "zh": "PET 淋膜纸" },
-      "paperWeight": 110,
+      "material": {
+        "en": "PET-coated paper",
+        "zh": "PET 淋膜纸"
+      },
       "packages": [
         {
           "packaging": {
@@ -56,15 +95,21 @@
           "cartonSpec": "43 × 33 × 35"
         }
       ],
-      "hasLid": false
+      "hasLid": false,
+      "paperWeight": 110
     },
     {
-      "name": { "en": "75×25 mm", "zh": "75×25 mm" },
+      "name": {
+        "en": "75×25 mm",
+        "zh": "75×25 mm"
+      },
       "baseDiameterMm": 75,
       "heightMm": 25,
       "shape": "round",
-      "material": { "en": "PET-coated paper", "zh": "PET 淋膜纸" },
-      "paperWeight": 110,
+      "material": {
+        "en": "PET-coated paper",
+        "zh": "PET 淋膜纸"
+      },
       "packages": [
         {
           "packaging": {
@@ -77,21 +122,30 @@
           }
         }
       ],
-      "hasLid": false
+      "hasLid": false,
+      "paperWeight": 110
     },
     {
-      "name": { "en": "60×30 mm", "zh": "60×30 mm" },
+      "name": {
+        "en": "60×30 mm",
+        "zh": "60×30 mm"
+      },
       "baseDiameterMm": 60,
       "heightMm": 30,
       "shape": "round"
     },
     {
-      "name": { "en": "50×35 mm", "zh": "50×35 mm" },
+      "name": {
+        "en": "50×35 mm",
+        "zh": "50×35 mm"
+      },
       "baseDiameterMm": 50,
       "heightMm": 35,
       "shape": "round",
-      "material": { "en": "PET-coated paper", "zh": "PET 淋膜纸" },
-      "paperWeight": 110,
+      "material": {
+        "en": "PET-coated paper",
+        "zh": "PET 淋膜纸"
+      },
       "packages": [
         {
           "packaging": {
@@ -104,15 +158,21 @@
           }
         }
       ],
-      "hasLid": false
+      "hasLid": false,
+      "paperWeight": 110
     },
     {
-      "name": { "en": "85×25 mm", "zh": "85×25 mm" },
+      "name": {
+        "en": "85×25 mm",
+        "zh": "85×25 mm"
+      },
       "baseDiameterMm": 85,
       "heightMm": 25,
       "shape": "round",
-      "material": { "en": "PET-coated paper", "zh": "PET 淋膜纸" },
-      "paperWeight": 110,
+      "material": {
+        "en": "PET-coated paper",
+        "zh": "PET 淋膜纸"
+      },
       "packages": [
         {
           "packaging": {
@@ -143,21 +203,30 @@
           "cartonSpec": "49 × 36 × 21"
         }
       ],
-      "hasLid": false
+      "hasLid": false,
+      "paperWeight": 110
     },
     {
-      "name": { "en": "70×30 mm", "zh": "70×30 mm" },
+      "name": {
+        "en": "70×30 mm",
+        "zh": "70×30 mm"
+      },
       "baseDiameterMm": 70,
       "heightMm": 30,
       "shape": "round"
     },
     {
-      "name": { "en": "80×25 mm", "zh": "80×25 mm" },
+      "name": {
+        "en": "80×25 mm",
+        "zh": "80×25 mm"
+      },
       "baseDiameterMm": 80,
       "heightMm": 25,
       "shape": "round",
-      "material": { "en": "PET-coated paper", "zh": "PET 淋膜纸" },
-      "paperWeight": 110,
+      "material": {
+        "en": "PET-coated paper",
+        "zh": "PET 淋膜纸"
+      },
       "packages": [
         {
           "packaging": {
@@ -171,15 +240,21 @@
           "cartonSpec": "49 × 27 × 39"
         }
       ],
-      "hasLid": false
+      "hasLid": false,
+      "paperWeight": 110
     },
     {
-      "name": { "en": "90×27.5 mm", "zh": "90×27.5 mm" },
+      "name": {
+        "en": "90×27.5 mm",
+        "zh": "90×27.5 mm"
+      },
       "baseDiameterMm": 90,
       "heightMm": 27.5,
       "shape": "round",
-      "material": { "en": "PET-coated paper", "zh": "PET 淋膜纸" },
-      "paperWeight": 110,
+      "material": {
+        "en": "PET-coated paper",
+        "zh": "PET 淋膜纸"
+      },
       "packages": [
         {
           "packaging": {
@@ -210,15 +285,21 @@
           "cartonSpec": "53 × 37 × 22"
         }
       ],
-      "hasLid": false
+      "hasLid": false,
+      "paperWeight": 110
     },
     {
-      "name": { "en": "80×30 mm", "zh": "80×30 mm" },
+      "name": {
+        "en": "80×30 mm",
+        "zh": "80×30 mm"
+      },
       "baseDiameterMm": 80,
       "heightMm": 30,
       "shape": "round",
-      "material": { "en": "PET-coated paper", "zh": "PET 淋膜纸" },
-      "paperWeight": 110,
+      "material": {
+        "en": "PET-coated paper",
+        "zh": "PET 淋膜纸"
+      },
       "packages": [
         {
           "packaging": {
@@ -249,8 +330,14 @@
           "cartonSpec": "49 × 27 × 39"
         },
         {
-          "packaging": { "en": "50 pcs / shrink wrap", "zh": "50 只 / 收缩膜" },
-          "cartonLoading": { "en": "50 pcs × 80 packs", "zh": "50 只 × 80 条" },
+          "packaging": {
+            "en": "50 pcs / shrink wrap",
+            "zh": "50 只 / 收缩膜"
+          },
+          "cartonLoading": {
+            "en": "50 pcs × 80 packs",
+            "zh": "50 只 × 80 条"
+          },
           "packWeight": "83 g",
           "packSize": "9.5 × 9.5 × 8.5 cm",
           "cartonWeight": "7 kg",
@@ -271,15 +358,21 @@
           "cartonSpec": "49 × 36 × 21"
         }
       ],
-      "hasLid": false
+      "hasLid": false,
+      "paperWeight": 110
     },
     {
-      "name": { "en": "90×32.5 mm", "zh": "90×32.5 mm" },
+      "name": {
+        "en": "90×32.5 mm",
+        "zh": "90×32.5 mm"
+      },
       "baseDiameterMm": 90,
       "heightMm": 32.5,
       "shape": "round",
-      "material": { "en": "PET-coated paper", "zh": "PET 淋膜纸" },
-      "paperWeight": 110,
+      "material": {
+        "en": "PET-coated paper",
+        "zh": "PET 淋膜纸"
+      },
       "packages": [
         {
           "packaging": {
@@ -296,15 +389,21 @@
           "cartonSpec": "51 × 29 × 41"
         }
       ],
-      "hasLid": false
+      "hasLid": false,
+      "paperWeight": 110
     },
     {
-      "name": { "en": "90×30 mm", "zh": "90×30 mm" },
+      "name": {
+        "en": "90×30 mm",
+        "zh": "90×30 mm"
+      },
       "baseDiameterMm": 90,
       "heightMm": 30,
       "shape": "round",
-      "material": { "en": "PET-coated paper", "zh": "PET 淋膜纸" },
-      "paperWeight": 110,
+      "material": {
+        "en": "PET-coated paper",
+        "zh": "PET 淋膜纸"
+      },
       "packages": [
         {
           "packaging": {
@@ -335,8 +434,14 @@
           "cartonSpec": "51 × 29 × 41"
         },
         {
-          "packaging": { "en": "50 pcs / shrink wrap", "zh": "50 只 / 收缩膜" },
-          "cartonLoading": { "en": "50 pcs × 80 packs", "zh": "50 只 × 80 条" },
+          "packaging": {
+            "en": "50 pcs / shrink wrap",
+            "zh": "50 只 / 收缩膜"
+          },
+          "cartonLoading": {
+            "en": "50 pcs × 80 packs",
+            "zh": "50 只 × 80 条"
+          },
           "packWeight": "87 g",
           "packSize": "10.5 × 10.5 × 8 cm",
           "cartonWeight": "7.55 kg",
@@ -357,15 +462,21 @@
           "cartonSpec": "53 × 37 × 22"
         }
       ],
-      "hasLid": false
+      "hasLid": false,
+      "paperWeight": 110
     },
     {
-      "name": { "en": "90×35 mm", "zh": "90×35 mm" },
+      "name": {
+        "en": "90×35 mm",
+        "zh": "90×35 mm"
+      },
       "baseDiameterMm": 90,
       "heightMm": 35,
       "shape": "round",
-      "material": { "en": "PET-coated paper", "zh": "PET 淋膜纸" },
-      "paperWeight": 110,
+      "material": {
+        "en": "PET-coated paper",
+        "zh": "PET 淋膜纸"
+      },
       "packages": [
         {
           "packaging": {
@@ -378,15 +489,21 @@
           }
         }
       ],
-      "hasLid": false
+      "hasLid": false,
+      "paperWeight": 110
     },
     {
-      "name": { "en": "120×50 mm", "zh": "120×50 mm" },
+      "name": {
+        "en": "120×50 mm",
+        "zh": "120×50 mm"
+      },
       "baseDiameterMm": 120,
       "heightMm": 50,
       "shape": "round",
-      "material": { "en": "PET-coated paper", "zh": "PET 淋膜纸" },
-      "paperWeight": 110,
+      "material": {
+        "en": "PET-coated paper",
+        "zh": "PET 淋膜纸"
+      },
       "packages": [
         {
           "packaging": {
@@ -399,34 +516,50 @@
           }
         }
       ],
-      "hasLid": false
+      "hasLid": false,
+      "paperWeight": 110
     },
     {
-      "name": { "en": "45×30 mm", "zh": "45×30 mm" },
+      "name": {
+        "en": "45×30 mm",
+        "zh": "45×30 mm"
+      },
       "baseDiameterMm": 45,
       "heightMm": 30,
       "shape": "round"
     },
     {
-      "name": { "en": "85×30 mm", "zh": "85×30 mm" },
+      "name": {
+        "en": "85×30 mm",
+        "zh": "85×30 mm"
+      },
       "baseDiameterMm": 85,
       "heightMm": 30,
       "shape": "round"
     },
     {
-      "name": { "en": "135×60 mm", "zh": "135×60 mm" },
+      "name": {
+        "en": "135×60 mm",
+        "zh": "135×60 mm"
+      },
       "baseDiameterMm": 135,
       "heightMm": 60,
       "shape": "round"
     },
     {
-      "name": { "en": "30×20 mm", "zh": "30×20 mm" },
+      "name": {
+        "en": "30×20 mm",
+        "zh": "30×20 mm"
+      },
       "baseDiameterMm": 30,
       "heightMm": 20,
       "shape": "round"
     },
     {
-      "name": { "en": "30×30 mm", "zh": "30×30 mm" },
+      "name": {
+        "en": "30×30 mm",
+        "zh": "30×30 mm"
+      },
       "baseDiameterMm": 30,
       "heightMm": 30,
       "shape": "round"
@@ -435,8 +568,10 @@
       "shape": "round",
       "baseDiameterMm": 115,
       "heightMm": 27.5,
-      "material": { "en": "PET-coated paper", "zh": "PET 淋膜纸" },
-      "paperWeight": 110,
+      "material": {
+        "en": "PET-coated paper",
+        "zh": "PET 淋膜纸"
+      },
       "packages": [
         {
           "packaging": {
@@ -454,14 +589,20 @@
         }
       ],
       "hasLid": false,
-      "name": { "en": "17 cm · 115 × 27.5 mm", "zh": "17 cm · 115 × 27.5 mm" }
+      "name": {
+        "en": "17 cm · 115 × 27.5 mm",
+        "zh": "17 cm · 115 × 27.5 mm"
+      },
+      "paperWeight": 110
     },
     {
       "shape": "round",
       "baseDiameterMm": 70,
       "heightMm": 25,
-      "material": { "en": "PET-coated paper", "zh": "PET 淋膜纸" },
-      "paperWeight": 110,
+      "material": {
+        "en": "PET-coated paper",
+        "zh": "PET 淋膜纸"
+      },
       "packages": [
         {
           "packaging": {
@@ -475,14 +616,20 @@
         }
       ],
       "hasLid": false,
-      "name": { "en": "12 cm · 70 × 25 mm", "zh": "12 cm · 70 × 25 mm" }
+      "name": {
+        "en": "12 cm · 70 × 25 mm",
+        "zh": "12 cm · 70 × 25 mm"
+      },
+      "paperWeight": 110
     },
     {
       "shape": "round",
       "baseDiameterMm": 50,
       "heightMm": 25,
-      "material": { "en": "PET-coated paper", "zh": "PET 淋膜纸" },
-      "paperWeight": 110,
+      "material": {
+        "en": "PET-coated paper",
+        "zh": "PET 淋膜纸"
+      },
       "packages": [
         {
           "packaging": {
@@ -496,14 +643,20 @@
         }
       ],
       "hasLid": false,
-      "name": { "en": "10 cm · 50 × 25 mm", "zh": "10 cm · 50 × 25 mm" }
+      "name": {
+        "en": "10 cm · 50 × 25 mm",
+        "zh": "10 cm · 50 × 25 mm"
+      },
+      "paperWeight": 110
     },
     {
       "shape": "round",
       "baseDiameterMm": 135,
       "heightMm": 45,
-      "material": { "en": "PET-coated paper", "zh": "PET 淋膜纸" },
-      "paperWeight": 110,
+      "material": {
+        "en": "PET-coated paper",
+        "zh": "PET 淋膜纸"
+      },
       "packages": [
         {
           "packaging": {
@@ -517,12 +670,42 @@
         }
       ],
       "hasLid": false,
-      "name": { "en": "22.5 cm · 135 × 45 mm", "zh": "22.5 cm · 135 × 45 mm" }
+      "name": {
+        "en": "22.5 cm · 135 × 45 mm",
+        "zh": "22.5 cm · 135 × 45 mm"
+      },
+      "paperWeight": 110
+    },
+    {
+      "name": {
+        "en": "160×45 mm",
+        "zh": "160×45 mm"
+      },
+      "baseDiameterMm": 160,
+      "heightMm": 45,
+      "shape": "round"
+    },
+    {
+      "name": {
+        "en": "40×25 mm",
+        "zh": "40×25 mm"
+      },
+      "baseDiameterMm": 40,
+      "heightMm": 25,
+      "shape": "round"
     }
   ],
   "colors": [
-    { "en": "Natural kraft", "zh": "本色", "swatch": "#be9b70" },
-    { "en": "White with print", "zh": "白底印花", "swatch": "#f5f1eb" }
+    {
+      "en": "Natural kraft",
+      "zh": "本色",
+      "swatch": "#be9b70"
+    },
+    {
+      "en": "White with print",
+      "zh": "白底印花",
+      "swatch": "#f5f1eb"
+    }
   ],
   "patterns": [],
   "customizable": true,
@@ -539,5 +722,6 @@
     "zh": "PET 淋膜圆形纸杯，材质为 PET 淋膜纸。"
   },
   "featured": false,
-  "order": 51
+  "order": 51,
+  "photoFirst": true
 }

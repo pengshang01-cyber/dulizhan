@@ -1,0 +1,97 @@
+{
+  "slug": "square-foil-air-fryer-liners",
+  "product": {
+    "en": "Square Foil-Laminated Air Fryer Liners",
+    "zh": "方形铝箔空气炸锅纸"
+  },
+  "category": "air-fryer-liners",
+  "categoryName": "空气炸锅纸",
+  "published": true,
+  "family": "air-fryer",
+  "familyName": "空气炸锅纸",
+  "source": "data-import/confirmed-materials-2026-12.xlsx · 产品规格",
+  "material": {
+    "en": "Foil-laminated paper",
+    "zh": "铝箔复合纸"
+  },
+  "appearance": {
+    "outside": "#ede4d4",
+    "inside": "#ede4d4",
+    "finish": "foil",
+    "insideMetallic": true,
+    "outsideMetallic": true,
+    "colorSource": "采用商品现有色块；没有对应色块时按表中材质示意，非印刷色号。"
+  },
+  "variants": [
+    {
+      "id": "6-in",
+      "label": {
+        "en": "6 in",
+        "zh": "6 英寸"
+      },
+      "row": 294,
+      "modelLevel": "rough",
+      "listedMm": {
+        "height": 45.0,
+        "length": 160.0,
+        "width": 160.0
+      },
+      "dimensionsText": "高45 长160 宽160",
+      "grammageGsm": 90,
+      "thickness": null,
+      "form": "rectangle",
+      "style": "fluted",
+      "modelMm": {
+        "baseX": 122.353,
+        "baseY": 122.353,
+        "topX": 160.0,
+        "topY": 160.0,
+        "height": 45.0
+      },
+      "pleats": 59,
+      "rimMm": 0,
+      "missing": ["请量底部的长和宽", "请数褶子并拍杯口和侧面的样子"],
+      "estimated": [
+        "图中采用的底、口、高分别是 122.353×122.353、160×160、45 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 59 道折或花瓣",
+        "转角半径仅作外形示意"
+      ],
+      "url": "/models/catalog/square-foil-air-fryer-liners/6-in.glb"
+    },
+    {
+      "id": "8-in",
+      "label": {
+        "en": "8 in",
+        "zh": "8 英寸"
+      },
+      "row": 295,
+      "modelLevel": "rough",
+      "listedMm": {
+        "height": 45.0,
+        "length": 200.0,
+        "width": 200.0
+      },
+      "dimensionsText": "高45 长200 宽200",
+      "grammageGsm": 90,
+      "thickness": null,
+      "form": "rectangle",
+      "style": "fluted",
+      "modelMm": {
+        "baseX": 152.941,
+        "baseY": 152.941,
+        "topX": 200.0,
+        "topY": 200.0,
+        "height": 45.0
+      },
+      "pleats": 72,
+      "rimMm": 0,
+      "missing": ["请量底部的长和宽", "请数褶子并拍杯口和侧面的样子"],
+      "estimated": [
+        "图中采用的底、口、高分别是 152.941×152.941、200×200、45 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 72 道折或花瓣",
+        "转角半径仅作外形示意"
+      ],
+      "url": "/models/catalog/square-foil-air-fryer-liners/8-in.glb"
+    }
+  ]
+}

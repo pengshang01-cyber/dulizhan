@@ -1,3 +1,4 @@
+import { currentProductSlug } from "./merged-products";
 import { isPrintProduct } from "./print-products";
 import { confirmedText } from "./placeholders";
 
@@ -37,7 +38,7 @@ export function readInquiryProduct(value: unknown): InquiryProduct | undefined {
   const model = confirmedText(sku);
   const designId = (value as InquiryProduct).designId;
   return {
-    slug,
+    slug: currentProductSlug(slug),
     title: confirmedText(title) ?? slug,
     category,
     ...(isPrintProduct(slug) &&
@@ -67,6 +68,7 @@ export function parseQuantityInput(value: string): number | null | undefined {
 function normalize(value: unknown): InquiryItem[] {
   if (!Array.isArray(value)) return [];
   const seen = new Set<string>();
+  const bySlug = new Map<string, InquiryItem>();
   const result: InquiryItem[] = [];
   for (const candidate of value) {
     const product = readInquiryProduct(candidate);
@@ -77,12 +79,21 @@ function normalize(value: unknown): InquiryItem[] {
       (candidate as InquiryProduct & { quantity?: unknown }).quantity ?? null;
     if (
       (quantity !== null && !isQuantity(quantity)) ||
-      seen.has(product.slug)
+      seen.has(candidate.slug)
     ) {
       continue;
     }
-    result.push({ ...product, quantity });
-    seen.add(product.slug);
+    seen.add(candidate.slug);
+    const earlier = bySlug.get(product.slug);
+    if (earlier) {
+      const total = (earlier.quantity ?? 0) + (quantity ?? 0);
+      if (isQuantity(total)) earlier.quantity = total;
+      if (candidate.slug === product.slug) earlier.title = product.title;
+      continue;
+    }
+    const line = { ...product, quantity };
+    result.push(line);
+    bySlug.set(product.slug, line);
   }
   return result;
 }
@@ -163,7 +174,7 @@ export function addItem(product: InquiryProduct): boolean {
     typeof window === "undefined" ||
     !normalized ||
     (publishedSlugs && !publishedSlugs.has(normalized.slug)) ||
-    items.some(({ slug }) => slug === product.slug)
+    existing
   ) {
     return false;
   }

@@ -1,0 +1,279 @@
+{
+  "slug": "round-pet-dessert-inserts",
+  "product": {
+    "en": "Round PET Dessert Inserts",
+    "zh": "圆形 PET 塑料托"
+  },
+  "category": "pet-dessert-inserts",
+  "categoryName": "PET 塑料托",
+  "published": true,
+  "family": "pet-inserts",
+  "familyName": "透明 PET 塑料托",
+  "source": "data-import/confirmed-materials-2026-12.xlsx · 产品规格",
+  "material": {
+    "en": "Clear PET sheet",
+    "zh": "PET 透明片（塑料）"
+  },
+  "appearance": {
+    "outside": "#edf3f3",
+    "inside": "#edf3f3",
+    "finish": "clear-pet",
+    "insideMetallic": false,
+    "outsideMetallic": false,
+    "colorSource": "采用商品现有色块；没有对应色块时按表中材质示意，非印刷色号。"
+  },
+  "variants": [
+    {
+      "id": "50x30-mm",
+      "label": {
+        "en": "50×30 mm",
+        "zh": "50×30 mm"
+      },
+      "row": 238,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseDiameter": 50.0,
+        "height": 30.0
+      },
+      "dimensionsText": "底径50 高30",
+      "grammageGsm": null,
+      "thickness": {
+        "en": "0.03 mm",
+        "zh": "0.03 mm（3 丝）"
+      },
+      "form": "round",
+      "style": "fluted",
+      "modelMm": {
+        "baseX": 50.0,
+        "baseY": 50.0,
+        "topX": 69.0,
+        "topY": 69.0,
+        "height": 30.0
+      },
+      "pleats": 24,
+      "rimMm": 0,
+      "missing": ["请量杯口直径", "请数褶子并拍杯口和侧面的样子"],
+      "estimated": [
+        "图中采用的底、口、高分别是 50×50、69×69、30 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 24 道折或花瓣"
+      ],
+      "url": "/models/catalog/round-pet-dessert-inserts/50x30-mm.glb"
+    },
+    {
+      "id": "57x57-mm",
+      "label": {
+        "en": "57×57 mm",
+        "zh": "57×57 mm"
+      },
+      "row": 239,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseDiameter": 57.0,
+        "height": 57.0
+      },
+      "dimensionsText": "底径57 高57",
+      "grammageGsm": null,
+      "thickness": {
+        "en": "0.03 mm",
+        "zh": "0.03 mm（3 丝）"
+      },
+      "form": "round",
+      "style": "fluted",
+      "modelMm": {
+        "baseX": 57.0,
+        "baseY": 57.0,
+        "topX": 78.66,
+        "topY": 78.66,
+        "height": 57.0
+      },
+      "pleats": 27,
+      "rimMm": 0,
+      "missing": ["请量杯口直径", "请数褶子并拍杯口和侧面的样子"],
+      "estimated": [
+        "图中采用的底、口、高分别是 57×57、78.66×78.66、57 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 27 道折或花瓣"
+      ],
+      "url": "/models/catalog/round-pet-dessert-inserts/57x57-mm.glb"
+    },
+    {
+      "id": "57x60-mm",
+      "label": {
+        "en": "57×60 mm",
+        "zh": "57×60 mm"
+      },
+      "row": 240,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseDiameter": 57.0,
+        "height": 60.0
+      },
+      "dimensionsText": "底径57 高60",
+      "grammageGsm": null,
+      "thickness": {
+        "en": "0.03 mm",
+        "zh": "0.03 mm（3 丝）"
+      },
+      "form": "round",
+      "style": "fluted",
+      "modelMm": {
+        "baseX": 57.0,
+        "baseY": 57.0,
+        "topX": 78.66,
+        "topY": 78.66,
+        "height": 60.0
+      },
+      "pleats": 27,
+      "rimMm": 0,
+      "missing": ["请量杯口直径", "请数褶子并拍杯口和侧面的样子"],
+      "estimated": [
+        "图中采用的底、口、高分别是 57×57、78.66×78.66、60 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 27 道折或花瓣"
+      ],
+      "url": "/models/catalog/round-pet-dessert-inserts/57x60-mm.glb"
+    },
+    {
+      "id": "60x25-mm",
+      "label": {
+        "en": "60×25 mm",
+        "zh": "60×25 mm"
+      },
+      "row": 241,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseDiameter": 60.0,
+        "height": 25.0
+      },
+      "dimensionsText": "底径60 高25",
+      "grammageGsm": null,
+      "thickness": {
+        "en": "0.03 mm",
+        "zh": "0.03 mm（3 丝）"
+      },
+      "form": "round",
+      "style": "fluted",
+      "modelMm": {
+        "baseX": 60.0,
+        "baseY": 60.0,
+        "topX": 82.8,
+        "topY": 82.8,
+        "height": 25.0
+      },
+      "pleats": 29,
+      "rimMm": 0,
+      "missing": ["请量杯口直径", "请数褶子并拍杯口和侧面的样子"],
+      "estimated": [
+        "图中采用的底、口、高分别是 60×60、82.8×82.8、25 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 29 道折或花瓣"
+      ],
+      "url": "/models/catalog/round-pet-dessert-inserts/60x25-mm.glb"
+    },
+    {
+      "id": "60x30-mm",
+      "label": {
+        "en": "60×30 mm",
+        "zh": "60×30 mm"
+      },
+      "row": 242,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseDiameter": 60.0,
+        "height": 30.0
+      },
+      "dimensionsText": "底径60 高30",
+      "grammageGsm": null,
+      "thickness": {
+        "en": "0.03 mm",
+        "zh": "0.03 mm（3 丝）"
+      },
+      "form": "round",
+      "style": "fluted",
+      "modelMm": {
+        "baseX": 60.0,
+        "baseY": 60.0,
+        "topX": 82.8,
+        "topY": 82.8,
+        "height": 30.0
+      },
+      "pleats": 29,
+      "rimMm": 0,
+      "missing": ["请量杯口直径", "请数褶子并拍杯口和侧面的样子"],
+      "estimated": [
+        "图中采用的底、口、高分别是 60×60、82.8×82.8、30 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 29 道折或花瓣"
+      ],
+      "url": "/models/catalog/round-pet-dessert-inserts/60x30-mm.glb"
+    },
+    {
+      "id": "75x47-5-mm",
+      "label": {
+        "en": "75×47.5 mm",
+        "zh": "75×47.5 mm"
+      },
+      "row": 243,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseDiameter": 75.0,
+        "height": 47.5
+      },
+      "dimensionsText": "底径75 高47.5",
+      "grammageGsm": null,
+      "thickness": {
+        "en": "0.03 mm",
+        "zh": "0.03 mm（3 丝）"
+      },
+      "form": "round",
+      "style": "fluted",
+      "modelMm": {
+        "baseX": 75.0,
+        "baseY": 75.0,
+        "topX": 103.5,
+        "topY": 103.5,
+        "height": 47.5
+      },
+      "pleats": 36,
+      "rimMm": 0,
+      "missing": ["请量杯口直径", "请数褶子并拍杯口和侧面的样子"],
+      "estimated": [
+        "图中采用的底、口、高分别是 75×75、103.5×103.5、47.5 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 36 道折或花瓣"
+      ],
+      "url": "/models/catalog/round-pet-dessert-inserts/75x47-5-mm.glb"
+    },
+    {
+      "id": "75x62-5-mm",
+      "label": {
+        "en": "75×62.5 mm",
+        "zh": "75×62.5 mm"
+      },
+      "row": 244,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseDiameter": 75.0,
+        "height": 62.5
+      },
+      "dimensionsText": "底径75 高62.5",
+      "grammageGsm": null,
+      "thickness": {
+        "en": "0.03 mm",
+        "zh": "0.03 mm（3 丝）"
+      },
+      "form": "round",
+      "style": "fluted",
+      "modelMm": {
+        "baseX": 75.0,
+        "baseY": 75.0,
+        "topX": 103.5,
+        "topY": 103.5,
+        "height": 62.5
+      },
+      "pleats": 36,
+      "rimMm": 0,
+      "missing": ["请量杯口直径", "请数褶子并拍杯口和侧面的样子"],
+      "estimated": [
+        "图中采用的底、口、高分别是 75×75、103.5×103.5、62.5 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 36 道折或花瓣"
+      ],
+      "url": "/models/catalog/round-pet-dessert-inserts/75x62-5-mm.glb"
+    }
+  ]
+}

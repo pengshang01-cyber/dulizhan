@@ -40,8 +40,8 @@
       "scene": "display"
     }
   ],
-  "material": { "en": "TODO_MATERIAL", "zh": "" },
-  "gsm": "TODO_GSM",
+  "material": { "en": "Gold card", "zh": "金卡纸" },
+  "gsm": 700,
   "sizes": [
     {
       "name": { "en": "110×75 mm", "zh": "110×75 mm" },

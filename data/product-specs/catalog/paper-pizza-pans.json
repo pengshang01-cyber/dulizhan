@@ -1,0 +1,155 @@
+{
+  "slug": "paper-pizza-pans",
+  "product": {
+    "en": "Paper Pizza Pans",
+    "zh": "纸质披萨盘"
+  },
+  "category": "paper-baking-molds",
+  "categoryName": "纸质烤模",
+  "published": true,
+  "family": "molds",
+  "familyName": "纸质戚风模和披萨盘",
+  "source": "data-import/confirmed-materials-2026-12.xlsx · 产品规格",
+  "material": {
+    "en": "PET-coated paper",
+    "zh": "PET 淋膜纸"
+  },
+  "appearance": {
+    "outside": "#be9b70",
+    "inside": "#be9b70",
+    "finish": "coated",
+    "insideMetallic": false,
+    "outsideMetallic": false,
+    "colorSource": "采用商品现有色块；没有对应色块时按表中材质示意，非印刷色号。"
+  },
+  "variants": [
+    {
+      "id": "4-in",
+      "label": {
+        "en": "4 in",
+        "zh": "4 英寸"
+      },
+      "row": 234,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseDiameter": 115.0,
+        "height": 25.0
+      },
+      "dimensionsText": "底径115 高25",
+      "grammageGsm": 110,
+      "thickness": null,
+      "form": "round",
+      "style": "smooth",
+      "modelMm": {
+        "baseX": 115.0,
+        "baseY": 115.0,
+        "topX": 158.7,
+        "topY": 158.7,
+        "height": 25.0
+      },
+      "pleats": 0,
+      "rimMm": 0,
+      "missing": ["请量杯口直径"],
+      "estimated": [
+        "图中采用的底、口、高分别是 115×115、158.7×158.7、25 mm；只把工厂表列出的数当作已量值"
+      ],
+      "url": "/models/catalog/paper-pizza-pans/4-in.glb"
+    },
+    {
+      "id": "6-in",
+      "label": {
+        "en": "6 in",
+        "zh": "6 英寸"
+      },
+      "row": 235,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseDiameter": 140.0,
+        "height": 20.0
+      },
+      "dimensionsText": "底径140 高20",
+      "grammageGsm": 110,
+      "thickness": null,
+      "form": "round",
+      "style": "smooth",
+      "modelMm": {
+        "baseX": 140.0,
+        "baseY": 140.0,
+        "topX": 193.2,
+        "topY": 193.2,
+        "height": 20.0
+      },
+      "pleats": 0,
+      "rimMm": 0,
+      "missing": ["请量杯口直径"],
+      "estimated": [
+        "图中采用的底、口、高分别是 140×140、193.2×193.2、20 mm；只把工厂表列出的数当作已量值"
+      ],
+      "url": "/models/catalog/paper-pizza-pans/6-in.glb"
+    },
+    {
+      "id": "7-in",
+      "label": {
+        "en": "7 in",
+        "zh": "7 英寸"
+      },
+      "row": 236,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseDiameter": 160.0,
+        "height": 25.0
+      },
+      "dimensionsText": "底径160 高25",
+      "grammageGsm": 110,
+      "thickness": null,
+      "form": "round",
+      "style": "smooth",
+      "modelMm": {
+        "baseX": 160.0,
+        "baseY": 160.0,
+        "topX": 220.8,
+        "topY": 220.8,
+        "height": 25.0
+      },
+      "pleats": 0,
+      "rimMm": 0,
+      "missing": ["请量杯口直径"],
+      "estimated": [
+        "图中采用的底、口、高分别是 160×160、220.8×220.8、25 mm；只把工厂表列出的数当作已量值"
+      ],
+      "url": "/models/catalog/paper-pizza-pans/7-in.glb"
+    },
+    {
+      "id": "8-in",
+      "label": {
+        "en": "8 in",
+        "zh": "8 英寸"
+      },
+      "row": 237,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseDiameter": 200.0,
+        "height": 25.0
+      },
+      "dimensionsText": "底径200 高25",
+      "grammageGsm": 110,
+      "thickness": null,
+      "form": "round",
+      "style": "smooth",
+      "modelMm": {
+        "baseX": 200.0,
+        "baseY": 200.0,
+        "topX": 276.0,
+        "topY": 276.0,
+        "height": 25.0
+      },
+      "pleats": 0,
+      "rimMm": 0,
+      "missing": ["请量杯口直径"],
+      "estimated": [
+        "图中采用的底、口、高分别是 200×200、276×276、25 mm；只把工厂表列出的数当作已量值"
+      ],
+      "url": "/models/catalog/paper-pizza-pans/8-in.glb"
+    }
+  ]
+}

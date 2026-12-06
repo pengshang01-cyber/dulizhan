@@ -20,6 +20,7 @@ const fieldLabels = [
   ["topNarrow", "products.topNarrow"],
   ["material", "products.material"],
   ["paperWeight", "products.paperWeight"],
+  ["thickness", "products.paperThickness"],
   ["unitWeight", "products.unitWeight"],
   ["lid", "products.companionLid"],
   ["specification", "products.sizeSpecification"],
@@ -90,7 +91,7 @@ function pair(length?: number | string, width?: number | string, unit = "mm") {
 }
 
 export function dimensionCells(size: Dimensions, locale: Locale) {
-  const weight = confirmedText(size.paperWeight);
+  const weight = paperGrade(size.paperWeight, locale);
   const roll = size.shape === "roll";
   const sheet = size.shape === "sheet";
   const round = size.shape === "round";
@@ -125,10 +126,23 @@ export function dimensionCells(size: Dimensions, locale: Locale) {
     topWide: !sheet && !roll ? measurement(size.topWideMm) : undefined,
     topNarrow: !sheet && !roll ? measurement(size.topNarrowMm) : undefined,
     material: confirmedLocalized(size.material, locale),
-    paperWeight: weight && t("products.weightValue", locale, { value: weight }),
+    paperWeight: weight,
+    thickness: confirmedLocalized(size.thickness, locale),
     unitWeight: formatWeight(size.unitWeight),
     specification: confirmedLocalized(size.specification, locale),
   };
+}
+
+function paperGrade(value: unknown, locale: Locale) {
+  const grade = confirmedText(value);
+  return (
+    grade &&
+    t(
+      grade.includes("/") ? "products.weightOptions" : "products.weightValue",
+      locale,
+      { value: grade },
+    )
+  );
 }
 
 function availableColumns(
@@ -157,14 +171,11 @@ export function productSpecifications(
   defaults: Pick<SiteConfig, "stockMoq" | "customMoq" | "productionLeadTime">,
   locale: Locale,
 ) {
-  const weight = confirmedText(product.gsm);
+  const weight = paperGrade(product.gsm, locale);
   const rows = (
     [
       ["products.material", confirmedLocalized(product.material, locale)],
-      [
-        "products.paperWeight",
-        weight && t("products.weightValue", locale, { value: weight }),
-      ],
+      ["products.paperWeight", weight],
       [
         "products.minimumOrder",
         confirmedLocalized(product.moq, locale) ??
@@ -202,7 +213,7 @@ export function productSpecifications(
         material:
           cells.material === sharedMaterial ? undefined : cells.material,
         paperWeight:
-          confirmedText(size.paperWeight) === weight
+          paperGrade(size.paperWeight, locale) === weight
             ? undefined
             : cells.paperWeight,
         lid:

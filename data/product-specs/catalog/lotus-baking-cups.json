@@ -1,0 +1,162 @@
+{
+  "slug": "lotus-baking-cups",
+  "product": {
+    "en": "Lotus Baking Cups",
+    "zh": "莲花杯"
+  },
+  "category": "tulip-shaped-baking-cups",
+  "categoryName": "造型纸杯",
+  "published": true,
+  "family": "petals",
+  "familyName": "郁金香和莲花等尖瓣杯",
+  "source": "data-import/confirmed-materials-2026-12.xlsx · 产品规格",
+  "material": {
+    "en": "Silicone-coated parchment or greaseproof paper",
+    "zh": "硅油纸 / 防油纸（两种都能做）"
+  },
+  "appearance": {
+    "outside": "#ffffff",
+    "inside": "#ffffff",
+    "finish": "coated",
+    "insideMetallic": false,
+    "outsideMetallic": false,
+    "colorSource": "采用商品现有色块；没有对应色块时按表中材质示意，非印刷色号。"
+  },
+  "variants": [
+    {
+      "id": "150",
+      "label": {
+        "en": "150",
+        "zh": "150"
+      },
+      "row": 173,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseDiameter": 50.0,
+        "topDiameter": 95.0
+      },
+      "dimensionsText": "底径50 口径95",
+      "grammageGsm": "40 / 60 / 75",
+      "thickness": null,
+      "form": "round",
+      "style": "petal",
+      "modelMm": {
+        "baseX": 50.0,
+        "baseY": 50.0,
+        "topX": 95.0,
+        "topY": 95.0,
+        "height": 65.0
+      },
+      "pleats": 6,
+      "rimMm": 0,
+      "missing": ["请拍顶部，并量花尖和凹处的高度"],
+      "estimated": [
+        "图中采用的底、口、高分别是 50×50、95×95、65 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 6 道折或花瓣"
+      ],
+      "url": "/models/catalog/lotus-baking-cups/150.glb"
+    },
+    {
+      "id": "160-50x75-mm",
+      "label": {
+        "en": "160 · 50×75 mm",
+        "zh": "160 · 50×75 mm"
+      },
+      "row": 174,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseDiameter": 50.0,
+        "topDiameter": 100.0,
+        "height": 75.0
+      },
+      "dimensionsText": "底径50 口径100 高75",
+      "grammageGsm": "40 / 60 / 75",
+      "thickness": null,
+      "form": "round",
+      "style": "petal",
+      "modelMm": {
+        "baseX": 50.0,
+        "baseY": 50.0,
+        "topX": 100.0,
+        "topY": 100.0,
+        "height": 75.0
+      },
+      "pleats": 6,
+      "rimMm": 0,
+      "missing": ["请拍顶部，并量花尖和凹处的高度"],
+      "estimated": [
+        "图中采用的底、口、高分别是 50×50、100×100、75 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 6 道折或花瓣"
+      ],
+      "url": "/models/catalog/lotus-baking-cups/160-50x75-mm.glb"
+    },
+    {
+      "id": "160-50x90-mm",
+      "label": {
+        "en": "160 · 50×90 mm",
+        "zh": "160 · 50×90 mm"
+      },
+      "row": 175,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseDiameter": 50.0,
+        "topDiameter": 110.0,
+        "height": 90.0
+      },
+      "dimensionsText": "底径50 口径110 高90",
+      "grammageGsm": "40 / 60 / 75",
+      "thickness": null,
+      "form": "round",
+      "style": "petal",
+      "modelMm": {
+        "baseX": 50.0,
+        "baseY": 50.0,
+        "topX": 110.0,
+        "topY": 110.0,
+        "height": 90.0
+      },
+      "pleats": 6,
+      "rimMm": 0,
+      "missing": ["请拍顶部，并量花尖和凹处的高度"],
+      "estimated": [
+        "图中采用的底、口、高分别是 50×50、110×110、90 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 6 道折或花瓣"
+      ],
+      "url": "/models/catalog/lotus-baking-cups/160-50x90-mm.glb"
+    },
+    {
+      "id": "170-50x95-mm",
+      "label": {
+        "en": "170 · 50×95 mm",
+        "zh": "170 · 50×95 mm"
+      },
+      "row": 176,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseDiameter": 50.0,
+        "topDiameter": 115.0,
+        "height": 95.0
+      },
+      "dimensionsText": "底径50 口径115 高95",
+      "grammageGsm": "40 / 60 / 75",
+      "thickness": null,
+      "form": "round",
+      "style": "petal",
+      "modelMm": {
+        "baseX": 50.0,
+        "baseY": 50.0,
+        "topX": 115.0,
+        "topY": 115.0,
+        "height": 95.0
+      },
+      "pleats": 6,
+      "rimMm": 0,
+      "missing": ["请拍顶部，并量花尖和凹处的高度"],
+      "estimated": [
+        "图中采用的底、口、高分别是 50×50、115×115、95 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 6 道折或花瓣"
+      ],
+      "url": "/models/catalog/lotus-baking-cups/170-50x95-mm.glb"
+    }
+  ]
+}

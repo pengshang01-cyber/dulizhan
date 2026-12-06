@@ -24,7 +24,6 @@
     }
   ],
   "material": { "en": "PET-coated paper", "zh": "PET 淋膜纸" },
-  "gsm": "TODO_GSM",
   "sizes": [
     {
       "name": { "en": "Large", "zh": "大号" },

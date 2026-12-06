@@ -12,26 +12,76 @@
   },
   "images": [
     {
+      "image": "../../assets/images/products/pet-coated-boat-cups-large-windmill-m32.webp",
+      "alt": {
+        "en": "PET-Coated Boat-Shaped Baking Cups, large windmill print — product image",
+        "zh": "PET 淋膜船型纸杯（大风车）产品图"
+      }
+    },
+    {
+      "image": "../../assets/images/products/pet-coated-boat-cups-white-m32.webp",
+      "alt": {
+        "en": "PET-Coated Boat-Shaped Baking Cups, plain white — product image",
+        "zh": "PET 淋膜船型纸杯（素白）产品图"
+      }
+    },
+    {
+      "image": "../../assets/images/products/pet-coated-boat-cups-windmill-lettering-m32.webp",
+      "alt": {
+        "en": "PET-Coated Boat-Shaped Baking Cups, windmill print with horizontal lettering — product image",
+        "zh": "PET 淋膜船型纸杯（风车横排字）产品图"
+      }
+    },
+    {
+      "image": "../../assets/images/products/pet-coated-boat-cups-brown-check-dots-m32.webp",
+      "alt": {
+        "en": "PET-Coated Boat-Shaped Baking Cups, brown check and dots — product image",
+        "zh": "PET 淋膜船型纸杯（棕格圆点）产品图"
+      }
+    },
+    {
       "image": "../../assets/images/products/pet-coated-boat-cups-01.webp",
       "alt": {
         "en": "Two windmill-print boat-shaped baking cups, showing the inner opening and outer folds",
         "zh": "两只风车印花船型纸杯，展示开口与外壁褶纹"
       }
+    },
+    {
+      "image": "../../assets/images/products/coated-boat-cups-01.webp",
+      "alt": {
+        "en": "PET-Coated Boat-Shaped Baking Cups — large printed boat-shaped liner",
+        "zh": "PET 淋膜船型纸杯，大号印花船形杯"
+      }
+    },
+    {
+      "image": "../../assets/images/products/coated-boat-cups-02.webp",
+      "alt": {
+        "en": "PET-Coated Boat-Shaped Baking Cups — boat-shaped opening from above",
+        "zh": "PET 淋膜船型纸杯，船形开口俯视"
+      }
     }
   ],
-  "material": { "en": "PET-coated paper", "zh": "PET 淋膜纸" },
+  "material": {
+    "en": "PET-coated paper",
+    "zh": "PET 淋膜纸"
+  },
   "gsm": 110,
   "sizes": [
     {
-      "name": { "en": "142×50×25 mm", "zh": "142×50×25 mm" },
+      "name": {
+        "en": "142×50×25 mm",
+        "zh": "142×50×25 mm"
+      },
       "heightMm": 25,
       "shape": "shaped",
       "length": 142,
       "width": 50,
       "lengthUnit": "mm",
       "widthUnit": "mm",
-      "material": { "en": "PET-coated paper", "zh": "PET 淋膜纸" },
-      "paperWeight": 110,
+      "material": {
+        "en": "PET-coated paper",
+        "zh": "PET 淋膜纸"
+      },
       "packages": [
         {
           "packaging": {
@@ -62,8 +112,14 @@
           "cartonSpec": "63 × 26 × 32"
         },
         {
-          "packaging": { "en": "50 pcs / shrink wrap", "zh": "50 只 / 收缩膜" },
-          "cartonLoading": { "en": "50 pcs × 80 packs", "zh": "50 只 × 80 条" },
+          "packaging": {
+            "en": "50 pcs / shrink wrap",
+            "zh": "50 只 / 收缩膜"
+          },
+          "cartonLoading": {
+            "en": "50 pcs × 80 packs",
+            "zh": "50 只 × 80 条"
+          },
           "packWeight": "92 g",
           "packSize": "15.5 × 6 × 6.5 cm",
           "cartonWeight": "7.7 kg",
@@ -84,10 +140,14 @@
           "cartonSpec": "34 × 33 × 33"
         }
       ],
-      "hasLid": false
+      "hasLid": false,
+      "paperWeight": 110
     },
     {
-      "name": { "en": "100×50×35 mm", "zh": "100×50×35 mm" },
+      "name": {
+        "en": "100×50×35 mm",
+        "zh": "100×50×35 mm"
+      },
       "heightMm": 35,
       "shape": "shaped",
       "length": 100,
@@ -96,7 +156,10 @@
       "widthUnit": "mm"
     },
     {
-      "name": { "en": "72×35×25 mm", "zh": "72×35×25 mm" },
+      "name": {
+        "en": "72×35×25 mm",
+        "zh": "72×35×25 mm"
+      },
       "heightMm": 25,
       "shape": "shaped",
       "length": 72,
@@ -105,7 +168,10 @@
       "widthUnit": "mm"
     },
     {
-      "name": { "en": "50×45 mm", "zh": "50×45 mm" },
+      "name": {
+        "en": "50×45 mm",
+        "zh": "50×45 mm"
+      },
       "heightMm": 45,
       "specification": {
         "en": "Base 50 mm, height 45 mm",
@@ -120,8 +186,10 @@
       "width": 50,
       "widthUnit": "mm",
       "heightMm": 30,
-      "material": { "en": "PET-coated paper", "zh": "PET 淋膜纸" },
-      "paperWeight": 110,
+      "material": {
+        "en": "PET-coated paper",
+        "zh": "PET 淋膜纸"
+      },
       "packages": [
         {
           "packaging": {
@@ -152,8 +220,14 @@
           "cartonSpec": "63 × 26 × 32"
         },
         {
-          "packaging": { "en": "50 pcs / shrink wrap", "zh": "50 只 / 收缩膜" },
-          "cartonLoading": { "en": "50 pcs × 80 packs", "zh": "50 只 × 80 条" },
+          "packaging": {
+            "en": "50 pcs / shrink wrap",
+            "zh": "50 只 / 收缩膜"
+          },
+          "cartonLoading": {
+            "en": "50 pcs × 80 packs",
+            "zh": "50 只 × 80 条"
+          },
           "packWeight": "95 g",
           "packSize": "15 × 6 × 8.5 cm",
           "cartonWeight": "8.7 kg",
@@ -161,12 +235,24 @@
         }
       ],
       "hasLid": false,
-      "name": { "en": "142 × 50 × 30 mm", "zh": "142 × 50 × 30 mm" }
+      "name": {
+        "en": "142 × 50 × 30 mm",
+        "zh": "142 × 50 × 30 mm"
+      },
+      "paperWeight": 110
     }
   ],
   "colors": [
-    { "en": "Natural kraft", "zh": "本色", "swatch": "#be9b70" },
-    { "en": "White with print", "zh": "白底印花", "swatch": "#f5f1eb" }
+    {
+      "en": "Natural kraft",
+      "zh": "本色",
+      "swatch": "#be9b70"
+    },
+    {
+      "en": "White with print",
+      "zh": "白底印花",
+      "swatch": "#f5f1eb"
+    }
   ],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
@@ -183,5 +269,6 @@
     "zh": "PET 淋膜船型纸杯，材质为 PET 淋膜纸。"
   },
   "featured": false,
-  "order": 56
+  "order": 56,
+  "photoFirst": true
 }

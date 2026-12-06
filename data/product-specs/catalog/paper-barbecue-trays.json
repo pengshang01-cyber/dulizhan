@@ -1,0 +1,225 @@
+{
+  "slug": "paper-barbecue-trays",
+  "product": {
+    "en": "Paper Barbecue Trays",
+    "zh": "烧烤纸盘"
+  },
+  "category": "paper-bowls-trays",
+  "categoryName": "纸碗与餐盒",
+  "published": true,
+  "family": "trays",
+  "familyName": "圆盘和长方盘",
+  "source": "data-import/confirmed-materials-2026-12.xlsx · 产品规格",
+  "material": {
+    "en": "PE-coated paper",
+    "zh": "PE 淋膜纸"
+  },
+  "appearance": {
+    "outside": "#be9b70",
+    "inside": "#be9b70",
+    "finish": "coated",
+    "insideMetallic": false,
+    "outsideMetallic": false,
+    "colorSource": "采用商品现有色块；没有对应色块时按表中材质示意，非印刷色号。"
+  },
+  "variants": [
+    {
+      "id": "no-1",
+      "label": {
+        "en": "No. 1",
+        "zh": "1号"
+      },
+      "row": 337,
+      "modelLevel": "standard",
+      "listedMm": {
+        "baseLength": 198.0,
+        "baseWidth": 124.0,
+        "topLength": 248.0,
+        "topWidth": 174.0,
+        "height": 22.0
+      },
+      "dimensionsText": "底长198 底宽124 口长248 口宽174 高22",
+      "grammageGsm": null,
+      "thickness": null,
+      "form": "rectangle",
+      "style": "smooth",
+      "modelMm": {
+        "baseX": 198.0,
+        "baseY": 124.0,
+        "topX": 248.0,
+        "topY": 174.0,
+        "height": 22.0
+      },
+      "pleats": 0,
+      "rimMm": 0,
+      "missing": [],
+      "estimated": [],
+      "url": "/models/catalog/paper-barbecue-trays/no-1.glb"
+    },
+    {
+      "id": "no-2",
+      "label": {
+        "en": "No. 2",
+        "zh": "2号"
+      },
+      "row": 338,
+      "modelLevel": "standard",
+      "listedMm": {
+        "baseLength": 156.0,
+        "baseWidth": 116.0,
+        "topLength": 203.0,
+        "topWidth": 163.0,
+        "height": 22.0
+      },
+      "dimensionsText": "底长156 底宽116 口长203 口宽163 高22",
+      "grammageGsm": null,
+      "thickness": null,
+      "form": "rectangle",
+      "style": "smooth",
+      "modelMm": {
+        "baseX": 156.0,
+        "baseY": 116.0,
+        "topX": 203.0,
+        "topY": 163.0,
+        "height": 22.0
+      },
+      "pleats": 0,
+      "rimMm": 0,
+      "missing": [],
+      "estimated": [],
+      "url": "/models/catalog/paper-barbecue-trays/no-2.glb"
+    },
+    {
+      "id": "no-3",
+      "label": {
+        "en": "No. 3",
+        "zh": "3号"
+      },
+      "row": 339,
+      "modelLevel": "standard",
+      "listedMm": {
+        "baseLength": 155.0,
+        "baseWidth": 85.0,
+        "topLength": 209.0,
+        "topWidth": 139.0,
+        "height": 43.0
+      },
+      "dimensionsText": "底长155 底宽85 口长209 口宽139 高43",
+      "grammageGsm": null,
+      "thickness": null,
+      "form": "rectangle",
+      "style": "smooth",
+      "modelMm": {
+        "baseX": 155.0,
+        "baseY": 85.0,
+        "topX": 209.0,
+        "topY": 139.0,
+        "height": 43.0
+      },
+      "pleats": 0,
+      "rimMm": 0,
+      "missing": [],
+      "estimated": [],
+      "url": "/models/catalog/paper-barbecue-trays/no-3.glb"
+    },
+    {
+      "id": "no-4",
+      "label": {
+        "en": "No. 4",
+        "zh": "4号"
+      },
+      "row": 340,
+      "modelLevel": "standard",
+      "listedMm": {
+        "baseLength": 125.0,
+        "baseWidth": 102.0,
+        "topLength": 170.0,
+        "topWidth": 148.0,
+        "height": 24.0
+      },
+      "dimensionsText": "底长125 底宽102 口长170 口宽148 高24",
+      "grammageGsm": null,
+      "thickness": null,
+      "form": "rectangle",
+      "style": "smooth",
+      "modelMm": {
+        "baseX": 125.0,
+        "baseY": 102.0,
+        "topX": 170.0,
+        "topY": 148.0,
+        "height": 24.0
+      },
+      "pleats": 0,
+      "rimMm": 0,
+      "missing": [],
+      "estimated": [],
+      "url": "/models/catalog/paper-barbecue-trays/no-4.glb"
+    },
+    {
+      "id": "no-5",
+      "label": {
+        "en": "No. 5",
+        "zh": "5号"
+      },
+      "row": 341,
+      "modelLevel": "standard",
+      "listedMm": {
+        "baseLength": 137.0,
+        "baseWidth": 89.0,
+        "topLength": 170.0,
+        "topWidth": 122.0,
+        "height": 16.0
+      },
+      "dimensionsText": "底长137 底宽89 口长170 口宽122 高16",
+      "grammageGsm": null,
+      "thickness": null,
+      "form": "rectangle",
+      "style": "smooth",
+      "modelMm": {
+        "baseX": 137.0,
+        "baseY": 89.0,
+        "topX": 170.0,
+        "topY": 122.0,
+        "height": 16.0
+      },
+      "pleats": 0,
+      "rimMm": 0,
+      "missing": [],
+      "estimated": [],
+      "url": "/models/catalog/paper-barbecue-trays/no-5.glb"
+    },
+    {
+      "id": "no-6",
+      "label": {
+        "en": "No. 6",
+        "zh": "6号"
+      },
+      "row": 342,
+      "modelLevel": "standard",
+      "listedMm": {
+        "baseLength": 149.0,
+        "baseWidth": 85.0,
+        "topLength": 205.0,
+        "topWidth": 141.0,
+        "height": 24.0
+      },
+      "dimensionsText": "底长149 底宽85 口长205 口宽141 高24",
+      "grammageGsm": null,
+      "thickness": null,
+      "form": "rectangle",
+      "style": "smooth",
+      "modelMm": {
+        "baseX": 149.0,
+        "baseY": 85.0,
+        "topX": 205.0,
+        "topY": 141.0,
+        "height": 24.0
+      },
+      "pleats": 0,
+      "rimMm": 0,
+      "missing": [],
+      "estimated": [],
+      "url": "/models/catalog/paper-barbecue-trays/no-6.glb"
+    }
+  ]
+}

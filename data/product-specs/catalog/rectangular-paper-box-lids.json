@@ -1,0 +1,97 @@
+{
+  "slug": "rectangular-paper-box-lids",
+  "product": {
+    "en": "Rectangular Paper Box Lids",
+    "zh": "长方形纸盒盖"
+  },
+  "category": "cake-boxes",
+  "categoryName": "蛋糕盒与包装盒",
+  "published": true,
+  "family": "lids",
+  "familyName": "配套透明盖",
+  "source": "data-import/confirmed-materials-2026-12.xlsx · 产品规格",
+  "material": {
+    "en": "Clear PET sheet",
+    "zh": "PET 透明片（塑料）"
+  },
+  "appearance": {
+    "outside": "#edf3f3",
+    "inside": "#edf3f3",
+    "finish": "clear-pet",
+    "insideMetallic": false,
+    "outsideMetallic": false,
+    "colorSource": "采用商品现有色块；没有对应色块时按表中材质示意，非印刷色号。"
+  },
+  "variants": [
+    {
+      "id": "medium",
+      "label": {
+        "en": "Medium",
+        "zh": "中号"
+      },
+      "row": 320,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseLength": 195.0,
+        "baseWidth": 89.0,
+        "height": 25.0
+      },
+      "dimensionsText": "底长195 底宽89 高25",
+      "grammageGsm": null,
+      "thickness": null,
+      "form": "rectangle",
+      "style": "lid",
+      "modelMm": {
+        "baseX": 195.0,
+        "baseY": 89.0,
+        "topX": 195.0,
+        "topY": 89.0,
+        "height": 25.0
+      },
+      "pleats": 0,
+      "rimMm": 0,
+      "missing": ["请量盖顶和裙边，侧拍盖子的卡口"],
+      "estimated": [
+        "图中采用的底、口、高分别是 195×89、195×89、25 mm；只把工厂表列出的数当作已量值",
+        "转角半径仅作外形示意",
+        "盖顶暂按裙边的 80% 收窄，卡扣未量"
+      ],
+      "url": "/models/catalog/rectangular-paper-box-lids/medium.glb"
+    },
+    {
+      "id": "large",
+      "label": {
+        "en": "Large",
+        "zh": "大号"
+      },
+      "row": 321,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseLength": 173.0,
+        "baseWidth": 120.0,
+        "height": 35.0
+      },
+      "dimensionsText": "底长173 底宽120 高35",
+      "grammageGsm": null,
+      "thickness": null,
+      "form": "rectangle",
+      "style": "lid",
+      "modelMm": {
+        "baseX": 173.0,
+        "baseY": 120.0,
+        "topX": 173.0,
+        "topY": 120.0,
+        "height": 35.0
+      },
+      "pleats": 0,
+      "rimMm": 0,
+      "missing": ["请量盖顶和裙边，侧拍盖子的卡口"],
+      "estimated": [
+        "图中采用的底、口、高分别是 173×120、173×120、35 mm；只把工厂表列出的数当作已量值",
+        "转角半径仅作外形示意",
+        "盖顶暂按裙边的 80% 收窄，卡扣未量"
+      ],
+      "url": "/models/catalog/rectangular-paper-box-lids/large.glb"
+    }
+  ]
+}

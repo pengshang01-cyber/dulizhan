@@ -4,7 +4,7 @@
   "category": "cupcake-liners.json",
   "title": { "en": "Boat-Shaped Paper Liners", "zh": "小船型纸托" },
   "summary": {
-    "en": "Boat-Shaped Paper Liners made from cake liner paper.",
+    "en": "Boat-Shaped Paper Liners made from baking paper.",
     "zh": "小船型纸托，材质为 蛋糕纸。"
   },
   "images": [
@@ -23,7 +23,7 @@
       }
     }
   ],
-  "material": { "en": "Cake liner paper", "zh": "蛋糕纸" },
+  "material": { "en": "Baking paper", "zh": "蛋糕纸" },
   "gsm": 40,
   "sizes": [
     {
@@ -42,7 +42,7 @@
   "packaging": { "en": "1000 pcs/pack × 50 packs", "zh": "1000 个/包 × 50 包" },
   "seoTitle": { "en": "Boat-Shaped Paper Liners", "zh": "小船型纸托" },
   "seoDescription": {
-    "en": "Boat-Shaped Paper Liners made from cake liner paper.",
+    "en": "Boat-Shaped Paper Liners made from baking paper.",
     "zh": "小船型纸托，材质为 蛋糕纸。"
   },
   "featured": false,

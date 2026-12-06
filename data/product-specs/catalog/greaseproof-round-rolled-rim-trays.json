@@ -1,0 +1,97 @@
+{
+  "slug": "greaseproof-round-rolled-rim-trays",
+  "product": {
+    "en": "Greaseproof Round Rolled-Rim Trays",
+    "zh": "防油纸圆盘卷口杯"
+  },
+  "category": "rolled-rim-baking-cups",
+  "categoryName": "卷口杯",
+  "published": true,
+  "family": "trays",
+  "familyName": "圆盘和长方盘",
+  "source": "data-import/confirmed-materials-2026-12.xlsx · 产品规格",
+  "material": {
+    "en": "Greaseproof paper",
+    "zh": "防油纸"
+  },
+  "appearance": {
+    "outside": "#be9b70",
+    "inside": "#be9b70",
+    "finish": "paper",
+    "insideMetallic": false,
+    "outsideMetallic": false,
+    "colorSource": "采用商品现有色块；没有对应色块时按表中材质示意，非印刷色号。"
+  },
+  "variants": [
+    {
+      "id": "90x25-mm",
+      "label": {
+        "en": "90×25 mm",
+        "zh": "90×25 mm"
+      },
+      "row": 151,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseDiameter": 90.0,
+        "topDiameter": 111.0,
+        "height": 25.0
+      },
+      "dimensionsText": "底径90 口径111 高25",
+      "grammageGsm": "80 / 100 / 120",
+      "thickness": null,
+      "form": "round",
+      "style": "rolled",
+      "modelMm": {
+        "baseX": 90.0,
+        "baseY": 90.0,
+        "topX": 111.0,
+        "topY": 111.0,
+        "height": 25.0
+      },
+      "pleats": 41,
+      "rimMm": 3.22,
+      "missing": ["请数褶子、量卷边宽度并拍侧面"],
+      "estimated": [
+        "图中采用的底、口、高分别是 90×90、111×111、25 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 41 道折或花瓣",
+        "卷边宽暂按 3.22 mm"
+      ],
+      "url": "/models/catalog/greaseproof-round-rolled-rim-trays/90x25-mm.glb"
+    },
+    {
+      "id": "150x35-mm",
+      "label": {
+        "en": "150×35 mm",
+        "zh": "150×35 mm"
+      },
+      "row": 152,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseDiameter": 150.0,
+        "topDiameter": 175.0,
+        "height": 35.0
+      },
+      "dimensionsText": "底径150 口径175 高35",
+      "grammageGsm": "80 / 100 / 120",
+      "thickness": null,
+      "form": "round",
+      "style": "rolled",
+      "modelMm": {
+        "baseX": 150.0,
+        "baseY": 150.0,
+        "topX": 175.0,
+        "topY": 175.0,
+        "height": 35.0
+      },
+      "pleats": 66,
+      "rimMm": 4,
+      "missing": ["请数褶子、量卷边宽度并拍侧面"],
+      "estimated": [
+        "图中采用的底、口、高分别是 150×150、175×175、35 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 66 道折或花瓣",
+        "卷边宽暂按 4 mm"
+      ],
+      "url": "/models/catalog/greaseproof-round-rolled-rim-trays/150x35-mm.glb"
+    }
+  ]
+}

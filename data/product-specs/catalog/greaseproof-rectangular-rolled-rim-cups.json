@@ -1,0 +1,68 @@
+{
+  "slug": "greaseproof-rectangular-rolled-rim-cups",
+  "product": {
+    "en": "Greaseproof Rectangular Rolled-Rim Cups",
+    "zh": "防油纸长方形卷口杯"
+  },
+  "category": "rolled-rim-baking-cups",
+  "categoryName": "卷口杯",
+  "published": true,
+  "family": "rolled-square",
+  "familyName": "方形和长方形卷口杯",
+  "source": "data-import/confirmed-materials-2026-12.xlsx · 产品规格",
+  "material": {
+    "en": "Greaseproof paper",
+    "zh": "防油纸"
+  },
+  "appearance": {
+    "outside": "#ffffff",
+    "inside": "#ffffff",
+    "finish": "paper",
+    "insideMetallic": false,
+    "outsideMetallic": false,
+    "colorSource": "采用商品现有色块；没有对应色块时按表中材质示意，非印刷色号。"
+  },
+  "variants": [
+    {
+      "id": "80x40x40-mm",
+      "label": {
+        "en": "80×40×40 mm",
+        "zh": "80×40×40 mm"
+      },
+      "row": 134,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseLength": 80.0,
+        "baseWidth": 40.0,
+        "topLength": 110.0,
+        "topWidth": 65.0,
+        "height": 40.0
+      },
+      "dimensionsText": "底长80 底宽40 口长110 口宽65 高40",
+      "grammageGsm": 80,
+      "thickness": null,
+      "form": "rectangle",
+      "style": "rolled",
+      "modelMm": {
+        "baseX": 80.0,
+        "baseY": 40.0,
+        "topX": 110.0,
+        "topY": 65.0,
+        "height": 40.0
+      },
+      "pleats": 4,
+      "rimMm": 1.88,
+      "missing": [
+        "请数褶子、量卷边宽度并拍侧面",
+        "请核对配盖的边和扣合后的高度"
+      ],
+      "estimated": [
+        "图中采用的底、口、高分别是 80×40、110×65、40 mm；只把工厂表列出的数当作已量值",
+        "转角每处暂画 4 折",
+        "卷边宽暂按 1.88 mm",
+        "转角半径仅作外形示意"
+      ],
+      "url": "/models/catalog/greaseproof-rectangular-rolled-rim-cups/80x40x40-mm.glb"
+    }
+  ]
+}

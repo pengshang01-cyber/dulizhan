@@ -4,8 +4,8 @@
   "category": "tulip-shaped-baking-cups.json",
   "title": { "en": "Lotus Baking Cups", "zh": "莲花杯" },
   "summary": {
-    "en": "Lotus Baking Cups made from Silicone-coated paper / Greaseproof paper.",
-    "zh": "莲花杯，材质为 硅油纸 / 防油纸。"
+    "en": "Lotus Baking Cups made from silicone-coated parchment or greaseproof paper.",
+    "zh": "莲花杯，材质为 硅油纸 / 防油纸（两种都能做）。"
   },
   "images": [
     {
@@ -62,10 +62,10 @@
     }
   ],
   "material": {
-    "en": "Silicone-coated paper / Greaseproof paper",
-    "zh": "硅油纸 / 防油纸"
+    "en": "Silicone-coated parchment or greaseproof paper",
+    "zh": "硅油纸 / 防油纸（两种都能做）"
   },
-  "gsm": "TODO_GSM",
+  "gsm": "40 / 60 / 75",
   "sizes": [
     {
       "name": { "en": "150", "zh": "150" },
@@ -75,10 +75,9 @@
       "lowHeightMm": 53,
       "highHeightMm": 65,
       "material": {
-        "en": "Silicone-coated paper / Greaseproof paper",
-        "zh": "硅油纸 / 防油纸"
+        "en": "Silicone-coated parchment or greaseproof paper",
+        "zh": "硅油纸 / 防油纸（两种都能做）"
       },
-      "paperWeight": 40,
       "packages": [
         {
           "packaging": { "en": "200 pcs / OPP bag", "zh": "200 只 / OPP 袋" },
@@ -92,7 +91,8 @@
           "cartonSpec": "62 × 37 × 32 cm"
         }
       ],
-      "hasLid": false
+      "hasLid": false,
+      "paperWeight": "40 / 60 / 75"
     },
     {
       "name": { "en": "160 · 50×75 mm", "zh": "160 · 50×75 mm" },
@@ -108,7 +108,7 @@
           }
         }
       ],
-      "paperWeight": "40 / 50 / 60"
+      "paperWeight": "40 / 60 / 75"
     },
     {
       "name": { "en": "160 · 50×90 mm", "zh": "160 · 50×90 mm" },
@@ -124,7 +124,7 @@
           }
         }
       ],
-      "paperWeight": "40 / 50 / 60"
+      "paperWeight": "40 / 60 / 75"
     },
     {
       "name": { "en": "170 · 50×95 mm", "zh": "170 · 50×95 mm" },
@@ -140,7 +140,7 @@
           }
         }
       ],
-      "paperWeight": "40 / 50 / 60"
+      "paperWeight": "40 / 60 / 75"
     }
   ],
   "colors": [
@@ -155,8 +155,8 @@
   "customizable": "TODO_CUSTOMIZABLE",
   "seoTitle": { "en": "Lotus Baking Cups", "zh": "莲花杯" },
   "seoDescription": {
-    "en": "Lotus Baking Cups made from Silicone-coated paper / Greaseproof paper.",
-    "zh": "莲花杯，材质为 硅油纸 / 防油纸。"
+    "en": "Lotus Baking Cups made from silicone-coated parchment or greaseproof paper.",
+    "zh": "莲花杯，材质为 硅油纸 / 防油纸（两种都能做）。"
   },
   "featured": false,
   "order": 101

@@ -31,7 +31,6 @@
     }
   ],
   "material": { "en": "PE-coated paper", "zh": "PE 淋膜纸" },
-  "gsm": "260–300",
   "sizes": [
     {
       "name": { "en": "300 mL", "zh": "300 mL" },

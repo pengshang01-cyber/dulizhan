@@ -1,0 +1,155 @@
+{
+  "slug": "baking-parchment-rolls",
+  "product": {
+    "en": "Baking Parchment Rolls",
+    "zh": "硅油纸卷"
+  },
+  "category": "baking-wrapping-paper",
+  "categoryName": "烘焙用纸",
+  "published": true,
+  "family": "rolls",
+  "familyName": "卷筒烘焙纸",
+  "source": "data-import/confirmed-materials-2026-12.xlsx · 产品规格",
+  "material": {
+    "en": "Silicone-coated parchment",
+    "zh": "硅油纸"
+  },
+  "appearance": {
+    "outside": "#ffffff",
+    "inside": "#ffffff",
+    "finish": "coated",
+    "insideMetallic": false,
+    "outsideMetallic": false,
+    "colorSource": "采用商品现有色块；没有对应色块时按表中材质示意，非印刷色号。"
+  },
+  "variants": [
+    {
+      "id": "30-cm-x-5-m",
+      "label": {
+        "en": "30 cm × 5 m",
+        "zh": "30 cm × 5 m"
+      },
+      "row": 280,
+      "modelLevel": "rough",
+      "listedMm": {
+        "length": 5000.0,
+        "width": 300.0
+      },
+      "dimensionsText": "长5m 宽30cm",
+      "grammageGsm": 40,
+      "thickness": null,
+      "form": "roll",
+      "style": "smooth",
+      "modelMm": {
+        "baseX": 300.0,
+        "baseY": 25.0,
+        "topX": 300.0,
+        "topY": 45.0,
+        "height": 45.0
+      },
+      "pleats": 0,
+      "rimMm": 0,
+      "missing": ["请量整卷外径和中间纸芯的内径"],
+      "estimated": [
+        "卷外径暂画 45 mm、芯孔直径暂画 25 mm；展开长度另存，不当作卷径"
+      ],
+      "url": "/models/catalog/baking-parchment-rolls/30-cm-x-5-m.glb"
+    },
+    {
+      "id": "30-cm-x-10-m",
+      "label": {
+        "en": "30 cm × 10 m",
+        "zh": "30 cm × 10 m"
+      },
+      "row": 281,
+      "modelLevel": "rough",
+      "listedMm": {
+        "length": 10000.0,
+        "width": 300.0
+      },
+      "dimensionsText": "长10m 宽30cm",
+      "grammageGsm": 40,
+      "thickness": null,
+      "form": "roll",
+      "style": "smooth",
+      "modelMm": {
+        "baseX": 300.0,
+        "baseY": 25.0,
+        "topX": 300.0,
+        "topY": 45.0,
+        "height": 45.0
+      },
+      "pleats": 0,
+      "rimMm": 0,
+      "missing": ["请量整卷外径和中间纸芯的内径"],
+      "estimated": [
+        "卷外径暂画 45 mm、芯孔直径暂画 25 mm；展开长度另存，不当作卷径"
+      ],
+      "url": "/models/catalog/baking-parchment-rolls/30-cm-x-10-m.glb"
+    },
+    {
+      "id": "30-cm-x-60-m",
+      "label": {
+        "en": "30 cm × 60 m",
+        "zh": "30 cm × 60 m"
+      },
+      "row": 282,
+      "modelLevel": "rough",
+      "listedMm": {
+        "length": 60000.0,
+        "width": 300.0
+      },
+      "dimensionsText": "长60m 宽30cm",
+      "grammageGsm": 40,
+      "thickness": null,
+      "form": "roll",
+      "style": "smooth",
+      "modelMm": {
+        "baseX": 300.0,
+        "baseY": 25.0,
+        "topX": 300.0,
+        "topY": 45.0,
+        "height": 45.0
+      },
+      "pleats": 0,
+      "rimMm": 0,
+      "missing": ["请量整卷外径和中间纸芯的内径"],
+      "estimated": [
+        "卷外径暂画 45 mm、芯孔直径暂画 25 mm；展开长度另存，不当作卷径"
+      ],
+      "url": "/models/catalog/baking-parchment-rolls/30-cm-x-60-m.glb"
+    },
+    {
+      "id": "45-cm-x-10-m",
+      "label": {
+        "en": "45 cm × 10 m",
+        "zh": "45 cm × 10 m"
+      },
+      "row": 283,
+      "modelLevel": "rough",
+      "listedMm": {
+        "length": 10000.0,
+        "width": 450.0
+      },
+      "dimensionsText": "长10m 宽45cm",
+      "grammageGsm": 40,
+      "thickness": null,
+      "form": "roll",
+      "style": "smooth",
+      "modelMm": {
+        "baseX": 450.0,
+        "baseY": 25.0,
+        "topX": 450.0,
+        "topY": 45.0,
+        "height": 45.0
+      },
+      "pleats": 0,
+      "rimMm": 0,
+      "missing": ["请量整卷外径和中间纸芯的内径"],
+      "estimated": [
+        "卷外径暂画 45 mm、芯孔直径暂画 25 mm；展开长度另存，不当作卷径"
+      ],
+      "url": "/models/catalog/baking-parchment-rolls/45-cm-x-10-m.glb"
+    }
+  ]
+}

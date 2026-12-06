@@ -7,6 +7,7 @@ import { configuredOrigin } from "./indexing";
 export { confirmedText, configuredOrigin };
 
 export function permanentlyNoindex(path: string) {
+  if (path.startsWith("/factory-models/")) return true;
   return /^\/(?:zh\/)?(?:inquiry|thank-you|styleguide|customize\/5039|404(?:\.html)?)\/?$/.test(
     path,
   );

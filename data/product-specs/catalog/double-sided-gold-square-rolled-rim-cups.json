@@ -1,0 +1,68 @@
+{
+  "slug": "double-sided-gold-square-rolled-rim-cups",
+  "product": {
+    "en": "Double-Sided Gold Square Rolled-Rim Cups",
+    "zh": "双面金正方形卷口杯"
+  },
+  "category": "rolled-rim-baking-cups",
+  "categoryName": "卷口杯",
+  "published": true,
+  "family": "rolled-square",
+  "familyName": "方形和长方形卷口杯",
+  "source": "data-import/confirmed-materials-2026-12.xlsx · 产品规格",
+  "material": {
+    "en": "Double-sided gold PET-coated paper",
+    "zh": "双面金 PET 淋膜纸"
+  },
+  "appearance": {
+    "outside": "#c6a244",
+    "inside": "#c6a244",
+    "finish": "foil",
+    "insideMetallic": true,
+    "outsideMetallic": true,
+    "colorSource": "采用商品现有色块；没有对应色块时按表中材质示意，非印刷色号。"
+  },
+  "variants": [
+    {
+      "id": "65x65x35-mm",
+      "label": {
+        "en": "65×65×35 mm",
+        "zh": "65×65×35 mm"
+      },
+      "row": 132,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseLength": 65.0,
+        "baseWidth": 65.0,
+        "topLength": 85.0,
+        "topWidth": 85.0,
+        "height": 35.0
+      },
+      "dimensionsText": "底长65 底宽65 口长85 口宽85 高35",
+      "grammageGsm": 110,
+      "thickness": null,
+      "form": "rectangle",
+      "style": "rolled",
+      "modelMm": {
+        "baseX": 65.0,
+        "baseY": 65.0,
+        "topX": 85.0,
+        "topY": 85.0,
+        "height": 35.0
+      },
+      "pleats": 5,
+      "rimMm": 2.46,
+      "missing": [
+        "请数褶子、量卷边宽度并拍侧面",
+        "请核对配盖的边和扣合后的高度"
+      ],
+      "estimated": [
+        "图中采用的底、口、高分别是 65×65、85×85、35 mm；只把工厂表列出的数当作已量值",
+        "转角每处暂画 5 折",
+        "卷边宽暂按 2.46 mm",
+        "转角半径仅作外形示意"
+      ],
+      "url": "/models/catalog/double-sided-gold-square-rolled-rim-cups/65x65x35-mm.glb"
+    }
+  ]
+}

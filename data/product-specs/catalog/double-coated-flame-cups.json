@@ -1,0 +1,60 @@
+{
+  "slug": "double-coated-flame-cups",
+  "product": {
+    "en": "Double-Coated Flame Baking Cups",
+    "zh": "双面淋膜火焰纸杯"
+  },
+  "category": "tulip-shaped-baking-cups",
+  "categoryName": "造型纸杯",
+  "published": false,
+  "family": "petals",
+  "familyName": "郁金香和莲花等尖瓣杯",
+  "source": "data-import/confirmed-materials-2026-12.xlsx · 产品规格",
+  "material": {
+    "en": "Double-sided PET-coated paper",
+    "zh": "双面 PET 淋膜纸"
+  },
+  "appearance": {
+    "outside": "#ede4d4",
+    "inside": "#ede4d4",
+    "finish": "coated",
+    "insideMetallic": false,
+    "outsideMetallic": false,
+    "colorSource": "采用商品现有色块；没有对应色块时按表中材质示意，非印刷色号。"
+  },
+  "variants": [
+    {
+      "id": "50x75-mm",
+      "label": {
+        "en": "50×75 mm",
+        "zh": "50×75 mm"
+      },
+      "row": 165,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseDiameter": 50.0,
+        "height": 75.0
+      },
+      "dimensionsText": "底径50 高75",
+      "grammageGsm": 110,
+      "thickness": null,
+      "form": "round",
+      "style": "petal",
+      "modelMm": {
+        "baseX": 50.0,
+        "baseY": 50.0,
+        "topX": 69.0,
+        "topY": 69.0,
+        "height": 75.0
+      },
+      "pleats": 8,
+      "rimMm": 0,
+      "missing": ["请量杯口直径", "请拍顶部，并量花尖和凹处的高度"],
+      "estimated": [
+        "图中采用的底、口、高分别是 50×50、69×69、75 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 8 道折或花瓣"
+      ],
+      "url": "/models/catalog/double-coated-flame-cups/50x75-mm.glb"
+    }
+  ]
+}

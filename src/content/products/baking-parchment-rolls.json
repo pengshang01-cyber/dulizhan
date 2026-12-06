@@ -4,7 +4,7 @@
   "category": "baking-wrapping-paper.json",
   "title": { "en": "Baking Parchment Rolls", "zh": "硅油纸卷" },
   "summary": {
-    "en": "Baking Parchment Rolls made from silicone-coated parchment paper.",
+    "en": "Baking Parchment Rolls made from silicone-coated parchment.",
     "zh": "硅油纸卷，材质为 硅油纸。"
   },
   "images": [
@@ -23,7 +23,7 @@
       }
     }
   ],
-  "material": { "en": "Silicone-coated parchment paper", "zh": "硅油纸" },
+  "material": { "en": "Silicone-coated parchment", "zh": "硅油纸" },
   "gsm": 40,
   "sizes": [
     {
@@ -71,7 +71,7 @@
   },
   "seoTitle": { "en": "Baking Parchment Rolls", "zh": "硅油纸卷" },
   "seoDescription": {
-    "en": "Baking Parchment Rolls made from silicone-coated parchment paper.",
+    "en": "Baking Parchment Rolls made from silicone-coated parchment.",
     "zh": "硅油纸卷，材质为 硅油纸。"
   },
   "featured": false,

@@ -1,0 +1,217 @@
+{
+  "slug": "pet-coated-boat-cups",
+  "product": {
+    "en": "PET-Coated Boat-Shaped Baking Cups",
+    "zh": "PET 淋膜船型纸杯"
+  },
+  "category": "pet-coated-baking-cups",
+  "categoryName": "淋膜纸杯",
+  "published": true,
+  "family": "coated",
+  "familyName": "淋膜造型纸杯",
+  "source": "data-import/confirmed-materials-2026-12.xlsx · 产品规格",
+  "material": {
+    "en": "PET-coated paper",
+    "zh": "PET 淋膜纸"
+  },
+  "appearance": {
+    "outside": "#be9b70",
+    "inside": "#be9b70",
+    "finish": "coated",
+    "insideMetallic": false,
+    "outsideMetallic": false,
+    "colorSource": "采用商品现有色块；没有对应色块时按表中材质示意，非印刷色号。"
+  },
+  "variants": [
+    {
+      "id": "142x50x25-mm",
+      "label": {
+        "en": "142×50×25 mm",
+        "zh": "142×50×25 mm"
+      },
+      "row": 108,
+      "modelLevel": "rough",
+      "listedMm": {
+        "height": 25.0,
+        "length": 142.0,
+        "width": 50.0
+      },
+      "dimensionsText": "高25 长142 宽50",
+      "grammageGsm": 110,
+      "thickness": null,
+      "form": "boat",
+      "style": "fluted",
+      "modelMm": {
+        "baseX": 108.588,
+        "baseY": 38.235,
+        "topX": 142.0,
+        "topY": 50.0,
+        "height": 25.0
+      },
+      "pleats": 18,
+      "rimMm": 0,
+      "missing": [
+        "请量底部的长和宽",
+        "请数褶子并拍杯口和侧面的样子",
+        "请从正上方拍完整轮廓，旁边放尺子"
+      ],
+      "estimated": [
+        "图中采用的底、口、高分别是 108.588×38.235、142×50、25 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 18 道折或花瓣"
+      ],
+      "url": "/models/catalog/pet-coated-boat-cups/142x50x25-mm.glb"
+    },
+    {
+      "id": "100x50x35-mm",
+      "label": {
+        "en": "100×50×35 mm",
+        "zh": "100×50×35 mm"
+      },
+      "row": 109,
+      "modelLevel": "rough",
+      "listedMm": {
+        "height": 35.0,
+        "length": 100.0,
+        "width": 50.0
+      },
+      "dimensionsText": "高35 长100 宽50",
+      "grammageGsm": 110,
+      "thickness": null,
+      "form": "boat",
+      "style": "fluted",
+      "modelMm": {
+        "baseX": 76.471,
+        "baseY": 38.235,
+        "topX": 100.0,
+        "topY": 50.0,
+        "height": 35.0
+      },
+      "pleats": 18,
+      "rimMm": 0,
+      "missing": [
+        "请量底部的长和宽",
+        "请数褶子并拍杯口和侧面的样子",
+        "请从正上方拍完整轮廓，旁边放尺子"
+      ],
+      "estimated": [
+        "图中采用的底、口、高分别是 76.471×38.235、100×50、35 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 18 道折或花瓣"
+      ],
+      "url": "/models/catalog/pet-coated-boat-cups/100x50x35-mm.glb"
+    },
+    {
+      "id": "72x35x25-mm",
+      "label": {
+        "en": "72×35×25 mm",
+        "zh": "72×35×25 mm"
+      },
+      "row": 110,
+      "modelLevel": "rough",
+      "listedMm": {
+        "height": 25.0,
+        "length": 72.0,
+        "width": 35.0
+      },
+      "dimensionsText": "高25 长72 宽35",
+      "grammageGsm": 110,
+      "thickness": null,
+      "form": "boat",
+      "style": "fluted",
+      "modelMm": {
+        "baseX": 55.059,
+        "baseY": 26.765,
+        "topX": 72.0,
+        "topY": 35.0,
+        "height": 25.0
+      },
+      "pleats": 13,
+      "rimMm": 0,
+      "missing": [
+        "请量底部的长和宽",
+        "请数褶子并拍杯口和侧面的样子",
+        "请从正上方拍完整轮廓，旁边放尺子"
+      ],
+      "estimated": [
+        "图中采用的底、口、高分别是 55.059×26.765、72×35、25 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 13 道折或花瓣"
+      ],
+      "url": "/models/catalog/pet-coated-boat-cups/72x35x25-mm.glb"
+    },
+    {
+      "id": "50x45-mm",
+      "label": {
+        "en": "50×45 mm",
+        "zh": "50×45 mm"
+      },
+      "row": 111,
+      "modelLevel": "rough",
+      "listedMm": {
+        "height": 45.0
+      },
+      "dimensionsText": "高45",
+      "grammageGsm": 110,
+      "thickness": null,
+      "form": "boat",
+      "style": "fluted",
+      "modelMm": {
+        "baseX": 84.118,
+        "baseY": 60.607,
+        "topX": 110.0,
+        "topY": 79.255,
+        "height": 45.0
+      },
+      "pleats": 29,
+      "rimMm": 0,
+      "missing": [
+        "请量上口长边",
+        "请量上口的长和宽",
+        "请量底部的长和宽",
+        "请数褶子并拍杯口和侧面的样子",
+        "请从正上方拍完整轮廓，旁边放尺子"
+      ],
+      "estimated": [
+        "图中采用的底、口、高分别是 84.118×60.607、110×79.255、45 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 29 道折或花瓣"
+      ],
+      "url": "/models/catalog/pet-coated-boat-cups/50x45-mm.glb"
+    },
+    {
+      "id": "142-x-50-x-30-mm",
+      "label": {
+        "en": "142 × 50 × 30 mm",
+        "zh": "142 × 50 × 30 mm"
+      },
+      "row": 112,
+      "modelLevel": "rough",
+      "listedMm": {
+        "height": 30.0,
+        "length": 142.0,
+        "width": 50.0
+      },
+      "dimensionsText": "高30 长142 宽50",
+      "grammageGsm": 110,
+      "thickness": null,
+      "form": "boat",
+      "style": "fluted",
+      "modelMm": {
+        "baseX": 108.588,
+        "baseY": 38.235,
+        "topX": 142.0,
+        "topY": 50.0,
+        "height": 30.0
+      },
+      "pleats": 18,
+      "rimMm": 0,
+      "missing": [
+        "请量底部的长和宽",
+        "请数褶子并拍杯口和侧面的样子",
+        "请从正上方拍完整轮廓，旁边放尺子"
+      ],
+      "estimated": [
+        "图中采用的底、口、高分别是 108.588×38.235、142×50、30 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 18 道折或花瓣"
+      ],
+      "url": "/models/catalog/pet-coated-boat-cups/142-x-50-x-30-mm.glb"
+    }
+  ]
+}

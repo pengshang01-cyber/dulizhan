@@ -24,14 +24,13 @@
     }
   ],
   "material": { "en": "Greaseproof paper", "zh": "防油纸" },
-  "gsm": "TODO_GSM",
+  "gsm": "40 / 50 / 60",
   "sizes": [
     {
       "name": { "en": "110", "zh": "110" },
       "baseDiameterMm": 35,
       "topDiameterMm": 65,
       "shape": "shaped",
-      "paperWeight": 40,
       "lowHeightMm": 40,
       "highHeightMm": 60,
       "material": { "en": "Greaseproof paper", "zh": "防油纸" },
@@ -44,7 +43,8 @@
           }
         }
       ],
-      "hasLid": false
+      "hasLid": false,
+      "paperWeight": "40 / 50 / 60"
     },
     {
       "name": { "en": "140 · 50×70 mm", "zh": "140 · 50×70 mm" },
@@ -57,7 +57,6 @@
       "name": { "en": "150", "zh": "150" },
       "baseDiameterMm": 50,
       "shape": "shaped",
-      "paperWeight": 40,
       "lowHeightMm": 50,
       "highHeightMm": 80,
       "topDiameterMm": 80,
@@ -94,14 +93,14 @@
           "cartonSpec": "46 × 33 × 35 cm"
         }
       ],
-      "hasLid": false
+      "hasLid": false,
+      "paperWeight": "40 / 50 / 60"
     },
     {
       "name": { "en": "160", "zh": "160" },
       "baseDiameterMm": 50,
       "heightMm": 85,
       "shape": "shaped",
-      "paperWeight": 40,
       "material": { "en": "Greaseproof paper", "zh": "防油纸" },
       "unitWeight": "0.8 g",
       "packages": [
@@ -113,7 +112,8 @@
           }
         }
       ],
-      "hasLid": false
+      "hasLid": false,
+      "paperWeight": "40 / 50 / 60"
     },
     {
       "name": { "en": "175 · 50×100 mm", "zh": "175 · 50×100 mm" },
@@ -132,7 +132,6 @@
     {
       "shape": "shaped",
       "material": { "en": "Greaseproof paper", "zh": "防油纸" },
-      "paperWeight": 40,
       "packages": [
         {
           "packaging": { "en": "200 pcs / OPP bag", "zh": "200 只 / OPP 袋" },
@@ -143,7 +142,8 @@
         }
       ],
       "hasLid": false,
-      "name": { "en": "165", "zh": "165" }
+      "name": { "en": "165", "zh": "165" },
+      "paperWeight": "40 / 50 / 60"
     },
     {
       "shape": "shaped",
@@ -152,7 +152,6 @@
       "highHeightMm": 90,
       "topDiameterMm": 100,
       "material": { "en": "Greaseproof paper", "zh": "防油纸" },
-      "paperWeight": 40,
       "packages": [
         {
           "packaging": { "en": "200 pcs / OPP bag", "zh": "200 只 / OPP 袋" },
@@ -163,12 +162,12 @@
         }
       ],
       "hasLid": false,
-      "name": { "en": "170", "zh": "170" }
+      "name": { "en": "170", "zh": "170" },
+      "paperWeight": "40 / 50 / 60"
     },
     {
       "shape": "shaped",
       "material": { "en": "Greaseproof paper", "zh": "防油纸" },
-      "paperWeight": 40,
       "packages": [
         {
           "packaging": { "en": "200 pcs / OPP bag", "zh": "200 只 / OPP 袋" },
@@ -179,7 +178,8 @@
         }
       ],
       "hasLid": false,
-      "name": { "en": "175", "zh": "175" }
+      "name": { "en": "175", "zh": "175" },
+      "paperWeight": "40 / 50 / 60"
     }
   ],
   "colors": [

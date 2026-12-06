@@ -23,8 +23,8 @@
       }
     }
   ],
-  "material": { "en": "TODO_MATERIAL", "zh": "" },
-  "gsm": "TODO_GSM",
+  "material": { "en": "Greaseproof paper", "zh": "防油纸" },
+  "gsm": 38,
   "sizes": [
     {
       "name": { "en": "11 cm", "zh": "11 厘米" },

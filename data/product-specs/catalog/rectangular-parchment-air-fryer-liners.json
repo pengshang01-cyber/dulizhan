@@ -1,0 +1,97 @@
+{
+  "slug": "rectangular-parchment-air-fryer-liners",
+  "product": {
+    "en": "Rectangular Parchment Air Fryer Liners",
+    "zh": "长方形硅油空气炸锅纸"
+  },
+  "category": "air-fryer-liners",
+  "categoryName": "空气炸锅纸",
+  "published": true,
+  "family": "air-fryer",
+  "familyName": "空气炸锅纸",
+  "source": "data-import/confirmed-materials-2026-12.xlsx · 产品规格",
+  "material": {
+    "en": "Silicone-coated parchment",
+    "zh": "硅油纸"
+  },
+  "appearance": {
+    "outside": "#be9b70",
+    "inside": "#be9b70",
+    "finish": "coated",
+    "insideMetallic": false,
+    "outsideMetallic": false,
+    "colorSource": "采用商品现有色块；没有对应色块时按表中材质示意，非印刷色号。"
+  },
+  "variants": [
+    {
+      "id": "8-in",
+      "label": {
+        "en": "8 in",
+        "zh": "8 英寸"
+      },
+      "row": 290,
+      "modelLevel": "rough",
+      "listedMm": {
+        "height": 45.0,
+        "length": 205.0,
+        "width": 140.0
+      },
+      "dimensionsText": "高45 长205 宽140",
+      "grammageGsm": 40,
+      "thickness": null,
+      "form": "rectangle",
+      "style": "fluted",
+      "modelMm": {
+        "baseX": 156.765,
+        "baseY": 107.059,
+        "topX": 205.0,
+        "topY": 140.0,
+        "height": 45.0
+      },
+      "pleats": 51,
+      "rimMm": 0,
+      "missing": ["请量底部的长和宽", "请数褶子并拍杯口和侧面的样子"],
+      "estimated": [
+        "图中采用的底、口、高分别是 156.765×107.059、205×140、45 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 51 道折或花瓣",
+        "转角半径仅作外形示意"
+      ],
+      "url": "/models/catalog/rectangular-parchment-air-fryer-liners/8-in.glb"
+    },
+    {
+      "id": "8-5-in",
+      "label": {
+        "en": "8.5 in",
+        "zh": "8.5 英寸"
+      },
+      "row": 291,
+      "modelLevel": "rough",
+      "listedMm": {
+        "height": 45.0,
+        "length": 220.0,
+        "width": 140.0
+      },
+      "dimensionsText": "高45 长220 宽140",
+      "grammageGsm": 40,
+      "thickness": null,
+      "form": "rectangle",
+      "style": "fluted",
+      "modelMm": {
+        "baseX": 168.235,
+        "baseY": 107.059,
+        "topX": 220.0,
+        "topY": 140.0,
+        "height": 45.0
+      },
+      "pleats": 51,
+      "rimMm": 0,
+      "missing": ["请量底部的长和宽", "请数褶子并拍杯口和侧面的样子"],
+      "estimated": [
+        "图中采用的底、口、高分别是 168.235×107.059、220×140、45 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 51 道折或花瓣",
+        "转角半径仅作外形示意"
+      ],
+      "url": "/models/catalog/rectangular-parchment-air-fryer-liners/8-5-in.glb"
+    }
+  ]
+}

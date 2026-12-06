@@ -4,8 +4,8 @@
   "category": "cake-boxes.json",
   "title": { "en": "Square Coated Paper Cake Boxes", "zh": "正方形淋膜纸盒" },
   "summary": {
-    "en": "Square Coated Paper Cake Boxes made from Bamboo-pulp PE-coated paper / Kraft PE-coated paper.",
-    "zh": "正方形淋膜纸盒，材质为 竹浆 PE 淋膜纸 / 牛皮 PE 淋膜纸。"
+    "en": "Square Coated Paper Cake Boxes made from PE-coated bamboo-pulp or kraft paper.",
+    "zh": "正方形淋膜纸盒，材质为 竹浆 / 牛皮 PE 淋膜纸。"
   },
   "images": [
     {
@@ -48,8 +48,8 @@
     }
   ],
   "material": {
-    "en": "Bamboo-pulp PE-coated paper / Kraft PE-coated paper",
-    "zh": "竹浆 PE 淋膜纸 / 牛皮 PE 淋膜纸"
+    "en": "PE-coated bamboo-pulp or kraft paper",
+    "zh": "竹浆 / 牛皮 PE 淋膜纸"
   },
   "gsm": 230,
   "sizes": [
@@ -62,10 +62,9 @@
       "topLengthMm": 85,
       "topWidthMm": 85,
       "material": {
-        "en": "Bamboo-pulp PE-coated paper / Kraft PE-coated paper",
-        "zh": "竹浆 PE 淋膜纸 / 牛皮 PE 淋膜纸"
+        "en": "PE-coated bamboo-pulp or kraft paper",
+        "zh": "竹浆 / 牛皮 PE 淋膜纸"
       },
-      "paperWeight": 230,
       "unitWeight": "4.5 g",
       "packages": [
         {
@@ -92,7 +91,8 @@
             }
           }
         ]
-      }
+      },
+      "paperWeight": 230
     },
     {
       "name": { "en": "Large", "zh": "大号" },
@@ -103,10 +103,9 @@
       "topLengthMm": 130,
       "topWidthMm": 130,
       "material": {
-        "en": "Bamboo-pulp PE-coated paper / Kraft PE-coated paper",
-        "zh": "竹浆 PE 淋膜纸 / 牛皮 PE 淋膜纸"
+        "en": "PE-coated bamboo-pulp or kraft paper",
+        "zh": "竹浆 / 牛皮 PE 淋膜纸"
       },
-      "paperWeight": 230,
       "unitWeight": "8.7 g",
       "packages": [
         {
@@ -139,7 +138,8 @@
             "cartonSpec": "68.5 × 36.5 × 29"
           }
         ]
-      }
+      },
+      "paperWeight": 230
     }
   ],
   "colors": [{ "en": "Natural kraft", "zh": "本色", "swatch": "#be9b70" }],
@@ -150,8 +150,8 @@
     "zh": "正方形淋膜纸盒"
   },
   "seoDescription": {
-    "en": "Square Coated Paper Cake Boxes made from Bamboo-pulp PE-coated paper / Kraft PE-coated paper.",
-    "zh": "正方形淋膜纸盒，材质为 竹浆 PE 淋膜纸 / 牛皮 PE 淋膜纸。"
+    "en": "Square Coated Paper Cake Boxes made from PE-coated bamboo-pulp or kraft paper.",
+    "zh": "正方形淋膜纸盒，材质为 竹浆 / 牛皮 PE 淋膜纸。"
   },
   "featured": false,
   "order": 90

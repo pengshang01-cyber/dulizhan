@@ -1,0 +1,72 @@
+{
+  "slug": "translucent-chiffon-liners",
+  "product": {
+    "en": "Translucent Chiffon Cake Liners",
+    "zh": "半透明雪芳杯"
+  },
+  "category": "cupcake-liners",
+  "categoryName": "蛋糕纸托",
+  "published": true,
+  "family": "pleated",
+  "familyName": "带褶蛋糕纸托",
+  "source": "data-import/confirmed-materials-2026-12.xlsx · 产品规格",
+  "material": {
+    "en": "Translucent paper",
+    "zh": "半透明纸"
+  },
+  "appearance": {
+    "outside": "#ffffff",
+    "inside": "#ffffff",
+    "finish": "translucent",
+    "insideMetallic": false,
+    "outsideMetallic": false,
+    "colorSource": "采用商品现有色块；没有对应色块时按表中材质示意，非印刷色号。"
+  },
+  "variants": [
+    {
+      "id": "100-x-50-mm",
+      "label": {
+        "en": "100 × 50 mm",
+        "zh": "100 × 50 mm"
+      },
+      "row": 10,
+      "modelLevel": "standard",
+      "listedMm": {
+        "baseLength": 100.0,
+        "baseWidth": 50.0,
+        "height": 35.0
+      },
+      "dimensionsText": "底长100 底宽50 高35",
+      "grammageGsm": 24,
+      "thickness": null,
+      "form": "rectangle",
+      "style": "fluted",
+      "modelMm": {
+        "baseX": 100.0,
+        "baseY": 50.0,
+        "topX": 131.0,
+        "topY": 65.5,
+        "height": 35.0
+      },
+      "pleats": 40,
+      "rimMm": 0,
+      "missing": ["请量上口的长和宽", "请拍一张能看清杯口和侧面褶子的近照"],
+      "estimated": [
+        "转角半径仅作外形示意",
+        "表中只写长宽时用作外框。底部或杯口缺尺寸的地方沿用同形纸托的示意比例。",
+        "褶子压下去多深尚未测量，按 5039 的比例并区分薄纸托、淋膜杯和卷口杯。"
+      ],
+      "pleatPlan": {
+        "group": "liner",
+        "count": 40,
+        "sourceKind": "factory-family",
+        "factorySource": "工厂 2026-12-03 口头确认",
+        "basis": "工厂给的常见范围是 38–40 道，这次按 40 道画。",
+        "referenceSpec": null,
+        "stockModel": false,
+        "hasSizeEvidence": true
+      },
+      "url": "/models/catalog/translucent-chiffon-liners/100-x-50-mm.glb"
+    }
+  ]
+}

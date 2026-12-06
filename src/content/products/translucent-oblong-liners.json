@@ -22,7 +22,6 @@
       "baseLengthMm": 70,
       "baseWidthMm": 35,
       "material": { "en": "Translucent paper", "zh": "半透明纸" },
-      "paperWeight": 24,
       "packages": [
         {
           "packaging": {
@@ -33,7 +32,8 @@
         },
         { "cartonLoading": { "en": "50 packs", "zh": "50 条" } }
       ],
-      "hasLid": false
+      "hasLid": false,
+      "paperWeight": 24
     }
   ],
   "colors": [],

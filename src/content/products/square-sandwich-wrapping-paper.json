@@ -16,7 +16,7 @@
     }
   ],
   "material": { "en": "PE-coated paper", "zh": "PE 淋膜纸" },
-  "gsm": "40–60",
+  "gsm": 40,
   "sizes": [
     {
       "name": { "en": "18×18 cm", "zh": "18×18 cm" },

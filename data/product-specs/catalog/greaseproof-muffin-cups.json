@@ -1,0 +1,61 @@
+{
+  "slug": "greaseproof-muffin-cups",
+  "product": {
+    "en": "Greaseproof Muffin Cups",
+    "zh": "防油纸玛芬翻边杯"
+  },
+  "category": "muffin-molded-cups",
+  "categoryName": "机制杯与马芬杯",
+  "published": true,
+  "family": "molded",
+  "familyName": "机制杯、马芬杯和甜品杯",
+  "source": "data-import/confirmed-materials-2026-12.xlsx · 产品规格",
+  "material": {
+    "en": "Greaseproof paper",
+    "zh": "防油纸"
+  },
+  "appearance": {
+    "outside": "#be9b70",
+    "inside": "#be9b70",
+    "finish": "paper",
+    "insideMetallic": false,
+    "outsideMetallic": false,
+    "colorSource": "采用商品现有色块；没有对应色块时按表中材质示意，非印刷色号。"
+  },
+  "variants": [
+    {
+      "id": "50x40-mm",
+      "label": {
+        "en": "50×40 mm",
+        "zh": "50×40 mm"
+      },
+      "row": 204,
+      "modelLevel": "rough",
+      "listedMm": {
+        "baseDiameter": 50.0,
+        "topDiameter": 90.0,
+        "height": 40.0
+      },
+      "dimensionsText": "底径50 口径90 高40",
+      "grammageGsm": 80,
+      "thickness": null,
+      "form": "round",
+      "style": "fluted",
+      "modelMm": {
+        "baseX": 50.0,
+        "baseY": 50.0,
+        "topX": 90.0,
+        "topY": 90.0,
+        "height": 40.0
+      },
+      "pleats": 24,
+      "rimMm": 0,
+      "missing": ["请数褶子并拍杯口和侧面的样子"],
+      "estimated": [
+        "图中采用的底、口、高分别是 50×50、90×90、40 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 24 道折或花瓣"
+      ],
+      "url": "/models/catalog/greaseproof-muffin-cups/50x40-mm.glb"
+    }
+  ]
+}

@@ -1,6 +1,7 @@
 import { readFile, readdir, writeFile } from "node:fs/promises";
 import { resolve } from "node:path";
 import readWorkbook from "read-excel-file/node";
+import { retired } from "./models/confirmed-materials.ts";
 import { format, resolveConfig } from "prettier";
 import {
   bilingual,
@@ -448,6 +449,11 @@ export async function importSpecs2026(root: string, planOnly: boolean) {
   };
 
   for (const group of productMapping) {
+    if (retired.has(group.slug)) {
+      for (const item of group.variants)
+        reviewRows.set(item.id, new Set([group.slug]));
+      continue;
+    }
     const { slug } = group;
     if (group.newProduct)
       additions.push({

@@ -84,7 +84,7 @@ it("preserves formatting and all other cells, and a second scan does not rewrite
   await mkdir(dir, { recursive: true });
   await writeFile(join(dir, "01-斜俯视.jpg"), "bad");
   const first = await checkWorkbook(root, file, () => {});
-  expect(first.count).toBe(127);
+  expect(first.count).toBe(122);
   expect(first.changed).toBeGreaterThan(0);
   const updated = await readFile(file),
     lhs = unzipSync(template),
