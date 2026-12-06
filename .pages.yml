@@ -204,6 +204,10 @@ content:
                 description: 选填。用中文填写同一内容，留空时网站显示英文。
                 type: string
                 default: ""
+          - name: patternExample
+            label: 花色示例
+            description: 工厂已确认、用于展示印花或素白外观的产品图可勾选。图库会说明花色可按客户设计印刷。
+            type: boolean
           - name: sizeComparison
             label: 尺寸对比图
             description: 仅在已核对刻度、参照物和规格的尺寸图打开。作为辅图放在产品图之后。

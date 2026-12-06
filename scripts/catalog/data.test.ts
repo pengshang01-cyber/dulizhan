@@ -25,6 +25,13 @@ describe("print catalogue", () => {
       expect(new URL(catalog.contactUrl).hash).toBe("#quote");
       for (const c of catalog.categories)
         for (const p of c.products) {
+          const source = JSON.parse(
+            readFileSync(new URL(p.slug + ".json", folder), "utf8"),
+          );
+          const label = locale === "en" ? "Customizable" : "可定制";
+          expect(p.customization === label).toBe(
+            source.customizable === true || source.customizable === "true",
+          );
           expect(new URL(p.href).pathname).toBe(
             `${locale === "zh" ? "/zh" : ""}/products/${c.id}/${p.slug}/`,
           );

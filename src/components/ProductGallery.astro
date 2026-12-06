@@ -13,6 +13,14 @@ interface Props {
 const { images, title } = Astro.props;
 
 function galleryLabel(view: ProductData["images"][number]) {
+  if (view.patternExample) {
+    return [
+      confirmedLocalized(view.alt, locale),
+      t("products.printExample", locale),
+    ]
+      .filter(Boolean)
+      .join(" · ");
+  }
   if (view.technicalDrawing) {
     return [
       t("technical.drawing", locale),

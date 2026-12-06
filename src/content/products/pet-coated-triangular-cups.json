@@ -13,6 +13,7 @@
   "images": [
     {
       "image": "../../assets/images/products/pet-coated-triangular-cups-brown-windmill-m32.webp",
+      "patternExample": true,
       "alt": {
         "en": "PET-Coated Triangular Baking Cups, brown windmill print — product image",
         "zh": "PET 淋膜三角形纸杯（棕色风车）产品图"

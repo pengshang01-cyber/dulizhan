@@ -13,6 +13,7 @@
   "images": [
     {
       "image": "../../assets/images/products/pet-coated-square-cups-green-white-flowers-m32.webp",
+      "patternExample": true,
       "alt": {
         "en": "PET-Coated Square Baking Cups, green with white flowers — product image",
         "zh": "PET 淋膜正方形纸杯（绿底白花）产品图"
@@ -20,6 +21,7 @@
     },
     {
       "image": "../../assets/images/products/pet-coated-square-cups-pink-check-m32.webp",
+      "patternExample": true,
       "alt": {
         "en": "PET-Coated Square Baking Cups, pink and white check — product image",
         "zh": "PET 淋膜正方形纸杯（粉白格）产品图"
