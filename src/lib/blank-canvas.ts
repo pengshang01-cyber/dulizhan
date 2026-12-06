@@ -224,13 +224,13 @@ export function drawArtwork(
   const D = s.radius * 2,
     H = s.corner?.height ?? D,
     size = surface.width,
-    art = canvasOf(size, surface.height),
-    ctx = art.getContext("2d")!;
-  ctx.translate(size / 2, surface.height / 2);
-  ctx.scale(size / D, surface.height / H);
+    art = ink ? canvasOf(size, surface.height) : undefined;
   const h = ink ? (p.widthMm * ink.height) / ink.width : p.widthMm;
   const marks = placements(s, p, p.widthMm / h);
   if (ink) {
+    const ctx = art!.getContext("2d")!;
+    ctx.translate(size / 2, surface.height / 2);
+    ctx.scale(size / D, surface.height / H);
     function paint(rLo: number, rHi: number, scale: number) {
       ctx.save();
       if (rLo || rHi < Infinity) {
@@ -277,8 +277,12 @@ export function drawArtwork(
   sc.clearRect(0, 0, size, surface.height);
   sc.fillStyle = p.background;
   sc.fillRect(0, 0, size, surface.height);
-  sc.drawImage(art, 0, 0);
-  drawFibers(sc, size, surface.height, p.basePaper);
+  if (art) sc.drawImage(art, 0, 0);
+  const paperWidth = Math.ceil((D * 300) / 25.4);
+  sc.save();
+  sc.scale(size / paperWidth, size / paperWidth);
+  drawFibers(sc, paperWidth, (surface.height * paperWidth) / size, p.basePaper);
+  sc.restore();
   const dc = diagram.getContext("2d")!,
     w = diagram.width,
     drawD = D + 10,
@@ -304,6 +308,7 @@ export function drawArtwork(
   dc.restore();
   guide(dc, s);
   dc.restore();
+  if (!art) return { coverage: inkCoverage(s, []), count: 0, maxStretch: 1 };
   // 用实际不透明墨迹面积估算被褶遮住的比例，透明底不计入分母。
   const mask = canvasOf(150),
     mc = mask.getContext("2d", { willReadFrequently: true })!;

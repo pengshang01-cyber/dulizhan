@@ -2,7 +2,7 @@ import * as THREE from "three";
 import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
 import { MeshoptDecoder } from "three/addons/libs/meshopt_decoder.module.js";
 import { TrackballControls } from "three/addons/controls/TrackballControls.js";
-import { RoomEnvironment } from "three/addons/environments/RoomEnvironment.js";
+import { studioLight } from "./studio-light";
 import { removableLid, type LidPosition } from "./model-lid";
 
 const vertical = new THREE.Vector3(0, 1, 0);
@@ -24,14 +24,17 @@ function disposeModel(model: THREE.Object3D) {
   textures.forEach((t) => t.dispose());
 }
 export function createStudio(
-  canvas: HTMLCanvasElement,
+  canvas: HTMLCanvasElement | OffscreenCanvas,
   shape?: string,
   lighting: "gallery" | "paper-proof" = "gallery",
+  bakedLight?: THREE.Texture,
+  viewport?: { width: number; height: number; pixelRatio: number },
 ) {
+  const element = viewport ? undefined : (canvas as HTMLCanvasElement);
   const paperCup =
     shape === "square-rolled-rim" || shape === "rectangular-rolled-rim";
   const proof = lighting === "paper-proof";
-  const compact = window.matchMedia("(max-width: 600px)").matches;
+  const compact = !!viewport || window.matchMedia("(max-width: 600px)").matches;
   const neutralLights = paperCup || proof;
   // 方杯 F49 与长方杯 F153 的斜俯机位能同时看清外壁和杯口。封面与复位共用此视角。
   const initialView = paperCup
@@ -47,7 +50,9 @@ export function createStudio(
     alpha: true,
     powerPreference: "low-power",
   });
-  renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+  renderer.setPixelRatio(
+    Math.min(viewport?.pixelRatio ?? (window.devicePixelRatio || 1), 2),
+  );
   // 平纸片按屏幕颜色绘制；成杯打样共用 M21 的中性灯光和亮度曲线。
   renderer.toneMapping = neutralLights
     ? THREE.NeutralToneMapping
@@ -57,35 +62,9 @@ export function createStudio(
   renderer.shadowMap.type = THREE.PCFShadowMap;
   const scene = new THREE.Scene();
   scene.background = new THREE.Color(0xf5f2ee);
-  const pmrem = new THREE.PMREMGenerator(renderer),
-    room = new RoomEnvironment();
-  // 影棚条形柔光箱与低位反光板让卷管与内壁随旋转掠过高光。与背景一起预滤成一个环境贴图。
-  const stripGeometry = new THREE.PlaneGeometry();
-  const stripMaterial = new THREE.MeshBasicMaterial({
-    color: neutralLights
-      ? new THREE.Color(5, 5, 5)
-      : new THREE.Color(15.5, 15.0, 14.3),
-    side: THREE.DoubleSide,
-  });
-  for (const [x, y, z, w, h] of [
-    [-5.8, 11, -5.8, 3.0, 9.0],
-    [1.6, 15, 0.5, 2.8, 9.0],
-    [3.2, 0.8, 4.5, 1.3, 3.5],
-  ] as const) {
-    const strip = new THREE.Mesh(stripGeometry, stripMaterial);
-    strip.position.set(x, y, z);
-    strip.scale.set(w, h, 1);
-    strip.lookAt(0, 3.5, 0);
-    room.add(strip);
-  }
-  // 手机上的预览区较小。沿用同一套灯光，用较小的反光贴图和阴影减少首次绘制的开销。
-  const env = pmrem.fromScene(room, 0.012, 0.1, 100, {
-    size: compact ? 128 : 256,
-  });
-  scene.environment = env.texture;
+  const env = bakedLight ? undefined : studioLight(renderer, neutralLights);
+  scene.environment = bakedLight ?? env!.texture;
   scene.environmentIntensity = neutralLights ? 0.33 : 0.58;
-  room.dispose();
-  pmrem.dispose();
   const ambient = new THREE.HemisphereLight(
     proof ? 0xffffff : 0xfffaf3,
     proof ? 0xffffff : 0xf9f7f3,
@@ -108,7 +87,9 @@ export function createStudio(
   const bounce = new THREE.DirectionalLight(0xfffcf7, 1.45);
   bounce.position.set(-0.32, -2.8, 0.38);
   scene.add(ambient, light, light.target, fill, bounce);
-  const shadowCanvas = document.createElement("canvas");
+  const shadowCanvas = viewport
+    ? new OffscreenCanvas(128, 128)
+    : document.createElement("canvas");
   shadowCanvas.width = shadowCanvas.height = 128;
   const ctx = shadowCanvas.getContext("2d")!;
   const grad = ctx.createRadialGradient(64, 64, 1, 64, 64, 63);
@@ -130,7 +111,7 @@ export function createStudio(
   scene.add(shadow);
   const camera = new THREE.PerspectiveCamera(32, 1, 0.0008, 5);
   camera.position.copy(initialView).multiplyScalar(0.34);
-  const controls = new TrackballControls(camera, canvas);
+  const controls = new TrackballControls(camera, element ?? null);
   controls.noPan = true;
   controls.staticMoving = true;
   controls.rotateSpeed = 2.5;
@@ -188,16 +169,16 @@ export function createStudio(
     invalidate();
   });
   const resize = () => {
-    const { width, height: h } = canvas.getBoundingClientRect();
+    const { width, height: h } = viewport ?? element!.getBoundingClientRect();
     if (width < 2 || h < 2) return;
     renderer.setSize(width, h, false);
     camera.aspect = width / h;
     camera.updateProjectionMatrix();
-    controls.handleResize();
+    if (element) controls.handleResize();
     invalidate();
   };
-  const observer = new ResizeObserver(resize);
-  observer.observe(canvas);
+  const observer = element ? new ResizeObserver(resize) : undefined;
+  if (element) observer?.observe(element);
   resize();
   function setView(x: number, y: number, z: number) {
     const direction = new THREE.Vector3(x, y, z).normalize();
@@ -265,10 +246,27 @@ export function createStudio(
     controls.update();
     invalidate();
   }
-  canvas.addEventListener("keydown", keyboard);
-  async function load(url: string) {
+  function orbit(horizontal: number, vertical: number) {
+    const offset = camera.position.clone().sub(controls.target);
+    const right = new THREE.Vector3(1, 0, 0).applyQuaternion(camera.quaternion);
+    offset
+      .applyAxisAngle(camera.up, horizontal)
+      .applyAxisAngle(right, vertical);
+    camera.up.applyAxisAngle(right, vertical);
+    camera.position.copy(controls.target).add(offset);
+    controls.update();
+    invalidate();
+  }
+  element?.addEventListener("keydown", keyboard);
+  async function load(url: string, bytes?: ArrayBuffer) {
     const sequence = ++ticket;
-    const next = (await loader.loadAsync(url)).scene;
+    const asset = bytes
+      ? await loader.parseAsync(
+          bytes,
+          new URL(".", new URL(url, location.href)).href,
+        )
+      : await loader.loadAsync(url);
+    const next = asset.scene;
     if (disposed || sequence !== ticket) {
       disposeModel(next);
       return false;
@@ -369,11 +367,12 @@ export function createStudio(
     disposed = true;
     ticket++;
     cancelAnimationFrame(frame);
-    observer.disconnect();
-    canvas.removeEventListener("keydown", keyboard);
-    controls.dispose();
+    observer?.disconnect();
+    element?.removeEventListener("keydown", keyboard);
+    if (element) controls.dispose();
     if (model) disposeModel(model);
-    env.dispose();
+    env?.dispose();
+    bakedLight?.dispose();
     light.shadow.dispose();
     shadow.geometry.dispose();
     shadowMaterial.dispose();
@@ -388,6 +387,8 @@ export function createStudio(
     load,
     reset,
     zoom,
+    orbit,
+    resize,
     color,
     get hasLid() {
       return Boolean(moveLid);

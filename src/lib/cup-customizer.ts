@@ -33,7 +33,7 @@ import { isPrintProduct } from "./print-products";
 import { completedTracking } from "./analytics";
 import type { LidPosition } from "./model-lid";
 import { artworkPicker } from "./artwork-picker";
-import { printModel } from "./blank-model";
+import { responsiveProof } from "./responsive-proof";
 import { addItem, getItems, type InquiryProduct } from "./inquiry";
 export async function setup(dialog: HTMLDialogElement) {
   const get = <T extends HTMLElement = HTMLElement>(selector: string) =>
@@ -50,10 +50,16 @@ export async function setup(dialog: HTMLDialogElement) {
     string
   >;
   const pixelWidth = Math.ceil((sheet.radius * 2 * 300) / 25.4);
+  const phoneRound =
+    dialog.dataset.variant === "5039" &&
+    matchMedia("(max-width: 600px)").matches;
+  const initialWidth = phoneRound ? 512 : pixelWidth;
   const flat = get<HTMLCanvasElement>("[data-flat]"),
     art = canvasOf(
-      pixelWidth,
-      Math.ceil(((sheet.corner?.height ?? sheet.radius * 2) * 300) / 25.4),
+      initialWidth,
+      phoneRound
+        ? initialWidth
+        : Math.ceil(((sheet.corner?.height ?? sheet.radius * 2) * 300) / 25.4),
     ),
     msg = get("[data-message]"),
     add = get<HTMLButtonElement>("[data-add]");
@@ -77,7 +83,8 @@ export async function setup(dialog: HTMLDialogElement) {
     (design.compensate && !sheet.corner ? sheet.wall / sheet.mouth : 1);
   const stem = (role: keyof typeof proofNames) =>
     proofNames[role].replace("5039", design.variant);
-  let model: Awaited<ReturnType<typeof printModel>> | undefined = undefined;
+  let model: Awaited<ReturnType<typeof responsiveProof>> | undefined =
+    undefined;
   let cacheKey = "",
     ink: HTMLCanvasElement | undefined,
     frame = 0,
@@ -179,6 +186,9 @@ export async function setup(dialog: HTMLDialogElement) {
       ink = original ? prepareInk(original.original, design) : undefined;
       pale = !!ink && hasPaleInk(ink);
     }
+    if (phoneRound && (ink || busy) && art.width !== pixelWidth) {
+      art.width = art.height = pixelWidth;
+    }
     const { coverage, count, maxStretch } = drawArtwork(
       sheet,
       design,
@@ -215,6 +225,9 @@ export async function setup(dialog: HTMLDialogElement) {
     get("[data-count]").textContent = ink
       ? copy("actualCount", { n: count })
       : "";
+    updateModel();
+  }
+  function updateModel() {
     if (model) {
       const materialKey = design.printSide + design.background;
       if (lastSide !== materialKey) {
@@ -257,7 +270,7 @@ export async function setup(dialog: HTMLDialogElement) {
         : "fileError",
     );
   }
-  const readyModel = printModel(
+  const readyModel = responsiveProof(
     get<HTMLCanvasElement>("[data-formed]"),
     dialog.dataset.modelUrl!,
     art,
@@ -538,7 +551,11 @@ export async function setup(dialog: HTMLDialogElement) {
         });
       if (logo) files.logo = logo;
       if (production) files.production = production;
-      const proofs = model.capture();
+      const proofs = await model.capture(
+        design.printSide,
+        design.basePaper,
+        design.background,
+      );
       const paper = flatProof(
         flat,
         design.variant + " · " + copy("proofTitle"),
@@ -591,11 +608,13 @@ export async function setup(dialog: HTMLDialogElement) {
     attributeFilter: ["open"],
   });
   model = await modelResult;
-  dialog.dataset.modelState = model ? "ready" : "unavailable";
   if (model) {
     initialPose();
-    draw();
+    updateModel();
+    await model.prepare();
     model.active(dialog.open);
+    model.refresh();
+    dialog.dataset.modelState = "ready";
     msg.textContent = copy(
       !storageOk
         ? "storage"
@@ -604,6 +623,7 @@ export async function setup(dialog: HTMLDialogElement) {
           : "ready",
     );
   } else {
+    dialog.dataset.modelState = "unavailable";
     msg.textContent = copy("unavailable");
     add.disabled = true;
   }
