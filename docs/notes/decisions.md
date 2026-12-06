@@ -1,5 +1,7 @@
 # 项目规则与关键决策
 
+- 2026-12-06：商品图按产品和花色验收，模型按具体规格验收。工厂确认过花色时仍需另核模型规格。操作时分别查[产品图片](../skills/product-image-studio/SKILL.md)和[产品建模](../skills/product-3d-modeling/SKILL.md)。
+
 - 用户已于本轮确认 M7 七步执行计划，包括修改、测试、提交、推送与创建 PR；无需对已授权步骤重复索取许可。
 - 实施规范见 AGENTS.md；任务范围与路线图见 docs/PLAN.md；历史审核报告不覆盖。
 - 分类和产品采用 JSON collection；文件名为分类 id，产品文件名等于 slug。产品 category 保存 CMS reference 返回的 <id>.json，构建统一转换并校验。
