@@ -11,6 +11,7 @@ export async function getStaticPaths() {
   return [
     "index.html",
     "checks.json",
+    "release.json",
     "overview.png",
     ...files.map((name) => "media/" + name),
   ].map((file) => ({ params: { file }, props: { file } }));

@@ -12,6 +12,34 @@
   },
   "images": [
     {
+      "image": "../../assets/images/products/pet-coated-boat-cups-large-windmill-m32.webp",
+      "alt": {
+        "en": "PET-Coated Boat-Shaped Baking Cups, large windmill print — product image",
+        "zh": "PET 淋膜船型纸杯（大风车）产品图"
+      }
+    },
+    {
+      "image": "../../assets/images/products/pet-coated-boat-cups-white-m32.webp",
+      "alt": {
+        "en": "PET-Coated Boat-Shaped Baking Cups, plain white — product image",
+        "zh": "PET 淋膜船型纸杯（素白）产品图"
+      }
+    },
+    {
+      "image": "../../assets/images/products/pet-coated-boat-cups-windmill-lettering-m32.webp",
+      "alt": {
+        "en": "PET-Coated Boat-Shaped Baking Cups, windmill print with horizontal lettering — product image",
+        "zh": "PET 淋膜船型纸杯（风车横排字）产品图"
+      }
+    },
+    {
+      "image": "../../assets/images/products/pet-coated-boat-cups-brown-check-dots-m32.webp",
+      "alt": {
+        "en": "PET-Coated Boat-Shaped Baking Cups, brown check and dots — product image",
+        "zh": "PET 淋膜船型纸杯（棕格圆点）产品图"
+      }
+    },
+    {
       "image": "../../assets/images/products/pet-coated-boat-cups-01.webp",
       "alt": {
         "en": "Two windmill-print boat-shaped baking cups, showing the inner opening and outer folds",
@@ -241,5 +269,6 @@
     "zh": "PET 淋膜船型纸杯，材质为 PET 淋膜纸。"
   },
   "featured": false,
-  "order": 56
+  "order": 56,
+  "photoFirst": true
 }

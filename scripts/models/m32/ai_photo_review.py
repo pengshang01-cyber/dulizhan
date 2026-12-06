@@ -125,26 +125,40 @@ def make_html(rows):
     esc=html.escape
     def pic(f,alt,cls=""):
         return '<a href="media/'+f+'"><img loading="lazy" class="'+cls+'" src="media/'+f+'" alt="'+esc(alt)+'"></a>'
+    release_file=REVIEW/"release.json"
+    release=load(release_file) if release_file.is_file() else {}
+    choices={r["id"]:r for r in release.get("rows",[])}
+    current=('<p><b>12 月 6 日工厂确认十张图都对上了。</b> 六款各用一张主图，另有四张花色图。'
+             '<a href="release.json">查看采用的文件和测量数</a>　'
+             '<a href="media/green-release.jpg">看绿花方杯补回的小白点</a>。下方保留 12 月 5 日每一版的对照。</p>'
+             if release else '<p>商品页沿用原图，等工厂审核。</p>')
     articles=[]
     for r in rows:
         k=r["id"];choice=r["best"]; model=choice["model"]
         extra=('<a href="media/round-rim-count.jpg">展开杯口，逐个对数</a>' if k=='02-04'
                else '<a href="media/green-front-print.jpg">看左前角的小白点</a>' if k=='04-03' else '')
         fold=r["foldActual"]; paper=r["printCheck"]
+        accepted=choices.get(k)
+        status=("工厂已选 · "+accepted["use"]) if accepted else r["status"]
+        selection=""
+        if accepted:
+            detail=' <a href="media/green-release.jpg">看补回的小白点</a>。' if k=="04-03" else ''
+            selection=(f'<p><b>12 月 6 日选用</b>　{esc(accepted["use"])}，与原照轮廓重合 {accepted["photoOverlap"]:.2f}%，'
+                       f'最大颜色差值 {accepted["maxColorDifference"]:.2f}。{detail}</p>')
         patches="，".join(n+" "+("%.2f"%v["校正后"]) for n,v in choice["color"]["patches"].items())
         attempts="".join('<li>第 %d 版，颜色最大差值 %.2f%s。%s</li>'%(a["attempt"],a["maxColor"],"；模型重合 %.2f%%"%(a["model"]["iou"]*100) if a["model"] else "",esc(a["visualNote"])) for a in r["attempts"])
-        articles.append(f'''<article id="p-{k}"><header><div><span>{esc(r["role"])}　{k}</span><h2>{esc(r["name"])}</h2></div><strong>{esc(r["status"])}</strong></header>
+        articles.append(f'''<article id="p-{k}"><header><div><span>{esc(r["role"])}　{k}</span><h2>{esc(r["name"])}</h2></div><strong>{esc(status)}</strong></header>{selection}
 <div class="cols"><section><h3>12 月 4 日原照</h3>{pic(k+"-ref.jpg","原照，截取这一只杯子附近的画面")}{pic(k+"-refs.jpg","这次使用的三张完整原照缩略图")}<p>参考编号　{"、".join(r["refs"])}</p></section>
 <section><h3>新图 · 第 {choice["attempt"]} 版</h3>{pic(k+"-ai.webp",r["name"]+"产品图")}<p>点图看 2048 × 2048 全图。杯子占画面 {choice["widthPercent"]:.0f}%。</p></section>
 <section><h3>杯形核对</h3>{pic(k+"-outline.jpg","杯形两条轮廓叠在一起")}<p>{esc(r["shapeShort"])}。{("蓝线是新图，红线是同规格模型。" if model else "蓝线是原照，红线是新图。此图只能比较外观，不能量实物尺寸。")}{esc(r["spec"])}</p></section>
 <section class="details"><h3>100% 局部</h3><p>左边原照，右边新图。点开查看原大小。</p><h4>杯口</h4>{pic(k+"-rim.png","原照与新图的杯口局部","pixel")}<h4>杯脚</h4>{pic(k+"-foot.png","原照与新图的杯脚局部","pixel")}</section></div>
-<div class="checks"><p><b>完整性</b>　{esc(r["integrity"])}</p><p><b>原照褶数</b>　{esc(r["expected"])}</p><p><b>新图褶数</b>　{esc(fold)} {extra}</p><p><b>印花</b>　{esc(paper)}</p><p><b>颜色</b>　{esc(patches)}。合格线为 5。</p><p><b>处理</b>　{esc(r["reason"])}</p></div>
+<div class="checks"><p><b>完整性</b>　{esc(r["integrity"])}</p><p><b>原照褶数</b>　{esc(r["expected"])}</p><p><b>新图褶数</b>　{esc(fold)} {extra}</p><p><b>印花</b>　{esc(paper)}</p><p><b>颜色</b>　{esc(patches)}。12 月 5 日检查线为 5。</p><p><b>12 月 5 日记录 · {esc(r["status"])}</b>　{esc(r["reason"])}</p></div>
 <details><summary>查看各次出图的结果</summary><ol>{attempts}</ol></details></article>''')
     nav=" ".join('<a href="#p-'+r["id"]+'">'+esc(r["name"])+'</a>' for r in rows)
     return '''<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="description" content="工厂查看六款淋膜纸杯的新图、原照、杯口杯脚细节，以及每组的检查结果。"><title>淋膜纸杯新图审核 · M32.2</title><style>
 *{box-sizing:border-box}body{margin:0;background:#f4f2ee;color:#242c28;font:16px/1.55 system-ui,"Microsoft YaHei",sans-serif}main{max-width:1580px;margin:auto;padding:26px clamp(12px,2vw,32px)}h1,h2,h3,h4,p{margin:0 0 .55em}h1{font-size:clamp(27px,4vw,46px);line-height:1.1}h2{line-height:1.2;font-size:1.45rem}h3{font-size:1rem}h4,header span{font-size:.85rem}h4{margin:8px 0 2px}small,header span{color:#4b5550}nav{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}a{color:#265748;text-underline-offset:3px}nav a{padding:3px 9px;border:1px solid #b9c8c1;border-radius:3px}article{scroll-margin-top:10px;margin:20px 0;background:#fff;border:1px solid #d7dbd5;padding:clamp(12px,2vw,22px)}header{display:flex;justify-content:space-between;gap:12px;align-items:center;border-bottom:1px solid #d7dbd5;margin-bottom:15px}header strong{background:#f7ede1;color:#70502d;padding:4px 10px;white-space:nowrap;font-size:.88rem}.cols{display:grid;grid-template-columns:1fr 1.15fr 1fr 1.1fr;gap:18px}section{min-width:0}section img{display:block;width:100%;height:auto;object-fit:contain;margin:0 0 5px}section p,.checks p,details{font-size:.88rem}section img.pixel{width:368px;max-width:100%}.checks{display:grid;grid-template-columns:repeat(3,1fr);gap:4px 24px;border-top:1px solid #ddd;margin-top:12px;padding-top:12px}summary{cursor:pointer;text-decoration:underline;text-underline-offset:3px}@media(max-width:800px){.cols,.checks{grid-template-columns:1fr 1fr}}@media(max-width:500px){.checks{grid-template-columns:minmax(0,1fr)}.cols{gap:10px;grid-template-columns:repeat(2,minmax(0,1fr))}.cols section:nth-child(n+3){grid-column:1/-1}.cols section:nth-child(-n+2) h3{font-size:.9rem}header{align-items:flex-start}header strong{white-space:normal}main{padding:18px 10px}nav{gap:5px}}
 </style></head><body><main><h1>淋膜纸杯新图审核</h1><p>6 款杯子，10 组花色和大小。每组使用同一只杯子的三张工厂原照，用内置图片工具重新出图。旧的 9 张抠图已撤下。</p>
-<p>先看杯口与杯脚是否完整，再看褶数、印花和尺寸。原照无法认准规格的单独标出。商品页沿用原图，等工厂审核。</p><p><a href="overview.png">看整张长图</a>　<a href="checks.json">查看每次出图的测量记录和取色位置</a></p><nav>'''+nav+"</nav>"+"".join(articles)+"</main></body></html>\n"
+<p>先看杯口与杯脚是否完整，再看褶数、印花和尺寸。原照无法认准规格的单独标出。</p>'''+current+'''<p><a href="overview.png">看 12 月 5 日的审核长图</a>　<a href="checks.json">查看每次出图的测量记录和取色位置</a></p><nav>'''+nav+"</nav>"+"".join(articles)+"</main></body></html>\n"
 
 def main():
     decisions=load(Path(__file__).with_name("ai-photo-decisions.json"))

@@ -12,6 +12,13 @@
   },
   "images": [
     {
+      "image": "../../assets/images/products/pet-coated-triangular-cups-brown-windmill-m32.webp",
+      "alt": {
+        "en": "PET-Coated Triangular Baking Cups, brown windmill print — product image",
+        "zh": "PET 淋膜三角形纸杯（棕色风车）产品图"
+      }
+    },
+    {
       "image": "../../assets/images/products/pet-coated-triangular-cups-m15-photo.webp",
       "alt": {
         "en": "PET-Coated Triangular Baking Cups in size 125×75×30 mm",
@@ -49,18 +56,27 @@
       "scene": "closeup"
     }
   ],
-  "material": { "en": "PET-coated paper", "zh": "PET 淋膜纸" },
+  "material": {
+    "en": "PET-coated paper",
+    "zh": "PET 淋膜纸"
+  },
   "gsm": 110,
   "sizes": [
     {
-      "name": { "en": "125×75×30 mm", "zh": "125×75×30 mm" },
+      "name": {
+        "en": "125×75×30 mm",
+        "zh": "125×75×30 mm"
+      },
       "heightMm": 30,
       "shape": "shaped",
       "length": 125,
       "width": 75,
       "lengthUnit": "mm",
       "widthUnit": "mm",
-      "material": { "en": "PET-coated paper", "zh": "PET 淋膜纸" },
+      "material": {
+        "en": "PET-coated paper",
+        "zh": "PET 淋膜纸"
+      },
       "packages": [
         {
           "packaging": {
@@ -82,7 +98,11 @@
     }
   ],
   "colors": [
-    { "en": "White with print", "zh": "白底印花", "swatch": "#f5f1eb" }
+    {
+      "en": "White with print",
+      "zh": "白底印花",
+      "swatch": "#f5f1eb"
+    }
   ],
   "patterns": [],
   "customizable": true,
@@ -95,5 +115,6 @@
     "zh": "PET 淋膜三角形纸杯，材质为 PET 淋膜纸。"
   },
   "featured": false,
-  "order": 52
+  "order": 52,
+  "photoFirst": true
 }
