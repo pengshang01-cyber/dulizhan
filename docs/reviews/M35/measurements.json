@@ -1,0 +1,690 @@
+[
+  {
+    "key": "white5039",
+    "title": "5039 素白圆杯",
+    "slug": "pet-coated-round-rolled-rim-baking-cups",
+    "spec": "5039",
+    "photoIds": "r-white-04,r-white-01,r-white-20",
+    "deg": 35,
+    "yaw": 0,
+    "iou": 0.9351,
+    "referencePosition": [
+      0.37,
+      0.57
+    ],
+    "candidatePosition": [
+      0.51,
+      0.76
+    ],
+    "referenceRGB": [
+      225.0,
+      221.0,
+      212.0
+    ],
+    "candidateRGB": [
+      218.0,
+      214.0,
+      206.0
+    ],
+    "deltaE": 4.39,
+    "sourcePixels": 1254,
+    "bytes": 43954,
+    "neutralPosition": [
+      0.1,
+      0.6
+    ],
+    "turntableRGB": [
+      241.0,
+      237.0,
+      231.0
+    ],
+    "deltaERaw": 1.65,
+    "deltaEBalanced": 4.39,
+    "inks": {},
+    "attempt": 1,
+    "attempts": 1,
+    "eligible": true,
+    "remarks": "杯底、卷口和较宽的折面都完整。内壁亮度和现用图可并排选择。"
+  },
+  {
+    "key": "whitesquare",
+    "title": "白色方形卷口杯",
+    "slug": "pet-coated-square-rolled-rim-cups",
+    "spec": "65x65x35",
+    "photoIds": "s-white-09,s-white-04,s-white-02",
+    "deg": 23,
+    "yaw": 135,
+    "iou": 0.9219,
+    "referencePosition": [
+      0.47,
+      0.61
+    ],
+    "candidatePosition": [
+      0.51,
+      0.64
+    ],
+    "referenceRGB": [
+      189.0,
+      189.0,
+      187.0
+    ],
+    "candidateRGB": [
+      212.0,
+      211.0,
+      210.0
+    ],
+    "deltaE": 7.68,
+    "sourcePixels": 1254,
+    "bytes": 31762,
+    "neutralPosition": [
+      0.1,
+      0.65
+    ],
+    "turntableRGB": [
+      190.0,
+      190.0,
+      188.0
+    ],
+    "deltaERaw": 5.6,
+    "deltaEBalanced": 7.68,
+    "inks": {},
+    "attempt": 2,
+    "attempts": 2,
+    "eligible": true,
+    "remarks": "平边连续，折线集中在圆角。新图的视线偏平，可与现用较高视角比较。"
+  },
+  {
+    "key": "kraftbox",
+    "title": "中号长方形淋膜纸盒",
+    "slug": "rectangular-coated-paper-boxes",
+    "spec": "medium",
+    "photoIds": "box-07,box-16,box-24",
+    "deg": 29,
+    "yaw": 65,
+    "iou": 0.9276,
+    "referencePosition": [
+      0.43,
+      0.52
+    ],
+    "candidatePosition": [
+      0.47,
+      0.59
+    ],
+    "referenceRGB": [
+      219.0,
+      207.0,
+      191.0
+    ],
+    "candidateRGB": [
+      229.0,
+      215.0,
+      197.0
+    ],
+    "deltaE": 6.57,
+    "sourcePixels": 1254,
+    "bytes": 32056,
+    "neutralPosition": [
+      0.8,
+      0.7
+    ],
+    "turntableRGB": [
+      213.0,
+      212.0,
+      205.0
+    ],
+    "deltaERaw": 2.15,
+    "deltaEBalanced": 6.57,
+    "inks": {},
+    "attempt": 2,
+    "attempts": 2,
+    "eligible": true,
+    "remarks": "盒身四面和盒底清楚，长边没有被画成杯褶。"
+  },
+  {
+    "key": "redgold",
+    "title": "5039 红外壁单面金杯",
+    "slug": "single-sided-gold-round-rolled-rim-cups",
+    "spec": "5039",
+    "photoIds": "r-gold-03,r-gold-02,r-gold-v8c3-f040",
+    "deg": 27,
+    "yaw": 0,
+    "iou": 0.9442,
+    "referencePosition": [
+      0.47,
+      0.61
+    ],
+    "candidatePosition": [
+      0.5,
+      0.65
+    ],
+    "referenceRGB": [
+      145.0,
+      68.0,
+      59.0
+    ],
+    "candidateRGB": [
+      180.0,
+      63.0,
+      54.0
+    ],
+    "deltaE": 7.83,
+    "sourcePixels": 1254,
+    "bytes": 176956,
+    "neutralPosition": [
+      0.1,
+      0.68
+    ],
+    "turntableRGB": [
+      198.0,
+      198.0,
+      196.0
+    ],
+    "deltaERaw": 7.32,
+    "deltaEBalanced": 6.09,
+    "inks": {
+      "red": {
+        "referenceRGB": [
+          154.0,
+          72.0,
+          63.0
+        ],
+        "candidateRGB": [
+          185.0,
+          64.0,
+          55.0
+        ],
+        "regions": [
+          [
+            0.24,
+            0.51,
+            0.64,
+            0.66
+          ],
+          [
+            0.34,
+            0.59,
+            0.65,
+            0.7
+          ]
+        ],
+        "raw": 6.54,
+        "corrected": 7.5
+      },
+      "gold": {
+        "referenceRGB": [
+          148.0,
+          95.0,
+          26.0
+        ],
+        "candidateRGB": [
+          166.0,
+          99.0,
+          3.0
+        ],
+        "regions": [
+          [
+            0.22,
+            0.33,
+            0.63,
+            0.48
+          ],
+          [
+            0.29,
+            0.26,
+            0.68,
+            0.43
+          ]
+        ],
+        "raw": 4.73,
+        "corrected": 7.83
+      }
+    },
+    "attempt": 1,
+    "attempts": 1,
+    "eligible": true,
+    "remarks": "红外壁与金内壁分开比色，保留卷口上的细长亮线。"
+  },
+  {
+    "key": "floralgold",
+    "title": "5039 花外壁单面金杯",
+    "slug": "single-sided-gold-round-rolled-rim-cups",
+    "spec": "5039",
+    "photoIds": "r-gold-01,r-gold-08,r-gold-v432-f048",
+    "deg": 27,
+    "yaw": 0,
+    "iou": 0.9148,
+    "referencePosition": [
+      0.43,
+      0.57
+    ],
+    "candidatePosition": [
+      0.4,
+      0.66
+    ],
+    "referenceRGB": [
+      146.0,
+      132.0,
+      104.0
+    ],
+    "candidateRGB": [
+      208.0,
+      196.0,
+      179.0
+    ],
+    "deltaE": 6.26,
+    "sourcePixels": 1254,
+    "bytes": 204416,
+    "neutralPosition": [
+      0.18,
+      0.69
+    ],
+    "turntableRGB": [
+      199.0,
+      199.0,
+      199.0
+    ],
+    "deltaERaw": 19.61,
+    "deltaEBalanced": 10.31,
+    "inks": {
+      "pink": {
+        "referenceRGB": [
+          149.5,
+          118.0,
+          127.0
+        ],
+        "candidateRGB": [
+          203.0,
+          139.0,
+          151.0
+        ],
+        "regions": [
+          [
+            0.3,
+            0.51,
+            0.67,
+            0.66
+          ],
+          [
+            0.3,
+            0.57,
+            0.65,
+            0.72
+          ]
+        ],
+        "raw": 12.92,
+        "corrected": 6.07
+      },
+      "gold": {
+        "referenceRGB": [
+          174.0,
+          112.0,
+          24.0
+        ],
+        "candidateRGB": [
+          192.0,
+          124.0,
+          3.0
+        ],
+        "regions": [
+          [
+            0.3,
+            0.32,
+            0.68,
+            0.46
+          ],
+          [
+            0.26,
+            0.25,
+            0.7,
+            0.43
+          ]
+        ],
+        "raw": 5.57,
+        "corrected": 6.26
+      }
+    },
+    "attempt": 3,
+    "attempts": 3,
+    "eligible": true,
+    "remarks": "外壁花朵位置和内壁强反光须分开看。按最差色块判定。"
+  },
+  {
+    "key": "kraft3830",
+    "title": "3830 本色圆形卷口杯",
+    "slug": "pet-coated-round-rolled-rim-baking-cups",
+    "spec": "3830",
+    "photoIds": "r3830-vfc5-f040,r3830-vfc5-f192,r3830-vfc5-f289",
+    "deg": 23,
+    "yaw": 0,
+    "iou": 0.9365,
+    "referencePosition": [
+      0.43,
+      0.56
+    ],
+    "candidatePosition": [
+      0.49,
+      0.6
+    ],
+    "referenceRGB": [
+      113.0,
+      98.0,
+      75.0
+    ],
+    "candidateRGB": [
+      190.0,
+      157.0,
+      118.0
+    ],
+    "deltaE": 6.75,
+    "sourcePixels": 1254,
+    "bytes": 88016,
+    "neutralPosition": [
+      0.12,
+      0.57
+    ],
+    "turntableRGB": [
+      134.0,
+      136.0,
+      133.0
+    ],
+    "deltaERaw": 24.05,
+    "deltaEBalanced": 6.75,
+    "inks": {},
+    "attempt": 2,
+    "attempts": 2,
+    "eligible": true,
+    "remarks": "本色小圆杯的宽折清楚，视频转一圈可对照。角度偏平。"
+  },
+  {
+    "key": "dots8928",
+    "title": "8928 红底白点浅圆卷口杯",
+    "slug": "pet-coated-round-rolled-rim-baking-cups",
+    "spec": "8928",
+    "photoIds": "r8928-v8da-f024,r8928-v8da-f064,r8928-v8da-f146",
+    "deg": 27,
+    "yaw": 0,
+    "iou": 0.9657,
+    "referencePosition": [
+      0.58,
+      0.65
+    ],
+    "candidatePosition": [
+      0.5,
+      0.66
+    ],
+    "referenceRGB": [
+      117.0,
+      64.0,
+      63.0
+    ],
+    "candidateRGB": [
+      212.0,
+      96.0,
+      99.0
+    ],
+    "deltaE": 11.47,
+    "sourcePixels": 1254,
+    "bytes": 64468,
+    "neutralPosition": [
+      0.09,
+      0.56
+    ],
+    "turntableRGB": [
+      141.0,
+      143.0,
+      140.0
+    ],
+    "deltaERaw": 22.49,
+    "deltaEBalanced": 5.11,
+    "inks": {
+      "red": {
+        "referenceRGB": [
+          133.0,
+          69.0,
+          69.0
+        ],
+        "candidateRGB": [
+          206.0,
+          96.0,
+          98.0
+        ],
+        "regions": [
+          [
+            0.27,
+            0.61,
+            0.75,
+            0.72
+          ],
+          [
+            0.24,
+            0.6,
+            0.71,
+            0.68
+          ]
+        ],
+        "raw": 17.74,
+        "corrected": 9.03
+      },
+      "white": {
+        "referenceRGB": [
+          131.0,
+          129.0,
+          121.0
+        ],
+        "candidateRGB": [
+          194.0,
+          180.0,
+          176.0
+        ],
+        "regions": [
+          [
+            0.3,
+            0.64,
+            0.72,
+            0.69
+          ],
+          [
+            0.27,
+            0.63,
+            0.68,
+            0.68
+          ]
+        ],
+        "raw": 18.4,
+        "corrected": 11.47
+      }
+    },
+    "attempt": 3,
+    "attempts": 3,
+    "eligible": false,
+    "remarks": "浅盘外壁点和内壁浅色背印分别检查。新图比原视频更匀，需看实物花色。"
+  },
+  {
+    "key": "pinkrect",
+    "title": "白纸印粉色长方形卷口杯",
+    "slug": "pet-coated-rectangular-rolled-rim-cups",
+    "spec": "80x40x40",
+    "photoIds": "rect-pink-vcbb-f026,rect-pink-vcbb-f090,rect-pink-vcbb-f210",
+    "deg": 25,
+    "yaw": 110,
+    "iou": 0.9606,
+    "referencePosition": [
+      0.49,
+      0.64
+    ],
+    "candidatePosition": [
+      0.48,
+      0.59
+    ],
+    "referenceRGB": [
+      137.0,
+      122.0,
+      117.0
+    ],
+    "candidateRGB": [
+      213.0,
+      186.0,
+      180.0
+    ],
+    "deltaE": 5.9,
+    "sourcePixels": 1254,
+    "bytes": 39022,
+    "neutralPosition": [
+      0.08,
+      0.63
+    ],
+    "turntableRGB": [
+      143.0,
+      145.0,
+      142.0
+    ],
+    "deltaERaw": 21.09,
+    "deltaEBalanced": 5.9,
+    "inks": {},
+    "attempt": 2,
+    "attempts": 2,
+    "eligible": true,
+    "remarks": "外壁浅粉，内壁露白，折纹集中在转角。"
+  },
+  {
+    "key": "kraftrect",
+    "title": "本色长方形卷口杯",
+    "slug": "pet-coated-rectangular-rolled-rim-cups",
+    "spec": "80x40x40",
+    "photoIds": "rect-kraft-v2ce-f032,rect-kraft-v2ce-f175,rect-kraft-v2ce-f231",
+    "deg": 31,
+    "yaw": 105,
+    "iou": 0.9514,
+    "referencePosition": [
+      0.49,
+      0.61
+    ],
+    "candidatePosition": [
+      0.48,
+      0.625
+    ],
+    "referenceRGB": [
+      128.0,
+      110.0,
+      86.0
+    ],
+    "candidateRGB": [
+      183.0,
+      146.0,
+      104.0
+    ],
+    "deltaE": 8.01,
+    "sourcePixels": 1254,
+    "bytes": 80426,
+    "neutralPosition": [
+      0.1,
+      0.6
+    ],
+    "turntableRGB": [
+      158.0,
+      160.0,
+      157.0
+    ],
+    "deltaERaw": 16.07,
+    "deltaEBalanced": 8.01,
+    "inks": {},
+    "attempt": 3,
+    "attempts": 3,
+    "eligible": false,
+    "remarks": "本色纸内外同色，比较长边亮面和端部阴影。"
+  },
+  {
+    "key": "kraftsquare",
+    "title": "本色正方形卷口杯",
+    "slug": "pet-coated-square-rolled-rim-cups",
+    "spec": "65x65x35",
+    "photoIds": "square-kraft-vd82-f040,square-kraft-vd82-f112,square-kraft-vd82-f244",
+    "deg": 33,
+    "yaw": 105,
+    "iou": 0.9512,
+    "referencePosition": [
+      0.39,
+      0.68
+    ],
+    "candidatePosition": [
+      0.47,
+      0.69
+    ],
+    "referenceRGB": [
+      109.0,
+      97.0,
+      74.0
+    ],
+    "candidateRGB": [
+      166.0,
+      131.0,
+      89.0
+    ],
+    "deltaE": 6.44,
+    "sourcePixels": 1254,
+    "bytes": 95414,
+    "neutralPosition": [
+      0.94,
+      0.58
+    ],
+    "turntableRGB": [
+      172.0,
+      174.0,
+      171.0
+    ],
+    "deltaERaw": 17.65,
+    "deltaEBalanced": 6.44,
+    "inks": {},
+    "attempt": 1,
+    "attempts": 1,
+    "eligible": true,
+    "remarks": "方杯四条平边清楚，转角收折；内壁和外壁反光不一样。"
+  },
+  {
+    "key": "lidsquare",
+    "title": "本色方形卷口杯带透明盖",
+    "slug": "pet-coated-square-rolled-rim-cups",
+    "spec": "65x65x35",
+    "photoIds": "square-lid-v732-f031,square-lid-v732-f104,square-lid-v732-f214",
+    "deg": 33,
+    "yaw": 160,
+    "iou": 0.9307,
+    "referencePosition": [
+      0.32,
+      0.66
+    ],
+    "candidatePosition": [
+      0.45,
+      0.68
+    ],
+    "referenceRGB": [
+      121.0,
+      106.0,
+      83.0
+    ],
+    "candidateRGB": [
+      168.0,
+      143.0,
+      112.0
+    ],
+    "deltaE": 5.95,
+    "sourcePixels": 1254,
+    "bytes": 86320,
+    "neutralPosition": [
+      0.92,
+      0.58
+    ],
+    "turntableRGB": [
+      162.0,
+      164.0,
+      161.0
+    ],
+    "deltaERaw": 15.28,
+    "deltaEBalanced": 5.95,
+    "inks": {},
+    "attempt": 2,
+    "attempts": 2,
+    "eligible": true,
+    "remarks": "透明盖裙边和盖顶都能看清，只有一只盒盖。"
+  }
+]
