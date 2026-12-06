@@ -11,7 +11,8 @@ export function setupModelGallery(root: HTMLElement) {
     color = get<HTMLSelectElement>("model-color");
   const lid = root.querySelector<HTMLSelectElement>("[data-model-lid]");
   const auto = get<HTMLButtonElement>("model-auto"),
-    quick = get<HTMLAnchorElement>("model-quicklook"),
+    quickSlot = get<HTMLTemplateElement>("model-quicklook-slot"),
+    quick = quickSlot.content.querySelector<HTMLAnchorElement>("a")!,
     xr = get<HTMLButtonElement>("model-xr");
   const tabs = Array.from(
     root.querySelectorAll<HTMLButtonElement>("[data-model-tab]"),
@@ -44,7 +45,7 @@ export function setupModelGallery(root: HTMLElement) {
   }
   function releaseAR() {
     arRevision++;
-    quick.hidden = true;
+    quick.remove();
     quick.removeAttribute("href");
     if (blob) {
       URL.revokeObjectURL(blob);
@@ -65,9 +66,9 @@ export function setupModelGallery(root: HTMLElement) {
       }
       blob = url;
       quick.href = blob + "#allowsContentScaling=0";
-      quick.hidden = false;
+      quickSlot.after(quick);
     } catch {
-      quick.hidden = true;
+      if (arRevision === rev) quick.remove();
     }
   }
   function fallback() {
@@ -207,17 +208,6 @@ export function setupModelGallery(root: HTMLElement) {
       studio?.dispose();
     }
   });
+  // 用户打开模型时才创建绘图环境。加载失败会在 open() 中切回产品照片。
   if (!("WebGL2RenderingContext" in window)) fallback();
-  else {
-    // 在空闲时验证真实上下文，有些浏览器保留 API 名称但禁用了 WebGL。
-    const probe = () => {
-      if (loading || studio || destroyed || root.dataset.status !== "poster")
-        return;
-      const context = document.createElement("canvas").getContext("webgl2");
-      if (!context) fallback();
-      else context.getExtension("WEBGL_lose_context")?.loseContext();
-    };
-    if ("requestIdleCallback" in window) window.requestIdleCallback(probe);
-    else setTimeout(probe, 0);
-  }
 }

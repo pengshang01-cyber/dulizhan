@@ -1,16 +1,26 @@
 ---
 import { t, type Locale } from "../i18n/utils";
+import { getImage } from "astro:assets";
+import { modelPoster } from "../lib/product-model";
 import { localePath } from "../i18n/routing";
 import { modes } from "../lib/blank-design";
 import { sheetProfile } from "../lib/blank-profile";
 import { isPrintProduct, templateBase, SQUARE } from "../lib/print-products";
 import type { ProductTechnicalSpec } from "../lib/product-technical-schema";
 import type { InquiryProduct } from "../lib/inquiry";
-const { spec, locale, entry } = Astro.props as {
+const {
+  spec,
+  locale,
+  entry,
+  standalone = false,
+} = Astro.props as {
   spec: ProductTechnicalSpec;
   locale: Locale;
   entry: InquiryProduct;
+  standalone?: boolean;
 };
+const Heading = standalone ? "h1" : "h2";
+const PreviewHeading = standalone ? "h2" : "h3";
 const txt = (s: string) => t("customizer." + s, locale);
 if (!isPrintProduct(spec.slug) || !spec.blank || !spec.basePaper)
   throw Error("缺少纸张资料");
@@ -25,6 +35,9 @@ const url = templateBase(spec.slug, locale),
 const sheetLabel = sheet.corner
   ? sheet.corner.width + " × " + sheet.corner.height
   : width;
+const cover = variant === "5039" ? modelPoster(spec.slug) : undefined;
+const waitingImage =
+  cover && (await getImage({ src: cover, width: 416, format: "webp" })).src;
 const numbers = [
   ["widthMm", 2, width],
   ["rotationDeg", -180, 180],
@@ -38,6 +51,15 @@ const numbers = [
 
 <dialog
   id="cup-customizer"
+  open={standalone}
+  data-standalone={standalone ? "" : undefined}
+  data-edit-url={
+    variant === "5039" ? localePath("/customize/5039/", locale) : undefined
+  }
+  data-return-url={localePath(
+    "/products/" + entry.category + "/" + entry.slug + "/",
+    locale,
+  )}
   aria-labelledby="cup-config-title"
   data-sheet={JSON.stringify(sheet)}
   data-entry={JSON.stringify(entry)}
@@ -47,11 +69,12 @@ const numbers = [
   data-shape={spec.shape}
   data-variant={variant}
   data-model-url={"/models/" + spec.slug + "/" + variant + ".glb"}
+  style={waitingImage ? `--waiting-cup: url("${waitingImage}")` : undefined}
 >
   <header class="top">
-    <h2 id="cup-config-title">
+    <Heading id="cup-config-title">
       {txt("title")} · {variant}
-    </h2>
+    </Heading>
     <button type="button" data-close autofocus>
       {txt("close")} ×
     </button>
@@ -59,8 +82,26 @@ const numbers = [
   <div class="desk">
     <div class="previews">
       <section class="preview">
-        <h3>{txt("model")}</h3>
-        <canvas data-formed tabindex="0" aria-label={txt("rotate")}></canvas>
+        <PreviewHeading>{txt("model")}</PreviewHeading>
+        <div class="model-stage">
+          {standalone && waitingImage && (
+            <img
+              class="initial-cup"
+              src={waitingImage}
+              width="416"
+              height="416"
+              alt=""
+              loading="eager"
+              fetchpriority="high"
+            />
+          )}
+          <canvas
+            data-formed
+            tabindex="0"
+            aria-label={txt("model")}
+            aria-describedby="cup-view-help"
+          ></canvas>
+        </div>
         {spec.slug === SQUARE && (
           <label class="lid">
             {txt("lid")}{" "}
@@ -72,7 +113,7 @@ const numbers = [
           </label>
         )}
         <div class="view-tools">
-          <span>{txt("rotate")}</span>
+          <span id="cup-view-help">{txt("rotate")}</span>
           <div class="row">
             {(["front", "angle", "bottom"] as const).map((v) => (
               <button type="button" data-pose={v}>
@@ -86,11 +127,12 @@ const numbers = [
         </div>
       </section>
       <section class="preview flat">
-        <h3>
+        <PreviewHeading>
           {txt("sheet")} · {sheetLabel} mm
-        </h3>
+        </PreviewHeading>
         <canvas
           data-flat
+          role="img"
           width="900"
           height="900"
           aria-label={txt(sheet.corner ? "cornerGuide" : "guide")}
@@ -112,7 +154,12 @@ const numbers = [
             <p data-coverage></p>
           </div>
           <figure data-logo-reference hidden>
-            <canvas data-source-preview width="200" height="80"></canvas>
+            <canvas
+              data-source-preview
+              aria-hidden="true"
+              width="200"
+              height="80"
+            ></canvas>
             <figcaption>{txt("sourcePreview")}</figcaption>
           </figure>
         </div>
@@ -270,26 +317,54 @@ const numbers = [
   const dialog = document.querySelector<HTMLDialogElement>("#cup-customizer");
   if (dialog) {
     let loading: Promise<void> | undefined;
-    const close = () => dialog.close();
+    const standalone = dialog.hasAttribute("data-standalone");
+    const close = () => {
+      if (standalone && dialog.dataset.returnUrl) {
+        const referringPage = document.referrer && new URL(document.referrer);
+        if (
+          referringPage &&
+          referringPage.origin === location.origin &&
+          referringPage.pathname === dialog.dataset.returnUrl
+        )
+          history.back();
+        else location.assign(dialog.dataset.returnUrl);
+      } else dialog.close();
+    };
+    const start = () => {
+      if (loading) return;
+      loading = import("../lib/cup-customizer")
+        .then((module) => module.setup(dialog))
+        .catch(() => {
+          loading = undefined;
+          dialog.dataset.modelState = "unavailable";
+          const message = dialog.querySelector("[data-message]");
+          if (message) message.textContent = dialog.dataset.unavailable ?? "";
+        });
+    };
     dialog.querySelector("[data-close]")?.addEventListener("click", close);
+    if (standalone) {
+      document.addEventListener("keydown", (event) => {
+        if (event.key === "Escape") close();
+      });
+      completedTracking(dialog, "customizer_open");
+      start();
+    }
     for (const button of document.querySelectorAll<HTMLButtonElement>(
       "[data-customize-cup]",
     ))
       button.addEventListener("click", () => {
+        if (
+          dialog.dataset.editUrl &&
+          matchMedia("(max-width: 600px)").matches
+        ) {
+          location.assign(dialog.dataset.editUrl);
+          return;
+        }
         if (!dialog.open) {
           dialog.showModal();
           completedTracking(dialog, "customizer_open");
         }
-        if (!loading)
-          loading = import("../lib/cup-customizer")
-            .then((m) => m.setup(dialog))
-            .catch(() => {
-              loading = undefined;
-              dialog.dataset.modelState = "unavailable";
-              const message = dialog.querySelector("[data-message]");
-              if (message)
-                message.textContent = dialog.dataset.unavailable ?? "";
-            });
+        start();
       });
   }
 </script>
@@ -321,7 +396,7 @@ const numbers = [
     top: 0;
     z-index: 2;
   }
-  .top h2 {
+  .top :is(h1, h2) {
     font: 400 clamp(22px, 3vw, 35px)/1.2 var(--font-display);
     margin: 0;
   }
@@ -344,12 +419,12 @@ const numbers = [
     background: white;
     border: 1px solid var(--color-line);
   }
-  .preview h3,
+  .preview :is(h2, h3),
   legend {
     font-weight: 650;
     font-size: 1rem;
   }
-  .preview h3 {
+  .preview :is(h2, h3) {
     padding: 12px 15px;
   }
   .preview canvas {
@@ -361,6 +436,25 @@ const numbers = [
   }
   .preview [data-formed] {
     background: #f5f2ee;
+  }
+  .model-stage {
+    position: relative;
+  }
+  .initial-cup {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    background: #f5f2ee;
+    pointer-events: none;
+  }
+  dialog[data-model-state="ready"] .initial-cup {
+    display: none;
+  }
+  dialog[open]:not([data-standalone]):not([data-model-state="ready"])
+    [data-formed] {
+    background: #f5f2ee var(--waiting-cup, none) center / contain no-repeat;
   }
   .preview p,
   .view-tools,
@@ -441,6 +535,10 @@ const numbers = [
     inset: 0;
     opacity: 0;
     cursor: pointer;
+  }
+  canvas[data-formed]:focus-visible {
+    outline: 2px solid var(--color-copper);
+    outline-offset: -3px;
   }
   .file-choice:focus-within {
     outline: 2px solid var(--color-copper);
@@ -560,7 +658,7 @@ const numbers = [
       overflow: visible;
       padding: 10px;
     }
-    .preview h3 {
+    .preview :is(h2, h3) {
       font-size: 0.85rem;
       padding: 8px;
     }

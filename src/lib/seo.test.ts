@@ -190,11 +190,17 @@ describe("truthful bilingual SEO", () => {
     "/404.html",
     "/zh/404.html",
     "/zh/404/",
+    "/customize/5039/",
+    "/zh/customize/5039/",
+    "/factory-models/",
     "/factory-models/m32/main-photos/",
     "/factory-models/m32/",
   ])("excludes %s from sitemap", (path) =>
     expect(permanentlyNoindex(path)).toBe(true),
   );
+  it.each(["/custom/", "/zh/custom/"])("keeps %s indexable", (path) => {
+    expect(permanentlyNoindex(path)).toBe(false);
+  });
   it.each([
     "",
     "TODO_DOMAIN",

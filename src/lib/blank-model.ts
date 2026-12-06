@@ -1,16 +1,36 @@
 import * as THREE from "three";
 import { createStudio } from "./model-studio";
 import { canvasOf } from "./blank-canvas";
+import { phoneProofLight } from "./phone-proof-light";
 import type { Side } from "./blank-design";
 export async function printModel(
-  canvas: HTMLCanvasElement,
+  canvas: HTMLCanvasElement | OffscreenCanvas,
   modelUrl: string,
-  art: HTMLCanvasElement,
+  art: HTMLCanvasElement | OffscreenCanvas,
   shape?: string,
+  viewport?: { width: number; height: number; pixelRatio: number },
+  printQuality = false,
 ) {
-  const viewer = createStudio(canvas, shape, "paper-proof");
+  const compactRound =
+    shape === "round-rolled-rim" &&
+    modelUrl.endsWith("/5039.glb") &&
+    !printQuality &&
+    (!!viewport || window.matchMedia("(max-width: 600px)").matches);
+  const [light, bytes] = compactRound
+    ? await Promise.all([
+        phoneProofLight(),
+        fetch(modelUrl.replace(/5039\.glb$/, "5039-phone.glb")).then(
+          (response) => {
+            return response.ok ? response.arrayBuffer() : undefined;
+          },
+        ),
+      ])
+    : [undefined, undefined];
+  const viewer = createStudio(canvas, shape, "paper-proof", light, viewport);
+  // Wait for the artwork before drawing the first cup, avoiding a second shader compilation.
+  viewer.setActive(false);
   try {
-    await viewer.load(modelUrl);
+    await viewer.load(modelUrl, bytes);
   } catch (error) {
     viewer.dispose();
     throw error;
@@ -23,10 +43,15 @@ export async function printModel(
     viewer.renderer.capabilities.getMaxAnisotropy(),
   );
   const originals = new Map<THREE.Mesh, THREE.MeshPhysicalMaterial>();
-  viewer.model!.traverse((o) => {
-    if (o instanceof THREE.Mesh) originals.set(o, o.material);
-  });
+  function rememberMaterials() {
+    originals.clear();
+    viewer.model!.traverse((o) => {
+      if (o instanceof THREE.Mesh) originals.set(o, o.material);
+    });
+  }
+  rememberMaterials();
   const copies: THREE.MeshPhysicalMaterial[] = [];
+  let needsFullModel = !!bytes;
   function printSide(side: Side, paper: "white" | "natural", hex: string) {
     for (const m of copies) m.dispose();
     copies.length = 0;
@@ -74,13 +99,35 @@ export async function printModel(
       }
       mat.needsUpdate = true;
     }
-    viewer.render();
   }
   function refresh() {
     texture.needsUpdate = true;
     viewer.render();
   }
-  function capture() {
+  async function capture(side: Side, paper: "white" | "natural", hex: string) {
+    if (needsFullModel) {
+      const response = await fetch(modelUrl);
+      if (!response.ok) throw Error("model");
+      const full = await response.arrayBuffer();
+      const position = viewer.camera.position.clone();
+      const up = viewer.camera.up.clone();
+      const target = viewer.controls.target.clone();
+      viewer.setActive(false);
+      for (const [mesh, material] of originals) mesh.material = material;
+      try {
+        await viewer.load(modelUrl, full);
+        needsFullModel = false;
+      } finally {
+        rememberMaterials();
+        printSide(side, paper, hex);
+        viewer.controls.target.copy(target);
+        viewer.camera.position.copy(position);
+        viewer.camera.up.copy(up);
+        viewer.controls.update();
+        viewer.setActive(true);
+        refresh();
+      }
+    }
     const p = viewer.camera.position.clone(),
       up = viewer.camera.up.clone(),
       target = viewer.controls.target.clone();
@@ -120,11 +167,17 @@ export async function printModel(
   }
   return {
     printSide,
+    prepare: async () => {
+      await viewer.renderer.compileAsync(viewer.scene, viewer.camera);
+    },
     lid: viewer.setLid,
     refresh,
     capture,
     reset: viewer.reset,
     setView: viewer.setView,
+    orbit: viewer.orbit,
+    zoom: viewer.zoom,
+    resize: viewer.resize,
     active: viewer.setActive,
     dispose() {
       for (const [mesh, mat] of originals) mesh.material = mat;
