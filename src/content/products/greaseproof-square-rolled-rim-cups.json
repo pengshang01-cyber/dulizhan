@@ -7,8 +7,8 @@
     "zh": "防油纸正方形卷口杯"
   },
   "summary": {
-    "en": "Greaseproof Square Rolled-Rim Cups made from Greaseproof paper.",
-    "zh": "防油纸正方形卷口杯，材质为 防油纸。"
+    "en": "A square base helps a small dessert sit neatly in this greaseproof cup. Compare the rim width with the available space when several cups share a box.",
+    "zh": "防油纸正方形卷口杯适合方块甜点。多只共用一个盒子时，可按杯口最宽处安排每只的位置。"
   },
   "images": [
     {
@@ -56,23 +56,38 @@
       "scene": "closeup"
     }
   ],
-  "material": { "en": "Greaseproof paper", "zh": "防油纸" },
+  "material": {
+    "en": "Greaseproof paper",
+    "zh": "防油纸"
+  },
   "gsm": 80,
   "sizes": [
     {
-      "name": { "en": "65×65×35 mm", "zh": "65×65×35 mm" },
+      "name": {
+        "en": "65×65×35 mm",
+        "zh": "65×65×35 mm"
+      },
       "heightMm": 35,
       "shape": "rectangular",
       "baseLengthMm": 65,
       "baseWidthMm": 65,
       "topLengthMm": 85,
       "topWidthMm": 85,
-      "material": { "en": "Greaseproof paper", "zh": "防油纸" },
+      "material": {
+        "en": "Greaseproof paper",
+        "zh": "防油纸"
+      },
       "unitWeight": "2.2 g",
       "packages": [
         {
-          "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
-          "cartonLoading": { "en": "50 pcs × 60 packs", "zh": "50 只 × 60 条" },
+          "packaging": {
+            "en": "50 pcs / OPP bag",
+            "zh": "50 只 / OPP 袋"
+          },
+          "cartonLoading": {
+            "en": "50 pcs × 60 packs",
+            "zh": "50 只 × 60 条"
+          },
           "packWeight": "114 g",
           "packSize": "8.5 × 8.5 × 19 cm",
           "cartonWeight": "7.7 kg",
@@ -85,11 +100,17 @@
         "baseLengthMm": 88,
         "baseWidthMm": 88,
         "heightMm": 25,
-        "material": { "en": "PET", "zh": "PET" },
+        "material": {
+          "en": "PET",
+          "zh": "PET"
+        },
         "unitWeight": "3.3 g",
         "packages": [
           {
-            "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
+            "packaging": {
+              "en": "50 pcs / OPP bag",
+              "zh": "50 只 / OPP 袋"
+            },
             "cartonLoading": {
               "en": "50 pcs × 60 packs",
               "zh": "50 只 × 60 条"
@@ -102,27 +123,81 @@
     }
   ],
   "colors": [
-    { "en": "White", "zh": "白色", "swatch": "#ffffff" },
-    { "en": "Natural kraft", "zh": "本色", "swatch": "#be9b70" },
-    { "en": "Pink", "zh": "粉色", "swatch": "#d591a8" },
-    { "en": "Yellow", "zh": "黄色", "swatch": "#d9b631" },
-    { "en": "Blue", "zh": "蓝色", "swatch": "#438eae" },
-    { "en": "Green", "zh": "绿色", "swatch": "#6a9a4b" },
-    { "en": "Orange", "zh": "橙色", "swatch": "#d78232" },
-    { "en": "Red", "zh": "红色", "swatch": "#c33938" },
-    { "en": "Dark brown", "zh": "深棕色", "swatch": "#4b352d" },
-    { "en": "Charcoal", "zh": "炭灰色", "swatch": "#4e5556" }
+    {
+      "en": "White",
+      "zh": "白色",
+      "swatch": "#ffffff"
+    },
+    {
+      "en": "Natural kraft",
+      "zh": "本色",
+      "swatch": "#be9b70"
+    },
+    {
+      "en": "Pink",
+      "zh": "粉色",
+      "swatch": "#d591a8"
+    },
+    {
+      "en": "Yellow",
+      "zh": "黄色",
+      "swatch": "#d9b631"
+    },
+    {
+      "en": "Blue",
+      "zh": "蓝色",
+      "swatch": "#438eae"
+    },
+    {
+      "en": "Green",
+      "zh": "绿色",
+      "swatch": "#6a9a4b"
+    },
+    {
+      "en": "Orange",
+      "zh": "橙色",
+      "swatch": "#d78232"
+    },
+    {
+      "en": "Red",
+      "zh": "红色",
+      "swatch": "#c33938"
+    },
+    {
+      "en": "Dark brown",
+      "zh": "深棕色",
+      "swatch": "#4b352d"
+    },
+    {
+      "en": "Charcoal",
+      "zh": "炭灰色",
+      "swatch": "#4e5556"
+    }
   ],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
   "seoTitle": {
-    "en": "Greaseproof Square Rolled-Rim Cups",
-    "zh": "防油纸正方形卷口杯"
+    "en": "Greaseproof Square Rolled-Rim Cups | Junbeili",
+    "zh": "防油纸正方形卷口杯｜俊焙利"
   },
   "seoDescription": {
-    "en": "Greaseproof Square Rolled-Rim Cups made from Greaseproof paper.",
-    "zh": "防油纸正方形卷口杯，材质为 防油纸。"
+    "en": "A square base helps a small dessert sit neatly in this greaseproof cup. Compare the rim width with the available space when several cups share a box.",
+    "zh": "防油纸正方形卷口杯适合方块甜点。多只共用一个盒子时，可按杯口最宽处安排每只的位置。"
   },
   "featured": false,
-  "order": 18
+  "order": 18,
+  "buyerPoints": [
+    {
+      "en": "Material: Greaseproof paper, 80 g/m².",
+      "zh": "材料：防油纸，80 g/m²。"
+    },
+    {
+      "en": "Base length: 65 mm.",
+      "zh": "底部长：65 mm。"
+    },
+    {
+      "en": "Colors include White, Natural kraft, Pink, Yellow, Blue.",
+      "zh": "颜色可选白色、本色、粉色、黄色、蓝色。"
+    }
+  ]
 }

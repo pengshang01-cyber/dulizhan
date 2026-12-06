@@ -2,10 +2,13 @@
   "sku": "TODO_SKU_NATURAL_COLOR_CUPCAKE_LINERS",
   "slug": "natural-color-cupcake-liners",
   "category": "cupcake-liners.json",
-  "title": { "en": "Natural-Color Cupcake Liners", "zh": "本色蛋糕纸托" },
+  "title": {
+    "en": "Natural-Color Cupcake Liners",
+    "zh": "本色蛋糕纸托"
+  },
   "summary": {
-    "en": "Natural-Color Cupcake Liners in the cupcake liners range.",
-    "zh": "本色蛋糕纸托，属于蛋糕纸托系列。"
+    "en": "Natural kraft colour gives a simple paper edge to a cupcake on display. The listed size refers to the paper format, so check the formed base before pairing it with an existing baking pan.",
+    "zh": "本色蛋糕纸托围在小蛋糕四周，露出纸张本身的颜色。资料列有纸片规格，给现有连模配纸托时还要核对成形后的底径。"
   },
   "images": [
     {
@@ -23,15 +26,24 @@
       }
     }
   ],
-  "material": { "en": "Greaseproof paper", "zh": "防油纸" },
+  "material": {
+    "en": "Greaseproof paper",
+    "zh": "防油纸"
+  },
   "gsm": 38,
   "sizes": [
     {
-      "name": { "en": "11 cm", "zh": "11 厘米" },
+      "name": {
+        "en": "11 cm",
+        "zh": "11 厘米"
+      },
       "shape": "round",
       "packages": [
         {
-          "packaging": { "en": "100 pcs / PET tub", "zh": "100 只 / PET 桶" },
+          "packaging": {
+            "en": "100 pcs / PET tub",
+            "zh": "100 只 / PET 桶"
+          },
           "cartonLoading": {
             "en": "100 pcs × 200 tubs",
             "zh": "100 只 × 200 桶"
@@ -43,14 +55,37 @@
       ]
     }
   ],
-  "colors": [{ "en": "Natural kraft", "zh": "本色", "swatch": "#be9b70" }],
+  "colors": [
+    {
+      "en": "Natural kraft",
+      "zh": "本色",
+      "swatch": "#be9b70"
+    }
+  ],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
-  "seoTitle": { "en": "Natural-Color Cupcake Liners", "zh": "本色蛋糕纸托" },
+  "seoTitle": {
+    "en": "Natural-Color Cupcake Liners | Junbeili",
+    "zh": "本色蛋糕纸托｜俊焙利"
+  },
   "seoDescription": {
-    "en": "Natural-Color Cupcake Liners in the cupcake liners range.",
-    "zh": "本色蛋糕纸托，属于蛋糕纸托系列。"
+    "en": "Natural kraft colour gives a simple paper edge to a cupcake on display.",
+    "zh": "本色蛋糕纸托围在小蛋糕四周，露出纸张本身的颜色。资料列有纸片规格，给现有连模配纸托时还要核对成形后的底径。"
   },
   "featured": false,
-  "order": 83
+  "order": 83,
+  "buyerPoints": [
+    {
+      "en": "Material: Greaseproof paper, 38 g/m².",
+      "zh": "材料：防油纸，38 g/m²。"
+    },
+    {
+      "en": "Listed sizes include 11 cm.",
+      "zh": "规格包括11 厘米。"
+    },
+    {
+      "en": "Colors include Natural kraft.",
+      "zh": "颜色可选本色。"
+    }
+  ]
 }

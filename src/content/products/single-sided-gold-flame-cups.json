@@ -7,8 +7,8 @@
     "zh": "单面金火焰杯"
   },
   "summary": {
-    "en": "Single-Sided Gold Flame Baking Cups made from single-sided gold PET-coated paper.",
-    "zh": "单面金火焰杯，材质为 单面金 PET 淋膜纸。"
+    "en": "Gold on the inner face shows between the dessert and the points of this flame cup. Buyers can select the outer appearance separately from the gold lining.",
+    "zh": "单面金火焰杯的金色内壁会露在甜点和杯尖之间。看样时可分别确认金色内面和外壁花色。"
   },
   "images": [
     {
@@ -33,7 +33,10 @@
   "gsm": 110,
   "sizes": [
     {
-      "name": { "en": "140", "zh": "140" },
+      "name": {
+        "en": "140",
+        "zh": "140"
+      },
       "baseDiameterMm": 50,
       "shape": "shaped",
       "lowHeightMm": 47,
@@ -45,8 +48,14 @@
       "unitWeight": "2.1 g",
       "packages": [
         {
-          "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
-          "cartonLoading": { "en": "50 pcs × 60 packs", "zh": "50 只 × 60 条" },
+          "packaging": {
+            "en": "50 pcs / OPP bag",
+            "zh": "50 只 / OPP 袋"
+          },
+          "cartonLoading": {
+            "en": "50 pcs × 60 packs",
+            "zh": "50 只 × 60 条"
+          },
           "packWeight": "109.5 g",
           "packSize": "7.5 × 7.5 × 19 cm",
           "cartonWeight": "7.5 kg",
@@ -58,28 +67,79 @@
     }
   ],
   "colors": [
-    { "en": "Gold interior", "zh": "金色内壁", "swatch": "#c6a244" },
-    { "en": "White exterior", "zh": "白色外壁", "swatch": "#ffffff" },
-    { "en": "Red exterior", "zh": "红色外壁", "swatch": "#c33938" },
-    { "en": "Pink exterior", "zh": "粉色外壁", "swatch": "#d591a8" },
-    { "en": "Dark brown exterior", "zh": "深棕色外壁", "swatch": "#4b352d" },
-    { "en": "Blue exterior", "zh": "蓝色外壁", "swatch": "#438eae" },
-    { "en": "Mint green exterior", "zh": "薄荷绿外壁", "swatch": "#71b9a6" }
+    {
+      "en": "Gold interior",
+      "zh": "金色内壁",
+      "swatch": "#c6a244"
+    },
+    {
+      "en": "White exterior",
+      "zh": "白色外壁",
+      "swatch": "#ffffff"
+    },
+    {
+      "en": "Red exterior",
+      "zh": "红色外壁",
+      "swatch": "#c33938"
+    },
+    {
+      "en": "Pink exterior",
+      "zh": "粉色外壁",
+      "swatch": "#d591a8"
+    },
+    {
+      "en": "Dark brown exterior",
+      "zh": "深棕色外壁",
+      "swatch": "#4b352d"
+    },
+    {
+      "en": "Blue exterior",
+      "zh": "蓝色外壁",
+      "swatch": "#438eae"
+    },
+    {
+      "en": "Mint green exterior",
+      "zh": "薄荷绿外壁",
+      "swatch": "#71b9a6"
+    }
   ],
-  "patterns": [{ "en": "Printed", "zh": "印花" }],
+  "patterns": [
+    {
+      "en": "Printed",
+      "zh": "印花"
+    }
+  ],
   "customizable": "TODO_CUSTOMIZABLE",
   "packagingDetails": {
     "en": "This option — 50 pcs/pack × 60 packs\n140 — MOQ 2 cartons",
     "zh": "此规格 — 包装 50 个/包 × 60 包\n140 — 起订量 2 箱"
   },
   "seoTitle": {
-    "en": "Single-Sided Gold Flame Baking Cups",
-    "zh": "单面金火焰杯"
+    "en": "Single-Sided Gold Flame Baking Cups | Junbeili",
+    "zh": "单面金火焰杯｜俊焙利"
   },
   "seoDescription": {
-    "en": "Single-Sided Gold Flame Baking Cups made from single-sided gold PET-coated paper.",
-    "zh": "单面金火焰杯，材质为 单面金 PET 淋膜纸。"
+    "en": "Gold on the inner face shows between the dessert and the points of this flame cup. Buyers can select the outer appearance separately from the gold lining.",
+    "zh": "单面金火焰杯的金色内壁会露在甜点和杯尖之间。看样时可分别确认金色内面和外壁花色。"
   },
   "featured": false,
-  "order": 59
+  "order": 59,
+  "buyerPoints": [
+    {
+      "en": "Material: Single-sided gold PET-coated paper, 110 g/m².",
+      "zh": "材料：单面金 PET 淋膜纸，110 g/m²。"
+    },
+    {
+      "en": "Base diameter: 50 mm.",
+      "zh": "底径：50 mm。"
+    },
+    {
+      "en": "Colors include Gold interior, White exterior, Red exterior, Pink exterior, Dark brown exterior.",
+      "zh": "颜色可选金色内壁、白色外壁、红色外壁、粉色外壁、深棕色外壁。"
+    },
+    {
+      "en": "Choose the print from a formed sample so you can see where the folds interrupt the design.",
+      "zh": "选印花时可看成形样杯，确认哪些图案会收进褶子。"
+    }
+  ]
 }

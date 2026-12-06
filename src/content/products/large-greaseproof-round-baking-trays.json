@@ -7,8 +7,8 @@
     "zh": "大号防油纸圆盘"
   },
   "summary": {
-    "en": "Large Greaseproof Round Baking Trays made from Imported natural greaseproof paper.",
-    "zh": "大号防油纸圆盘，材质为 进口本色防油纸。"
+    "en": "This larger round greaseproof tray gives a whole cake more base area than the smaller formats in the same family. Check the tray in the intended display box with the cake in place.",
+    "zh": "大号防油纸圆盘给整只圆形蛋糕提供较大的盘底。可以连同成品一起试放进展示盒，检查四周余量。"
   },
   "images": [
     {
@@ -41,7 +41,10 @@
   "gsm": 100,
   "sizes": [
     {
-      "name": { "en": "8 in", "zh": "8 英寸" },
+      "name": {
+        "en": "8 in",
+        "zh": "8 英寸"
+      },
       "baseDiameterMm": 190,
       "heightMm": 55,
       "topDiameterMm": 230,
@@ -56,7 +59,10 @@
             "en": "10 pcs / resealable bag",
             "zh": "10 只 / 自封袋"
           },
-          "cartonLoading": { "en": "10 pcs × 60 bags", "zh": "10 只 × 60 袋" },
+          "cartonLoading": {
+            "en": "10 pcs × 60 bags",
+            "zh": "10 只 × 60 袋"
+          },
           "packWeight": "87 g",
           "packSize": "23 × 23 × 8 cm",
           "cartonWeight": "6.65 kg",
@@ -67,17 +73,37 @@
       "paperWeight": 100
     }
   ],
-  "colors": [{ "en": "Natural kraft", "zh": "本色", "swatch": "#be9b70" }],
+  "colors": [
+    {
+      "en": "Natural kraft",
+      "zh": "本色",
+      "swatch": "#be9b70"
+    }
+  ],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
   "seoTitle": {
-    "en": "Large Greaseproof Round Baking Trays",
-    "zh": "大号防油纸圆盘"
+    "en": "Large Greaseproof Round Baking Trays | Junbeili",
+    "zh": "大号防油纸圆盘｜俊焙利"
   },
   "seoDescription": {
-    "en": "Large Greaseproof Round Baking Trays made from Imported natural greaseproof paper.",
-    "zh": "大号防油纸圆盘，材质为 进口本色防油纸。"
+    "en": "This larger round greaseproof tray gives a whole cake more base area than the smaller formats in the same family.",
+    "zh": "大号防油纸圆盘给整只圆形蛋糕提供较大的盘底。可以连同成品一起试放进展示盒，检查四周余量。"
   },
   "featured": false,
-  "order": 118
+  "order": 118,
+  "buyerPoints": [
+    {
+      "en": "Material: Imported natural greaseproof paper, 100 g/m².",
+      "zh": "材料：进口本色防油纸，100 g/m²。"
+    },
+    {
+      "en": "Base diameter: 190 mm.",
+      "zh": "底径：190 mm。"
+    },
+    {
+      "en": "Colors include Natural kraft.",
+      "zh": "颜色可选本色。"
+    }
+  ]
 }

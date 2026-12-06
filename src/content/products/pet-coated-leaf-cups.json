@@ -7,8 +7,8 @@
     "zh": "PET 淋膜树叶形纸杯"
   },
   "summary": {
-    "en": "PET-Coated Leaf-Shaped Baking Cups made from PET-coated paper.",
-    "zh": "PET 淋膜树叶形纸杯，材质为 PET 淋膜纸。"
+    "en": "Two pointed ends give this PET-coated cup its leaf outline. Use the centre of the base for the dessert and allow room for the tips when packing several cups together.",
+    "zh": "PET 淋膜树叶杯的两端收尖，中部适合放置糕点。多只装盒时需给两头的叶尖留位。"
   },
   "images": [
     {
@@ -115,14 +115,32 @@
   "patterns": [],
   "customizable": true,
   "seoTitle": {
-    "en": "PET-Coated Leaf-Shaped Baking Cups",
-    "zh": "PET 淋膜树叶形纸杯"
+    "en": "PET-Coated Leaf-Shaped Baking Cups | Junbeili",
+    "zh": "PET 淋膜树叶形纸杯｜俊焙利"
   },
   "seoDescription": {
-    "en": "PET-Coated Leaf-Shaped Baking Cups made from PET-coated paper.",
-    "zh": "PET 淋膜树叶形纸杯，材质为 PET 淋膜纸。"
+    "en": "Two pointed ends give this PET-coated cup its leaf outline.",
+    "zh": "PET 淋膜树叶杯的两端收尖，中部适合放置糕点。多只装盒时需给两头的叶尖留位。"
   },
   "featured": false,
   "order": 54,
-  "photoFirst": true
+  "photoFirst": true,
+  "buyerPoints": [
+    {
+      "en": "Material: PET-coated paper, 110 g/m².",
+      "zh": "材料：PET 淋膜纸，110 g/m²。"
+    },
+    {
+      "en": "Height: 20 mm.",
+      "zh": "成形高度：20 mm。"
+    },
+    {
+      "en": "Colors include White with print.",
+      "zh": "颜色可选白底印花。"
+    },
+    {
+      "en": "Custom printing is available. Send your artwork and the size you need.",
+      "zh": "支持定制。询价时请附图稿和所需规格。"
+    }
+  ]
 }

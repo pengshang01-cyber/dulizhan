@@ -7,8 +7,8 @@
     "zh": "方形硅油空气炸锅纸"
   },
   "summary": {
-    "en": "Square Parchment Air Fryer Liners made from silicone-coated parchment.",
-    "zh": "方形硅油空气炸锅纸，材质为 硅油纸。"
+    "en": "A square parchment liner covers a square basket differently from a round sheet of the same nominal width. Check the flat base and corner clearance, and follow the air-fryer instructions.",
+    "zh": "方形硅油空气炸锅纸可覆盖方篮的角部，铺放效果与同宽圆纸不同。选型要核对篮底和四角空间，实际使用按电器说明。"
   },
   "images": [
     {
@@ -26,11 +26,17 @@
       }
     }
   ],
-  "material": { "en": "Silicone-coated parchment", "zh": "硅油纸" },
+  "material": {
+    "en": "Silicone-coated parchment",
+    "zh": "硅油纸"
+  },
   "gsm": 40,
   "sizes": [
     {
-      "name": { "en": "6 in", "zh": "6 英寸" },
+      "name": {
+        "en": "6 in",
+        "zh": "6 英寸"
+      },
       "heightMm": 45,
       "shape": "rectangular",
       "length": 160,
@@ -39,7 +45,10 @@
       "widthUnit": "mm"
     },
     {
-      "name": { "en": "8 in", "zh": "8 英寸" },
+      "name": {
+        "en": "8 in",
+        "zh": "8 英寸"
+      },
       "heightMm": 45,
       "shape": "rectangular",
       "length": 200,
@@ -48,7 +57,10 @@
       "widthUnit": "mm"
     },
     {
-      "name": { "en": "9 in", "zh": "9 英寸" },
+      "name": {
+        "en": "9 in",
+        "zh": "9 英寸"
+      },
       "heightMm": 45,
       "shape": "rectangular",
       "length": 230,
@@ -57,7 +69,13 @@
       "widthUnit": "mm"
     }
   ],
-  "colors": [{ "en": "Natural kraft", "zh": "本色", "swatch": "#be9b70" }],
+  "colors": [
+    {
+      "en": "Natural kraft",
+      "zh": "本色",
+      "swatch": "#be9b70"
+    }
+  ],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
   "packagingDetails": {
@@ -65,13 +83,27 @@
     "zh": "6 英寸 — 包装 50 个/包 × 120 包\n8 英寸 — 包装 50 个/包 × 60 包\n9 英寸 — 包装 50 个/包 × 60 包"
   },
   "seoTitle": {
-    "en": "Square Parchment Air Fryer Liners",
-    "zh": "方形硅油空气炸锅纸"
+    "en": "Square Parchment Air Fryer Liners | Junbeili",
+    "zh": "方形硅油空气炸锅纸｜俊焙利"
   },
   "seoDescription": {
-    "en": "Square Parchment Air Fryer Liners made from silicone-coated parchment.",
-    "zh": "方形硅油空气炸锅纸，材质为 硅油纸。"
+    "en": "A square parchment liner covers a square basket differently from a round sheet of the same nominal width.",
+    "zh": "方形硅油空气炸锅纸可覆盖方篮的角部，铺放效果与同宽圆纸不同。选型要核对篮底和四角空间，实际使用按电器说明。"
   },
   "featured": false,
-  "order": 69
+  "order": 69,
+  "buyerPoints": [
+    {
+      "en": "Material: Silicone-coated parchment, 40 g/m².",
+      "zh": "材料：硅油纸，40 g/m²。"
+    },
+    {
+      "en": "Height: 45 mm.",
+      "zh": "成形高度：45 mm。"
+    },
+    {
+      "en": "Colors include Natural kraft.",
+      "zh": "颜色可选本色。"
+    }
+  ]
 }

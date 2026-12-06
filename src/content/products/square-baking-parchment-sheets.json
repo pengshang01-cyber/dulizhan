@@ -2,10 +2,13 @@
   "sku": "TODO_SKU_SQUARE_BAKING_PARCHMENT_SHEETS",
   "slug": "square-baking-parchment-sheets",
   "category": "baking-wrapping-paper.json",
-  "title": { "en": "Square Baking Parchment Sheets", "zh": "正方形硅油纸片" },
+  "title": {
+    "en": "Square Baking Parchment Sheets",
+    "zh": "正方形硅油纸片"
+  },
   "summary": {
-    "en": "Square Baking Parchment Sheets made from silicone-coated parchment.",
-    "zh": "正方形硅油纸片，材质为 硅油纸。"
+    "en": "Start with a square sheet when the tray, dessert base or wrap needs equal overhang on each side. The silicone-coated sheets are supplied in cut sizes, so there is no roll length to calculate.",
+    "zh": "方盘垫纸、方形点心底纸或四边留量相同的包纸，都可选正方形硅油纸片。纸片已按边长分规格，可直接按用纸面积挑选。"
   },
   "images": [
     {
@@ -23,11 +26,17 @@
       }
     }
   ],
-  "material": { "en": "Silicone-coated parchment", "zh": "硅油纸" },
+  "material": {
+    "en": "Silicone-coated parchment",
+    "zh": "硅油纸"
+  },
   "gsm": 40,
   "sizes": [
     {
-      "name": { "en": "15×15 cm", "zh": "15×15 cm" },
+      "name": {
+        "en": "15×15 cm",
+        "zh": "15×15 cm"
+      },
       "shape": "sheet",
       "length": 15,
       "width": 15,
@@ -35,7 +44,10 @@
       "widthUnit": "cm"
     },
     {
-      "name": { "en": "18×18 cm", "zh": "18×18 cm" },
+      "name": {
+        "en": "18×18 cm",
+        "zh": "18×18 cm"
+      },
       "shape": "sheet",
       "length": 18,
       "width": 18,
@@ -43,7 +55,10 @@
       "widthUnit": "cm"
     },
     {
-      "name": { "en": "20×20 cm", "zh": "20×20 cm" },
+      "name": {
+        "en": "20×20 cm",
+        "zh": "20×20 cm"
+      },
       "shape": "sheet",
       "length": 20,
       "width": 20,
@@ -51,7 +66,10 @@
       "widthUnit": "cm"
     },
     {
-      "name": { "en": "22×22 cm", "zh": "22×22 cm" },
+      "name": {
+        "en": "22×22 cm",
+        "zh": "22×22 cm"
+      },
       "shape": "sheet",
       "length": 22,
       "width": 22,
@@ -59,7 +77,10 @@
       "widthUnit": "cm"
     },
     {
-      "name": { "en": "25×25 cm", "zh": "25×25 cm" },
+      "name": {
+        "en": "25×25 cm",
+        "zh": "25×25 cm"
+      },
       "shape": "sheet",
       "length": 25,
       "width": 25,
@@ -67,7 +88,10 @@
       "widthUnit": "cm"
     },
     {
-      "name": { "en": "30×30 cm", "zh": "30×30 cm" },
+      "name": {
+        "en": "30×30 cm",
+        "zh": "30×30 cm"
+      },
       "shape": "sheet",
       "length": 30,
       "width": 30,
@@ -76,20 +100,49 @@
     }
   ],
   "colors": [
-    { "en": "White", "zh": "白色", "swatch": "#ffffff" },
-    { "en": "Natural kraft", "zh": "本色", "swatch": "#be9b70" }
+    {
+      "en": "White",
+      "zh": "白色",
+      "swatch": "#ffffff"
+    },
+    {
+      "en": "Natural kraft",
+      "zh": "本色",
+      "swatch": "#be9b70"
+    }
   ],
   "patterns": [],
   "customizable": true,
-  "packaging": { "en": "500 sheets/bag", "zh": "500 张/袋" },
+  "packaging": {
+    "en": "500 sheets/bag",
+    "zh": "500 张/袋"
+  },
   "seoTitle": {
-    "en": "Square Baking Parchment Sheets",
-    "zh": "正方形硅油纸片"
+    "en": "Square Baking Parchment Sheets | Junbeili",
+    "zh": "正方形硅油纸片｜俊焙利"
   },
   "seoDescription": {
-    "en": "Square Baking Parchment Sheets made from silicone-coated parchment.",
-    "zh": "正方形硅油纸片，材质为 硅油纸。"
+    "en": "Start with a square sheet when the tray, dessert base or wrap needs equal overhang on each side.",
+    "zh": "方盘垫纸、方形点心底纸或四边留量相同的包纸，都可选正方形硅油纸片。纸片已按边长分规格，可直接按用纸面积挑选。"
   },
   "featured": false,
-  "order": 4
+  "order": 4,
+  "buyerPoints": [
+    {
+      "en": "Material: Silicone-coated parchment, 40 g/m².",
+      "zh": "材料：硅油纸，40 g/m²。"
+    },
+    {
+      "en": "Sheet length: 15–30 cm.",
+      "zh": "纸片长：15–30 cm。"
+    },
+    {
+      "en": "Colors include White, Natural kraft.",
+      "zh": "颜色可选白色、本色。"
+    },
+    {
+      "en": "Customization is available. Include your size and design requirements when requesting a quote.",
+      "zh": "可定制。询价时请写明所需规格和设计要求。"
+    }
+  ]
 }

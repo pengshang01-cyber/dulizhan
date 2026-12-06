@@ -7,8 +7,8 @@
     "zh": "硅油纸巴斯克纸托"
   },
   "summary": {
-    "en": "Parchment Basque Cheesecake Liners made from silicone-coated parchment.",
-    "zh": "硅油纸巴斯克纸托，材质为 硅油纸。"
+    "en": "Use this parchment liner to dress the sides and base of a Basque cheesecake. Compare the flat paper size with the formed height, especially if the paper edge will remain on for serving.",
+    "zh": "硅油纸巴斯克纸托包住蛋糕底部和四周。若上桌时保留纸边，选型时要区分平纸尺寸和成形后的边高。"
   },
   "images": [
     {
@@ -49,21 +49,33 @@
       "scene": "display"
     }
   ],
-  "material": { "en": "Silicone-coated parchment", "zh": "硅油纸" },
+  "material": {
+    "en": "Silicone-coated parchment",
+    "zh": "硅油纸"
+  },
   "gsm": 40,
   "sizes": [
     {
-      "name": { "en": "2.5 in · Mini", "zh": "2.5 英寸迷你" },
+      "name": {
+        "en": "2.5 in · Mini",
+        "zh": "2.5 英寸迷你"
+      },
       "baseDiameterMm": 58,
       "heightMm": 25,
       "shape": "round",
       "topWideMm": 80,
       "topNarrowMm": 70,
-      "material": { "en": "Silicone-coated parchment", "zh": "硅油纸" },
+      "material": {
+        "en": "Silicone-coated parchment",
+        "zh": "硅油纸"
+      },
       "unitWeight": "0.4 g",
       "packages": [
         {
-          "packaging": { "en": "100 pcs / OPP bag", "zh": "100 只 / OPP 袋" },
+          "packaging": {
+            "en": "100 pcs / OPP bag",
+            "zh": "100 只 / OPP 袋"
+          },
           "cartonLoading": {
             "en": "100 pcs × 50 packs",
             "zh": "100 只 × 50 条"
@@ -78,17 +90,26 @@
       "paperWeight": 40
     },
     {
-      "name": { "en": "3 in · Low edge", "zh": "3 英寸矮边" },
+      "name": {
+        "en": "3 in · Low edge",
+        "zh": "3 英寸矮边"
+      },
       "baseDiameterMm": 65,
       "heightMm": 40,
       "shape": "round"
     },
     {
-      "name": { "en": "3 in", "zh": "3 英寸" },
+      "name": {
+        "en": "3 in",
+        "zh": "3 英寸"
+      },
       "baseDiameterMm": 65,
       "heightMm": 50,
       "shape": "round",
-      "material": { "en": "Silicone-coated parchment", "zh": "硅油纸" },
+      "material": {
+        "en": "Silicone-coated parchment",
+        "zh": "硅油纸"
+      },
       "packages": [
         {
           "packaging": {
@@ -105,11 +126,17 @@
       "paperWeight": 40
     },
     {
-      "name": { "en": "3.5 in", "zh": "3.5 英寸" },
+      "name": {
+        "en": "3.5 in",
+        "zh": "3.5 英寸"
+      },
       "baseDiameterMm": 85,
       "heightMm": 45,
       "shape": "round",
-      "material": { "en": "Silicone-coated parchment", "zh": "硅油纸" },
+      "material": {
+        "en": "Silicone-coated parchment",
+        "zh": "硅油纸"
+      },
       "packages": [
         {
           "packaging": {
@@ -130,18 +157,27 @@
       "paperWeight": 40
     },
     {
-      "name": { "en": "4 in", "zh": "4 英寸" },
+      "name": {
+        "en": "4 in",
+        "zh": "4 英寸"
+      },
       "baseDiameterMm": 95,
       "heightMm": 45,
       "shape": "round",
-      "material": { "en": "Silicone-coated parchment", "zh": "硅油纸" },
+      "material": {
+        "en": "Silicone-coated parchment",
+        "zh": "硅油纸"
+      },
       "packages": [
         {
           "packaging": {
             "en": "50 pcs / thermoformed box",
             "zh": "50 只 / 吸塑盒"
           },
-          "cartonLoading": { "en": "50 pcs × 60 boxes", "zh": "50 只 × 60 盒" },
+          "cartonLoading": {
+            "en": "50 pcs × 60 boxes",
+            "zh": "50 只 × 60 盒"
+          },
           "packWeight": "76 g",
           "packSize": "16 × 16 × 7 cm",
           "cartonWeight": "5.45 kg",
@@ -152,24 +188,36 @@
       "paperWeight": 40
     },
     {
-      "name": { "en": "4 in · Tall", "zh": "4 英寸加高" },
+      "name": {
+        "en": "4 in · Tall",
+        "zh": "4 英寸加高"
+      },
       "baseDiameterMm": 95,
       "heightMm": 55,
       "shape": "round"
     },
     {
-      "name": { "en": "5 in", "zh": "5 英寸" },
+      "name": {
+        "en": "5 in",
+        "zh": "5 英寸"
+      },
       "baseDiameterMm": 115,
       "heightMm": 55,
       "shape": "round",
-      "material": { "en": "Silicone-coated parchment", "zh": "硅油纸" },
+      "material": {
+        "en": "Silicone-coated parchment",
+        "zh": "硅油纸"
+      },
       "packages": [
         {
           "packaging": {
             "en": "50 pcs / thermoformed box",
             "zh": "50 只 / 吸塑盒"
           },
-          "cartonLoading": { "en": "50 pcs × 60 boxes", "zh": "50 只 × 60 盒" },
+          "cartonLoading": {
+            "en": "50 pcs × 60 boxes",
+            "zh": "50 只 × 60 盒"
+          },
           "packWeight": "104.5 g",
           "packSize": "18.5 × 18.5 × 6.5 cm",
           "cartonWeight": "10.6 kg",
@@ -180,18 +228,27 @@
       "paperWeight": 40
     },
     {
-      "name": { "en": "6 in", "zh": "6 英寸" },
+      "name": {
+        "en": "6 in",
+        "zh": "6 英寸"
+      },
       "baseDiameterMm": 135,
       "heightMm": 65,
       "shape": "round",
-      "material": { "en": "Silicone-coated parchment", "zh": "硅油纸" },
+      "material": {
+        "en": "Silicone-coated parchment",
+        "zh": "硅油纸"
+      },
       "packages": [
         {
           "packaging": {
             "en": "50 pcs / thermoformed box",
             "zh": "50 只 / 吸塑盒"
           },
-          "cartonLoading": { "en": "50 pcs × 60 boxes", "zh": "50 只 × 60 盒" },
+          "cartonLoading": {
+            "en": "50 pcs × 60 boxes",
+            "zh": "50 只 × 60 盒"
+          },
           "packWeight": "154 g",
           "packSize": "22 × 22 × 8 cm",
           "cartonWeight": "10.6 kg",
@@ -202,18 +259,27 @@
       "paperWeight": 40
     },
     {
-      "name": { "en": "8 in", "zh": "8 英寸" },
+      "name": {
+        "en": "8 in",
+        "zh": "8 英寸"
+      },
       "baseDiameterMm": 185,
       "heightMm": 75,
       "shape": "round",
-      "material": { "en": "Silicone-coated parchment", "zh": "硅油纸" },
+      "material": {
+        "en": "Silicone-coated parchment",
+        "zh": "硅油纸"
+      },
       "packages": [
         {
           "packaging": {
             "en": "50 pcs / thermoformed box",
             "zh": "50 只 / 吸塑盒"
           },
-          "cartonLoading": { "en": "50 pcs × 30 boxes", "zh": "50 只 × 30 盒" },
+          "cartonLoading": {
+            "en": "50 pcs × 30 boxes",
+            "zh": "50 只 × 30 盒"
+          },
           "packWeight": "243 g",
           "packSize": "27 × 27 × 9 cm",
           "cartonWeight": "8.8 kg",
@@ -225,8 +291,16 @@
     }
   ],
   "colors": [
-    { "en": "Natural kraft", "zh": "本色", "swatch": "#be9b70" },
-    { "en": "White", "zh": "白色", "swatch": "#ffffff" }
+    {
+      "en": "Natural kraft",
+      "zh": "本色",
+      "swatch": "#be9b70"
+    },
+    {
+      "en": "White",
+      "zh": "白色",
+      "swatch": "#ffffff"
+    }
   ],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
@@ -235,13 +309,27 @@
     "zh": "3 英寸矮边 — 包装 200 个/包 × 50 包\n4 英寸加高 — 包装 50 个/包 × 60 包"
   },
   "seoTitle": {
-    "en": "Parchment Basque Cheesecake Liners",
-    "zh": "硅油纸巴斯克纸托"
+    "en": "Parchment Basque Cheesecake Liners | Junbeili",
+    "zh": "硅油纸巴斯克纸托｜俊焙利"
   },
   "seoDescription": {
-    "en": "Parchment Basque Cheesecake Liners made from silicone-coated parchment.",
-    "zh": "硅油纸巴斯克纸托，材质为 硅油纸。"
+    "en": "Use this parchment liner to dress the sides and base of a Basque cheesecake.",
+    "zh": "硅油纸巴斯克纸托包住蛋糕底部和四周。若上桌时保留纸边，选型时要区分平纸尺寸和成形后的边高。"
   },
   "featured": false,
-  "order": 37
+  "order": 37,
+  "buyerPoints": [
+    {
+      "en": "Material: Silicone-coated parchment, 40 g/m².",
+      "zh": "材料：硅油纸，40 g/m²。"
+    },
+    {
+      "en": "Base diameter: 58–185 mm.",
+      "zh": "底径：58–185 mm。"
+    },
+    {
+      "en": "Colors include Natural kraft, White.",
+      "zh": "颜色可选本色、白色。"
+    }
+  ]
 }

@@ -2,10 +2,13 @@
   "sku": "TODO_SKU_RECTANGULAR_GOLD_CAKE_CARDS",
   "slug": "rectangular-gold-cake-cards",
   "category": "cake-boards.json",
-  "title": { "en": "Rectangular Gold Cake Cards", "zh": "长方形金卡垫" },
+  "title": {
+    "en": "Rectangular Gold Cake Cards",
+    "zh": "长方形金卡垫"
+  },
   "summary": {
-    "en": "Rectangular Gold Cake Cards made from Food-grade white card.",
-    "zh": "长方形金卡垫，材质为 食品级白卡。"
+    "en": "A rectangular gold card suits a slice with long, straight sides. Compare both card dimensions with the slice and the floor of the box.",
+    "zh": "长方形金卡垫适合侧边笔直的长条切件。核对卡垫长宽时，既看糕点底部，也看盒内底面。"
   },
   "images": [
     {
@@ -47,17 +50,26 @@
       "scene": "display"
     }
   ],
-  "material": { "en": "Food-grade white card", "zh": "食品级白卡" },
+  "material": {
+    "en": "Food-grade white card",
+    "zh": "食品级白卡"
+  },
   "gsm": 700,
   "sizes": [
     {
-      "name": { "en": "100×60 mm", "zh": "100×60 mm" },
+      "name": {
+        "en": "100×60 mm",
+        "zh": "100×60 mm"
+      },
       "shape": "sheet",
       "length": 100,
       "width": 60,
       "lengthUnit": "mm",
       "widthUnit": "mm",
-      "material": { "en": "Food-grade white card", "zh": "食品级白卡" },
+      "material": {
+        "en": "Food-grade white card",
+        "zh": "食品级白卡"
+      },
       "packages": [
         {
           "packaging": {
@@ -76,13 +88,19 @@
       "paperWeight": 700
     },
     {
-      "name": { "en": "100×52 mm", "zh": "100×52 mm" },
+      "name": {
+        "en": "100×52 mm",
+        "zh": "100×52 mm"
+      },
       "shape": "sheet",
       "length": 100,
       "width": 52,
       "lengthUnit": "mm",
       "widthUnit": "mm",
-      "material": { "en": "Food-grade white card", "zh": "食品级白卡" },
+      "material": {
+        "en": "Food-grade white card",
+        "zh": "食品级白卡"
+      },
       "packages": [
         {
           "packaging": {
@@ -101,14 +119,37 @@
       "paperWeight": 700
     }
   ],
-  "colors": [{ "en": "Gold", "zh": "金色", "swatch": "#c6a244" }],
+  "colors": [
+    {
+      "en": "Gold",
+      "zh": "金色",
+      "swatch": "#c6a244"
+    }
+  ],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
-  "seoTitle": { "en": "Rectangular Gold Cake Cards", "zh": "长方形金卡垫" },
+  "seoTitle": {
+    "en": "Rectangular Gold Cake Cards | Junbeili",
+    "zh": "长方形金卡垫｜俊焙利"
+  },
   "seoDescription": {
-    "en": "Rectangular Gold Cake Cards made from Food-grade white card.",
-    "zh": "长方形金卡垫，材质为 食品级白卡。"
+    "en": "A rectangular gold card suits a slice with long, straight sides. Compare both card dimensions with the slice and the floor of the box.",
+    "zh": "长方形金卡垫适合侧边笔直的长条切件。核对卡垫长宽时，既看糕点底部，也看盒内底面。"
   },
   "featured": false,
-  "order": 110
+  "order": 110,
+  "buyerPoints": [
+    {
+      "en": "Material: Food-grade white card, 700 g/m².",
+      "zh": "材料：食品级白卡，700 g/m²。"
+    },
+    {
+      "en": "Board length: 100 mm.",
+      "zh": "板长：100 mm。"
+    },
+    {
+      "en": "Colors include Gold.",
+      "zh": "颜色可选金色。"
+    }
+  ]
 }

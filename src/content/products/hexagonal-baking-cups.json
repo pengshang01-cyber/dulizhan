@@ -2,10 +2,13 @@
   "sku": "TODO_SKU_HEXAGONAL_BAKING_CUPS",
   "slug": "hexagonal-baking-cups",
   "category": "muffin-molded-cups.json",
-  "title": { "en": "Hexagonal Baking Cups", "zh": "六角杯" },
+  "title": {
+    "en": "Hexagonal Baking Cups",
+    "zh": "六角杯"
+  },
   "summary": {
-    "en": "Hexagonal Baking Cups in the muffin & molded baking cups range.",
-    "zh": "六角杯，属于机制杯与马芬杯系列。"
+    "en": "Six flat sides give this molded baking cup a different footprint from a round muffin cup. When setting out a display, check the space across the corners as well as across two flat sides.",
+    "zh": "六角机制杯以六条边围成杯身，占位与圆形玛芬杯不同。安排陈列时除对边宽度外，也要考虑两个转角之间的距离。"
   },
   "images": [
     {
@@ -23,17 +26,29 @@
       }
     }
   ],
-  "material": { "en": "PE-coated cupstock", "zh": "PE 淋膜口杯纸" },
+  "material": {
+    "en": "PE-coated cupstock",
+    "zh": "PE 淋膜口杯纸"
+  },
   "gsm": 260,
   "sizes": [
     {
-      "name": { "en": "60×50 mm", "zh": "60×50 mm" },
+      "name": {
+        "en": "60×50 mm",
+        "zh": "60×50 mm"
+      },
       "heightMm": 50,
-      "specification": { "en": "60×50 mm", "zh": "60×50 mm" },
+      "specification": {
+        "en": "60×50 mm",
+        "zh": "60×50 mm"
+      },
       "shape": "shaped",
       "packages": [
         {
-          "packaging": { "en": "100 pcs / OPP bag", "zh": "100 只 / OPP 袋" },
+          "packaging": {
+            "en": "100 pcs / OPP bag",
+            "zh": "100 只 / OPP 袋"
+          },
           "cartonLoading": {
             "en": "100 pcs × 50 packs",
             "zh": "100 只 × 50 条"
@@ -49,12 +64,29 @@
   "colors": [],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
-  "seoTitle": { "en": "Hexagonal Baking Cups", "zh": "六角杯" },
+  "seoTitle": {
+    "en": "Hexagonal Baking Cups | Junbeili",
+    "zh": "六角杯｜俊焙利"
+  },
   "seoDescription": {
-    "en": "Hexagonal Baking Cups in the muffin & molded baking cups range.",
-    "zh": "六角杯，属于机制杯与马芬杯系列。"
+    "en": "Six flat sides give this molded baking cup a different footprint from a round muffin cup.",
+    "zh": "六角机制杯以六条边围成杯身，占位与圆形玛芬杯不同。安排陈列时除对边宽度外，也要考虑两个转角之间的距离。"
   },
   "featured": false,
   "order": 31,
-  "moreColorsOnRequest": true
+  "moreColorsOnRequest": true,
+  "buyerPoints": [
+    {
+      "en": "Material: PE-coated cupstock, 260 g/m².",
+      "zh": "材料：PE 淋膜口杯纸，260 g/m²。"
+    },
+    {
+      "en": "Height: 50 mm.",
+      "zh": "成形高度：50 mm。"
+    },
+    {
+      "en": "Packing for 60×50 mm: 100 pcs / OPP bag.",
+      "zh": "60×50 mm 的包装：100 只 / OPP 袋。"
+    }
+  ]
 }

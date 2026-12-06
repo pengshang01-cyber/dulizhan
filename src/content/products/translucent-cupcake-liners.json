@@ -2,10 +2,13 @@
   "sku": "TODO_SKU_TRANSLUCENT_CUPCAKE_LINERS",
   "slug": "translucent-cupcake-liners",
   "category": "cupcake-liners.json",
-  "title": { "en": "Translucent Cupcake Liners", "zh": "半透明纸托" },
+  "title": {
+    "en": "Translucent Cupcake Liners",
+    "zh": "半透明纸托"
+  },
   "summary": {
-    "en": "Translucent Cupcake Liners made from translucent paper.",
-    "zh": "半透明纸托，材质为 半透明纸。"
+    "en": "A translucent wrapper lets the baked cupcake contribute to its final appearance. Compare paper colour samples with the actual cake, especially when buying several colours for one display.",
+    "zh": "半透明纸托的展示效果会受到蛋糕本身颜色影响。同一组陈列要搭配多种颜色时，可以把实际糕点放进样杯再比较。"
   },
   "images": [
     {
@@ -23,90 +26,182 @@
       }
     }
   ],
-  "material": { "en": "Translucent paper", "zh": "半透明纸" },
+  "material": {
+    "en": "Translucent paper",
+    "zh": "半透明纸"
+  },
   "gsm": "24 / 31 / 40",
   "sizes": [
     {
-      "name": { "en": "6 cm blank", "zh": "6 cm 展开规格" },
+      "name": {
+        "en": "6 cm blank",
+        "zh": "6 cm 展开规格"
+      },
       "baseDiameterMm": 25,
       "heightMm": 17.5,
       "shape": "round",
-      "material": { "en": "Translucent paper", "zh": "半透明纸" },
+      "material": {
+        "en": "Translucent paper",
+        "zh": "半透明纸"
+      },
       "packages": [
-        { "cartonLoading": { "en": "20 packs", "zh": "20 条" } },
-        { "cartonLoading": { "en": "200 packs", "zh": "200 条" } }
+        {
+          "cartonLoading": {
+            "en": "20 packs",
+            "zh": "20 条"
+          }
+        },
+        {
+          "cartonLoading": {
+            "en": "200 packs",
+            "zh": "200 条"
+          }
+        }
       ],
       "hasLid": false,
       "paperWeight": "24 / 31 / 40"
     },
     {
-      "name": { "en": "8 cm blank", "zh": "8 cm 展开规格" },
+      "name": {
+        "en": "8 cm blank",
+        "zh": "8 cm 展开规格"
+      },
       "baseDiameterMm": 35,
       "heightMm": 22.5,
       "shape": "round",
-      "material": { "en": "Translucent paper", "zh": "半透明纸" },
+      "material": {
+        "en": "Translucent paper",
+        "zh": "半透明纸"
+      },
       "packages": [
-        { "cartonLoading": { "en": "10 packs", "zh": "10 条" } },
-        { "cartonLoading": { "en": "100 packs", "zh": "100 条" } }
+        {
+          "cartonLoading": {
+            "en": "10 packs",
+            "zh": "10 条"
+          }
+        },
+        {
+          "cartonLoading": {
+            "en": "100 packs",
+            "zh": "100 条"
+          }
+        }
       ],
       "hasLid": false,
       "paperWeight": "24 / 31 / 40"
     },
     {
-      "name": { "en": "9 cm blank", "zh": "9 cm 展开规格" },
+      "name": {
+        "en": "9 cm blank",
+        "zh": "9 cm 展开规格"
+      },
       "baseDiameterMm": 40,
       "heightMm": 25,
       "shape": "round",
-      "material": { "en": "Translucent paper", "zh": "半透明纸" },
+      "material": {
+        "en": "Translucent paper",
+        "zh": "半透明纸"
+      },
       "packages": [
-        { "cartonLoading": { "en": "10 packs", "zh": "10 条" } },
-        { "cartonLoading": { "en": "100 packs", "zh": "100 条" } }
+        {
+          "cartonLoading": {
+            "en": "10 packs",
+            "zh": "10 条"
+          }
+        },
+        {
+          "cartonLoading": {
+            "en": "100 packs",
+            "zh": "100 条"
+          }
+        }
       ],
       "hasLid": false,
       "paperWeight": "24 / 31 / 40"
     },
     {
-      "name": { "en": "10.5 cm blank", "zh": "10.5 cm 展开规格" },
+      "name": {
+        "en": "10.5 cm blank",
+        "zh": "10.5 cm 展开规格"
+      },
       "baseDiameterMm": 45,
       "heightMm": 30,
       "shape": "round",
-      "material": { "en": "Translucent paper", "zh": "半透明纸" },
+      "material": {
+        "en": "Translucent paper",
+        "zh": "半透明纸"
+      },
       "packages": [
-        { "cartonLoading": { "en": "10 packs", "zh": "10 条" } },
-        { "cartonLoading": { "en": "60 packs", "zh": "60 条" } }
+        {
+          "cartonLoading": {
+            "en": "10 packs",
+            "zh": "10 条"
+          }
+        },
+        {
+          "cartonLoading": {
+            "en": "60 packs",
+            "zh": "60 条"
+          }
+        }
       ],
       "hasLid": false,
       "paperWeight": "24 / 31 / 40"
     },
     {
-      "name": { "en": "11 cm blank", "zh": "11 cm 展开规格" },
+      "name": {
+        "en": "11 cm blank",
+        "zh": "11 cm 展开规格"
+      },
       "baseDiameterMm": 50,
       "heightMm": 30,
       "shape": "round",
       "paperWeight": "24 / 31 / 40"
     },
     {
-      "name": { "en": "12 cm blank", "zh": "12 cm 展开规格" },
+      "name": {
+        "en": "12 cm blank",
+        "zh": "12 cm 展开规格"
+      },
       "baseDiameterMm": 50,
       "heightMm": 35,
       "shape": "round",
-      "material": { "en": "Translucent paper", "zh": "半透明纸" },
+      "material": {
+        "en": "Translucent paper",
+        "zh": "半透明纸"
+      },
       "packages": [
-        { "cartonLoading": { "en": "10 packs", "zh": "10 条" } },
-        { "cartonLoading": { "en": "45 packs", "zh": "45 条" } }
+        {
+          "cartonLoading": {
+            "en": "10 packs",
+            "zh": "10 条"
+          }
+        },
+        {
+          "cartonLoading": {
+            "en": "45 packs",
+            "zh": "45 条"
+          }
+        }
       ],
       "hasLid": false,
       "paperWeight": "24 / 31 / 40"
     },
     {
-      "name": { "en": "13 cm blank", "zh": "13 cm 展开规格" },
+      "name": {
+        "en": "13 cm blank",
+        "zh": "13 cm 展开规格"
+      },
       "baseDiameterMm": 50,
       "heightMm": 40,
       "shape": "round",
       "paperWeight": "24 / 31 / 40"
     },
     {
-      "name": { "en": "14 cm blank", "zh": "14 cm 展开规格" },
+      "name": {
+        "en": "14 cm blank",
+        "zh": "14 cm 展开规格"
+      },
       "baseDiameterMm": 80,
       "heightMm": 30,
       "shape": "round",
@@ -114,10 +209,26 @@
     }
   ],
   "colors": [
-    { "en": "White", "zh": "白色", "swatch": "#ffffff" },
-    { "en": "Yellow", "zh": "黄色", "swatch": "#d9b631" },
-    { "en": "Dark brown", "zh": "深棕色", "swatch": "#4b352d" },
-    { "en": "Pink", "zh": "粉色", "swatch": "#d591a8" }
+    {
+      "en": "White",
+      "zh": "白色",
+      "swatch": "#ffffff"
+    },
+    {
+      "en": "Yellow",
+      "zh": "黄色",
+      "swatch": "#d9b631"
+    },
+    {
+      "en": "Dark brown",
+      "zh": "深棕色",
+      "swatch": "#4b352d"
+    },
+    {
+      "en": "Pink",
+      "zh": "粉色",
+      "swatch": "#d591a8"
+    }
   ],
   "patterns": [],
   "customizable": true,
@@ -125,11 +236,32 @@
     "en": "11 cm blank — 1000 pcs/pack × 50 packs\n13 cm blank — 1000 pcs/pack × 50 packs\n14 cm blank — 1000 pcs/pack × 10 packs",
     "zh": "11 cm 展开规格 — 包装 1000 个/包 × 50 包\n13 cm 展开规格 — 包装 1000 个/包 × 50 包\n14 cm 展开规格 — 包装 1000 个/包 × 10 包"
   },
-  "seoTitle": { "en": "Translucent Cupcake Liners", "zh": "半透明纸托" },
+  "seoTitle": {
+    "en": "Translucent Cupcake Liners | Junbeili",
+    "zh": "半透明纸托｜俊焙利"
+  },
   "seoDescription": {
-    "en": "Translucent Cupcake Liners made from translucent paper.",
-    "zh": "半透明纸托，材质为 半透明纸。"
+    "en": "A translucent wrapper lets the baked cupcake contribute to its final appearance.",
+    "zh": "半透明纸托的展示效果会受到蛋糕本身颜色影响。同一组陈列要搭配多种颜色时，可以把实际糕点放进样杯再比较。"
   },
   "featured": false,
-  "order": 10
+  "order": 10,
+  "buyerPoints": [
+    {
+      "en": "Translucent paper is available in 24 / 31 / 40 g/m².",
+      "zh": "半透明纸，24 / 31 / 40 g/m² 可选。"
+    },
+    {
+      "en": "Base diameter: 25–80 mm.",
+      "zh": "底径：25–80 mm。"
+    },
+    {
+      "en": "Colors include White, Yellow, Dark brown, Pink.",
+      "zh": "颜色可选白色、黄色、深棕色、粉色。"
+    },
+    {
+      "en": "Customization is available. Include your size and design requirements when requesting a quote.",
+      "zh": "可定制。询价时请写明所需规格和设计要求。"
+    }
+  ]
 }

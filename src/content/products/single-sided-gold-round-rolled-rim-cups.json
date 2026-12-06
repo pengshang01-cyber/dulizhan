@@ -7,8 +7,8 @@
     "zh": "单面金圆形卷口杯"
   },
   "summary": {
-    "en": "Single-Sided Gold Round Rolled-Rim Cups made from single-sided gold PET-coated paper.",
-    "zh": "单面金圆形卷口杯，材质为 单面金 PET 淋膜纸。"
+    "en": "The gold lining catches light around a round dessert, with the selected paper colour or design visible on the outside. Choose the cup size and outer finish together when requesting samples.",
+    "zh": "单面金圆杯的金色内壁围在糕点四周，外壁可呈现所选颜色或图案。索样时把杯体规格和外壁要求分别写清楚。"
   },
   "images": [
     {
@@ -40,7 +40,10 @@
   "gsm": 110,
   "sizes": [
     {
-      "name": { "en": "3830", "zh": "3830" },
+      "name": {
+        "en": "3830",
+        "zh": "3830"
+      },
       "baseDiameterMm": 38,
       "heightMm": 30,
       "topDiameterMm": 50,
@@ -52,7 +55,10 @@
       "unitWeight": "0.8 g",
       "packages": [
         {
-          "packaging": { "en": "100 pcs / OPP bag", "zh": "100 只 / OPP 袋" },
+          "packaging": {
+            "en": "100 pcs / OPP bag",
+            "zh": "100 只 / OPP 袋"
+          },
           "cartonLoading": {
             "en": "100 pcs × 30 packs",
             "zh": "100 只 × 30 条"
@@ -67,7 +73,10 @@
       "paperWeight": 110
     },
     {
-      "name": { "en": "4435", "zh": "4435" },
+      "name": {
+        "en": "4435",
+        "zh": "4435"
+      },
       "baseDiameterMm": 44,
       "heightMm": 35,
       "topDiameterMm": 58,
@@ -79,7 +88,10 @@
       "unitWeight": "1.2 g",
       "packages": [
         {
-          "packaging": { "en": "100 pcs / OPP bag", "zh": "100 只 / OPP 袋" },
+          "packaging": {
+            "en": "100 pcs / OPP bag",
+            "zh": "100 只 / OPP 袋"
+          },
           "cartonLoading": {
             "en": "100 pcs × 30 packs",
             "zh": "100 只 × 30 条"
@@ -94,7 +106,10 @@
       "paperWeight": 110
     },
     {
-      "name": { "en": "5039", "zh": "5039" },
+      "name": {
+        "en": "5039",
+        "zh": "5039"
+      },
       "baseDiameterMm": 50,
       "heightMm": 39,
       "topDiameterMm": 68,
@@ -106,8 +121,14 @@
       "unitWeight": "1.5 g",
       "packages": [
         {
-          "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
-          "cartonLoading": { "en": "50 pcs × 60 packs", "zh": "50 只 × 60 条" },
+          "packaging": {
+            "en": "50 pcs / OPP bag",
+            "zh": "50 只 / OPP 袋"
+          },
+          "cartonLoading": {
+            "en": "50 pcs × 60 packs",
+            "zh": "50 只 × 60 条"
+          },
           "packWeight": "89.5 g",
           "packSize": "7 × 7 × 16 cm",
           "cartonWeight": "6.1 kg",
@@ -118,7 +139,10 @@
       "paperWeight": 110
     },
     {
-      "name": { "en": "6040", "zh": "6040" },
+      "name": {
+        "en": "6040",
+        "zh": "6040"
+      },
       "baseDiameterMm": 60,
       "heightMm": 40,
       "topDiameterMm": 80,
@@ -130,8 +154,14 @@
       "unitWeight": "1.9 g",
       "packages": [
         {
-          "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
-          "cartonLoading": { "en": "50 pcs × 60 packs", "zh": "50 只 × 60 条" },
+          "packaging": {
+            "en": "50 pcs / OPP bag",
+            "zh": "50 只 / OPP 袋"
+          },
+          "cartonLoading": {
+            "en": "50 pcs × 60 packs",
+            "zh": "50 只 × 60 条"
+          },
           "packWeight": "102 g",
           "packSize": "8 × 8 × 16 cm",
           "cartonWeight": "6.8 kg",
@@ -142,14 +172,20 @@
       "paperWeight": 110
     },
     {
-      "name": { "en": "44×35 mm · top Ø 58 mm", "zh": "44×35 mm · 口径 58 mm" },
+      "name": {
+        "en": "44×35 mm · top Ø 58 mm",
+        "zh": "44×35 mm · 口径 58 mm"
+      },
       "baseDiameterMm": 44,
       "heightMm": 35,
       "topDiameterMm": 58,
       "shape": "round"
     },
     {
-      "name": { "en": "50×39 mm · top Ø 68 mm", "zh": "50×39 mm · 口径 68 mm" },
+      "name": {
+        "en": "50×39 mm · top Ø 68 mm",
+        "zh": "50×39 mm · 口径 68 mm"
+      },
       "baseDiameterMm": 50,
       "heightMm": 39,
       "topDiameterMm": 68,
@@ -157,18 +193,66 @@
     }
   ],
   "colors": [
-    { "en": "Gold interior", "zh": "金色内壁", "swatch": "#c6a244" },
-    { "en": "White exterior", "zh": "白色外壁", "swatch": "#ffffff" },
-    { "en": "Red exterior", "zh": "红色外壁", "swatch": "#c33938" },
-    { "en": "Pink exterior", "zh": "粉色外壁", "swatch": "#d591a8" },
-    { "en": "Brown exterior", "zh": "棕色外壁", "swatch": "#78584b" },
-    { "en": "Mint green exterior", "zh": "薄荷绿外壁", "swatch": "#71b9a6" },
-    { "en": "Blue exterior", "zh": "蓝色外壁", "swatch": "#438eae" },
-    { "en": "Lavender exterior", "zh": "浅紫色外壁", "swatch": "#b5a1cb" },
-    { "en": "Turquoise exterior", "zh": "蓝绿色外壁", "swatch": "#4fb5b7" },
-    { "en": "Purple exterior", "zh": "紫色外壁", "swatch": "#8d5eaa" },
-    { "en": "Deep blue exterior", "zh": "深蓝色外壁", "swatch": "#285797" },
-    { "en": "Green exterior", "zh": "绿色外壁", "swatch": "#6a9a4b" }
+    {
+      "en": "Gold interior",
+      "zh": "金色内壁",
+      "swatch": "#c6a244"
+    },
+    {
+      "en": "White exterior",
+      "zh": "白色外壁",
+      "swatch": "#ffffff"
+    },
+    {
+      "en": "Red exterior",
+      "zh": "红色外壁",
+      "swatch": "#c33938"
+    },
+    {
+      "en": "Pink exterior",
+      "zh": "粉色外壁",
+      "swatch": "#d591a8"
+    },
+    {
+      "en": "Brown exterior",
+      "zh": "棕色外壁",
+      "swatch": "#78584b"
+    },
+    {
+      "en": "Mint green exterior",
+      "zh": "薄荷绿外壁",
+      "swatch": "#71b9a6"
+    },
+    {
+      "en": "Blue exterior",
+      "zh": "蓝色外壁",
+      "swatch": "#438eae"
+    },
+    {
+      "en": "Lavender exterior",
+      "zh": "浅紫色外壁",
+      "swatch": "#b5a1cb"
+    },
+    {
+      "en": "Turquoise exterior",
+      "zh": "蓝绿色外壁",
+      "swatch": "#4fb5b7"
+    },
+    {
+      "en": "Purple exterior",
+      "zh": "紫色外壁",
+      "swatch": "#8d5eaa"
+    },
+    {
+      "en": "Deep blue exterior",
+      "zh": "深蓝色外壁",
+      "swatch": "#285797"
+    },
+    {
+      "en": "Green exterior",
+      "zh": "绿色外壁",
+      "swatch": "#6a9a4b"
+    }
   ],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
@@ -177,13 +261,27 @@
     "zh": "3830 — 起订量 2 箱\n4435 — 起订量 2 箱\n5039 — 起订量 2 箱"
   },
   "seoTitle": {
-    "en": "Single-Sided Gold Round Rolled-Rim Cups",
-    "zh": "单面金圆形卷口杯"
+    "en": "Single-Sided Gold Round Rolled-Rim Cups | Junbeili",
+    "zh": "单面金圆形卷口杯｜俊焙利"
   },
   "seoDescription": {
-    "en": "Single-Sided Gold Round Rolled-Rim Cups made from single-sided gold PET-coated paper.",
-    "zh": "单面金圆形卷口杯，材质为 单面金 PET 淋膜纸。"
+    "en": "The gold lining catches light around a round dessert, with the selected paper colour or design visible on the outside.",
+    "zh": "单面金圆杯的金色内壁围在糕点四周，外壁可呈现所选颜色或图案。索样时把杯体规格和外壁要求分别写清楚。"
   },
   "featured": false,
-  "order": 27
+  "order": 27,
+  "buyerPoints": [
+    {
+      "en": "Material: Single-sided gold PET-coated paper, 110 g/m².",
+      "zh": "材料：单面金 PET 淋膜纸，110 g/m²。"
+    },
+    {
+      "en": "Base diameter: 38–60 mm.",
+      "zh": "底径：38–60 mm。"
+    },
+    {
+      "en": "Colors include Gold interior, White exterior, Red exterior, Pink exterior, Brown exterior.",
+      "zh": "颜色可选金色内壁、白色外壁、红色外壁、粉色外壁、棕色外壁。"
+    }
+  ]
 }

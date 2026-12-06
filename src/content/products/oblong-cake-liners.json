@@ -2,10 +2,13 @@
   "sku": "TODO_SKU_OBLONG_CAKE_LINERS",
   "slug": "oblong-cake-liners",
   "category": "cupcake-liners.json",
-  "title": { "en": "Oblong Paper Cake Liners", "zh": "磨堡纸托" },
+  "title": {
+    "en": "Oblong Paper Cake Liners",
+    "zh": "磨堡纸托"
+  },
   "summary": {
-    "en": "Oblong Paper Cake Liners made from baking paper.",
-    "zh": "磨堡纸托，材质为 蛋糕纸。"
+    "en": "The oblong liner offers more room along one axis for a finger cake or other narrow pastry. Specify the long side, short side and height when matching it to an insert.",
+    "zh": "磨堡纸托的托底狭长，可放指形蛋糕等长条点心。配盒内托时，分别核对纸托的长边、短边和高度。"
   },
   "images": [
     {
@@ -23,11 +26,17 @@
       }
     }
   ],
-  "material": { "en": "Baking paper", "zh": "蛋糕纸" },
+  "material": {
+    "en": "Baking paper",
+    "zh": "蛋糕纸"
+  },
   "gsm": 40,
   "sizes": [
     {
-      "name": { "en": "72×35×25 mm", "zh": "72×35×25 mm" },
+      "name": {
+        "en": "72×35×25 mm",
+        "zh": "72×35×25 mm"
+      },
       "heightMm": 25,
       "shape": "shaped",
       "length": 72,
@@ -39,12 +48,32 @@
   "colors": [],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
-  "packaging": { "en": "1000 pcs/pack × 50 packs", "zh": "1000 个/包 × 50 包" },
-  "seoTitle": { "en": "Oblong Paper Cake Liners", "zh": "磨堡纸托" },
+  "packaging": {
+    "en": "1000 pcs/pack × 50 packs",
+    "zh": "1000 个/包 × 50 包"
+  },
+  "seoTitle": {
+    "en": "Oblong Paper Cake Liners | Junbeili",
+    "zh": "磨堡纸托｜俊焙利"
+  },
   "seoDescription": {
-    "en": "Oblong Paper Cake Liners made from baking paper.",
-    "zh": "磨堡纸托，材质为 蛋糕纸。"
+    "en": "The oblong liner offers more room along one axis for a finger cake or other narrow pastry.",
+    "zh": "磨堡纸托的托底狭长，可放指形蛋糕等长条点心。配盒内托时，分别核对纸托的长边、短边和高度。"
   },
   "featured": false,
-  "order": 80
+  "order": 80,
+  "buyerPoints": [
+    {
+      "en": "Material: Baking paper, 40 g/m².",
+      "zh": "材料：蛋糕纸，40 g/m²。"
+    },
+    {
+      "en": "Height: 25 mm.",
+      "zh": "成形高度：25 mm。"
+    },
+    {
+      "en": "For ordering: specify the long side, short side and height when matching it to an insert.",
+      "zh": "配型时可参考：配盒内托时，分别核对纸托的长边、短边和高度。"
+    }
+  ]
 }

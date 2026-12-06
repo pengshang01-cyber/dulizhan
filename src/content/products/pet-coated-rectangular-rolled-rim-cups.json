@@ -7,8 +7,8 @@
     "zh": "PET 淋膜长方形卷口杯"
   },
   "summary": {
-    "en": "PET-Coated Rectangular Rolled-Rim Cups made from PET-coated paper.",
-    "zh": "PET 淋膜长方形卷口杯，材质为 PET 淋膜纸。"
+    "en": "The straight sides and folded corners of this PET-coated cup suit a rectangular bake. Compare the long base with the pastry and the wider rolled mouth with its box.",
+    "zh": "PET 淋膜长方形卷口杯的直边和转角折面适合长方形糕点。可用杯底长边配点心，拿较宽的卷口配外盒。"
   },
   "photoFirst": true,
   "images": [
@@ -43,22 +43,37 @@
       "scene": "closeup"
     }
   ],
-  "material": { "en": "PET-coated paper", "zh": "PET 淋膜纸" },
+  "material": {
+    "en": "PET-coated paper",
+    "zh": "PET 淋膜纸"
+  },
   "gsm": 110,
   "sizes": [
     {
-      "name": { "en": "80×40×40 mm", "zh": "80×40×40 mm" },
+      "name": {
+        "en": "80×40×40 mm",
+        "zh": "80×40×40 mm"
+      },
       "heightMm": 40,
       "shape": "rectangular",
       "baseLengthMm": 80,
       "baseWidthMm": 40,
       "topLengthMm": 110,
       "topWidthMm": 65,
-      "material": { "en": "PET-coated paper", "zh": "PET 淋膜纸" },
+      "material": {
+        "en": "PET-coated paper",
+        "zh": "PET 淋膜纸"
+      },
       "packages": [
         {
-          "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
-          "cartonLoading": { "en": "50 pcs × 60 packs", "zh": "50 只 × 60 条" },
+          "packaging": {
+            "en": "50 pcs / OPP bag",
+            "zh": "50 只 / OPP 袋"
+          },
+          "cartonLoading": {
+            "en": "50 pcs × 60 packs",
+            "zh": "50 只 × 60 条"
+          },
           "packWeight": "132.4 g",
           "packSize": "11 × 6 × 20 cm",
           "cartonWeight": "8.9 kg",
@@ -71,10 +86,16 @@
         "baseLengthMm": 110,
         "baseWidthMm": 65,
         "heightMm": 25,
-        "material": { "en": "PET", "zh": "PET" },
+        "material": {
+          "en": "PET",
+          "zh": "PET"
+        },
         "packages": [
           {
-            "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
+            "packaging": {
+              "en": "50 pcs / OPP bag",
+              "zh": "50 只 / OPP 袋"
+            },
             "cartonLoading": {
               "en": "50 pcs × 60 packs",
               "zh": "50 只 × 60 条"
@@ -89,17 +110,37 @@
       "paperWeight": 110
     }
   ],
-  "colors": [{ "en": "Natural kraft", "zh": "本色", "swatch": "#be9b70" }],
+  "colors": [
+    {
+      "en": "Natural kraft",
+      "zh": "本色",
+      "swatch": "#be9b70"
+    }
+  ],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
   "seoTitle": {
-    "en": "PET-Coated Rectangular Rolled-Rim Cups",
-    "zh": "PET 淋膜长方形卷口杯"
+    "en": "PET-Coated Rectangular Rolled-Rim Cups | Junbeili",
+    "zh": "PET 淋膜长方形卷口杯｜俊焙利"
   },
   "seoDescription": {
-    "en": "PET-Coated Rectangular Rolled-Rim Cups made from PET-coated paper.",
-    "zh": "PET 淋膜长方形卷口杯，材质为 PET 淋膜纸。"
+    "en": "The straight sides and folded corners of this PET-coated cup suit a rectangular bake.",
+    "zh": "PET 淋膜长方形卷口杯的直边和转角折面适合长方形糕点。可用杯底长边配点心，拿较宽的卷口配外盒。"
   },
   "featured": false,
-  "order": 21
+  "order": 21,
+  "buyerPoints": [
+    {
+      "en": "Material: PET-coated paper, 110 g/m².",
+      "zh": "材料：PET 淋膜纸，110 g/m²。"
+    },
+    {
+      "en": "Base length: 80 mm.",
+      "zh": "底部长：80 mm。"
+    },
+    {
+      "en": "Colors include Natural kraft.",
+      "zh": "颜色可选本色。"
+    }
+  ]
 }

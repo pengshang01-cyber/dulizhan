@@ -2,10 +2,13 @@
   "sku": "TODO_SKU_BAKING_PARCHMENT_ROLLS",
   "slug": "baking-parchment-rolls",
   "category": "baking-wrapping-paper.json",
-  "title": { "en": "Baking Parchment Rolls", "zh": "硅油纸卷" },
+  "title": {
+    "en": "Baking Parchment Rolls",
+    "zh": "硅油纸卷"
+  },
   "summary": {
-    "en": "Baking Parchment Rolls made from silicone-coated parchment.",
-    "zh": "硅油纸卷，材质为 硅油纸。"
+    "en": "Cut each sheet to the length of the tray or wrap from this roll of silicone-coated parchment. Choose the roll width first, then compare the length supplied on each roll.",
+    "zh": "硅油纸卷可按烤盘或包裹的长度裁切。选规格时先看纸卷的宽度，再看每卷有多长。"
   },
   "images": [
     {
@@ -23,11 +26,17 @@
       }
     }
   ],
-  "material": { "en": "Silicone-coated parchment", "zh": "硅油纸" },
+  "material": {
+    "en": "Silicone-coated parchment",
+    "zh": "硅油纸"
+  },
   "gsm": 40,
   "sizes": [
     {
-      "name": { "en": "30 cm × 5 m", "zh": "30 cm × 5 m" },
+      "name": {
+        "en": "30 cm × 5 m",
+        "zh": "30 cm × 5 m"
+      },
       "shape": "roll",
       "width": 30,
       "widthUnit": "cm",
@@ -35,7 +44,10 @@
       "lengthUnit": "m"
     },
     {
-      "name": { "en": "30 cm × 10 m", "zh": "30 cm × 10 m" },
+      "name": {
+        "en": "30 cm × 10 m",
+        "zh": "30 cm × 10 m"
+      },
       "shape": "roll",
       "width": 30,
       "widthUnit": "cm",
@@ -43,7 +55,10 @@
       "lengthUnit": "m"
     },
     {
-      "name": { "en": "30 cm × 60 m", "zh": "30 cm × 60 m" },
+      "name": {
+        "en": "30 cm × 60 m",
+        "zh": "30 cm × 60 m"
+      },
       "shape": "roll",
       "width": 30,
       "widthUnit": "cm",
@@ -51,7 +66,10 @@
       "lengthUnit": "m"
     },
     {
-      "name": { "en": "45 cm × 10 m", "zh": "45 cm × 10 m" },
+      "name": {
+        "en": "45 cm × 10 m",
+        "zh": "45 cm × 10 m"
+      },
       "shape": "roll",
       "width": 45,
       "widthUnit": "cm",
@@ -60,8 +78,16 @@
     }
   ],
   "colors": [
-    { "en": "White", "zh": "白色", "swatch": "#ffffff" },
-    { "en": "Natural kraft", "zh": "本色", "swatch": "#be9b70" }
+    {
+      "en": "White",
+      "zh": "白色",
+      "swatch": "#ffffff"
+    },
+    {
+      "en": "Natural kraft",
+      "zh": "本色",
+      "swatch": "#be9b70"
+    }
   ],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
@@ -69,11 +95,28 @@
     "en": "30 cm × 5 m — 100 rolls\n30 cm × 10 m — 100 rolls\n30 cm × 60 m — 20 rolls\n45 cm × 10 m — 20 rolls",
     "zh": "30 cm × 5 m — 包装 100 卷\n30 cm × 10 m — 包装 100 卷\n30 cm × 60 m — 包装 20 卷\n45 cm × 10 m — 包装 20 卷"
   },
-  "seoTitle": { "en": "Baking Parchment Rolls", "zh": "硅油纸卷" },
+  "seoTitle": {
+    "en": "Baking Parchment Rolls | Junbeili",
+    "zh": "硅油纸卷｜俊焙利"
+  },
   "seoDescription": {
-    "en": "Baking Parchment Rolls made from silicone-coated parchment.",
-    "zh": "硅油纸卷，材质为 硅油纸。"
+    "en": "Cut each sheet to the length of the tray or wrap from this roll of silicone-coated parchment.",
+    "zh": "硅油纸卷可按烤盘或包裹的长度裁切。选规格时先看纸卷的宽度，再看每卷有多长。"
   },
   "featured": false,
-  "order": 67
+  "order": 67,
+  "buyerPoints": [
+    {
+      "en": "Material: Silicone-coated parchment, 40 g/m².",
+      "zh": "材料：硅油纸，40 g/m²。"
+    },
+    {
+      "en": "Roll width: 30–45 cm.",
+      "zh": "纸卷宽：30–45 cm。"
+    },
+    {
+      "en": "Colors include White, Natural kraft.",
+      "zh": "颜色可选白色、本色。"
+    }
+  ]
 }

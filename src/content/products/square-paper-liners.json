@@ -2,10 +2,13 @@
   "sku": "TODO_SKU_SQUARE_PAPER_LINERS",
   "slug": "square-paper-liners",
   "category": "cupcake-liners.json",
-  "title": { "en": "Square Paper Cake Liners", "zh": "正方形纸托" },
+  "title": {
+    "en": "Square Paper Cake Liners",
+    "zh": "正方形纸托"
+  },
   "summary": {
-    "en": "Square Paper Cake Liners made from baking paper.",
-    "zh": "正方形纸托，材质为 蛋糕纸。"
+    "en": "A square footprint makes this paper liner a useful match for small brownies and square cake portions. Measure the space at the bottom of the box if the dessert will travel in its liner.",
+    "zh": "正方形纸托适合方块布朗尼或方形切件。点心需要连托装盒时，先量盒内底部能放下的边长。"
   },
   "images": [
     {
@@ -23,11 +26,17 @@
       }
     }
   ],
-  "material": { "en": "Baking paper", "zh": "蛋糕纸" },
+  "material": {
+    "en": "Baking paper",
+    "zh": "蛋糕纸"
+  },
   "gsm": 40,
   "sizes": [
     {
-      "name": { "en": "45×45×25 mm", "zh": "45×45×25 mm" },
+      "name": {
+        "en": "45×45×25 mm",
+        "zh": "45×45×25 mm"
+      },
       "heightMm": 25,
       "shape": "rectangular",
       "length": 45,
@@ -36,7 +45,10 @@
       "widthUnit": "mm"
     },
     {
-      "name": { "en": "60×60×30 mm", "zh": "60×60×30 mm" },
+      "name": {
+        "en": "60×60×30 mm",
+        "zh": "60×60×30 mm"
+      },
       "heightMm": 30,
       "shape": "rectangular",
       "length": 60,
@@ -48,12 +60,32 @@
   "colors": [],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
-  "packaging": { "en": "1000 pcs/pack × 50 packs", "zh": "1000 个/包 × 50 包" },
-  "seoTitle": { "en": "Square Paper Cake Liners", "zh": "正方形纸托" },
+  "packaging": {
+    "en": "1000 pcs/pack × 50 packs",
+    "zh": "1000 个/包 × 50 包"
+  },
+  "seoTitle": {
+    "en": "Square Paper Cake Liners | Junbeili",
+    "zh": "正方形纸托｜俊焙利"
+  },
   "seoDescription": {
-    "en": "Square Paper Cake Liners made from baking paper.",
-    "zh": "正方形纸托，材质为 蛋糕纸。"
+    "en": "A square footprint makes this paper liner a useful match for small brownies and square cake portions.",
+    "zh": "正方形纸托适合方块布朗尼或方形切件。点心需要连托装盒时，先量盒内底部能放下的边长。"
   },
   "featured": false,
-  "order": 81
+  "order": 81,
+  "buyerPoints": [
+    {
+      "en": "Material: Baking paper, 40 g/m².",
+      "zh": "材料：蛋糕纸，40 g/m²。"
+    },
+    {
+      "en": "Height: 25–30 mm.",
+      "zh": "成形高度：25–30 mm。"
+    },
+    {
+      "en": "For ordering: measure the space at the bottom of the box if the dessert will travel in its liner.",
+      "zh": "配型时可参考：点心需要连托装盒时，先量盒内底部能放下的边长。"
+    }
+  ]
 }

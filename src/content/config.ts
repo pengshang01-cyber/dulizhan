@@ -46,6 +46,7 @@ const products = defineCollection({
       title: localizedText,
       badge: optionalLocalizedText,
       summary: localizedText,
+      buyerPoints: z.array(localizedText).optional(),
       photoFirst: z.boolean().optional(),
       images: z
         .array(

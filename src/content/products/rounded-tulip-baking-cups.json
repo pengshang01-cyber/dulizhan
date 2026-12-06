@@ -2,10 +2,13 @@
   "sku": "TODO_SKU_ROUNDED_TULIP_BAKING_CUPS",
   "slug": "rounded-tulip-baking-cups",
   "category": "tulip-shaped-baking-cups.json",
-  "title": { "en": "Rounded Tulip Baking Cups", "zh": "圆角郁金香纸杯" },
+  "title": {
+    "en": "Rounded Tulip Baking Cups",
+    "zh": "圆角郁金香纸杯"
+  },
   "summary": {
-    "en": "Rounded Tulip Baking Cups made from silicone-coated parchment or greaseproof paper.",
-    "zh": "圆角郁金香纸杯，材质为 硅油纸 / 防油纸（两种都能做）。"
+    "en": "Rounded tips soften the silhouette of this tulip-style paper cup. Compare it with a pointed tulip sample if the paper edge will be visible above the finished muffin.",
+    "zh": "圆角郁金香纸杯用较圆的纸角围住糕点。玛芬上方要露出纸边时，可将它与尖角款装样对比。"
   },
   "images": [
     {
@@ -30,7 +33,10 @@
   "gsm": "40 / 50 / 60",
   "sizes": [
     {
-      "name": { "en": "150", "zh": "150" },
+      "name": {
+        "en": "150",
+        "zh": "150"
+      },
       "baseDiameterMm": 50,
       "topDiameterMm": 75,
       "shape": "shaped",
@@ -42,7 +48,10 @@
       },
       "packages": [
         {
-          "packaging": { "en": "200 pcs / OPP bag", "zh": "200 只 / OPP 袋" },
+          "packaging": {
+            "en": "200 pcs / OPP bag",
+            "zh": "200 只 / OPP 袋"
+          },
           "cartonLoading": {
             "en": "200 pcs × 20 packs",
             "zh": "200 只 × 20 条"
@@ -56,11 +65,28 @@
   "colors": [],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
-  "seoTitle": { "en": "Rounded Tulip Baking Cups", "zh": "圆角郁金香纸杯" },
+  "seoTitle": {
+    "en": "Rounded Tulip Baking Cups | Junbeili",
+    "zh": "圆角郁金香纸杯｜俊焙利"
+  },
   "seoDescription": {
-    "en": "Rounded Tulip Baking Cups made from silicone-coated parchment or greaseproof paper.",
-    "zh": "圆角郁金香纸杯，材质为 硅油纸 / 防油纸（两种都能做）。"
+    "en": "Rounded tips soften the silhouette of this tulip-style paper cup.",
+    "zh": "圆角郁金香纸杯用较圆的纸角围住糕点。玛芬上方要露出纸边时，可将它与尖角款装样对比。"
   },
   "featured": false,
-  "order": 108
+  "order": 108,
+  "buyerPoints": [
+    {
+      "en": "Silicone-coated parchment or greaseproof paper is available in 40 / 50 / 60 g/m².",
+      "zh": "硅油纸 / 防油纸（两种都能做），40 / 50 / 60 g/m² 可选。"
+    },
+    {
+      "en": "Base diameter: 50 mm.",
+      "zh": "底径：50 mm。"
+    },
+    {
+      "en": "Packing for 150: 200 pcs / OPP bag.",
+      "zh": "150 的包装：200 只 / OPP 袋。"
+    }
+  ]
 }

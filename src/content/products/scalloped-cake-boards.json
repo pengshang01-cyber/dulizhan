@@ -2,10 +2,13 @@
   "sku": "TODO_SKU_SCALLOPED_CAKE_BOARDS",
   "slug": "scalloped-cake-boards",
   "category": "cake-boards.json",
-  "title": { "en": "Smooth Scalloped Cake Boards", "zh": "光面花边蛋糕板" },
+  "title": {
+    "en": "Smooth Scalloped Cake Boards",
+    "zh": "光面花边蛋糕板"
+  },
   "summary": {
-    "en": "Smooth Scalloped Cake Boards in the cake boards range.",
-    "zh": "光面花边蛋糕板，属于蛋糕底板系列。"
+    "en": "The scalloped outer edge gives this cake board a decorative border beyond the cake. Choose the board by its widest points when matching it to a square or round box.",
+    "zh": "花边蛋糕板的外圈可在蛋糕下面形成装饰边。配方盒或圆盒时，按花边最外侧量宽度。"
   },
   "images": [
     {
@@ -16,26 +19,52 @@
       }
     }
   ],
-  "material": { "en": "Gold-film laminated greyboard", "zh": "灰板覆金膜" },
+  "material": {
+    "en": "Gold-film laminated greyboard",
+    "zh": "灰板覆金膜"
+  },
   "sizes": [
     {
-      "name": { "en": "3–14 in", "zh": "3–14 英寸" },
+      "name": {
+        "en": "3–14 in",
+        "zh": "3–14 英寸"
+      },
       "specification": {
         "en": "Series sizes 3–14 in",
         "zh": "系列尺寸 3–14 英寸"
       },
       "shape": "sheet",
-      "thickness": { "en": "2 / 3 mm", "zh": "2 / 3 mm" }
+      "thickness": {
+        "en": "2 / 3 mm",
+        "zh": "2 / 3 mm"
+      }
     }
   ],
   "colors": [],
   "patterns": [],
   "customizable": true,
-  "seoTitle": { "en": "Smooth Scalloped Cake Boards", "zh": "光面花边蛋糕板" },
+  "seoTitle": {
+    "en": "Smooth Scalloped Cake Boards | Junbeili",
+    "zh": "光面花边蛋糕板｜俊焙利"
+  },
   "seoDescription": {
-    "en": "Smooth Scalloped Cake Boards in the cake boards range.",
-    "zh": "光面花边蛋糕板，属于蛋糕底板系列。"
+    "en": "The scalloped outer edge gives this cake board a decorative border beyond the cake.",
+    "zh": "花边蛋糕板的外圈可在蛋糕下面形成装饰边。配方盒或圆盒时，按花边最外侧量宽度。"
   },
   "featured": false,
-  "order": 104
+  "order": 104,
+  "buyerPoints": [
+    {
+      "en": "Material: Gold-film laminated greyboard.",
+      "zh": "材料：灰板覆金膜。"
+    },
+    {
+      "en": "Listed sizes include 3–14 in.",
+      "zh": "规格包括3–14 英寸。"
+    },
+    {
+      "en": "Customization is available. Include your size and design requirements when requesting a quote.",
+      "zh": "可定制。询价时请写明所需规格和设计要求。"
+    }
+  ]
 }

@@ -7,8 +7,8 @@
     "zh": "防油纸圆形卷口杯"
   },
   "summary": {
-    "en": "Greaseproof Round Rolled-Rim Baking Cups made from Greaseproof paper.",
-    "zh": "防油纸圆形卷口杯，材质为 防油纸。"
+    "en": "These round greaseproof cups give individual cakes a rolled paper edge. The size codes distinguish the base and height, while the colour selection can be checked separately on a sample.",
+    "zh": "防油纸圆形卷口杯可盛单只糕点，上沿为卷起的纸边。型号用于区分底径和高度，颜色可另拿样杯核对。"
   },
   "images": [
     {
@@ -64,20 +64,32 @@
       "scene": "display"
     }
   ],
-  "material": { "en": "Greaseproof paper", "zh": "防油纸" },
+  "material": {
+    "en": "Greaseproof paper",
+    "zh": "防油纸"
+  },
   "gsm": 80,
   "sizes": [
     {
-      "name": { "en": "3830", "zh": "3830" },
+      "name": {
+        "en": "3830",
+        "zh": "3830"
+      },
       "baseDiameterMm": 38,
       "heightMm": 30,
       "topDiameterMm": 50,
       "shape": "round",
-      "material": { "en": "Greaseproof paper", "zh": "防油纸" },
+      "material": {
+        "en": "Greaseproof paper",
+        "zh": "防油纸"
+      },
       "unitWeight": "0.7 g",
       "packages": [
         {
-          "packaging": { "en": "100 pcs / OPP bag", "zh": "100 只 / OPP 袋" },
+          "packaging": {
+            "en": "100 pcs / OPP bag",
+            "zh": "100 只 / OPP 袋"
+          },
           "cartonLoading": {
             "en": "100 pcs × 30 packs",
             "zh": "100 只 × 30 条"
@@ -92,16 +104,25 @@
       "paperWeight": 80
     },
     {
-      "name": { "en": "4435", "zh": "4435" },
+      "name": {
+        "en": "4435",
+        "zh": "4435"
+      },
       "baseDiameterMm": 44,
       "heightMm": 35,
       "topDiameterMm": 58,
       "shape": "round",
-      "material": { "en": "Greaseproof paper", "zh": "防油纸" },
+      "material": {
+        "en": "Greaseproof paper",
+        "zh": "防油纸"
+      },
       "unitWeight": "1 g",
       "packages": [
         {
-          "packaging": { "en": "100 pcs / OPP bag", "zh": "100 只 / OPP 袋" },
+          "packaging": {
+            "en": "100 pcs / OPP bag",
+            "zh": "100 只 / OPP 袋"
+          },
           "cartonLoading": {
             "en": "100 pcs × 30 packs",
             "zh": "100 只 × 30 条"
@@ -116,17 +137,29 @@
       "paperWeight": 80
     },
     {
-      "name": { "en": "5039", "zh": "5039" },
+      "name": {
+        "en": "5039",
+        "zh": "5039"
+      },
       "baseDiameterMm": 50,
       "heightMm": 39,
       "topDiameterMm": 68,
       "shape": "round",
-      "material": { "en": "Greaseproof paper", "zh": "防油纸" },
+      "material": {
+        "en": "Greaseproof paper",
+        "zh": "防油纸"
+      },
       "unitWeight": "1.3 g",
       "packages": [
         {
-          "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
-          "cartonLoading": { "en": "50 pcs × 60 packs", "zh": "50 只 × 60 条" },
+          "packaging": {
+            "en": "50 pcs / OPP bag",
+            "zh": "50 只 / OPP 袋"
+          },
+          "cartonLoading": {
+            "en": "50 pcs × 60 packs",
+            "zh": "50 只 × 60 条"
+          },
           "packWeight": "64 g",
           "packSize": "7 × 7 × 16 cm",
           "cartonWeight": "4.5 kg",
@@ -137,17 +170,29 @@
       "paperWeight": 80
     },
     {
-      "name": { "en": "6040", "zh": "6040" },
+      "name": {
+        "en": "6040",
+        "zh": "6040"
+      },
       "baseDiameterMm": 60,
       "heightMm": 40,
       "topDiameterMm": 80,
       "shape": "round",
-      "material": { "en": "Greaseproof paper", "zh": "防油纸" },
+      "material": {
+        "en": "Greaseproof paper",
+        "zh": "防油纸"
+      },
       "unitWeight": "1.5 g",
       "packages": [
         {
-          "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
-          "cartonLoading": { "en": "50 pcs × 60 packs", "zh": "50 只 × 60 条" },
+          "packaging": {
+            "en": "50 pcs / OPP bag",
+            "zh": "50 只 / OPP 袋"
+          },
+          "cartonLoading": {
+            "en": "50 pcs × 60 packs",
+            "zh": "50 只 × 60 条"
+          },
           "packWeight": "74.5 g",
           "packSize": "8 × 8 × 16 cm",
           "cartonWeight": "5.15 kg",
@@ -159,27 +204,81 @@
     }
   ],
   "colors": [
-    { "en": "White", "zh": "白色", "swatch": "#ffffff" },
-    { "en": "Natural kraft", "zh": "本色", "swatch": "#be9b70" },
-    { "en": "Pink", "zh": "粉色", "swatch": "#d591a8" },
-    { "en": "Yellow-green", "zh": "黄绿色", "swatch": "#aeb63a" },
-    { "en": "Blue", "zh": "蓝色", "swatch": "#438eae" },
-    { "en": "Green", "zh": "绿色", "swatch": "#6a9a4b" },
-    { "en": "Orange", "zh": "橙色", "swatch": "#d78232" },
-    { "en": "Brown", "zh": "棕色", "swatch": "#78584b" },
-    { "en": "Red", "zh": "红色", "swatch": "#c33938" },
-    { "en": "Charcoal", "zh": "炭灰色", "swatch": "#4e5556" }
+    {
+      "en": "White",
+      "zh": "白色",
+      "swatch": "#ffffff"
+    },
+    {
+      "en": "Natural kraft",
+      "zh": "本色",
+      "swatch": "#be9b70"
+    },
+    {
+      "en": "Pink",
+      "zh": "粉色",
+      "swatch": "#d591a8"
+    },
+    {
+      "en": "Yellow-green",
+      "zh": "黄绿色",
+      "swatch": "#aeb63a"
+    },
+    {
+      "en": "Blue",
+      "zh": "蓝色",
+      "swatch": "#438eae"
+    },
+    {
+      "en": "Green",
+      "zh": "绿色",
+      "swatch": "#6a9a4b"
+    },
+    {
+      "en": "Orange",
+      "zh": "橙色",
+      "swatch": "#d78232"
+    },
+    {
+      "en": "Brown",
+      "zh": "棕色",
+      "swatch": "#78584b"
+    },
+    {
+      "en": "Red",
+      "zh": "红色",
+      "swatch": "#c33938"
+    },
+    {
+      "en": "Charcoal",
+      "zh": "炭灰色",
+      "swatch": "#4e5556"
+    }
   ],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
   "seoTitle": {
-    "en": "Greaseproof Round Rolled-Rim Baking Cups",
-    "zh": "防油纸圆形卷口杯"
+    "en": "Greaseproof Round Rolled-Rim Baking Cups | Junbeili",
+    "zh": "防油纸圆形卷口杯｜俊焙利"
   },
   "seoDescription": {
-    "en": "Greaseproof Round Rolled-Rim Baking Cups made from Greaseproof paper.",
-    "zh": "防油纸圆形卷口杯，材质为 防油纸。"
+    "en": "These round greaseproof cups give individual cakes a rolled paper edge.",
+    "zh": "防油纸圆形卷口杯可盛单只糕点，上沿为卷起的纸边。型号用于区分底径和高度，颜色可另拿样杯核对。"
   },
   "featured": false,
-  "order": 15
+  "order": 15,
+  "buyerPoints": [
+    {
+      "en": "Material: Greaseproof paper, 80 g/m².",
+      "zh": "材料：防油纸，80 g/m²。"
+    },
+    {
+      "en": "Base diameter: 38–60 mm.",
+      "zh": "底径：38–60 mm。"
+    },
+    {
+      "en": "Colors include White, Natural kraft, Pink, Yellow-green, Blue.",
+      "zh": "颜色可选白色、本色、粉色、黄绿色、蓝色。"
+    }
+  ]
 }

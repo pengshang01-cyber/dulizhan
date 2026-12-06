@@ -2,10 +2,13 @@
   "sku": "TODO_SKU_STRAW_HAT_BAKING_CUPS",
   "slug": "straw-hat-baking-cups",
   "category": "tulip-shaped-baking-cups.json",
-  "title": { "en": "Straw-Hat Baking Cups", "zh": "草帽纸杯" },
+  "title": {
+    "en": "Straw-Hat Baking Cups",
+    "zh": "草帽纸杯"
+  },
   "summary": {
-    "en": "Straw-Hat Baking Cups made from greaseproof paper.",
-    "zh": "草帽纸杯，材质为 防油纸。"
+    "en": "The flared brim gives this cup its straw-hat outline. Account for the outer brim as well as the base when arranging several portions in a tray or box.",
+    "zh": "草帽纸杯向外展开的杯沿形成帽檐状轮廓。同盘或同盒摆多只时，除了量杯底，还要给外沿留出位置。"
   },
   "images": [
     {
@@ -54,20 +57,32 @@
       "scene": "display"
     }
   ],
-  "material": { "en": "Greaseproof paper", "zh": "防油纸" },
+  "material": {
+    "en": "Greaseproof paper",
+    "zh": "防油纸"
+  },
   "gsm": 80,
   "sizes": [
     {
-      "name": { "en": "45 × 50 mm", "zh": "45 × 50 mm" },
+      "name": {
+        "en": "45 × 50 mm",
+        "zh": "45 × 50 mm"
+      },
       "baseDiameterMm": 45,
       "heightMm": 50,
       "shape": "shaped",
       "topWideMm": 75,
       "topNarrowMm": 55,
-      "material": { "en": "Greaseproof paper", "zh": "防油纸" },
+      "material": {
+        "en": "Greaseproof paper",
+        "zh": "防油纸"
+      },
       "packages": [
         {
-          "packaging": { "en": "30 pcs / OPP bag", "zh": "30 只 / OPP 袋" },
+          "packaging": {
+            "en": "30 pcs / OPP bag",
+            "zh": "30 只 / OPP 袋"
+          },
           "cartonLoading": {
             "en": "30 pcs × 100 packs",
             "zh": "30 只 × 100 条"
@@ -83,17 +98,46 @@
     }
   ],
   "colors": [
-    { "en": "Natural kraft", "zh": "本色", "swatch": "#be9b70" },
-    { "en": "White", "zh": "白色", "swatch": "#ffffff" },
-    { "en": "Dark brown", "zh": "深棕色", "swatch": "#4b352d" }
+    {
+      "en": "Natural kraft",
+      "zh": "本色",
+      "swatch": "#be9b70"
+    },
+    {
+      "en": "White",
+      "zh": "白色",
+      "swatch": "#ffffff"
+    },
+    {
+      "en": "Dark brown",
+      "zh": "深棕色",
+      "swatch": "#4b352d"
+    }
   ],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
-  "seoTitle": { "en": "Straw-Hat Baking Cups", "zh": "草帽纸杯" },
+  "seoTitle": {
+    "en": "Straw-Hat Baking Cups | Junbeili",
+    "zh": "草帽纸杯｜俊焙利"
+  },
   "seoDescription": {
-    "en": "Straw-Hat Baking Cups made from greaseproof paper.",
-    "zh": "草帽纸杯，材质为 防油纸。"
+    "en": "The flared brim gives this cup its straw-hat outline. Account for the outer brim as well as the base when arranging several portions in a tray or box.",
+    "zh": "草帽纸杯向外展开的杯沿形成帽檐状轮廓。同盘或同盒摆多只时，除了量杯底，还要给外沿留出位置。"
   },
   "featured": false,
-  "order": 100
+  "order": 100,
+  "buyerPoints": [
+    {
+      "en": "Material: Greaseproof paper, 80 g/m².",
+      "zh": "材料：防油纸，80 g/m²。"
+    },
+    {
+      "en": "Base diameter: 45 mm.",
+      "zh": "底径：45 mm。"
+    },
+    {
+      "en": "Colors include Natural kraft, White, Dark brown.",
+      "zh": "颜色可选本色、白色、深棕色。"
+    }
+  ]
 }

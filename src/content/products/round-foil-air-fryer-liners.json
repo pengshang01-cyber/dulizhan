@@ -7,8 +7,8 @@
     "zh": "圆形铝箔空气炸锅纸"
   },
   "summary": {
-    "en": "Round Foil-Laminated Air Fryer Liners made from foil-laminated paper.",
-    "zh": "圆形铝箔空气炸锅纸，材质为 铝箔复合纸。"
+    "en": "The round foil-laminated liner is an option for a matching round air-fryer basket. Measure the base and check that the appliance instructions allow this liner material.",
+    "zh": "圆形铝箔空气炸锅纸可与相配的圆篮配用。量好底径后，请先核对电器说明是否适用这种材料。"
   },
   "images": [
     {
@@ -26,23 +26,38 @@
       }
     }
   ],
-  "material": { "en": "Foil-laminated paper", "zh": "铝箔复合纸" },
+  "material": {
+    "en": "Foil-laminated paper",
+    "zh": "铝箔复合纸"
+  },
   "gsm": 90,
   "sizes": [
     {
-      "name": { "en": "6 in", "zh": "6 英寸" },
+      "name": {
+        "en": "6 in",
+        "zh": "6 英寸"
+      },
       "baseDiameterMm": 160,
       "heightMm": 45,
       "shape": "round"
     },
     {
-      "name": { "en": "8 in", "zh": "8 英寸" },
+      "name": {
+        "en": "8 in",
+        "zh": "8 英寸"
+      },
       "baseDiameterMm": 200,
       "heightMm": 45,
       "shape": "round"
     }
   ],
-  "colors": [{ "en": "Silver", "zh": "银色", "swatch": "#c0c5ca" }],
+  "colors": [
+    {
+      "en": "Silver",
+      "zh": "银色",
+      "swatch": "#c0c5ca"
+    }
+  ],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
   "packagingDetails": {
@@ -50,13 +65,27 @@
     "zh": "6 英寸 — 包装 50 个/包 × 120 包\n8 英寸 — 包装 50 个/包 × 60 包"
   },
   "seoTitle": {
-    "en": "Round Foil-Laminated Air Fryer Liners",
-    "zh": "圆形铝箔空气炸锅纸"
+    "en": "Round Foil-Laminated Air Fryer Liners | Junbeili",
+    "zh": "圆形铝箔空气炸锅纸｜俊焙利"
   },
   "seoDescription": {
-    "en": "Round Foil-Laminated Air Fryer Liners made from foil-laminated paper.",
-    "zh": "圆形铝箔空气炸锅纸，材质为 铝箔复合纸。"
+    "en": "The round foil-laminated liner is an option for a matching round air-fryer basket.",
+    "zh": "圆形铝箔空气炸锅纸可与相配的圆篮配用。量好底径后，请先核对电器说明是否适用这种材料。"
   },
   "featured": false,
-  "order": 71
+  "order": 71,
+  "buyerPoints": [
+    {
+      "en": "Material: Foil-laminated paper, 90 g/m².",
+      "zh": "材料：铝箔复合纸，90 g/m²。"
+    },
+    {
+      "en": "Base diameter: 160–200 mm.",
+      "zh": "底径：160–200 mm。"
+    },
+    {
+      "en": "Colors include Silver.",
+      "zh": "颜色可选银色。"
+    }
+  ]
 }

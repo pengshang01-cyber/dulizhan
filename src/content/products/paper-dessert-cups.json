@@ -2,10 +2,13 @@
   "sku": "TODO_SKU_PAPER_DESSERT_CUPS",
   "slug": "paper-dessert-cups",
   "category": "tulip-shaped-baking-cups.json",
-  "title": { "en": "Paper Dessert Cups", "zh": "纸质甜品杯" },
+  "title": {
+    "en": "Paper Dessert Cups",
+    "zh": "纸质甜品杯"
+  },
   "summary": {
-    "en": "Paper Dessert Cups made from PE-coated cupstock.",
-    "zh": "纸质甜品杯，材质为 PE 淋膜口杯纸。"
+    "en": "Use a paper dessert cup to portion a spooned dessert for the counter or display case. Compare the size of the portion with the cup opening, and check the matching lid if a cover is needed.",
+    "zh": "甜品纸杯可分装用勺取食的点心，适合柜台陈列。按一份甜点的大小选杯口，需要加盖时再核对配套盖。"
   },
   "images": [
     {
@@ -47,34 +50,55 @@
       "scene": "display"
     }
   ],
-  "material": { "en": "PE-coated cupstock", "zh": "PE 淋膜口杯纸" },
+  "material": {
+    "en": "PE-coated cupstock",
+    "zh": "PE 淋膜口杯纸"
+  },
   "gsm": 210,
   "sizes": [
     {
-      "name": { "en": "65", "zh": "65" },
+      "name": {
+        "en": "65",
+        "zh": "65"
+      },
       "baseDiameterMm": 55,
       "heightMm": 40,
       "topDiameterMm": 65,
       "shape": "round"
     },
     {
-      "name": { "en": "75", "zh": "75" },
+      "name": {
+        "en": "75",
+        "zh": "75"
+      },
       "baseDiameterMm": 60,
       "heightMm": 50,
       "topDiameterMm": 75,
       "shape": "round"
     },
     {
-      "name": { "en": "85", "zh": "85" },
+      "name": {
+        "en": "85",
+        "zh": "85"
+      },
       "baseDiameterMm": 75,
       "heightMm": 50,
       "topDiameterMm": 85,
       "shape": "round",
-      "material": { "en": "PE-coated cupstock", "zh": "PE 淋膜口杯纸" },
+      "material": {
+        "en": "PE-coated cupstock",
+        "zh": "PE 淋膜口杯纸"
+      },
       "packages": [
         {
-          "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
-          "cartonLoading": { "en": "50 pcs × 20 packs", "zh": "50 只 × 20 条" },
+          "packaging": {
+            "en": "50 pcs / OPP bag",
+            "zh": "50 只 / OPP 袋"
+          },
+          "cartonLoading": {
+            "en": "50 pcs × 20 packs",
+            "zh": "50 只 × 20 条"
+          },
           "packWeight": "226 g",
           "packSize": "17.5 × 20 × 8.5 cm",
           "cartonWeight": "5.3 kg",
@@ -86,10 +110,16 @@
         "shape": "round",
         "baseDiameterMm": 88,
         "heightMm": 25,
-        "material": { "en": "PET", "zh": "PET" },
+        "material": {
+          "en": "PET",
+          "zh": "PET"
+        },
         "packages": [
           {
-            "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
+            "packaging": {
+              "en": "50 pcs / OPP bag",
+              "zh": "50 只 / OPP 袋"
+            },
             "cartonLoading": {
               "en": "50 pcs × 60 packs",
               "zh": "50 只 × 60 条"
@@ -104,7 +134,10 @@
       "paperWeight": 210
     },
     {
-      "name": { "en": "95", "zh": "95" },
+      "name": {
+        "en": "95",
+        "zh": "95"
+      },
       "baseDiameterMm": 80,
       "heightMm": 55,
       "topDiameterMm": 95,
@@ -112,12 +145,36 @@
     }
   ],
   "colors": [
-    { "en": "White", "zh": "白色", "swatch": "#ffffff" },
-    { "en": "Natural kraft", "zh": "本色", "swatch": "#be9b70" },
-    { "en": "Yellow gingham", "zh": "黄格", "swatch": "#d1b84e" },
-    { "en": "Pink gingham", "zh": "粉格", "swatch": "#d78caa" },
-    { "en": "Blue gingham", "zh": "蓝格", "swatch": "#7fbccb" },
-    { "en": "Green gingham", "zh": "绿格", "swatch": "#8ebd75" }
+    {
+      "en": "White",
+      "zh": "白色",
+      "swatch": "#ffffff"
+    },
+    {
+      "en": "Natural kraft",
+      "zh": "本色",
+      "swatch": "#be9b70"
+    },
+    {
+      "en": "Yellow gingham",
+      "zh": "黄格",
+      "swatch": "#d1b84e"
+    },
+    {
+      "en": "Pink gingham",
+      "zh": "粉格",
+      "swatch": "#d78caa"
+    },
+    {
+      "en": "Blue gingham",
+      "zh": "蓝格",
+      "swatch": "#7fbccb"
+    },
+    {
+      "en": "Green gingham",
+      "zh": "绿格",
+      "swatch": "#8ebd75"
+    }
   ],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
@@ -125,11 +182,28 @@
     "en": "65 — 50 pcs/pack × 40 packs\n75 — 50 pcs/pack × 40 packs\n95 — 50 pcs/pack × 20 packs",
     "zh": "65 — 包装 50 个/包 × 40 包\n75 — 包装 50 个/包 × 40 包\n95 — 包装 50 个/包 × 20 包"
   },
-  "seoTitle": { "en": "Paper Dessert Cups", "zh": "纸质甜品杯" },
+  "seoTitle": {
+    "en": "Paper Dessert Cups | Junbeili",
+    "zh": "纸质甜品杯｜俊焙利"
+  },
   "seoDescription": {
-    "en": "Paper Dessert Cups made from PE-coated cupstock.",
-    "zh": "纸质甜品杯，材质为 PE 淋膜口杯纸。"
+    "en": "Use a paper dessert cup to portion a spooned dessert for the counter or display case.",
+    "zh": "甜品纸杯可分装用勺取食的点心，适合柜台陈列。按一份甜点的大小选杯口，需要加盖时再核对配套盖。"
   },
   "featured": false,
-  "order": 48
+  "order": 48,
+  "buyerPoints": [
+    {
+      "en": "Material: PE-coated cupstock, 210 g/m².",
+      "zh": "材料：PE 淋膜口杯纸，210 g/m²。"
+    },
+    {
+      "en": "Base diameter: 55–80 mm.",
+      "zh": "底径：55–80 mm。"
+    },
+    {
+      "en": "Colors include White, Natural kraft, Yellow gingham, Pink gingham, Blue gingham.",
+      "zh": "颜色可选白色、本色、黄格、粉格、蓝格。"
+    }
+  ]
 }

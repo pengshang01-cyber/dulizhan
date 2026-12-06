@@ -2,10 +2,13 @@
   "sku": "TODO_SKU_WINDOW_CAKE_BOXES",
   "slug": "window-cake-boxes",
   "category": "cake-boxes.json",
-  "title": { "en": "Window Cake Boxes", "zh": "开窗蛋糕盒" },
+  "title": {
+    "en": "Window Cake Boxes",
+    "zh": "开窗蛋糕盒"
+  },
   "summary": {
-    "en": "Window Cake Boxes made from paperboard.",
-    "zh": "开窗蛋糕盒，材质为 卡纸。"
+    "en": "A window shows the cake before the customer opens the box. Choose the pack format for the number of portions and check the height of icing or toppers under the window.",
+    "zh": "开窗蛋糕盒让顾客在开盒前就能看到糕点。先按装几只选盒，再核对糖霜或装饰物与开窗盒顶之间的空隙。"
   },
   "images": [
     {
@@ -54,11 +57,17 @@
       "scene": "display"
     }
   ],
-  "material": { "en": "Paperboard", "zh": "卡纸" },
+  "material": {
+    "en": "Paperboard",
+    "zh": "卡纸"
+  },
   "gsm": "300–350",
   "sizes": [
     {
-      "name": { "en": "1-count", "zh": "1 粒装" },
+      "name": {
+        "en": "1-count",
+        "zh": "1 粒装"
+      },
       "heightMm": 65,
       "shape": "rectangular",
       "length": 100,
@@ -67,7 +76,10 @@
       "widthUnit": "mm"
     },
     {
-      "name": { "en": "2-count", "zh": "2 粒装" },
+      "name": {
+        "en": "2-count",
+        "zh": "2 粒装"
+      },
       "heightMm": 75,
       "shape": "rectangular",
       "length": 160,
@@ -76,7 +88,10 @@
       "widthUnit": "mm"
     },
     {
-      "name": { "en": "4-count", "zh": "4 粒装" },
+      "name": {
+        "en": "4-count",
+        "zh": "4 粒装"
+      },
       "heightMm": 75,
       "shape": "rectangular",
       "length": 160,
@@ -85,7 +100,10 @@
       "widthUnit": "mm"
     },
     {
-      "name": { "en": "6-count", "zh": "6 粒装" },
+      "name": {
+        "en": "6-count",
+        "zh": "6 粒装"
+      },
       "heightMm": 75,
       "shape": "rectangular",
       "length": 240,
@@ -94,7 +112,10 @@
       "widthUnit": "mm"
     },
     {
-      "name": { "en": "12-count", "zh": "12 粒装" },
+      "name": {
+        "en": "12-count",
+        "zh": "12 粒装"
+      },
       "heightMm": 90,
       "shape": "rectangular",
       "length": 320,
@@ -104,17 +125,45 @@
     }
   ],
   "colors": [
-    { "en": "White", "zh": "白色", "swatch": "#ffffff" },
-    { "en": "Natural kraft", "zh": "本色", "swatch": "#be9b70" }
+    {
+      "en": "White",
+      "zh": "白色",
+      "swatch": "#ffffff"
+    },
+    {
+      "en": "Natural kraft",
+      "zh": "本色",
+      "swatch": "#be9b70"
+    }
   ],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
-  "packaging": { "en": "100 pcs", "zh": "100 个" },
-  "seoTitle": { "en": "Window Cake Boxes", "zh": "开窗蛋糕盒" },
+  "packaging": {
+    "en": "100 pcs",
+    "zh": "100 个"
+  },
+  "seoTitle": {
+    "en": "Window Cake Boxes | Junbeili",
+    "zh": "开窗蛋糕盒｜俊焙利"
+  },
   "seoDescription": {
-    "en": "Window Cake Boxes made from paperboard.",
-    "zh": "开窗蛋糕盒，材质为 卡纸。"
+    "en": "A window shows the cake before the customer opens the box.",
+    "zh": "开窗蛋糕盒让顾客在开盒前就能看到糕点。先按装几只选盒，再核对糖霜或装饰物与开窗盒顶之间的空隙。"
   },
   "featured": false,
-  "order": 41
+  "order": 41,
+  "buyerPoints": [
+    {
+      "en": "Material: Paperboard.",
+      "zh": "材料：卡纸。"
+    },
+    {
+      "en": "Height: 65–90 mm.",
+      "zh": "成形高度：65–90 mm。"
+    },
+    {
+      "en": "Colors include White, Natural kraft.",
+      "zh": "颜色可选白色、本色。"
+    }
+  ]
 }

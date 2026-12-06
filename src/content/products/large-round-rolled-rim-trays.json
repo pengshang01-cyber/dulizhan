@@ -2,10 +2,13 @@
   "sku": "TODO_SKU_LARGE_ROUND_ROLLED_RIM_TRAYS",
   "slug": "large-round-rolled-rim-trays",
   "category": "rolled-rim-baking-cups.json",
-  "title": { "en": "Large Round Rolled-Rim Trays", "zh": "大圆盘卷口杯" },
+  "title": {
+    "en": "Large Round Rolled-Rim Trays",
+    "zh": "大圆盘卷口杯"
+  },
   "summary": {
-    "en": "Large Round Rolled-Rim Trays made from PET-coated paper.",
-    "zh": "大圆盘卷口杯，材质为 PET 淋膜纸。"
+    "en": "A broad round base and rolled edge frame a low cake for counter display. Use the tray's outside dimensions when choosing a board or box for the finished portion.",
+    "zh": "大圆盘卷口杯用宽圆盘底和卷边承托较扁的糕点。要配底板或外盒时，按纸盘外部尺寸留位。"
   },
   "images": [
     {
@@ -46,20 +49,35 @@
       "scene": "closeup"
     }
   ],
-  "material": { "en": "PET-coated paper", "zh": "PET 淋膜纸" },
+  "material": {
+    "en": "PET-coated paper",
+    "zh": "PET 淋膜纸"
+  },
   "gsm": 110,
   "sizes": [
     {
-      "name": { "en": "155×35 mm", "zh": "155×35 mm" },
+      "name": {
+        "en": "155×35 mm",
+        "zh": "155×35 mm"
+      },
       "baseDiameterMm": 155,
       "heightMm": 35,
       "shape": "round",
-      "material": { "en": "PET-coated paper", "zh": "PET 淋膜纸" },
+      "material": {
+        "en": "PET-coated paper",
+        "zh": "PET 淋膜纸"
+      },
       "unitWeight": "4.7 g",
       "packages": [
         {
-          "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
-          "cartonLoading": { "en": "50 pcs × 24 packs", "zh": "50 只 × 24 条" },
+          "packaging": {
+            "en": "50 pcs / OPP bag",
+            "zh": "50 只 / OPP 袋"
+          },
+          "cartonLoading": {
+            "en": "50 pcs × 24 packs",
+            "zh": "50 只 × 24 条"
+          },
           "packWeight": "235 g",
           "packSize": "17.5 × 17.5 × 17 cm",
           "cartonWeight": "4.6 kg",
@@ -70,14 +88,37 @@
       "paperWeight": 110
     }
   ],
-  "colors": [{ "en": "Natural kraft", "zh": "本色", "swatch": "#be9b70" }],
+  "colors": [
+    {
+      "en": "Natural kraft",
+      "zh": "本色",
+      "swatch": "#be9b70"
+    }
+  ],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
-  "seoTitle": { "en": "Large Round Rolled-Rim Trays", "zh": "大圆盘卷口杯" },
+  "seoTitle": {
+    "en": "Large Round Rolled-Rim Trays | Junbeili",
+    "zh": "大圆盘卷口杯｜俊焙利"
+  },
   "seoDescription": {
-    "en": "Large Round Rolled-Rim Trays made from PET-coated paper.",
-    "zh": "大圆盘卷口杯，材质为 PET 淋膜纸。"
+    "en": "A broad round base and rolled edge frame a low cake for counter display.",
+    "zh": "大圆盘卷口杯用宽圆盘底和卷边承托较扁的糕点。要配底板或外盒时，按纸盘外部尺寸留位。"
   },
   "featured": false,
-  "order": 33
+  "order": 33,
+  "buyerPoints": [
+    {
+      "en": "Material: PET-coated paper, 110 g/m².",
+      "zh": "材料：PET 淋膜纸，110 g/m²。"
+    },
+    {
+      "en": "Base diameter: 155 mm.",
+      "zh": "底径：155 mm。"
+    },
+    {
+      "en": "Colors include Natural kraft.",
+      "zh": "颜色可选本色。"
+    }
+  ]
 }

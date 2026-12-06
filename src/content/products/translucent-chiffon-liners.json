@@ -2,10 +2,13 @@
   "sku": "TODO_SKU_TRANSLUCENT_CHIFFON_LINERS",
   "slug": "translucent-chiffon-liners",
   "category": "cupcake-liners.json",
-  "title": { "en": "Translucent Chiffon Cake Liners", "zh": "半透明雪芳杯" },
+  "title": {
+    "en": "Translucent Chiffon Cake Liners",
+    "zh": "半透明雪芳杯"
+  },
   "summary": {
-    "en": "Translucent Chiffon Cake Liners made from translucent paper.",
-    "zh": "半透明雪芳杯，材质为 半透明纸。"
+    "en": "These translucent chiffon liners leave the side of an individual cake partly visible through the paper. Choose the liner size for the cake and check the overall height in the serving box.",
+    "zh": "半透明雪芳杯能透出单份蛋糕侧面的一部分。按蛋糕挑好纸托后，再核对连杯装入展示盒的总高度。"
   },
   "images": [
     {
@@ -23,36 +26,88 @@
       }
     }
   ],
-  "material": { "en": "Translucent paper", "zh": "半透明纸" },
+  "material": {
+    "en": "Translucent paper",
+    "zh": "半透明纸"
+  },
   "gsm": 24,
   "sizes": [
     {
-      "name": { "en": "100 × 50 mm", "zh": "100 × 50 mm" },
+      "name": {
+        "en": "100 × 50 mm",
+        "zh": "100 × 50 mm"
+      },
       "shape": "rectangular",
       "baseLengthMm": 100,
       "baseWidthMm": 50,
       "heightMm": 35,
-      "material": { "en": "Translucent paper", "zh": "半透明纸" },
+      "material": {
+        "en": "Translucent paper",
+        "zh": "半透明纸"
+      },
       "packages": [
-        { "cartonLoading": { "en": "5 packs", "zh": "5 条" } },
-        { "cartonLoading": { "en": "30 packs", "zh": "30 条" } }
+        {
+          "cartonLoading": {
+            "en": "5 packs",
+            "zh": "5 条"
+          }
+        },
+        {
+          "cartonLoading": {
+            "en": "30 packs",
+            "zh": "30 条"
+          }
+        }
       ],
       "hasLid": false,
       "paperWeight": 24
     }
   ],
   "colors": [
-    { "en": "White", "zh": "白色", "swatch": "#ffffff" },
-    { "en": "Orange", "zh": "橙色", "swatch": "#d78232" },
-    { "en": "Dark brown", "zh": "深棕色", "swatch": "#4b352d" }
+    {
+      "en": "White",
+      "zh": "白色",
+      "swatch": "#ffffff"
+    },
+    {
+      "en": "Orange",
+      "zh": "橙色",
+      "swatch": "#d78232"
+    },
+    {
+      "en": "Dark brown",
+      "zh": "深棕色",
+      "swatch": "#4b352d"
+    }
   ],
   "patterns": [],
   "customizable": true,
-  "seoTitle": { "en": "Translucent Chiffon Cake Liners", "zh": "半透明雪芳杯" },
+  "seoTitle": {
+    "en": "Translucent Chiffon Cake Liners | Junbeili",
+    "zh": "半透明雪芳杯｜俊焙利"
+  },
   "seoDescription": {
-    "en": "Translucent Chiffon Cake Liners made from translucent paper.",
-    "zh": "半透明雪芳杯，材质为 半透明纸。"
+    "en": "These translucent chiffon liners leave the side of an individual cake partly visible through the paper.",
+    "zh": "半透明雪芳杯能透出单份蛋糕侧面的一部分。按蛋糕挑好纸托后，再核对连杯装入展示盒的总高度。"
   },
   "featured": false,
-  "order": 11
+  "order": 11,
+  "buyerPoints": [
+    {
+      "en": "Material: Translucent paper, 24 g/m².",
+      "zh": "材料：半透明纸，24 g/m²。"
+    },
+    {
+      "en": "Base length: 100 mm.",
+      "zh": "底部长：100 mm。"
+    },
+    {
+      "en": "Colors include White, Orange, Dark brown.",
+      "zh": "颜色可选白色、橙色、深棕色。"
+    },
+    {
+      "en": "Customization is available. Include your size and design requirements when requesting a quote.",
+      "zh": "可定制。询价时请写明所需规格和设计要求。"
+    }
+  ]
 }

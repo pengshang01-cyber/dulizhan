@@ -2,12 +2,18 @@
   "sku": "TODO_SKU_MOUSSE_SQUARE_DESSERT_TRAYS",
   "slug": "mousse-square-dessert-trays",
   "category": "muffin-molded-cups.json",
-  "title": { "en": "Square Mousse Trays", "zh": "方形慕斯托" },
-  "summary": {
-    "en": "Square Mousse Trays made from PET-laminated cupstock.",
-    "zh": "方形慕斯托，材质为 口杯纸加 PET 覆膜。"
+  "title": {
+    "en": "Square Mousse Trays",
+    "zh": "方形慕斯托"
   },
-  "material": { "en": "PET-laminated cupstock", "zh": "口杯纸加 PET 覆膜" },
+  "summary": {
+    "en": "A square base gives a mousse portion a straight outline for counter presentation. Check the pastry against the flat base before choosing the matching outer packaging.",
+    "zh": "方形慕斯托适合展示边线整齐的单份慕斯。先核对点心平底能放进托面，再选外包装。"
+  },
+  "material": {
+    "en": "PET-laminated cupstock",
+    "zh": "口杯纸加 PET 覆膜"
+  },
   "gsm": 210,
   "images": [
     {
@@ -24,7 +30,10 @@
       "baseLengthMm": 70,
       "baseWidthMm": 70,
       "heightMm": 27.5,
-      "material": { "en": "PET-laminated cupstock", "zh": "口杯纸加 PET 覆膜" },
+      "material": {
+        "en": "PET-laminated cupstock",
+        "zh": "口杯纸加 PET 覆膜"
+      },
       "packages": [
         {
           "packaging": {
@@ -38,18 +47,44 @@
         }
       ],
       "hasLid": false,
-      "name": { "en": "70 × 70 mm", "zh": "70 × 70 mm" },
+      "name": {
+        "en": "70 × 70 mm",
+        "zh": "70 × 70 mm"
+      },
       "paperWeight": 210
     }
   ],
-  "colors": [{ "en": "Brown stripe", "zh": "棕色条纹", "swatch": "#825f4f" }],
+  "colors": [
+    {
+      "en": "Brown stripe",
+      "zh": "棕色条纹",
+      "swatch": "#825f4f"
+    }
+  ],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
-  "seoTitle": { "en": "Square Mousse Trays", "zh": "方形慕斯托" },
+  "seoTitle": {
+    "en": "Square Mousse Trays | Junbeili",
+    "zh": "方形慕斯托｜俊焙利"
+  },
   "seoDescription": {
-    "en": "Square Mousse Trays made from PET-laminated cupstock.",
-    "zh": "方形慕斯托，材质为 口杯纸加 PET 覆膜。"
+    "en": "A square base gives a mousse portion a straight outline for counter presentation.",
+    "zh": "方形慕斯托适合展示边线整齐的单份慕斯。先核对点心平底能放进托面，再选外包装。"
   },
   "featured": false,
-  "order": 122
+  "order": 122,
+  "buyerPoints": [
+    {
+      "en": "Material: PET-laminated cupstock, 210 g/m².",
+      "zh": "材料：口杯纸加 PET 覆膜，210 g/m²。"
+    },
+    {
+      "en": "Base length: 70 mm.",
+      "zh": "底部长：70 mm。"
+    },
+    {
+      "en": "Colors include Brown stripe.",
+      "zh": "颜色可选棕色条纹。"
+    }
+  ]
 }

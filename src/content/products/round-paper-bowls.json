@@ -2,10 +2,13 @@
   "sku": "TODO_SKU_ROUND_PAPER_BOWLS",
   "slug": "round-paper-bowls",
   "category": "paper-bowls-trays.json",
-  "title": { "en": "Round Paper Bowls", "zh": "圆形纸碗" },
+  "title": {
+    "en": "Round Paper Bowls",
+    "zh": "圆形纸碗"
+  },
   "summary": {
-    "en": "Round Paper Bowls made from PE-coated cupstock.",
-    "zh": "圆形纸碗，材质为 PE 淋膜口杯纸。"
+    "en": "A round paper bowl suits a spooned dessert or salad served as an individual portion. Use the listed size together with a sample portion to choose the presentation you want.",
+    "zh": "圆形纸碗适合分装甜品或沙拉。选择尺寸时可以装入一份实际食物，看看碗口留量和陈列效果。"
   },
   "images": [
     {
@@ -30,84 +33,147 @@
       }
     }
   ],
-  "material": { "en": "PE-coated cupstock", "zh": "PE 淋膜口杯纸" },
+  "material": {
+    "en": "PE-coated cupstock",
+    "zh": "PE 淋膜口杯纸"
+  },
   "gsm": 260,
   "sizes": [
     {
-      "name": { "en": "4 in", "zh": "4 英寸" },
+      "name": {
+        "en": "4 in",
+        "zh": "4 英寸"
+      },
       "baseDiameterMm": 93,
       "heightMm": 60,
       "topDiameterMm": 110,
       "shape": "round",
-      "material": { "en": "PE-coated cupstock", "zh": "PE 淋膜口杯纸" },
+      "material": {
+        "en": "PE-coated cupstock",
+        "zh": "PE 淋膜口杯纸"
+      },
       "packages": [
         {
-          "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
-          "cartonLoading": { "en": "50 pcs × 10 packs", "zh": "50 只 × 10 条" }
+          "packaging": {
+            "en": "50 pcs / OPP bag",
+            "zh": "50 只 / OPP 袋"
+          },
+          "cartonLoading": {
+            "en": "50 pcs × 10 packs",
+            "zh": "50 只 × 10 条"
+          }
         }
       ],
       "hasLid": true,
       "paperWeight": 260
     },
     {
-      "name": { "en": "5 in", "zh": "5 英寸" },
+      "name": {
+        "en": "5 in",
+        "zh": "5 英寸"
+      },
       "baseDiameterMm": 126,
       "heightMm": 61,
       "topDiameterMm": 150,
       "shape": "round",
-      "material": { "en": "PE-coated cupstock", "zh": "PE 淋膜口杯纸" },
+      "material": {
+        "en": "PE-coated cupstock",
+        "zh": "PE 淋膜口杯纸"
+      },
       "packages": [
         {
-          "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
-          "cartonLoading": { "en": "50 pcs × 6 packs", "zh": "50 只 × 6 条" }
+          "packaging": {
+            "en": "50 pcs / OPP bag",
+            "zh": "50 只 / OPP 袋"
+          },
+          "cartonLoading": {
+            "en": "50 pcs × 6 packs",
+            "zh": "50 只 × 6 条"
+          }
         }
       ],
       "hasLid": true,
       "paperWeight": 260
     },
     {
-      "name": { "en": "6 in", "zh": "6 英寸" },
+      "name": {
+        "en": "6 in",
+        "zh": "6 英寸"
+      },
       "baseDiameterMm": 145,
       "heightMm": 65,
       "topDiameterMm": 165,
       "shape": "round",
-      "material": { "en": "PE-coated cupstock", "zh": "PE 淋膜口杯纸" },
+      "material": {
+        "en": "PE-coated cupstock",
+        "zh": "PE 淋膜口杯纸"
+      },
       "packages": [
         {
-          "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
-          "cartonLoading": { "en": "50 pcs × 6 packs", "zh": "50 只 × 6 条" }
+          "packaging": {
+            "en": "50 pcs / OPP bag",
+            "zh": "50 只 / OPP 袋"
+          },
+          "cartonLoading": {
+            "en": "50 pcs × 6 packs",
+            "zh": "50 只 × 6 条"
+          }
         }
       ],
       "hasLid": true,
       "paperWeight": 260
     },
     {
-      "name": { "en": "7 in", "zh": "7 英寸" },
+      "name": {
+        "en": "7 in",
+        "zh": "7 英寸"
+      },
       "baseDiameterMm": 160,
       "heightMm": 70,
       "topDiameterMm": 185,
       "shape": "round",
-      "material": { "en": "PE-coated cupstock", "zh": "PE 淋膜口杯纸" },
+      "material": {
+        "en": "PE-coated cupstock",
+        "zh": "PE 淋膜口杯纸"
+      },
       "packages": [
         {
-          "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
-          "cartonLoading": { "en": "50 pcs × 6 packs", "zh": "50 只 × 6 条" }
+          "packaging": {
+            "en": "50 pcs / OPP bag",
+            "zh": "50 只 / OPP 袋"
+          },
+          "cartonLoading": {
+            "en": "50 pcs × 6 packs",
+            "zh": "50 只 × 6 条"
+          }
         }
       ],
       "hasLid": true,
       "paperWeight": 260
     },
     {
-      "name": { "en": "8 in", "zh": "8 英寸" },
+      "name": {
+        "en": "8 in",
+        "zh": "8 英寸"
+      },
       "baseDiameterMm": 180,
       "heightMm": 61,
       "topDiameterMm": 205,
       "shape": "round",
-      "material": { "en": "PE-coated cupstock", "zh": "PE 淋膜口杯纸" },
+      "material": {
+        "en": "PE-coated cupstock",
+        "zh": "PE 淋膜口杯纸"
+      },
       "packages": [
         {
-          "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
-          "cartonLoading": { "en": "50 pcs × 6 packs", "zh": "50 只 × 6 条" }
+          "packaging": {
+            "en": "50 pcs / OPP bag",
+            "zh": "50 只 / OPP 袋"
+          },
+          "cartonLoading": {
+            "en": "50 pcs × 6 packs",
+            "zh": "50 只 × 6 条"
+          }
         }
       ],
       "hasLid": true,
@@ -115,16 +181,41 @@
     }
   ],
   "colors": [
-    { "en": "White", "zh": "白色", "swatch": "#ffffff" },
-    { "en": "Natural kraft", "zh": "本色", "swatch": "#be9b70" }
+    {
+      "en": "White",
+      "zh": "白色",
+      "swatch": "#ffffff"
+    },
+    {
+      "en": "Natural kraft",
+      "zh": "本色",
+      "swatch": "#be9b70"
+    }
   ],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
-  "seoTitle": { "en": "Round Paper Bowls", "zh": "圆形纸碗" },
+  "seoTitle": {
+    "en": "Round Paper Bowls | Junbeili",
+    "zh": "圆形纸碗｜俊焙利"
+  },
   "seoDescription": {
-    "en": "Round Paper Bowls made from PE-coated cupstock.",
-    "zh": "圆形纸碗，材质为 PE 淋膜口杯纸。"
+    "en": "A round paper bowl suits a spooned dessert or salad served as an individual portion.",
+    "zh": "圆形纸碗适合分装甜品或沙拉。选择尺寸时可以装入一份实际食物，看看碗口留量和陈列效果。"
   },
   "featured": false,
-  "order": 32
+  "order": 32,
+  "buyerPoints": [
+    {
+      "en": "Material: PE-coated cupstock, 260 g/m².",
+      "zh": "材料：PE 淋膜口杯纸，260 g/m²。"
+    },
+    {
+      "en": "Base diameter: 93–180 mm.",
+      "zh": "底径：93–180 mm。"
+    },
+    {
+      "en": "Colors include White, Natural kraft.",
+      "zh": "颜色可选白色、本色。"
+    }
+  ]
 }

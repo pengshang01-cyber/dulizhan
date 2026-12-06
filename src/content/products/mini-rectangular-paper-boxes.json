@@ -2,10 +2,13 @@
   "sku": "TODO_SKU_MINI_RECTANGULAR_PAPER_BOXES",
   "slug": "mini-rectangular-paper-boxes",
   "category": "cake-boxes.json",
-  "title": { "en": "Mini Rectangular Paper Cake Boxes", "zh": "迷你长方纸盒" },
+  "title": {
+    "en": "Mini Rectangular Paper Cake Boxes",
+    "zh": "迷你长方纸盒"
+  },
   "summary": {
-    "en": "Mini Rectangular Paper Cake Boxes made from PE-coated bamboo-pulp or kraft paper.",
-    "zh": "迷你长方纸盒，材质为 竹浆 / 牛皮 PE 淋膜纸。"
+    "en": "Choose the mini rectangular box for a small portion with a longer footprint. Compare the base of the food or its liner with the box before planning several portions side by side.",
+    "zh": "迷你长方纸盒适合占位狭长的小份食品。需要并排装入几件时，先用食物或纸托的底部尺寸排一排。"
   },
   "images": [
     {
@@ -54,7 +57,10 @@
   "gsm": 230,
   "sizes": [
     {
-      "name": { "en": "Mini", "zh": "迷你" },
+      "name": {
+        "en": "Mini",
+        "zh": "迷你"
+      },
       "heightMm": 40,
       "shape": "rectangular",
       "baseLengthMm": 80,
@@ -68,8 +74,14 @@
       "unitWeight": "4.5 g",
       "packages": [
         {
-          "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
-          "cartonLoading": { "en": "50 pcs × 60 packs", "zh": "50 只 × 60 条" },
+          "packaging": {
+            "en": "50 pcs / OPP bag",
+            "zh": "50 只 / OPP 袋"
+          },
+          "cartonLoading": {
+            "en": "50 pcs × 60 packs",
+            "zh": "50 只 × 60 条"
+          },
           "cartonWeight": "14.2 kg",
           "cartonSpec": "55 × 45 × 41.5"
         }
@@ -78,17 +90,37 @@
       "paperWeight": 230
     }
   ],
-  "colors": [{ "en": "Natural kraft", "zh": "本色", "swatch": "#be9b70" }],
+  "colors": [
+    {
+      "en": "Natural kraft",
+      "zh": "本色",
+      "swatch": "#be9b70"
+    }
+  ],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
   "seoTitle": {
-    "en": "Mini Rectangular Paper Cake Boxes",
-    "zh": "迷你长方纸盒"
+    "en": "Mini Rectangular Paper Cake Boxes | Junbeili",
+    "zh": "迷你长方纸盒｜俊焙利"
   },
   "seoDescription": {
-    "en": "Mini Rectangular Paper Cake Boxes made from PE-coated bamboo-pulp or kraft paper.",
-    "zh": "迷你长方纸盒，材质为 竹浆 / 牛皮 PE 淋膜纸。"
+    "en": "Choose the mini rectangular box for a small portion with a longer footprint.",
+    "zh": "迷你长方纸盒适合占位狭长的小份食品。需要并排装入几件时，先用食物或纸托的底部尺寸排一排。"
   },
   "featured": false,
-  "order": 92
+  "order": 92,
+  "buyerPoints": [
+    {
+      "en": "Material: PE-coated bamboo-pulp or kraft paper, 230 g/m².",
+      "zh": "材料：竹浆 / 牛皮 PE 淋膜纸，230 g/m²。"
+    },
+    {
+      "en": "Base length: 80 mm.",
+      "zh": "底部长：80 mm。"
+    },
+    {
+      "en": "Colors include Natural kraft.",
+      "zh": "颜色可选本色。"
+    }
+  ]
 }

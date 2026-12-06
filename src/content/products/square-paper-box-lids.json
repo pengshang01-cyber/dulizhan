@@ -2,10 +2,13 @@
   "sku": "TODO_SKU_SQUARE_PAPER_BOX_LIDS",
   "slug": "square-paper-box-lids",
   "category": "cake-boxes.json",
-  "title": { "en": "Square Paper Box Lids", "zh": "正方形纸盒盖" },
+  "title": {
+    "en": "Square Paper Box Lids",
+    "zh": "正方形纸盒盖"
+  },
   "summary": {
-    "en": "Square Paper Box Lids made from clear PET sheet.",
-    "zh": "正方形纸盒盖，材质为 PET 透明片（塑料）。"
+    "en": "The transparent top keeps a dessert visible in its matching square paper box. Check the box model before comparing lid dimensions because the fit is set by the rim.",
+    "zh": "方形纸盒盖为透明盖，合盖后也便于看见甜点。配盖时先认准盒身型号，再依据盒口核对盖边。"
   },
   "images": [
     {
@@ -47,20 +50,35 @@
       "scene": "display"
     }
   ],
-  "material": { "en": "Clear PET sheet", "zh": "PET 透明片（塑料）" },
+  "material": {
+    "en": "Clear PET sheet",
+    "zh": "PET 透明片（塑料）"
+  },
   "sizes": [
     {
-      "name": { "en": "Large", "zh": "大号" },
+      "name": {
+        "en": "Large",
+        "zh": "大号"
+      },
       "heightMm": 35,
       "shape": "rectangular",
       "baseLengthMm": 133,
       "baseWidthMm": 133,
-      "material": { "en": "Clear PET sheet", "zh": "PET 透明片（塑料）" },
+      "material": {
+        "en": "Clear PET sheet",
+        "zh": "PET 透明片（塑料）"
+      },
       "unitWeight": "8.5 g",
       "packages": [
         {
-          "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
-          "cartonLoading": { "en": "50 pcs × 20 packs", "zh": "50 只 × 20 条" },
+          "packaging": {
+            "en": "50 pcs / OPP bag",
+            "zh": "50 只 / OPP 袋"
+          },
+          "cartonLoading": {
+            "en": "50 pcs × 20 packs",
+            "zh": "50 只 × 20 条"
+          },
           "packWeight": "397 g",
           "packSize": "13.5 × 13.5 × 20 cm",
           "cartonWeight": "8.8 kg",
@@ -69,29 +87,64 @@
       ]
     },
     {
-      "name": { "en": "Mini", "zh": "迷你" },
+      "name": {
+        "en": "Mini",
+        "zh": "迷你"
+      },
       "shape": "rectangular",
       "baseLengthMm": 88,
       "baseWidthMm": 88,
       "heightMm": 25,
-      "material": { "en": "Clear PET sheet", "zh": "PET 透明片（塑料）" },
+      "material": {
+        "en": "Clear PET sheet",
+        "zh": "PET 透明片（塑料）"
+      },
       "unitWeight": "3.3 g",
       "packages": [
         {
-          "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
-          "cartonLoading": { "en": "50 pcs × 60 packs", "zh": "50 只 × 60 条" }
+          "packaging": {
+            "en": "50 pcs / OPP bag",
+            "zh": "50 只 / OPP 袋"
+          },
+          "cartonLoading": {
+            "en": "50 pcs × 60 packs",
+            "zh": "50 只 × 60 条"
+          }
         }
       ]
     }
   ],
-  "colors": [{ "en": "Clear", "zh": "透明", "swatch": "#edf3f3" }],
+  "colors": [
+    {
+      "en": "Clear",
+      "zh": "透明",
+      "swatch": "#edf3f3"
+    }
+  ],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
-  "seoTitle": { "en": "Square Paper Box Lids", "zh": "正方形纸盒盖" },
+  "seoTitle": {
+    "en": "Square Paper Box Lids | Junbeili",
+    "zh": "正方形纸盒盖｜俊焙利"
+  },
   "seoDescription": {
-    "en": "Square Paper Box Lids made from clear PET sheet.",
-    "zh": "正方形纸盒盖，材质为 PET 透明片（塑料）。"
+    "en": "The transparent top keeps a dessert visible in its matching square paper box.",
+    "zh": "方形纸盒盖为透明盖，合盖后也便于看见甜点。配盖时先认准盒身型号，再依据盒口核对盖边。"
   },
   "featured": false,
-  "order": 94
+  "order": 94,
+  "buyerPoints": [
+    {
+      "en": "Material: Clear PET sheet.",
+      "zh": "材料：PET 透明片（塑料）。"
+    },
+    {
+      "en": "Base length: 88–133 mm.",
+      "zh": "底部长：88–133 mm。"
+    },
+    {
+      "en": "Colors include Clear.",
+      "zh": "颜色可选透明。"
+    }
+  ]
 }
