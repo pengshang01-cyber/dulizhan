@@ -7,6 +7,7 @@ ROOT=Path(__file__).resolve().parents[2]
 TEMP=ROOT/"data-import/local/series"
 TAU=2*pi
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+from round_catalog_reference import PET, profile_for, appearance_for
 from folded_catalog_mesh import add_grain_uv, paper_grain, pleated_mesh
 
 def boundary(form,s,angle,rx,ry):
@@ -200,9 +201,16 @@ def build():
             folded=bool(v.get("pleatPlan") or v.get("photoModel"))
             if pleats_only and not folded:
                 continue
-            if folded not in material_sets:
-                material_sets[folded]=[material(rec,s,grain if folded else None) for s in ("outside","inside")]
-            mats=material_sets[folded]
+            reference = profile_for(v)
+            appearance = appearance_for(rec, reference)
+            material_key = (folded, appearance["outside"], appearance["inside"])
+            if material_key not in material_sets:
+                presentation = {**rec, "appearance": appearance}
+                material_sets[material_key] = [material(presentation, s, grain if folded else None)
+                                               for s in ("outside", "inside")]
+            mats = material_sets[material_key]
+            if rec["slug"] == PET and reference and reference.get("rimApparentMm"):
+                v = {**v, "modelRimDisplayMm": reference["rimApparentMm"]}
             metallic_lining=rec["appearance"]["insideMetallic"] and not rec["appearance"]["outsideMetallic"]
             if v.get("photoModel") and v["form"]=="triangle":
                 from m32_triangle import triangle_mesh
@@ -226,6 +234,10 @@ def build():
                 face.material_index=index
                 if folded:
                     face.use_smooth=face.index in smooth
+            if getattr(m, "paper_edges", None):
+                for edge in mesh.edges:
+                    if tuple(sorted(edge.vertices)) in m.paper_edges:
+                        edge.use_edge_sharp = True
             if folded:
                 add_grain_uv(mesh,v["modelMm"]["height"]/1000)
             dest=TEMP/"raw-models"/rec["slug"]/(v["id"]+".glb")
