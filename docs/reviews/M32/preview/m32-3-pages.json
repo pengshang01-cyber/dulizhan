@@ -1,0 +1,520 @@
+{
+  "site": "https://m31-all-3d-models-dulizhan.pengshang01.workers.dev",
+  "categories": [
+    {
+      "lang": "zh",
+      "width": 1440,
+      "cards": [
+        {
+          "slug": "pet-coated-round-cups",
+          "file": "/_astro/pet-coated-round-cups-white-m32.BEzBinp__Z25i9Lf.webp",
+          "alt": "PET 淋膜圆形纸杯（素白）产品图",
+          "loading": "lazy",
+          "responsiveChoices": 3
+        },
+        {
+          "slug": "pet-coated-triangular-cups",
+          "file": "/_astro/pet-coated-triangular-cups-brown-windmill-m32.JIv_W9Zc_ZTwcBv.webp",
+          "alt": "PET 淋膜三角形纸杯（棕色风车）产品图",
+          "loading": "lazy",
+          "responsiveChoices": 3
+        },
+        {
+          "slug": "pet-coated-square-cups",
+          "file": "/_astro/pet-coated-square-cups-green-white-flowers-m32.Cne7j_Yf_vB1B4.webp",
+          "alt": "PET 淋膜正方形纸杯（绿底白花）产品图",
+          "loading": "lazy",
+          "responsiveChoices": 3
+        },
+        {
+          "slug": "pet-coated-leaf-cups",
+          "file": "/_astro/pet-coated-leaf-cups-brown-windmill-m32.Pqa4sGdz_zOT8R.webp",
+          "alt": "PET 淋膜树叶形纸杯（棕色风车）产品图",
+          "loading": "lazy",
+          "responsiveChoices": 3
+        },
+        {
+          "slug": "pet-coated-boat-cups",
+          "file": "/_astro/pet-coated-boat-cups-large-windmill-m32.CSWOJjeZ_2pvh7l.webp",
+          "alt": "PET 淋膜船型纸杯（大风车）产品图",
+          "loading": "lazy",
+          "responsiveChoices": 3
+        },
+        {
+          "slug": "pet-coated-rectangular-cups",
+          "file": "/_astro/pet-coated-rectangular-cups-brown-windmill-m32.CEy-pTCu_Z25p2aB.webp",
+          "alt": "PET 淋膜长方形纸杯（棕色风车）产品图",
+          "loading": "lazy",
+          "responsiveChoices": 3
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "width": 1440,
+      "cards": [
+        {
+          "slug": "pet-coated-round-cups",
+          "file": "/_astro/pet-coated-round-cups-white-m32.BEzBinp__Z25i9Lf.webp",
+          "alt": "PET-Coated Round Baking Cups, plain white — product image",
+          "loading": "lazy",
+          "responsiveChoices": 3
+        },
+        {
+          "slug": "pet-coated-triangular-cups",
+          "file": "/_astro/pet-coated-triangular-cups-brown-windmill-m32.JIv_W9Zc_ZTwcBv.webp",
+          "alt": "PET-Coated Triangular Baking Cups, brown windmill print — product image",
+          "loading": "lazy",
+          "responsiveChoices": 3
+        },
+        {
+          "slug": "pet-coated-square-cups",
+          "file": "/_astro/pet-coated-square-cups-green-white-flowers-m32.Cne7j_Yf_vB1B4.webp",
+          "alt": "PET-Coated Square Baking Cups, green with white flowers — product image",
+          "loading": "lazy",
+          "responsiveChoices": 3
+        },
+        {
+          "slug": "pet-coated-leaf-cups",
+          "file": "/_astro/pet-coated-leaf-cups-brown-windmill-m32.Pqa4sGdz_zOT8R.webp",
+          "alt": "PET-Coated Leaf-Shaped Baking Cups, brown windmill print — product image",
+          "loading": "lazy",
+          "responsiveChoices": 3
+        },
+        {
+          "slug": "pet-coated-boat-cups",
+          "file": "/_astro/pet-coated-boat-cups-large-windmill-m32.CSWOJjeZ_2pvh7l.webp",
+          "alt": "PET-Coated Boat-Shaped Baking Cups, large windmill print — product image",
+          "loading": "lazy",
+          "responsiveChoices": 3
+        },
+        {
+          "slug": "pet-coated-rectangular-cups",
+          "file": "/_astro/pet-coated-rectangular-cups-brown-windmill-m32.CEy-pTCu_Z25p2aB.webp",
+          "alt": "PET-Coated Rectangular Baking Cups, brown windmill print — product image",
+          "loading": "lazy",
+          "responsiveChoices": 3
+        }
+      ]
+    },
+    {
+      "lang": "zh",
+      "width": 375,
+      "cards": [
+        {
+          "slug": "pet-coated-round-cups",
+          "file": "/_astro/pet-coated-round-cups-white-m32.BEzBinp__Z25i9Lf.webp",
+          "alt": "PET 淋膜圆形纸杯（素白）产品图",
+          "loading": "lazy",
+          "responsiveChoices": 3
+        },
+        {
+          "slug": "pet-coated-triangular-cups",
+          "file": "/_astro/pet-coated-triangular-cups-brown-windmill-m32.JIv_W9Zc_ZTwcBv.webp",
+          "alt": "PET 淋膜三角形纸杯（棕色风车）产品图",
+          "loading": "lazy",
+          "responsiveChoices": 3
+        },
+        {
+          "slug": "pet-coated-square-cups",
+          "file": "/_astro/pet-coated-square-cups-green-white-flowers-m32.Cne7j_Yf_vB1B4.webp",
+          "alt": "PET 淋膜正方形纸杯（绿底白花）产品图",
+          "loading": "lazy",
+          "responsiveChoices": 3
+        },
+        {
+          "slug": "pet-coated-leaf-cups",
+          "file": "/_astro/pet-coated-leaf-cups-brown-windmill-m32.Pqa4sGdz_zOT8R.webp",
+          "alt": "PET 淋膜树叶形纸杯（棕色风车）产品图",
+          "loading": "lazy",
+          "responsiveChoices": 3
+        },
+        {
+          "slug": "pet-coated-boat-cups",
+          "file": "/_astro/pet-coated-boat-cups-large-windmill-m32.CSWOJjeZ_2pvh7l.webp",
+          "alt": "PET 淋膜船型纸杯（大风车）产品图",
+          "loading": "lazy",
+          "responsiveChoices": 3
+        },
+        {
+          "slug": "pet-coated-rectangular-cups",
+          "file": "/_astro/pet-coated-rectangular-cups-brown-windmill-m32.CEy-pTCu_Z25p2aB.webp",
+          "alt": "PET 淋膜长方形纸杯（棕色风车）产品图",
+          "loading": "lazy",
+          "responsiveChoices": 3
+        }
+      ]
+    }
+  ],
+  "products": [
+    {
+      "url": "/zh/products/pet-coated-baking-cups/pet-coated-round-cups/",
+      "lang": "zh",
+      "width": 1440,
+      "photos": [
+        {
+          "file": "/_astro/pet-coated-round-cups-white-m32.BEzBinp__7lIiK.webp",
+          "alt": "PET 淋膜圆形纸杯（素白）产品图",
+          "loading": "eager",
+          "responsiveChoices": 3
+        }
+      ]
+    },
+    {
+      "url": "/zh/products/pet-coated-baking-cups/pet-coated-triangular-cups/",
+      "lang": "zh",
+      "width": 1440,
+      "photos": [
+        {
+          "file": "/_astro/pet-coated-triangular-cups-brown-windmill-m32.JIv_W9Zc_ZSISlG.webp",
+          "alt": "PET 淋膜三角形纸杯（棕色风车）产品图",
+          "loading": "eager",
+          "responsiveChoices": 3
+        }
+      ]
+    },
+    {
+      "url": "/zh/products/pet-coated-baking-cups/pet-coated-square-cups/",
+      "lang": "zh",
+      "width": 1440,
+      "photos": [
+        {
+          "file": "/_astro/pet-coated-square-cups-green-white-flowers-m32.Cne7j_Yf_1VrqGz.webp",
+          "alt": "PET 淋膜正方形纸杯（绿底白花）产品图",
+          "loading": "eager",
+          "responsiveChoices": 3
+        },
+        {
+          "file": "/_astro/pet-coated-square-cups-pink-check-m32.Cc7KPOaJ_Z1LOpl8.webp",
+          "alt": "PET 淋膜正方形纸杯（粉白格）产品图",
+          "loading": "lazy",
+          "responsiveChoices": 3
+        }
+      ]
+    },
+    {
+      "url": "/zh/products/pet-coated-baking-cups/pet-coated-leaf-cups/",
+      "lang": "zh",
+      "width": 1440,
+      "photos": [
+        {
+          "file": "/_astro/pet-coated-leaf-cups-brown-windmill-m32.Pqa4sGdz_ZOLozX.webp",
+          "alt": "PET 淋膜树叶形纸杯（棕色风车）产品图",
+          "loading": "eager",
+          "responsiveChoices": 3
+        }
+      ]
+    },
+    {
+      "url": "/zh/products/pet-coated-baking-cups/pet-coated-boat-cups/",
+      "lang": "zh",
+      "width": 1440,
+      "photos": [
+        {
+          "file": "/_astro/pet-coated-boat-cups-large-windmill-m32.CSWOJjeZ_YSXnv.webp",
+          "alt": "PET 淋膜船型纸杯（大风车）产品图",
+          "loading": "eager",
+          "responsiveChoices": 3
+        },
+        {
+          "file": "/_astro/pet-coated-boat-cups-white-m32.BNKUJOvC_JAM5d.webp",
+          "alt": "PET 淋膜船型纸杯（素白）产品图",
+          "loading": "lazy",
+          "responsiveChoices": 3
+        },
+        {
+          "file": "/_astro/pet-coated-boat-cups-windmill-lettering-m32.BazrWuZr_Z1v9T2a.webp",
+          "alt": "PET 淋膜船型纸杯（风车横排字）产品图",
+          "loading": "lazy",
+          "responsiveChoices": 3
+        },
+        {
+          "file": "/_astro/pet-coated-boat-cups-brown-check-dots-m32.ChABkVn8_t9Wa3.webp",
+          "alt": "PET 淋膜船型纸杯（棕格圆点）产品图",
+          "loading": "lazy",
+          "responsiveChoices": 3
+        }
+      ]
+    },
+    {
+      "url": "/zh/products/pet-coated-baking-cups/pet-coated-rectangular-cups/",
+      "lang": "zh",
+      "width": 1440,
+      "photos": [
+        {
+          "file": "/_astro/pet-coated-rectangular-cups-brown-windmill-m32.CEy-pTCu_ZEyC56.webp",
+          "alt": "PET 淋膜长方形纸杯（棕色风车）产品图",
+          "loading": "eager",
+          "responsiveChoices": 3
+        }
+      ]
+    },
+    {
+      "url": "/products/pet-coated-baking-cups/pet-coated-round-cups/",
+      "lang": "en",
+      "width": 1440,
+      "photos": [
+        {
+          "file": "/_astro/pet-coated-round-cups-white-m32.BEzBinp__7lIiK.webp",
+          "alt": "PET-Coated Round Baking Cups, plain white — product image",
+          "loading": "eager",
+          "responsiveChoices": 3
+        }
+      ]
+    },
+    {
+      "url": "/products/pet-coated-baking-cups/pet-coated-triangular-cups/",
+      "lang": "en",
+      "width": 1440,
+      "photos": [
+        {
+          "file": "/_astro/pet-coated-triangular-cups-brown-windmill-m32.JIv_W9Zc_ZSISlG.webp",
+          "alt": "PET-Coated Triangular Baking Cups, brown windmill print — product image",
+          "loading": "eager",
+          "responsiveChoices": 3
+        }
+      ]
+    },
+    {
+      "url": "/products/pet-coated-baking-cups/pet-coated-square-cups/",
+      "lang": "en",
+      "width": 1440,
+      "photos": [
+        {
+          "file": "/_astro/pet-coated-square-cups-green-white-flowers-m32.Cne7j_Yf_1VrqGz.webp",
+          "alt": "PET-Coated Square Baking Cups, green with white flowers — product image",
+          "loading": "eager",
+          "responsiveChoices": 3
+        },
+        {
+          "file": "/_astro/pet-coated-square-cups-pink-check-m32.Cc7KPOaJ_Z1LOpl8.webp",
+          "alt": "PET-Coated Square Baking Cups, pink and white check — product image",
+          "loading": "lazy",
+          "responsiveChoices": 3
+        }
+      ]
+    },
+    {
+      "url": "/products/pet-coated-baking-cups/pet-coated-leaf-cups/",
+      "lang": "en",
+      "width": 1440,
+      "photos": [
+        {
+          "file": "/_astro/pet-coated-leaf-cups-brown-windmill-m32.Pqa4sGdz_ZOLozX.webp",
+          "alt": "PET-Coated Leaf-Shaped Baking Cups, brown windmill print — product image",
+          "loading": "eager",
+          "responsiveChoices": 3
+        }
+      ]
+    },
+    {
+      "url": "/products/pet-coated-baking-cups/pet-coated-boat-cups/",
+      "lang": "en",
+      "width": 1440,
+      "photos": [
+        {
+          "file": "/_astro/pet-coated-boat-cups-large-windmill-m32.CSWOJjeZ_YSXnv.webp",
+          "alt": "PET-Coated Boat-Shaped Baking Cups, large windmill print — product image",
+          "loading": "eager",
+          "responsiveChoices": 3
+        },
+        {
+          "file": "/_astro/pet-coated-boat-cups-white-m32.BNKUJOvC_JAM5d.webp",
+          "alt": "PET-Coated Boat-Shaped Baking Cups, plain white — product image",
+          "loading": "lazy",
+          "responsiveChoices": 3
+        },
+        {
+          "file": "/_astro/pet-coated-boat-cups-windmill-lettering-m32.BazrWuZr_Z1v9T2a.webp",
+          "alt": "PET-Coated Boat-Shaped Baking Cups, windmill print with horizontal lettering — product image",
+          "loading": "lazy",
+          "responsiveChoices": 3
+        },
+        {
+          "file": "/_astro/pet-coated-boat-cups-brown-check-dots-m32.ChABkVn8_t9Wa3.webp",
+          "alt": "PET-Coated Boat-Shaped Baking Cups, brown check and dots — product image",
+          "loading": "lazy",
+          "responsiveChoices": 3
+        }
+      ]
+    },
+    {
+      "url": "/products/pet-coated-baking-cups/pet-coated-rectangular-cups/",
+      "lang": "en",
+      "width": 1440,
+      "photos": [
+        {
+          "file": "/_astro/pet-coated-rectangular-cups-brown-windmill-m32.CEy-pTCu_ZEyC56.webp",
+          "alt": "PET-Coated Rectangular Baking Cups, brown windmill print — product image",
+          "loading": "eager",
+          "responsiveChoices": 3
+        }
+      ]
+    },
+    {
+      "url": "/zh/products/pet-coated-baking-cups/pet-coated-round-cups/",
+      "lang": "zh",
+      "width": 375,
+      "photos": [
+        {
+          "file": "/_astro/pet-coated-round-cups-white-m32.BEzBinp__Z27FFPC.webp",
+          "alt": "PET 淋膜圆形纸杯（素白）产品图",
+          "loading": "eager",
+          "responsiveChoices": 3
+        }
+      ]
+    },
+    {
+      "url": "/zh/products/pet-coated-baking-cups/pet-coated-triangular-cups/",
+      "lang": "zh",
+      "width": 375,
+      "photos": [
+        {
+          "file": "/_astro/pet-coated-triangular-cups-brown-windmill-m32.JIv_W9Zc_ZrV5PD.webp",
+          "alt": "PET 淋膜三角形纸杯（棕色风车）产品图",
+          "loading": "eager",
+          "responsiveChoices": 3
+        }
+      ]
+    },
+    {
+      "url": "/zh/products/pet-coated-baking-cups/pet-coated-square-cups/",
+      "lang": "zh",
+      "width": 375,
+      "photos": [
+        {
+          "file": "/_astro/pet-coated-square-cups-green-white-flowers-m32.Cne7j_Yf_Z1RrgL4.webp",
+          "alt": "PET 淋膜正方形纸杯（绿底白花）产品图",
+          "loading": "eager",
+          "responsiveChoices": 3
+        },
+        {
+          "file": "/_astro/pet-coated-square-cups-pink-check-m32.Cc7KPOaJ_WgyA0.webp",
+          "alt": "PET 淋膜正方形纸杯（粉白格）产品图",
+          "loading": "lazy",
+          "responsiveChoices": 3
+        }
+      ]
+    },
+    {
+      "url": "/zh/products/pet-coated-baking-cups/pet-coated-leaf-cups/",
+      "lang": "zh",
+      "width": 375,
+      "photos": [
+        {
+          "file": "/_astro/pet-coated-leaf-cups-brown-windmill-m32.Pqa4sGdz_Z17XNtq.webp",
+          "alt": "PET 淋膜树叶形纸杯（棕色风车）产品图",
+          "loading": "eager",
+          "responsiveChoices": 3
+        }
+      ]
+    },
+    {
+      "url": "/zh/products/pet-coated-baking-cups/pet-coated-boat-cups/",
+      "lang": "zh",
+      "width": 375,
+      "photos": [
+        {
+          "file": "/_astro/pet-coated-boat-cups-large-windmill-m32.CSWOJjeZ_GGyu3.webp",
+          "alt": "PET 淋膜船型纸杯（大风车）产品图",
+          "loading": "eager",
+          "responsiveChoices": 3
+        },
+        {
+          "file": "/_astro/pet-coated-boat-cups-white-m32.BNKUJOvC_1ouAsE.webp",
+          "alt": "PET 淋膜船型纸杯（素白）产品图",
+          "loading": "lazy",
+          "responsiveChoices": 3
+        },
+        {
+          "file": "/_astro/pet-coated-boat-cups-windmill-lettering-m32.BazrWuZr_18NSEc.webp",
+          "alt": "PET 淋膜船型纸杯（风车横排字）产品图",
+          "loading": "lazy",
+          "responsiveChoices": 3
+        },
+        {
+          "file": "/_astro/pet-coated-boat-cups-brown-check-dots-m32.ChABkVn8_Z9tRQc.webp",
+          "alt": "PET 淋膜船型纸杯（棕格圆点）产品图",
+          "loading": "lazy",
+          "responsiveChoices": 3
+        }
+      ]
+    },
+    {
+      "url": "/zh/products/pet-coated-baking-cups/pet-coated-rectangular-cups/",
+      "lang": "zh",
+      "width": 375,
+      "photos": [
+        {
+          "file": "/_astro/pet-coated-rectangular-cups-brown-windmill-m32.CEy-pTCu_AINgc.webp",
+          "alt": "PET 淋膜长方形纸杯（棕色风车）产品图",
+          "loading": "eager",
+          "responsiveChoices": 3
+        }
+      ]
+    }
+  ],
+  "downloads": {
+    "en": {
+      "status": 200,
+      "bytes": 778041,
+      "pages": 27,
+      "sameThumbnailAndProductLinkOnPages": {
+        "pet-coated-round-cups": [
+          6
+        ],
+        "pet-coated-triangular-cups": [
+          6
+        ],
+        "pet-coated-square-cups": [
+          6
+        ],
+        "pet-coated-leaf-cups": [
+          7
+        ],
+        "pet-coated-boat-cups": [
+          7
+        ],
+        "pet-coated-rectangular-cups": [
+          7
+        ]
+      }
+    },
+    "zh": {
+      "status": 200,
+      "bytes": 801531,
+      "pages": 26,
+      "sameThumbnailAndProductLinkOnPages": {
+        "pet-coated-round-cups": [
+          6
+        ],
+        "pet-coated-triangular-cups": [
+          6
+        ],
+        "pet-coated-square-cups": [
+          7
+        ],
+        "pet-coated-leaf-cups": [
+          7
+        ],
+        "pet-coated-boat-cups": [
+          7
+        ],
+        "pet-coated-rectangular-cups": [
+          7
+        ]
+      }
+    }
+  },
+  "screenshots": [
+    "m32-3-category-desktop.jpg",
+    "m32-3-round-desktop.jpg",
+    "m32-3-square-desktop.jpg",
+    "m32-3-boat-desktop.jpg",
+    "m32-3-category-mobile.jpg",
+    "m32-3-round-mobile.jpg",
+    "m32-3-square-mobile.jpg",
+    "m32-3-boat-mobile.jpg"
+  ],
+  "capturedBuild": "d0b9e06aacbf78e5fa4bcdf9fe39942608d6ae6f"
+}
