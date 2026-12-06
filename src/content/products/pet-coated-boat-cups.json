@@ -74,10 +74,6 @@
       },
       "heightMm": 25,
       "shape": "shaped",
-      "length": 142,
-      "width": 50,
-      "lengthUnit": "mm",
-      "widthUnit": "mm",
       "material": {
         "en": "PET-coated paper",
         "zh": "PET 淋膜纸"
@@ -141,7 +137,9 @@
         }
       ],
       "hasLid": false,
-      "paperWeight": 110
+      "paperWeight": 110,
+      "baseLengthMm": 142,
+      "baseWidthMm": 50
     },
     {
       "name": {
@@ -150,10 +148,8 @@
       },
       "heightMm": 35,
       "shape": "shaped",
-      "length": 100,
-      "width": 50,
-      "lengthUnit": "mm",
-      "widthUnit": "mm"
+      "baseLengthMm": 100,
+      "baseWidthMm": 50
     },
     {
       "name": {
@@ -162,10 +158,8 @@
       },
       "heightMm": 25,
       "shape": "shaped",
-      "length": 72,
-      "width": 35,
-      "lengthUnit": "mm",
-      "widthUnit": "mm"
+      "baseLengthMm": 72,
+      "baseWidthMm": 35
     },
     {
       "name": {
@@ -181,10 +175,6 @@
     },
     {
       "shape": "shaped",
-      "length": 142,
-      "lengthUnit": "mm",
-      "width": 50,
-      "widthUnit": "mm",
       "heightMm": 30,
       "material": {
         "en": "PET-coated paper",
@@ -239,7 +229,9 @@
         "en": "142 × 50 × 30 mm",
         "zh": "142 × 50 × 30 mm"
       },
-      "paperWeight": 110
+      "paperWeight": 110,
+      "baseLengthMm": 142,
+      "baseWidthMm": 50
     }
   ],
   "colors": [

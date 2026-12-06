@@ -42,18 +42,18 @@
       "form": "rectangle",
       "style": "fluted",
       "modelMm": {
-        "baseX": 137.647,
-        "baseY": 61.176,
-        "topX": 180.0,
-        "topY": 80.0,
+        "baseX": 180.0,
+        "baseY": 80.0,
+        "topX": 235.8,
+        "topY": 104.8,
         "height": 55.0
       },
-      "pleats": 29,
+      "pleats": 38,
       "rimMm": 0,
-      "missing": ["请量底部的长和宽", "请数褶子并拍杯口和侧面的样子"],
+      "missing": ["请量上口的长和宽", "请数褶子并拍杯口和侧面的样子"],
       "estimated": [
-        "图中采用的底、口、高分别是 137.647×61.176、180×80、55 mm；只把工厂表列出的数当作已量值",
-        "周向暂画 29 道折或花瓣",
+        "图中采用的底、口、高分别是 180×80、235.8×104.8、55 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 38 道折或花瓣",
         "转角半径仅作外形示意"
       ],
       "url": "/models/catalog/pet-coated-rectangular-cups/180x80x55-mm.glb"
@@ -77,21 +77,26 @@
       "form": "rectangle",
       "style": "fluted",
       "modelMm": {
-        "baseX": 53.529,
-        "baseY": 38.235,
-        "topX": 70.0,
-        "topY": 50.0,
+        "baseX": 70.0,
+        "baseY": 50.0,
+        "topX": 91.7,
+        "topY": 65.5,
         "height": 25.0
       },
-      "pleats": 18,
+      "pleats": 24,
       "rimMm": 0,
-      "missing": ["请量底部的长和宽", "请数褶子并拍杯口和侧面的样子"],
+      "missing": ["请量上口的长和宽", "请数褶子并拍杯口和侧面的样子"],
       "estimated": [
-        "图中采用的底、口、高分别是 53.529×38.235、70×50、25 mm；只把工厂表列出的数当作已量值",
-        "周向暂画 18 道折或花瓣",
+        "图中采用的底、口、高分别是 70×50、91.7×65.5、25 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 24 道折或花瓣",
         "转角半径仅作外形示意"
       ],
       "url": "/models/catalog/pet-coated-rectangular-cups/70x50x25-mm.glb"
     }
-  ]
+  ],
+  "dimensionBasis": {
+    "source": "工厂确认，2026-12-06",
+    "lengthWidth": "base",
+    "round": "base diameter × height"
+  }
 }

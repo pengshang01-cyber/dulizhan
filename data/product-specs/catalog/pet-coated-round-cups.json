@@ -1055,5 +1055,10 @@
       },
       "url": "/models/catalog/pet-coated-round-cups/40x25-mm.glb"
     }
-  ]
+  ],
+  "dimensionBasis": {
+    "source": "工厂确认，2026-12-06",
+    "lengthWidth": "base",
+    "round": "base diameter × height"
+  }
 }

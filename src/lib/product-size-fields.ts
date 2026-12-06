@@ -21,6 +21,7 @@ const dimensions = z.object({
   topDiameterMm: optionalMeasurement,
   baseLengthMm: optionalMeasurement,
   baseWidthMm: optionalMeasurement,
+  approxTop: optionalLocalizedText,
   topLengthMm: optionalMeasurement,
   topWidthMm: optionalMeasurement,
   length: optionalMeasurement,

@@ -30,7 +30,7 @@
         "zh": "60×60×30 mm"
       },
       "row": 102,
-      "modelLevel": "rough",
+      "modelLevel": "refined",
       "listedMm": {
         "height": 30.0,
         "length": 60.0,
@@ -42,21 +42,23 @@
       "form": "rectangle",
       "style": "fluted",
       "modelMm": {
-        "baseX": 45.882,
-        "baseY": 45.882,
-        "topX": 60.0,
-        "topY": 60.0,
-        "height": 30.0
+        "baseX": 60,
+        "baseY": 60,
+        "topX": 80,
+        "topY": 78,
+        "height": 30
       },
-      "pleats": 22,
+      "pleats": 24,
       "rimMm": 0,
-      "missing": ["请量底部的长和宽", "请数褶子并拍杯口和侧面的样子"],
-      "estimated": [
-        "图中采用的底、口、高分别是 45.882×45.882、60×60、30 mm；只把工厂表列出的数当作已量值",
-        "周向暂画 22 道折或花瓣",
-        "转角半径仅作外形示意"
-      ],
-      "url": "/models/catalog/pet-coated-square-cups/60x60x30-mm.glb"
+      "missing": ["请补正俯视贴尺杯口照片。"],
+      "estimated": ["杯口两向张开程度、转角和褶深。"],
+      "url": "/models/catalog/pet-coated-square-cups/60x60x30-mm.glb",
+      "photoModel": {
+        "photo": "04-13",
+        "count": 24,
+        "iou": 0.9369,
+        "listedPlane": "base"
+      }
     },
     {
       "id": "80x80x30-mm",
@@ -77,18 +79,18 @@
       "form": "rectangle",
       "style": "fluted",
       "modelMm": {
-        "baseX": 61.176,
-        "baseY": 61.176,
-        "topX": 80.0,
-        "topY": 80.0,
+        "baseX": 80.0,
+        "baseY": 80.0,
+        "topX": 104.8,
+        "topY": 104.8,
         "height": 30.0
       },
-      "pleats": 29,
+      "pleats": 38,
       "rimMm": 0,
-      "missing": ["请量底部的长和宽", "请数褶子并拍杯口和侧面的样子"],
+      "missing": ["请量上口的长和宽", "请数褶子并拍杯口和侧面的样子"],
       "estimated": [
-        "图中采用的底、口、高分别是 61.176×61.176、80×80、30 mm；只把工厂表列出的数当作已量值",
-        "周向暂画 29 道折或花瓣",
+        "图中采用的底、口、高分别是 80×80、104.8×104.8、30 mm；只把工厂表列出的数当作已量值",
+        "周向暂画 38 道折或花瓣",
         "转角半径仅作外形示意"
       ],
       "url": "/models/catalog/pet-coated-square-cups/80x80x30-mm.glb"
@@ -133,5 +135,10 @@
         "listedPlane": "base"
       }
     }
-  ]
+  ],
+  "dimensionBasis": {
+    "source": "工厂确认，2026-12-06",
+    "lengthWidth": "base",
+    "round": "base diameter × height"
+  }
 }

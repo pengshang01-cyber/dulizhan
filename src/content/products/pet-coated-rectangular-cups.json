@@ -46,10 +46,8 @@
       },
       "heightMm": 55,
       "shape": "rectangular",
-      "length": 180,
-      "width": 80,
-      "lengthUnit": "mm",
-      "widthUnit": "mm"
+      "baseLengthMm": 180,
+      "baseWidthMm": 80
     },
     {
       "name": {
@@ -58,10 +56,8 @@
       },
       "heightMm": 25,
       "shape": "rectangular",
-      "length": 70,
-      "width": 50,
-      "lengthUnit": "mm",
-      "widthUnit": "mm"
+      "baseLengthMm": 70,
+      "baseWidthMm": 50
     }
   ],
   "colors": [

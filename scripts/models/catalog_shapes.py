@@ -131,6 +131,11 @@ def make_variant(row,p,size,f,rebuild_pleats=True):
             bx=by=number("baseDiameter",50,"请量底径")
             xx=yy=number("topDiameter",bx*69/50,guess)
         h=values.get("height") or size.get("highHeightMm") or number("height",bx*.78,"请量总高")
+    elif f=="coated" and "length" in values and "width" in values:
+        bx,by=values["length"],values["width"]
+        xx=number("topLength",bx*1.31,guess)
+        yy=number("topWidth",by*1.31,guess)
+        h=number("height",by*.54,"请量总高")
     else:
         # 工厂表只写长、宽时用作外框；底面大小另估。不可把一个读数当成两个面都量过。
         if "topLength" in values or "length" in values:
