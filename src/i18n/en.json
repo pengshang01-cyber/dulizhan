@@ -459,7 +459,7 @@
   "products.askCustomPrint": "Ask about custom printing",
   "products.printExample": "Pattern example. We can print your design.",
   "products.pleaseInquire": "Please inquire",
-  "products.printOrderTerms": "Please inquire about minimum order, sample fees and lead time.",
+  "products.printOrderTerms": "Please inquire about minimum quantities and the cost of your sample.",
   "products.pageTitle": "Cupcake Liners & Baking Cups | Products",
   "products.pageDescription": "Explore baking cup styles and build an inquiry list for your wholesale or custom printing requirements.",
   "products.collectionEyebrow": "The product collection",
@@ -1045,5 +1045,8 @@
   "model.canvasHelp": "3D model of {product}. Drag to turn, pinch or scroll to zoom. Use the arrow keys to rotate and Home to reset.",
   "model.zoomIn": "Zoom in",
   "model.zoomOut": "Zoom out",
-  "model.drawings": "Open technical drawings"
+  "model.drawings": "Open technical drawings",
+  "order.terms": "Ordering terms",
+  "order.quote": "Quotation",
+  "order.more": "Sample fees and payment terms"
 }

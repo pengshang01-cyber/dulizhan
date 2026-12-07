@@ -219,6 +219,10 @@ content:
                 description: 选填。用中文填写同一内容，留空时网站显示英文。
                 type: string
                 default: ""
+          - name: viewId
+            label: 这款颜色或规格的图片链接名
+            description: 选填。小写英文字母、数字和连字符。发产品链接时加 ?view=链接名 会先看到对应图片。
+            type: string
           - name: patternExample
             label: 花色示例
             description: 工厂已确认、用于展示印花或素白外观的产品图可勾选。图库会说明花色可按客户设计印刷。
@@ -462,6 +466,23 @@ content:
                 label: 该规格材质（中文）
                 description: 选填。用中文填写同一内容，留空时网站显示英文。
                 type: string
+          - name: moq
+            label: 该尺寸起订量
+            description: 只填仅对这一个尺寸确认的起订量和混色条件。
+            type: object
+            fields:
+              - {
+                  name: en,
+                  label: 英文,
+                  description: 填件数和适用条件。,
+                  type: text,
+                }
+              - {
+                  name: zh,
+                  label: 中文,
+                  description: 填同一件数和条件。,
+                  type: text,
+                }
           - &m11-sizePaperWeight
             name: paperWeight
             label: 该规格纸张克重（g/m²）
@@ -899,6 +920,39 @@ content:
             description: 选填；中文留空时回退显示英文。
             type: text
             default: ""
+      - name: bakingAdvice
+        label: 工厂确认的烘烤说明
+        type: object
+        description: 分类页显示说明，只有下方选中的产品页才显示。请勿套用到其他材料。
+        fields:
+          - name: text
+            label: 双语说明
+            type: object
+            description: 填写同一份工厂确认的使用条件。
+            fields:
+              - {
+                  name: en,
+                  label: 英文,
+                  description: 使用工厂确认的条件。,
+                  type: text,
+                  required: true,
+                }
+              - {
+                  name: zh,
+                  label: 中文,
+                  description: 与英文适用范围相同。,
+                  type: text,
+                }
+          - name: products
+            label: 适用产品
+            description: 逐个选择工厂确认适用的款式。
+            type: reference
+            options:
+              collection: products
+              multiple: true
+              value: "{fields.slug}"
+              label: "{fields.title.zh}"
+              search: title.zh,title.en,slug
       - name: image
         label: 分类封面
         description: 选用能代表本分类的实拍或已核对的产品图，建议 1200 × 900。
@@ -1463,6 +1517,23 @@ content:
             description: 选填；中文留空时回退显示英文。
             type: text
             default: ""
+      - name: quotationTerms
+        label: 报价币种、贸易条款和有效期
+        description: 只填写工厂已确认的接单条款，常见问题、定制和询盘页面会同步显示。
+        type: object
+        fields:
+          - {
+              name: en,
+              label: 英文报价说明,
+              description: 填英文确认条款。,
+              type: text,
+            }
+          - {
+              name: zh,
+              label: 中文报价说明,
+              description: 填相同内容的中文说明。,
+              type: text,
+            }
       - name: paymentTerms
         label: 付款方式
         description: 英文必填；中文选填，留空时中文页面使用英文。

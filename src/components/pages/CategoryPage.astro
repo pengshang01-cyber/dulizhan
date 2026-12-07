@@ -18,6 +18,7 @@ const { category, products } = Astro.props;
 const { locale = "en" } = Astro.props;
 const label = confirmedLocalized(category.label, locale) ?? category.id;
 const summary = confirmedLocalized(category.summary, locale);
+const bakingAdvice = confirmedLocalized(category.bakingAdvice?.text, locale);
 ---
 
 <BaseLayout
@@ -41,6 +42,14 @@ const summary = confirmedLocalized(category.summary, locale);
         level={1}
         description={summary}
       />
+      {bakingAdvice && (
+        <p
+          data-baking-advice
+          class="mt-4 border-l-2 border-copper pl-4 leading-relaxed"
+        >
+          {bakingAdvice}
+        </p>
+      )}
     </div>
     <div class="mt-8 border-y border-line py-5">
       <ProductCategoryNav locale={locale} current={category.id} />

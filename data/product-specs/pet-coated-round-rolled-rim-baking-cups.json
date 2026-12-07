@@ -714,6 +714,11 @@
       "id": "factory-dec-118",
       "kind": "spec-sheet",
       "reference": "产品材料尺寸确认表 / 产品规格，第 118 行"
+    },
+    {
+      "id": "factory-round-blanks-2026-12-07",
+      "kind": "measurement",
+      "reference": "工厂 2026-12-07 书面确认，四款未成型圆纸片直径。杯底、杯壁、卷边的分界仍待核实。"
     }
   ],
   "modelAppearance": {
@@ -738,5 +743,43 @@
     "status": "verified",
     "value": true,
     "source": "factory-paper-ink"
-  }
+  },
+  "additionalBlanks": [
+    {
+      "size": "3830",
+      "diameterMm": {
+        "status": "verified",
+        "source": "factory-round-blanks-2026-12-07",
+        "value": 108
+      },
+      "zonesStatus": "pending"
+    },
+    {
+      "size": "4435",
+      "diameterMm": {
+        "status": "verified",
+        "source": "factory-round-blanks-2026-12-07",
+        "value": 122
+      },
+      "zonesStatus": "pending"
+    },
+    {
+      "size": "6040",
+      "diameterMm": {
+        "status": "verified",
+        "source": "factory-round-blanks-2026-12-07",
+        "value": 148
+      },
+      "zonesStatus": "pending"
+    },
+    {
+      "size": "8928",
+      "diameterMm": {
+        "status": "verified",
+        "source": "factory-round-blanks-2026-12-07",
+        "value": 156
+      },
+      "zonesStatus": "pending"
+    }
+  ]
 }

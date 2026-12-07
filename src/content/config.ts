@@ -34,6 +34,12 @@ const categories = defineCollection({
       imageAlt: optionalLocalizedText,
       order: z.number().int(),
       showOnHome: z.boolean(),
+      bakingAdvice: z
+        .object({
+          text: localizedText,
+          products: z.array(contentId).min(1),
+        })
+        .nullish(),
     }),
 });
 const products = defineCollection({
@@ -54,6 +60,10 @@ const products = defineCollection({
             z.object({
               image: image(),
               alt: optionalLocalizedText,
+              viewId: z.preprocess(
+                (value) => (value === "" || value == null ? undefined : value),
+                contentId.optional(),
+              ),
               patternExample: z.boolean().nullish(),
               sizeComparison: z.boolean().nullish(),
               technicalDrawing: z.boolean().nullish(),
@@ -65,6 +75,7 @@ const products = defineCollection({
             image().transform((image) => ({
               image,
               alt: undefined,
+              viewId: undefined,
               patternExample: undefined,
               sizeComparison: undefined,
               technicalDrawing: undefined,

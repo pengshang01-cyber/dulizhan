@@ -97,6 +97,7 @@ function galleryLabel(view: ProductData["images"][number]) {
         <button
           type="button"
           data-gallery-index={index}
+          data-photo-view={view.viewId}
           aria-label={
             galleryLabel(view) ??
             t("products.showImage", locale, { index: index + 1 })
@@ -120,6 +121,7 @@ function galleryLabel(view: ProductData["images"][number]) {
 </div>
 
 <script>
+  import { selectLinkedPhoto } from "../lib/product-photo";
   document
     .querySelectorAll<HTMLElement>("[data-product-gallery]")
     .forEach((gallery) => {
@@ -139,5 +141,6 @@ function galleryLabel(view: ProductData["images"][number]) {
           });
         });
       });
+      selectLinkedPhoto(gallery);
     });
 </script>

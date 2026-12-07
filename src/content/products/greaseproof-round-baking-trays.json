@@ -9,8 +9,8 @@
   },
   "buyerPoints": [
     {
-      "en": "Material: Imported natural greaseproof paper, 100 g/m².",
-      "zh": "材料：进口本色防油纸，100 g/m²。"
+      "en": "Material: Imported natural greaseproof paper, no film coating, 100 g/m².",
+      "zh": "材料：进口本色防油纸，不带淋膜，100 g/m²。"
     },
     {
       "en": "Base diameter: 80–165 mm.",
@@ -54,8 +54,8 @@
     }
   ],
   "material": {
-    "en": "Imported natural greaseproof paper",
-    "zh": "进口本色防油纸"
+    "en": "Imported natural greaseproof paper, no film coating",
+    "zh": "进口本色防油纸，不带淋膜"
   },
   "gsm": 100,
   "sizes": [
@@ -66,8 +66,8 @@
       "topDiameterMm": 100,
       "shape": "round",
       "material": {
-        "en": "Imported natural greaseproof paper",
-        "zh": "进口本色防油纸"
+        "en": "Imported natural greaseproof paper, no film coating",
+        "zh": "进口本色防油纸，不带淋膜"
       },
       "packages": [
         {
@@ -95,8 +95,8 @@
       "topDiameterMm": 195,
       "shape": "round",
       "material": {
-        "en": "Imported natural greaseproof paper",
-        "zh": "进口本色防油纸"
+        "en": "Imported natural greaseproof paper, no film coating",
+        "zh": "进口本色防油纸，不带淋膜"
       },
       "packages": [
         {

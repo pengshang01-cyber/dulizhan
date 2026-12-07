@@ -125,20 +125,20 @@
     "zh": "12 小时内"
   },
   "sampleLeadTime": {
-    "en": "3–7 working days",
-    "zh": "3–7 个工作日"
+    "en": "Please inquire",
+    "zh": "请询价"
   },
   "productionLeadTime": {
-    "en": "15–25 working days",
-    "zh": "15–25 个工作日"
+    "en": "Stock orders take 3–7 days. Custom orders take about 25 days, depending on quantity.",
+    "zh": "现货交期为 3–7 天；定制约 25 天，随订单数量变化。"
   },
   "sampleCost": {
-    "en": "Negotiable, please contact us",
-    "zh": "可协商，欢迎咨询"
+    "en": "We charge a sample fee. The buyer pays shipping. Whether the sample fee can be credited toward the order depends on the order quantity.",
+    "zh": "样品收取样品费，运费由客户承担。样品费能否抵扣货款，视订单数量而定。"
   },
   "paymentTerms": {
-    "en": "30% deposit, 70% balance before shipment",
-    "zh": "30% 定金，70% 发货前付清"
+    "en": "A 30% deposit is required. The balance is due before shipment.",
+    "zh": "支付 30% 定金，发货前付清余款。"
   },
   "shippingMethods": {
     "en": "Sea freight, air freight and express (DHL / FedEx)",
@@ -189,5 +189,9 @@
     "facebook": "TODO_FACEBOOK_URL",
     "pinterest": "TODO_PINTEREST_URL",
     "linkedin": "TODO_LINKEDIN_URL"
+  },
+  "quotationTerms": {
+    "en": "We quote in USD or CNY. Choose FOB, EXW or CIF to suit your order. Quotations are valid for 30 days.",
+    "zh": "可用美元或人民币报价，按客户要求报 FOB、EXW 或 CIF。报价有效期为 30 天。"
   }
 }

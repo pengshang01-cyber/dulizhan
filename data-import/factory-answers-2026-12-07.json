@@ -1,0 +1,69 @@
+{
+  "source": "工厂 2026-12-07 书面确认",
+  "materials": [
+    {
+      "material": {
+        "en": "Colored greaseproof paper, no film coating",
+        "zh": "彩色防油纸，不带淋膜"
+      },
+      "products": ["彩色防油蛋糕纸托"]
+    },
+    {
+      "material": {
+        "en": "Greaseproof paper, no film coating",
+        "zh": "防油纸，不带淋膜"
+      },
+      "products": [
+        "花朵杯",
+        "防油蛋糕纸托",
+        "防油纸玛芬翻边杯",
+        "防油纸长方形卷口杯",
+        "防油纸圆形卷口杯",
+        "防油纸圆盘卷口杯",
+        "防油纸花边杯",
+        "防油纸正方形卷口杯",
+        "防油纸郁金香杯",
+        "本色蛋糕纸托",
+        "长方形防油纸片",
+        "长方形三明治包装纸",
+        "防油纸翻边巴斯克纸托",
+        "正方形防油纸片",
+        "正方形三明治包装纸",
+        "草帽纸杯"
+      ]
+    },
+    {
+      "material": {
+        "en": "Imported natural greaseproof paper, no film coating",
+        "zh": "进口本色防油纸，不带淋膜"
+      },
+      "products": ["防油纸大圆盘", "大号防油纸圆盘"]
+    },
+    {
+      "material": {
+        "en": "Silicone-coated parchment or greaseproof paper (no film coating)",
+        "zh": "硅油纸 / 防油纸（不带淋膜）"
+      },
+      "products": ["莲花杯", "圆角郁金香纸杯"]
+    },
+    {
+      "material": {
+        "en": "Baking paper or greaseproof paper (no film coating)",
+        "zh": "蛋糕纸 / 防油纸（不带淋膜）"
+      },
+      "products": ["白色蛋糕纸托"]
+    },
+    {
+      "material": {
+        "en": "Grade 7 greaseproof paper, no film coating",
+        "zh": "7 级防油纸，不带淋膜"
+      },
+      "products": ["白色防油蛋糕纸托"]
+    }
+  ],
+  "roseGold": {
+    "name": "单面玫瑰金圆形卷口杯",
+    "size": "50 × 70 × 39 mm",
+    "dimensions": "底径50 口径70 高39"
+  }
+}

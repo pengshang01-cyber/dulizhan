@@ -12,8 +12,8 @@
   },
   "buyerPoints": [
     {
-      "en": "Material: Greaseproof paper, 80 g/m².",
-      "zh": "材料：防油纸，80 g/m²。"
+      "en": "Material: Greaseproof paper, no film coating, 80 g/m².",
+      "zh": "材料：防油纸，不带淋膜，80 g/m²。"
     },
     {
       "en": "Base length: 80 mm.",
@@ -64,7 +64,10 @@
       "scene": "display"
     }
   ],
-  "material": { "en": "Greaseproof paper", "zh": "防油纸" },
+  "material": {
+    "en": "Greaseproof paper, no film coating",
+    "zh": "防油纸，不带淋膜"
+  },
   "gsm": 80,
   "sizes": [
     {
@@ -75,7 +78,10 @@
       "baseWidthMm": 40,
       "topLengthMm": 110,
       "topWidthMm": 65,
-      "material": { "en": "Greaseproof paper", "zh": "防油纸" },
+      "material": {
+        "en": "Greaseproof paper, no film coating",
+        "zh": "防油纸，不带淋膜"
+      },
       "unitWeight": "1.9 g",
       "packages": [
         {

@@ -9,8 +9,8 @@
   },
   "buyerPoints": [
     {
-      "en": "Material: Greaseproof paper, 38 g/m².",
-      "zh": "材料：防油纸，38 g/m²。"
+      "en": "Material: Greaseproof paper, no film coating, 38 g/m².",
+      "zh": "材料：防油纸，不带淋膜，38 g/m²。"
     },
     {
       "en": "Listed sizes include 11 cm.",
@@ -37,7 +37,10 @@
       }
     }
   ],
-  "material": { "en": "Greaseproof paper", "zh": "防油纸" },
+  "material": {
+    "en": "Greaseproof paper, no film coating",
+    "zh": "防油纸，不带淋膜"
+  },
   "gsm": 38,
   "sizes": [
     {

@@ -36,6 +36,7 @@ interface ProductFile {
   category: string;
   title: BilingualText;
   summary: BilingualText;
+  buyerPoints?: BilingualText[];
   seoTitle?: BilingualText;
   seoDescription?: BilingualText;
   order: number;
@@ -701,10 +702,12 @@ export async function importSpecs2026(root: string, planOnly: boolean) {
         after: group.newTitle.zh,
       });
     if (group.newTitle) product.title = group.newTitle;
+    // 旧表提供规格；已有工厂审核的产品介绍和搜索文案继续使用。
     if (
-      !existed ||
-      group.newTitle ||
-      originalMaterial.en !== product.material.en
+      !product.buyerPoints?.length &&
+      (!existed ||
+        group.newTitle ||
+        originalMaterial.en !== product.material.en)
     ) {
       product.summary = productIntro(product.title, product.material);
       product.seoTitle = product.title;

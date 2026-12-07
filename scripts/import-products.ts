@@ -536,6 +536,7 @@ async function run() {
       showRoughModel?: boolean;
       image?: string;
       imageAlt?: unknown;
+      bakingAdvice?: unknown;
       images?: unknown[];
     }> {
       try {
@@ -561,6 +562,7 @@ async function run() {
         summary: bilingual(aboutEn, aboutZh),
         image: media.image || imagePath(category),
         imageAlt: media.imageAlt,
+        bakingAdvice: media.bakingAdvice,
         order: index + 1,
         showOnHome: index < 6,
       });

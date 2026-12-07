@@ -1,4 +1,5 @@
 ---
+import OrderTerms from "../OrderTerms.astro";
 import { getProducts, inquiryProduct } from "../../lib/products";
 import { localePath } from "../../i18n/routing";
 import type { Locale } from "../../i18n/utils";
@@ -132,6 +133,7 @@ interface Props {
         </Button>
       </li>
     </template>
+    <OrderTerms locale={locale} />
   </Container>
 </BaseLayout>
 

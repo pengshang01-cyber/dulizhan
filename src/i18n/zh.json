@@ -459,7 +459,7 @@
   "products.askCustomPrint": "咨询定制",
   "products.printExample": "花色示例，可按客户设计印刷",
   "products.pleaseInquire": "请询价",
-  "products.printOrderTerms": "起订量、打样费和交期请询价。",
+  "products.printOrderTerms": "具体起订量和样品金额请询价。",
   "products.pageTitle": "蛋糕纸托与烘焙纸杯 | 产品中心",
   "products.pageDescription": "了解烘焙纸杯款式，将所需产品加入询价单，沟通批发与印刷定制需求。",
   "products.collectionEyebrow": "产品系列",
@@ -1045,5 +1045,8 @@
   "model.canvasHelp": "{product}的三维模型。拖动旋转，双指或滚轮缩放。可用方向键旋转，Home 键重置。",
   "model.zoomIn": "放大",
   "model.zoomOut": "缩小",
-  "model.drawings": "查看三视图"
+  "model.drawings": "查看三视图",
+  "order.terms": "接单条款",
+  "order.quote": "报价",
+  "order.more": "查看样品费和付款方式"
 }

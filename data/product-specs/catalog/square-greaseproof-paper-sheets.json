@@ -11,8 +11,8 @@
   "familyName": "平张烘焙纸",
   "source": "data-import/confirmed-materials-2026-12.xlsx · 产品规格",
   "material": {
-    "en": "Greaseproof paper",
-    "zh": "防油纸"
+    "en": "Greaseproof paper, no film coating",
+    "zh": "防油纸，不带淋膜"
   },
   "appearance": {
     "outside": "#ffffff",
@@ -203,5 +203,6 @@
       "estimated": [],
       "url": "/models/catalog/square-greaseproof-paper-sheets/30x30-cm.glb"
     }
-  ]
+  ],
+  "materialSource": "工厂 2026-12-07 书面确认"
 }

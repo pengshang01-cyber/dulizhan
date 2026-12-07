@@ -31,6 +31,7 @@ const policyKeys = [
   "productionLeadTime",
   "sampleCost",
   "paymentTerms",
+  "quotationTerms",
   "shippingMethods",
 ] as const;
 const rows = z
