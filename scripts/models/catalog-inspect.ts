@@ -13,6 +13,8 @@ type RecordGeometry = {
   listedMm: Record<string, number>;
   pleatPlan?: { group: string };
   photoModel?: { listedPlane?: string };
+  factoryPhoto?: { listedPlane?: string; shape?: string };
+  rimMm?: number;
 };
 type Doc = {
   bufferViews: {
@@ -78,7 +80,12 @@ export async function standardErrors(v: RecordGeometry) {
   };
   const { min: low, max: high } = bounds(points, 1);
   // A wavy lip or rolled tube reaches its widest point just below its crest.
-  const mouthDepth = v.pleatPlan ? (high - low) * 0.15 : 0.01;
+  const mouthDepth =
+    v.factoryPhoto?.shape === "square-fold"
+      ? (v.rimMm ?? 0) / 2 + 0.01
+      : v.pleatPlan
+        ? (high - low) * 0.15
+        : 0.01;
   const base = points.filter((p) => p[1]! <= low + 0.01),
     top = points.filter((p) => p[1]! >= high - mouthDepth);
   const d = v.listedMm,
@@ -87,8 +94,24 @@ export async function standardErrors(v: RecordGeometry) {
       [d.baseDiameter ?? d.baseWidth, span(base, 2)],
       [d.topDiameter ?? d.topLength, span(top, 0)],
       [d.topDiameter ?? d.topWidth, span(top, 2)],
-      [d.length, span(v.photoModel?.listedPlane === "base" ? base : points, 0)],
-      [d.width, span(v.photoModel?.listedPlane === "base" ? base : points, 2)],
+      [
+        d.length,
+        span(
+          (v.photoModel?.listedPlane ?? v.factoryPhoto?.listedPlane) === "base"
+            ? base
+            : points,
+          0,
+        ),
+      ],
+      [
+        d.width,
+        span(
+          (v.photoModel?.listedPlane ?? v.factoryPhoto?.listedPlane) === "base"
+            ? base
+            : points,
+          2,
+        ),
+      ],
       [d.height, high - low],
     ];
   const errors = checked.flatMap(([expected, actual]) =>

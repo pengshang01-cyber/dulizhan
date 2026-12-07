@@ -84,7 +84,7 @@
         "topY": 69.0,
         "height": 32.0
       },
-      "pleats": 8,
+      "pleats": 14,
       "rimMm": 0,
       "missing": [
         "请量杯口直径",
@@ -93,9 +93,16 @@
       ],
       "estimated": [
         "图中采用的底、口、高分别是 50×50、69×69、32 mm；只把工厂表列出的数当作已量值",
-        "周向暂画 8 道折或花瓣"
+        "高度变化、纸片叠压量和口沿深浅仅按照片示意"
       ],
-      "url": "/models/catalog/star-fluted-pudding-cups/medium.glb"
+      "url": "/models/catalog/star-fluted-pudding-cups/medium.glb",
+      "factoryPhoto": {
+        "date": "2026-12-07",
+        "shape": "fluted-star",
+        "files": ["04-01-P01", "04-01-P09", "04-01-P13"],
+        "note": "带尺白杯约 50 × 32 mm，对上中号。白杯俯视见 14 个宽波峰，是否同一只请工厂认图；只改隐藏的中号示意。",
+        "visiblePeaks": 14
+      }
     },
     {
       "id": "large",

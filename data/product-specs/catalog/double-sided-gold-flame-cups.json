@@ -46,14 +46,25 @@
         "topY": 69.0,
         "height": 73.0
       },
-      "pleats": 8,
+      "pleats": null,
       "rimMm": 0,
-      "missing": ["请量杯口直径", "请拍顶部，并量花尖和凹处的高度"],
+      "missing": [
+        "请量杯口直径",
+        "请拍顶部，并量花尖和凹处的高度",
+        "请确认四个纸尖下面的侧壁一圈有几道褶"
+      ],
       "estimated": [
         "图中采用的底、口、高分别是 50×50、69×69、73 mm；只把工厂表列出的数当作已量值",
-        "周向暂画 8 道折或花瓣"
+        "高度变化、纸片叠压量和口沿深浅仅按照片示意"
       ],
-      "url": "/models/catalog/double-sided-gold-flame-cups/140.glb"
+      "url": "/models/catalog/double-sided-gold-flame-cups/140.glb",
+      "factoryPhoto": {
+        "date": "2026-12-07",
+        "shape": "four-tips",
+        "files": ["04-06-P01", "04-06-P08"],
+        "note": "方形外口有四个尖，底部收成圆形，金属面有方向性反光。",
+        "visiblePeaks": 4
+      }
     }
   ]
 }

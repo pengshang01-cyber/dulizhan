@@ -24,6 +24,7 @@ def prepare():
     requested=os.environ.get("M311_PILOT_ROWS","")
     pilot_rows={int(value) for value in requested.split(",")} if requested and not plan_only else set()
     from m32.catalog_update import photo_rows, apply_photo_review
+    from factory_photos_dec7 import apply_factory_observations
     reviewed=photo_rows()
     rows=read(WORK/"catalog-rows.json")
     if pilot_rows.difference(row["row"] for row in rows):
@@ -58,6 +59,7 @@ def prepare():
             stock=row["refined"]
             v["url"]=f"/models/{'' if stock else 'catalog/'}{slug}/{v['id']}.glb"
             apply_photo_review(v,reviewed.get(v["row"]))
+            apply_factory_observations(v)
             variants.append(v)
         record={"slug":slug,"product":p["title"],"category":cat,"categoryName":source[0]["category"],
             "published":not p.get("draft",False),"family":f,"familyName":FAMILIES[f],

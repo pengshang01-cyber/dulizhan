@@ -62,7 +62,13 @@
         "卷边宽暂按 1.88 mm",
         "转角半径仅作外形示意"
       ],
-      "url": "/models/catalog/double-sided-gold-rectangular-rolled-rim-cups/80x40x40-mm.glb"
+      "url": "/models/catalog/double-sided-gold-rectangular-rolled-rim-cups/80x40x40-mm.glb",
+      "factoryPhoto": {
+        "date": "2026-12-07",
+        "shape": "square-fold",
+        "files": ["03-11-V05"],
+        "note": "两个长侧面平整，转角叠折，卷边顺着转角走。"
+      }
     }
   ]
 }

@@ -53,9 +53,16 @@
       "estimated": [
         "图中采用的底、口、高分别是 155×155、213.9×213.9、35 mm；只把工厂表列出的数当作已量值",
         "周向暂画 74 道折或花瓣",
-        "卷边宽暂按 4 mm"
+        "卷边宽暂按 4 mm",
+        "盘底两组压圈的位置和深浅只作外观示意；金属反光下数不清整圈侧褶"
       ],
-      "url": "/models/catalog/large-round-rolled-rim-trays/155x35-mm.glb"
+      "url": "/models/catalog/large-round-rolled-rim-trays/155x35-mm.glb",
+      "factoryPhoto": {
+        "date": "2026-12-07",
+        "shape": "pressed-tray",
+        "files": ["03-17-P01", "03-17-P02", "03-17-P03"],
+        "note": "盘底和反面可见同心压圈，盘沿有卷边。"
+      }
     }
   ]
 }
