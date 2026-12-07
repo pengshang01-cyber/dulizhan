@@ -4,9 +4,23 @@
   "category": "muffin-molded-cups.json",
   "title": { "en": "Plain Molded Baking Cups", "zh": "普通机制杯" },
   "summary": {
-    "en": "Plain Molded Baking Cups made from PE-coated cupstock.",
-    "zh": "普通机制杯，材质为 PE 淋膜口杯纸。"
+    "en": "The plain exterior keeps attention on the muffin or small cake in this molded baking cup. Compare the formed sizes against your portion rather than judging size by the colour of the paper.",
+    "zh": "素面机制杯以简洁的杯身陈列玛芬或小蛋糕。选购时可直接拿实际份量比成形规格，纸面颜色另行选择。"
   },
+  "buyerPoints": [
+    {
+      "en": "Material: PE-coated cupstock, 160 g/m².",
+      "zh": "材料：PE 淋膜口杯纸，160 g/m²。"
+    },
+    {
+      "en": "Base diameter: 50–61 mm.",
+      "zh": "底径：50–61 mm。"
+    },
+    {
+      "en": "Packing for Small: 50 pcs / OPP bag.",
+      "zh": "小号 的包装：50 只 / OPP 袋。"
+    }
+  ],
   "images": [
     {
       "image": "../../assets/images/products/plain-molded-baking-cups-m15-photo.webp",
@@ -87,10 +101,13 @@
   "colors": [],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
-  "seoTitle": { "en": "Plain Molded Baking Cups", "zh": "普通机制杯" },
+  "seoTitle": {
+    "en": "Plain Molded Baking Cups | Junbeili",
+    "zh": "普通机制杯｜俊焙利"
+  },
   "seoDescription": {
-    "en": "Plain Molded Baking Cups made from PE-coated cupstock.",
-    "zh": "普通机制杯，材质为 PE 淋膜口杯纸。"
+    "en": "The plain exterior keeps attention on the muffin or small cake in this molded baking cup.",
+    "zh": "素面机制杯以简洁的杯身陈列玛芬或小蛋糕。选购时可直接拿实际份量比成形规格，纸面颜色另行选择。"
   },
   "featured": false,
   "order": 45,

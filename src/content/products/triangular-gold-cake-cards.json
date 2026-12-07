@@ -4,9 +4,23 @@
   "category": "cake-boards.json",
   "title": { "en": "Triangular Gold Cake Cards", "zh": "三角形金卡垫" },
   "summary": {
-    "en": "Triangular Gold Cake Cards made from Food-grade white card.",
-    "zh": "三角形金卡垫，材质为 食品级白卡。"
+    "en": "A triangular gold card follows the shape of a wedge of cake. Measure the widest end as well as the distance from the tip to the back edge.",
+    "zh": "三角形金卡垫适合扇形蛋糕切件。量尺寸时可分别看宽端，以及从尖端到后边的距离。"
   },
+  "buyerPoints": [
+    {
+      "en": "Material: Food-grade white card, 700 g/m².",
+      "zh": "材料：食品级白卡，700 g/m²。"
+    },
+    {
+      "en": "Board length: 115–118 mm.",
+      "zh": "板长：115–118 mm。"
+    },
+    {
+      "en": "Colors include Gold.",
+      "zh": "颜色可选金色。"
+    }
+  ],
   "images": [
     {
       "image": "../../assets/images/products/triangular-gold-cake-cards-m16-photo.webp",
@@ -104,10 +118,13 @@
   "colors": [{ "en": "Gold", "zh": "金色", "swatch": "#c6a244" }],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
-  "seoTitle": { "en": "Triangular Gold Cake Cards", "zh": "三角形金卡垫" },
+  "seoTitle": {
+    "en": "Triangular Gold Cake Cards | Junbeili",
+    "zh": "三角形金卡垫｜俊焙利"
+  },
   "seoDescription": {
-    "en": "Triangular Gold Cake Cards made from Food-grade white card.",
-    "zh": "三角形金卡垫，材质为 食品级白卡。"
+    "en": "A triangular gold card follows the shape of a wedge of cake. Measure the widest end as well as the distance from the tip to the back edge.",
+    "zh": "三角形金卡垫适合扇形蛋糕切件。量尺寸时可分别看宽端，以及从尖端到后边的距离。"
   },
   "featured": false,
   "order": 109

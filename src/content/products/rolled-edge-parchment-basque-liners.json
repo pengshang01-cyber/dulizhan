@@ -7,9 +7,23 @@
     "zh": "硅油纸翻边巴斯克纸托"
   },
   "summary": {
-    "en": "Rolled-Edge Parchment Basque Liners made from silicone-coated parchment.",
-    "zh": "硅油纸翻边巴斯克纸托，材质为 硅油纸。"
+    "en": "A turned edge gives this parchment Basque liner a defined outline around the cake. Include the edge when checking clearance in a presentation box.",
+    "zh": "这款硅油纸巴斯克纸托的上沿向外翻起，围在蛋糕四周。选展示盒时，要把翻边占用的宽度也算进去。"
   },
+  "buyerPoints": [
+    {
+      "en": "Material: Silicone-coated parchment, 40 g/m².",
+      "zh": "材料：硅油纸，40 g/m²。"
+    },
+    {
+      "en": "Base diameter: 85 mm.",
+      "zh": "底径：85 mm。"
+    },
+    {
+      "en": "Colors include Natural kraft, White.",
+      "zh": "颜色可选本色、白色。"
+    }
+  ],
   "images": [
     {
       "image": "../../assets/images/products/rolled-edge-parchment-basque-liners-01.webp",
@@ -64,12 +78,12 @@
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
   "seoTitle": {
-    "en": "Rolled-Edge Parchment Basque Liners",
-    "zh": "硅油纸翻边巴斯克纸托"
+    "en": "Rolled-Edge Parchment Basque Liners | Junbeili",
+    "zh": "硅油纸翻边巴斯克纸托｜俊焙利"
   },
   "seoDescription": {
-    "en": "Rolled-Edge Parchment Basque Liners made from silicone-coated parchment.",
-    "zh": "硅油纸翻边巴斯克纸托，材质为 硅油纸。"
+    "en": "A turned edge gives this parchment Basque liner a defined outline around the cake. Include the edge when checking clearance in a presentation box.",
+    "zh": "这款硅油纸巴斯克纸托的上沿向外翻起，围在蛋糕四周。选展示盒时，要把翻边占用的宽度也算进去。"
   },
   "featured": false,
   "order": 38

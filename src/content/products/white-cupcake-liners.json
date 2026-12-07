@@ -4,9 +4,23 @@
   "category": "cupcake-liners.json",
   "title": { "en": "White Cupcake Liners", "zh": "白色蛋糕纸托" },
   "summary": {
-    "en": "White Cupcake Liners in the cupcake liners range.",
-    "zh": "白色蛋糕纸托，属于蛋糕纸托系列。"
+    "en": "A white liner makes a neutral border for decorated or uniced cupcakes. Check the paper choice and formed size together when matching an existing white liner.",
+    "zh": "白色蛋糕纸托适合素面或已装饰的纸杯蛋糕。照已有白纸托补货时，可把用纸和成杯规格一起核对。"
   },
+  "buyerPoints": [
+    {
+      "en": "Material: Baking paper or greaseproof paper, 38 g/m².",
+      "zh": "材料：蛋糕纸 / 防油纸（两种都有），38 g/m²。"
+    },
+    {
+      "en": "Listed sizes include 11 cm.",
+      "zh": "规格包括11 厘米。"
+    },
+    {
+      "en": "Colors include White.",
+      "zh": "颜色可选白色。"
+    }
+  ],
   "images": [
     {
       "image": "../../assets/images/products/white-cupcake-liners-01.webp",
@@ -49,10 +63,13 @@
   "colors": [{ "en": "White", "zh": "白色", "swatch": "#ffffff" }],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
-  "seoTitle": { "en": "White Cupcake Liners", "zh": "白色蛋糕纸托" },
+  "seoTitle": {
+    "en": "White Cupcake Liners | Junbeili",
+    "zh": "白色蛋糕纸托｜俊焙利"
+  },
   "seoDescription": {
-    "en": "White Cupcake Liners in the cupcake liners range.",
-    "zh": "白色蛋糕纸托，属于蛋糕纸托系列。"
+    "en": "A white liner makes a neutral border for decorated or uniced cupcakes.",
+    "zh": "白色蛋糕纸托适合素面或已装饰的纸杯蛋糕。照已有白纸托补货时，可把用纸和成杯规格一起核对。"
   },
   "featured": false,
   "order": 82

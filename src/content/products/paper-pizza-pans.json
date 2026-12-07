@@ -4,9 +4,27 @@
   "category": "paper-baking-molds.json",
   "title": { "en": "Paper Pizza Pans", "zh": "纸质披萨盘" },
   "summary": {
-    "en": "Paper Pizza Pans made from PET-coated paper.",
-    "zh": "纸质披萨盘，材质为 PET 淋膜纸。"
+    "en": "A shallow round paper pan follows the outline of an individual pizza. Match the pizza base to the flat part of the pan, then check the outer edge against the box.",
+    "zh": "纸质披萨盘的圆形浅盘适合单份披萨。先让饼底与盘底相配，再用盘的外沿尺寸核对外盒。"
   },
+  "buyerPoints": [
+    {
+      "en": "Material: PET-coated paper, 110 g/m².",
+      "zh": "材料：PET 淋膜纸，110 g/m²。"
+    },
+    {
+      "en": "Base diameter: 115–200 mm.",
+      "zh": "底径：115–200 mm。"
+    },
+    {
+      "en": "Colors include Natural kraft, White with print.",
+      "zh": "颜色可选本色、白底印花。"
+    },
+    {
+      "en": "Finish options shown: plain, printed.",
+      "zh": "样品外观：素色、印花。"
+    }
+  ],
   "images": [
     {
       "image": "../../assets/images/products/paper-pizza-pans-m16-photo.webp",
@@ -240,10 +258,13 @@
     { "en": "Printed", "zh": "印花" }
   ],
   "customizable": "TODO_CUSTOMIZABLE",
-  "seoTitle": { "en": "Paper Pizza Pans", "zh": "纸质披萨盘" },
+  "seoTitle": {
+    "en": "Paper Pizza Pans | Junbeili",
+    "zh": "纸质披萨盘｜俊焙利"
+  },
   "seoDescription": {
-    "en": "Paper Pizza Pans made from PET-coated paper.",
-    "zh": "纸质披萨盘，材质为 PET 淋膜纸。"
+    "en": "A shallow round paper pan follows the outline of an individual pizza.",
+    "zh": "纸质披萨盘的圆形浅盘适合单份披萨。先让饼底与盘底相配，再用盘的外沿尺寸核对外盒。"
   },
   "featured": false,
   "order": 43

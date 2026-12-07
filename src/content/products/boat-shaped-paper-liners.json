@@ -4,9 +4,23 @@
   "category": "cupcake-liners.json",
   "title": { "en": "Boat-Shaped Paper Liners", "zh": "小船型纸托" },
   "summary": {
-    "en": "Boat-Shaped Paper Liners made from baking paper.",
-    "zh": "小船型纸托，材质为 蛋糕纸。"
+    "en": "A narrow paper boat cradles an oblong pastry while leaving its top in view. Check the width of the pastry as well as its length against the base of the liner.",
+    "zh": "小船型纸托适合托住长条点心，点心上面可直接展示。除了长度，也要核对点心最宽处能不能放进托底。"
   },
+  "buyerPoints": [
+    {
+      "en": "Material: Baking paper, 40 g/m².",
+      "zh": "材料：蛋糕纸，40 g/m²。"
+    },
+    {
+      "en": "Height: 20 mm.",
+      "zh": "成形高度：20 mm。"
+    },
+    {
+      "en": "For ordering: check the width of the pastry as well as its length against the base of the liner.",
+      "zh": "配型时可参考：除了长度，也要核对点心最宽处能不能放进托底。"
+    }
+  ],
   "images": [
     {
       "image": "../../assets/images/products/boat-shaped-paper-liners-01.webp",
@@ -40,10 +54,13 @@
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
   "packaging": { "en": "1000 pcs/pack × 50 packs", "zh": "1000 个/包 × 50 包" },
-  "seoTitle": { "en": "Boat-Shaped Paper Liners", "zh": "小船型纸托" },
+  "seoTitle": {
+    "en": "Boat-Shaped Paper Liners | Junbeili",
+    "zh": "小船型纸托｜俊焙利"
+  },
   "seoDescription": {
-    "en": "Boat-Shaped Paper Liners made from baking paper.",
-    "zh": "小船型纸托，材质为 蛋糕纸。"
+    "en": "A narrow paper boat cradles an oblong pastry while leaving its top in view.",
+    "zh": "小船型纸托适合托住长条点心，点心上面可直接展示。除了长度，也要核对点心最宽处能不能放进托底。"
   },
   "featured": false,
   "order": 79

@@ -4,9 +4,23 @@
   "category": "paper-bowls-trays.json",
   "title": { "en": "Paper Barbecue Trays", "zh": "烧烤纸盘" },
   "summary": {
-    "en": "Paper Barbecue Trays made from PE-coated paper.",
-    "zh": "烧烤纸盘，材质为 PE 淋膜纸。"
+    "en": "These shallow paper trays hold a serving of barbecue or snacks for counter service. Pick a tray size for the food after portioning so pieces sit within the raised sides.",
+    "zh": "烧烤纸盘可用来盛分好的烧烤或小吃。按实际一份食物的长宽选盘，让食物落在四周盘边以内。"
   },
+  "buyerPoints": [
+    {
+      "en": "Material: PE-coated paper.",
+      "zh": "材料：PE 淋膜纸。"
+    },
+    {
+      "en": "Base length: 125–198 mm.",
+      "zh": "底部长：125–198 mm。"
+    },
+    {
+      "en": "Colors include Natural kraft.",
+      "zh": "颜色可选本色。"
+    }
+  ],
   "images": [
     {
       "image": "../../assets/images/products/paper-barbecue-trays-01.webp",
@@ -84,10 +98,13 @@
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
   "packaging": { "en": "50 pcs/pack × 12 packs", "zh": "50 个/包 × 12 包" },
-  "seoTitle": { "en": "Paper Barbecue Trays", "zh": "烧烤纸盘" },
+  "seoTitle": {
+    "en": "Paper Barbecue Trays | Junbeili",
+    "zh": "烧烤纸盘｜俊焙利"
+  },
   "seoDescription": {
-    "en": "Paper Barbecue Trays made from PE-coated paper.",
-    "zh": "烧烤纸盘，材质为 PE 淋膜纸。"
+    "en": "These shallow paper trays hold a serving of barbecue or snacks for counter service.",
+    "zh": "烧烤纸盘可用来盛分好的烧烤或小吃。按实际一份食物的长宽选盘，让食物落在四周盘边以内。"
   },
   "featured": false,
   "order": 62

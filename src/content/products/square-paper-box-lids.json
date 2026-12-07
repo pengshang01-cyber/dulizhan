@@ -4,9 +4,23 @@
   "category": "cake-boxes.json",
   "title": { "en": "Square Paper Box Lids", "zh": "正方形纸盒盖" },
   "summary": {
-    "en": "Square Paper Box Lids made from clear PET sheet.",
-    "zh": "正方形纸盒盖，材质为 PET 透明片（塑料）。"
+    "en": "The transparent top keeps a dessert visible in its matching square paper box. Check the box model before comparing lid dimensions because the fit is set by the rim.",
+    "zh": "方形纸盒盖为透明盖，合盖后也便于看见甜点。配盖时先认准盒身型号，再依据盒口核对盖边。"
   },
+  "buyerPoints": [
+    {
+      "en": "Material: Clear PET sheet.",
+      "zh": "材料：PET 透明片（塑料）。"
+    },
+    {
+      "en": "Base length: 88–133 mm.",
+      "zh": "底部长：88–133 mm。"
+    },
+    {
+      "en": "Colors include Clear.",
+      "zh": "颜色可选透明。"
+    }
+  ],
   "images": [
     {
       "image": "../../assets/images/products/square-paper-box-lids-m16-photo.webp",
@@ -87,10 +101,13 @@
   "colors": [{ "en": "Clear", "zh": "透明", "swatch": "#edf3f3" }],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
-  "seoTitle": { "en": "Square Paper Box Lids", "zh": "正方形纸盒盖" },
+  "seoTitle": {
+    "en": "Square Paper Box Lids | Junbeili",
+    "zh": "正方形纸盒盖｜俊焙利"
+  },
   "seoDescription": {
-    "en": "Square Paper Box Lids made from clear PET sheet.",
-    "zh": "正方形纸盒盖，材质为 PET 透明片（塑料）。"
+    "en": "The transparent top keeps a dessert visible in its matching square paper box.",
+    "zh": "方形纸盒盖为透明盖，合盖后也便于看见甜点。配盖时先认准盒身型号，再依据盒口核对盖边。"
   },
   "featured": false,
   "order": 94

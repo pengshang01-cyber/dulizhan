@@ -4,9 +4,27 @@
   "category": "cupcake-liners.json",
   "title": { "en": "Translucent Cupcake Liners", "zh": "半透明纸托" },
   "summary": {
-    "en": "Translucent Cupcake Liners made from translucent paper.",
-    "zh": "半透明纸托，材质为 半透明纸。"
+    "en": "A translucent wrapper lets the baked cupcake contribute to its final appearance. Compare paper colour samples with the actual cake, especially when buying several colours for one display.",
+    "zh": "半透明纸托的展示效果会受到蛋糕本身颜色影响。同一组陈列要搭配多种颜色时，可以把实际糕点放进样杯再比较。"
   },
+  "buyerPoints": [
+    {
+      "en": "Translucent paper is available in 24 / 31 / 40 g/m².",
+      "zh": "半透明纸，24 / 31 / 40 g/m² 可选。"
+    },
+    {
+      "en": "Base diameter: 25–80 mm.",
+      "zh": "底径：25–80 mm。"
+    },
+    {
+      "en": "Colors include White, Yellow, Dark brown, Pink.",
+      "zh": "颜色可选白色、黄色、深棕色、粉色。"
+    },
+    {
+      "en": "Customization is available. Include your size and design requirements when requesting a quote.",
+      "zh": "可定制。询价时请写明所需规格和设计要求。"
+    }
+  ],
   "images": [
     {
       "image": "../../assets/images/products/translucent-cupcake-liners-01.webp",
@@ -125,10 +143,13 @@
     "en": "11 cm blank — 1000 pcs/pack × 50 packs\n13 cm blank — 1000 pcs/pack × 50 packs\n14 cm blank — 1000 pcs/pack × 10 packs",
     "zh": "11 cm 展开规格 — 包装 1000 个/包 × 50 包\n13 cm 展开规格 — 包装 1000 个/包 × 50 包\n14 cm 展开规格 — 包装 1000 个/包 × 10 包"
   },
-  "seoTitle": { "en": "Translucent Cupcake Liners", "zh": "半透明纸托" },
+  "seoTitle": {
+    "en": "Translucent Cupcake Liners | Junbeili",
+    "zh": "半透明纸托｜俊焙利"
+  },
   "seoDescription": {
-    "en": "Translucent Cupcake Liners made from translucent paper.",
-    "zh": "半透明纸托，材质为 半透明纸。"
+    "en": "A translucent wrapper lets the baked cupcake contribute to its final appearance.",
+    "zh": "半透明纸托的展示效果会受到蛋糕本身颜色影响。同一组陈列要搭配多种颜色时，可以把实际糕点放进样杯再比较。"
   },
   "featured": false,
   "order": 10

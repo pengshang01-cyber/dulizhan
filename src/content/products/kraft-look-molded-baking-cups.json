@@ -4,9 +4,23 @@
   "category": "muffin-molded-cups.json",
   "title": { "en": "Kraft-Look Molded Baking Cups", "zh": "牛皮色机制杯" },
   "summary": {
-    "en": "Kraft-Look Molded Baking Cups made from PE-coated cupstock.",
-    "zh": "牛皮色机制杯，材质为 PE 淋膜口杯纸。"
+    "en": "These molded cups pair a kraft-coloured appearance with the listed coated cupstock. Select the size by the baked portion and compare the paper colour on a sample.",
+    "zh": "牛皮色机制杯以本色外观搭配所列的淋膜杯纸。可按单份糕点选大小，再用样杯核对纸面颜色。"
   },
+  "buyerPoints": [
+    {
+      "en": "Material: PE-coated cupstock, 160 g/m².",
+      "zh": "材料：PE 淋膜口杯纸，160 g/m²。"
+    },
+    {
+      "en": "Base diameter: 50–61 mm.",
+      "zh": "底径：50–61 mm。"
+    },
+    {
+      "en": "Colors include Natural color.",
+      "zh": "颜色可选本色。"
+    }
+  ],
   "images": [
     {
       "image": "../../assets/images/products/kraft-look-molded-baking-cups-01.webp",
@@ -70,10 +84,13 @@
   "colors": [{ "en": "Natural color", "zh": "本色" }],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
-  "seoTitle": { "en": "Kraft-Look Molded Baking Cups", "zh": "牛皮色机制杯" },
+  "seoTitle": {
+    "en": "Kraft-Look Molded Baking Cups | Junbeili",
+    "zh": "牛皮色机制杯｜俊焙利"
+  },
   "seoDescription": {
-    "en": "Kraft-Look Molded Baking Cups made from PE-coated cupstock.",
-    "zh": "牛皮色机制杯，材质为 PE 淋膜口杯纸。"
+    "en": "These molded cups pair a kraft-coloured appearance with the listed coated cupstock.",
+    "zh": "牛皮色机制杯以本色外观搭配所列的淋膜杯纸。可按单份糕点选大小，再用样杯核对纸面颜色。"
   },
   "featured": false,
   "order": 46,

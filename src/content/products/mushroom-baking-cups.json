@@ -4,9 +4,23 @@
   "category": "tulip-shaped-baking-cups.json",
   "title": { "en": "PET-Coated Mushroom Baking Cups", "zh": "PET 淋膜蘑菇杯" },
   "summary": {
-    "en": "PET-Coated Mushroom Baking Cups made from PET-coated paper.",
-    "zh": "PET 淋膜蘑菇杯，材质为 PET 淋膜纸。"
+    "en": "This formed cup is the base of the mushroom-cup family for individually packed desserts. If the display needs a cover, check the matching lid and the height above the filling together.",
+    "zh": "蘑菇杯系列可用于单份甜点盛装。要加盖时请一并核对配套盖，以及甜点顶部装饰所需的空间。"
   },
+  "buyerPoints": [
+    {
+      "en": "Material: PET-coated paper. Paper weight varies by size; see the specification table.",
+      "zh": "材料：PET 淋膜纸。各尺寸用纸克重见规格表。"
+    },
+    {
+      "en": "Base diameter: 45–48 mm.",
+      "zh": "底径：45–48 mm。"
+    },
+    {
+      "en": "Colors include White, Black, Red, Pink, Yellow.",
+      "zh": "颜色可选白色、黑色、红色、粉色、黄色。"
+    }
+  ],
   "images": [
     {
       "image": "../../assets/images/products/mushroom-baking-cups-01.webp",
@@ -93,12 +107,12 @@
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
   "seoTitle": {
-    "en": "PET-Coated Mushroom Baking Cups",
-    "zh": "PET 淋膜蘑菇杯"
+    "en": "PET-Coated Mushroom Baking Cups | Junbeili",
+    "zh": "PET 淋膜蘑菇杯｜俊焙利"
   },
   "seoDescription": {
-    "en": "PET-Coated Mushroom Baking Cups made from PET-coated paper.",
-    "zh": "PET 淋膜蘑菇杯，材质为 PET 淋膜纸。"
+    "en": "This formed cup is the base of the mushroom-cup family for individually packed desserts.",
+    "zh": "蘑菇杯系列可用于单份甜点盛装。要加盖时请一并核对配套盖，以及甜点顶部装饰所需的空间。"
   },
   "featured": false,
   "order": 102

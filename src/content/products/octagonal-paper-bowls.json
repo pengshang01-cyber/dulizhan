@@ -4,9 +4,23 @@
   "category": "paper-bowls-trays.json",
   "title": { "en": "Octagonal Paper Bowls", "zh": "八角纸碗" },
   "summary": {
-    "en": "Octagonal Paper Bowls made from PE-coated paper.",
-    "zh": "八角纸碗，材质为 PE 淋膜纸。"
+    "en": "An eight-sided paper bowl frames a salad or dessert portion with flat panels around the opening. Start with the listed capacity and check the footprint of the bowl in your service setup.",
+    "zh": "八角纸碗可盛沙拉或甜品，开口周围由八个平边围成。先选标注容量，再核对碗底在餐盘或包装里的占位。"
   },
+  "buyerPoints": [
+    {
+      "en": "Material: PE-coated paper.",
+      "zh": "材料：PE 淋膜纸。"
+    },
+    {
+      "en": "Base length: 90–154 mm.",
+      "zh": "底部长：90–154 mm。"
+    },
+    {
+      "en": "Colors include Natural kraft.",
+      "zh": "颜色可选本色。"
+    }
+  ],
   "images": [
     {
       "image": "../../assets/images/products/octagonal-paper-bowls-01.webp",
@@ -109,10 +123,13 @@
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
   "packaging": { "en": "300 pcs", "zh": "300 个" },
-  "seoTitle": { "en": "Octagonal Paper Bowls", "zh": "八角纸碗" },
+  "seoTitle": {
+    "en": "Octagonal Paper Bowls | Junbeili",
+    "zh": "八角纸碗｜俊焙利"
+  },
   "seoDescription": {
-    "en": "Octagonal Paper Bowls made from PE-coated paper.",
-    "zh": "八角纸碗，材质为 PE 淋膜纸。"
+    "en": "An eight-sided paper bowl frames a salad or dessert portion with flat panels around the opening.",
+    "zh": "八角纸碗可盛沙拉或甜品，开口周围由八个平边围成。先选标注容量，再核对碗底在餐盘或包装里的占位。"
   },
   "featured": false,
   "order": 3

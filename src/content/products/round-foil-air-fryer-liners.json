@@ -7,9 +7,23 @@
     "zh": "圆形铝箔空气炸锅纸"
   },
   "summary": {
-    "en": "Round Foil-Laminated Air Fryer Liners made from foil-laminated paper.",
-    "zh": "圆形铝箔空气炸锅纸，材质为 铝箔复合纸。"
+    "en": "The round foil-laminated liner is an option for a matching round air-fryer basket. Measure the base and check that the appliance instructions allow this liner material.",
+    "zh": "圆形铝箔空气炸锅纸可与相配的圆篮配用。量好底径后，请先核对电器说明是否适用这种材料。"
   },
+  "buyerPoints": [
+    {
+      "en": "Material: Foil-laminated paper, 90 g/m².",
+      "zh": "材料：铝箔复合纸，90 g/m²。"
+    },
+    {
+      "en": "Base diameter: 160–200 mm.",
+      "zh": "底径：160–200 mm。"
+    },
+    {
+      "en": "Colors include Silver.",
+      "zh": "颜色可选银色。"
+    }
+  ],
   "images": [
     {
       "image": "../../assets/images/products/round-foil-air-fryer-liners-01.webp",
@@ -50,12 +64,12 @@
     "zh": "6 英寸 — 包装 50 个/包 × 120 包\n8 英寸 — 包装 50 个/包 × 60 包"
   },
   "seoTitle": {
-    "en": "Round Foil-Laminated Air Fryer Liners",
-    "zh": "圆形铝箔空气炸锅纸"
+    "en": "Round Foil-Laminated Air Fryer Liners | Junbeili",
+    "zh": "圆形铝箔空气炸锅纸｜俊焙利"
   },
   "seoDescription": {
-    "en": "Round Foil-Laminated Air Fryer Liners made from foil-laminated paper.",
-    "zh": "圆形铝箔空气炸锅纸，材质为 铝箔复合纸。"
+    "en": "The round foil-laminated liner is an option for a matching round air-fryer basket.",
+    "zh": "圆形铝箔空气炸锅纸可与相配的圆篮配用。量好底径后，请先核对电器说明是否适用这种材料。"
   },
   "featured": false,
   "order": 71

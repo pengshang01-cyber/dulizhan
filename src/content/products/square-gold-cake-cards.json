@@ -4,9 +4,23 @@
   "category": "cake-boards.json",
   "title": { "en": "Square Gold Cake Cards", "zh": "正方形金卡垫" },
   "summary": {
-    "en": "Square Gold Cake Cards made from Food-grade white card.",
-    "zh": "正方形金卡垫，材质为 食品级白卡。"
+    "en": "A square gold card can frame a small cake or a pastry cut to straight edges. Compare the listed card dimensions with the box opening before finalising the presentation.",
+    "zh": "正方形金卡垫可衬托小蛋糕或直边切件。确定摆法前，先用所选卡垫的实际尺寸核对盒口。"
   },
+  "buyerPoints": [
+    {
+      "en": "Material: Food-grade white card, 700 g/m².",
+      "zh": "材料：食品级白卡，700 g/m²。"
+    },
+    {
+      "en": "Board length: 72–90 mm.",
+      "zh": "板长：72–90 mm。"
+    },
+    {
+      "en": "Colors include Gold.",
+      "zh": "颜色可选金色。"
+    }
+  ],
   "images": [
     {
       "image": "../../assets/images/products/square-gold-cake-cards-m16-photo.webp",
@@ -104,10 +118,13 @@
   "colors": [{ "en": "Gold", "zh": "金色", "swatch": "#c6a244" }],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
-  "seoTitle": { "en": "Square Gold Cake Cards", "zh": "正方形金卡垫" },
+  "seoTitle": {
+    "en": "Square Gold Cake Cards | Junbeili",
+    "zh": "正方形金卡垫｜俊焙利"
+  },
   "seoDescription": {
-    "en": "Square Gold Cake Cards made from Food-grade white card.",
-    "zh": "正方形金卡垫，材质为 食品级白卡。"
+    "en": "A square gold card can frame a small cake or a pastry cut to straight edges.",
+    "zh": "正方形金卡垫可衬托小蛋糕或直边切件。确定摆法前，先用所选卡垫的实际尺寸核对盒口。"
   },
   "featured": false,
   "order": 112

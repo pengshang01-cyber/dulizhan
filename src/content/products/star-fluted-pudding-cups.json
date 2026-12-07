@@ -4,9 +4,23 @@
   "category": "tulip-shaped-baking-cups.json",
   "title": { "en": "Star-Fluted Pudding Cups", "zh": "星纹布丁杯" },
   "summary": {
-    "en": "Star-Fluted Pudding Cups made from PET-coated paper.",
-    "zh": "星纹布丁杯，材质为 PET 淋膜纸。"
+    "en": "The fluted profile gives an individual pudding or dessert a star-like outline in the display. Choose the size for the portion and compare the visible finish around the top edge.",
+    "zh": "星纹布丁杯以起伏的杯壁围出星纹轮廓，可用于单份布丁或其他甜点。按份量挑大小，再看成品周围露出的杯沿效果。"
   },
+  "buyerPoints": [
+    {
+      "en": "Material: PET-coated paper, 220 g/m².",
+      "zh": "材料：PET 淋膜纸，220 g/m²。"
+    },
+    {
+      "en": "Base diameter: 45–75 mm.",
+      "zh": "底径：45–75 mm。"
+    },
+    {
+      "en": "Colors include Gold, Silver, Dark brown, Turquoise, Pink.",
+      "zh": "颜色可选金色、银色、深棕色、蓝绿色、粉色。"
+    }
+  ],
   "images": [
     {
       "image": "../../assets/images/products/star-fluted-pudding-cups-01.webp",
@@ -100,10 +114,13 @@
   ],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
-  "seoTitle": { "en": "Star-Fluted Pudding Cups", "zh": "星纹布丁杯" },
+  "seoTitle": {
+    "en": "Star-Fluted Pudding Cups | Junbeili",
+    "zh": "星纹布丁杯｜俊焙利"
+  },
   "seoDescription": {
-    "en": "Star-Fluted Pudding Cups made from PET-coated paper.",
-    "zh": "星纹布丁杯，材质为 PET 淋膜纸。"
+    "en": "The fluted profile gives an individual pudding or dessert a star-like outline in the display.",
+    "zh": "星纹布丁杯以起伏的杯壁围出星纹轮廓，可用于单份布丁或其他甜点。按份量挑大小，再看成品周围露出的杯沿效果。"
   },
   "featured": false,
   "order": 44

@@ -4,9 +4,23 @@
   "category": "paper-bowls-trays.json",
   "title": { "en": "Round Paper Bowls", "zh": "圆形纸碗" },
   "summary": {
-    "en": "Round Paper Bowls made from PE-coated cupstock.",
-    "zh": "圆形纸碗，材质为 PE 淋膜口杯纸。"
+    "en": "A round paper bowl suits a spooned dessert or salad served as an individual portion. Use the listed size together with a sample portion to choose the presentation you want.",
+    "zh": "圆形纸碗适合分装甜品或沙拉。选择尺寸时可以装入一份实际食物，看看碗口留量和陈列效果。"
   },
+  "buyerPoints": [
+    {
+      "en": "Material: PE-coated cupstock, 260 g/m².",
+      "zh": "材料：PE 淋膜口杯纸，260 g/m²。"
+    },
+    {
+      "en": "Base diameter: 93–180 mm.",
+      "zh": "底径：93–180 mm。"
+    },
+    {
+      "en": "Colors include White, Natural kraft.",
+      "zh": "颜色可选白色、本色。"
+    }
+  ],
   "images": [
     {
       "image": "../../assets/images/products/round-paper-bowls-01.webp",
@@ -120,10 +134,13 @@
   ],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
-  "seoTitle": { "en": "Round Paper Bowls", "zh": "圆形纸碗" },
+  "seoTitle": {
+    "en": "Round Paper Bowls | Junbeili",
+    "zh": "圆形纸碗｜俊焙利"
+  },
   "seoDescription": {
-    "en": "Round Paper Bowls made from PE-coated cupstock.",
-    "zh": "圆形纸碗，材质为 PE 淋膜口杯纸。"
+    "en": "A round paper bowl suits a spooned dessert or salad served as an individual portion.",
+    "zh": "圆形纸碗适合分装甜品或沙拉。选择尺寸时可以装入一份实际食物，看看碗口留量和陈列效果。"
   },
   "featured": false,
   "order": 32

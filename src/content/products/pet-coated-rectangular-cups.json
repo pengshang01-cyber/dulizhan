@@ -7,9 +7,27 @@
     "zh": "PET 淋膜长方形纸杯"
   },
   "summary": {
-    "en": "PET-Coated Rectangular Baking Cups made from PET-coated paper.",
-    "zh": "PET 淋膜长方形纸杯，材质为 PET 淋膜纸。"
+    "en": "This elongated PET-coated cup gives a small loaf or pastry bar a rectangular paper surround. The long wall is a useful face to inspect when checking how a print reads on the formed cup.",
+    "zh": "PET 淋膜长方形纸杯可围住小条蛋糕或长条点心。核对印花时，沿成形后的长边看图案方向最直观。"
   },
+  "buyerPoints": [
+    {
+      "en": "Material: PET-coated paper, 110 g/m².",
+      "zh": "材料：PET 淋膜纸，110 g/m²。"
+    },
+    {
+      "en": "Height: 25–55 mm.",
+      "zh": "成形高度：25–55 mm。"
+    },
+    {
+      "en": "Colors include Natural kraft, White with print.",
+      "zh": "颜色可选本色、白底印花。"
+    },
+    {
+      "en": "Custom printing is available. Send your artwork and the size you need.",
+      "zh": "支持定制。询价时请附图稿和所需规格。"
+    }
+  ],
   "images": [
     {
       "image": "../../assets/images/products/pet-coated-rectangular-cups-brown-windmill-m32.webp",
@@ -80,12 +98,12 @@
     "zh": "3,000 / 4,000 个"
   },
   "seoTitle": {
-    "en": "PET-Coated Rectangular Baking Cups",
-    "zh": "PET 淋膜长方形纸杯"
+    "en": "PET-Coated Rectangular Baking Cups | Junbeili",
+    "zh": "PET 淋膜长方形纸杯｜俊焙利"
   },
   "seoDescription": {
-    "en": "PET-Coated Rectangular Baking Cups made from PET-coated paper.",
-    "zh": "PET 淋膜长方形纸杯，材质为 PET 淋膜纸。"
+    "en": "This elongated PET-coated cup gives a small loaf or pastry bar a rectangular paper surround.",
+    "zh": "PET 淋膜长方形纸杯可围住小条蛋糕或长条点心。核对印花时，沿成形后的长边看图案方向最直观。"
   },
   "featured": false,
   "order": 57,

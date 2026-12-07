@@ -4,9 +4,23 @@
   "category": "cupcake-liners.json",
   "title": { "en": "Foil-Laminated Cupcake Liners", "zh": "铝箔复合纸托" },
   "summary": {
-    "en": "Foil-Laminated Cupcake Liners made from foil-laminated paper.",
-    "zh": "铝箔复合纸托，材质为 铝箔复合纸。"
+    "en": "The foil-laminated exterior gives these pleated cupcake liners a metallic finish on the display tray. Choose the formed size to fit the cake and use the flat-paper measurement to identify the liner in the size list.",
+    "zh": "铝箔复合纸托的褶面带金属光泽，适合展示单只小蛋糕。选型时按成形后的杯底和高度配蛋糕，再用展开规格核对型号。"
   },
+  "buyerPoints": [
+    {
+      "en": "Material: Foil-laminated paper, 60 g/m².",
+      "zh": "材料：铝箔复合纸，60 g/m²。"
+    },
+    {
+      "en": "Base diameter: 25–50 mm.",
+      "zh": "底径：25–50 mm。"
+    },
+    {
+      "en": "Colors include Gold, Silver, Pink, Red, Green.",
+      "zh": "颜色可选金色、银色、粉色、红色、绿色。"
+    }
+  ],
   "images": [
     {
       "image": "../../assets/images/products/foil-laminated-cupcake-liners-01.webp",
@@ -241,10 +255,13 @@
     "en": "6.5 cm blank — 1000 pcs/pack × 50 packs\n11 cm blank — MOQ 2 cartons\n13 cm blank — 1000 pcs/pack × 30 packs",
     "zh": "6.5 cm 展开规格 — 包装 1000 个/包 × 50 包\n11 cm 展开规格 — 起订量 2 箱\n13 cm 展开规格 — 包装 1000 个/包 × 30 包"
   },
-  "seoTitle": { "en": "Foil-Laminated Cupcake Liners", "zh": "铝箔复合纸托" },
+  "seoTitle": {
+    "en": "Foil-Laminated Cupcake Liners | Junbeili",
+    "zh": "铝箔复合纸托｜俊焙利"
+  },
   "seoDescription": {
-    "en": "Foil-Laminated Cupcake Liners made from foil-laminated paper.",
-    "zh": "铝箔复合纸托，材质为 铝箔复合纸。"
+    "en": "The foil-laminated exterior gives these pleated cupcake liners a metallic finish on the display tray.",
+    "zh": "铝箔复合纸托的褶面带金属光泽，适合展示单只小蛋糕。选型时按成形后的杯底和高度配蛋糕，再用展开规格核对型号。"
   },
   "featured": false,
   "order": 115

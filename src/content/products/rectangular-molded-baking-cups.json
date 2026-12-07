@@ -4,9 +4,23 @@
   "category": "muffin-molded-cups.json",
   "title": { "en": "Rectangular Molded Baking Cups", "zh": "长方机制杯" },
   "summary": {
-    "en": "Rectangular Molded Baking Cups in the muffin & molded baking cups range.",
-    "zh": "长方机制杯，属于机制杯与马芬杯系列。"
+    "en": "A rectangular molded cup suits a small loaf or a line of bite-sized pieces. The long and short edges help distinguish neighbouring sizes that look similar from the side.",
+    "zh": "长方机制杯可用于小条蛋糕，或并排放置几块小点心。相邻规格侧面相似时，用杯底长边和短边区分更直观。"
   },
+  "buyerPoints": [
+    {
+      "en": "Material: PE-coated cupstock, 260 g/m².",
+      "zh": "材料：PE 淋膜口杯纸，260 g/m²。"
+    },
+    {
+      "en": "Height: 30–38 mm.",
+      "zh": "成形高度：30–38 mm。"
+    },
+    {
+      "en": "For ordering: the long and short edges help distinguish neighbouring sizes that look similar from the side.",
+      "zh": "配型时可参考：相邻规格侧面相似时，用杯底长边和短边区分更直观。"
+    }
+  ],
   "images": [
     {
       "image": "../../assets/images/products/rectangular-molded-baking-cups-01.webp",
@@ -77,10 +91,13 @@
     "en": "Small — 100 pcs/pack × 60 packs\nMedium-small — 100 pcs/pack × 30 packs\nMedium — 100 pcs/pack × 30 packs\nLarge — 100 pcs/pack × 20 packs",
     "zh": "小号 — 包装 100 个/包 × 60 包\n中小号 — 包装 100 个/包 × 30 包\n中号 — 包装 100 个/包 × 30 包\n大号 — 包装 100 个/包 × 20 包"
   },
-  "seoTitle": { "en": "Rectangular Molded Baking Cups", "zh": "长方机制杯" },
+  "seoTitle": {
+    "en": "Rectangular Molded Baking Cups | Junbeili",
+    "zh": "长方机制杯｜俊焙利"
+  },
   "seoDescription": {
-    "en": "Rectangular Molded Baking Cups in the muffin & molded baking cups range.",
-    "zh": "长方机制杯，属于机制杯与马芬杯系列。"
+    "en": "A rectangular molded cup suits a small loaf or a line of bite-sized pieces.",
+    "zh": "长方机制杯可用于小条蛋糕，或并排放置几块小点心。相邻规格侧面相似时，用杯底长边和短边区分更直观。"
   },
   "featured": false,
   "order": 116,

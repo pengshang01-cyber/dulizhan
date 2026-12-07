@@ -7,9 +7,27 @@
     "zh": "单面金长方形卷口杯"
   },
   "summary": {
-    "en": "Single-Sided Gold Rectangular Rolled-Rim Cups made from single-sided gold PET-coated paper.",
-    "zh": "单面金长方形卷口杯，材质为 单面金 PET 淋膜纸。"
+    "en": "A gold inner wall frames an oblong dessert while the outer wall carries its own colour. The rectangular base and rolled lip give two different measurements to check for packaging.",
+    "zh": "单面金长方形卷口杯以金色内壁衬托条状甜点，外壁颜色可另选。配包装时应分别核对方底和最外圈卷口。"
   },
+  "buyerPoints": [
+    {
+      "en": "Material: Single-sided gold PET-coated paper, 110 g/m².",
+      "zh": "材料：单面金 PET 淋膜纸，110 g/m²。"
+    },
+    {
+      "en": "Base length: 80 mm.",
+      "zh": "底部长：80 mm。"
+    },
+    {
+      "en": "Colors include Gold interior, White exterior, Red exterior, Pink exterior, Brown exterior.",
+      "zh": "颜色可选金色内壁、白色外壁、红色外壁、粉色外壁、棕色外壁。"
+    },
+    {
+      "en": "Finish options shown: gold print.",
+      "zh": "样品外观：金色印花。"
+    }
+  ],
   "images": [
     {
       "image": "../../assets/images/products/single-sided-gold-rectangular-rolled-rim-cups-m15-photo.webp",
@@ -118,12 +136,12 @@
     "zh": "80×40×40 mm — 起订量 2 箱"
   },
   "seoTitle": {
-    "en": "Single-Sided Gold Rectangular Rolled-Rim Cups",
-    "zh": "单面金长方形卷口杯"
+    "en": "Single-Sided Gold Rectangular Rolled-Rim Cups | Junbeili",
+    "zh": "单面金长方形卷口杯｜俊焙利"
   },
   "seoDescription": {
-    "en": "Single-Sided Gold Rectangular Rolled-Rim Cups made from single-sided gold PET-coated paper.",
-    "zh": "单面金长方形卷口杯，材质为 单面金 PET 淋膜纸。"
+    "en": "A gold inner wall frames an oblong dessert while the outer wall carries its own colour.",
+    "zh": "单面金长方形卷口杯以金色内壁衬托条状甜点，外壁颜色可另选。配包装时应分别核对方底和最外圈卷口。"
   },
   "featured": false,
   "order": 23

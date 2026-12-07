@@ -7,10 +7,32 @@
     "zh": "PET 淋膜圆形卷口杯"
   },
   "summary": {
-    "en": "PET-Coated Round Rolled-Rim Baking Cups made from PET-coated paper.",
-    "zh": "PET 淋膜圆形卷口杯，材质为 PET 淋膜纸。"
+    "en": "These round PET-coated baking cups have pressed side folds and a rolled paper rim. For custom artwork on the 5039, check the flat design and the folds of the formed cup in the online preview.",
+    "zh": "PET 淋膜圆形卷口杯的侧壁有压褶，杯口卷成一圈。5039 规格可在在线定制页同时看平纸上的设计和成杯后褶子遮住的位置。"
   },
   "photoFirst": true,
+  "buyerPoints": [
+    {
+      "en": "Material: PET-coated paper, 110 g/m².",
+      "zh": "材料：PET 淋膜纸，110 g/m²。"
+    },
+    {
+      "en": "Base diameter: 25–89 mm.",
+      "zh": "底径：25–89 mm。"
+    },
+    {
+      "en": "Colors include Lavender, Pink, Mint green, Magenta, Orange.",
+      "zh": "颜色可选浅紫色、粉色、薄荷绿、玫红色、橙色。"
+    },
+    {
+      "en": "Finish options shown: polka dot.",
+      "zh": "样品外观：波点。"
+    },
+    {
+      "en": "Customization is available. Include your size and design requirements when requesting a quote.",
+      "zh": "可定制。询价时请写明所需规格和设计要求。"
+    }
+  ],
   "images": [
     {
       "image": "../../assets/images/products/pet-coated-round-rolled-rim-baking-cups-5039-white.webp",
@@ -196,12 +218,12 @@
   "patterns": [{ "en": "Polka dot", "zh": "波点" }],
   "customizable": true,
   "seoTitle": {
-    "en": "PET-Coated Round Rolled-Rim Baking Cups",
-    "zh": "PET 淋膜圆形卷口杯"
+    "en": "PET-Coated Round Rolled-Rim Baking Cups | Junbeili",
+    "zh": "PET 淋膜圆形卷口杯｜俊焙利"
   },
   "seoDescription": {
-    "en": "PET-Coated Round Rolled-Rim Baking Cups made from PET-coated paper.",
-    "zh": "PET 淋膜圆形卷口杯，材质为 PET 淋膜纸。"
+    "en": "These round PET-coated baking cups have pressed side folds and a rolled paper rim.",
+    "zh": "PET 淋膜圆形卷口杯的侧壁有压褶，杯口卷成一圈。5039 规格可在在线定制页同时看平纸上的设计和成杯后褶子遮住的位置。"
   },
   "featured": false,
   "order": 14

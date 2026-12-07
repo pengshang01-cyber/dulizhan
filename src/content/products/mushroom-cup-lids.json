@@ -4,9 +4,23 @@
   "category": "tulip-shaped-baking-cups.json",
   "title": { "en": "Mushroom Cup Lids", "zh": "蘑菇杯配套盖" },
   "summary": {
-    "en": "Mushroom Cup Lids made from clear PET sheet.",
-    "zh": "蘑菇杯配套盖，材质为 PET 透明片（塑料）。"
+    "en": "Match this clear PET lid to the mushroom cup before planning a covered display. The opening size identifies the fit, while the dome clearance determines which decorations can sit underneath.",
+    "zh": "这只透明 PET 盖配蘑菇杯使用。先按杯口选择盖子，再用成品试放，看看上方装饰是否碰盖。"
   },
+  "buyerPoints": [
+    {
+      "en": "Material: Clear PET sheet.",
+      "zh": "材料：PET 透明片（塑料）。"
+    },
+    {
+      "en": "Listed diameter: 88 mm.",
+      "zh": "所列直径：88 mm。"
+    },
+    {
+      "en": "Colors include Clear.",
+      "zh": "颜色可选透明。"
+    }
+  ],
   "images": [
     {
       "image": "../../assets/images/products/mushroom-cup-lids-01.webp",
@@ -47,10 +61,13 @@
   "colors": [{ "en": "Clear", "zh": "透明", "swatch": "#edf3f3" }],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
-  "seoTitle": { "en": "Mushroom Cup Lids", "zh": "蘑菇杯配套盖" },
+  "seoTitle": {
+    "en": "Mushroom Cup Lids | Junbeili",
+    "zh": "蘑菇杯配套盖｜俊焙利"
+  },
   "seoDescription": {
-    "en": "Mushroom Cup Lids made from clear PET sheet.",
-    "zh": "蘑菇杯配套盖，材质为 PET 透明片（塑料）。"
+    "en": "Match this clear PET lid to the mushroom cup before planning a covered display.",
+    "zh": "这只透明 PET 盖配蘑菇杯使用。先按杯口选择盖子，再用成品试放，看看上方装饰是否碰盖。"
   },
   "featured": false,
   "order": 103

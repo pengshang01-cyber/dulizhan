@@ -4,9 +4,23 @@
   "category": "tulip-shaped-baking-cups.json",
   "title": { "en": "Flame-Shaped Baking Cups", "zh": "火焰纸杯" },
   "summary": {
-    "en": "Flame-Shaped Baking Cups made from PET-coated paper.",
-    "zh": "火焰纸杯，材质为 PET 淋膜纸。"
+    "en": "The pointed paper panels break up the outline of this baking cup around a cake. Pick the paper colour to suit the display, then compare the full rim height with the space under the lid.",
+    "zh": "火焰纸杯用向上伸出的尖边勾出糕点轮廓。可以先按陈列效果选颜色，再对照杯沿最高处核对盖内空间。"
   },
+  "buyerPoints": [
+    {
+      "en": "Material: PET-coated paper, 110 g/m².",
+      "zh": "材料：PET 淋膜纸，110 g/m²。"
+    },
+    {
+      "en": "Base diameter: 50 mm.",
+      "zh": "底径：50 mm。"
+    },
+    {
+      "en": "Colors include Natural kraft, Pink, Mint green, Yellow-green, Blue.",
+      "zh": "颜色可选本色、粉色、薄荷绿、黄绿色、蓝色。"
+    }
+  ],
   "images": [
     {
       "image": "../../assets/images/products/flame-paper-baking-cups-01.webp",
@@ -71,10 +85,13 @@
   ],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
-  "seoTitle": { "en": "Flame-Shaped Baking Cups", "zh": "火焰纸杯" },
+  "seoTitle": {
+    "en": "Flame-Shaped Baking Cups | Junbeili",
+    "zh": "火焰纸杯｜俊焙利"
+  },
   "seoDescription": {
-    "en": "Flame-Shaped Baking Cups made from PET-coated paper.",
-    "zh": "火焰纸杯，材质为 PET 淋膜纸。"
+    "en": "The pointed paper panels break up the outline of this baking cup around a cake.",
+    "zh": "火焰纸杯用向上伸出的尖边勾出糕点轮廓。可以先按陈列效果选颜色，再对照杯沿最高处核对盖内空间。"
   },
   "featured": false,
   "order": 58

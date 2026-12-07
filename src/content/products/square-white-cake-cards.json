@@ -4,9 +4,23 @@
   "category": "cake-boards.json",
   "title": { "en": "Square White Cake Cards", "zh": "正方形白卡垫" },
   "summary": {
-    "en": "Square White Cake Cards made from Food-grade white card.",
-    "zh": "正方形白卡垫，材质为 食品级白卡。"
+    "en": "This white square card provides a neutral base for an individual dessert or piece of cake. Check the flat area of the portion and the inner width of the destination box together.",
+    "zh": "白色方卡垫给单份甜点或蛋糕切件提供素净底面。选型时同时核对点心平底和包装盒的内部宽度。"
   },
+  "buyerPoints": [
+    {
+      "en": "Material: Food-grade white card, 700 g/m².",
+      "zh": "材料：食品级白卡，700 g/m²。"
+    },
+    {
+      "en": "Board length: 90 mm.",
+      "zh": "板长：90 mm。"
+    },
+    {
+      "en": "Colors include White.",
+      "zh": "颜色可选白色。"
+    }
+  ],
   "images": [
     {
       "image": "../../assets/images/products/square-white-cake-cards-m16-photo.webp",
@@ -67,10 +81,13 @@
   "colors": [{ "en": "White", "zh": "白色", "swatch": "#ffffff" }],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
-  "seoTitle": { "en": "Square White Cake Cards", "zh": "正方形白卡垫" },
+  "seoTitle": {
+    "en": "Square White Cake Cards | Junbeili",
+    "zh": "正方形白卡垫｜俊焙利"
+  },
   "seoDescription": {
-    "en": "Square White Cake Cards made from Food-grade white card.",
-    "zh": "正方形白卡垫，材质为 食品级白卡。"
+    "en": "This white square card provides a neutral base for an individual dessert or piece of cake.",
+    "zh": "白色方卡垫给单份甜点或蛋糕切件提供素净底面。选型时同时核对点心平底和包装盒的内部宽度。"
   },
   "featured": false,
   "order": 66

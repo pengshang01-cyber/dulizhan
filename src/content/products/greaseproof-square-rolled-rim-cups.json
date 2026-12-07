@@ -7,9 +7,23 @@
     "zh": "防油纸正方形卷口杯"
   },
   "summary": {
-    "en": "Greaseproof Square Rolled-Rim Cups made from Greaseproof paper.",
-    "zh": "防油纸正方形卷口杯，材质为 防油纸。"
+    "en": "A square base helps a small dessert sit neatly in this greaseproof cup. Compare the rim width with the available space when several cups share a box.",
+    "zh": "防油纸正方形卷口杯适合方块甜点。多只共用一个盒子时，可按杯口最宽处安排每只的位置。"
   },
+  "buyerPoints": [
+    {
+      "en": "Material: Greaseproof paper, 80 g/m².",
+      "zh": "材料：防油纸，80 g/m²。"
+    },
+    {
+      "en": "Base length: 65 mm.",
+      "zh": "底部长：65 mm。"
+    },
+    {
+      "en": "Colors include White, Natural kraft, Pink, Yellow, Blue.",
+      "zh": "颜色可选白色、本色、粉色、黄色、蓝色。"
+    }
+  ],
   "images": [
     {
       "image": "../../assets/images/products/greaseproof-square-rolled-rim-cups-m241-white.webp",
@@ -116,12 +130,12 @@
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
   "seoTitle": {
-    "en": "Greaseproof Square Rolled-Rim Cups",
-    "zh": "防油纸正方形卷口杯"
+    "en": "Greaseproof Square Rolled-Rim Cups | Junbeili",
+    "zh": "防油纸正方形卷口杯｜俊焙利"
   },
   "seoDescription": {
-    "en": "Greaseproof Square Rolled-Rim Cups made from Greaseproof paper.",
-    "zh": "防油纸正方形卷口杯，材质为 防油纸。"
+    "en": "A square base helps a small dessert sit neatly in this greaseproof cup. Compare the rim width with the available space when several cups share a box.",
+    "zh": "防油纸正方形卷口杯适合方块甜点。多只共用一个盒子时，可按杯口最宽处安排每只的位置。"
   },
   "featured": false,
   "order": 18

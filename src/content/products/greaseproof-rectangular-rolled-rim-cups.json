@@ -7,9 +7,23 @@
     "zh": "防油纸长方形卷口杯"
   },
   "summary": {
-    "en": "Greaseproof Rectangular Rolled-Rim Cups made from Greaseproof paper.",
-    "zh": "防油纸长方形卷口杯，材质为 防油纸。"
+    "en": "Greaseproof paper forms a narrow rectangular cup with a rolled lip for an oblong dessert. Compare the base and opening separately when matching a cake or takeaway box.",
+    "zh": "防油纸长方形卷口杯适合长条甜点，杯口有一圈卷边。配蛋糕或外盒时，分别看底面和开口尺寸。"
   },
+  "buyerPoints": [
+    {
+      "en": "Material: Greaseproof paper, 80 g/m².",
+      "zh": "材料：防油纸，80 g/m²。"
+    },
+    {
+      "en": "Base length: 80 mm.",
+      "zh": "底部长：80 mm。"
+    },
+    {
+      "en": "Colors include White, Pink, Yellow, Blue, Green.",
+      "zh": "颜色可选白色、粉色、黄色、蓝色、绿色。"
+    }
+  ],
   "images": [
     {
       "image": "../../assets/images/products/greaseproof-rectangular-rolled-rim-cups-01.webp",
@@ -111,12 +125,12 @@
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
   "seoTitle": {
-    "en": "Greaseproof Rectangular Rolled-Rim Cups",
-    "zh": "防油纸长方形卷口杯"
+    "en": "Greaseproof Rectangular Rolled-Rim Cups | Junbeili",
+    "zh": "防油纸长方形卷口杯｜俊焙利"
   },
   "seoDescription": {
-    "en": "Greaseproof Rectangular Rolled-Rim Cups made from Greaseproof paper.",
-    "zh": "防油纸长方形卷口杯，材质为 防油纸。"
+    "en": "Greaseproof paper forms a narrow rectangular cup with a rolled lip for an oblong dessert.",
+    "zh": "防油纸长方形卷口杯适合长条甜点，杯口有一圈卷边。配蛋糕或外盒时，分别看底面和开口尺寸。"
   },
   "featured": false,
   "order": 22

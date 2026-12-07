@@ -7,9 +7,23 @@
     "zh": "双面金长方形卷口杯"
   },
   "summary": {
-    "en": "Double-Sided Gold Rectangular Rolled-Rim Cups made from double-sided gold PET-coated paper.",
-    "zh": "双面金长方形卷口杯，材质为 双面金 PET 淋膜纸。"
+    "en": "The long footprint suits a small loaf or bar, with a rolled rim framing the opening. Gold is visible on the inside and the outside of this rectangular cup.",
+    "zh": "双面金长方形卷口杯可盛小条蛋糕或条状点心，开口四周有卷边。杯内和杯外都能看到金色。"
   },
+  "buyerPoints": [
+    {
+      "en": "Material: Double-sided gold PET-coated paper, 110 g/m².",
+      "zh": "材料：双面金 PET 淋膜纸，110 g/m²。"
+    },
+    {
+      "en": "Base length: 80 mm.",
+      "zh": "底部长：80 mm。"
+    },
+    {
+      "en": "Colors include Gold.",
+      "zh": "颜色可选金色。"
+    }
+  ],
   "images": [
     {
       "image": "../../assets/images/products/double-sided-gold-rectangular-rolled-rim-cups-01.webp",
@@ -104,12 +118,12 @@
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
   "seoTitle": {
-    "en": "Double-Sided Gold Rectangular Rolled-Rim Cups",
-    "zh": "双面金长方形卷口杯"
+    "en": "Double-Sided Gold Rectangular Rolled-Rim Cups | Junbeili",
+    "zh": "双面金长方形卷口杯｜俊焙利"
   },
   "seoDescription": {
-    "en": "Double-Sided Gold Rectangular Rolled-Rim Cups made from double-sided gold PET-coated paper.",
-    "zh": "双面金长方形卷口杯，材质为 双面金 PET 淋膜纸。"
+    "en": "The long footprint suits a small loaf or bar, with a rolled rim framing the opening. Gold is visible on the inside and the outside of this rectangular cup.",
+    "zh": "双面金长方形卷口杯可盛小条蛋糕或条状点心，开口四周有卷边。杯内和杯外都能看到金色。"
   },
   "featured": false,
   "order": 24

@@ -4,9 +4,27 @@
   "category": "cake-boxes.json",
   "title": { "en": "Rectangular Paper Trays with Lids", "zh": "长方形纸塑盒" },
   "summary": {
-    "en": "Rectangular Paper Trays with Lids made from PET-coated paper.",
-    "zh": "长方形纸塑盒，材质为 PET 淋膜纸。"
+    "en": "This rectangular paper tray and lid are listed as a paired format for presenting a dessert. Measure the portion on its longest side and check clearance under the lid.",
+    "zh": "长方形纸塑盒把纸托和配套盖作为一组，可用于展示单份甜点。先量成品最长边，再看盖内高度是否够用。"
   },
+  "buyerPoints": [
+    {
+      "en": "Material: PET-coated paper, 230 g/m².",
+      "zh": "材料：PET 淋膜纸，230 g/m²。"
+    },
+    {
+      "en": "Base length: 175 mm.",
+      "zh": "底部长：175 mm。"
+    },
+    {
+      "en": "Colors include White, Natural kraft, Green gingham, Pink gingham, Blue gingham.",
+      "zh": "颜色可选白色、本色、绿格、粉格、蓝格。"
+    },
+    {
+      "en": "Finish options shown: solid color, checked, printed.",
+      "zh": "样品外观：纯色、格纹、印花。"
+    }
+  ],
   "images": [
     {
       "image": "../../assets/images/products/rectangular-paper-trays-with-lids-m16-photo.webp",
@@ -100,12 +118,12 @@
   ],
   "customizable": "TODO_CUSTOMIZABLE",
   "seoTitle": {
-    "en": "Rectangular Paper Trays with Lids",
-    "zh": "长方形纸塑盒"
+    "en": "Rectangular Paper Trays with Lids | Junbeili",
+    "zh": "长方形纸塑盒｜俊焙利"
   },
   "seoDescription": {
-    "en": "Rectangular Paper Trays with Lids made from PET-coated paper.",
-    "zh": "长方形纸塑盒，材质为 PET 淋膜纸。"
+    "en": "This rectangular paper tray and lid are listed as a paired format for presenting a dessert.",
+    "zh": "长方形纸塑盒把纸托和配套盖作为一组，可用于展示单份甜点。先量成品最长边，再看盖内高度是否够用。"
   },
   "featured": false,
   "order": 74

@@ -60,6 +60,9 @@ const template = isPrintProduct(data.slug)
   : "";
 const poster = modelPoster(data.slug);
 const summary = confirmedLocalized(data.summary, locale);
+const buyerPoints = (data.buyerPoints ?? [])
+  .map((point) => confirmedLocalized(point, locale))
+  .filter(Boolean);
 const {
   rows: specificationRows,
   sizes,
@@ -234,6 +237,16 @@ const faqs = data.faqs.flatMap(({ q, a }) => {
         )}
         {summary && (
           <p class="mt-6 text-base leading-relaxed text-ink-soft">{summary}</p>
+        )}
+        {buyerPoints.length > 0 && (
+          <ul
+            data-buying-points
+            class="mt-5 list-disc space-y-1.5 pl-5 text-sm leading-relaxed text-ink-soft"
+          >
+            {buyerPoints.map((point) => (
+              <li>{point}</li>
+            ))}
+          </ul>
         )}
         {hasLids && (
           <p

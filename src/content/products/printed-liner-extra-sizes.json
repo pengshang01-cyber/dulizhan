@@ -7,9 +7,23 @@
     "zh": "印花蛋糕纸托补充规格"
   },
   "summary": {
-    "en": "Printed Cupcake Liners — Additional Sizes made from baking paper.",
-    "zh": "印花蛋糕纸托补充规格，材质为 蛋糕纸。"
+    "en": "These additional printed-liner formats extend the choice of fit around a cupcake. Compare their measurements with the pan and quote the exact size when requesting a matching print.",
+    "zh": "这组印花纸托补充了其他尺寸，便于给不同大小的小蛋糕配托。询价时写明所选规格和要配的模孔尺寸，方便核对花色。"
   },
+  "buyerPoints": [
+    {
+      "en": "Material: Baking paper, 40 g/m².",
+      "zh": "材料：蛋糕纸，40 g/m²。"
+    },
+    {
+      "en": "Base diameter: 35–50 mm.",
+      "zh": "底径：35–50 mm。"
+    },
+    {
+      "en": "Choose the print from a formed sample so you can see where the folds interrupt the design.",
+      "zh": "选印花时可看成形样杯，确认哪些图案会收进褶子。"
+    }
+  ],
   "images": [
     {
       "image": "../../assets/images/products/printed-liner-extra-sizes-01.webp",
@@ -102,12 +116,12 @@
   "patterns": [{ "en": "Printed", "zh": "印花" }],
   "customizable": "TODO_CUSTOMIZABLE",
   "seoTitle": {
-    "en": "Printed Cupcake Liners — Additional Sizes",
-    "zh": "印花蛋糕纸托补充规格"
+    "en": "Printed Cupcake Liners — Additional Sizes | Junbeili",
+    "zh": "印花蛋糕纸托补充规格｜俊焙利"
   },
   "seoDescription": {
-    "en": "Printed Cupcake Liners — Additional Sizes made from baking paper.",
-    "zh": "印花蛋糕纸托补充规格，材质为 蛋糕纸。"
+    "en": "These additional printed-liner formats extend the choice of fit around a cupcake.",
+    "zh": "这组印花纸托补充了其他尺寸，便于给不同大小的小蛋糕配托。询价时写明所选规格和要配的模孔尺寸，方便核对花色。"
   },
   "featured": false,
   "order": 78,

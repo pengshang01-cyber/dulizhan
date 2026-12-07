@@ -7,9 +7,27 @@
     "zh": "长方形硅油纸片"
   },
   "summary": {
-    "en": "Rectangular Baking Parchment Sheets made from silicone-coated parchment.",
-    "zh": "长方形硅油纸片，材质为 硅油纸。"
+    "en": "These pre-cut parchment rectangles fit production trays and can also sit beneath a pastry in its box. Match both edges to the flat area you want to cover.",
+    "zh": "长方形硅油纸片可垫烤盘，也可垫在盒内的点心下方。选购时把纸片的长、宽与需要覆盖的平面分别核对。"
   },
+  "buyerPoints": [
+    {
+      "en": "Material: Silicone-coated parchment, 40 g/m².",
+      "zh": "材料：硅油纸，40 g/m²。"
+    },
+    {
+      "en": "Sheet length: 20–60 cm.",
+      "zh": "纸片长：20–60 cm。"
+    },
+    {
+      "en": "Colors include White, Natural kraft.",
+      "zh": "颜色可选白色、本色。"
+    },
+    {
+      "en": "Customization is available. Include your size and design requirements when requesting a quote.",
+      "zh": "可定制。询价时请写明所需规格和设计要求。"
+    }
+  ],
   "images": [
     {
       "image": "../../assets/images/products/rectangular-baking-parchment-sheets-01.webp",
@@ -102,12 +120,12 @@
   "customizable": true,
   "packaging": { "en": "500 sheets/bag", "zh": "500 张/袋" },
   "seoTitle": {
-    "en": "Rectangular Baking Parchment Sheets",
-    "zh": "长方形硅油纸片"
+    "en": "Rectangular Baking Parchment Sheets | Junbeili",
+    "zh": "长方形硅油纸片｜俊焙利"
   },
   "seoDescription": {
-    "en": "Rectangular Baking Parchment Sheets made from silicone-coated parchment.",
-    "zh": "长方形硅油纸片，材质为 硅油纸。"
+    "en": "These pre-cut parchment rectangles fit production trays and can also sit beneath a pastry in its box. Match both edges to the flat area you want to cover.",
+    "zh": "长方形硅油纸片可垫烤盘，也可垫在盒内的点心下方。选购时把纸片的长、宽与需要覆盖的平面分别核对。"
   },
   "featured": false,
   "order": 5

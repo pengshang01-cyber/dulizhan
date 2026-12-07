@@ -4,9 +4,27 @@
   "category": "cake-boxes.json",
   "title": { "en": "Square Paper Trays with Lids", "zh": "方形纸塑盒" },
   "summary": {
-    "en": "Square Paper Trays with Lids made from PET-coated paper.",
-    "zh": "方形纸塑盒，材质为 PET 淋膜纸。"
+    "en": "The square footprint of this paper tray works for a compact dessert presentation. The lid is part of the listed set, so check the space both around and above the product.",
+    "zh": "方形纸塑盒可用于紧凑陈列的小份甜点。规格包含配盖，装入样品时可同时检查四周和顶部的余量。"
   },
+  "buyerPoints": [
+    {
+      "en": "Material: PET-coated paper, 230 g/m².",
+      "zh": "材料：PET 淋膜纸，230 g/m²。"
+    },
+    {
+      "en": "Base length: 120 mm.",
+      "zh": "底部长：120 mm。"
+    },
+    {
+      "en": "Colors include White, Natural kraft, Green gingham, Pink gingham, Blue gingham.",
+      "zh": "颜色可选白色、本色、绿格、粉格、蓝格。"
+    },
+    {
+      "en": "Finish options shown: solid color, checked, printed.",
+      "zh": "样品外观：纯色、格纹、印花。"
+    }
+  ],
   "images": [
     {
       "image": "../../assets/images/products/square-paper-trays-with-lids-m16-photo.webp",
@@ -99,10 +117,13 @@
     { "en": "Printed", "zh": "印花" }
   ],
   "customizable": "TODO_CUSTOMIZABLE",
-  "seoTitle": { "en": "Square Paper Trays with Lids", "zh": "方形纸塑盒" },
+  "seoTitle": {
+    "en": "Square Paper Trays with Lids | Junbeili",
+    "zh": "方形纸塑盒｜俊焙利"
+  },
   "seoDescription": {
-    "en": "Square Paper Trays with Lids made from PET-coated paper.",
-    "zh": "方形纸塑盒，材质为 PET 淋膜纸。"
+    "en": "The square footprint of this paper tray works for a compact dessert presentation.",
+    "zh": "方形纸塑盒可用于紧凑陈列的小份甜点。规格包含配盖，装入样品时可同时检查四周和顶部的余量。"
   },
   "featured": false,
   "order": 73

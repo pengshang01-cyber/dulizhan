@@ -4,9 +4,23 @@
   "category": "basque-cheesecake-liners.json",
   "title": { "en": "Greaseproof Round Baking Trays", "zh": "防油纸大圆盘" },
   "summary": {
-    "en": "Greaseproof Round Baking Trays made from Imported natural greaseproof paper.",
-    "zh": "防油纸大圆盘，材质为 进口本色防油纸。"
+    "en": "These round greaseproof-paper trays support a cheesecake or other round bake over a broad base. Compare the actual base of the cake with the tray sizes before ordering by inch label.",
+    "zh": "防油纸大圆盘适合承托芝士蛋糕等圆形糕点。按英寸名称下单前，建议用蛋糕实际底径对一下盘底。"
   },
+  "buyerPoints": [
+    {
+      "en": "Material: Imported natural greaseproof paper, 100 g/m².",
+      "zh": "材料：进口本色防油纸，100 g/m²。"
+    },
+    {
+      "en": "Base diameter: 80–165 mm.",
+      "zh": "底径：80–165 mm。"
+    },
+    {
+      "en": "Colors include Natural kraft.",
+      "zh": "颜色可选本色。"
+    }
+  ],
   "images": [
     {
       "image": "../../assets/images/products/greaseproof-round-baking-trays-01.webp",
@@ -104,10 +118,13 @@
   "colors": [{ "en": "Natural kraft", "zh": "本色", "swatch": "#be9b70" }],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
-  "seoTitle": { "en": "Greaseproof Round Baking Trays", "zh": "防油纸大圆盘" },
+  "seoTitle": {
+    "en": "Greaseproof Round Baking Trays | Junbeili",
+    "zh": "防油纸大圆盘｜俊焙利"
+  },
   "seoDescription": {
-    "en": "Greaseproof Round Baking Trays made from Imported natural greaseproof paper.",
-    "zh": "防油纸大圆盘，材质为 进口本色防油纸。"
+    "en": "These round greaseproof-paper trays support a cheesecake or other round bake over a broad base.",
+    "zh": "防油纸大圆盘适合承托芝士蛋糕等圆形糕点。按英寸名称下单前，建议用蛋糕实际底径对一下盘底。"
   },
   "featured": false,
   "order": 117

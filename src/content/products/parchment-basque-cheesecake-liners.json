@@ -7,9 +7,23 @@
     "zh": "硅油纸巴斯克纸托"
   },
   "summary": {
-    "en": "Parchment Basque Cheesecake Liners made from silicone-coated parchment.",
-    "zh": "硅油纸巴斯克纸托，材质为 硅油纸。"
+    "en": "Use this parchment liner to dress the sides and base of a Basque cheesecake. Compare the flat paper size with the formed height, especially if the paper edge will remain on for serving.",
+    "zh": "硅油纸巴斯克纸托包住蛋糕底部和四周。若上桌时保留纸边，选型时要区分平纸尺寸和成形后的边高。"
   },
+  "buyerPoints": [
+    {
+      "en": "Material: Silicone-coated parchment, 40 g/m².",
+      "zh": "材料：硅油纸，40 g/m²。"
+    },
+    {
+      "en": "Base diameter: 58–185 mm.",
+      "zh": "底径：58–185 mm。"
+    },
+    {
+      "en": "Colors include Natural kraft, White.",
+      "zh": "颜色可选本色、白色。"
+    }
+  ],
   "images": [
     {
       "image": "../../assets/images/products/parchment-basque-cheesecake-liners-01.webp",
@@ -235,12 +249,12 @@
     "zh": "3 英寸矮边 — 包装 200 个/包 × 50 包\n4 英寸加高 — 包装 50 个/包 × 60 包"
   },
   "seoTitle": {
-    "en": "Parchment Basque Cheesecake Liners",
-    "zh": "硅油纸巴斯克纸托"
+    "en": "Parchment Basque Cheesecake Liners | Junbeili",
+    "zh": "硅油纸巴斯克纸托｜俊焙利"
   },
   "seoDescription": {
-    "en": "Parchment Basque Cheesecake Liners made from silicone-coated parchment.",
-    "zh": "硅油纸巴斯克纸托，材质为 硅油纸。"
+    "en": "Use this parchment liner to dress the sides and base of a Basque cheesecake.",
+    "zh": "硅油纸巴斯克纸托包住蛋糕底部和四周。若上桌时保留纸边，选型时要区分平纸尺寸和成形后的边高。"
   },
   "featured": false,
   "order": 37

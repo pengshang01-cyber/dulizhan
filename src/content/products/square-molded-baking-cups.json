@@ -4,9 +4,23 @@
   "category": "muffin-molded-cups.json",
   "title": { "en": "Square Molded Baking Cups", "zh": "正方机制杯" },
   "summary": {
-    "en": "Square Molded Baking Cups in the muffin & molded baking cups range.",
-    "zh": "正方机制杯，属于机制杯与马芬杯系列。"
+    "en": "This molded cup gives a square cake portion its own paper container. Measure both the portion and the spacing of the tray pockets before choosing the size.",
+    "zh": "正方机制杯可作为单份方块糕点的纸容器。选型时可一起核对点心宽度和陈列盘每个格位的大小。"
   },
+  "buyerPoints": [
+    {
+      "en": "Material: PE-coated cupstock, 260 g/m².",
+      "zh": "材料：PE 淋膜口杯纸，260 g/m²。"
+    },
+    {
+      "en": "Height: 49 mm.",
+      "zh": "成形高度：49 mm。"
+    },
+    {
+      "en": "Packing for 48×48×49 mm: 100 pcs / OPP bag.",
+      "zh": "48×48×49 mm 的包装：100 只 / OPP 袋。"
+    }
+  ],
   "images": [
     {
       "image": "../../assets/images/products/square-molded-baking-cups-01.webp",
@@ -52,10 +66,13 @@
   "colors": [],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
-  "seoTitle": { "en": "Square Molded Baking Cups", "zh": "正方机制杯" },
+  "seoTitle": {
+    "en": "Square Molded Baking Cups | Junbeili",
+    "zh": "正方机制杯｜俊焙利"
+  },
   "seoDescription": {
-    "en": "Square Molded Baking Cups in the muffin & molded baking cups range.",
-    "zh": "正方机制杯，属于机制杯与马芬杯系列。"
+    "en": "This molded cup gives a square cake portion its own paper container. Measure both the portion and the spacing of the tray pockets before choosing the size.",
+    "zh": "正方机制杯可作为单份方块糕点的纸容器。选型时可一起核对点心宽度和陈列盘每个格位的大小。"
   },
   "featured": false,
   "order": 30,

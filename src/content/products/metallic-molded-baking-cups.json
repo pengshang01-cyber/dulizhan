@@ -4,9 +4,23 @@
   "category": "muffin-molded-cups.json",
   "title": { "en": "Metallic Molded Baking Cups", "zh": "金银色机制杯" },
   "summary": {
-    "en": "Metallic Molded Baking Cups made from PE-coated cupstock with an outer film.",
-    "zh": "金银色机制杯，材质为 PE 淋膜口杯纸加外覆膜。"
+    "en": "An outer film gives these molded paper cups their gold or silver appearance. Choose the size of the cup independently from the finish used for the display.",
+    "zh": "金银色机制杯的金属色外观来自杯纸外侧的膜面。可先按糕点选杯型大小，再分别比较金色和银色陈列效果。"
   },
+  "buyerPoints": [
+    {
+      "en": "Material: PE-coated cupstock with an outer film, 190 g/m².",
+      "zh": "材料：PE 淋膜口杯纸加外覆膜，190 g/m²。"
+    },
+    {
+      "en": "Base diameter: 50–61 mm.",
+      "zh": "底径：50–61 mm。"
+    },
+    {
+      "en": "Colors include Gold, Silver.",
+      "zh": "颜色可选金、银。"
+    }
+  ],
   "images": [
     {
       "image": "../../assets/images/products/metallic-molded-baking-cups-01.webp",
@@ -79,10 +93,13 @@
   ],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
-  "seoTitle": { "en": "Metallic Molded Baking Cups", "zh": "金银色机制杯" },
+  "seoTitle": {
+    "en": "Metallic Molded Baking Cups | Junbeili",
+    "zh": "金银色机制杯｜俊焙利"
+  },
   "seoDescription": {
-    "en": "Metallic Molded Baking Cups made from PE-coated cupstock with an outer film.",
-    "zh": "金银色机制杯，材质为 PE 淋膜口杯纸加外覆膜。"
+    "en": "An outer film gives these molded paper cups their gold or silver appearance. Choose the size of the cup independently from the finish used for the display.",
+    "zh": "金银色机制杯的金属色外观来自杯纸外侧的膜面。可先按糕点选杯型大小，再分别比较金色和银色陈列效果。"
   },
   "featured": false,
   "order": 47,

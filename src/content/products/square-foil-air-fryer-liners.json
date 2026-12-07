@@ -7,9 +7,23 @@
     "zh": "方形铝箔空气炸锅纸"
   },
   "summary": {
-    "en": "Square Foil-Laminated Air Fryer Liners made from foil-laminated paper.",
-    "zh": "方形铝箔空气炸锅纸，材质为 铝箔复合纸。"
+    "en": "A square foil-laminated liner has corners to line up with a square basket. Compare its footprint with the actual basket base and check the appliance instructions before use.",
+    "zh": "方形铝箔空气炸锅纸的四角可与方篮对应。选型时量炸篮底部，使用前核对电器说明中对垫纸材质的要求。"
   },
+  "buyerPoints": [
+    {
+      "en": "Material: Foil-laminated paper, 90 g/m².",
+      "zh": "材料：铝箔复合纸，90 g/m²。"
+    },
+    {
+      "en": "Height: 45 mm.",
+      "zh": "成形高度：45 mm。"
+    },
+    {
+      "en": "For ordering: compare its footprint with the actual basket base and check the appliance instructions before use.",
+      "zh": "配型时可参考：选型时量炸篮底部，使用前核对电器说明中对垫纸材质的要求。"
+    }
+  ],
   "images": [
     {
       "image": "../../assets/images/products/square-foil-air-fryer-liners-01.webp",
@@ -53,12 +67,12 @@
   "customizable": "TODO_CUSTOMIZABLE",
   "packaging": { "en": "50 pcs/pack × 60 packs", "zh": "50 个/包 × 60 包" },
   "seoTitle": {
-    "en": "Square Foil-Laminated Air Fryer Liners",
-    "zh": "方形铝箔空气炸锅纸"
+    "en": "Square Foil-Laminated Air Fryer Liners | Junbeili",
+    "zh": "方形铝箔空气炸锅纸｜俊焙利"
   },
   "seoDescription": {
-    "en": "Square Foil-Laminated Air Fryer Liners made from foil-laminated paper.",
-    "zh": "方形铝箔空气炸锅纸，材质为 铝箔复合纸。"
+    "en": "A square foil-laminated liner has corners to line up with a square basket.",
+    "zh": "方形铝箔空气炸锅纸的四角可与方篮对应。选型时量炸篮底部，使用前核对电器说明中对垫纸材质的要求。"
   },
   "featured": false,
   "order": 72

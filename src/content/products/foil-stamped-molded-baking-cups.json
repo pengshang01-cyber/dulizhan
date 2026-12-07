@@ -4,11 +4,25 @@
   "category": "muffin-molded-cups.json",
   "title": { "en": "Foil-Stamped Molded Baking Cups", "zh": "烫金机制杯" },
   "summary": {
-    "en": "Foil-Stamped Molded Baking Cups made from PE-coated cupstock.",
-    "zh": "烫金机制杯，材质为 PE 淋膜口杯纸。"
+    "en": "Foil stamping adds selected metallic details to the outside of a molded cup. Compare the artwork area on a sample with the height of the muffin you plan to display.",
+    "zh": "烫金机制杯在杯身外侧以烫金细节作装饰。可用实际玛芬装样，看成品高度与杯外图案的搭配。"
   },
   "material": { "en": "PE-coated cupstock", "zh": "PE 淋膜口杯纸" },
   "gsm": 160,
+  "buyerPoints": [
+    {
+      "en": "Material: PE-coated cupstock, 160 g/m².",
+      "zh": "材料：PE 淋膜口杯纸，160 g/m²。"
+    },
+    {
+      "en": "Base diameter: 50–61 mm.",
+      "zh": "底径：50–61 mm。"
+    },
+    {
+      "en": "Packing for Small: 50 pcs / OPP bag.",
+      "zh": "小号 的包装：50 只 / OPP 袋。"
+    }
+  ],
   "images": [
     {
       "image": "../../assets/images/products/foil-stamped-molded-baking-cups-01.webp",
@@ -64,10 +78,13 @@
   "colors": [],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
-  "seoTitle": { "en": "Foil-Stamped Molded Baking Cups", "zh": "烫金机制杯" },
+  "seoTitle": {
+    "en": "Foil-Stamped Molded Baking Cups | Junbeili",
+    "zh": "烫金机制杯｜俊焙利"
+  },
   "seoDescription": {
-    "en": "Foil-Stamped Molded Baking Cups made from PE-coated cupstock.",
-    "zh": "烫金机制杯，材质为 PE 淋膜口杯纸。"
+    "en": "Foil stamping adds selected metallic details to the outside of a molded cup.",
+    "zh": "烫金机制杯在杯身外侧以烫金细节作装饰。可用实际玛芬装样，看成品高度与杯外图案的搭配。"
   },
   "featured": false,
   "order": 119,

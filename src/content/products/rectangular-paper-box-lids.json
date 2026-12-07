@@ -4,9 +4,23 @@
   "category": "cake-boxes.json",
   "title": { "en": "Rectangular Paper Box Lids", "zh": "长方形纸盒盖" },
   "summary": {
-    "en": "Rectangular Paper Box Lids made from clear PET sheet.",
-    "zh": "长方形纸盒盖，材质为 PET 透明片（塑料）。"
+    "en": "These clear rectangular lids let the contents of a matching paper box remain visible. Match the size to the box opening and check headroom above the finished dessert.",
+    "zh": "透明长方形纸盒盖可与相配的盒身组合，盖好后仍能看到食品。先对盒口规格，再检查盖顶能否避开成品装饰。"
   },
+  "buyerPoints": [
+    {
+      "en": "Material: Clear PET sheet.",
+      "zh": "材料：PET 透明片（塑料）。"
+    },
+    {
+      "en": "Base length: 173–195 mm.",
+      "zh": "底部长：173–195 mm。"
+    },
+    {
+      "en": "Colors include Clear.",
+      "zh": "颜色可选透明。"
+    }
+  ],
   "images": [
     {
       "image": "../../assets/images/products/rectangular-paper-box-lids-m16-photo.webp",
@@ -83,10 +97,13 @@
   "colors": [{ "en": "Clear", "zh": "透明", "swatch": "#edf3f3" }],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
-  "seoTitle": { "en": "Rectangular Paper Box Lids", "zh": "长方形纸盒盖" },
+  "seoTitle": {
+    "en": "Rectangular Paper Box Lids | Junbeili",
+    "zh": "长方形纸盒盖｜俊焙利"
+  },
   "seoDescription": {
-    "en": "Rectangular Paper Box Lids made from clear PET sheet.",
-    "zh": "长方形纸盒盖，材质为 PET 透明片（塑料）。"
+    "en": "These clear rectangular lids let the contents of a matching paper box remain visible.",
+    "zh": "透明长方形纸盒盖可与相配的盒身组合，盖好后仍能看到食品。先对盒口规格，再检查盖顶能否避开成品装饰。"
   },
   "featured": false,
   "order": 93

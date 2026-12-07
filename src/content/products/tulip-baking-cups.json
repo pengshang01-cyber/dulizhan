@@ -4,9 +4,23 @@
   "category": "tulip-shaped-baking-cups.json",
   "title": { "en": "Tulip Baking Cups", "zh": "郁金香纸杯" },
   "summary": {
-    "en": "Tulip Baking Cups made from silicone-coated parchment.",
-    "zh": "郁金香纸杯，材质为 硅油纸。"
+    "en": "Pointed parchment panels rise around a muffin in this tulip baking cup. Compare base size for pan fit and tip height for the appearance above the cake.",
+    "zh": "郁金香纸杯以向上伸出的尖角围住玛芬。杯底用于配模孔，尖角高度决定蛋糕周围能露出多少纸边。"
   },
+  "buyerPoints": [
+    {
+      "en": "Material: Silicone-coated parchment, 40 g/m².",
+      "zh": "材料：硅油纸，40 g/m²。"
+    },
+    {
+      "en": "Listed sizes include 170 and 175.",
+      "zh": "规格包括170、175。"
+    },
+    {
+      "en": "Packing for 170: 200 pcs / OPP bag.",
+      "zh": "170 的包装：200 只 / OPP 袋。"
+    }
+  ],
   "images": [
     {
       "image": "../../assets/images/products/tulip-baking-cups-01.webp",
@@ -162,10 +176,13 @@
   "colors": [],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
-  "seoTitle": { "en": "Tulip Baking Cups", "zh": "郁金香纸杯" },
+  "seoTitle": {
+    "en": "Tulip Baking Cups | Junbeili",
+    "zh": "郁金香纸杯｜俊焙利"
+  },
   "seoDescription": {
-    "en": "Tulip Baking Cups made from silicone-coated parchment.",
-    "zh": "郁金香纸杯，材质为 硅油纸。"
+    "en": "Pointed parchment panels rise around a muffin in this tulip baking cup. Compare base size for pan fit and tip height for the appearance above the cake.",
+    "zh": "郁金香纸杯以向上伸出的尖角围住玛芬。杯底用于配模孔，尖角高度决定蛋糕周围能露出多少纸边。"
   },
   "featured": false,
   "order": 107

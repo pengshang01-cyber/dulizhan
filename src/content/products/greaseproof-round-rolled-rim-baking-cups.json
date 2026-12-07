@@ -7,9 +7,23 @@
     "zh": "防油纸圆形卷口杯"
   },
   "summary": {
-    "en": "Greaseproof Round Rolled-Rim Baking Cups made from Greaseproof paper.",
-    "zh": "防油纸圆形卷口杯，材质为 防油纸。"
+    "en": "These round greaseproof cups give individual cakes a rolled paper edge. The size codes distinguish the base and height, while the colour selection can be checked separately on a sample.",
+    "zh": "防油纸圆形卷口杯可盛单只糕点，上沿为卷起的纸边。型号用于区分底径和高度，颜色可另拿样杯核对。"
   },
+  "buyerPoints": [
+    {
+      "en": "Material: Greaseproof paper, 80 g/m².",
+      "zh": "材料：防油纸，80 g/m²。"
+    },
+    {
+      "en": "Base diameter: 38–60 mm.",
+      "zh": "底径：38–60 mm。"
+    },
+    {
+      "en": "Colors include White, Natural kraft, Pink, Yellow-green, Blue.",
+      "zh": "颜色可选白色、本色、粉色、黄绿色、蓝色。"
+    }
+  ],
   "images": [
     {
       "image": "../../assets/images/products/greaseproof-round-rolled-rim-baking-cups-01.webp",
@@ -173,12 +187,12 @@
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
   "seoTitle": {
-    "en": "Greaseproof Round Rolled-Rim Baking Cups",
-    "zh": "防油纸圆形卷口杯"
+    "en": "Greaseproof Round Rolled-Rim Baking Cups | Junbeili",
+    "zh": "防油纸圆形卷口杯｜俊焙利"
   },
   "seoDescription": {
-    "en": "Greaseproof Round Rolled-Rim Baking Cups made from Greaseproof paper.",
-    "zh": "防油纸圆形卷口杯，材质为 防油纸。"
+    "en": "These round greaseproof cups give individual cakes a rolled paper edge.",
+    "zh": "防油纸圆形卷口杯可盛单只糕点，上沿为卷起的纸边。型号用于区分底径和高度，颜色可另拿样杯核对。"
   },
   "featured": false,
   "order": 15

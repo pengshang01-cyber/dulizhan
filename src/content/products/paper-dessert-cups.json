@@ -4,9 +4,23 @@
   "category": "tulip-shaped-baking-cups.json",
   "title": { "en": "Paper Dessert Cups", "zh": "纸质甜品杯" },
   "summary": {
-    "en": "Paper Dessert Cups made from PE-coated cupstock.",
-    "zh": "纸质甜品杯，材质为 PE 淋膜口杯纸。"
+    "en": "Use a paper dessert cup to portion a spooned dessert for the counter or display case. Compare the size of the portion with the cup opening, and check the matching lid if a cover is needed.",
+    "zh": "甜品纸杯可分装用勺取食的点心，适合柜台陈列。按一份甜点的大小选杯口，需要加盖时再核对配套盖。"
   },
+  "buyerPoints": [
+    {
+      "en": "Material: PE-coated cupstock, 210 g/m².",
+      "zh": "材料：PE 淋膜口杯纸，210 g/m²。"
+    },
+    {
+      "en": "Base diameter: 55–80 mm.",
+      "zh": "底径：55–80 mm。"
+    },
+    {
+      "en": "Colors include White, Natural kraft, Yellow gingham, Pink gingham, Blue gingham.",
+      "zh": "颜色可选白色、本色、黄格、粉格、蓝格。"
+    }
+  ],
   "images": [
     {
       "image": "../../assets/images/products/paper-dessert-cups-01.webp",
@@ -125,10 +139,13 @@
     "en": "65 — 50 pcs/pack × 40 packs\n75 — 50 pcs/pack × 40 packs\n95 — 50 pcs/pack × 20 packs",
     "zh": "65 — 包装 50 个/包 × 40 包\n75 — 包装 50 个/包 × 40 包\n95 — 包装 50 个/包 × 20 包"
   },
-  "seoTitle": { "en": "Paper Dessert Cups", "zh": "纸质甜品杯" },
+  "seoTitle": {
+    "en": "Paper Dessert Cups | Junbeili",
+    "zh": "纸质甜品杯｜俊焙利"
+  },
   "seoDescription": {
-    "en": "Paper Dessert Cups made from PE-coated cupstock.",
-    "zh": "纸质甜品杯，材质为 PE 淋膜口杯纸。"
+    "en": "Use a paper dessert cup to portion a spooned dessert for the counter or display case.",
+    "zh": "甜品纸杯可分装用勺取食的点心，适合柜台陈列。按一份甜点的大小选杯口，需要加盖时再核对配套盖。"
   },
   "featured": false,
   "order": 48

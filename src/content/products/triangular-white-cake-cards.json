@@ -4,9 +4,23 @@
   "category": "cake-boards.json",
   "title": { "en": "Triangular White Cake Cards", "zh": "三角形白卡垫" },
   "summary": {
-    "en": "Triangular White Cake Cards made from Food-grade white card.",
-    "zh": "三角形白卡垫，材质为 食品级白卡。"
+    "en": "Use a white triangular card to support a cake slice from its point to the wider end. The straight edges make it easy to check the fit of the slice in its box.",
+    "zh": "白色三角卡垫从尖端到宽端承托蛋糕切块。可沿直边核对糕点和外盒的配合。"
   },
+  "buyerPoints": [
+    {
+      "en": "Material: Food-grade white card, 700 g/m².",
+      "zh": "材料：食品级白卡，700 g/m²。"
+    },
+    {
+      "en": "Board length: 118 mm.",
+      "zh": "板长：118 mm。"
+    },
+    {
+      "en": "Colors include White.",
+      "zh": "颜色可选白色。"
+    }
+  ],
   "images": [
     {
       "image": "../../assets/images/products/triangular-white-cake-cards-m16-photo.webp",
@@ -67,10 +81,13 @@
   "colors": [{ "en": "White", "zh": "白色", "swatch": "#ffffff" }],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
-  "seoTitle": { "en": "Triangular White Cake Cards", "zh": "三角形白卡垫" },
+  "seoTitle": {
+    "en": "Triangular White Cake Cards | Junbeili",
+    "zh": "三角形白卡垫｜俊焙利"
+  },
   "seoDescription": {
-    "en": "Triangular White Cake Cards made from Food-grade white card.",
-    "zh": "三角形白卡垫，材质为 食品级白卡。"
+    "en": "Use a white triangular card to support a cake slice from its point to the wider end.",
+    "zh": "白色三角卡垫从尖端到宽端承托蛋糕切块。可沿直边核对糕点和外盒的配合。"
   },
   "featured": false,
   "order": 65

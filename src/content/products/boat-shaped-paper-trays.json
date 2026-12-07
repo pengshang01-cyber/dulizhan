@@ -4,9 +4,23 @@
   "category": "paper-bowls-trays.json",
   "title": { "en": "Boat-Shaped Paper Trays", "zh": "船形纸盒" },
   "summary": {
-    "en": "Boat-Shaped Paper Trays made from PE-coated paper.",
-    "zh": "船形纸盒，材质为 PE 淋膜纸。"
+    "en": "Serve finger foods or bakery portions in an open paper boat with raised sides. Compare the bottom footprint with the serving and the wider opening with the counter tray.",
+    "zh": "船形纸盒的开口便于放入长条点心或小吃。按食物配盒底，再用盒口宽度安排陈列盘上的间距。"
   },
+  "buyerPoints": [
+    {
+      "en": "Material: PE-coated paper.",
+      "zh": "材料：PE 淋膜纸。"
+    },
+    {
+      "en": "Base length: 73–168 mm.",
+      "zh": "底部长：73–168 mm。"
+    },
+    {
+      "en": "Colors include Natural kraft.",
+      "zh": "颜色可选本色。"
+    }
+  ],
   "images": [
     {
       "image": "../../assets/images/products/boat-shaped-paper-trays-01.webp",
@@ -87,10 +101,13 @@
     "en": "No. 1 — 125 pcs/pack × 8 packs\nNo. 2 — 125 pcs/pack × 8 packs\nNo. 3 — 125 pcs/pack × 8 packs\nNo. 4 — 125 pcs/pack × 8 packs\nNo. 5 — 125 pcs/pack × 4 packs\nNo. 6 — 125 pcs/pack × 4 packs",
     "zh": "1号 — 包装 125 个/包 × 8 包\n2号 — 包装 125 个/包 × 8 包\n3号 — 包装 125 个/包 × 8 包\n4号 — 包装 125 个/包 × 8 包\n5号 — 包装 125 个/包 × 4 包\n6号 — 包装 125 个/包 × 4 包"
   },
-  "seoTitle": { "en": "Boat-Shaped Paper Trays", "zh": "船形纸盒" },
+  "seoTitle": {
+    "en": "Boat-Shaped Paper Trays | Junbeili",
+    "zh": "船形纸盒｜俊焙利"
+  },
   "seoDescription": {
-    "en": "Boat-Shaped Paper Trays made from PE-coated paper.",
-    "zh": "船形纸盒，材质为 PE 淋膜纸。"
+    "en": "Serve finger foods or bakery portions in an open paper boat with raised sides.",
+    "zh": "船形纸盒的开口便于放入长条点心或小吃。按食物配盒底，再用盒口宽度安排陈列盘上的间距。"
   },
   "featured": false,
   "order": 95

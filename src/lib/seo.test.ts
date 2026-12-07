@@ -132,8 +132,9 @@ describe("truthful bilingual SEO", () => {
     };
     expect(productMeta(data, "zh").title).toBe("中文标题");
     expect(productMeta(data, "zh").description).toContain("咨询");
-    expect(productMeta(product, "en").description).toContain(
-      rawProduct.title.en,
+    expect(productMeta(data, "en").description).toContain(rawProduct.title.en);
+    expect(productMeta(product, "en").description).toBe(
+      rawProduct.seoDescription.en,
     );
   });
   it("omits unconfirmed FAQ answers without changing confirmed visible text", () => {

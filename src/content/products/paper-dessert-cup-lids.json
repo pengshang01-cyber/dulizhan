@@ -4,9 +4,23 @@
   "category": "tulip-shaped-baking-cups.json",
   "title": { "en": "Lids for Paper Dessert Cups", "zh": "甜品纸杯配套盖" },
   "summary": {
-    "en": "Lids for Paper Dessert Cups made from clear PET sheet.",
-    "zh": "甜品纸杯配套盖，材质为 PET 透明片（塑料）。"
+    "en": "This clear cover belongs to the paper dessert cup range. Send the cup size with the lid request so the two rims can be checked as a pair.",
+    "zh": "这款透明盖用于配套甜品纸杯。询价时把使用的纸杯规格一起列出，便于核对杯口和盖边能否扣合。"
   },
+  "buyerPoints": [
+    {
+      "en": "Material: Clear PET sheet.",
+      "zh": "材料：PET 透明片（塑料）。"
+    },
+    {
+      "en": "Listed diameter: 88 mm.",
+      "zh": "所列直径：88 mm。"
+    },
+    {
+      "en": "Colors include Clear.",
+      "zh": "颜色可选透明。"
+    }
+  ],
   "images": [
     {
       "image": "../../assets/images/products/paper-dessert-cup-lids-01.webp",
@@ -46,10 +60,13 @@
   "colors": [{ "en": "Clear", "zh": "透明", "swatch": "#edf3f3" }],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
-  "seoTitle": { "en": "Lids for Paper Dessert Cups", "zh": "甜品纸杯配套盖" },
+  "seoTitle": {
+    "en": "Lids for Paper Dessert Cups | Junbeili",
+    "zh": "甜品纸杯配套盖｜俊焙利"
+  },
   "seoDescription": {
-    "en": "Lids for Paper Dessert Cups made from clear PET sheet.",
-    "zh": "甜品纸杯配套盖，材质为 PET 透明片（塑料）。"
+    "en": "This clear cover belongs to the paper dessert cup range. Send the cup size with the lid request so the two rims can be checked as a pair.",
+    "zh": "这款透明盖用于配套甜品纸杯。询价时把使用的纸杯规格一起列出，便于核对杯口和盖边能否扣合。"
   },
   "featured": false,
   "order": 49

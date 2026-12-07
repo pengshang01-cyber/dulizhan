@@ -4,9 +4,23 @@
   "category": "rolled-rim-baking-cups.json",
   "title": { "en": "Large Rectangular Rolled-Rim Trays", "zh": "大长方卷口杯" },
   "summary": {
-    "en": "Large Rectangular Rolled-Rim Trays made from PET-coated paper.",
-    "zh": "大长方卷口杯，材质为 PET 淋膜纸。"
+    "en": "This long rolled-rim tray follows the outline of a loaf or bar-shaped bake. Compare the length at the base and the clearance at both ends of the serving box.",
+    "zh": "大长方卷口杯的形状适合长条蛋糕。选配包装时重点核对杯底长度，以及成品盒两端的余量。"
   },
+  "buyerPoints": [
+    {
+      "en": "Material: PET-coated paper, 110 g/m².",
+      "zh": "材料：PET 淋膜纸，110 g/m²。"
+    },
+    {
+      "en": "Base length: 157 mm.",
+      "zh": "底部长：157 mm。"
+    },
+    {
+      "en": "Colors include Natural kraft.",
+      "zh": "颜色可选本色。"
+    }
+  ],
   "images": [
     {
       "image": "../../assets/images/products/large-rectangular-rolled-rim-trays-m15-photo.webp",
@@ -77,12 +91,12 @@
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
   "seoTitle": {
-    "en": "Large Rectangular Rolled-Rim Trays",
-    "zh": "大长方卷口杯"
+    "en": "Large Rectangular Rolled-Rim Trays | Junbeili",
+    "zh": "大长方卷口杯｜俊焙利"
   },
   "seoDescription": {
-    "en": "Large Rectangular Rolled-Rim Trays made from PET-coated paper.",
-    "zh": "大长方卷口杯，材质为 PET 淋膜纸。"
+    "en": "This long rolled-rim tray follows the outline of a loaf or bar-shaped bake.",
+    "zh": "大长方卷口杯的形状适合长条蛋糕。选配包装时重点核对杯底长度，以及成品盒两端的余量。"
   },
   "featured": false,
   "order": 35

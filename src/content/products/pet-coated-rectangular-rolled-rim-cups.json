@@ -7,10 +7,24 @@
     "zh": "PET 淋膜长方形卷口杯"
   },
   "summary": {
-    "en": "PET-Coated Rectangular Rolled-Rim Cups made from PET-coated paper.",
-    "zh": "PET 淋膜长方形卷口杯，材质为 PET 淋膜纸。"
+    "en": "The straight sides and folded corners of this PET-coated cup suit a rectangular bake. Compare the long base with the pastry and the wider rolled mouth with its box.",
+    "zh": "PET 淋膜长方形卷口杯的直边和转角折面适合长方形糕点。可用杯底长边配点心，拿较宽的卷口配外盒。"
   },
   "photoFirst": true,
+  "buyerPoints": [
+    {
+      "en": "Material: PET-coated paper, 110 g/m².",
+      "zh": "材料：PET 淋膜纸，110 g/m²。"
+    },
+    {
+      "en": "Base length: 80 mm.",
+      "zh": "底部长：80 mm。"
+    },
+    {
+      "en": "Colors include Natural kraft.",
+      "zh": "颜色可选本色。"
+    }
+  ],
   "images": [
     {
       "image": "../../assets/images/products/pet-coated-rectangular-rolled-rim-cups-white.webp",
@@ -93,12 +107,12 @@
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
   "seoTitle": {
-    "en": "PET-Coated Rectangular Rolled-Rim Cups",
-    "zh": "PET 淋膜长方形卷口杯"
+    "en": "PET-Coated Rectangular Rolled-Rim Cups | Junbeili",
+    "zh": "PET 淋膜长方形卷口杯｜俊焙利"
   },
   "seoDescription": {
-    "en": "PET-Coated Rectangular Rolled-Rim Cups made from PET-coated paper.",
-    "zh": "PET 淋膜长方形卷口杯，材质为 PET 淋膜纸。"
+    "en": "The straight sides and folded corners of this PET-coated cup suit a rectangular bake.",
+    "zh": "PET 淋膜长方形卷口杯的直边和转角折面适合长方形糕点。可用杯底长边配点心，拿较宽的卷口配外盒。"
   },
   "featured": false,
   "order": 21

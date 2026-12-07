@@ -4,9 +4,23 @@
   "category": "cupcake-liners.json",
   "title": { "en": "Greaseproof Cupcake Liners", "zh": "防油蛋糕纸托" },
   "summary": {
-    "en": "Greaseproof Cupcake Liners made from greaseproof paper.",
-    "zh": "防油蛋糕纸托，材质为 防油纸。"
+    "en": "These pleated greaseproof liners sit inside the wells of a cupcake pan. For a repeat order, compare the bottom diameter and the side height as well as the flat-paper size.",
+    "zh": "这款防油蛋糕纸托可放进连模的模孔，用于单只纸杯蛋糕。复购时同时核对底径、侧壁高度和纸片展开尺寸。"
   },
+  "buyerPoints": [
+    {
+      "en": "Material: Greaseproof paper, 40 g/m².",
+      "zh": "材料：防油纸，40 g/m²。"
+    },
+    {
+      "en": "Base diameter: 25–50 mm.",
+      "zh": "底径：25–50 mm。"
+    },
+    {
+      "en": "Colors include Natural kraft, White, Black, Yellow, Pink.",
+      "zh": "颜色可选本色、白色、黑色、黄色、粉色。"
+    }
+  ],
   "images": [
     {
       "image": "../../assets/images/products/greaseproof-cupcake-liners-01.webp",
@@ -116,10 +130,13 @@
     "en": "6 cm blank — 1000 pcs/pack × 100 packs\n6.5 cm blank — 1000 pcs/pack × 50 packs\n7 cm blank — 1000 pcs/pack × 50 packs\n7.5 cm blank — 1000 pcs/pack × 50 packs\n8 cm blank — 1000 pcs/pack × 50 packs\n9 cm blank — 1000 pcs/pack × 50 packs\n10 cm blank — 1000 pcs/pack × 50 packs\n10.5 cm blank — 1000 pcs/pack × 50 packs\n11 cm blank — 1000 pcs/pack × 50 packs\n11.5 cm blank — 1000 pcs/pack × 50 packs\n12 cm blank — 1000 pcs/pack × 50 packs\n13 cm blank — 1000 pcs/pack × 50 packs",
     "zh": "6 cm 展开规格 — 包装 1000 个/包 × 100 包\n6.5 cm 展开规格 — 包装 1000 个/包 × 50 包\n7 cm 展开规格 — 包装 1000 个/包 × 50 包\n7.5 cm 展开规格 — 包装 1000 个/包 × 50 包\n8 cm 展开规格 — 包装 1000 个/包 × 50 包\n9 cm 展开规格 — 包装 1000 个/包 × 50 包\n10 cm 展开规格 — 包装 1000 个/包 × 50 包\n10.5 cm 展开规格 — 包装 1000 个/包 × 50 包\n11 cm 展开规格 — 包装 1000 个/包 × 50 包\n11.5 cm 展开规格 — 包装 1000 个/包 × 50 包\n12 cm 展开规格 — 包装 1000 个/包 × 50 包\n13 cm 展开规格 — 包装 1000 个/包 × 50 包"
   },
-  "seoTitle": { "en": "Greaseproof Cupcake Liners", "zh": "防油蛋糕纸托" },
+  "seoTitle": {
+    "en": "Greaseproof Cupcake Liners | Junbeili",
+    "zh": "防油蛋糕纸托｜俊焙利"
+  },
   "seoDescription": {
-    "en": "Greaseproof Cupcake Liners made from greaseproof paper.",
-    "zh": "防油蛋糕纸托，材质为 防油纸。"
+    "en": "These pleated greaseproof liners sit inside the wells of a cupcake pan.",
+    "zh": "这款防油蛋糕纸托可放进连模的模孔，用于单只纸杯蛋糕。复购时同时核对底径、侧壁高度和纸片展开尺寸。"
   },
   "featured": false,
   "order": 75

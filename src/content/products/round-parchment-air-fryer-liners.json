@@ -7,9 +7,23 @@
     "zh": "圆形硅油空气炸锅纸"
   },
   "summary": {
-    "en": "Round Parchment Air Fryer Liners made from silicone-coated parchment.",
-    "zh": "圆形硅油空气炸锅纸，材质为 硅油纸。"
+    "en": "This round silicone-coated parchment liner follows a circular air-fryer basket. Pick the size by the basket base and follow the appliance maker's directions for using paper liners.",
+    "zh": "圆形硅油空气炸锅纸沿圆形篮底放置。按篮底选规格，并按电器厂家的说明使用纸垫。"
   },
+  "buyerPoints": [
+    {
+      "en": "Material: Silicone-coated parchment, 40 g/m².",
+      "zh": "材料：硅油纸，40 g/m²。"
+    },
+    {
+      "en": "Base diameter: 160–230 mm.",
+      "zh": "底径：160–230 mm。"
+    },
+    {
+      "en": "Colors include Natural kraft, White.",
+      "zh": "颜色可选本色、白色。"
+    }
+  ],
   "images": [
     {
       "image": "../../assets/images/products/round-parchment-air-fryer-liners-01.webp",
@@ -59,12 +73,12 @@
     "zh": "6 英寸 — 包装 50 个/包 × 120 包\n8 英寸 — 包装 50 个/包 × 60 包\n9 英寸 — 包装 50 个/包 × 60 包"
   },
   "seoTitle": {
-    "en": "Round Parchment Air Fryer Liners",
-    "zh": "圆形硅油空气炸锅纸"
+    "en": "Round Parchment Air Fryer Liners | Junbeili",
+    "zh": "圆形硅油空气炸锅纸｜俊焙利"
   },
   "seoDescription": {
-    "en": "Round Parchment Air Fryer Liners made from silicone-coated parchment.",
-    "zh": "圆形硅油空气炸锅纸，材质为 硅油纸。"
+    "en": "This round silicone-coated parchment liner follows a circular air-fryer basket.",
+    "zh": "圆形硅油空气炸锅纸沿圆形篮底放置。按篮底选规格，并按电器厂家的说明使用纸垫。"
   },
   "featured": false,
   "order": 68

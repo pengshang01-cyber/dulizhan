@@ -4,9 +4,23 @@
   "category": "tulip-shaped-baking-cups.json",
   "title": { "en": "Lotus Baking Cups", "zh": "莲花杯" },
   "summary": {
-    "en": "Lotus Baking Cups made from silicone-coated parchment or greaseproof paper.",
-    "zh": "莲花杯，材质为 硅油纸 / 防油纸（两种都能做）。"
+    "en": "Overlapping paper panels give this lotus cup a layered outline around the pastry. The listed paper choices and sizes let you compare the look of the folds with the cake inside.",
+    "zh": "莲花杯用相互叠起的纸片围住糕点，杯口有层次。可按列出的纸种和规格挑样，把蛋糕放进去比较折边效果。"
   },
+  "buyerPoints": [
+    {
+      "en": "Silicone-coated parchment or greaseproof paper is available in 40 / 60 / 75 g/m².",
+      "zh": "硅油纸 / 防油纸（两种都能做），40 / 60 / 75 g/m² 可选。"
+    },
+    {
+      "en": "Base diameter: 50 mm.",
+      "zh": "底径：50 mm。"
+    },
+    {
+      "en": "Colors include White, Natural kraft, Dark brown, Red, Yellow.",
+      "zh": "颜色可选白色、本色、深棕色、红色、黄色。"
+    }
+  ],
   "images": [
     {
       "image": "../../assets/images/products/lotus-baking-cups-m15-photo.webp",
@@ -153,10 +167,13 @@
   ],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
-  "seoTitle": { "en": "Lotus Baking Cups", "zh": "莲花杯" },
+  "seoTitle": {
+    "en": "Lotus Baking Cups | Junbeili",
+    "zh": "莲花杯｜俊焙利"
+  },
   "seoDescription": {
-    "en": "Lotus Baking Cups made from silicone-coated parchment or greaseproof paper.",
-    "zh": "莲花杯，材质为 硅油纸 / 防油纸（两种都能做）。"
+    "en": "Overlapping paper panels give this lotus cup a layered outline around the pastry.",
+    "zh": "莲花杯用相互叠起的纸片围住糕点，杯口有层次。可按列出的纸种和规格挑样，把蛋糕放进去比较折边效果。"
   },
   "featured": false,
   "order": 101

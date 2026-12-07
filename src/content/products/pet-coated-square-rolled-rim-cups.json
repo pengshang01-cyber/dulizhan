@@ -7,10 +7,24 @@
     "zh": "PET 淋膜正方形卷口杯"
   },
   "summary": {
-    "en": "PET-Coated Square Rolled-Rim Cups made from PET-coated paper.",
-    "zh": "PET 淋膜正方形卷口杯，材质为 PET 淋膜纸。"
+    "en": "Straight walls meet at folded corners in this square PET-coated cup. Check the opening as well as the base if the dessert will be presented with a matching cover.",
+    "zh": "PET 淋膜正方形卷口杯的四条直壁在转角处折合。若甜点要配盖展示，选型时需同时核对杯口和杯底。"
   },
   "photoFirst": true,
+  "buyerPoints": [
+    {
+      "en": "Material: PET-coated paper, 110 g/m².",
+      "zh": "材料：PET 淋膜纸，110 g/m²。"
+    },
+    {
+      "en": "Base length: 65 mm.",
+      "zh": "底部长：65 mm。"
+    },
+    {
+      "en": "Colors include Natural kraft.",
+      "zh": "颜色可选本色。"
+    }
+  ],
   "images": [
     {
       "image": "../../assets/images/products/pet-coated-square-rolled-rim-cups-white.webp",
@@ -86,12 +100,12 @@
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
   "seoTitle": {
-    "en": "PET-Coated Square Rolled-Rim Cups",
-    "zh": "PET 淋膜正方形卷口杯"
+    "en": "PET-Coated Square Rolled-Rim Cups | Junbeili",
+    "zh": "PET 淋膜正方形卷口杯｜俊焙利"
   },
   "seoDescription": {
-    "en": "PET-Coated Square Rolled-Rim Cups made from PET-coated paper.",
-    "zh": "PET 淋膜正方形卷口杯，材质为 PET 淋膜纸。"
+    "en": "Straight walls meet at folded corners in this square PET-coated cup.",
+    "zh": "PET 淋膜正方形卷口杯的四条直壁在转角处折合。若甜点要配盖展示，选型时需同时核对杯口和杯底。"
   },
   "featured": false,
   "order": 17

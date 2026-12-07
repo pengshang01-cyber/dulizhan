@@ -7,9 +7,23 @@
     "zh": "双面金火焰杯"
   },
   "summary": {
-    "en": "Double-Sided Gold Flame Baking Cups made from double-sided gold PET-coated paper.",
-    "zh": "双面金火焰杯，材质为 双面金 PET 淋膜纸。"
+    "en": "The pointed rim of this flame cup sits above a dessert, with gold visible on both faces of the paper. Check the height to the tips when choosing a box for the finished portion.",
+    "zh": "双面金火焰杯的尖形杯沿围在点心四周，纸面内外都呈金色。装盒时除了看杯底，也要量到杯尖的最高处。"
   },
+  "buyerPoints": [
+    {
+      "en": "Material: Double-sided gold PET-coated paper, 110 g/m².",
+      "zh": "材料：双面金 PET 淋膜纸，110 g/m²。"
+    },
+    {
+      "en": "Base diameter: 50 mm.",
+      "zh": "底径：50 mm。"
+    },
+    {
+      "en": "Colors include Gold.",
+      "zh": "颜色可选金色。"
+    }
+  ],
   "images": [
     {
       "image": "../../assets/images/products/double-sided-gold-flame-cups-01.webp",
@@ -69,12 +83,12 @@
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
   "seoTitle": {
-    "en": "Double-Sided Gold Flame Baking Cups",
-    "zh": "双面金火焰杯"
+    "en": "Double-Sided Gold Flame Baking Cups | Junbeili",
+    "zh": "双面金火焰杯｜俊焙利"
   },
   "seoDescription": {
-    "en": "Double-Sided Gold Flame Baking Cups made from double-sided gold PET-coated paper.",
-    "zh": "双面金火焰杯，材质为 双面金 PET 淋膜纸。"
+    "en": "The pointed rim of this flame cup sits above a dessert, with gold visible on both faces of the paper.",
+    "zh": "双面金火焰杯的尖形杯沿围在点心四周，纸面内外都呈金色。装盒时除了看杯底，也要量到杯尖的最高处。"
   },
   "featured": false,
   "order": 60

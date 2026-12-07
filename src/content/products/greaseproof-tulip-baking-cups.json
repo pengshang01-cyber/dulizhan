@@ -4,9 +4,23 @@
   "category": "tulip-shaped-baking-cups.json",
   "title": { "en": "Greaseproof Tulip Baking Cups", "zh": "防油纸郁金香杯" },
   "summary": {
-    "en": "Greaseproof Tulip Baking Cups made from greaseproof paper.",
-    "zh": "防油纸郁金香杯，材质为 防油纸。"
+    "en": "Tall paper corners frame a muffin or cupcake in this greaseproof tulip cup. Match the bottom to the pan first, then choose the height of the points for your display.",
+    "zh": "防油纸郁金香杯的纸角向上伸出，可围住玛芬或小蛋糕。先用杯底配模孔，再按陈列需要挑选尖角高度。"
   },
+  "buyerPoints": [
+    {
+      "en": "Greaseproof paper is available in 40 / 50 / 60 g/m².",
+      "zh": "防油纸，40 / 50 / 60 g/m² 可选。"
+    },
+    {
+      "en": "Listed sizes include 110 and 175.",
+      "zh": "规格包括110、175。"
+    },
+    {
+      "en": "Colors include White, Natural kraft, Dark brown, Brown, Pink.",
+      "zh": "颜色可选白色、本色、深棕色、棕色、粉色。"
+    }
+  ],
   "images": [
     {
       "image": "../../assets/images/products/greaseproof-tulip-baking-cups-01.webp",
@@ -203,10 +217,13 @@
     "en": "140 · 50×70 mm — 200 pcs/pack × 20 packs\n150 — MOQ 2 cartons\n175 · 50×100 mm — 200 pcs/pack × 20 packs\n175 · 60×95 mm — 200 pcs/pack × 20 packs",
     "zh": "140 · 50×70 mm — 包装 200 个/包 × 20 包\n150 — 起订量 2 箱\n175 · 50×100 mm — 包装 200 个/包 × 20 包\n175 · 60×95 mm — 包装 200 个/包 × 20 包"
   },
-  "seoTitle": { "en": "Greaseproof Tulip Baking Cups", "zh": "防油纸郁金香杯" },
+  "seoTitle": {
+    "en": "Greaseproof Tulip Baking Cups | Junbeili",
+    "zh": "防油纸郁金香杯｜俊焙利"
+  },
   "seoDescription": {
-    "en": "Greaseproof Tulip Baking Cups made from greaseproof paper.",
-    "zh": "防油纸郁金香杯，材质为 防油纸。"
+    "en": "Tall paper corners frame a muffin or cupcake in this greaseproof tulip cup.",
+    "zh": "防油纸郁金香杯的纸角向上伸出，可围住玛芬或小蛋糕。先用杯底配模孔，再按陈列需要挑选尖角高度。"
   },
   "featured": false,
   "order": 106

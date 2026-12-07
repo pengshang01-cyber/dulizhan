@@ -169,6 +169,21 @@ content:
             description: 选填；中文留空时回退显示英文。
             type: text
             default: ""
+      - name: buyerPoints
+        label: 选购要点
+        description: 每款建议写三至五条，按实际资料说明用纸、尺寸、花色或可定制项目。
+        type: object
+        list: true
+        fields:
+          - name: en
+            label: 要点（英文）
+            description: 一条只写一个已核实的选购要点。
+            type: text
+            required: true
+          - name: zh
+            label: 要点（中文）
+            description: 填写同一条要点的中文说明。
+            type: text
       - name: photoFirst
         label: 用第一张产品照片作主图
         description: 有 3D 展示的产品，白底照片验收通过后打开。列表和详情页先显示照片，买家仍可点开 3D。

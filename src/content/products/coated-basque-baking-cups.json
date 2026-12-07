@@ -4,9 +4,23 @@
   "category": "basque-cheesecake-liners.json",
   "title": { "en": "Coated Basque Baking Cups", "zh": "巴斯克淋膜纸杯" },
   "summary": {
-    "en": "Coated Basque Baking Cups made from PET-coated paper.",
-    "zh": "巴斯克PET 淋膜纸杯，材质为 淋膜纸。"
+    "en": "A formed PET-coated cup gives a Basque cheesecake its own serving container. Select the listed format and allow room for the top of the finished cake inside its box.",
+    "zh": "巴斯克淋膜纸杯可作为单份巴斯克芝士蛋糕的盛装杯。按规格选好杯子后，装盒时还要给成品顶部留出空间。"
   },
+  "buyerPoints": [
+    {
+      "en": "Material: PET-coated paper, 110 g/m².",
+      "zh": "材料：PET 淋膜纸，110 g/m²。"
+    },
+    {
+      "en": "Base diameter: 80 mm.",
+      "zh": "底径：80 mm。"
+    },
+    {
+      "en": "For ordering: select the listed format and allow room for the top of the finished cake inside its box.",
+      "zh": "配型时可参考：按规格选好杯子后，装盒时还要给成品顶部留出空间。"
+    }
+  ],
   "images": [
     {
       "image": "../../assets/images/products/coated-basque-baking-cups-01.webp",
@@ -37,10 +51,13 @@
   "colors": [],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
-  "seoTitle": { "en": "Coated Basque Baking Cups", "zh": "巴斯克淋膜纸杯" },
+  "seoTitle": {
+    "en": "Coated Basque Baking Cups | Junbeili",
+    "zh": "巴斯克淋膜纸杯｜俊焙利"
+  },
   "seoDescription": {
-    "en": "Coated Basque Baking Cups made from PET-coated paper.",
-    "zh": "巴斯克PET 淋膜纸杯，材质为 淋膜纸。"
+    "en": "A formed PET-coated cup gives a Basque cheesecake its own serving container.",
+    "zh": "巴斯克淋膜纸杯可作为单份巴斯克芝士蛋糕的盛装杯。按规格选好杯子后，装盒时还要给成品顶部留出空间。"
   },
   "featured": false,
   "order": 36
