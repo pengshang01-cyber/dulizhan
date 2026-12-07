@@ -13,6 +13,7 @@
   "images": [
     {
       "image": "../../assets/images/products/pet-coated-boat-cups-large-windmill-m32.webp",
+      "patternExample": true,
       "alt": {
         "en": "PET-Coated Boat-Shaped Baking Cups, large windmill print — product image",
         "zh": "PET 淋膜船型纸杯（大风车）产品图"
@@ -20,6 +21,7 @@
     },
     {
       "image": "../../assets/images/products/pet-coated-boat-cups-white-m32.webp",
+      "patternExample": true,
       "alt": {
         "en": "PET-Coated Boat-Shaped Baking Cups, plain white — product image",
         "zh": "PET 淋膜船型纸杯（素白）产品图"
@@ -27,6 +29,7 @@
     },
     {
       "image": "../../assets/images/products/pet-coated-boat-cups-windmill-lettering-m32.webp",
+      "patternExample": true,
       "alt": {
         "en": "PET-Coated Boat-Shaped Baking Cups, windmill print with horizontal lettering — product image",
         "zh": "PET 淋膜船型纸杯（风车横排字）产品图"
@@ -34,6 +37,7 @@
     },
     {
       "image": "../../assets/images/products/pet-coated-boat-cups-brown-check-dots-m32.webp",
+      "patternExample": true,
       "alt": {
         "en": "PET-Coated Boat-Shaped Baking Cups, brown check and dots — product image",
         "zh": "PET 淋膜船型纸杯（棕格圆点）产品图"
@@ -255,10 +259,10 @@
     }
   ],
   "patterns": [],
-  "customizable": "TODO_CUSTOMIZABLE",
+  "customizable": true,
   "packagingDetails": {
-    "en": "100×50×35 mm — 3,000 / 4,000 pcs\n72×35×25 mm — 3,000 / 4,000 pcs\n50×45 mm (quoted specification) — 100 pcs/pack, 30 packs/carton · MOQ 2 cartons · Carton 51 × 30 × 41 cm",
-    "zh": "100×50×35 mm — 包装 3,000 / 4,000 个\n72×35×25 mm — 包装 3,000 / 4,000 个\n50×45 mm（该规格报价） — 包装 100 个/包，30 包/箱 · 起订量 2 箱 · 外箱 51 × 30 × 41 cm"
+    "en": "100×50×35 mm — 3,000 / 4,000 pcs\n72×35×25 mm — 3,000 / 4,000 pcs\n50×45 mm (quoted specification) — 100 pcs/pack, 30 packs/carton · MOQ: please inquire · Carton 51 × 30 × 41 cm",
+    "zh": "100×50×35 mm — 包装 3,000 / 4,000 个\n72×35×25 mm — 包装 3,000 / 4,000 个\n50×45 mm（该规格报价） — 包装 100 个/包，30 包/箱 · 起订量请询价 · 外箱 51 × 30 × 41 cm"
   },
   "seoTitle": {
     "en": "PET-Coated Boat-Shaped Baking Cups",

@@ -53,6 +53,7 @@ const products = defineCollection({
             z.object({
               image: image(),
               alt: optionalLocalizedText,
+              patternExample: z.boolean().nullish(),
               sizeComparison: z.boolean().nullish(),
               technicalDrawing: z.boolean().nullish(),
               scene: z.preprocess(
@@ -63,6 +64,7 @@ const products = defineCollection({
             image().transform((image) => ({
               image,
               alt: undefined,
+              patternExample: undefined,
               sizeComparison: undefined,
               technicalDrawing: undefined,
               scene: undefined,
@@ -82,12 +84,16 @@ const products = defineCollection({
           (images) =>
             images.every(
               (item) =>
-                [item.scene, item.sizeComparison, item.technicalDrawing].filter(
-                  Boolean,
-                ).length <= 1,
+                [
+                  item.patternExample,
+                  item.scene,
+                  item.sizeComparison,
+                  item.technicalDrawing,
+                ].filter(Boolean).length <= 1,
             ),
           {
-            message: "同一张图只能标记一种技术或示意用途",
+            message:
+              "一张图只能选花色示例、尺寸对比、三视图或成品展示中的一种用途",
           },
         )
         .refine(

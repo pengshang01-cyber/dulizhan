@@ -13,6 +13,7 @@
   "images": [
     {
       "image": "../../assets/images/products/pet-coated-leaf-cups-brown-windmill-m32.webp",
+      "patternExample": true,
       "alt": {
         "en": "PET-Coated Leaf-Shaped Baking Cups, brown windmill print — product image",
         "zh": "PET 淋膜树叶形纸杯（棕色风车）产品图"

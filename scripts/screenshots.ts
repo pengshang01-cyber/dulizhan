@@ -130,6 +130,7 @@ if (
     "M21",
     "M24",
     "M24.1",
+    "M34",
   ].includes(milestone) ||
     externalPreview.protocol !== "https:" ||
     !externalPreview.hostname.endsWith(".workers.dev") ||
@@ -170,6 +171,7 @@ try {
           "M21",
           "M24",
           "M24.1",
+          "M34",
         ].includes(milestone)
       )
         return Boolean(milestones?.includes(milestone));
@@ -216,11 +218,12 @@ try {
         };
       },
     );
-  const browser = await chromium.launch(
-    ["M19", "M20", "M20.1", "M21", "M24"].includes(milestone)
-      ? { args: ["--use-angle=swiftshader", "--enable-unsafe-swiftshader"] }
-      : {},
-  );
+  const browser = await chromium.launch({
+    channel: process.env.PLAYWRIGHT_CHANNEL,
+    args: ["M19", "M20", "M20.1", "M21", "M24"].includes(milestone)
+      ? ["--use-angle=swiftshader", "--enable-unsafe-swiftshader"]
+      : undefined,
+  });
   try {
     await mkdir(destination, { recursive: true });
     if (milestone === "M20.1") {

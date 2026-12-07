@@ -13,6 +13,7 @@
   "images": [
     {
       "image": "../../assets/images/products/pet-coated-round-cups-white-m32.webp",
+      "patternExample": true,
       "alt": {
         "en": "PET-Coated Round Baking Cups, plain white — product image",
         "zh": "PET 淋膜圆形纸杯（素白）产品图"

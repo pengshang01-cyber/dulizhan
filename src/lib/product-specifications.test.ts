@@ -42,6 +42,22 @@ describe("public product specifications", () => {
     ]);
   });
 
+  it("uses the inquiry wording for unconfirmed print terms while preserving product-specific terms", () => {
+    expect(
+      productSpecifications(product, defaults, "zh", "请询价").rows,
+    ).toEqual([
+      ["起订量", "请询价"],
+      ["交期", "请询价"],
+    ]);
+    const specific = { ...product, leadTime: { en: "See the signed quote" } };
+    expect(
+      productSpecifications(specific, defaults, "en", "Please inquire").rows,
+    ).toEqual([
+      ["Minimum order", "Please inquire"],
+      ["Lead time", "See the signed quote"],
+    ]);
+  });
+
   it("keeps the base, top, lid and packing of a rectangular size distinct", () => {
     const result = productSpecifications(
       {

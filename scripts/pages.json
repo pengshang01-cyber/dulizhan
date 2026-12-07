@@ -633,5 +633,20 @@
     "name": "white-square",
     "path": "/zh/products/rolled-rim-baking-cups/pet-coated-square-rolled-rim-cups/",
     "milestones": ["M24"]
+  },
+  {
+    "name": "coated-cups",
+    "path": "/zh/products/pet-coated-baking-cups/",
+    "milestones": ["M34"]
+  },
+  {
+    "name": "coated-round",
+    "path": "/zh/products/pet-coated-baking-cups/pet-coated-round-cups/",
+    "milestones": ["M34"]
+  },
+  {
+    "name": "coated-boat",
+    "path": "/zh/products/pet-coated-baking-cups/pet-coated-boat-cups/",
+    "milestones": ["M34"]
   }
 ]

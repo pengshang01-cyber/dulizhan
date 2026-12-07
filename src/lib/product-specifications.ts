@@ -170,6 +170,7 @@ export function productSpecifications(
   product: Specifications,
   defaults: Pick<SiteConfig, "stockMoq" | "customMoq" | "productionLeadTime">,
   locale: Locale,
+  unconfirmedOrderTerms?: string,
 ) {
   const weight = paperGrade(product.gsm, locale);
   const rows = (
@@ -179,6 +180,7 @@ export function productSpecifications(
       [
         "products.minimumOrder",
         confirmedLocalized(product.moq, locale) ??
+          unconfirmedOrderTerms ??
           confirmedLocalized(
             product.customizable === true
               ? defaults.customMoq
@@ -194,6 +196,7 @@ export function productSpecifications(
       [
         "products.leadTime",
         confirmedLocalized(product.leadTime, locale) ??
+          unconfirmedOrderTerms ??
           confirmedLocalized(defaults.productionLeadTime, locale),
       ],
     ] as const

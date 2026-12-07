@@ -135,7 +135,7 @@ export function sizeLines(entries: unknown[], locale: Locale): string[] {
 
 function customization(product: ProductSource, locale: Locale) {
   if (product.customizable === true || product.customizable === "true")
-    return locale === "en" ? "Available" : "支持定制";
+    return t("products.customizableLabel", locale);
   if (product.customizable === false || product.customizable === "false")
     return locale === "en" ? "Standard product only" : "供应常规款";
   if (isPrintProduct(product.slug)) {

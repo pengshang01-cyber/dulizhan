@@ -44,6 +44,8 @@ const { data } = product;
 const { locale = "en" } = Astro.props;
 const category = await getProductCategory(data.category);
 const categoryLabel = confirmedLocalized(category.label, locale) ?? category.id;
+const offersCustomPrint =
+  category.id === "pet-coated-baking-cups" && data.customizable === true;
 const inquiryEntry = inquiryProduct(data, locale);
 const title = inquiryEntry.title;
 const quoteHref = localePath(
@@ -67,7 +69,12 @@ const {
   packages,
   packageColumns,
   hasLids,
-} = productSpecifications(data, site, locale);
+} = productSpecifications(
+  data,
+  site,
+  locale,
+  offersCustomPrint ? t("products.pleaseInquire", locale) : undefined,
+);
 const labels = (
   fields: typeof columns | typeof lidColumns | typeof packageColumns,
 ) => fields.map(([field, label]) => [field, t(label, locale)] as const);
@@ -200,6 +207,23 @@ const faqs = data.faqs.flatMap(({ q, a }) => {
         >
           {title}
         </h1>
+        {offersCustomPrint && (
+          <div
+            data-custom-print
+            class="mt-5 flex flex-wrap items-center gap-x-4 gap-y-3 border-l-2 border-copper bg-paper p-4"
+          >
+            <p class="min-w-0 flex-1 basis-56 text-base leading-relaxed font-semibold">
+              {t("products.customPrintNotice", locale)}
+            </p>
+            <Button
+              variant="secondary"
+              href={quoteHref}
+              data-track="quote_button_click"
+            >
+              {t("products.askCustomPrint", locale)}
+            </Button>
+          </div>
+        )}
         {inquiryEntry.sku && (
           <p
             data-product-model
@@ -220,7 +244,12 @@ const faqs = data.faqs.flatMap(({ q, a }) => {
           </p>
         )}
         <p class="mt-7 text-xs font-extrabold tracking-[0.14em] text-copper uppercase">
-          {t("products.askPricing", locale)}
+          {t(
+            offersCustomPrint
+              ? "products.printOrderTerms"
+              : "products.askPricing",
+            locale,
+          )}
         </p>
         <div class="mt-5 flex flex-wrap gap-3">
           <Button data-track="quote_button_click" href={quoteHref}>
