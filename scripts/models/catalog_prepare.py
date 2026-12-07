@@ -63,6 +63,8 @@ def prepare():
             "published":not p.get("draft",False),"family":f,"familyName":FAMILIES[f],
             "source":"data-import/confirmed-materials-2026-12.xlsx · 产品规格","material":source[0]["material"],
             "appearance":appearance(p,source[0]),"variants":variants}
+        if cat=="pet-coated-baking-cups":
+            record["dimensionBasis"]={"source":"工厂确认，2026-12-06","lengthWidth":"base","round":"base diameter × height"}
         if not plan_only and (not pilot_rows or any(v["row"] in pilot_rows for v in variants)):
             save(out,record)
         records.append(record)

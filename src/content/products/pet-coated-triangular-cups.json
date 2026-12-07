@@ -70,10 +70,6 @@
       },
       "heightMm": 30,
       "shape": "shaped",
-      "length": 125,
-      "width": 75,
-      "lengthUnit": "mm",
-      "widthUnit": "mm",
       "material": {
         "en": "PET-coated paper",
         "zh": "PET 淋膜纸"
@@ -95,7 +91,9 @@
         }
       ],
       "hasLid": false,
-      "paperWeight": 110
+      "paperWeight": 110,
+      "baseLengthMm": 125,
+      "baseWidthMm": 75
     }
   ],
   "colors": [

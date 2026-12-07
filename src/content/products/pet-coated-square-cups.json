@@ -85,10 +85,6 @@
       },
       "heightMm": 30,
       "shape": "rectangular",
-      "length": 60,
-      "width": 60,
-      "lengthUnit": "mm",
-      "widthUnit": "mm",
       "material": {
         "en": "PET-coated paper",
         "zh": "PET 淋膜纸"
@@ -106,7 +102,13 @@
         }
       ],
       "hasLid": false,
-      "paperWeight": 110
+      "paperWeight": 110,
+      "baseLengthMm": 60,
+      "baseWidthMm": 60,
+      "approxTop": {
+        "en": "78–81 mm in one direction (photo reading)",
+        "zh": "单向 78–81 mm（按照片估读）"
+      }
     },
     {
       "name": {
@@ -115,10 +117,6 @@
       },
       "heightMm": 30,
       "shape": "rectangular",
-      "length": 80,
-      "width": 80,
-      "lengthUnit": "mm",
-      "widthUnit": "mm",
       "material": {
         "en": "PET-coated paper",
         "zh": "PET 淋膜纸"
@@ -140,7 +138,9 @@
         }
       ],
       "hasLid": false,
-      "paperWeight": 110
+      "paperWeight": 110,
+      "baseLengthMm": 80,
+      "baseWidthMm": 80
     },
     {
       "name": {
@@ -149,10 +149,6 @@
       },
       "heightMm": 25,
       "shape": "rectangular",
-      "length": 45,
-      "width": 45,
-      "lengthUnit": "mm",
-      "widthUnit": "mm",
       "material": {
         "en": "PET-coated paper",
         "zh": "PET 淋膜纸"
@@ -170,7 +166,13 @@
         }
       ],
       "hasLid": false,
-      "paperWeight": 110
+      "paperWeight": 110,
+      "baseLengthMm": 45,
+      "baseWidthMm": 45,
+      "approxTop": {
+        "en": "60–61 mm in one direction (photo reading)",
+        "zh": "单向 60–61 mm（按照片估读）"
+      }
     }
   ],
   "colors": [

@@ -30,7 +30,7 @@
         "zh": "130×80×20 mm"
       },
       "row": 105,
-      "modelLevel": "rough",
+      "modelLevel": "refined",
       "listedMm": {
         "height": 20.0,
         "length": 130.0,
@@ -42,24 +42,28 @@
       "form": "leaf",
       "style": "fluted",
       "modelMm": {
-        "baseX": 99.412,
-        "baseY": 61.176,
-        "topX": 130.0,
-        "topY": 80.0,
-        "height": 20.0
+        "baseX": 130,
+        "baseY": 80,
+        "topX": 147,
+        "topY": 87,
+        "height": 20
       },
-      "pleats": 29,
+      "pleats": 38,
       "rimMm": 0,
-      "missing": [
-        "请量底部的长和宽",
-        "请数褶子并拍杯口和侧面的样子",
-        "请从正上方拍完整轮廓，旁边放尺子"
-      ],
-      "estimated": [
-        "图中采用的底、口、高分别是 99.412×61.176、130×80、20 mm；只把工厂表列出的数当作已量值",
-        "周向暂画 29 道折或花瓣"
-      ],
-      "url": "/models/catalog/pet-coated-leaf-cups/130x80x20-mm.glb"
+      "missing": ["请补一张贴杯口两端的正俯视尺照。"],
+      "estimated": ["模型口部147×87 mm按照片估计，转弯、褶深和纸厚未量。"],
+      "url": "/models/catalog/pet-coated-leaf-cups/130x80x20-mm.glb",
+      "photoModel": {
+        "photo": "05-06",
+        "count": 38,
+        "iou": 0.94248,
+        "listedPlane": "base"
+      }
     }
-  ]
+  ],
+  "dimensionBasis": {
+    "source": "工厂确认，2026-12-06",
+    "lengthWidth": "base",
+    "round": "base diameter × height"
+  }
 }

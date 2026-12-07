@@ -42,7 +42,7 @@ if (subset) {
   );
   const covered = new Set(
     index.flatMap((p) =>
-      p.variants.filter((v) => v.pleatPlan || v.photoModel).map((v) => v.row),
+      p.variants.filter((v) => !pleatsOnly || v.pleatPlan).map((v) => v.row),
     ),
   );
   if (!covered.size || (rows && [...rows].some((row) => !covered.has(row))))

@@ -317,6 +317,19 @@ content:
             pattern:
               regex: ^(?:|TODO_.+|(?=.*[1-9])(?:\d+(?:\.\d+)?|\.\d+))$
               message: 请填写大于 0 的数值，未确认可留空。
+          - name: approxTop
+            label: 杯口约（按照片读尺）
+            type: object
+            description: 只填能读清的杯口尺寸，写明毫米及量了哪个方向。
+            fields:
+              - name: en
+                label: 英文
+                type: string
+                description: 用英文注明数值、单位和读数方向。
+              - name: zh
+                label: 中文
+                type: string
+                description: 用中文注明数值、单位和读数方向。
           - &m11-baseLengthMm
             name: baseLengthMm
             label: 底部长（mm）

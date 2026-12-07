@@ -10,6 +10,7 @@ const fieldLabels = [
   ["top", "products.topDiameter"],
   ["baseDimensions", "products.baseDimensions"],
   ["topDimensions", "products.topDimensions"],
+  ["approxTop", "products.approxTop"],
   ["overallDimensions", "products.overallDimensions"],
   ["width", "products.width"],
   ["length", "products.length"],
@@ -108,6 +109,7 @@ export function dimensionCells(size: Dimensions, locale: Locale) {
         : undefined,
     topDimensions:
       showPair && !sheet ? pair(size.topLengthMm, size.topWidthMm) : undefined,
+    approxTop: confirmedLocalized(size.approxTop, locale),
     overallDimensions:
       showPair && size.widthUnit === size.lengthUnit
         ? pair(size.length, size.width, size.lengthUnit)

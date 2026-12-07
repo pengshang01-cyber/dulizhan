@@ -963,6 +963,7 @@
   "trust.clients": "Selected Customers",
   "products.diameter": "Diameter",
   "products.baseDimensions": "Base length × width",
+  "products.approxTop": "Top approx.",
   "products.topDimensions": "Top length × width",
   "products.overallDimensions": "Length × width",
   "products.width": "Width",
