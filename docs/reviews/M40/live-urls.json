@@ -1,0 +1,220 @@
+[
+  {
+    "url": "https://junbeili.com/",
+    "status": 200,
+    "bytes": 54695,
+    "location": "",
+    "canonical": "https://junbeili.com/",
+    "alternates": {
+      "en": "https://junbeili.com/",
+      "zh-CN": "https://junbeili.com/zh/",
+      "x-default": "https://junbeili.com/"
+    },
+    "noindex": "",
+    "type": "text/html"
+  },
+  {
+    "url": "https://junbeili.com/zh/",
+    "status": 200,
+    "bytes": 55619,
+    "location": "",
+    "canonical": "https://junbeili.com/zh/",
+    "alternates": {
+      "en": "https://junbeili.com/",
+      "zh-CN": "https://junbeili.com/zh/",
+      "x-default": "https://junbeili.com/"
+    },
+    "noindex": "",
+    "type": "text/html"
+  },
+  {
+    "url": "https://junbeili.com/products/pet-coated-baking-cups/",
+    "status": 200,
+    "bytes": 47825,
+    "location": "",
+    "canonical": "https://junbeili.com/products/pet-coated-baking-cups/",
+    "alternates": {
+      "en": "https://junbeili.com/products/pet-coated-baking-cups/",
+      "zh-CN": "https://junbeili.com/zh/products/pet-coated-baking-cups/",
+      "x-default": "https://junbeili.com/products/pet-coated-baking-cups/"
+    },
+    "noindex": "",
+    "type": "text/html"
+  },
+  {
+    "url": "https://junbeili.com/zh/products/pet-coated-baking-cups/",
+    "status": 200,
+    "bytes": 48627,
+    "location": "",
+    "canonical": "https://junbeili.com/zh/products/pet-coated-baking-cups/",
+    "alternates": {
+      "en": "https://junbeili.com/products/pet-coated-baking-cups/",
+      "zh-CN": "https://junbeili.com/zh/products/pet-coated-baking-cups/",
+      "x-default": "https://junbeili.com/products/pet-coated-baking-cups/"
+    },
+    "noindex": "",
+    "type": "text/html"
+  },
+  {
+    "url": "https://junbeili.com/products/pet-coated-baking-cups/pet-coated-square-cups/",
+    "status": 200,
+    "bytes": 103794,
+    "location": "",
+    "canonical": "https://junbeili.com/products/pet-coated-baking-cups/pet-coated-square-cups/",
+    "alternates": {
+      "en": "https://junbeili.com/products/pet-coated-baking-cups/pet-coated-square-cups/",
+      "zh-CN": "https://junbeili.com/zh/products/pet-coated-baking-cups/pet-coated-square-cups/",
+      "x-default": "https://junbeili.com/products/pet-coated-baking-cups/pet-coated-square-cups/"
+    },
+    "noindex": "",
+    "type": "text/html"
+  },
+  {
+    "url": "https://junbeili.com/zh/products/pet-coated-baking-cups/pet-coated-square-cups/",
+    "status": 200,
+    "bytes": 104034,
+    "location": "",
+    "canonical": "https://junbeili.com/zh/products/pet-coated-baking-cups/pet-coated-square-cups/",
+    "alternates": {
+      "en": "https://junbeili.com/products/pet-coated-baking-cups/pet-coated-square-cups/",
+      "zh-CN": "https://junbeili.com/zh/products/pet-coated-baking-cups/pet-coated-square-cups/",
+      "x-default": "https://junbeili.com/products/pet-coated-baking-cups/pet-coated-square-cups/"
+    },
+    "noindex": "",
+    "type": "text/html"
+  },
+  {
+    "url": "https://junbeili.com/products/pet-coated-baking-cups/pet-coated-square-cups/?utm_source=catalog",
+    "status": 200,
+    "bytes": 103794,
+    "location": "",
+    "canonical": "https://junbeili.com/products/pet-coated-baking-cups/pet-coated-square-cups/",
+    "alternates": {
+      "en": "https://junbeili.com/products/pet-coated-baking-cups/pet-coated-square-cups/",
+      "zh-CN": "https://junbeili.com/zh/products/pet-coated-baking-cups/pet-coated-square-cups/",
+      "x-default": "https://junbeili.com/products/pet-coated-baking-cups/pet-coated-square-cups/"
+    },
+    "noindex": "",
+    "type": "text/html"
+  },
+  {
+    "url": "https://junbeili.com/zh/products/pet-coated-baking-cups/pet-coated-square-cups/?utm_source=catalog",
+    "status": 200,
+    "bytes": 104034,
+    "location": "",
+    "canonical": "https://junbeili.com/zh/products/pet-coated-baking-cups/pet-coated-square-cups/",
+    "alternates": {
+      "en": "https://junbeili.com/products/pet-coated-baking-cups/pet-coated-square-cups/",
+      "zh-CN": "https://junbeili.com/zh/products/pet-coated-baking-cups/pet-coated-square-cups/",
+      "x-default": "https://junbeili.com/products/pet-coated-baking-cups/pet-coated-square-cups/"
+    },
+    "noindex": "",
+    "type": "text/html"
+  },
+  {
+    "url": "https://junbeili.com/products/pet-coated-baking-cups/coated-round-cups/",
+    "status": 301,
+    "bytes": 0,
+    "location": "https://junbeili.com/products/pet-coated-baking-cups/pet-coated-round-cups/",
+    "canonical": "",
+    "alternates": {},
+    "noindex": ""
+  },
+  {
+    "url": "https://junbeili.com/zh/products/pet-coated-baking-cups/coated-boat-cups/",
+    "status": 301,
+    "bytes": 0,
+    "location": "https://junbeili.com/zh/products/pet-coated-baking-cups/pet-coated-boat-cups/",
+    "canonical": "",
+    "alternates": {},
+    "noindex": ""
+  },
+  {
+    "url": "https://www.junbeili.com/products/pet-coated-baking-cups/pet-coated-square-cups/?utm_source=catalog",
+    "status": 301,
+    "bytes": 167,
+    "location": "https://junbeili.com/products/pet-coated-baking-cups/pet-coated-square-cups/?utm_source=catalog",
+    "canonical": "",
+    "alternates": {},
+    "noindex": "",
+    "type": "text/html; charset=UTF-8"
+  },
+  {
+    "url": "https://junbeili.com/customize/5039/",
+    "status": 200,
+    "bytes": 15690,
+    "location": "",
+    "canonical": "https://junbeili.com/customize/5039/",
+    "alternates": {
+      "en": "https://junbeili.com/customize/5039/",
+      "zh-CN": "https://junbeili.com/zh/customize/5039/",
+      "x-default": "https://junbeili.com/customize/5039/"
+    },
+    "noindex": "noindex",
+    "type": "text/html"
+  },
+  {
+    "url": "https://junbeili.com/zh/customize/5039/",
+    "status": 200,
+    "bytes": 15486,
+    "location": "",
+    "canonical": "https://junbeili.com/zh/customize/5039/",
+    "alternates": {
+      "en": "https://junbeili.com/customize/5039/",
+      "zh-CN": "https://junbeili.com/zh/customize/5039/",
+      "x-default": "https://junbeili.com/customize/5039/"
+    },
+    "noindex": "noindex",
+    "type": "text/html"
+  },
+  {
+    "url": "https://junbeili.com/sitemap-index.xml",
+    "status": 200,
+    "bytes": 183,
+    "location": "",
+    "canonical": "",
+    "alternates": {},
+    "noindex": "",
+    "type": "application/xml"
+  },
+  {
+    "url": "https://junbeili.com/sitemap-0.xml",
+    "status": 200,
+    "bytes": 91173,
+    "location": "",
+    "canonical": "",
+    "alternates": {},
+    "noindex": "",
+    "type": "application/xml"
+  },
+  {
+    "url": "https://junbeili.com/catalog/junbeili-en.pdf",
+    "status": 200,
+    "bytes": 778041,
+    "location": "",
+    "canonical": "",
+    "alternates": {},
+    "noindex": "",
+    "type": "application/pdf"
+  },
+  {
+    "url": "https://junbeili.com/catalog/junbeili-zh.pdf",
+    "status": 200,
+    "bytes": 801531,
+    "location": "",
+    "canonical": "",
+    "alternates": {},
+    "noindex": "",
+    "type": "application/pdf"
+  },
+  {
+    "url": "https://junbeili.com/robots.txt",
+    "status": 200,
+    "bytes": 71,
+    "location": "",
+    "canonical": "",
+    "alternates": {},
+    "noindex": "",
+    "type": "text/plain"
+  }
+]

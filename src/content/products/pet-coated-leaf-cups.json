@@ -65,22 +65,6 @@
         "zh": "130×80×20 mm 规格与 5.7 厘米鸡蛋对照"
       },
       "sizeComparison": true
-    },
-    {
-      "image": "../../assets/images/products/pet-coated-leaf-cups-m15-scene-01.webp",
-      "alt": {
-        "en": "Blueberry almond financier in PET-Coated Leaf-Shaped Baking Cups beside a teaspoon",
-        "zh": "PET 淋膜树叶形纸杯盛放蓝莓杏仁费南雪，旁边是茶匙"
-      },
-      "scene": "closeup"
-    },
-    {
-      "image": "../../assets/images/products/pet-coated-leaf-cups-m15-scene-02.webp",
-      "alt": {
-        "en": "Blueberry almond financier in PET-Coated Leaf-Shaped Baking Cups on a bakery tray",
-        "zh": "PET 淋膜树叶形纸杯盛放蓝莓杏仁费南雪，烘焙陈列"
-      },
-      "scene": "display"
     }
   ],
   "material": {

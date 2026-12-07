@@ -1,0 +1,60 @@
+[
+  {
+    "path": "/products/pet-coated-baking-cups/pet-coated-leaf-cups/",
+    "http": 200,
+    "visibleScenes": []
+  },
+  {
+    "path": "/zh/products/pet-coated-baking-cups/pet-coated-leaf-cups/",
+    "http": 200,
+    "visibleScenes": []
+  },
+  {
+    "path": "/products/pet-coated-baking-cups/pet-coated-square-cups/",
+    "http": 200,
+    "visibleScenes": []
+  },
+  {
+    "path": "/zh/products/pet-coated-baking-cups/pet-coated-square-cups/",
+    "http": 200,
+    "visibleScenes": []
+  },
+  {
+    "path": "/products/pet-coated-baking-cups/pet-coated-triangular-cups/",
+    "http": 200,
+    "visibleScenes": []
+  },
+  {
+    "path": "/zh/products/pet-coated-baking-cups/pet-coated-triangular-cups/",
+    "http": 200,
+    "visibleScenes": []
+  },
+  {
+    "path": "/products/cake-boards/triangular-gold-cake-cards/",
+    "http": 200,
+    "visibleScenes": [
+      "closeup"
+    ]
+  },
+  {
+    "path": "/zh/products/cake-boards/triangular-gold-cake-cards/",
+    "http": 200,
+    "visibleScenes": [
+      "closeup"
+    ]
+  },
+  {
+    "path": "/products/cake-boxes/square-paper-trays-with-lids/",
+    "http": 200,
+    "visibleScenes": [
+      "closeup"
+    ]
+  },
+  {
+    "path": "/zh/products/cake-boxes/square-paper-trays-with-lids/",
+    "http": 200,
+    "visibleScenes": [
+      "closeup"
+    ]
+  }
+]

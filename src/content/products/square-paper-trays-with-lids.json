@@ -55,14 +55,6 @@
         "zh": "方形纸塑盒展示白巧克力草莓小蛋糕"
       },
       "scene": "closeup"
-    },
-    {
-      "image": "../../assets/images/products/square-paper-trays-with-lids-m16-scene-02.webp",
-      "alt": {
-        "en": "Two servings in Square Paper Trays with Lids on a bakery counter",
-        "zh": "两份白巧克力草莓小蛋糕使用方形纸塑盒陈列"
-      },
-      "scene": "display"
     }
   ],
   "material": { "en": "PET-coated paper", "zh": "PET 淋膜纸" },
