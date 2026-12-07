@@ -1,19 +1,24 @@
 """三种纸杯的成型面。按毫米计算，到写入 Blender 的最后一步转为米。"""
+from dataclasses import replace
 from math import atan2, cos, hypot, pi, sin
 from random import Random
 from struct import pack
 from zlib import compress, crc32
 
 from forming import Form, TAU, mix
+from round_catalog_reference import profile_for
 
 
-def rolled_rows(v, metallic_lining=False):
+def rolled_rows(v, metallic_lining=False, paper_edges=None):
     """沿用 5039 的叠褶和卷纸截面。缩放纸边和压痕，底、口、高分别取本规格。"""
     dims = v["modelMm"]
     scale = dims["topX"] / 69
     height = dims["height"] / scale
     base = dims["baseX"] / scale
-    rim = v["rimMm"] / scale
+    reference = profile_for(v)
+    # Only the recorded PET examples carry an observed rim width. Other stocks
+    # retain their own estimated rim and surface finish.
+    rim = (v.get("modelRimDisplayMm") or v["rimMm"]) / scale
     def value(n):
         return {"status": "verified", "value": n}
     # Form 的输入是几何工作值；来源和估算记录保存在 catalog 的 pleatPlan。
@@ -22,6 +27,16 @@ def rolled_rows(v, metallic_lining=False):
             "pleatCount": value(v["pleatPlan"]["count"]), "rimWidthMm": value(rim),
             "rimThicknessMm": value(rim)}
     form = Form(part, {}, "round-rolled-rim")
+    if reference is not None:
+        # The shallow 8928 has wider folds below its lip. Limit the relief
+        # using both the panel width and the available wall height, in mm.
+        pitch = pi * dims["topX"] / v["pleatPlan"]["count"]
+        relative_relief = max(.66, min(1.13, (pitch / (pi * 69 / 24))
+                                       * (dims["height"] / 39) ** .42 / scale))
+        form.st = [replace(s, relief=s.relief * relative_relief, lip_crimp=s.lip_crimp * 1.25)
+                   for s in form.st]
+        if paper_edges is not None:
+            paper_edges.update(i for i, s in enumerate(form.st) if s.sharp and s.shift > 0)
     # 内外两层从底端延伸至卷纸内下侧，纸带绕过一圈，最后的裁切边藏在管内。
     levels = (0, .045, .14, .31, .53, .71, .84, .9, .95, .98, 1)
     angles = (-132, -108, -84, -60, -36, -12, 12, 36, 60, 84, 108, 132,
@@ -96,11 +111,13 @@ def fluted_rows(v, boundary):
 
 def pleated_mesh(v, mesh_type, boundary, metallic_lining=False):
     rolled = v["pleatPlan"]["group"] == "rolled"
-    rows = rolled_rows(v, metallic_lining) if rolled else fluted_rows(v, boundary)
+    paper_edges = set()
+    rows = rolled_rows(v, metallic_lining, paper_edges) if rolled else fluted_rows(v, boundary)
     m = mesh_type()
     m.smooth = set()
+    m.paper_edges = set()
     old = None
-    for points, side in rows:
+    for row_index, (points, side) in enumerate(rows):
         ring = [m.vertex(*p) for p in points]
         if old is None:
             m.cap(ring, 0, reverse=True)
@@ -108,6 +125,10 @@ def pleated_mesh(v, mesh_type, boundary, metallic_lining=False):
             start = len(m.faces)
             m.bridge(old, ring, side)
             m.smooth.update(range(start, len(m.faces)))
+            # A compressed paper crease has a fine highlight on the return.
+            # Keep its lower foot, rounded lip and broad panels smooth.
+            if paper_edges and 2 <= min(row_index, len(rows) - row_index) <= 8:
+                m.paper_edges.update(tuple(sorted((old[i], ring[i]))) for i in paper_edges)
         old = ring
     m.cap(old, 1)
     return m

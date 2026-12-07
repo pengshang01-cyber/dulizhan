@@ -35,6 +35,11 @@ function sizeNote(v: CatalogVariant) {
     if (v.form === "round" && !v.listedMm?.topDiameter)
       parts.push(t("model.estimatedMouth", locale));
   }
+  if (
+    slug === "pet-coated-round-rolled-rim-baking-cups" &&
+    ["3830", "4435", "6040", "8928"].includes(v.id)
+  )
+    parts.push(t("model.roundDesigner5039", locale));
   return parts.join(" · ");
 }
 const available = catalogChoices(variants, showRough);

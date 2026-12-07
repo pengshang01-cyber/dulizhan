@@ -95,7 +95,7 @@ def render_views(path, shape, dim, out):
     render_camera_views(s, camera, shape, (w, d, h), views, out)
 
 
-def render_camera_views(s, camera, shape, dimensions_m, views, out, *, direct_reflectors=True):
+def render_camera_views(s, camera, shape, dimensions_m, views, out, *, direct_reflectors=True, camera_distances=None):
     w, d, h = dimensions_m
     for name, (az, el), (cx, cy, cz), width in views:
         a, e = map(math.radians, (az, el))
@@ -109,6 +109,11 @@ def render_camera_views(s, camera, shape, dimensions_m, views, out, *, direct_re
         if shape == "round-rolled-rim" and name in ("rim", "fold"):
             # 手持照中杯子在画面内向左倾。对齐摄影机，保留模型原有角度和尺寸。
             camera.rotation_euler.rotate_axis("Z", math.radians(-14))
+        distance = (camera_distances or {}).get(name)
+        camera.data.type = 'PERSP' if distance else 'ORTHO'
+        if distance:
+            camera.location = target + direction * distance
+            camera.data.lens = camera.data.sensor_width * distance / width
         camera.data.ortho_scale = width
         # 光源随检查方向摆位，模拟拍摄 04 号时把杯子翻过来。窄条光揭示折脊和膜面高光。
         lights = [

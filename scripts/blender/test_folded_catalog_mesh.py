@@ -32,8 +32,13 @@ class CatalogPleatsTest(unittest.TestCase):
             self.assertEqual(edge[0][2],rows[len(rows)//2][0][0][2])
 
     def test_rolled_wall_has_returning_paper_and_round_lip(self):
-        for base,top,h,count in ((38,50,30,13),(44,58,35,18),(60,85,40,24),(89,107,28,29)):
-            rows = rolled_rows(cup("rolled",count,base,top,h))
+        for base,top,h,count in ((38,50,30,13),(44,58,35,18),(60,80,40,24),(89,103,28,29)):
+            spec = str(base) + str(h)
+            v = cup("rolled",count,base,top,h)
+            v["pleatPlan"].update(sourceKind="factory-spec", referenceSpec=spec)
+            paper_edges = set()
+            rows = rolled_rows(v, paper_edges=paper_edges)
+            self.assertEqual(len(paper_edges), count)
             middle = rows[5][0]
             angles = [atan2(y,x) for x,y,_ in middle]
             deltas = [(a-b+pi)%(2*pi)-pi for a,b in zip(angles,angles[-1:]+angles[:-1])]

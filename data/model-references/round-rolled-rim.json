@@ -1,0 +1,24 @@
+{
+  "reference": "5039",
+  "note": "杯口、杯底和高度沿用确认表，褶数沿用工厂 2026-12-03 答复。视频给出纸面外观；卷纸截面的厚度和褶深是模型估计，不作为实测或印刷尺寸。",
+  "specs": {
+    "3830": {
+      "sample": "3830本色/fc54161e354673aae6e83e06ecb5eaa3.mp4",
+      "frame": 40,
+      "paper": "natural",
+      "outer": "#96856b",
+      "inner": "#96856b",
+      "rimApparentMm": 2.2
+    },
+    "4435": { "sample": null, "paper": "white" },
+    "6040": { "sample": null, "paper": "white" },
+    "8928": {
+      "sample": "8928卷口杯/8da63845b7b4ff91af1790a5d496c528.mp4",
+      "frame": 24,
+      "paper": "printed",
+      "outer": "#c36566",
+      "inner": "#c4c4c4",
+      "rimApparentMm": 2.9
+    }
+  }
+}
