@@ -1,74 +1,92 @@
 [
   {
-    "title": { "en": "Logo Printing", "zh": "品牌标志印刷" },
+    "title": {
+      "en": "Logo Printing",
+      "zh": "品牌标志印刷"
+    },
     "description": {
-      "en": "Compare a one-color wordmark with an all-over print on the same cup shape.",
-      "zh": "同一杯型可选择单色品牌标志，也可做满版印花。"
+      "en": "Use this plain round cup to plan a wordmark and check where the letters cross a fold.",
+      "zh": "可在素白圆杯上安排标志，打样时查看哪些笔画经过褶子。"
     },
     "alt": {
-      "en": "Two white rolled-rim cups with a fictional wordmark and a full-coverage wheat print",
-      "zh": "两只白色卷口杯，分别使用虚构品牌字标和满版麦穗印花"
+      "en": "PET-Coated Round Baking Cups, plain white — product image",
+      "zh": "PET 淋膜圆形纸杯（素白）产品图"
     },
-    "image": "../assets/images/site/custom-logo-01.webp"
+    "product": "pet-coated-round-cups"
   },
   {
-    "title": { "en": "Custom Colors", "zh": "定制颜色" },
+    "title": {
+      "en": "Custom Colors",
+      "zh": "定制颜色"
+    },
     "description": {
-      "en": "Choose a solid color to suit your brand and packaging.",
-      "zh": "按品牌配色和包装风格选择纸杯专色。"
+      "en": "On the square cup, compare the green field and light flowers on a flat side and at a folded corner.",
+      "zh": "这只方杯的绿底白花经过平边和转角，可用来对比相同配色在两个位置的效果。"
     },
     "alt": {
-      "en": "Three matching rolled-rim cups in ochre, burgundy and green",
-      "zh": "同一卷口杯型的赭黄、酒红和墨绿配色示意"
+      "en": "PET-Coated Square Baking Cups, green with white flowers — product image",
+      "zh": "PET 淋膜正方形纸杯（绿底白花）产品图"
     },
-    "image": "../assets/images/site/custom-color-01.webp"
+    "product": "pet-coated-square-cups"
   },
   {
-    "title": { "en": "Custom Sizes", "zh": "尺寸定制" },
+    "title": {
+      "en": "Custom Sizes",
+      "zh": "尺寸定制"
+    },
     "description": {
-      "en": "Compare sizes in the same cup style for different portions.",
-      "zh": "用同一杯型对比不同尺寸，为不同份量选款。"
+      "en": "Use the rectangular cup as a shape reference. Send the base length, width and height your cake needs.",
+      "zh": "可用长方杯作杯形参考，询价时写明糕点需要的杯底长宽和高度。"
     },
     "alt": {
-      "en": "Three white rolled-rim paper cups in decreasing sizes",
-      "zh": "三只不同尺寸的白色卷口纸杯"
+      "en": "PET-Coated Rectangular Baking Cups, brown windmill print — product image",
+      "zh": "PET 淋膜长方形纸杯（棕色风车）产品图"
     },
-    "image": "../assets/images/site/custom-size-01.webp"
+    "product": "pet-coated-rectangular-cups"
   },
   {
-    "title": { "en": "Custom Packaging", "zh": "包装定制" },
+    "title": {
+      "en": "Custom Packaging",
+      "zh": "包装定制"
+    },
     "description": {
-      "en": "Compare a display carton and a clear bag for the same cup.",
-      "zh": "同一杯型可比较展示盒和透明袋两种包装方案。"
+      "en": "Check a boat cup inside the proposed pack, allowing room for its pointed ends before choosing the outer box.",
+      "zh": "船型杯配包装时，可用样杯试装，给两头留出空间，再确定外盒。"
     },
     "alt": {
-      "en": "White square cups in a kraft display carton and a clear unbranded bag",
-      "zh": "白色方杯的牛皮纸展示盒和无品牌透明袋包装示意"
+      "en": "PET-Coated Boat-Shaped Baking Cups, large windmill print — product image",
+      "zh": "PET 淋膜船型纸杯（大风车）产品图"
     },
-    "image": "../assets/images/site/custom-packaging-01.webp"
+    "product": "pet-coated-boat-cups"
   },
   {
-    "title": { "en": "Seasonal Prints", "zh": "节日主题印花" },
+    "title": {
+      "en": "Seasonal Prints",
+      "zh": "节日主题印花"
+    },
     "description": {
-      "en": "Use a seasonal print to distinguish a holiday collection.",
-      "zh": "用节日主题印花区分季节限定系列。"
+      "en": "Use the windmill print to see how a repeat turns around a triangular cup before planning a seasonal pattern.",
+      "zh": "三角杯上的风车纹能看出连续图案怎样绕过转角，可据此安排节日花色。"
     },
     "alt": {
-      "en": "Rolled-rim cups with pine sprigs, hearts and spring egg patterns",
-      "zh": "带松枝、爱心和彩蛋图案的卷口杯设计示意"
+      "en": "PET-Coated Triangular Baking Cups, brown windmill print — product image",
+      "zh": "PET 淋膜三角形纸杯（棕色风车）产品图"
     },
-    "image": "../assets/images/site/custom-holiday-01.webp"
+    "product": "pet-coated-triangular-cups"
   },
   {
-    "title": { "en": "ODM Cup Development", "zh": "ODM 新款开发" },
+    "title": {
+      "en": "ODM Cup Development",
+      "zh": "ODM 新款开发"
+    },
     "description": {
-      "en": "Review a proposed cup shape with a sketch and sample before choosing a design.",
-      "zh": "结合杯型设计稿和样品选款，再确认设计。"
+      "en": "Review the long centre and pointed ends of the leaf cup when choosing a starting shape for a new design.",
+      "zh": "开发新款时可参考树叶杯的长形中部和两端尖角，再按糕点确定杯型。"
     },
     "alt": {
-      "en": "A white square rolled-rim cup beside a line drawing of the same shape",
-      "zh": "白色方形卷口杯与同款杯型的线稿示意"
+      "en": "PET-Coated Leaf-Shaped Baking Cups, brown windmill print — product image",
+      "zh": "PET 淋膜树叶形纸杯（棕色风车）产品图"
     },
-    "image": "../assets/images/site/custom-odm-01.webp"
+    "product": "pet-coated-leaf-cups"
   }
 ]

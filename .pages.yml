@@ -1754,6 +1754,15 @@ content:
             label: 示例说明（中文）
             description: 选填。用中文填写同一内容，留空时网站显示英文。
             type: text
+      - name: product
+        label: 使用在售产品主图
+        description: 可选。直接选产品会随产品主图更新；下方另传示例图时优先使用上传图。
+        type: reference
+        options:
+          collection: products
+          search: "title.zh,title.en,slug"
+          value: "{fields.slug}"
+          label: "{fields.title.zh}"
       - name: image
         label: 示例图
         description: 建议 1200 × 900 WebP。按产品图片工作室的示意图规则验收后上传。

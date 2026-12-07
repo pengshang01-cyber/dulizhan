@@ -1,0 +1,73 @@
+---
+import { Image } from "astro:assets";
+import { getProducts, productHref } from "../../lib/products";
+import { localePath } from "../../i18n/routing";
+import { confirmedLocalized, t, type Locale } from "../../i18n/utils";
+import Container from "../Container.astro";
+import Button from "../Button.astro";
+import SectionHeading from "../SectionHeading.astro";
+
+interface Props {
+  locale: Locale;
+}
+const { locale } = Astro.props;
+const cups = (await getProducts()).filter(
+  ({ data }) => data.category === "pet-coated-baking-cups",
+);
+---
+
+{cups.length > 0 && (
+  <section
+    id="printed-cups"
+    aria-labelledby="printed-cups-title"
+    class="border-t border-line bg-paper py-14 sm:py-20"
+  >
+    <Container>
+      <SectionHeading
+        title={t("showcase.heading", locale)}
+        id="printed-cups-title"
+        description={t("showcase.description", locale)}
+      />
+      <ul class="mt-7 grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-5">
+        {cups.map(({ data }) => {
+          const cover = data.images[0];
+          const name = confirmedLocalized(data.title, locale) ?? data.slug;
+          return (
+            <li>
+              <a
+                class="group block h-full overflow-hidden rounded-panel border border-line bg-white hover:border-copper"
+                href={productHref(data, locale)}
+              >
+                <Image
+                  src={cover.image}
+                  alt={confirmedLocalized(cover.alt, locale) ?? name}
+                  widths={[176, 320, 440, 640]}
+                  sizes="(min-width: 70rem) 22rem, (min-width: 40rem) 30vw, 44vw"
+                  format="webp"
+                  loading="lazy"
+                  decoding="async"
+                  class="aspect-[4/3] w-full object-contain"
+                />
+                <span class="block border-t border-line px-3.5 py-3 text-sm font-semibold text-ink group-hover:text-copper sm:px-5 sm:text-base">
+                  {name}
+                </span>
+              </a>
+            </li>
+          );
+        })}
+      </ul>
+      <div class="mt-6 flex flex-wrap gap-3">
+        <Button href={localePath("/custom/", locale)}>
+          {t("showcase.services", locale)}
+        </Button>
+        <Button
+          href={localePath("/customize/5039/", locale)}
+          variant="secondary"
+          data-track="customizer_open"
+        >
+          {t("showcase.preview", locale)}
+        </Button>
+      </div>
+    </Container>
+  </section>
+)}

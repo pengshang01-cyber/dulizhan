@@ -14,6 +14,7 @@ import CustomizationSteps from "../CustomizationSteps.astro";
 import QuoteButton from "../QuoteButton.astro";
 import SectionHeading from "../SectionHeading.astro";
 import FactoryTrust from "../FactoryTrust.astro";
+import CoatedCupShowcase from "../home/CoatedCupShowcase.astro";
 import CategoryGrid from "../home/CategoryGrid.astro";
 import FactoryVideo from "../home/FactoryVideo.astro";
 import { site } from "../../config/site";
@@ -129,6 +130,7 @@ interface Props {
 
   <FactoryTrust locale={locale} certificateId="certificates" />
   <CategoryGrid locale={locale} />
+  <CoatedCupShowcase locale={locale} />
 
   <section
     aria-labelledby="benefits-title"
