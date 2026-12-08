@@ -62,7 +62,13 @@
         "卷边宽暂按 2.46 mm",
         "转角半径仅作外形示意"
       ],
-      "url": "/models/catalog/double-sided-gold-square-rolled-rim-cups/65x65x35-mm.glb"
+      "url": "/models/catalog/double-sided-gold-square-rolled-rim-cups/65x65x35-mm.glb",
+      "factoryPhoto": {
+        "date": "2026-12-07",
+        "shape": "square-fold",
+        "files": ["03-07-V04"],
+        "note": "四条平边光滑，折集中在转角，杯口有一圈卷边。"
+      }
     }
   ]
 }

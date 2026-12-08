@@ -53,9 +53,15 @@
       "missing": ["请量盖顶和裙边，侧拍盖子的卡口"],
       "estimated": [
         "图中采用的底、口、高分别是 88×88、88×88、25 mm；只把工厂表列出的数当作已量值",
-        "盖顶暂按裙边的 80% 收窄，卡扣未量"
+        "圆拱弧度、顶部小圆边和裙边台阶深度按装杯视频示意；卡口未量"
       ],
-      "url": "/models/catalog/mushroom-cup-lids/88-mm.glb"
+      "url": "/models/catalog/mushroom-cup-lids/88-mm.glb",
+      "factoryPhoto": {
+        "date": "2026-12-07",
+        "shape": "mushroom-dome",
+        "files": ["04-15-V01"],
+        "note": "透明圆拱盖配紫杯，裙边有台阶，顶部有小圆边。"
+      }
     }
   ]
 }

@@ -42,20 +42,27 @@
       "form": "rectangle",
       "style": "smooth",
       "modelMm": {
-        "baseX": 36.706,
-        "baseY": 36.706,
-        "topX": 48.0,
-        "topY": 48.0,
+        "baseX": 48.0,
+        "baseY": 48.0,
+        "topX": 62.88,
+        "topY": 62.88,
         "height": 49.0
       },
       "pleats": 0,
       "rimMm": 0,
-      "missing": ["请量底部的长和宽", "请拍侧边和转角"],
+      "missing": ["请量上口长和宽", "请量四边接缝处的小缺口"],
       "estimated": [
-        "图中采用的底、口、高分别是 36.706×36.706、48×48、49 mm；只把工厂表列出的数当作已量值",
-        "转角半径仅作外形示意"
+        "底部长宽和高度取工厂确认表；杯口沿用同类斜度估算",
+        "杯口角部圆弧和接缝深度仅作示意"
       ],
-      "url": "/models/catalog/square-molded-baking-cups/48x48x49-mm.glb"
+      "url": "/models/catalog/square-molded-baking-cups/48x48x49-mm.glb",
+      "factoryPhoto": {
+        "date": "2026-12-07",
+        "shape": "square-panels",
+        "files": ["05-01-P01", "05-01-P03", "05-01-P05"],
+        "note": "四块平壁在转角贴合，杯口边缘在接缝处略向下收，底部按表 48 × 48 mm。",
+        "listedPlane": "base"
+      }
     }
   ]
 }

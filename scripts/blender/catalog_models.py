@@ -184,6 +184,8 @@ def material(record,side,grain=None):
     return mat
 
 def build():
+    from factory_photos_dec7 import presentation_for_photo
+    from dec7_cup_mesh import observed_mesh
     records=json.loads((TEMP/"m31-index.json").read_text(encoding="utf8"))
     audit=[]
     bpy.ops.wm.read_factory_settings(use_empty=True)
@@ -202,7 +204,7 @@ def build():
             if pleats_only and not folded:
                 continue
             reference = profile_for(v)
-            appearance = appearance_for(rec, reference)
+            appearance = presentation_for_photo(rec,v,appearance_for(rec, reference))
             material_key = (folded, appearance["outside"], appearance["inside"])
             if material_key not in material_sets:
                 presentation = {**rec, "appearance": appearance}
@@ -212,7 +214,9 @@ def build():
             if rec["slug"] == PET and reference and reference.get("rimApparentMm"):
                 v = {**v, "modelRimDisplayMm": reference["rimApparentMm"]}
             metallic_lining=rec["appearance"]["insideMetallic"] and not rec["appearance"]["outsideMetallic"]
-            if v.get("photoModel") and v["form"]=="triangle":
+            if v.get("factoryPhoto"):
+                m=observed_mesh(v,Mesh)
+            elif v.get("photoModel") and v["form"]=="triangle":
                 from m32_triangle import triangle_mesh
                 m=triangle_mesh(v,Mesh)
             elif v.get("photoModel") and v["form"] in ("rectangle","leaf"):

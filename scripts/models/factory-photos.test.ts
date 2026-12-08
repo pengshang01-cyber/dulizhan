@@ -1,0 +1,49 @@
+import { readFileSync } from "node:fs";
+import { describe, expect, it } from "vitest";
+import { standardErrors } from "./catalog-inspect";
+
+type Variant = Parameters<typeof standardErrors>[0] & {
+  row: number;
+  pleats: number | null;
+  factoryPhoto?: {
+    shape?: string;
+    visiblePeaks?: number;
+    listedPlane?: string;
+  };
+};
+
+function variants(slug: string): Variant[] {
+  const path = `data/product-specs/catalog/${slug}.json`;
+  return JSON.parse(readFileSync(path, "utf8")).variants;
+}
+
+describe("12 月 7 日贴尺照和模型", () => {
+  it("只把白色星纹杯的 14 个波峰记到能对上尺照的中号", () => {
+    const cups = variants("star-fluted-pudding-cups");
+    expect(cups.filter((v) => v.factoryPhoto).map((v) => v.row)).toEqual([155]);
+    expect(cups.find((v) => v.row === 155)?.factoryPhoto?.visiblePeaks).toBe(
+      14,
+    );
+    const [flame] = variants("flame-paper-baking-cups");
+    expect(flame?.factoryPhoto?.visiblePeaks).toBe(4);
+    expect(flame?.pleats).toBeNull();
+  });
+
+  it.each([
+    "double-sided-gold-square-rolled-rim-cups",
+    "double-sided-gold-rectangular-rolled-rim-cups",
+    "square-molded-baking-cups",
+    "paper-dessert-cup-lids",
+    "mushroom-cup-lids",
+  ])("%s 成品文件按工厂登记的杯底、卷口外沿或盖子尺寸核对", async (slug) => {
+    const [v] = variants(slug);
+    expect(v?.factoryPhoto).toBeDefined();
+    expect(v?.modelLevel).toBe("rough");
+    expect(await standardErrors(v!)).toBeLessThan(1);
+    if (slug === "square-molded-baking-cups") {
+      expect(v!.factoryPhoto?.listedPlane).toBe("base");
+      expect(v!.modelMm.baseX).toBe(48);
+      expect(v!.modelMm.baseY).toBe(48);
+    }
+  });
+});
