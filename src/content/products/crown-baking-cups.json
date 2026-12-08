@@ -1,0 +1,63 @@
+{
+  "sku": "TODO_SKU_CROWN_BAKING_CUPS",
+  "slug": "crown-baking-cups",
+  "category": "tulip-shaped-baking-cups.json",
+  "title": {
+    "en": "Crown Baking Cups",
+    "zh": "皇冠纸杯"
+  },
+  "summary": {
+    "en": "This pleated paper cup has a crown-shaped rim. The photos show the pointed edge from the side and the cups arranged on a tray.",
+    "zh": "这款纸杯的杯口高低相间，像一顶皇冠。侧面能看到杯壁的褶，图库也有托盘上的摆放效果。"
+  },
+  "images": [
+    {
+      "image": "../../assets/images/products/crown-baking-cups-m45-main.webp",
+      "alt": {
+        "en": "Kraft-coloured crown baking cup with a pleated wall",
+        "zh": "牛皮色皇冠纸杯，杯壁有褶"
+      }
+    },
+    {
+      "image": "../../assets/images/products/crown-baking-cups-m45-display.webp",
+      "alt": {
+        "en": "Crown baking cups on a woven tray",
+        "zh": "编织托盘上的皇冠纸杯"
+      }
+    },
+    {
+      "image": "../../assets/images/products/crown-baking-cups-m45-colours.webp",
+      "alt": {
+        "en": "White and kraft-coloured crown baking cups",
+        "zh": "白色和牛皮色皇冠纸杯"
+      }
+    },
+    {
+      "image": "../../assets/images/products/crown-baking-cups-m45-pack.webp",
+      "alt": {
+        "en": "Kraft-coloured crown cup shown with a clear box",
+        "zh": "牛皮色皇冠纸杯与透明盒"
+      }
+    }
+  ],
+  "material": {
+    "en": "TODO_MATERIAL",
+    "zh": "TODO_MATERIAL"
+  },
+  "sizes": [
+    {
+      "name": {
+        "en": "TODO_SIZE",
+        "zh": "TODO_SIZE"
+      }
+    }
+  ],
+  "customizable": "TODO_CUSTOMIZABLE",
+  "packaging": {
+    "en": "A clear box is shown in the photos. Please ask which packing options are available.",
+    "zh": "照片中可见透明盒，供货包装请询价。"
+  },
+  "draft": true,
+  "featured": false,
+  "order": 109
+}
