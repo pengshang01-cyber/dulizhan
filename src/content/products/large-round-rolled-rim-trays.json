@@ -21,7 +21,16 @@
       "zh": "颜色可选本色。"
     }
   ],
+  "photoFirst": true,
   "images": [
+    {
+      "image": "../../assets/images/products/large-round-rolled-rim-trays-m43-03-17-whitegold.webp",
+      "alt": {
+        "en": "Large Round Rolled-Rim Trays — white outside with a gold lining",
+        "zh": "大圆盘卷口杯（白外壁金内壁）产品图"
+      },
+      "viewId": "m43-03-17-whitegold"
+    },
     {
       "image": "../../assets/images/products/large-round-rolled-rim-trays-m15-photo.webp",
       "alt": {

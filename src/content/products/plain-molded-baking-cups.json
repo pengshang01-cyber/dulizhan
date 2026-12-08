@@ -21,7 +21,26 @@
       "zh": "小号 的包装：50 只 / OPP 袋。"
     }
   ],
+  "photoFirst": true,
   "images": [
+    {
+      "image": "../../assets/images/products/plain-molded-baking-cups-m43-05-03-animals.webp",
+      "alt": {
+        "en": "Plain Molded Baking Cups — animal print on white",
+        "zh": "普通机制杯（白底小动物）产品图"
+      },
+      "viewId": "m43-05-03-animals",
+      "patternExample": true
+    },
+    {
+      "image": "../../assets/images/products/plain-molded-baking-cups-m43-05-03-cakes.webp",
+      "alt": {
+        "en": "Plain Molded Baking Cups — cake and star print on white",
+        "zh": "普通机制杯（白底蛋糕星星）产品图"
+      },
+      "viewId": "m43-05-03-cakes",
+      "patternExample": true
+    },
     {
       "image": "../../assets/images/products/plain-molded-baking-cups-m15-photo.webp",
       "alt": {

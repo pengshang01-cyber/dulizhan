@@ -28,7 +28,25 @@
       "zh": "选印花时可看成形样杯，确认哪些图案会收进褶子。"
     }
   ],
+  "photoFirst": true,
   "images": [
+    {
+      "image": "../../assets/images/products/single-sided-gold-flame-cups-m43-04-05-redgold.webp",
+      "alt": {
+        "en": "Single-Sided Gold Flame Baking Cups — red outside with a gold lining",
+        "zh": "单面金火焰杯（红外壁金内壁）产品图"
+      },
+      "viewId": "m43-04-05-redgold"
+    },
+    {
+      "image": "../../assets/images/products/single-sided-gold-flame-cups-m43-04-05-floralgold.webp",
+      "alt": {
+        "en": "Single-Sided Gold Flame Baking Cups — multicolour fan print with a gold lining",
+        "zh": "单面金火焰杯（彩色扇花金内壁）产品图"
+      },
+      "viewId": "m43-04-05-floralgold",
+      "patternExample": true
+    },
     {
       "image": "../../assets/images/products/single-sided-gold-flame-cups-01.webp",
       "alt": {

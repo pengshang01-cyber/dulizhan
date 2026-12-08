@@ -21,7 +21,17 @@
       "zh": "48×48×49 mm 的包装：100 只 / OPP 袋。"
     }
   ],
+  "photoFirst": true,
   "images": [
+    {
+      "image": "../../assets/images/products/square-molded-baking-cups-m43-05-01-bakery.webp",
+      "alt": {
+        "en": "Square Molded Baking Cups — bakery print on white",
+        "zh": "正方机制杯（白底彩色烘焙图案）产品图"
+      },
+      "viewId": "m43-05-01-bakery",
+      "patternExample": true
+    },
     {
       "image": "../../assets/images/products/square-molded-baking-cups-01.webp",
       "alt": {

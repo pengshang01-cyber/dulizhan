@@ -60,3 +60,5 @@
 **M43 已开 [PR #57](https://github.com/pengshang01-cyber/dulizhan/pull/57)。** 19 款、70 组花色已出[对比图](../reviews/M43/全部产品_总览.jpg)。28 张可以直接选图。10 个模型修了外形并保持隐藏。工厂请按产品和颜色回「用新图」或说明哪里不像。[审核记录](../reviews/M43.md)
 
 2026-12-08，M41 的 PR #56 已合并到 main。M43 的候选图仍等工厂选定，见 [PR #57](https://github.com/pengshang01-cyber/dulizhan/pull/57)。
+
+2026-12-08，M43 已合并。M44 单独提交工厂已选的 14 款主图；五款待返工，工厂看图后再换。见[已选图片和网页对比](../reviews/M44-selected.md)。

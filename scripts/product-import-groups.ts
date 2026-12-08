@@ -425,7 +425,12 @@ export const productFamilies: Readonly<Record<string, readonly Family[]>> = {
     ],
   ],
   泡芙杯: [
-    [/甜品杯/, "paper-dessert-cups", "Paper Dessert Cups", "纸质甜品杯"],
+    [
+      /甜品杯/,
+      "paper-dessert-cups",
+      "Paper Dessert Cups",
+      "纸质甜品杯（泡芙杯）",
+    ],
     [
       /配套盖/,
       "paper-dessert-cup-lids",

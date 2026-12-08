@@ -21,7 +21,24 @@
       "zh": "颜色可选本色、粉色、薄荷绿、黄绿色、蓝色。"
     }
   ],
+  "photoFirst": true,
   "images": [
+    {
+      "image": "../../assets/images/products/flame-paper-baking-cups-m43-04-04-white.webp",
+      "alt": {
+        "en": "Flame-Shaped Baking Cups — white",
+        "zh": "火焰纸杯（白色）产品图"
+      },
+      "viewId": "m43-04-04-white"
+    },
+    {
+      "image": "../../assets/images/products/flame-paper-baking-cups-m43-04-04-kraft.webp",
+      "alt": {
+        "en": "Flame-Shaped Baking Cups — natural kraft",
+        "zh": "火焰纸杯（本色）产品图"
+      },
+      "viewId": "m43-04-04-kraft"
+    },
     {
       "image": "../../assets/images/products/flame-paper-baking-cups-01.webp",
       "alt": {

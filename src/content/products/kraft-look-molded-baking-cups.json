@@ -21,7 +21,25 @@
       "zh": "颜色可选本色。"
     }
   ],
+  "photoFirst": true,
   "images": [
+    {
+      "image": "../../assets/images/products/kraft-look-molded-baking-cups-m43-05-04-kraft.webp",
+      "alt": {
+        "en": "Kraft-Look Molded Baking Cups — plain kraft",
+        "zh": "牛皮色机制杯（素牛皮色）产品图"
+      },
+      "viewId": "m43-05-04-kraft"
+    },
+    {
+      "image": "../../assets/images/products/kraft-look-molded-baking-cups-m43-05-04-bakery.webp",
+      "alt": {
+        "en": "Kraft-Look Molded Baking Cups — bakery line drawings on kraft",
+        "zh": "牛皮色机制杯（牛皮色烘焙线描）产品图"
+      },
+      "viewId": "m43-05-04-bakery",
+      "patternExample": true
+    },
     {
       "image": "../../assets/images/products/kraft-look-molded-baking-cups-01.webp",
       "alt": {

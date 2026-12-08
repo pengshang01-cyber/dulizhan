@@ -23,7 +23,17 @@
       "zh": "小号 的包装：50 只 / OPP 袋。"
     }
   ],
+  "photoFirst": true,
   "images": [
+    {
+      "image": "../../assets/images/products/foil-stamped-molded-baking-cups-m43-05-08-goldprint.webp",
+      "alt": {
+        "en": "Foil-Stamped Molded Baking Cups — gold accents and multicolour hearts",
+        "zh": "烫金机制杯（金色彩心印花）产品图"
+      },
+      "viewId": "m43-05-08-goldprint",
+      "patternExample": true
+    },
     {
       "image": "../../assets/images/products/foil-stamped-molded-baking-cups-01.webp",
       "alt": {

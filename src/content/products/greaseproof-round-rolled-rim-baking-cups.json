@@ -24,7 +24,88 @@
       "zh": "颜色可选白色、本色、粉色、黄绿色、蓝色。"
     }
   ],
+  "photoFirst": true,
   "images": [
+    {
+      "image": "../../assets/images/products/greaseproof-round-rolled-rim-baking-cups-m43-03-02-white.webp",
+      "alt": {
+        "en": "Greaseproof Round Rolled-Rim Baking Cups — white",
+        "zh": "防油纸圆形卷口杯（白色）产品图"
+      },
+      "viewId": "m43-03-02-white"
+    },
+    {
+      "image": "../../assets/images/products/greaseproof-round-rolled-rim-baking-cups-m43-03-02-lemon.webp",
+      "alt": {
+        "en": "Greaseproof Round Rolled-Rim Baking Cups — yellow-green",
+        "zh": "防油纸圆形卷口杯（黄绿色）产品图"
+      },
+      "viewId": "m43-03-02-lemon"
+    },
+    {
+      "image": "../../assets/images/products/greaseproof-round-rolled-rim-baking-cups-m43-03-02-brown.webp",
+      "alt": {
+        "en": "Greaseproof Round Rolled-Rim Baking Cups — brown",
+        "zh": "防油纸圆形卷口杯（棕色）产品图"
+      },
+      "viewId": "m43-03-02-brown"
+    },
+    {
+      "image": "../../assets/images/products/greaseproof-round-rolled-rim-baking-cups-m43-03-02-pink.webp",
+      "alt": {
+        "en": "Greaseproof Round Rolled-Rim Baking Cups — pink",
+        "zh": "防油纸圆形卷口杯（粉色）产品图"
+      },
+      "viewId": "m43-03-02-pink"
+    },
+    {
+      "image": "../../assets/images/products/greaseproof-round-rolled-rim-baking-cups-m43-03-02-blue.webp",
+      "alt": {
+        "en": "Greaseproof Round Rolled-Rim Baking Cups — blue-grey",
+        "zh": "防油纸圆形卷口杯（蓝灰色）产品图"
+      },
+      "viewId": "m43-03-02-blue"
+    },
+    {
+      "image": "../../assets/images/products/greaseproof-round-rolled-rim-baking-cups-m43-03-02-red.webp",
+      "alt": {
+        "en": "Greaseproof Round Rolled-Rim Baking Cups — red",
+        "zh": "防油纸圆形卷口杯（红色）产品图"
+      },
+      "viewId": "m43-03-02-red"
+    },
+    {
+      "image": "../../assets/images/products/greaseproof-round-rolled-rim-baking-cups-m43-03-02-orange.webp",
+      "alt": {
+        "en": "Greaseproof Round Rolled-Rim Baking Cups — orange",
+        "zh": "防油纸圆形卷口杯（橙色）产品图"
+      },
+      "viewId": "m43-03-02-orange"
+    },
+    {
+      "image": "../../assets/images/products/greaseproof-round-rolled-rim-baking-cups-m43-03-02-kraft.webp",
+      "alt": {
+        "en": "Greaseproof Round Rolled-Rim Baking Cups — natural kraft",
+        "zh": "防油纸圆形卷口杯（本色）产品图"
+      },
+      "viewId": "m43-03-02-kraft"
+    },
+    {
+      "image": "../../assets/images/products/greaseproof-round-rolled-rim-baking-cups-m43-03-02-green.webp",
+      "alt": {
+        "en": "Greaseproof Round Rolled-Rim Baking Cups — green",
+        "zh": "防油纸圆形卷口杯（绿色）产品图"
+      },
+      "viewId": "m43-03-02-green"
+    },
+    {
+      "image": "../../assets/images/products/greaseproof-round-rolled-rim-baking-cups-m43-03-02-charcoal.webp",
+      "alt": {
+        "en": "Greaseproof Round Rolled-Rim Baking Cups — charcoal grey",
+        "zh": "防油纸圆形卷口杯（炭灰色）产品图"
+      },
+      "viewId": "m43-03-02-charcoal"
+    },
     {
       "image": "../../assets/images/products/greaseproof-round-rolled-rim-baking-cups-01.webp",
       "alt": {
