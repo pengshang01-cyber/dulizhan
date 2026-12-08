@@ -27,6 +27,14 @@
   "photoFirst": true,
   "images": [
     {
+      "image": "../../assets/images/products/double-sided-gold-square-rolled-rim-cups-m43-03-07-gold.webp",
+      "alt": {
+        "en": "Double-Sided Gold Square Rolled-Rim Cups — gold inside and out",
+        "zh": "双面金正方形卷口杯（内外金色）产品图"
+      },
+      "viewId": "m43-03-07-gold"
+    },
+    {
       "image": "../../assets/images/products/double-sided-gold-square-rolled-rim-cups-m43-03-07-rose.webp",
       "alt": {
         "en": "Double-Sided Gold Square Rolled-Rim Cups — metallic magenta",
@@ -49,14 +57,6 @@
         "zh": "双面金正方形卷口杯（红外壁金内壁）产品图"
       },
       "viewId": "m43-03-07-redgold"
-    },
-    {
-      "image": "../../assets/images/products/double-sided-gold-square-rolled-rim-cups-m43-03-07-gold.webp",
-      "alt": {
-        "en": "Double-Sided Gold Square Rolled-Rim Cups — gold inside and out",
-        "zh": "双面金正方形卷口杯（内外金色）产品图"
-      },
-      "viewId": "m43-03-07-gold"
     },
     {
       "image": "../../assets/images/products/double-sided-gold-square-rolled-rim-cups-m43-03-07-redfoil.webp",

@@ -27,6 +27,14 @@
   "photoFirst": true,
   "images": [
     {
+      "image": "../../assets/images/products/double-sided-gold-round-rolled-rim-cups-m43-03-15-gold.webp",
+      "alt": {
+        "en": "Double-Sided Gold Round Rolled-Rim Cups — gold inside and out",
+        "zh": "双面金圆形卷口杯（内外金色）产品图"
+      },
+      "viewId": "m43-03-15-gold"
+    },
+    {
       "image": "../../assets/images/products/double-sided-gold-round-rolled-rim-cups-m43-03-15-redfoil.webp",
       "alt": {
         "en": "Double-Sided Gold Round Rolled-Rim Cups — metallic red inside and out",
@@ -49,14 +57,6 @@
         "zh": "双面金圆形卷口杯（浅香槟色）产品图"
       },
       "viewId": "m43-03-15-champagne"
-    },
-    {
-      "image": "../../assets/images/products/double-sided-gold-round-rolled-rim-cups-m43-03-15-gold.webp",
-      "alt": {
-        "en": "Double-Sided Gold Round Rolled-Rim Cups — gold inside and out",
-        "zh": "双面金圆形卷口杯（内外金色）产品图"
-      },
-      "viewId": "m43-03-15-gold"
     },
     {
       "image": "../../assets/images/products/double-sided-gold-round-rolled-rim-cups-m43-03-15-silver.webp",

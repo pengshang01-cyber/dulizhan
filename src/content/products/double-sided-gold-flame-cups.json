@@ -27,20 +27,20 @@
   "photoFirst": true,
   "images": [
     {
-      "image": "../../assets/images/products/double-sided-gold-flame-cups-m43-04-06-rose.webp",
-      "alt": {
-        "en": "Double-Sided Gold Flame Baking Cups — metallic rose pink",
-        "zh": "双面金火焰杯（玫瑰粉金属色）产品图"
-      },
-      "viewId": "m43-04-06-rose"
-    },
-    {
       "image": "../../assets/images/products/double-sided-gold-flame-cups-m43-04-06-gold.webp",
       "alt": {
         "en": "Double-Sided Gold Flame Baking Cups — gold inside and out",
         "zh": "双面金火焰杯（内外金色）产品图"
       },
       "viewId": "m43-04-06-gold"
+    },
+    {
+      "image": "../../assets/images/products/double-sided-gold-flame-cups-m43-04-06-rose.webp",
+      "alt": {
+        "en": "Double-Sided Gold Flame Baking Cups — metallic rose pink",
+        "zh": "双面金火焰杯（玫瑰粉金属色）产品图"
+      },
+      "viewId": "m43-04-06-rose"
     },
     {
       "image": "../../assets/images/products/double-sided-gold-flame-cups-m43-04-06-champagne.webp",
