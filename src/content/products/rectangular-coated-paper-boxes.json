@@ -26,6 +26,21 @@
   ],
   "images": [
     {
+      "image": "../../assets/images/products/rectangular-coated-paper-boxes-kraftbox.webp",
+      "alt": {
+        "en": "Medium rectangular coated paper box product image",
+        "zh": "中号长方形淋膜纸盒产品图"
+      },
+      "viewId": "kraftbox"
+    },
+    {
+      "image": "../../assets/images/products/m19/rectangular-coated-paper-boxes/poster.webp",
+      "alt": {
+        "en": "Medium coated paper box, model view",
+        "zh": "中号长方形淋膜纸盒模型图"
+      }
+    },
+    {
       "image": "../../assets/images/products/m19/rectangular-coated-paper-boxes/three-quarter.webp",
       "alt": {
         "en": "Medium rectangular coated paper box viewed at an angle",
@@ -151,5 +166,6 @@
     "zh": "长方形淋膜纸盒可盛长条糕点或一排小甜点。需要配盖时请同时注明盒身规格，方便核对盒口和盖边。"
   },
   "featured": false,
-  "order": 91
+  "order": 91,
+  "photoFirst": true
 }

@@ -75,6 +75,28 @@ describe("工厂逐规格确认表", () => {
       );
     }
   });
+  it("publishes the checked dimensions and two different surfaces of the rose-gold cup", () => {
+    const item = JSON.parse(
+      readFileSync(
+        "data/product-specs/catalog/rose-gold-round-rolled-rim-cups.json",
+        "utf8",
+      ),
+    );
+    const cup = item.variants[0];
+    expect(cup.listedMm).toEqual({
+      baseDiameter: 50,
+      topDiameter: 70,
+      height: 39,
+    });
+    expect(item.appearance).toMatchObject({
+      insideMetallic: true,
+      outsideMetallic: false,
+    });
+    expect(cup.modelMm).toMatchObject({ baseX: 50, topX: 70, height: 39 });
+    expect(catalogChoices([cup])).toHaveLength(1);
+    expect(cup.pleatPlan.sourceKind).toBe("nearest-base");
+  });
+
   it("七个样板采用工厂给的褶数，缺口径的样板保留标准档", () => {
     for (const [row, count, level] of [
       [22, 40, "standard"],

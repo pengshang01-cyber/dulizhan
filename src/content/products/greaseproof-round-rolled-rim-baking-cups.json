@@ -12,8 +12,8 @@
   },
   "buyerPoints": [
     {
-      "en": "Material: Greaseproof paper, 80 g/m².",
-      "zh": "材料：防油纸，80 g/m²。"
+      "en": "Material: Greaseproof paper, no film coating, 80 g/m².",
+      "zh": "材料：防油纸，不带淋膜，80 g/m²。"
     },
     {
       "en": "Base diameter: 38–60 mm.",
@@ -78,7 +78,10 @@
       "scene": "display"
     }
   ],
-  "material": { "en": "Greaseproof paper", "zh": "防油纸" },
+  "material": {
+    "en": "Greaseproof paper, no film coating",
+    "zh": "防油纸，不带淋膜"
+  },
   "gsm": 80,
   "sizes": [
     {
@@ -87,7 +90,10 @@
       "heightMm": 30,
       "topDiameterMm": 50,
       "shape": "round",
-      "material": { "en": "Greaseproof paper", "zh": "防油纸" },
+      "material": {
+        "en": "Greaseproof paper, no film coating",
+        "zh": "防油纸，不带淋膜"
+      },
       "unitWeight": "0.7 g",
       "packages": [
         {
@@ -111,7 +117,10 @@
       "heightMm": 35,
       "topDiameterMm": 58,
       "shape": "round",
-      "material": { "en": "Greaseproof paper", "zh": "防油纸" },
+      "material": {
+        "en": "Greaseproof paper, no film coating",
+        "zh": "防油纸，不带淋膜"
+      },
       "unitWeight": "1 g",
       "packages": [
         {
@@ -135,7 +144,10 @@
       "heightMm": 39,
       "topDiameterMm": 68,
       "shape": "round",
-      "material": { "en": "Greaseproof paper", "zh": "防油纸" },
+      "material": {
+        "en": "Greaseproof paper, no film coating",
+        "zh": "防油纸，不带淋膜"
+      },
       "unitWeight": "1.3 g",
       "packages": [
         {
@@ -156,7 +168,10 @@
       "heightMm": 40,
       "topDiameterMm": 80,
       "shape": "round",
-      "material": { "en": "Greaseproof paper", "zh": "防油纸" },
+      "material": {
+        "en": "Greaseproof paper, no film coating",
+        "zh": "防油纸，不带淋膜"
+      },
       "unitWeight": "1.5 g",
       "packages": [
         {

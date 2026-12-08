@@ -65,7 +65,7 @@ def appearance(p, row):
     if "双面金" in mat:
         base=inside=gold
     elif "玫瑰金" in mat:
-        inside=swatches.get("玫瑰金色",swatches.get("玫瑰金","#c78e80"))
+        inside=swatches.get("玫瑰金内壁",swatches.get("玫瑰金","#c78e80"))
         base=swatches.get("白色外壁","#ede4d4")
     elif "单面金" in mat:
         inside=swatches.get("金色内壁",gold)
@@ -74,9 +74,9 @@ def appearance(p, row):
         base,inside="#888379",gold
     elif "金卡" in p["title"]["zh"] or "金卡" in mat:
         inside=gold
-    return {"outside":base,"inside":inside,"finish":"clear-pet" if clear else "translucent" if "半透明" in mat else "foil" if metallic else "coated" if "膜" in mat or "硅油" in mat else "paper",
+    return {"outside":base,"inside":inside,"finish":"clear-pet" if clear else "translucent" if "半透明" in mat else "foil" if metallic else "coated" if "硅油" in mat or "膜" in mat.replace("不带淋膜", "") else "paper",
             "insideMetallic":metallic,"outsideMetallic":metallic and not any(x in mat for x in ["单面","灰板"]),
-            "colorSource":"玫瑰金采用该款已有色块，另一面暂画成素纸，待工厂核对。" if "玫瑰金" in mat else "采用商品现有色块；没有对应色块时按表中材质示意，非印刷色号。"}
+            "colorSource":"工厂 2026-12-07 确认白色可印外壁、玫瑰金内壁。屏幕色仅供参考。" if "玫瑰金" in mat else "采用商品现有色块；没有对应色块时按表中材质示意，非印刷色号。"}
 
 def make_variant(row,p,size,f,rebuild_pleats=True):
     slug=p["slug"]
@@ -187,9 +187,6 @@ def make_variant(row,p,size,f,rebuild_pleats=True):
         gap("请核对侧壁接缝及杯口形状")
     if f=="molded" and form!="round":
         gap("请拍侧边和转角")
-    if "玫瑰金" in row["material"]["zh"]:
-        gap("请拍一张同时看见内外两面的照片，注明玫瑰金在哪一面")
-        assumed.append("另一面暂画成素纸，颜色待核对")
     level="refined" if row["refined"] else "rough" if gaps else "standard"
     measured={k:v for k,v in values.items()}
     size_id={"pet-coated-round-rolled-rim-baking-cups":"5039","pet-coated-square-rolled-rim-cups":"65x65x35","pet-coated-rectangular-rolled-rim-cups":"80x40x40"}.get(slug) if row["refined"] else None
@@ -216,4 +213,15 @@ def make_variant(row,p,size,f,rebuild_pleats=True):
     variant={"id":size_id,"label":name,"row":row["row"],"modelLevel":level,"listedMm":measured,"dimensionsText":row["dimensions"],
             "grammageGsm":row["grade"],"thickness":row["thickness"],"form":form,"style":style,"modelMm":dims,"pleats":pleats if level!="refined" else None,
             "rimMm":rim if level!="refined" else None,"missing":[] if level=="refined" else gaps,"estimated":[] if level=="refined" else assumed}
-    return apply_pleats(variant,group,bool(row["refined"])) if group else variant
+    variant = apply_pleats(variant,group,bool(row["refined"])) if group else variant
+    if slug == "rose-gold-round-rolled-rim-cups":
+        # 保留历史模型链接。工厂只核实了尺寸和内外颜色，这款的褶数仍待数。
+        variant["id"] = "size-to-confirm"
+        variant["dimensionSource"] = "工厂 2026-12-07 书面确认"
+        if group:
+            variant["modelLevel"] = "standard"
+            estimate = "按底径和高度相同的 5039 暂画 24 道；玫瑰金款的褶数待核。"
+            variant["pleatPlan"].update(sourceKind="nearest-base", basis=estimate)
+            variant["estimated"].append(estimate)
+            variant["missing"].append("请数一下褶子")
+    return variant

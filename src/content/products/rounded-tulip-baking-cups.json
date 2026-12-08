@@ -38,8 +38,8 @@
     }
   ],
   "material": {
-    "en": "Silicone-coated parchment or greaseproof paper",
-    "zh": "硅油纸 / 防油纸（两种都能做）"
+    "en": "Silicone-coated parchment or greaseproof paper (no film coating)",
+    "zh": "硅油纸 / 防油纸（不带淋膜）"
   },
   "gsm": "40 / 50 / 60",
   "sizes": [
@@ -51,8 +51,8 @@
       "lowHeightMm": 55,
       "highHeightMm": 70,
       "material": {
-        "en": "Silicone-coated parchment or greaseproof paper",
-        "zh": "硅油纸 / 防油纸（两种都能做）"
+        "en": "Silicone-coated parchment or greaseproof paper (no film coating)",
+        "zh": "硅油纸 / 防油纸（不带淋膜）"
       },
       "packages": [
         {

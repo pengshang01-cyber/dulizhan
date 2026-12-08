@@ -26,6 +26,8 @@ def prepare():
     from m32.catalog_update import photo_rows, apply_photo_review
     from factory_photos_dec7 import apply_factory_observations
     reviewed=photo_rows()
+    written=read(ROOT/"data-import/factory-answers-2026-12-07.json")
+    revised_names={name for group in written["materials"] for name in group["products"]}
     rows=read(WORK/"catalog-rows.json")
     if pilot_rows.difference(row["row"] for row in rows):
         raise ValueError("样板行号不在工厂确认表内")
@@ -65,6 +67,8 @@ def prepare():
             "published":not p.get("draft",False),"family":f,"familyName":FAMILIES[f],
             "source":"data-import/confirmed-materials-2026-12.xlsx · 产品规格","material":source[0]["material"],
             "appearance":appearance(p,source[0]),"variants":variants}
+        if p["title"]["zh"] in revised_names:
+            record["materialSource"]=written["source"]
         if cat=="pet-coated-baking-cups":
             record["dimensionBasis"]={"source":"工厂确认，2026-12-06","lengthWidth":"base","round":"base diameter × height"}
         if not plan_only and (not pilot_rows or any(v["row"] in pilot_rows for v in variants)):

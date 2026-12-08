@@ -37,6 +37,8 @@ const modelView = {
   kind: "model",
   src: poster,
   alt: posterAlt,
+  viewId: undefined,
+  caption: undefined,
   label: t("model.tab", locale),
 };
 const photoViews = images.map((view, i) => {
@@ -51,7 +53,11 @@ const photoViews = images.map((view, i) => {
     kind: view.sizeComparison ? "comparison" : "photo",
     src: view.image,
     alt,
-    label,
+    viewId: view.viewId,
+    caption: view.patternExample
+      ? t("products.printExample", locale)
+      : undefined,
+    label: view.viewId ? alt : label,
   };
 });
 const media = [...photoViews];
@@ -69,7 +75,7 @@ const firstPhoto = media.findIndex((view) => view.kind === "photo");
   class="min-w-0"
 >
   <div class="relative overflow-hidden rounded-panel border border-line bg-paper">
-    {media.map(({ kind, src, alt }, i) => (
+    {media.map(({ kind, src, alt, caption }, i) => (
       <figure
         data-model-panel={kind}
         data-first-photo={i === firstPhoto ? "" : undefined}
@@ -118,9 +124,9 @@ const firstPhoto = media.findIndex((view) => view.kind === "photo");
             </button>
           </>
         )}
-        {kind === "comparison" && (
+        {(kind === "comparison" || caption) && (
           <figcaption class="border-t border-line bg-white px-4 py-2 text-sm text-ink-soft">
-            {alt}
+            {caption ? alt + " · " + caption : alt}
           </figcaption>
         )}
       </figure>
@@ -136,10 +142,11 @@ const firstPhoto = media.findIndex((view) => view.kind === "photo");
     role="group"
     aria-label={t("products.galleryViews", locale)}
   >
-    {media.map(({ kind, src, label }, i) => (
+    {media.map(({ kind, src, label, viewId }, i) => (
       <button
         type="button"
         data-model-tab={i}
+        data-photo-view={viewId}
         data-view-kind={kind}
         aria-pressed={i === 0}
         class="min-w-0 rounded-control border border-line bg-white p-1 text-ink-soft hover:border-copper aria-pressed:border-copper aria-pressed:text-copper-dark"

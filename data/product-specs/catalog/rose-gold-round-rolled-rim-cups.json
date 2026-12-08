@@ -15,24 +15,24 @@
     "zh": "单面玫瑰金 PET 淋膜纸"
   },
   "appearance": {
-    "outside": "#ede4d4",
+    "outside": "#faf8f4",
     "inside": "#c58591",
     "finish": "foil",
     "insideMetallic": true,
     "outsideMetallic": false,
-    "colorSource": "玫瑰金采用该款已有色块，另一面暂画成素纸，待工厂核对。"
+    "colorSource": "工厂 2026-12-07 确认白色可印外壁、玫瑰金内壁。屏幕色仅供参考。"
   },
   "variants": [
     {
       "id": "size-to-confirm",
       "label": {
-        "zh": "待确认规格",
-        "en": "Size to confirm"
+        "en": "50 × 70 × 39 mm",
+        "zh": "50 × 70 × 39 mm"
       },
       "row": 149,
       "modelLevel": "standard",
-      "listedMm": {},
-      "dimensionsText": "",
+      "listedMm": { "baseDiameter": 50, "topDiameter": 70, "height": 39 },
+      "dimensionsText": "底径50 口径70 高39",
       "grammageGsm": 110,
       "thickness": null,
       "form": "round",
@@ -40,39 +40,33 @@
       "modelMm": {
         "baseX": 50.0,
         "baseY": 50.0,
-        "topX": 69.0,
-        "topY": 69.0,
+        "topX": 70,
+        "topY": 70,
         "height": 39.0
       },
       "pleats": 24,
-      "rimMm": 2.0,
+      "rimMm": 2.03,
       "missing": [
-        "请量底径",
-        "请量杯口直径",
-        "请量总高",
-        "请拍一张同时看见内外两面的照片，注明玫瑰金在哪一面",
-        "请数一下褶子",
         "请量一下卷边有多宽",
-        "请拍一张能看清杯口和侧面褶子的近照"
+        "请拍一张能看清杯口和侧面褶子的近照",
+        "请数一下褶子"
       ],
       "estimated": [
-        "另一面暂画成素纸，颜色待核对",
-        "杯口未量，暂按 5039 侧壁向外张开的角度画成 69 mm。",
-        "缺成杯尺寸，画图暂借 5039 的底径和高度；不能用这张图判断实物大小。",
-        "缺底径，无法挑最接近的规格；暂借 5039 的 24 道作示意。",
         "褶子压下去多深尚未测量，按 5039 的比例并区分薄纸托、淋膜杯和卷口杯。",
-        "卷边暂按 5039 的宽度等比画成 2 mm。"
+        "卷边暂按 5039 的宽度等比画成 2.03 mm。",
+        "按底径和高度相同的 5039 暂画 24 道；玫瑰金款的褶数待核。"
       ],
       "pleatPlan": {
         "group": "rolled",
         "count": 24,
-        "sourceKind": "missing-base",
+        "sourceKind": "nearest-base",
         "factorySource": "工厂 2026-12-03 口头确认",
-        "basis": "缺底径，无法挑最接近的规格；暂借 5039 的 24 道作示意。",
+        "basis": "按底径和高度相同的 5039 暂画 24 道；玫瑰金款的褶数待核。",
         "referenceSpec": "5039",
         "stockModel": false,
-        "hasSizeEvidence": false
+        "hasSizeEvidence": true
       },
+      "dimensionSource": "工厂 2026-12-07 书面确认",
       "url": "/models/catalog/rose-gold-round-rolled-rim-cups/size-to-confirm.glb"
     }
   ]

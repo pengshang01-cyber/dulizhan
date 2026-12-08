@@ -19,6 +19,52 @@
         "complex"
       ]
     },
+    "additionalBlanks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "size": { "$ref": "#/$defs/__schema0" },
+          "diameterMm": {
+            "oneOf": [
+              {
+                "type": "object",
+                "properties": {
+                  "status": { "type": "string", "const": "verified" },
+                  "value": { "$ref": "#/$defs/__schema1" },
+                  "source": { "$ref": "#/$defs/__schema0" }
+                },
+                "required": ["status", "value", "source"],
+                "additionalProperties": false
+              },
+              {
+                "type": "object",
+                "properties": {
+                  "status": { "type": "string", "const": "missing" },
+                  "value": { "type": "null" },
+                  "note": { "$ref": "#/$defs/__schema2" }
+                },
+                "required": ["status", "value"],
+                "additionalProperties": false
+              },
+              {
+                "type": "object",
+                "properties": {
+                  "status": { "type": "string", "const": "pending" },
+                  "value": { "type": "null" },
+                  "note": { "$ref": "#/$defs/__schema2" }
+                },
+                "required": ["status", "value"],
+                "additionalProperties": false
+              }
+            ]
+          },
+          "zonesStatus": { "type": "string", "const": "pending" }
+        },
+        "required": ["size", "diameterMm", "zonesStatus"],
+        "additionalProperties": false
+      }
+    },
     "blank": {
       "oneOf": [
         {
@@ -26,7 +72,7 @@
           "properties": {
             "variant": { "$ref": "#/$defs/__schema0" },
             "shape": { "type": "string", "const": "circle" },
-            "diameterMm": { "$ref": "#/$defs/__schema1" },
+            "diameterMm": { "$ref": "#/$defs/__schema3" },
             "sectorStartsTurns": {
               "minItems": 1,
               "type": "array",
@@ -35,9 +81,9 @@
             "zonesMm": {
               "type": "object",
               "properties": {
-                "bottomEnd": { "$ref": "#/$defs/__schema2" },
-                "wallEnd": { "$ref": "#/$defs/__schema2" },
-                "rimEnd": { "$ref": "#/$defs/__schema2" }
+                "bottomEnd": { "$ref": "#/$defs/__schema1" },
+                "wallEnd": { "$ref": "#/$defs/__schema1" },
+                "rimEnd": { "$ref": "#/$defs/__schema1" }
               },
               "required": ["bottomEnd", "wallEnd", "rimEnd"],
               "additionalProperties": false
@@ -81,8 +127,8 @@
               "type": "string",
               "enum": ["rounded-square", "rounded-rectangle"]
             },
-            "lengthMm": { "$ref": "#/$defs/__schema1" },
-            "widthMm": { "$ref": "#/$defs/__schema1" },
+            "lengthMm": { "$ref": "#/$defs/__schema3" },
+            "widthMm": { "$ref": "#/$defs/__schema3" },
             "cutPathMm": {
               "minItems": 5,
               "type": "array",
@@ -108,7 +154,7 @@
                   "properties": {
                     "status": { "type": "string", "const": "missing" },
                     "value": { "type": "null" },
-                    "note": { "$ref": "#/$defs/__schema3" }
+                    "note": { "$ref": "#/$defs/__schema2" }
                   },
                   "required": ["status", "value"],
                   "additionalProperties": false
@@ -118,7 +164,7 @@
                   "properties": {
                     "status": { "type": "string", "const": "pending" },
                     "value": { "type": "null" },
-                    "note": { "$ref": "#/$defs/__schema3" }
+                    "note": { "$ref": "#/$defs/__schema2" }
                   },
                   "required": ["status", "value"],
                   "additionalProperties": false
@@ -153,7 +199,7 @@
       "properties": {
         "white": { "$ref": "#/$defs/__schema8" },
         "natural": { "$ref": "#/$defs/__schema8" },
-        "note": { "$ref": "#/$defs/__schema3" }
+        "note": { "$ref": "#/$defs/__schema2" }
       },
       "required": ["white", "natural", "note"],
       "additionalProperties": false
@@ -175,7 +221,7 @@
           "properties": {
             "status": { "type": "string", "const": "missing" },
             "value": { "type": "null" },
-            "note": { "$ref": "#/$defs/__schema3" }
+            "note": { "$ref": "#/$defs/__schema2" }
           },
           "required": ["status", "value"],
           "additionalProperties": false
@@ -185,7 +231,7 @@
           "properties": {
             "status": { "type": "string", "const": "pending" },
             "value": { "type": "null" },
-            "note": { "$ref": "#/$defs/__schema3" }
+            "note": { "$ref": "#/$defs/__schema2" }
           },
           "required": ["status", "value"],
           "additionalProperties": false
@@ -209,7 +255,7 @@
           "properties": {
             "status": { "type": "string", "const": "missing" },
             "value": { "type": "null" },
-            "note": { "$ref": "#/$defs/__schema3" }
+            "note": { "$ref": "#/$defs/__schema2" }
           },
           "required": ["status", "value"],
           "additionalProperties": false
@@ -219,7 +265,7 @@
           "properties": {
             "status": { "type": "string", "const": "pending" },
             "value": { "type": "null" },
-            "note": { "$ref": "#/$defs/__schema3" }
+            "note": { "$ref": "#/$defs/__schema2" }
           },
           "required": ["status", "value"],
           "additionalProperties": false
@@ -230,7 +276,7 @@
       "type": "object",
       "properties": {
         "sampleColor": { "$ref": "#/$defs/__schema9" },
-        "note": { "$ref": "#/$defs/__schema3" },
+        "note": { "$ref": "#/$defs/__schema2" },
         "topCornerFraction": { "type": "number", "minimum": 0, "maximum": 0.5 },
         "baseCornerFraction": {
           "type": "number",
@@ -277,7 +323,7 @@
                 "properties": {
                   "status": { "type": "string", "const": "missing" },
                   "value": { "type": "null" },
-                  "note": { "$ref": "#/$defs/__schema3" }
+                  "note": { "$ref": "#/$defs/__schema2" }
                 },
                 "required": ["status", "value"],
                 "additionalProperties": false
@@ -287,7 +333,7 @@
                 "properties": {
                   "status": { "type": "string", "const": "pending" },
                   "value": { "type": "null" },
-                  "note": { "$ref": "#/$defs/__schema3" }
+                  "note": { "$ref": "#/$defs/__schema2" }
                 },
                 "required": ["status", "value"],
                 "additionalProperties": false
@@ -300,7 +346,7 @@
                 "type": "object",
                 "properties": {
                   "status": { "type": "string", "const": "verified" },
-                  "value": { "$ref": "#/$defs/__schema3" },
+                  "value": { "$ref": "#/$defs/__schema2" },
                   "source": { "$ref": "#/$defs/__schema0" }
                 },
                 "required": ["status", "value", "source"],
@@ -311,7 +357,7 @@
                 "properties": {
                   "status": { "type": "string", "const": "missing" },
                   "value": { "type": "null" },
-                  "note": { "$ref": "#/$defs/__schema3" }
+                  "note": { "$ref": "#/$defs/__schema2" }
                 },
                 "required": ["status", "value"],
                 "additionalProperties": false
@@ -321,7 +367,7 @@
                 "properties": {
                   "status": { "type": "string", "const": "pending" },
                   "value": { "type": "null" },
-                  "note": { "$ref": "#/$defs/__schema3" }
+                  "note": { "$ref": "#/$defs/__schema2" }
                 },
                 "required": ["status", "value"],
                 "additionalProperties": false
@@ -345,7 +391,7 @@
                 "properties": {
                   "status": { "type": "string", "const": "missing" },
                   "value": { "type": "null" },
-                  "note": { "$ref": "#/$defs/__schema3" }
+                  "note": { "$ref": "#/$defs/__schema2" }
                 },
                 "required": ["status", "value"],
                 "additionalProperties": false
@@ -355,7 +401,7 @@
                 "properties": {
                   "status": { "type": "string", "const": "pending" },
                   "value": { "type": "null" },
-                  "note": { "$ref": "#/$defs/__schema3" }
+                  "note": { "$ref": "#/$defs/__schema2" }
                 },
                 "required": ["status", "value"],
                 "additionalProperties": false
@@ -395,7 +441,7 @@
                 "properties": {
                   "status": { "type": "string", "const": "missing" },
                   "value": { "type": "null" },
-                  "note": { "$ref": "#/$defs/__schema3" }
+                  "note": { "$ref": "#/$defs/__schema2" }
                 },
                 "required": ["status", "value"],
                 "additionalProperties": false
@@ -405,7 +451,7 @@
                 "properties": {
                   "status": { "type": "string", "const": "pending" },
                   "value": { "type": "null" },
-                  "note": { "$ref": "#/$defs/__schema3" }
+                  "note": { "$ref": "#/$defs/__schema2" }
                 },
                 "required": ["status", "value"],
                 "additionalProperties": false
@@ -429,7 +475,7 @@
                 "properties": {
                   "status": { "type": "string", "const": "missing" },
                   "value": { "type": "null" },
-                  "note": { "$ref": "#/$defs/__schema3" }
+                  "note": { "$ref": "#/$defs/__schema2" }
                 },
                 "required": ["status", "value"],
                 "additionalProperties": false
@@ -439,7 +485,7 @@
                 "properties": {
                   "status": { "type": "string", "const": "pending" },
                   "value": { "type": "null" },
-                  "note": { "$ref": "#/$defs/__schema3" }
+                  "note": { "$ref": "#/$defs/__schema2" }
                 },
                 "required": ["status", "value"],
                 "additionalProperties": false
@@ -463,7 +509,7 @@
                 "properties": {
                   "status": { "type": "string", "const": "missing" },
                   "value": { "type": "null" },
-                  "note": { "$ref": "#/$defs/__schema3" }
+                  "note": { "$ref": "#/$defs/__schema2" }
                 },
                 "required": ["status", "value"],
                 "additionalProperties": false
@@ -473,7 +519,7 @@
                 "properties": {
                   "status": { "type": "string", "const": "pending" },
                   "value": { "type": "null" },
-                  "note": { "$ref": "#/$defs/__schema3" }
+                  "note": { "$ref": "#/$defs/__schema2" }
                 },
                 "required": ["status", "value"],
                 "additionalProperties": false
@@ -497,7 +543,7 @@
                 "properties": {
                   "status": { "type": "string", "const": "missing" },
                   "value": { "type": "null" },
-                  "note": { "$ref": "#/$defs/__schema3" }
+                  "note": { "$ref": "#/$defs/__schema2" }
                 },
                 "required": ["status", "value"],
                 "additionalProperties": false
@@ -507,7 +553,7 @@
                 "properties": {
                   "status": { "type": "string", "const": "pending" },
                   "value": { "type": "null" },
-                  "note": { "$ref": "#/$defs/__schema3" }
+                  "note": { "$ref": "#/$defs/__schema2" }
                 },
                 "required": ["status", "value"],
                 "additionalProperties": false
@@ -553,7 +599,7 @@
           "properties": {
             "status": { "type": "string", "const": "missing" },
             "value": { "type": "null" },
-            "note": { "$ref": "#/$defs/__schema3" }
+            "note": { "$ref": "#/$defs/__schema2" }
           },
           "required": ["status", "value"],
           "additionalProperties": false
@@ -563,7 +609,7 @@
           "properties": {
             "status": { "type": "string", "const": "pending" },
             "value": { "type": "null" },
-            "note": { "$ref": "#/$defs/__schema3" }
+            "note": { "$ref": "#/$defs/__schema2" }
           },
           "required": ["status", "value"],
           "additionalProperties": false
@@ -593,12 +639,17 @@
   "$defs": {
     "__schema0": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" },
     "__schema1": {
+      "type": "number",
+      "exclusiveMinimum": 0
+    },
+    "__schema2": { "type": "string", "minLength": 1 },
+    "__schema3": {
       "oneOf": [
         {
           "type": "object",
           "properties": {
             "status": { "type": "string", "const": "verified" },
-            "value": { "$ref": "#/$defs/__schema2" },
+            "value": { "$ref": "#/$defs/__schema1" },
             "source": { "$ref": "#/$defs/__schema0" }
           },
           "required": ["status", "value", "source"],
@@ -609,7 +660,7 @@
           "properties": {
             "status": { "type": "string", "const": "missing" },
             "value": { "type": "null" },
-            "note": { "$ref": "#/$defs/__schema3" }
+            "note": { "$ref": "#/$defs/__schema2" }
           },
           "required": ["status", "value"],
           "additionalProperties": false
@@ -619,15 +670,13 @@
           "properties": {
             "status": { "type": "string", "const": "pending" },
             "value": { "type": "null" },
-            "note": { "$ref": "#/$defs/__schema3" }
+            "note": { "$ref": "#/$defs/__schema2" }
           },
           "required": ["status", "value"],
           "additionalProperties": false
         }
       ]
     },
-    "__schema2": { "type": "number", "exclusiveMinimum": 0 },
-    "__schema3": { "type": "string", "minLength": 1 },
     "__schema4": { "type": "number", "minimum": 0, "exclusiveMaximum": 1 },
     "__schema5": { "type": "number", "minimum": 0 },
     "__schema6": {
@@ -683,7 +732,7 @@
       "type": "object",
       "properties": {
         "hex": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" },
-        "reference": { "$ref": "#/$defs/__schema3" }
+        "reference": { "$ref": "#/$defs/__schema2" }
       },
       "required": ["hex", "reference"],
       "additionalProperties": false
@@ -691,8 +740,8 @@
     "__schema9": {
       "type": "object",
       "properties": {
-        "en": { "$ref": "#/$defs/__schema3" },
-        "zh": { "$ref": "#/$defs/__schema3" }
+        "en": { "$ref": "#/$defs/__schema2" },
+        "zh": { "$ref": "#/$defs/__schema2" }
       },
       "required": ["en"],
       "additionalProperties": false
@@ -700,12 +749,12 @@
     "__schema10": {
       "type": "object",
       "properties": {
-        "value": { "$ref": "#/$defs/__schema2" },
+        "value": { "$ref": "#/$defs/__schema1" },
         "rangeMm": {
           "type": "array",
           "prefixItems": [
-            { "$ref": "#/$defs/__schema2" },
-            { "$ref": "#/$defs/__schema2" }
+            { "$ref": "#/$defs/__schema1" },
+            { "$ref": "#/$defs/__schema1" }
           ],
           "items": false,
           "minItems": 2,
@@ -746,7 +795,7 @@
                   "properties": {
                     "status": { "type": "string", "const": "missing" },
                     "value": { "type": "null" },
-                    "note": { "$ref": "#/$defs/__schema3" }
+                    "note": { "$ref": "#/$defs/__schema2" }
                   },
                   "required": ["status", "value"],
                   "additionalProperties": false
@@ -756,7 +805,7 @@
                   "properties": {
                     "status": { "type": "string", "const": "pending" },
                     "value": { "type": "null" },
-                    "note": { "$ref": "#/$defs/__schema3" }
+                    "note": { "$ref": "#/$defs/__schema2" }
                   },
                   "required": ["status", "value"],
                   "additionalProperties": false
@@ -784,7 +833,7 @@
                   "properties": {
                     "status": { "type": "string", "const": "missing" },
                     "value": { "type": "null" },
-                    "note": { "$ref": "#/$defs/__schema3" }
+                    "note": { "$ref": "#/$defs/__schema2" }
                   },
                   "required": ["status", "value"],
                   "additionalProperties": false
@@ -794,7 +843,7 @@
                   "properties": {
                     "status": { "type": "string", "const": "pending" },
                     "value": { "type": "null" },
-                    "note": { "$ref": "#/$defs/__schema3" }
+                    "note": { "$ref": "#/$defs/__schema2" }
                   },
                   "required": ["status", "value"],
                   "additionalProperties": false
@@ -821,7 +870,7 @@
                   "properties": {
                     "status": { "type": "string", "const": "missing" },
                     "value": { "type": "null" },
-                    "note": { "$ref": "#/$defs/__schema3" }
+                    "note": { "$ref": "#/$defs/__schema2" }
                   },
                   "required": ["status", "value"],
                   "additionalProperties": false
@@ -831,7 +880,7 @@
                   "properties": {
                     "status": { "type": "string", "const": "pending" },
                     "value": { "type": "null" },
-                    "note": { "$ref": "#/$defs/__schema3" }
+                    "note": { "$ref": "#/$defs/__schema2" }
                   },
                   "required": ["status", "value"],
                   "additionalProperties": false
@@ -847,8 +896,8 @@
                     "value": {
                       "type": "object",
                       "properties": {
-                        "length": { "$ref": "#/$defs/__schema2" },
-                        "width": { "$ref": "#/$defs/__schema2" }
+                        "length": { "$ref": "#/$defs/__schema1" },
+                        "width": { "$ref": "#/$defs/__schema1" }
                       },
                       "required": ["length", "width"],
                       "additionalProperties": false
@@ -863,7 +912,7 @@
                   "properties": {
                     "status": { "type": "string", "const": "missing" },
                     "value": { "type": "null" },
-                    "note": { "$ref": "#/$defs/__schema3" }
+                    "note": { "$ref": "#/$defs/__schema2" }
                   },
                   "required": ["status", "value"],
                   "additionalProperties": false
@@ -873,7 +922,7 @@
                   "properties": {
                     "status": { "type": "string", "const": "pending" },
                     "value": { "type": "null" },
-                    "note": { "$ref": "#/$defs/__schema3" }
+                    "note": { "$ref": "#/$defs/__schema2" }
                   },
                   "required": ["status", "value"],
                   "additionalProperties": false
@@ -911,7 +960,7 @@
               "properties": {
                 "status": { "type": "string", "const": "missing" },
                 "value": { "type": "null" },
-                "note": { "$ref": "#/$defs/__schema3" }
+                "note": { "$ref": "#/$defs/__schema2" }
               },
               "required": ["status", "value"],
               "additionalProperties": false
@@ -921,7 +970,7 @@
               "properties": {
                 "status": { "type": "string", "const": "pending" },
                 "value": { "type": "null" },
-                "note": { "$ref": "#/$defs/__schema3" }
+                "note": { "$ref": "#/$defs/__schema2" }
               },
               "required": ["status", "value"],
               "additionalProperties": false
@@ -931,7 +980,7 @@
         "lid": {
           "anyOf": [{ "$ref": "#/$defs/__schema12" }, { "type": "null" }]
         },
-        "seatedHeightMm": { "$ref": "#/$defs/__schema1" }
+        "seatedHeightMm": { "$ref": "#/$defs/__schema3" }
       },
       "required": ["id", "label", "body", "hasLid", "lid"],
       "additionalProperties": false
@@ -942,15 +991,15 @@
         "geometry": {
           "type": "object",
           "properties": {
-            "baseDiameterMm": { "$ref": "#/$defs/__schema1" },
-            "topDiameterMm": { "$ref": "#/$defs/__schema1" },
-            "baseLengthMm": { "$ref": "#/$defs/__schema1" },
-            "baseWidthMm": { "$ref": "#/$defs/__schema1" },
-            "topLengthMm": { "$ref": "#/$defs/__schema1" },
-            "topWidthMm": { "$ref": "#/$defs/__schema1" },
-            "heightMm": { "$ref": "#/$defs/__schema1" },
-            "lengthMm": { "$ref": "#/$defs/__schema1" },
-            "widthMm": { "$ref": "#/$defs/__schema1" },
+            "baseDiameterMm": { "$ref": "#/$defs/__schema3" },
+            "topDiameterMm": { "$ref": "#/$defs/__schema3" },
+            "baseLengthMm": { "$ref": "#/$defs/__schema3" },
+            "baseWidthMm": { "$ref": "#/$defs/__schema3" },
+            "topLengthMm": { "$ref": "#/$defs/__schema3" },
+            "topWidthMm": { "$ref": "#/$defs/__schema3" },
+            "heightMm": { "$ref": "#/$defs/__schema3" },
+            "lengthMm": { "$ref": "#/$defs/__schema3" },
+            "widthMm": { "$ref": "#/$defs/__schema3" },
             "baseCornerRadiusMm": { "$ref": "#/$defs/__schema13" },
             "topCornerRadiusMm": { "$ref": "#/$defs/__schema13" }
           },
@@ -973,7 +1022,7 @@
               "properties": {
                 "status": { "type": "string", "const": "missing" },
                 "value": { "type": "null" },
-                "note": { "$ref": "#/$defs/__schema3" }
+                "note": { "$ref": "#/$defs/__schema2" }
               },
               "required": ["status", "value"],
               "additionalProperties": false
@@ -983,7 +1032,7 @@
               "properties": {
                 "status": { "type": "string", "const": "pending" },
                 "value": { "type": "null" },
-                "note": { "$ref": "#/$defs/__schema3" }
+                "note": { "$ref": "#/$defs/__schema2" }
               },
               "required": ["status", "value"],
               "additionalProperties": false
@@ -1011,7 +1060,7 @@
               "properties": {
                 "status": { "type": "string", "const": "missing" },
                 "value": { "type": "null" },
-                "note": { "$ref": "#/$defs/__schema3" }
+                "note": { "$ref": "#/$defs/__schema2" }
               },
               "required": ["status", "value"],
               "additionalProperties": false
@@ -1021,7 +1070,7 @@
               "properties": {
                 "status": { "type": "string", "const": "pending" },
                 "value": { "type": "null" },
-                "note": { "$ref": "#/$defs/__schema3" }
+                "note": { "$ref": "#/$defs/__schema2" }
               },
               "required": ["status", "value"],
               "additionalProperties": false
@@ -1048,7 +1097,7 @@
               "properties": {
                 "status": { "type": "string", "const": "missing" },
                 "value": { "type": "null" },
-                "note": { "$ref": "#/$defs/__schema3" }
+                "note": { "$ref": "#/$defs/__schema2" }
               },
               "required": ["status", "value"],
               "additionalProperties": false
@@ -1058,18 +1107,18 @@
               "properties": {
                 "status": { "type": "string", "const": "pending" },
                 "value": { "type": "null" },
-                "note": { "$ref": "#/$defs/__schema3" }
+                "note": { "$ref": "#/$defs/__schema2" }
               },
               "required": ["status", "value"],
               "additionalProperties": false
             }
           ]
         },
-        "rimWidthMm": { "$ref": "#/$defs/__schema1" },
-        "rimThicknessMm": { "$ref": "#/$defs/__schema1" },
-        "paperThicknessMm": { "$ref": "#/$defs/__schema1" },
-        "grammageGsm": { "$ref": "#/$defs/__schema1" },
-        "unitWeightG": { "$ref": "#/$defs/__schema1" },
+        "rimWidthMm": { "$ref": "#/$defs/__schema3" },
+        "rimThicknessMm": { "$ref": "#/$defs/__schema3" },
+        "paperThicknessMm": { "$ref": "#/$defs/__schema3" },
+        "grammageGsm": { "$ref": "#/$defs/__schema3" },
+        "unitWeightG": { "$ref": "#/$defs/__schema3" },
         "material": {
           "oneOf": [
             {
@@ -1087,7 +1136,7 @@
               "properties": {
                 "status": { "type": "string", "const": "missing" },
                 "value": { "type": "null" },
-                "note": { "$ref": "#/$defs/__schema3" }
+                "note": { "$ref": "#/$defs/__schema2" }
               },
               "required": ["status", "value"],
               "additionalProperties": false
@@ -1097,7 +1146,7 @@
               "properties": {
                 "status": { "type": "string", "const": "pending" },
                 "value": { "type": "null" },
-                "note": { "$ref": "#/$defs/__schema3" }
+                "note": { "$ref": "#/$defs/__schema2" }
               },
               "required": ["status", "value"],
               "additionalProperties": false
@@ -1121,7 +1170,7 @@
               "properties": {
                 "status": { "type": "string", "const": "missing" },
                 "value": { "type": "null" },
-                "note": { "$ref": "#/$defs/__schema3" }
+                "note": { "$ref": "#/$defs/__schema2" }
               },
               "required": ["status", "value"],
               "additionalProperties": false
@@ -1131,7 +1180,7 @@
               "properties": {
                 "status": { "type": "string", "const": "pending" },
                 "value": { "type": "null" },
-                "note": { "$ref": "#/$defs/__schema3" }
+                "note": { "$ref": "#/$defs/__schema2" }
               },
               "required": ["status", "value"],
               "additionalProperties": false
@@ -1159,7 +1208,7 @@
               "properties": {
                 "status": { "type": "string", "const": "missing" },
                 "value": { "type": "null" },
-                "note": { "$ref": "#/$defs/__schema3" }
+                "note": { "$ref": "#/$defs/__schema2" }
               },
               "required": ["status", "value"],
               "additionalProperties": false
@@ -1169,7 +1218,7 @@
               "properties": {
                 "status": { "type": "string", "const": "pending" },
                 "value": { "type": "null" },
-                "note": { "$ref": "#/$defs/__schema3" }
+                "note": { "$ref": "#/$defs/__schema2" }
               },
               "required": ["status", "value"],
               "additionalProperties": false
@@ -1208,7 +1257,7 @@
           "properties": {
             "status": { "type": "string", "const": "missing" },
             "value": { "type": "null" },
-            "note": { "$ref": "#/$defs/__schema3" }
+            "note": { "$ref": "#/$defs/__schema2" }
           },
           "required": ["status", "value"],
           "additionalProperties": false
@@ -1218,7 +1267,7 @@
           "properties": {
             "status": { "type": "string", "const": "pending" },
             "value": { "type": "null" },
-            "note": { "$ref": "#/$defs/__schema3" }
+            "note": { "$ref": "#/$defs/__schema2" }
           },
           "required": ["status", "value"],
           "additionalProperties": false
@@ -1250,7 +1299,7 @@
               "properties": {
                 "status": { "type": "string", "const": "missing" },
                 "value": { "type": "null" },
-                "note": { "$ref": "#/$defs/__schema3" }
+                "note": { "$ref": "#/$defs/__schema2" }
               },
               "required": ["status", "value"],
               "additionalProperties": false
@@ -1260,7 +1309,7 @@
               "properties": {
                 "status": { "type": "string", "const": "pending" },
                 "value": { "type": "null" },
-                "note": { "$ref": "#/$defs/__schema3" }
+                "note": { "$ref": "#/$defs/__schema2" }
               },
               "required": ["status", "value"],
               "additionalProperties": false
@@ -1284,7 +1333,7 @@
               "properties": {
                 "status": { "type": "string", "const": "missing" },
                 "value": { "type": "null" },
-                "note": { "$ref": "#/$defs/__schema3" }
+                "note": { "$ref": "#/$defs/__schema2" }
               },
               "required": ["status", "value"],
               "additionalProperties": false
@@ -1294,7 +1343,7 @@
               "properties": {
                 "status": { "type": "string", "const": "pending" },
                 "value": { "type": "null" },
-                "note": { "$ref": "#/$defs/__schema3" }
+                "note": { "$ref": "#/$defs/__schema2" }
               },
               "required": ["status", "value"],
               "additionalProperties": false
@@ -1313,9 +1362,9 @@
                     "sides": {
                       "type": "array",
                       "prefixItems": [
-                        { "$ref": "#/$defs/__schema2" },
-                        { "$ref": "#/$defs/__schema2" },
-                        { "$ref": "#/$defs/__schema2" }
+                        { "$ref": "#/$defs/__schema1" },
+                        { "$ref": "#/$defs/__schema1" },
+                        { "$ref": "#/$defs/__schema1" }
                       ],
                       "items": false,
                       "minItems": 3,
@@ -1341,7 +1390,7 @@
                           "properties": {
                             "status": { "type": "string", "const": "missing" },
                             "value": { "type": "null" },
-                            "note": { "$ref": "#/$defs/__schema3" }
+                            "note": { "$ref": "#/$defs/__schema2" }
                           },
                           "required": ["status", "value"],
                           "additionalProperties": false
@@ -1351,7 +1400,7 @@
                           "properties": {
                             "status": { "type": "string", "const": "pending" },
                             "value": { "type": "null" },
-                            "note": { "$ref": "#/$defs/__schema3" }
+                            "note": { "$ref": "#/$defs/__schema2" }
                           },
                           "required": ["status", "value"],
                           "additionalProperties": false
@@ -1372,7 +1421,7 @@
               "properties": {
                 "status": { "type": "string", "const": "missing" },
                 "value": { "type": "null" },
-                "note": { "$ref": "#/$defs/__schema3" }
+                "note": { "$ref": "#/$defs/__schema2" }
               },
               "required": ["status", "value"],
               "additionalProperties": false
@@ -1382,7 +1431,7 @@
               "properties": {
                 "status": { "type": "string", "const": "pending" },
                 "value": { "type": "null" },
-                "note": { "$ref": "#/$defs/__schema3" }
+                "note": { "$ref": "#/$defs/__schema2" }
               },
               "required": ["status", "value"],
               "additionalProperties": false
@@ -1397,9 +1446,9 @@
     "__schema17": {
       "type": "object",
       "properties": {
-        "squareSide": { "$ref": "#/$defs/__schema1" },
-        "longSide": { "$ref": "#/$defs/__schema1" },
-        "shortSide": { "$ref": "#/$defs/__schema1" }
+        "squareSide": { "$ref": "#/$defs/__schema3" },
+        "longSide": { "$ref": "#/$defs/__schema3" },
+        "shortSide": { "$ref": "#/$defs/__schema3" }
       },
       "additionalProperties": false
     },
@@ -1449,7 +1498,7 @@
                 "value": {
                   "minItems": 1,
                   "type": "array",
-                  "items": { "$ref": "#/$defs/__schema3" }
+                  "items": { "$ref": "#/$defs/__schema2" }
                 },
                 "source": { "$ref": "#/$defs/__schema0" }
               },
@@ -1461,7 +1510,7 @@
               "properties": {
                 "status": { "type": "string", "const": "missing" },
                 "value": { "type": "null" },
-                "note": { "$ref": "#/$defs/__schema3" }
+                "note": { "$ref": "#/$defs/__schema2" }
               },
               "required": ["status", "value"],
               "additionalProperties": false
@@ -1471,7 +1520,7 @@
               "properties": {
                 "status": { "type": "string", "const": "pending" },
                 "value": { "type": "null" },
-                "note": { "$ref": "#/$defs/__schema3" }
+                "note": { "$ref": "#/$defs/__schema2" }
               },
               "required": ["status", "value"],
               "additionalProperties": false
@@ -1494,7 +1543,7 @@
           "type": "string",
           "enum": ["measurement", "spec-sheet", "catalog", "site", "photo"]
         },
-        "reference": { "$ref": "#/$defs/__schema3" }
+        "reference": { "$ref": "#/$defs/__schema2" }
       },
       "required": ["id", "kind", "reference"],
       "additionalProperties": false

@@ -11,8 +11,8 @@
   "familyName": "花边和造型杯",
   "source": "data-import/confirmed-materials-2026-12.xlsx · 产品规格",
   "material": {
-    "en": "Greaseproof paper",
-    "zh": "防油纸"
+    "en": "Greaseproof paper, no film coating",
+    "zh": "防油纸，不带淋膜"
   },
   "appearance": {
     "outside": "#be9b70",
@@ -60,5 +60,6 @@
       ],
       "url": "/models/catalog/straw-hat-baking-cups/45-x-50-mm.glb"
     }
-  ]
+  ],
+  "materialSource": "工厂 2026-12-07 书面确认"
 }

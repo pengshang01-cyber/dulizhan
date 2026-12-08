@@ -111,7 +111,7 @@ Thank you for confirming PO [PO reference]. I’ve attached our order confirmati
 - Product and specification — [Product, size and approved finish]
 - Quantity and packing — [Confirmed quantity and packing]
 - Price — [Confirmed currency, unit price and pricing unit]
-- Payment terms — [Agreed payment terms]
+- Payment — 30% deposit, balance before shipment
 - Delivery terms — [Trade term and named place]
 - Agreed timing — [Confirmed lead time and the event it starts from]
 

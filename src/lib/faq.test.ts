@@ -33,6 +33,12 @@ describe("published buying questions", () => {
           ),
         ),
       ).toBe(true);
+      const terms = faqs.map((row) => row.answer).join(" ");
+      for (const term of ["FOB", "EXW", "CIF", "30%", "3–7", "25"])
+        expect(terms).toContain(term);
+      expect(terms).toContain(
+        locale === "en" ? "buyer pays shipping" : "运费由客户承担",
+      );
       for (const term of ["PDF", "EPS", "CDR"]) {
         expect(faqs.some(({ answer }) => answer.includes(term))).toBe(true);
       }

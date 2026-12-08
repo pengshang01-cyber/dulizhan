@@ -13,5 +13,19 @@
   "imageAlt": {
     "en": "PET-Coated Square Baking Cups, green with white flowers — product image",
     "zh": "PET 淋膜正方形纸杯（绿底白花）产品图"
+  },
+  "bakingAdvice": {
+    "text": {
+      "en": "Factory guidance: Use at an oven temperature of no more than 200°C (392°F) for no more than 30 minutes. Recipes and ovens vary. Test a sample with your own recipe first.",
+      "zh": "工厂建议使用条件：烤箱温度不超过 200℃，时间不超过 30 分钟。不同配方和烤箱有差异，建议先用样品试烤。"
+    },
+    "products": [
+      "pet-coated-boat-cups",
+      "pet-coated-leaf-cups",
+      "pet-coated-rectangular-cups",
+      "pet-coated-round-cups",
+      "pet-coated-square-cups",
+      "pet-coated-triangular-cups"
+    ]
   }
 }

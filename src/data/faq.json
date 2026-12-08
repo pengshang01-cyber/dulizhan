@@ -78,8 +78,8 @@
       "zh": "打样需要多久？费用如何？"
     },
     "a": {
-      "en": "We confirm sample timing and costs for your request. Sample lead time: {{site.sampleLeadTime}}. Sample policy: {{site.sampleCost}}.",
-      "zh": "我们会根据您的需求确认打样周期和费用。打样周期：{{site.sampleLeadTime}}。样品政策：{{site.sampleCost}}。"
+      "en": "Sample preparation time: {{site.sampleLeadTime}}. {{site.sampleCost}}",
+      "zh": "打样周期：{{site.sampleLeadTime}}。{{site.sampleCost}}"
     },
     "featured": false
   },
@@ -102,8 +102,8 @@
       "zh": "生产交期是多久？"
     },
     "a": {
-      "en": "We confirm the production schedule with your order specifications. Production lead time: {{site.productionLeadTime}}.",
-      "zh": "我们会根据订单规格与您确认生产安排。生产交期：{{site.productionLeadTime}}。"
+      "en": "{{site.productionLeadTime}}",
+      "zh": "{{site.productionLeadTime}}"
     },
     "featured": false
   },
@@ -126,8 +126,20 @@
       "zh": "付款方式是什么？"
     },
     "a": {
-      "en": "Our usual payment terms are {{site.paymentTerms}}. We confirm the payment arrangements in your quotation.",
-      "zh": "常规付款安排为{{site.paymentTerms}}。我们会在报价时与您核对这笔订单的付款安排。"
+      "en": "{{site.paymentTerms}}",
+      "zh": "{{site.paymentTerms}}"
+    },
+    "featured": false
+  },
+  {
+    "topic": "Shipping & Payment",
+    "q": {
+      "en": "Which currencies and trade terms do you quote, and how long is a quote valid?",
+      "zh": "可以用什么币种和贸易条款报价？报价有效期多久？"
+    },
+    "a": {
+      "en": "{{site.quotationTerms}}",
+      "zh": "{{site.quotationTerms}}"
     },
     "featured": false
   },

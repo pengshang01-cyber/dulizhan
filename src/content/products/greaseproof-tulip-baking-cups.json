@@ -37,7 +37,10 @@
       }
     }
   ],
-  "material": { "en": "Greaseproof paper", "zh": "防油纸" },
+  "material": {
+    "en": "Greaseproof paper, no film coating",
+    "zh": "防油纸，不带淋膜"
+  },
   "gsm": "40 / 50 / 60",
   "sizes": [
     {
@@ -47,7 +50,10 @@
       "shape": "shaped",
       "lowHeightMm": 40,
       "highHeightMm": 60,
-      "material": { "en": "Greaseproof paper", "zh": "防油纸" },
+      "material": {
+        "en": "Greaseproof paper, no film coating",
+        "zh": "防油纸，不带淋膜"
+      },
       "packages": [
         {
           "packaging": { "en": "200 pcs / OPP bag", "zh": "200 只 / OPP 袋" },
@@ -74,7 +80,10 @@
       "lowHeightMm": 50,
       "highHeightMm": 80,
       "topDiameterMm": 80,
-      "material": { "en": "Greaseproof paper", "zh": "防油纸" },
+      "material": {
+        "en": "Greaseproof paper, no film coating",
+        "zh": "防油纸，不带淋膜"
+      },
       "packages": [
         {
           "packaging": { "en": "200 pcs / OPP bag", "zh": "200 只 / OPP 袋" },
@@ -115,7 +124,10 @@
       "baseDiameterMm": 50,
       "heightMm": 85,
       "shape": "shaped",
-      "material": { "en": "Greaseproof paper", "zh": "防油纸" },
+      "material": {
+        "en": "Greaseproof paper, no film coating",
+        "zh": "防油纸，不带淋膜"
+      },
       "unitWeight": "0.8 g",
       "packages": [
         {
@@ -145,7 +157,10 @@
     },
     {
       "shape": "shaped",
-      "material": { "en": "Greaseproof paper", "zh": "防油纸" },
+      "material": {
+        "en": "Greaseproof paper, no film coating",
+        "zh": "防油纸，不带淋膜"
+      },
       "packages": [
         {
           "packaging": { "en": "200 pcs / OPP bag", "zh": "200 只 / OPP 袋" },
@@ -165,7 +180,10 @@
       "lowHeightMm": 60,
       "highHeightMm": 90,
       "topDiameterMm": 100,
-      "material": { "en": "Greaseproof paper", "zh": "防油纸" },
+      "material": {
+        "en": "Greaseproof paper, no film coating",
+        "zh": "防油纸，不带淋膜"
+      },
       "packages": [
         {
           "packaging": { "en": "200 pcs / OPP bag", "zh": "200 只 / OPP 袋" },
@@ -181,7 +199,10 @@
     },
     {
       "shape": "shaped",
-      "material": { "en": "Greaseproof paper", "zh": "防油纸" },
+      "material": {
+        "en": "Greaseproof paper, no film coating",
+        "zh": "防油纸，不带淋膜"
+      },
       "packages": [
         {
           "packaging": { "en": "200 pcs / OPP bag", "zh": "200 只 / OPP 袋" },

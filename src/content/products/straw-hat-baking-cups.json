@@ -9,8 +9,8 @@
   },
   "buyerPoints": [
     {
-      "en": "Material: Greaseproof paper, 80 g/m².",
-      "zh": "材料：防油纸，80 g/m²。"
+      "en": "Material: Greaseproof paper, no film coating, 80 g/m².",
+      "zh": "材料：防油纸，不带淋膜，80 g/m²。"
     },
     {
       "en": "Base diameter: 45 mm.",
@@ -68,7 +68,10 @@
       "scene": "display"
     }
   ],
-  "material": { "en": "Greaseproof paper", "zh": "防油纸" },
+  "material": {
+    "en": "Greaseproof paper, no film coating",
+    "zh": "防油纸，不带淋膜"
+  },
   "gsm": 80,
   "sizes": [
     {
@@ -78,7 +81,10 @@
       "shape": "shaped",
       "topWideMm": 75,
       "topNarrowMm": 55,
-      "material": { "en": "Greaseproof paper", "zh": "防油纸" },
+      "material": {
+        "en": "Greaseproof paper, no film coating",
+        "zh": "防油纸，不带淋膜"
+      },
       "packages": [
         {
           "packaging": { "en": "30 pcs / OPP bag", "zh": "30 只 / OPP 袋" },

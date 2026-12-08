@@ -11,8 +11,8 @@
   "familyName": "方形和长方形卷口杯",
   "source": "data-import/confirmed-materials-2026-12.xlsx · 产品规格",
   "material": {
-    "en": "Greaseproof paper",
-    "zh": "防油纸"
+    "en": "Greaseproof paper, no film coating",
+    "zh": "防油纸，不带淋膜"
   },
   "appearance": {
     "outside": "#ffffff",
@@ -64,5 +64,6 @@
       ],
       "url": "/models/catalog/greaseproof-square-rolled-rim-cups/65x65x35-mm.glb"
     }
-  ]
+  ],
+  "materialSource": "工厂 2026-12-07 书面确认"
 }

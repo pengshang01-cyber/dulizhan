@@ -4,6 +4,14 @@ import { resolve, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { format, resolveConfig } from "prettier";
 
+import written from "../../data-import/factory-answers-2026-12-07.json" with { type: "json" };
+
+const revisedMaterials = new Map(
+  written.materials.flatMap(({ products, material }) =>
+    products.map((name) => [name, material] as const),
+  ),
+);
+
 export const retired = new Set([
   "white-scalloped-cupcake-liners",
   "colored-scalloped-cupcake-liners",
@@ -117,9 +125,16 @@ export async function factoryRows(root: string) {
       row,
       category: category!,
       name,
-      size: size ?? "",
-      dimensions: dimensions ?? "",
-      material: { en: english[material!]!, zh: material! },
+      size:
+        name === written.roseGold.name ? written.roseGold.size : (size ?? ""),
+      dimensions:
+        name === written.roseGold.name
+          ? written.roseGold.dimensions
+          : (dimensions ?? ""),
+      material: revisedMaterials.get(name) ?? {
+        en: english[material!]!,
+        zh: material!,
+      },
       grade,
       thickness,
       weightCell: weightCell ?? "",
@@ -144,6 +159,7 @@ type Product = {
   gsm?: number | string;
   sizes: Size[];
   summary: Text;
+  buyerPoints?: Text[];
   seoDescription?: Text;
 };
 // 旧表按店铺品名排列。工厂合并这两款以后，按成品尺寸找到包装记录，再按确认表排。
@@ -187,7 +203,10 @@ export async function applyConfirmed(root: string, planOnly = false) {
       throw Error("同款含不同材料，请按规格分别处理：" + p.slug);
     const old = p.material;
     p.material = material;
-    for (const field of [p.summary, p.seoDescription])
+    // 只更新早期用材料名称自动拼出的介绍，保留已审核的中英文文案。
+    for (const field of p.buyerPoints?.length
+      ? []
+      : [p.summary, p.seoDescription])
       if (field) {
         if (old.en && old.en !== material.en) {
           const at = field.en.toLowerCase().indexOf(old.en.toLowerCase());

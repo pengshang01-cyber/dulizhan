@@ -1,3 +1,4 @@
+import { selectLinkedPhoto } from "./product-photo";
 import type { ModelStudio } from "./model-studio";
 
 export function setupModelGallery(root: HTMLElement) {
@@ -149,6 +150,7 @@ export function setupModelGallery(root: HTMLElement) {
       if (i === modelIndex && !studio) void open();
     }),
   );
+  selectLinkedPhoto(root);
   get("model-reset").addEventListener("click", () => studio?.reset());
   auto.addEventListener("click", () => {
     const value = auto.getAttribute("aria-pressed") !== "true";

@@ -10,7 +10,10 @@
     "en": "Colored Greaseproof Cupcake Liners made from Colored greaseproof paper.",
     "zh": "彩色防油蛋糕纸托，材质为 彩色防油纸。"
   },
-  "material": { "en": "Colored greaseproof paper", "zh": "彩色防油纸" },
+  "material": {
+    "en": "Colored greaseproof paper, no film coating",
+    "zh": "彩色防油纸，不带淋膜"
+  },
   "gsm": 40,
   "images": [
     {
