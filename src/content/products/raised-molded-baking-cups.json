@@ -9,7 +9,26 @@
   },
   "material": { "en": "PE-coated cupstock", "zh": "PE 淋膜口杯纸" },
   "gsm": 160,
+  "photoFirst": true,
   "images": [
+    {
+      "image": "../../assets/images/products/raised-molded-baking-cups-m43-05-09-redhearts.webp",
+      "alt": {
+        "en": "Raised-Profile Molded Baking Cups — red hearts",
+        "zh": "立体机制杯（红色爱心）产品图"
+      },
+      "viewId": "m43-05-09-redhearts",
+      "patternExample": true
+    },
+    {
+      "image": "../../assets/images/products/raised-molded-baking-cups-m43-05-09-pinkhearts.webp",
+      "alt": {
+        "en": "Raised-Profile Molded Baking Cups — pink hearts",
+        "zh": "立体机制杯（粉色爱心）产品图"
+      },
+      "viewId": "m43-05-09-pinkhearts",
+      "patternExample": true
+    },
     { "image": "../../assets/images/categories/muffin-cups-placeholder.png" }
   ],
   "sizes": [
@@ -55,7 +74,7 @@
     "en": "Raised-Profile Molded Baking Cups made from PE-coated cupstock.",
     "zh": "立体机制杯，材质为 PE 淋膜口杯纸。"
   },
-  "draft": true,
+  "draft": false,
   "featured": false,
   "order": 120,
   "moreColorsOnRequest": true

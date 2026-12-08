@@ -25,7 +25,32 @@
       "zh": "样品外观：纯色、波点、印花。"
     }
   ],
+  "photoFirst": true,
   "images": [
+    {
+      "image": "../../assets/images/products/pet-coated-scalloped-rim-cups-m43-04-09-white.webp",
+      "alt": {
+        "en": "PET-Coated Scalloped-Rim Cups — white",
+        "zh": "PET 淋膜花边杯（白色）产品图"
+      },
+      "viewId": "m43-04-09-white"
+    },
+    {
+      "image": "../../assets/images/products/pet-coated-scalloped-rim-cups-m43-04-09-kraft.webp",
+      "alt": {
+        "en": "PET-Coated Scalloped-Rim Cups — natural kraft",
+        "zh": "PET 淋膜花边杯（本色）产品图"
+      },
+      "viewId": "m43-04-09-kraft"
+    },
+    {
+      "image": "../../assets/images/products/pet-coated-scalloped-rim-cups-m43-04-09-brown.webp",
+      "alt": {
+        "en": "PET-Coated Scalloped-Rim Cups — brown outside with a white lining",
+        "zh": "PET 淋膜花边杯（棕外壁白内壁）产品图"
+      },
+      "viewId": "m43-04-09-brown"
+    },
     {
       "image": "../../assets/images/products/pet-coated-scalloped-rim-cups-m15-photo.webp",
       "alt": {

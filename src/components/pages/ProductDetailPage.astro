@@ -41,6 +41,10 @@ interface Props {
 }
 const { product, related } = Astro.props;
 const { data } = product;
+// 已换上产品图的款式，原先留档的占位图不进公开图库。
+const galleryImages = data.images.filter(
+  ({ image }, index) => index === 0 || !/placeholder/i.test(image.src),
+);
 const { locale = "en" } = Astro.props;
 const category = await getProductCategory(data.category);
 const categoryLabel = confirmedLocalized(category.label, locale) ?? category.id;
@@ -164,7 +168,7 @@ const faqs = data.faqs.flatMap(({ q, a }) => {
             poster={poster}
             photoFirst={data.photoFirst}
             locale={locale}
-            images={data.images}
+            images={galleryImages}
             title={title}
           />
         ) : (
@@ -174,11 +178,11 @@ const faqs = data.faqs.flatMap(({ q, a }) => {
               technical?.modelAppearance && poster && !data.photoFirst
                 ? [
                     { image: poster, alt: data.title },
-                    ...data.images.filter(
+                    ...galleryImages.filter(
                       (view) => !view.scene && !view.technicalDrawing,
                     ),
                   ]
-                : data.images
+                : galleryImages
             }
             title={title}
           />

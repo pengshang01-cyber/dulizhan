@@ -2,7 +2,7 @@
   "sku": "TODO_SKU_PAPER_DESSERT_CUPS",
   "slug": "paper-dessert-cups",
   "category": "tulip-shaped-baking-cups.json",
-  "title": { "en": "Paper Dessert Cups", "zh": "纸质甜品杯" },
+  "title": { "en": "Paper Dessert Cups", "zh": "纸质甜品杯（泡芙杯）" },
   "summary": {
     "en": "Use a paper dessert cup to portion a spooned dessert for the counter or display case. Compare the size of the portion with the cup opening, and check the matching lid if a cover is needed.",
     "zh": "甜品纸杯可分装用勺取食的点心，适合柜台陈列。按一份甜点的大小选杯口，需要加盖时再核对配套盖。"
@@ -141,7 +141,7 @@
   },
   "seoTitle": {
     "en": "Paper Dessert Cups | Junbeili",
-    "zh": "纸质甜品杯｜俊焙利"
+    "zh": "纸质甜品杯（泡芙杯）｜俊焙利"
   },
   "seoDescription": {
     "en": "Use a paper dessert cup to portion a spooned dessert for the counter or display case.",

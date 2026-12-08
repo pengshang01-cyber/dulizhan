@@ -24,7 +24,32 @@
       "zh": "颜色可选金色。"
     }
   ],
+  "photoFirst": true,
   "images": [
+    {
+      "image": "../../assets/images/products/double-sided-gold-rectangular-rolled-rim-cups-m43-03-11-champagne.webp",
+      "alt": {
+        "en": "Double-Sided Gold Rectangular Rolled-Rim Cups — pale champagne",
+        "zh": "双面金长方形卷口杯（浅香槟色）产品图"
+      },
+      "viewId": "m43-03-11-champagne"
+    },
+    {
+      "image": "../../assets/images/products/double-sided-gold-rectangular-rolled-rim-cups-m43-03-11-silver.webp",
+      "alt": {
+        "en": "Double-Sided Gold Rectangular Rolled-Rim Cups — silver",
+        "zh": "双面金长方形卷口杯（银色）产品图"
+      },
+      "viewId": "m43-03-11-silver"
+    },
+    {
+      "image": "../../assets/images/products/double-sided-gold-rectangular-rolled-rim-cups-m43-03-11-gold.webp",
+      "alt": {
+        "en": "Double-Sided Gold Rectangular Rolled-Rim Cups — gold inside and out",
+        "zh": "双面金长方形卷口杯（内外金色）产品图"
+      },
+      "viewId": "m43-03-11-gold"
+    },
     {
       "image": "../../assets/images/products/double-sided-gold-rectangular-rolled-rim-cups-01.webp",
       "alt": {
