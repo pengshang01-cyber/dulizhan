@@ -1,0 +1,63 @@
+{
+  "sku": "TODO_SKU_RETAIL_PACKED_CUPCAKE_LINERS",
+  "slug": "retail-packed-cupcake-liners",
+  "category": "cupcake-liners.json",
+  "title": {
+    "en": "Retail-Packed Cupcake Liners",
+    "zh": "精包装蛋糕纸托"
+  },
+  "summary": {
+    "en": "Pleated cupcake liners shown in a clear-front retail card pack. The gallery shows examples of solid colours and printed designs.",
+    "zh": "带褶的蛋糕纸托装在透明吸卡包装里。图中有素色和印花两种样式。"
+  },
+  "images": [
+    {
+      "image": "../../assets/images/products/retail-packed-cupcake-liners-m45-main.webp",
+      "alt": {
+        "en": "Purple unicorn-print cupcake liners in a retail card pack",
+        "zh": "紫色独角兽印花纸托的透明吸卡包装"
+      }
+    },
+    {
+      "image": "../../assets/images/products/retail-packed-cupcake-liners-m45-display.webp",
+      "alt": {
+        "en": "Printed liners and a retail pack beside a whisk",
+        "zh": "印花纸托、吸卡包装和打蛋器的桌面陈列"
+      }
+    },
+    {
+      "image": "../../assets/images/products/retail-packed-cupcake-liners-m45-colours.webp",
+      "alt": {
+        "en": "Assorted solid-colour liners with a retail pack",
+        "zh": "吸卡旁的多种素色纸托"
+      }
+    },
+    {
+      "image": "../../assets/images/products/retail-packed-cupcake-liners-m45-pack.webp",
+      "alt": {
+        "en": "Clear-front card pack with printed cupcake liners",
+        "zh": "透明吸卡内的印花纸托"
+      }
+    }
+  ],
+  "material": {
+    "en": "TODO_MATERIAL",
+    "zh": "TODO_MATERIAL"
+  },
+  "sizes": [
+    {
+      "name": {
+        "en": "TODO_SIZE",
+        "zh": "TODO_SIZE"
+      }
+    }
+  ],
+  "customizable": "TODO_CUSTOMIZABLE",
+  "packaging": {
+    "en": "The photos show a clear-front card pack. Please ask for packing details.",
+    "zh": "图中是透明吸卡包装。具体包装请询价。"
+  },
+  "draft": true,
+  "featured": false,
+  "order": 127
+}

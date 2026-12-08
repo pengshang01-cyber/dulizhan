@@ -58,3 +58,5 @@
 - 2026-12-06，TypeScript 7 以后单独安排升级。自动升级到 7.0.2 时，`npm ci --ignore-scripts` 在安装阶段报 `ERESOLVE`。当前 `@astrojs/check@0.9.12` 只支持 TypeScript 5 或 6，因此已关闭 #41，项目继续用 6.0.3。等检查工具支持 7 后单开 PR，按原流程安装并通过全部六项检查。[升级 PR #41](https://github.com/pengshang01-cyber/dulizhan/pull/41) · [失败日志](https://github.com/pengshang01-cyber/dulizhan/actions/runs/47618107427/job/145982797592)
 
 - 工厂 2026-12-07 书面确认，后续主图和模型按纸托、纸盒、卷口杯、郁金香杯的顺序安排。已答条款和限定的产品范围见 [M41](../reviews/M41.md)。
+
+2026-12-08，工厂确认 M45 这批图中的印花和零售包装为工厂自有款。其他公司的品牌或水印图退回；带店名的背景板按拍摄道具处理。文件名带 `_edit_` 或画面有明显拼合的，先只作图库、首页或社媒候选，说明写“应用场景”或“效果图”。见[M45 选图记录](../reviews/M45.md)。
