@@ -5,6 +5,7 @@ import type { ProductData } from "./products";
 
 const fieldLabels = [
   ["name", "products.size"],
+  ["sizeMoq", "products.minimumOrder"],
   ["diameter", "products.diameter"],
   ["base", "products.baseDiameter"],
   ["top", "products.topDiameter"],
@@ -198,7 +199,6 @@ export function productSpecifications(
       [
         "products.leadTime",
         confirmedLocalized(product.leadTime, locale) ??
-          unconfirmedOrderTerms ??
           confirmedLocalized(defaults.productionLeadTime, locale),
       ],
     ] as const
@@ -214,6 +214,7 @@ export function productSpecifications(
       const cells = dimensionCells(size, locale);
       return {
         name: confirmedLocalized(size.name, locale),
+        sizeMoq: confirmedLocalized(size.moq, locale),
         ...cells,
         material:
           cells.material === sharedMaterial ? undefined : cells.material,
@@ -270,7 +271,7 @@ export function productSpecifications(
     lids,
     lidColumns: availableColumns(
       lids,
-      fieldLabels.filter(([field]) => field !== "lid"),
+      fieldLabels.filter(([field]) => field !== "lid" && field !== "sizeMoq"),
     ),
     packages,
     packageColumns: availableColumns(packages, packingLabels),

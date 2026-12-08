@@ -42,12 +42,12 @@ describe("public product specifications", () => {
     ]);
   });
 
-  it("uses the inquiry wording for unconfirmed print terms while preserving product-specific terms", () => {
+  it("uses inquiry wording for an unknown minimum and the confirmed lead time", () => {
     expect(
       productSpecifications(product, defaults, "zh", "请询价").rows,
     ).toEqual([
       ["起订量", "请询价"],
-      ["交期", "请询价"],
+      ["交期", defaults.productionLeadTime.zh],
     ]);
     const specific = { ...product, leadTime: { en: "See the signed quote" } };
     expect(
@@ -56,6 +56,27 @@ describe("public product specifications", () => {
       ["Minimum order", "Please inquire"],
       ["Lead time", "See the signed quote"],
     ]);
+  });
+
+  it("shows a size minimum only on the matching size row", () => {
+    const result = productSpecifications(
+      {
+        ...product,
+        sizes: [
+          {
+            name: { en: "11 cm" },
+            moq: { en: "300,000 pieces; colors of this size may be combined." },
+          },
+          { name: { en: "11.5 cm" } },
+        ],
+      },
+      defaults,
+      "en",
+    );
+    expect(result.columns.map(([key]) => key)).toContain("sizeMoq");
+    expect(result.sizes[0]?.sizeMoq).toContain("300,000");
+    expect(result.sizes[1]?.sizeMoq).toBeUndefined();
+    expect(result.rows).toContainEqual(["Minimum order", defaults.stockMoq.en]);
   });
 
   it("keeps the base, top, lid and packing of a rectangular size distinct", () => {

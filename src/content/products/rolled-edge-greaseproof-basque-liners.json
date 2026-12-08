@@ -15,7 +15,10 @@
       "image": "../../assets/images/categories/basque-cheesecake-liners-placeholder.png"
     }
   ],
-  "material": { "en": "Greaseproof paper", "zh": "防油纸" },
+  "material": {
+    "en": "Greaseproof paper, no film coating",
+    "zh": "防油纸，不带淋膜"
+  },
   "gsm": 40,
   "sizes": [
     {

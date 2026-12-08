@@ -46,6 +46,9 @@ const category = await getProductCategory(data.category);
 const categoryLabel = confirmedLocalized(category.label, locale) ?? category.id;
 const offersCustomPrint =
   category.id === "pet-coated-baking-cups" && data.customizable === true;
+const bakingAdvice = category.bakingAdvice?.products.includes(data.slug)
+  ? confirmedLocalized(category.bakingAdvice.text, locale)
+  : undefined;
 const inquiryEntry = inquiryProduct(data, locale);
 const title = inquiryEntry.title;
 const quoteHref = localePath(
@@ -119,7 +122,13 @@ const faqs = data.faqs.flatMap(({ q, a }) => {
   locale={locale}
   {...productMeta(data, locale)}
   mobileQuoteHref={quoteHref}
-  og={poster ? { image: poster.src } : undefined}
+  og={
+    data.photoFirst && data.images[0]?.viewId
+      ? { image: data.images[0].image.src }
+      : poster
+        ? { image: poster.src }
+        : undefined
+  }
   structuredData={{
     ...productData(
       data,
@@ -238,6 +247,14 @@ const faqs = data.faqs.flatMap(({ q, a }) => {
         {summary && (
           <p class="mt-6 text-base leading-relaxed text-ink-soft">{summary}</p>
         )}
+        {bakingAdvice && (
+          <p
+            data-baking-advice
+            class="mt-4 border-l-2 border-copper pl-4 leading-relaxed"
+          >
+            {bakingAdvice}
+          </p>
+        )}
         {buyerPoints.length > 0 && (
           <ul
             data-buying-points
@@ -319,6 +336,12 @@ const faqs = data.faqs.flatMap(({ q, a }) => {
             ))}
           </dl>
         )}
+        <a
+          class="mt-4 inline-block text-sm font-semibold text-copper-dark underline"
+          href={localePath("/faq/", locale)}
+        >
+          {t("order.more", locale)}
+        </a>
         <ProductSpecTable
           name="size"
           title={t("products.sizes", locale)}

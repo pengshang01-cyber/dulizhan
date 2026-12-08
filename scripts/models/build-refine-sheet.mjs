@@ -35,7 +35,7 @@ sheet.getRange("A1").values = [["模型精修清单  /  " + rows.length + " 个�
 sheet.getRange("A2:O2").merge();
 sheet.getRange("A2").values = [
   [
-    "按优先级从上往下看。黄色栏留给工厂填。原确认编号与材料尺寸确认表最后一列对应，还可查看褶数和依据。",
+    "工厂确认先做纸托、纸盒、卷口杯、郁金香杯。黄色栏留给工厂填写。原确认编号对应材料尺寸表最后一列。",
   ],
 ];
 sheet.getRange("A3:O3").merge();

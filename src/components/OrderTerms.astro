@@ -1,0 +1,35 @@
+---
+import { site } from "../config/site";
+import { confirmedLocalized, t, type Locale } from "../i18n/utils";
+
+interface Props {
+  locale: Locale;
+}
+const { locale } = Astro.props;
+const rows = [
+  [t("pages.custom.sample_policy", locale), site.sampleCost],
+  [t("order.quote", locale), site.quotationTerms],
+  [t("pages.custom.payment_terms", locale), site.paymentTerms],
+  [t("products.leadTime", locale), site.productionLeadTime],
+] as const;
+---
+
+<section
+  class="mt-8 rounded-panel border border-line bg-white p-5"
+  data-order-terms
+>
+  <h2 class="font-display text-card-title">{t("order.terms", locale)}</h2>
+  <dl class="mt-4 grid gap-4 text-sm sm:grid-cols-2">
+    {rows.map(([label, text]) => {
+      const value = confirmedLocalized(text, locale);
+      return (
+        value && (
+          <div>
+            <dt class="font-bold">{label}</dt>
+            <dd class="mt-1 leading-relaxed">{value}</dd>
+          </div>
+        )
+      );
+    })}
+  </dl>
+</section>

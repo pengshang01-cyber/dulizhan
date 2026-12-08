@@ -30,7 +30,8 @@ const palette = {
   goldInterior: color("Gold interior", "金色内壁", "#c6a244"),
   brownStripe: color("Brown stripe", "棕色条纹", "#825f4f"),
   silver: color("Silver", "银色", "#c0c5ca"),
-  rose: color("Rose gold", "玫瑰金", "#c58591"),
+  whiteExterior: color("White exterior", "白色外壁", "#faf8f4"),
+  roseInterior: color("Rose-gold interior", "玫瑰金内壁", "#c58591"),
   greenGrid: color("Green gingham", "绿格", "#8ebd75"),
   pinkGrid: color("Pink gingham", "粉格", "#d78caa"),
   blueGrid: color("Blue gingham", "蓝格", "#7fbccb"),
@@ -104,8 +105,8 @@ const selections = [
   ),
   evidence(
     "rose-gold-round-rolled-rim-cups",
-    ["rose"],
-    "中文 PDF 8、英文 PDF 6 圆形卷口杯的玫瑰金色样",
+    ["whiteExterior", "roseInterior"],
+    "工厂 2026-12-07 书面确认：外壁白色可印刷、内壁玫瑰金；色块仅供屏幕参考",
   ),
   evidence(
     "single-sided-gold-round-rolled-rim-cups",

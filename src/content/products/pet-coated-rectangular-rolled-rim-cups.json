@@ -27,6 +27,15 @@
   ],
   "images": [
     {
+      "image": "../../assets/images/products/pet-coated-rectangular-rolled-rim-cups-pinkrect.webp",
+      "alt": {
+        "en": "Rectangular rolled-rim cup printed pink on white paper product image",
+        "zh": "白纸印粉色长方形卷口杯产品图"
+      },
+      "viewId": "pinkrect",
+      "patternExample": true
+    },
+    {
       "image": "../../assets/images/products/pet-coated-rectangular-rolled-rim-cups-white.webp",
       "alt": {
         "en": "White PET-coated rectangular baking cup with a rolled rim",

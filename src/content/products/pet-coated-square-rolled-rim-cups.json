@@ -27,6 +27,30 @@
   ],
   "images": [
     {
+      "image": "../../assets/images/products/pet-coated-square-rolled-rim-cups-whitesquare.webp",
+      "alt": {
+        "en": "White square rolled-rim cup product image",
+        "zh": "白色方形卷口杯产品图"
+      },
+      "viewId": "whitesquare"
+    },
+    {
+      "image": "../../assets/images/products/pet-coated-square-rolled-rim-cups-kraftsquare.webp",
+      "alt": {
+        "en": "Natural-paper square rolled-rim cup product image",
+        "zh": "本色正方形卷口杯产品图"
+      },
+      "viewId": "kraftsquare"
+    },
+    {
+      "image": "../../assets/images/products/pet-coated-square-rolled-rim-cups-lidsquare.webp",
+      "alt": {
+        "en": "Natural-paper square rolled-rim cup with clear lid product image",
+        "zh": "本色方形卷口杯带透明盖产品图"
+      },
+      "viewId": "lidsquare"
+    },
+    {
       "image": "../../assets/images/products/pet-coated-square-rolled-rim-cups-white.webp",
       "alt": {
         "en": "White PET-coated square baking cup with a rolled rim",

@@ -264,7 +264,11 @@
           "cartonWeight": "9.65 kg"
         }
       ],
-      "paperWeight": 40
+      "paperWeight": 40,
+      "moq": {
+        "en": "300,000 pieces. Colors of this size can be combined.",
+        "zh": "30 万只起。同一尺寸的不同颜色可合并计算。"
+      }
     },
     {
       "name": { "en": "11.5 cm blank", "zh": "11.5 cm 展开规格" },

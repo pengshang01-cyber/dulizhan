@@ -10,7 +10,10 @@
     "en": "White Greaseproof Cupcake Liners made from Grade 7 greaseproof paper.",
     "zh": "白色防油蛋糕纸托，材质为 7 级防油纸。"
   },
-  "material": { "en": "Grade 7 greaseproof paper", "zh": "7 级防油纸" },
+  "material": {
+    "en": "Grade 7 greaseproof paper, no film coating",
+    "zh": "7 级防油纸，不带淋膜"
+  },
   "gsm": 40,
   "images": [
     {

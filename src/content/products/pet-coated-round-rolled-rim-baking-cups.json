@@ -35,6 +35,22 @@
   ],
   "images": [
     {
+      "image": "../../assets/images/products/pet-coated-round-rolled-rim-baking-cups-white5039.webp",
+      "alt": {
+        "en": "White 5039 round rolled-rim cup product image",
+        "zh": "5039 素白圆杯产品图"
+      },
+      "viewId": "white5039"
+    },
+    {
+      "image": "../../assets/images/products/pet-coated-round-rolled-rim-baking-cups-kraft3830.webp",
+      "alt": {
+        "en": "Natural-paper 3830 round rolled-rim cup product image",
+        "zh": "3830 本色圆形卷口杯产品图"
+      },
+      "viewId": "kraft3830"
+    },
+    {
       "image": "../../assets/images/products/pet-coated-round-rolled-rim-baking-cups-5039-white.webp",
       "alt": {
         "en": "White 5039 PET-coated round rolled-rim baking cup",

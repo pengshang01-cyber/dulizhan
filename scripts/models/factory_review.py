@@ -1,6 +1,6 @@
 """整理工厂要补的资料与拍摄顺序。只改原拍摄清单中相关格，保留勾选、下拉框和已填结果。"""
 from pathlib import Path
-from collections import defaultdict,Counter
+from collections import defaultdict
 from zipfile import ZipFile
 from tempfile import NamedTemporaryFile
 import re,json,os,argparse
@@ -23,22 +23,21 @@ def shots(f):
         return "03 俯视、06 表面或侧边、08 带尺"
     return "02 平视、03 俯视、08 带尺"
 
+def category_priority(slug, category):
+    order = {"cupcake-liners": 1, "cake-boxes": 2, "rolled-rim-baking-cups": 3}
+    return order.get(category, 4 if "tulip" in slug else 5)
+
 def summary():
     from m32.catalog_update import photo_rows
     reviewed=photo_rows()
     records=[read(p) for p in sorted((ROOT/"data/product-specs/catalog").glob("*.json"))]
-    stats=Counter()
-    for p in records:
-        raw=read(ROOT/"src/content/products"/(p["slug"]+".json"))
-        if p["published"] and raw.get("customizable"):
-            stats[p["category"]]+=1
     result=[]
     for p in records:
         for v in p["variants"]:
             level=v["modelLevel"]
             plan=v.get("pleatPlan") or {}
             stock=not v["url"].startswith("/models/catalog/")
-            rank=5 if stock else 4 if not p["published"] else 1 if p["category"]=="rolled-rim-baking-cups" else 2 if stats[p["category"]]>=5 else 3
+            rank=7 if stock else 6 if not p["published"] else category_priority(p["slug"],p["category"])
             grade=v["grammageGsm"]
             grade=(str(grade)+" g/m²") if grade is not None else (v["thickness"] or {}).get("zh","")
             result.append({"priority":rank,"family":p["familyName"],"category":p["categoryName"],"name":p["product"]["zh"],"size":v["label"]["zh"],
@@ -61,6 +60,7 @@ def summary():
 
 def update_shooting(rows):
     path=ROOT/"data-import/shooting-list.xlsx"
+    products={p["title"]["zh"]: p for p in (read(path) for path in (ROOT/"src/content/products").glob("*.json"))}
     by=defaultdict(list)
     for x in rows:
         by[x["name"]].append(x)
@@ -98,6 +98,8 @@ def update_shooting(rows):
                 for col in cells:
                     old=get(col)
                     new=old.replace("127 款","124 款").replace("124 款","122 款").replace("25 款","22 款")
+                    if col=="D" and rn==6:
+                        new="工厂 2026-12-07 确认：先拍纸托，再拍纸盒、卷口杯、郁金香杯。其他在售款随后安排，已有花色补拍说明保留。"
                     if new!=old:
                         setcell(col+str(rn),new)
                 continue
@@ -112,14 +114,21 @@ def update_shooting(rows):
             if not name:
                 continue
             active+=1
+            product=products.get(name)
+            if product is None:
+                continue
+            rank=6 if product.get("draft") else category_priority(product["slug"],product["category"].removesuffix(".json"))
+            remark=get("F").split(" ｜ 模型")[0].partition(" · ")[2] or "排拍"
+            oldpri=f"{rank} · {remark}"
             if name not in by:
+                setcell("F"+str(rn),oldpri)
                 continue
             seen.add(name)
             variants=[v for v in by[name] if v["level"]!="精修"]
             if not variants:
+                setcell("F"+str(rn),oldpri)
                 continue
             pr=min(v["priority"] for v in variants)
-            oldpri=get("F").split(" ｜ 模型")[0]
             oldnote=get("S").split("\n模型优先：")[0]
             setcell("F"+str(rn),oldpri+" ｜ 模型 P"+str(pr))
             labels="、".join(v["size"] for v in variants)

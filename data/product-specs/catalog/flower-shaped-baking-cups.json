@@ -11,8 +11,8 @@
   "familyName": "郁金香和莲花等尖瓣杯",
   "source": "data-import/confirmed-materials-2026-12.xlsx · 产品规格",
   "material": {
-    "en": "Greaseproof paper",
-    "zh": "防油纸"
+    "en": "Greaseproof paper, no film coating",
+    "zh": "防油纸，不带淋膜"
   },
   "appearance": {
     "outside": "#ede4d4",
@@ -58,5 +58,6 @@
       ],
       "url": "/models/catalog/flower-shaped-baking-cups/size-to-confirm.glb"
     }
-  ]
+  ],
+  "materialSource": "工厂 2026-12-07 书面确认"
 }

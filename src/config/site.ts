@@ -77,6 +77,7 @@ export const siteSchema = z.object({
   productionLeadTime: localizedText,
   sampleCost: localizedText,
   paymentTerms: localizedText,
+  quotationTerms: optionalLocalizedText,
   shippingMethods: localizedText,
   stats: z
     .array(

@@ -10,5 +10,32 @@
   "imageAlt": {
     "en": "Double-Sided Gold Round Rolled-Rim Cups — gold interior and exterior",
     "zh": "双面金圆形卷口杯，金色内外壁"
+  },
+  "bakingAdvice": {
+    "text": {
+      "en": "Our rolled-rim cups can go straight onto a baking tray without a separate mold. We recommend a trial bake with a sample cup and your own recipe.",
+      "zh": "卷口杯可以直接放在烤盘上烘烤，无需另外套模具。建议先用样杯按自己的配方试烤。"
+    },
+    "products": [
+      "double-coated-round-rolled-rim-cups",
+      "double-sided-gold-rectangular-rolled-rim-cups",
+      "double-sided-gold-round-rolled-rim-cups",
+      "double-sided-gold-square-rolled-rim-cups",
+      "gold-print-rectangular-rolled-rim-cups",
+      "gold-print-square-rolled-rim-cups",
+      "greaseproof-rectangular-rolled-rim-cups",
+      "greaseproof-round-rolled-rim-baking-cups",
+      "greaseproof-round-rolled-rim-trays",
+      "greaseproof-square-rolled-rim-cups",
+      "large-rectangular-rolled-rim-trays",
+      "large-round-rolled-rim-trays",
+      "pet-coated-rectangular-rolled-rim-cups",
+      "pet-coated-round-rolled-rim-baking-cups",
+      "pet-coated-square-rolled-rim-cups",
+      "rose-gold-round-rolled-rim-cups",
+      "single-sided-gold-rectangular-rolled-rim-cups",
+      "single-sided-gold-round-rolled-rim-cups",
+      "single-sided-gold-square-rolled-rim-cups"
+    ]
   }
 }

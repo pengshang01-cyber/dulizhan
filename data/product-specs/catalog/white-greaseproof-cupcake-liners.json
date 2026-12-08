@@ -11,8 +11,8 @@
   "familyName": "带褶蛋糕纸托",
   "source": "data-import/confirmed-materials-2026-12.xlsx · 产品规格",
   "material": {
-    "en": "Grade 7 greaseproof paper",
-    "zh": "7 级防油纸"
+    "en": "Grade 7 greaseproof paper, no film coating",
+    "zh": "7 级防油纸，不带淋膜"
   },
   "appearance": {
     "outside": "#ffffff",
@@ -69,5 +69,6 @@
       },
       "url": "/models/catalog/white-greaseproof-cupcake-liners/11-cm.glb"
     }
-  ]
+  ],
+  "materialSource": "工厂 2026-12-07 书面确认"
 }

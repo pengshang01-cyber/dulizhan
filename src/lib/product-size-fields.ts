@@ -58,6 +58,7 @@ const itemFields = dimensions.extend({
 
 export const productSizeFields = itemFields.extend({
   name: localizedText,
+  moq: optionalLocalizedText,
   hasLid: z.boolean().optional(),
   lid: z.preprocess(
     (value) =>

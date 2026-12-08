@@ -2,6 +2,16 @@
 
 先看客户原来的留言、产品链接和附件，把已经知道的信息带入回复。把方括号换成这笔业务的实际内容，删掉用不到的句子。价格、起订量、交期和运费只填已确认的结果。没确认时可以写 “I’ll check that and get back to you.”。
 
+## 报价和寄样时可直接用
+
+可按客户要求用美元或人民币，报 FOB、EXW 或 CIF，有效期 30 天。收 30% 定金，余款发货前付清。现货 3–7 天，定制约 25 天，随数量变化。样品收费，运费由客户承担，样品费能否抵货款要看下单数量。具体金额和订单交付日期按实际报价填写。
+
+**WhatsApp 快速答复**
+
+> We can quote in USD or CNY, on FOB, EXW or CIF terms. Our quote is valid for 30 days. We take a 30% deposit, with the balance due before shipment. Stock orders take 3–7 days. Custom orders take about 25 days depending on quantity.
+>
+> We charge a sample fee, and you cover shipping. We can check whether the sample fee can be credited once we know your order quantity.
+
 ## 首次回复询盘
 
 收到新询盘时用。换上客户称呼、具体产品，以及客户提到的一项要求。挑一个影响选款或报价的问题问客户；资料已经齐全时，把问句换成你会先核对哪一项。
@@ -75,9 +85,11 @@ Attached is quotation [quote reference] for [product, size and print option], ba
 
 The quoted price is [currency and unit price] per [pricing unit]. The minimum order for this option is [minimum order and unit]. The delivery basis is [agreed trade term and named place]. Freight is [included scope, separate amount in the quoted currency, or to be confirmed].
 
-The current production estimate is [lead time and agreed starting point]. The quotation is valid until [expiry date].
+We can quote in USD or CNY on an FOB, EXW or CIF basis, as requested. This quotation is valid for 30 days from [quotation date]. Payment is a 30% deposit, with the balance due before shipment.
 
-Could you confirm which line you’d like to take forward? If you need a sample first, tell me which size and design to check.
+Stock orders take 3–7 days. Custom orders take about 25 days, depending on quantity. For this order, we will confirm timing against [quantity and specification].
+
+Could you confirm which line you'd like to take forward? If you need a sample, tell me the size, design and delivery address. We charge for the sample, and you cover shipping. Whether we can credit the sample fee toward your order depends on the order quantity.
 
 Best regards,
 [your name]

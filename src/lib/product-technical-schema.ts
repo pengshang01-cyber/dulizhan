@@ -192,6 +192,15 @@ export const productTechnicalSchema = z.strictObject({
   version: z.literal(1),
   slug: id,
   shape,
+  additionalBlanks: z
+    .array(
+      z.strictObject({
+        size: id,
+        diameterMm: fact(positive),
+        zonesStatus: z.literal("pending"),
+      }),
+    )
+    .optional(),
   blank: z.discriminatedUnion("shape", [circleBlank, cornerBlank]).optional(),
   basePaper: z
     .strictObject({ white: displayColor, natural: displayColor, note: text })

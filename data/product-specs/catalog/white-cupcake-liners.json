@@ -11,8 +11,8 @@
   "familyName": "带褶蛋糕纸托",
   "source": "data-import/confirmed-materials-2026-12.xlsx · 产品规格",
   "material": {
-    "en": "Baking paper or greaseproof paper",
-    "zh": "蛋糕纸 / 防油纸（两种都有）"
+    "en": "Baking paper or greaseproof paper (no film coating)",
+    "zh": "蛋糕纸 / 防油纸（不带淋膜）"
   },
   "appearance": {
     "outside": "#ffffff",
@@ -69,5 +69,6 @@
       },
       "url": "/models/catalog/white-cupcake-liners/11-cm.glb"
     }
-  ]
+  ],
+  "materialSource": "工厂 2026-12-07 书面确认"
 }

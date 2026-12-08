@@ -11,8 +11,8 @@
   "familyName": "带褶蛋糕纸托",
   "source": "data-import/confirmed-materials-2026-12.xlsx · 产品规格",
   "material": {
-    "en": "Colored greaseproof paper",
-    "zh": "彩色防油纸"
+    "en": "Colored greaseproof paper, no film coating",
+    "zh": "彩色防油纸，不带淋膜"
   },
   "appearance": {
     "outside": "#ede4d4",
@@ -69,5 +69,6 @@
       },
       "url": "/models/catalog/colored-greaseproof-cupcake-liners/11-cm-six-color-assortment.glb"
     }
-  ]
+  ],
+  "materialSource": "工厂 2026-12-07 书面确认"
 }

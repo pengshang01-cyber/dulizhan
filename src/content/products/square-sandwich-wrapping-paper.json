@@ -7,15 +7,18 @@
     "zh": "正方形三明治包装纸"
   },
   "summary": {
-    "en": "Square Sandwich Wrapping Paper made from PE-coated paper.",
-    "zh": "正方形三明治包装纸，材质为 PE 淋膜纸。"
+    "en": "Square sandwich wrapping sheets made of greaseproof paper with no film coating.",
+    "zh": "正方形三明治包装纸使用防油纸，不带淋膜。"
   },
   "images": [
     {
       "image": "../../assets/images/categories/greaseproof-cupcake-liners-placeholder.png"
     }
   ],
-  "material": { "en": "PE-coated paper", "zh": "PE 淋膜纸" },
+  "material": {
+    "en": "Greaseproof paper, no film coating",
+    "zh": "防油纸，不带淋膜"
+  },
   "gsm": 40,
   "sizes": [
     {
@@ -52,8 +55,8 @@
     "zh": "正方形三明治包装纸"
   },
   "seoDescription": {
-    "en": "Square Sandwich Wrapping Paper made from PE-coated paper.",
-    "zh": "正方形三明治包装纸，材质为 PE 淋膜纸。"
+    "en": "Square sandwich wrapping sheets made of greaseproof paper with no film coating.",
+    "zh": "正方形三明治包装纸使用防油纸，不带淋膜。"
   },
   "draft": true,
   "featured": false,
