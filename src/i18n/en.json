@@ -1,4 +1,13 @@
 {
+  "styles.title": "Style Gallery",
+  "styles.expand": "View all styles",
+  "styles.collapse": "Show fewer styles",
+  "styles.more": "More styles",
+  "styles.printable": "These are examples of styles we have produced. We can print your artwork or logo. Screen colors are for reference. Please use a physical sample to confirm the color.",
+  "styles.existing": "These are our existing styles.",
+  "styles.contact": "Ask about custom printing",
+  "styles.close": "Close",
+  "styles.enlarge": "Enlarge {name}",
   "model.measuredFolds": "{count} pleats",
   "model.photoFolds": "{count} pleats counted in factory photos",
   "model.usualFolds": "Usually about {count} pleats",

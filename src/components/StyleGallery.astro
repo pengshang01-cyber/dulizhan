@@ -1,0 +1,141 @@
+---
+import { t, type Locale } from "../i18n/utils";
+import type { Product } from "../lib/products";
+import Button from "./Button.astro";
+import StyleTile from "./StyleTile.astro";
+
+interface Props {
+  gallery: NonNullable<Product["data"]["styleGallery"]>;
+  locale: Locale;
+  quoteHref: string;
+}
+const { gallery, locale, quoteHref } = Astro.props;
+const first = gallery.styles.slice(0, 8);
+const extra = gallery.styles.slice(8);
+const grid = "grid grid-cols-3 gap-x-3 gap-y-5 sm:gap-x-5 md:grid-cols-4";
+---
+
+<product-styles
+  role="region"
+  class="mt-14 block border-t border-line pt-8 sm:mt-16"
+  aria-labelledby="style-gallery-title"
+>
+  <h2
+    id="style-gallery-title"
+    class="mb-6 scroll-mt-24 font-display text-3xl sm:text-4xl"
+  >
+    {t("styles.title", locale)}
+  </h2>
+  <ul class={grid}>
+    {first.map((style) => (
+      <StyleTile style={style} locale={locale} />
+    ))}
+  </ul>
+  {extra.length > 0 && (
+    <details class="more mt-6">
+      <summary class="w-fit cursor-pointer rounded-control border border-line bg-white px-4 py-2.5 text-sm font-semibold text-copper-dark focus-visible:outline-2">
+        <span class="open-label">{t("styles.expand", locale)}</span>
+        <span class="close-label">{t("styles.collapse", locale)}</span>
+      </summary>
+      <ul class={grid + " mt-5"}>
+        {extra.map((style) => (
+          <StyleTile style={style} locale={locale} />
+        ))}
+      </ul>
+    </details>
+  )}
+  <div class="mt-7 flex flex-wrap items-center gap-4 border-t border-line pt-5">
+    <p class="max-w-prose text-sm leading-relaxed text-ink-soft">
+      {t(gallery.printable ? "styles.printable" : "styles.existing", locale)}
+    </p>
+    {gallery.printable && (
+      <Button variant="secondary" href={quoteHref} data-style-contact>
+        {t("styles.contact", locale)}
+      </Button>
+    )}
+  </div>
+  <dialog
+    aria-labelledby="style-lightbox-caption"
+    class="m-auto max-h-[94dvh] w-[min(92vw,46rem)] overflow-auto rounded-panel border border-line bg-white p-3 text-ink shadow-xl backdrop:bg-black/55"
+  >
+    <div class="mb-2 flex items-center justify-between gap-3">
+      <p id="style-lightbox-caption" class="pl-2 font-semibold"></p>
+      <form method="dialog">
+        <button
+          class="min-h-11 rounded-control border border-line px-3 text-sm"
+          autofocus
+        >
+          {t("styles.close", locale)}
+        </button>
+      </form>
+    </div>
+    <img
+      class="mx-auto max-h-[74dvh] w-full object-contain"
+      alt=""
+      width="1200"
+      height="1200"
+      data-enlarged-style
+    />
+  </dialog>
+</product-styles>
+<style>
+  .more:not([open]) .close-label,
+  .more[open] .open-label {
+    display: none;
+  }
+</style>
+<script>
+  class ProductStyles extends HTMLElement {
+    connectedCallback() {
+      if (this.dataset.ready) return;
+      const dialog = this.querySelector("dialog");
+      if (!dialog || typeof dialog.showModal !== "function") return;
+      const large = dialog.querySelector<HTMLImageElement>(
+        "[data-enlarged-style]",
+      );
+      const caption = dialog.querySelector<HTMLElement>(
+        "#style-lightbox-caption",
+      );
+      if (!large || !caption) return;
+      this.dataset.ready = "true";
+      this.addEventListener("click", (event) => {
+        if (!(event.target instanceof Element)) return;
+        const link =
+          event.target.closest<HTMLAnchorElement>("a[data-style-name]");
+        if (
+          !link ||
+          event.ctrlKey ||
+          event.metaKey ||
+          event.shiftKey ||
+          event.altKey ||
+          event.button !== 0
+        )
+          return;
+        event.preventDefault();
+        large.src = link.href;
+        large.alt = link.dataset.styleName ?? "";
+        caption.textContent = [
+          large.alt,
+          link.dataset.stylePantone && "Pantone " + link.dataset.stylePantone,
+        ]
+          .filter(Boolean)
+          .join(" · ");
+        dialog.showModal();
+      });
+      dialog.addEventListener("click", (event) => {
+        if (event.target !== dialog) return;
+        const box = dialog.getBoundingClientRect();
+        if (
+          event.clientX < box.left ||
+          event.clientX > box.right ||
+          event.clientY < box.top ||
+          event.clientY > box.bottom
+        )
+          dialog.close();
+      });
+      dialog.addEventListener("close", () => large.removeAttribute("src"));
+    }
+  }
+  if (!customElements.get("product-styles"))
+    customElements.define("product-styles", ProductStyles);
+</script>

@@ -9,6 +9,7 @@ import Container from "../Container.astro";
 import Eyebrow from "../Eyebrow.astro";
 import InquiryForm from "../InquiryForm.astro";
 import ProductCard from "../ProductCard.astro";
+import StyleGallery from "../StyleGallery.astro";
 import ProductGallery from "../ProductGallery.astro";
 import CatalogModelViewer from "../CatalogModelViewer.astro";
 import ProductSpecTable from "../ProductSpecTable.astro";
@@ -310,6 +311,13 @@ const faqs = data.faqs.flatMap(({ q, a }) => {
       </div>
     </section>
 
+    {data.styleGallery && data.styleGallery.styles.length > 0 && (
+      <StyleGallery
+        gallery={data.styleGallery}
+        locale={locale}
+        quoteHref={quoteHref}
+      />
+    )}
     {pilot && technical && (
       <CupCustomizer spec={technical} locale={locale} entry={inquiryEntry} />
     )}

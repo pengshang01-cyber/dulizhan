@@ -1,4 +1,13 @@
 {
+  "styles.title": "款式集",
+  "styles.expand": "查看全部款式",
+  "styles.collapse": "收起款式",
+  "styles.more": "多款可选",
+  "styles.printable": "以上为已生产款式示例，可按您的图案或 Logo 定制。屏幕颜色仅供参考，以实物样品为准。",
+  "styles.existing": "以上为现有款式。",
+  "styles.contact": "咨询定制",
+  "styles.close": "关闭",
+  "styles.enlarge": "放大查看{name}",
   "model.measuredFolds": "{count} 道褶",
   "model.photoFolds": "工厂照片可数到 {count} 道褶",
   "model.usualFolds": "常用约 {count} 道褶",

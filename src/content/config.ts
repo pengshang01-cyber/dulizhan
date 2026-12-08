@@ -117,6 +117,20 @@ const products = defineCollection({
           },
           { message: "使用中特写和商业陈列各最多一张" },
         ),
+      styleGallery: z
+        .object({
+          printable: z.boolean().default(false),
+          styles: z
+            .array(
+              z.object({
+                name: z.object({ en: requiredText, zh: requiredText }),
+                image: image(),
+                pantone: z.string().trim().nullish(),
+              }),
+            )
+            .default([]),
+        })
+        .nullish(),
       material: localizedText,
       gsm: paperWeight.nullish(),
       showRoughModel: z.boolean().default(false),

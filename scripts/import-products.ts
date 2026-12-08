@@ -538,6 +538,7 @@ async function run() {
       imageAlt?: unknown;
       bakingAdvice?: unknown;
       images?: unknown[];
+      styleGallery?: { printable?: boolean; styles?: unknown[] };
     }> {
       try {
         return JSON.parse(await readFile(resolve(root, path), "utf8"));
@@ -570,12 +571,15 @@ async function run() {
     for (const entry of entries) {
       if (retired.has(entry.slug)) continue;
       const path = `src/content/products/${entry.slug}.json`;
-      const { draft, images, photoFirst, showRoughModel } =
+      const { draft, images, photoFirst, showRoughModel, styleGallery } =
         await existingContent(path);
       await json(path, {
         ...entry,
         images: images?.length ? images : entry.images,
         photoFirst,
+        styleGallery,
+        customizable:
+          styleGallery?.printable === true ? true : entry.customizable,
         showRoughModel,
         draft,
       });

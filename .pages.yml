@@ -245,6 +245,48 @@ content:
                   label: 使用中特写
                 - value: display
                   label: 商业陈列
+      - name: styleGallery
+        label: 款式集
+        description: 只登记已经整理过、能认清产品的颜色和花样。每个款式选一张图。
+        type: object
+        fields:
+          - name: printable
+            label: 材料表已确认能印刷
+            description: 核对材料与产品关联表后才打开。打开会显示咨询定制入口。
+            type: boolean
+            default: false
+          - name: styles
+            label: 款式
+            description: 按希望客户看到的顺序排列。
+            type: object
+            list: true
+            fields:
+              - name: name
+                label: 款式名称
+                description: 填写可以从图上认出来的颜色或花样。
+                type: object
+                fields:
+                  - name: en
+                    label: 英文款式名
+                    description: 英文页面显示的款式名称。
+                    type: string
+                    required: true
+                  - name: zh
+                    label: 中文款式名
+                    description: 中文页面显示的款式名称。
+                    type: string
+                    required: true
+              - name: image
+                label: 款式图
+                description: 使用核对过的正方形白底图。
+                type: image
+                required: true
+                options:
+                  media: products
+              - name: pantone
+                label: 潘通色号
+                description: 只填工厂给该款确认的色号，含纸张后缀。缺少时留空。
+                type: string
       - name: material
         label: 材质
         description: 英文必填；中文选填，留空时中文页面使用英文。

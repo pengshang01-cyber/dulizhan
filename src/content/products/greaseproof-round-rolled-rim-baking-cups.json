@@ -281,7 +281,7 @@
     { "en": "Charcoal", "zh": "炭灰色", "swatch": "#4e5556" }
   ],
   "patterns": [],
-  "customizable": "TODO_CUSTOMIZABLE",
+  "customizable": true,
   "seoTitle": {
     "en": "Greaseproof Round Rolled-Rim Baking Cups | Junbeili",
     "zh": "防油纸圆形卷口杯｜俊焙利"
@@ -291,5 +291,50 @@
     "zh": "防油纸圆形卷口杯可盛单只糕点，上沿为卷起的纸边。型号用于区分底径和高度，颜色可另拿样杯核对。"
   },
   "featured": false,
-  "order": 15
+  "order": 15,
+  "styleGallery": {
+    "printable": true,
+    "styles": [
+      {
+        "name": { "en": "White", "zh": "白色" },
+        "image": "../../assets/images/products/greaseproof-round-rolled-rim-baking-cups-m43-03-02-white.webp"
+      },
+      {
+        "name": { "en": "Natural kraft", "zh": "本色" },
+        "image": "../../assets/images/products/greaseproof-round-rolled-rim-baking-cups-m43-03-02-kraft.webp"
+      },
+      {
+        "name": { "en": "Pink", "zh": "粉色" },
+        "image": "../../assets/images/products/greaseproof-round-rolled-rim-baking-cups-m43-03-02-pink.webp"
+      },
+      {
+        "name": { "en": "Yellow-green", "zh": "黄绿色" },
+        "image": "../../assets/images/products/greaseproof-round-rolled-rim-baking-cups-m43-03-02-lemon.webp"
+      },
+      {
+        "name": { "en": "Blue-grey", "zh": "蓝灰色" },
+        "image": "../../assets/images/products/greaseproof-round-rolled-rim-baking-cups-m43-03-02-blue.webp"
+      },
+      {
+        "name": { "en": "Green", "zh": "绿色" },
+        "image": "../../assets/images/products/greaseproof-round-rolled-rim-baking-cups-m43-03-02-green.webp"
+      },
+      {
+        "name": { "en": "Orange", "zh": "橙色" },
+        "image": "../../assets/images/products/greaseproof-round-rolled-rim-baking-cups-m43-03-02-orange.webp"
+      },
+      {
+        "name": { "en": "Brown", "zh": "棕色" },
+        "image": "../../assets/images/products/greaseproof-round-rolled-rim-baking-cups-m43-03-02-brown.webp"
+      },
+      {
+        "name": { "en": "Red", "zh": "红色" },
+        "image": "../../assets/images/products/greaseproof-round-rolled-rim-baking-cups-m43-03-02-red.webp"
+      },
+      {
+        "name": { "en": "Charcoal", "zh": "炭灰色" },
+        "image": "../../assets/images/products/greaseproof-round-rolled-rim-baking-cups-m43-03-02-charcoal.webp"
+      }
+    ]
+  }
 }

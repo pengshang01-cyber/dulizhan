@@ -21,7 +21,16 @@
       "zh": "选印花时可看成形样杯，确认哪些图案会收进褶子。"
     }
   ],
+  "photoFirst": true,
   "images": [
+    {
+      "image": "../../assets/images/products/printed-cupcake-liners-style-p89.webp",
+      "alt": {
+        "en": "Printed cupcake liner with blue flowers on white",
+        "zh": "白底蓝花印花蛋糕纸托产品图"
+      },
+      "patternExample": true
+    },
     {
       "image": "../../assets/images/products/printed-cupcake-liners-01.webp",
       "alt": {
@@ -341,7 +350,7 @@
   ],
   "colors": [],
   "patterns": [{ "en": "Printed", "zh": "印花" }],
-  "customizable": "TODO_CUSTOMIZABLE",
+  "customizable": true,
   "seoTitle": {
     "en": "Printed Cupcake Liners | Junbeili",
     "zh": "印花蛋糕纸托｜俊焙利"
@@ -352,5 +361,138 @@
   },
   "featured": false,
   "order": 76,
-  "moreColorsOnRequest": true
+  "moreColorsOnRequest": true,
+  "styleGallery": {
+    "printable": true,
+    "styles": [
+      {
+        "name": { "en": "Blue flowers on white", "zh": "白底蓝花" },
+        "image": "../../assets/images/products/printed-cupcake-liners-style-p89.webp"
+      },
+      {
+        "name": { "en": "Orange butterflies", "zh": "橙色蝴蝶" },
+        "image": "../../assets/images/products/printed-cupcake-liners-style-p81.webp"
+      },
+      {
+        "name": { "en": "Aqua bow", "zh": "水蓝蝴蝶结" },
+        "image": "../../assets/images/products/printed-cupcake-liners-style-p82.webp"
+      },
+      {
+        "name": { "en": "Stars on pale yellow", "zh": "浅黄星星" },
+        "image": "../../assets/images/products/printed-cupcake-liners-style-p84.webp"
+      },
+      {
+        "name": { "en": "Bow on gold", "zh": "金底蝴蝶结" },
+        "image": "../../assets/images/products/printed-cupcake-liners-style-p85.webp"
+      },
+      {
+        "name": { "en": "Flowers on purple", "zh": "紫底小花" },
+        "image": "../../assets/images/products/printed-cupcake-liners-style-p86.webp"
+      },
+      {
+        "name": { "en": "Pale yellow florals", "zh": "淡黄花纹" },
+        "image": "../../assets/images/products/printed-cupcake-liners-style-p93.webp"
+      },
+      {
+        "name": { "en": "Red hearts on white", "zh": "白底红心" },
+        "image": "../../assets/images/products/printed-cupcake-liners-style-p96.webp"
+      },
+      {
+        "name": { "en": "Yellow square flowers", "zh": "黄色小方花" },
+        "image": "../../assets/images/products/printed-cupcake-liners-style-p97.webp"
+      },
+      {
+        "name": { "en": "Blue petals", "zh": "湖蓝花瓣" },
+        "image": "../../assets/images/products/printed-cupcake-liners-style-p63-1.webp"
+      },
+      {
+        "name": { "en": "Teal checks", "zh": "青绿方格" },
+        "image": "../../assets/images/products/printed-cupcake-liners-style-p63-2.webp"
+      },
+      {
+        "name": { "en": "White dots on sky blue", "zh": "浅蓝白点" },
+        "image": "../../assets/images/products/printed-cupcake-liners-style-p63-3.webp"
+      },
+      {
+        "name": { "en": "White daisies on teal", "zh": "青底白菊" },
+        "image": "../../assets/images/products/printed-cupcake-liners-style-p63-4.webp"
+      },
+      {
+        "name": { "en": "Aqua rosettes", "zh": "水蓝圆花" },
+        "image": "../../assets/images/products/printed-cupcake-liners-style-p63-5.webp"
+      },
+      {
+        "name": { "en": "Teal star lattice", "zh": "青色星线" },
+        "image": "../../assets/images/products/printed-cupcake-liners-style-p63-6.webp"
+      },
+      {
+        "name": { "en": "Green hearts and flowers", "zh": "绿心小花" },
+        "image": "../../assets/images/products/printed-cupcake-liners-style-p64-1.webp"
+      },
+      {
+        "name": { "en": "Apricot flower checks", "zh": "浅橙方花" },
+        "image": "../../assets/images/products/printed-cupcake-liners-style-p65-3.webp"
+      },
+      {
+        "name": { "en": "Cupcake on pink", "zh": "粉底纸杯蛋糕" },
+        "image": "../../assets/images/products/printed-cupcake-liners-style-p77-1.webp"
+      },
+      {
+        "name": { "en": "Petals on white", "zh": "白底花瓣" },
+        "image": "../../assets/images/products/printed-cupcake-liners-style-p77-2.webp"
+      },
+      {
+        "name": { "en": "Striped cupcake", "zh": "彩条纸杯蛋糕" },
+        "image": "../../assets/images/products/printed-cupcake-liners-style-p77-3.webp"
+      },
+      {
+        "name": { "en": "Daisy on green", "zh": "绿底大雏菊" },
+        "image": "../../assets/images/products/printed-cupcake-liners-style-p77-6.webp"
+      },
+      {
+        "name": { "en": "Heart lettering on pink", "zh": "粉底爱心字样" },
+        "image": "../../assets/images/products/printed-cupcake-liners-style-p77-9.webp"
+      },
+      {
+        "name": { "en": "Pink", "zh": "粉色" },
+        "image": "../../assets/images/products/printed-cupcake-liners-style-p26.webp"
+      },
+      {
+        "name": { "en": "Coral red", "zh": "珊瑚红" },
+        "image": "../../assets/images/products/printed-cupcake-liners-style-p27.webp"
+      },
+      {
+        "name": { "en": "Lemon yellow", "zh": "柠檬黄" },
+        "image": "../../assets/images/products/printed-cupcake-liners-style-p28.webp"
+      },
+      {
+        "name": { "en": "Raspberry", "zh": "玫红" },
+        "image": "../../assets/images/products/printed-cupcake-liners-style-p29.webp"
+      },
+      {
+        "name": { "en": "Grass green", "zh": "草绿" },
+        "image": "../../assets/images/products/printed-cupcake-liners-style-p30.webp"
+      },
+      {
+        "name": { "en": "Orange", "zh": "橙色" },
+        "image": "../../assets/images/products/printed-cupcake-liners-style-p31.webp"
+      },
+      {
+        "name": { "en": "Blue", "zh": "蓝色" },
+        "image": "../../assets/images/products/printed-cupcake-liners-style-p32.webp"
+      },
+      {
+        "name": { "en": "Dark brown", "zh": "深棕色" },
+        "image": "../../assets/images/products/printed-cupcake-liners-style-p33.webp"
+      },
+      {
+        "name": { "en": "Black", "zh": "黑色" },
+        "image": "../../assets/images/products/printed-cupcake-liners-style-p34.webp"
+      },
+      {
+        "name": { "en": "Violet", "zh": "紫色" },
+        "image": "../../assets/images/products/printed-cupcake-liners-style-p35.webp"
+      }
+    ]
+  }
 }

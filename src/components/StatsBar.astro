@@ -26,7 +26,12 @@ const figures = stats
     class="border-y border-line bg-white"
   >
     <Container>
-      <dl class="stats-grid grid grid-cols-2 lg:grid-cols-4">
+      <dl
+        class:list={[
+          "stats-grid grid grid-cols-2",
+          figures.length === 3 ? "lg:grid-cols-3" : "lg:grid-cols-4",
+        ]}
+      >
         {figures.map(({ value, label }) => (
           <div class="flex min-w-0 flex-col justify-center gap-3 px-3 py-7 text-center sm:px-6 sm:py-9">
             <dt class="order-2 text-[0.625rem] leading-relaxed font-bold tracking-[0.12em] text-ink-soft uppercase sm:text-[0.6875rem]">
