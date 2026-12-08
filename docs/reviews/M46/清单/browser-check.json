@@ -1,8 +1,11 @@
 {
   "base": "https://m46-style-gallery-dulizhan.pengshang01.workers.dev",
+  "checkedImagesCommit": "e52c6e3e0eaa97762d31550cab855c54fd782bac",
   "checks": [
     {
       "page": "/zh/products/cupcake-liners/printed-cupcake-liners/",
+      "publishedImageIdsVerified": 32,
+      "heroMatchesFirstStyle": true,
       "lang": "zh",
       "device": "desktop",
       "cols": 4,
@@ -14,6 +17,8 @@
     },
     {
       "page": "/zh/products/rolled-rim-baking-cups/greaseproof-round-rolled-rim-baking-cups/",
+      "publishedImageIdsVerified": 10,
+      "heroMatchesFirstStyle": true,
       "lang": "zh",
       "device": "desktop",
       "cols": 4,
@@ -25,6 +30,8 @@
     },
     {
       "page": "/zh/products/rolled-rim-baking-cups/single-sided-gold-round-rolled-rim-cups/",
+      "publishedImageIdsVerified": 8,
+      "heroMatchesFirstStyle": true,
       "lang": "zh",
       "device": "desktop",
       "cols": 4,
@@ -36,6 +43,8 @@
     },
     {
       "page": "/products/cupcake-liners/printed-cupcake-liners/",
+      "publishedImageIdsVerified": 32,
+      "heroMatchesFirstStyle": true,
       "lang": "en",
       "device": "desktop",
       "cols": 4,
@@ -47,6 +56,8 @@
     },
     {
       "page": "/products/rolled-rim-baking-cups/greaseproof-round-rolled-rim-baking-cups/",
+      "publishedImageIdsVerified": 10,
+      "heroMatchesFirstStyle": true,
       "lang": "en",
       "device": "desktop",
       "cols": 4,
@@ -58,6 +69,8 @@
     },
     {
       "page": "/products/rolled-rim-baking-cups/single-sided-gold-round-rolled-rim-cups/",
+      "publishedImageIdsVerified": 8,
+      "heroMatchesFirstStyle": true,
       "lang": "en",
       "device": "desktop",
       "cols": 4,
@@ -69,6 +82,8 @@
     },
     {
       "page": "/zh/products/cupcake-liners/printed-cupcake-liners/",
+      "publishedImageIdsVerified": 32,
+      "heroMatchesFirstStyle": true,
       "lang": "zh",
       "device": "mobile",
       "cols": 3,
@@ -80,6 +95,8 @@
     },
     {
       "page": "/zh/products/rolled-rim-baking-cups/greaseproof-round-rolled-rim-baking-cups/",
+      "publishedImageIdsVerified": 10,
+      "heroMatchesFirstStyle": true,
       "lang": "zh",
       "device": "mobile",
       "cols": 3,
@@ -91,6 +108,8 @@
     },
     {
       "page": "/zh/products/rolled-rim-baking-cups/single-sided-gold-round-rolled-rim-cups/",
+      "publishedImageIdsVerified": 8,
+      "heroMatchesFirstStyle": true,
       "lang": "zh",
       "device": "mobile",
       "cols": 3,
@@ -102,6 +121,8 @@
     },
     {
       "page": "/products/cupcake-liners/printed-cupcake-liners/",
+      "publishedImageIdsVerified": 32,
+      "heroMatchesFirstStyle": true,
       "lang": "en",
       "device": "mobile",
       "cols": 3,
@@ -113,6 +134,8 @@
     },
     {
       "page": "/products/rolled-rim-baking-cups/greaseproof-round-rolled-rim-baking-cups/",
+      "publishedImageIdsVerified": 10,
+      "heroMatchesFirstStyle": true,
       "lang": "en",
       "device": "mobile",
       "cols": 3,
@@ -124,6 +147,8 @@
     },
     {
       "page": "/products/rolled-rim-baking-cups/single-sided-gold-round-rolled-rim-cups/",
+      "publishedImageIdsVerified": 8,
+      "heroMatchesFirstStyle": true,
       "lang": "en",
       "device": "mobile",
       "cols": 3,
