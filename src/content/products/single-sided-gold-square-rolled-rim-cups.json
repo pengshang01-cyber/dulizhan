@@ -30,6 +30,13 @@
   ],
   "images": [
     {
+      "image": "../../assets/images/products/single-sided-gold-square-rolled-rim-cups-m49-304-15.webp",
+      "alt": {
+        "en": "Single-Sided Gold Square Rolled-Rim Cups — Fine sprigs on white",
+        "zh": "单面金正方形卷口杯产品图，白底细花"
+      }
+    },
+    {
       "image": "../../assets/images/products/single-sided-gold-square-rolled-rim-cups-m15-photo.webp",
       "alt": {
         "en": "Single-Sided Gold Square Rolled-Rim Cups in size 65×65×35 mm",
@@ -142,5 +149,143 @@
     "zh": "单面金正方形卷口杯的金色内面围住单份方块甜点。外壁颜色可另选，卷口转角处的外沿决定了装盒时的占位。"
   },
   "featured": false,
-  "order": 19
+  "order": 19,
+  "styleGallery": {
+    "printable": true,
+    "styles": [
+      {
+        "image": "../../assets/images/products/single-sided-gold-square-rolled-rim-cups-m49-304-15.webp",
+        "name": {
+          "en": "Fine sprigs on white",
+          "zh": "白底细花"
+        }
+      },
+      {
+        "image": "../../assets/images/products/single-sided-gold-square-rolled-rim-cups-m49-304-01.webp",
+        "name": {
+          "en": "Purple-red floral",
+          "zh": "紫红花形印花"
+        }
+      },
+      {
+        "image": "../../assets/images/products/single-sided-gold-square-rolled-rim-cups-m49-304-02.webp",
+        "name": {
+          "en": "Orange and blue floral",
+          "zh": "橙蓝花纹"
+        }
+      },
+      {
+        "image": "../../assets/images/products/single-sided-gold-square-rolled-rim-cups-m49-304-03.webp",
+        "name": {
+          "en": "Green and orange leaves",
+          "zh": "绿橙叶纹"
+        }
+      },
+      {
+        "image": "../../assets/images/products/single-sided-gold-square-rolled-rim-cups-m49-304-04.webp",
+        "name": {
+          "en": "Purple and orange flowers",
+          "zh": "紫橙花朵"
+        }
+      },
+      {
+        "image": "../../assets/images/products/single-sided-gold-square-rolled-rim-cups-m49-304-05.webp",
+        "name": {
+          "en": "Blue-green geometric flowers",
+          "zh": "蓝绿几何花"
+        }
+      },
+      {
+        "image": "../../assets/images/products/single-sided-gold-square-rolled-rim-cups-m49-304-06.webp",
+        "name": {
+          "en": "Blue and yellow rays",
+          "zh": "蓝黄放射花"
+        }
+      },
+      {
+        "image": "../../assets/images/products/single-sided-gold-square-rolled-rim-cups-m49-304-07.webp",
+        "name": {
+          "en": "Red and green flowers",
+          "zh": "红绿花纹"
+        }
+      },
+      {
+        "image": "../../assets/images/products/single-sided-gold-square-rolled-rim-cups-m49-304-08.webp",
+        "name": {
+          "en": "Purple and blue rosettes",
+          "zh": "紫蓝圆花"
+        }
+      },
+      {
+        "image": "../../assets/images/products/single-sided-gold-square-rolled-rim-cups-m49-304-09.webp",
+        "name": {
+          "en": "Teal geometric floral",
+          "zh": "青红几何花"
+        }
+      },
+      {
+        "image": "../../assets/images/products/single-sided-gold-square-rolled-rim-cups-m49-304-10.webp",
+        "name": {
+          "en": "Gold flowers on black",
+          "zh": "黑底金色花纹"
+        }
+      },
+      {
+        "image": "../../assets/images/products/single-sided-gold-square-rolled-rim-cups-m49-304-11.webp",
+        "name": {
+          "en": "Brown gingham",
+          "zh": "棕色格纹"
+        }
+      },
+      {
+        "image": "../../assets/images/products/single-sided-gold-square-rolled-rim-cups-m49-304-12.webp",
+        "name": {
+          "en": "Tiny multicolour flowers",
+          "zh": "浅底彩色花纹（细花）"
+        }
+      },
+      {
+        "image": "../../assets/images/products/single-sided-gold-square-rolled-rim-cups-m49-304-13.webp",
+        "name": {
+          "en": "Large pastel floral",
+          "zh": "浅底彩色花纹（大花）"
+        }
+      },
+      {
+        "image": "../../assets/images/products/single-sided-gold-square-rolled-rim-cups-m49-304-14.webp",
+        "name": {
+          "en": "Aqua checks",
+          "zh": "浅青格纹"
+        }
+      },
+      {
+        "image": "../../assets/images/products/single-sided-gold-square-rolled-rim-cups-m49-304-16.webp",
+        "name": {
+          "en": "Orange flower emblem",
+          "zh": "橙色花朵"
+        }
+      },
+      {
+        "image": "../../assets/images/products/single-sided-gold-square-rolled-rim-cups-m49-304-17.webp",
+        "name": {
+          "en": "Orange geometry",
+          "zh": "金橙色几何花"
+        }
+      },
+      {
+        "image": "../../assets/images/products/single-sided-gold-square-rolled-rim-cups-m49-304-18.webp",
+        "name": {
+          "en": "Dessert illustration on yellow",
+          "zh": "黄底甜点图案"
+        }
+      },
+      {
+        "image": "../../assets/images/products/single-sided-gold-square-rolled-rim-cups-m49-304-19.webp",
+        "name": {
+          "en": "Grey geometric floral",
+          "zh": "灰色几何花"
+        }
+      }
+    ]
+  }
 }

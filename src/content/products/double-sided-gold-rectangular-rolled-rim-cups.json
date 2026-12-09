@@ -151,5 +151,31 @@
     "zh": "双面金长方形卷口杯可盛小条蛋糕或条状点心，开口四周有卷边。杯内和杯外都能看到金色。"
   },
   "featured": false,
-  "order": 24
+  "order": 24,
+  "styleGallery": {
+    "printable": false,
+    "styles": [
+      {
+        "image": "../../assets/images/products/double-sided-gold-rectangular-rolled-rim-cups-m43-03-11-gold.webp",
+        "name": {
+          "en": "Gold",
+          "zh": "金色"
+        }
+      },
+      {
+        "image": "../../assets/images/products/double-sided-gold-rectangular-rolled-rim-cups-m43-03-11-champagne.webp",
+        "name": {
+          "en": "Champagne",
+          "zh": "香槟色"
+        }
+      },
+      {
+        "image": "../../assets/images/products/double-sided-gold-rectangular-rolled-rim-cups-m43-03-11-silver.webp",
+        "name": {
+          "en": "Silver",
+          "zh": "银色"
+        }
+      }
+    ]
+  }
 }

@@ -132,5 +132,123 @@
     "zh": "PET 淋膜正方形卷口杯的四条直壁在转角处折合。若甜点要配盖展示，选型时需同时核对杯口和杯底。"
   },
   "featured": false,
-  "order": 17
+  "order": 17,
+  "styleGallery": {
+    "printable": true,
+    "styles": [
+      {
+        "image": "../../assets/images/products/pet-coated-square-rolled-rim-cups-whitesquare.webp",
+        "name": {
+          "en": "White",
+          "zh": "素白"
+        },
+        "pantone": "Opaque White"
+      },
+      {
+        "image": "../../assets/images/products/pet-coated-square-rolled-rim-cups-kraftsquare.webp",
+        "name": {
+          "en": "Natural kraft",
+          "zh": "本色"
+        },
+        "pantone": "2309U"
+      },
+      {
+        "image": "../../assets/images/products/pet-coated-square-rolled-rim-cups-lidsquare.webp",
+        "name": {
+          "en": "Natural kraft with clear lid",
+          "zh": "本色带透明盖"
+        }
+      },
+      {
+        "image": "../../assets/images/products/pet-coated-square-rolled-rim-cups-m49-302-04.webp",
+        "name": {
+          "en": "Green gingham",
+          "zh": "绿白格"
+        }
+      },
+      {
+        "image": "../../assets/images/products/pet-coated-square-rolled-rim-cups-m49-302-05.webp",
+        "name": {
+          "en": "Pink gingham",
+          "zh": "粉白格"
+        }
+      },
+      {
+        "image": "../../assets/images/products/pet-coated-square-rolled-rim-cups-m49-302-06.webp",
+        "name": {
+          "en": "Yellow gingham",
+          "zh": "黄白格"
+        }
+      },
+      {
+        "image": "../../assets/images/products/pet-coated-square-rolled-rim-cups-m49-302-07.webp",
+        "name": {
+          "en": "Blue",
+          "zh": "蓝色"
+        },
+        "pantone": "283U"
+      },
+      {
+        "image": "../../assets/images/products/pet-coated-square-rolled-rim-cups-m49-302-08.webp",
+        "name": {
+          "en": "Green",
+          "zh": "绿色"
+        },
+        "pantone": "2422U"
+      },
+      {
+        "image": "../../assets/images/products/pet-coated-square-rolled-rim-cups-m49-302-09.webp",
+        "name": {
+          "en": "Orange",
+          "zh": "橙色"
+        },
+        "pantone": "149U"
+      },
+      {
+        "image": "../../assets/images/products/pet-coated-square-rolled-rim-cups-m49-302-10.webp",
+        "name": {
+          "en": "Pale pink",
+          "zh": "淡粉色"
+        }
+      },
+      {
+        "image": "../../assets/images/products/pet-coated-square-rolled-rim-cups-m49-302-11.webp",
+        "name": {
+          "en": "Mint green",
+          "zh": "薄荷绿"
+        },
+        "pantone": "572U"
+      },
+      {
+        "image": "../../assets/images/products/pet-coated-square-rolled-rim-cups-m49-302-12.webp",
+        "name": {
+          "en": "Magenta",
+          "zh": "玫红"
+        }
+      },
+      {
+        "image": "../../assets/images/products/pet-coated-square-rolled-rim-cups-m49-302-13.webp",
+        "name": {
+          "en": "Red",
+          "zh": "红色"
+        },
+        "pantone": "RED 032U"
+      },
+      {
+        "image": "../../assets/images/products/pet-coated-square-rolled-rim-cups-m49-302-14.webp",
+        "name": {
+          "en": "Yellow",
+          "zh": "黄色"
+        },
+        "pantone": "101U"
+      },
+      {
+        "image": "../../assets/images/products/pet-coated-square-rolled-rim-cups-m49-302-15.webp",
+        "name": {
+          "en": "Pink and blue gradient",
+          "zh": "粉蓝渐变"
+        }
+      }
+    ]
+  }
 }

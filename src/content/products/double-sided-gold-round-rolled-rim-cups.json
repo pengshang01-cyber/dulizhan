@@ -207,5 +207,45 @@
     "zh": "圆形卷口杯内外都要金色时，可选这款双面金杯。选型号时可对照规格表中的底径和高度，配合实际糕点大小。"
   },
   "featured": false,
-  "order": 28
+  "order": 28,
+  "styleGallery": {
+    "printable": false,
+    "styles": [
+      {
+        "image": "../../assets/images/products/double-sided-gold-round-rolled-rim-cups-m43-03-15-gold.webp",
+        "name": {
+          "en": "Gold",
+          "zh": "金色"
+        }
+      },
+      {
+        "image": "../../assets/images/products/double-sided-gold-round-rolled-rim-cups-m43-03-15-redfoil.webp",
+        "name": {
+          "en": "Metallic red",
+          "zh": "金属红"
+        }
+      },
+      {
+        "image": "../../assets/images/products/double-sided-gold-round-rolled-rim-cups-m43-03-15-rose.webp",
+        "name": {
+          "en": "Metallic rose",
+          "zh": "金属玫红"
+        }
+      },
+      {
+        "image": "../../assets/images/products/double-sided-gold-round-rolled-rim-cups-m43-03-15-champagne.webp",
+        "name": {
+          "en": "Champagne",
+          "zh": "香槟色"
+        }
+      },
+      {
+        "image": "../../assets/images/products/double-sided-gold-round-rolled-rim-cups-m43-03-15-silver.webp",
+        "name": {
+          "en": "Silver",
+          "zh": "银色"
+        }
+      }
+    ]
+  }
 }

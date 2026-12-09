@@ -124,5 +124,68 @@
     "zh": "PET 淋膜长方形卷口杯的直边和转角折面适合长方形糕点。可用杯底长边配点心，拿较宽的卷口配外盒。"
   },
   "featured": false,
-  "order": 21
+  "order": 21,
+  "styleGallery": {
+    "printable": true,
+    "styles": [
+      {
+        "image": "../../assets/images/products/pet-coated-rectangular-rolled-rim-cups-pinkrect.webp",
+        "name": {
+          "en": "Pink on white paper",
+          "zh": "白纸印粉色"
+        }
+      },
+      {
+        "image": "../../assets/images/products/pet-coated-rectangular-rolled-rim-cups-m49-303-02.webp",
+        "name": {
+          "en": "White",
+          "zh": "白色"
+        },
+        "pantone": "Opaque White"
+      },
+      {
+        "image": "../../assets/images/products/pet-coated-rectangular-rolled-rim-cups-m49-303-03.webp",
+        "name": {
+          "en": "Natural kraft",
+          "zh": "本色"
+        },
+        "pantone": "2309U"
+      },
+      {
+        "image": "../../assets/images/products/pet-coated-rectangular-rolled-rim-cups-m49-303-04.webp",
+        "name": {
+          "en": "Pink and blue gradient",
+          "zh": "粉蓝渐变"
+        }
+      },
+      {
+        "image": "../../assets/images/products/pet-coated-rectangular-rolled-rim-cups-m49-303-05.webp",
+        "name": {
+          "en": "Purple gingham",
+          "zh": "紫白格"
+        }
+      },
+      {
+        "image": "../../assets/images/products/pet-coated-rectangular-rolled-rim-cups-m49-303-06.webp",
+        "name": {
+          "en": "Red gingham",
+          "zh": "红白格"
+        }
+      },
+      {
+        "image": "../../assets/images/products/pet-coated-rectangular-rolled-rim-cups-m49-303-07.webp",
+        "name": {
+          "en": "Yellow gingham",
+          "zh": "黄白格"
+        }
+      },
+      {
+        "image": "../../assets/images/products/pet-coated-rectangular-rolled-rim-cups-m49-303-08.webp",
+        "name": {
+          "en": "Pink gingham",
+          "zh": "粉白格"
+        }
+      }
+    ]
+  }
 }
