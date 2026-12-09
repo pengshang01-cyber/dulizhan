@@ -112,5 +112,24 @@
   },
   "featured": false,
   "order": 46,
-  "moreColorsOnRequest": true
+  "moreColorsOnRequest": true,
+  "styleGallery": {
+    "printable": true,
+    "styles": [
+      {
+        "image": "../../assets/images/products/kraft-look-molded-baking-cups-m43-05-04-kraft.webp",
+        "name": {
+          "en": "Natural kraft",
+          "zh": "本色"
+        }
+      },
+      {
+        "image": "../../assets/images/products/kraft-look-molded-baking-cups-m43-05-04-bakery.webp",
+        "name": {
+          "en": "Bakery motifs",
+          "zh": "烘焙图案"
+        }
+      }
+    ]
+  }
 }

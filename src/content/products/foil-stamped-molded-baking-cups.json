@@ -98,5 +98,367 @@
   },
   "featured": false,
   "order": 119,
-  "moreColorsOnRequest": true
+  "moreColorsOnRequest": true,
+  "styleGallery": {
+    "printable": true,
+    "styles": [
+      {
+        "image": "../../assets/images/products/foil-stamped-molded-baking-cups-m43-05-08-goldprint.webp",
+        "name": {
+          "en": "Colourful hearts with gold",
+          "zh": "金色彩心"
+        }
+      },
+      {
+        "image": "../../assets/images/products/foil-stamped-molded-baking-cups-m49-414-02.webp",
+        "name": {
+          "en": "Gold dots on purple",
+          "zh": "紫底金点"
+        }
+      },
+      {
+        "image": "../../assets/images/products/foil-stamped-molded-baking-cups-m49-414-03.webp",
+        "name": {
+          "en": "Gold dots on green",
+          "zh": "绿底金点"
+        }
+      },
+      {
+        "image": "../../assets/images/products/foil-stamped-molded-baking-cups-m49-414-04.webp",
+        "name": {
+          "en": "Gold dots on pink",
+          "zh": "粉底金点"
+        }
+      },
+      {
+        "image": "../../assets/images/products/foil-stamped-molded-baking-cups-m49-414-05.webp",
+        "name": {
+          "en": "Gold dots on blue",
+          "zh": "蓝底金点"
+        }
+      },
+      {
+        "image": "../../assets/images/products/foil-stamped-molded-baking-cups-m49-414-06.webp",
+        "name": {
+          "en": "Gold lettering on green",
+          "zh": "绿底金字"
+        }
+      },
+      {
+        "image": "../../assets/images/products/foil-stamped-molded-baking-cups-m49-414-07.webp",
+        "name": {
+          "en": "Gold lettering on purple",
+          "zh": "紫底金字"
+        }
+      },
+      {
+        "image": "../../assets/images/products/foil-stamped-molded-baking-cups-m49-414-08.webp",
+        "name": {
+          "en": "Gold lettering on pink",
+          "zh": "粉底金字"
+        }
+      },
+      {
+        "image": "../../assets/images/products/foil-stamped-molded-baking-cups-m49-414-09.webp",
+        "name": {
+          "en": "Gold lettering on yellow",
+          "zh": "黄底金字"
+        }
+      },
+      {
+        "image": "../../assets/images/products/foil-stamped-molded-baking-cups-m49-414-10.webp",
+        "name": {
+          "en": "Gold branches on white",
+          "zh": "白底金色枝叶"
+        }
+      },
+      {
+        "image": "../../assets/images/products/foil-stamped-molded-baking-cups-m49-414-11.webp",
+        "name": {
+          "en": "Pale stripes on white",
+          "zh": "白底浅色条纹"
+        }
+      },
+      {
+        "image": "../../assets/images/products/foil-stamped-molded-baking-cups-m49-414-12.webp",
+        "name": {
+          "en": "Light vertical stripes",
+          "zh": "浅色竖纹"
+        }
+      },
+      {
+        "image": "../../assets/images/products/foil-stamped-molded-baking-cups-m49-414-13.webp",
+        "name": {
+          "en": "Flowers with a gold edge",
+          "zh": "彩色碎花金边"
+        }
+      },
+      {
+        "image": "../../assets/images/products/foil-stamped-molded-baking-cups-m49-414-14.webp",
+        "name": {
+          "en": "Bunny ears on white",
+          "zh": "白底兔耳图案"
+        }
+      },
+      {
+        "image": "../../assets/images/products/foil-stamped-molded-baking-cups-m49-414-15.webp",
+        "name": {
+          "en": "Black linework on kraft",
+          "zh": "牛皮色黑线印花"
+        }
+      },
+      {
+        "image": "../../assets/images/products/foil-stamped-molded-baking-cups-m49-414-16.webp",
+        "name": {
+          "en": "Gold desserts on white",
+          "zh": "白底金色甜点图案"
+        }
+      },
+      {
+        "image": "../../assets/images/products/foil-stamped-molded-baking-cups-m49-414-17.webp",
+        "name": {
+          "en": "White and gold stripes",
+          "zh": "白金竖条"
+        }
+      },
+      {
+        "image": "../../assets/images/products/foil-stamped-molded-baking-cups-m49-414-18.webp",
+        "name": {
+          "en": "Gold dots on white",
+          "zh": "白底金色波点"
+        }
+      },
+      {
+        "image": "../../assets/images/products/foil-stamped-molded-baking-cups-m49-414-19.webp",
+        "name": {
+          "en": "Gold birthday lettering",
+          "zh": "白底金色生日字样"
+        }
+      },
+      {
+        "image": "../../assets/images/products/foil-stamped-molded-baking-cups-m49-414-20.webp",
+        "name": {
+          "en": "Gold hearts on white",
+          "zh": "白底金色爱心"
+        }
+      },
+      {
+        "image": "../../assets/images/products/foil-stamped-molded-baking-cups-m49-414-21.webp",
+        "name": {
+          "en": "Gold zigzags on white",
+          "zh": "白底金色折线"
+        }
+      },
+      {
+        "image": "../../assets/images/products/foil-stamped-molded-baking-cups-m49-414-22.webp",
+        "name": {
+          "en": "Bakery script on pale yellow",
+          "zh": "浅黄底烘焙字样"
+        }
+      },
+      {
+        "image": "../../assets/images/products/foil-stamped-molded-baking-cups-m49-414-23.webp",
+        "name": {
+          "en": "Small motifs on pale yellow",
+          "zh": "浅黄底小图案"
+        }
+      },
+      {
+        "image": "../../assets/images/products/foil-stamped-molded-baking-cups-m49-414-24.webp",
+        "name": {
+          "en": "Colourful zigzags",
+          "zh": "彩色折纹"
+        }
+      },
+      {
+        "image": "../../assets/images/products/foil-stamped-molded-baking-cups-m49-414-25.webp",
+        "name": {
+          "en": "Multicolour tulips",
+          "zh": "彩色郁金香印花"
+        }
+      },
+      {
+        "image": "../../assets/images/products/foil-stamped-molded-baking-cups-m49-414-26.webp",
+        "name": {
+          "en": "Pink hearts",
+          "zh": "粉色心形"
+        }
+      },
+      {
+        "image": "../../assets/images/products/foil-stamped-molded-baking-cups-m49-414-27.webp",
+        "name": {
+          "en": "Purple hearts",
+          "zh": "紫色心形"
+        }
+      },
+      {
+        "image": "../../assets/images/products/foil-stamped-molded-baking-cups-m49-414-28.webp",
+        "name": {
+          "en": "Butterfly wreath on white",
+          "zh": "白底蝴蝶花环"
+        }
+      },
+      {
+        "image": "../../assets/images/products/foil-stamped-molded-baking-cups-m49-414-29.webp",
+        "name": {
+          "en": "Dense floral",
+          "zh": "繁花图案"
+        }
+      },
+      {
+        "image": "../../assets/images/products/foil-stamped-molded-baking-cups-m49-414-30.webp",
+        "name": {
+          "en": "Blue-green with gold detailing",
+          "zh": "蓝绿渐变金纹"
+        }
+      },
+      {
+        "image": "../../assets/images/products/foil-stamped-molded-baking-cups-m49-414-31.webp",
+        "name": {
+          "en": "Peach gradient with gold",
+          "zh": "橙粉渐变金纹"
+        }
+      },
+      {
+        "image": "../../assets/images/products/foil-stamped-molded-baking-cups-m49-414-32.webp",
+        "name": {
+          "en": "Daisies on white",
+          "zh": "白底雏菊"
+        }
+      },
+      {
+        "image": "../../assets/images/products/foil-stamped-molded-baking-cups-m49-414-33.webp",
+        "name": {
+          "en": "Pale yellow sprigs",
+          "zh": "淡黄碎花"
+        }
+      },
+      {
+        "image": "../../assets/images/products/foil-stamped-molded-baking-cups-m49-414-34.webp",
+        "name": {
+          "en": "Flowers and lettering",
+          "zh": "彩色小花字样"
+        }
+      },
+      {
+        "image": "../../assets/images/products/foil-stamped-molded-baking-cups-m49-414-35.webp",
+        "name": {
+          "en": "Colour lettering on yellow",
+          "zh": "黄底彩色字样"
+        }
+      },
+      {
+        "image": "../../assets/images/products/foil-stamped-molded-baking-cups-m49-414-36.webp",
+        "name": {
+          "en": "Sunflowers on pale yellow",
+          "zh": "淡黄向日葵"
+        }
+      },
+      {
+        "image": "../../assets/images/products/foil-stamped-molded-baking-cups-m49-414-37.webp",
+        "name": {
+          "en": "Sunflowers on white",
+          "zh": "白底向日葵"
+        }
+      },
+      {
+        "image": "../../assets/images/products/foil-stamped-molded-baking-cups-m49-414-38.webp",
+        "name": {
+          "en": "Swans on pink",
+          "zh": "粉底天鹅"
+        }
+      },
+      {
+        "image": "../../assets/images/products/foil-stamped-molded-baking-cups-m49-414-39.webp",
+        "name": {
+          "en": "Pink heart motifs",
+          "zh": "粉色心形"
+        }
+      },
+      {
+        "image": "../../assets/images/products/foil-stamped-molded-baking-cups-m49-414-40.webp",
+        "name": {
+          "en": "Small blue flowers",
+          "zh": "蓝色小花"
+        }
+      },
+      {
+        "image": "../../assets/images/products/foil-stamped-molded-baking-cups-m49-414-41.webp",
+        "name": {
+          "en": "Yellow blossoms on white",
+          "zh": "白底黄色小花"
+        }
+      },
+      {
+        "image": "../../assets/images/products/foil-stamped-molded-baking-cups-m49-414-42.webp",
+        "name": {
+          "en": "Red double-happiness print",
+          "zh": "红色双喜字"
+        }
+      },
+      {
+        "image": "../../assets/images/products/foil-stamped-molded-baking-cups-m49-414-43.webp",
+        "name": {
+          "en": "Gold medallions on red",
+          "zh": "红底圆形金字"
+        }
+      },
+      {
+        "image": "../../assets/images/products/foil-stamped-molded-baking-cups-m49-414-44.webp",
+        "name": {
+          "en": "Gold wreath on white",
+          "zh": "白底金色花环"
+        }
+      },
+      {
+        "image": "../../assets/images/products/foil-stamped-molded-baking-cups-m49-414-45.webp",
+        "name": {
+          "en": "Gold stars on white",
+          "zh": "白底金星"
+        }
+      },
+      {
+        "image": "../../assets/images/products/foil-stamped-molded-baking-cups-m49-414-47.webp",
+        "name": {
+          "en": "Green plaid",
+          "zh": "绿色格纹"
+        }
+      },
+      {
+        "image": "../../assets/images/products/foil-stamped-molded-baking-cups-m49-414-48.webp",
+        "name": {
+          "en": "Birthday lettering on pink",
+          "zh": "粉色生日字样"
+        }
+      },
+      {
+        "image": "../../assets/images/products/foil-stamped-molded-baking-cups-m49-414-49.webp",
+        "name": {
+          "en": "Pink checks",
+          "zh": "粉色格纹"
+        }
+      },
+      {
+        "image": "../../assets/images/products/foil-stamped-molded-baking-cups-m49-414-50.webp",
+        "name": {
+          "en": "Blue checks",
+          "zh": "蓝色格纹"
+        }
+      },
+      {
+        "image": "../../assets/images/products/foil-stamped-molded-baking-cups-m49-414-52.webp",
+        "name": {
+          "en": "Small motifs on white",
+          "zh": "白底小图案"
+        }
+      },
+      {
+        "image": "../../assets/images/products/foil-stamped-molded-baking-cups-m49-414-54.webp",
+        "name": {
+          "en": "Gold floral frame on aqua",
+          "zh": "蓝绿金色花框"
+        }
+      }
+    ]
+  }
 }

@@ -181,5 +181,62 @@
     "zh": "淋膜花边杯的波浪形杯口围在甜点外侧。先按杯底选规格，再核对花边最高处与盒顶的距离。"
   },
   "featured": false,
-  "order": 97
+  "order": 97,
+  "styleGallery": {
+    "printable": true,
+    "styles": [
+      {
+        "image": "../../assets/images/products/pet-coated-scalloped-rim-cups-m43-04-09-white.webp",
+        "name": {
+          "en": "White",
+          "zh": "白色"
+        },
+        "pantone": "Opaque White"
+      },
+      {
+        "image": "../../assets/images/products/pet-coated-scalloped-rim-cups-m43-04-09-kraft.webp",
+        "name": {
+          "en": "Natural kraft",
+          "zh": "本色"
+        },
+        "pantone": "2309U"
+      },
+      {
+        "image": "../../assets/images/products/pet-coated-scalloped-rim-cups-m43-04-09-brown.webp",
+        "name": {
+          "en": "Brown",
+          "zh": "棕色"
+        },
+        "pantone": "Black 5U"
+      },
+      {
+        "image": "../../assets/images/products/pet-coated-scalloped-rim-cups-m49-409-04.webp",
+        "name": {
+          "en": "Aqua gingham",
+          "zh": "青白格"
+        }
+      },
+      {
+        "image": "../../assets/images/products/pet-coated-scalloped-rim-cups-m49-409-05.webp",
+        "name": {
+          "en": "Pink gingham",
+          "zh": "粉白格"
+        }
+      },
+      {
+        "image": "../../assets/images/products/pet-coated-scalloped-rim-cups-m49-409-06.webp",
+        "name": {
+          "en": "Yellow gingham",
+          "zh": "黄白格"
+        }
+      },
+      {
+        "image": "../../assets/images/products/pet-coated-scalloped-rim-cups-m49-409-07.webp",
+        "name": {
+          "en": "Green gingham",
+          "zh": "绿白格"
+        }
+      }
+    ]
+  }
 }

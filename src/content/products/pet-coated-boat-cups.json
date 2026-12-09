@@ -280,5 +280,39 @@
   },
   "featured": false,
   "order": 56,
-  "photoFirst": true
+  "photoFirst": true,
+  "styleGallery": {
+    "printable": true,
+    "styles": [
+      {
+        "image": "../../assets/images/products/pet-coated-boat-cups-large-windmill-m32.webp",
+        "name": {
+          "en": "Large pinwheels",
+          "zh": "大风车"
+        }
+      },
+      {
+        "image": "../../assets/images/products/pet-coated-boat-cups-white-m32.webp",
+        "name": {
+          "en": "White",
+          "zh": "素白"
+        },
+        "pantone": "Opaque White"
+      },
+      {
+        "image": "../../assets/images/products/pet-coated-boat-cups-windmill-lettering-m32.webp",
+        "name": {
+          "en": "Pinwheels and lettering",
+          "zh": "风车横排字"
+        }
+      },
+      {
+        "image": "../../assets/images/products/pet-coated-boat-cups-brown-check-dots-m32.webp",
+        "name": {
+          "en": "Brown checks and dots",
+          "zh": "棕格圆点"
+        }
+      }
+    ]
+  }
 }

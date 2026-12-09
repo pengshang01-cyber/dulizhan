@@ -23,6 +23,13 @@
   ],
   "images": [
     {
+      "image": "../../assets/images/products/straw-hat-baking-cups-m49-405-01.webp",
+      "alt": {
+        "en": "Straw-Hat Baking Cups — Natural kraft",
+        "zh": "草帽纸杯产品图，本色"
+      }
+    },
+    {
       "image": "../../assets/images/products/straw-hat-baking-cups-01.webp",
       "alt": {
         "en": "Straw-Hat Baking Cups — natural-color cup with a wide ruffled rim",
@@ -118,5 +125,31 @@
     "zh": "草帽纸杯向外展开的杯沿形成帽檐状轮廓。同盘或同盒摆多只时，除了量杯底，还要给外沿留出位置。"
   },
   "featured": false,
-  "order": 100
+  "order": 100,
+  "styleGallery": {
+    "printable": true,
+    "styles": [
+      {
+        "image": "../../assets/images/products/straw-hat-baking-cups-m49-405-01.webp",
+        "name": {
+          "en": "Natural kraft",
+          "zh": "本色"
+        }
+      },
+      {
+        "image": "../../assets/images/products/straw-hat-baking-cups-m49-405-02.webp",
+        "name": {
+          "en": "Dark brown",
+          "zh": "深棕"
+        }
+      },
+      {
+        "image": "../../assets/images/products/straw-hat-baking-cups-m49-405-03.webp",
+        "name": {
+          "en": "White",
+          "zh": "白色"
+        }
+      }
+    ]
+  }
 }

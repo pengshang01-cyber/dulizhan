@@ -77,5 +77,52 @@
   "draft": false,
   "featured": false,
   "order": 120,
-  "moreColorsOnRequest": true
+  "moreColorsOnRequest": true,
+  "styleGallery": {
+    "printable": true,
+    "styles": [
+      {
+        "image": "../../assets/images/products/raised-molded-baking-cups-m43-05-09-redhearts.webp",
+        "name": {
+          "en": "Red hearts",
+          "zh": "红色爱心"
+        }
+      },
+      {
+        "image": "../../assets/images/products/raised-molded-baking-cups-m43-05-09-pinkhearts.webp",
+        "name": {
+          "en": "Pink hearts",
+          "zh": "粉色爱心"
+        }
+      },
+      {
+        "image": "../../assets/images/products/raised-molded-baking-cups-m49-415-03.webp",
+        "name": {
+          "en": "Yellow chef illustration",
+          "zh": "黄色厨师卡通"
+        }
+      },
+      {
+        "image": "../../assets/images/products/raised-molded-baking-cups-m49-415-04.webp",
+        "name": {
+          "en": "Pink chef illustration",
+          "zh": "粉色厨师卡通"
+        }
+      },
+      {
+        "image": "../../assets/images/products/raised-molded-baking-cups-m49-415-05.webp",
+        "name": {
+          "en": "Blue chef illustration",
+          "zh": "蓝色厨师卡通"
+        }
+      },
+      {
+        "image": "../../assets/images/products/raised-molded-baking-cups-m49-415-06.webp",
+        "name": {
+          "en": "Purple chef illustration",
+          "zh": "紫色厨师卡通"
+        }
+      }
+    ]
+  }
 }

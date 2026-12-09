@@ -111,5 +111,54 @@
     "zh": "火焰纸杯用向上伸出的尖边勾出糕点轮廓。可以先按陈列效果选颜色，再对照杯沿最高处核对盖内空间。"
   },
   "featured": false,
-  "order": 58
+  "order": 58,
+  "styleGallery": {
+    "printable": true,
+    "styles": [
+      {
+        "image": "../../assets/images/products/flame-paper-baking-cups-m43-04-04-white.webp",
+        "name": {
+          "en": "White",
+          "zh": "白色"
+        },
+        "pantone": "Opaque White"
+      },
+      {
+        "image": "../../assets/images/products/flame-paper-baking-cups-m43-04-04-kraft.webp",
+        "name": {
+          "en": "Natural kraft",
+          "zh": "本色"
+        },
+        "pantone": "2309U"
+      },
+      {
+        "image": "../../assets/images/products/flame-paper-baking-cups-m49-406-03.webp",
+        "name": {
+          "en": "Aqua gingham",
+          "zh": "青白格纹"
+        }
+      },
+      {
+        "image": "../../assets/images/products/flame-paper-baking-cups-m49-406-04.webp",
+        "name": {
+          "en": "Yellow gingham",
+          "zh": "黄白格纹"
+        }
+      },
+      {
+        "image": "../../assets/images/products/flame-paper-baking-cups-m49-406-05.webp",
+        "name": {
+          "en": "Green gingham",
+          "zh": "绿白格纹"
+        }
+      },
+      {
+        "image": "../../assets/images/products/flame-paper-baking-cups-m49-406-06.webp",
+        "name": {
+          "en": "Pink gingham",
+          "zh": "粉白格纹"
+        }
+      }
+    ]
+  }
 }

@@ -130,5 +130,171 @@
   },
   "featured": false,
   "order": 45,
-  "moreColorsOnRequest": true
+  "moreColorsOnRequest": true,
+  "styleGallery": {
+    "printable": true,
+    "styles": [
+      {
+        "image": "../../assets/images/products/plain-molded-baking-cups-m43-05-03-animals.webp",
+        "name": {
+          "en": "Colourful animals",
+          "zh": "彩色小动物"
+        }
+      },
+      {
+        "image": "../../assets/images/products/plain-molded-baking-cups-m43-05-03-cakes.webp",
+        "name": {
+          "en": "Cakes and stars",
+          "zh": "蛋糕与星星"
+        }
+      },
+      {
+        "image": "../../assets/images/products/plain-molded-baking-cups-m49-412-03.webp",
+        "name": {
+          "en": "Pink cartoons",
+          "zh": "粉色卡通"
+        }
+      },
+      {
+        "image": "../../assets/images/products/plain-molded-baking-cups-m49-412-04.webp",
+        "name": {
+          "en": "Colourful fruit",
+          "zh": "彩色水果"
+        }
+      },
+      {
+        "image": "../../assets/images/products/plain-molded-baking-cups-m49-412-05.webp",
+        "name": {
+          "en": "Strawberry desserts on white",
+          "zh": "白底粉色草莓甜点"
+        }
+      },
+      {
+        "image": "../../assets/images/products/plain-molded-baking-cups-m49-412-06.webp",
+        "name": {
+          "en": "Candy on aqua",
+          "zh": "青底糖果"
+        }
+      },
+      {
+        "image": "../../assets/images/products/plain-molded-baking-cups-m49-412-07.webp",
+        "name": {
+          "en": "Colourful flowers on white",
+          "zh": "白底彩色花"
+        }
+      },
+      {
+        "image": "../../assets/images/products/plain-molded-baking-cups-m49-412-08.webp",
+        "name": {
+          "en": "Teddy bears on blue checks",
+          "zh": "蓝格小熊"
+        }
+      },
+      {
+        "image": "../../assets/images/products/plain-molded-baking-cups-m49-412-09.webp",
+        "name": {
+          "en": "Desserts on green",
+          "zh": "绿底甜点"
+        }
+      },
+      {
+        "image": "../../assets/images/products/plain-molded-baking-cups-m49-412-10.webp",
+        "name": {
+          "en": "Strawberries on white",
+          "zh": "白底草莓"
+        }
+      },
+      {
+        "image": "../../assets/images/products/plain-molded-baking-cups-m49-412-11.webp",
+        "name": {
+          "en": "Cats on yellow",
+          "zh": "黄底小猫"
+        }
+      },
+      {
+        "image": "../../assets/images/products/plain-molded-baking-cups-m49-412-12.webp",
+        "name": {
+          "en": "Colourful motifs on white",
+          "zh": "白底彩色图案"
+        }
+      },
+      {
+        "image": "../../assets/images/products/plain-molded-baking-cups-m49-412-13.webp",
+        "name": {
+          "en": "Rainbows on pink",
+          "zh": "粉底彩虹"
+        }
+      },
+      {
+        "image": "../../assets/images/products/plain-molded-baking-cups-m49-412-14.webp",
+        "name": {
+          "en": "Rabbits on yellow",
+          "zh": "黄底卡通兔"
+        }
+      },
+      {
+        "image": "../../assets/images/products/plain-molded-baking-cups-m49-412-15.webp",
+        "name": {
+          "en": "Cartoons with pink and blue stripes",
+          "zh": "粉蓝竖纹卡通"
+        }
+      },
+      {
+        "image": "../../assets/images/products/plain-molded-baking-cups-m49-412-16.webp",
+        "name": {
+          "en": "Pink gingham",
+          "zh": "粉白格"
+        }
+      },
+      {
+        "image": "../../assets/images/products/plain-molded-baking-cups-m49-412-17.webp",
+        "name": {
+          "en": "Yellow gingham",
+          "zh": "黄白格"
+        }
+      },
+      {
+        "image": "../../assets/images/products/plain-molded-baking-cups-m49-412-18.webp",
+        "name": {
+          "en": "Green gingham",
+          "zh": "绿白格"
+        }
+      },
+      {
+        "image": "../../assets/images/products/plain-molded-baking-cups-m49-412-19.webp",
+        "name": {
+          "en": "Aqua gingham",
+          "zh": "青白格"
+        }
+      },
+      {
+        "image": "../../assets/images/products/plain-molded-baking-cups-m49-412-20.webp",
+        "name": {
+          "en": "Red reindeer",
+          "zh": "红底驯鹿"
+        }
+      },
+      {
+        "image": "../../assets/images/products/plain-molded-baking-cups-m49-412-21.webp",
+        "name": {
+          "en": "Red Christmas trees",
+          "zh": "红底圣诞树"
+        }
+      },
+      {
+        "image": "../../assets/images/products/plain-molded-baking-cups-m49-412-22.webp",
+        "name": {
+          "en": "Bright green festive motifs",
+          "zh": "亮绿节日图案"
+        }
+      },
+      {
+        "image": "../../assets/images/products/plain-molded-baking-cups-m49-412-23.webp",
+        "name": {
+          "en": "Green Santa illustration",
+          "zh": "绿底圣诞老人"
+        }
+      }
+    ]
+  }
 }

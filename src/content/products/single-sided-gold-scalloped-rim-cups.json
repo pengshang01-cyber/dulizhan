@@ -26,6 +26,13 @@
   ],
   "images": [
     {
+      "image": "../../assets/images/products/single-sided-gold-scalloped-rim-cups-m49-410-01.webp",
+      "alt": {
+        "en": "Single-Sided Gold Scalloped-Rim Cups — White exterior, gold interior",
+        "zh": "单面金花边杯产品图，白外壁金内壁"
+      }
+    },
+    {
       "image": "../../assets/images/products/single-sided-gold-scalloped-rim-cups-01.webp",
       "alt": {
         "en": "Single-Sided Gold Scalloped-Rim Cups — scalloped gold rim with a white exterior",
@@ -120,5 +127,45 @@
     "zh": "单面金花边杯在波浪形开口内露出金色内壁。把成形杯拿在手里看，更容易区分外壁颜色与金色内面。"
   },
   "featured": false,
-  "order": 98
+  "order": 98,
+  "styleGallery": {
+    "printable": true,
+    "styles": [
+      {
+        "image": "../../assets/images/products/single-sided-gold-scalloped-rim-cups-m49-410-01.webp",
+        "name": {
+          "en": "White exterior, gold interior",
+          "zh": "白外壁金内壁"
+        }
+      },
+      {
+        "image": "../../assets/images/products/single-sided-gold-scalloped-rim-cups-m49-410-02.webp",
+        "name": {
+          "en": "Red exterior, gold interior",
+          "zh": "红外壁金内壁"
+        }
+      },
+      {
+        "image": "../../assets/images/products/single-sided-gold-scalloped-rim-cups-m49-410-03.webp",
+        "name": {
+          "en": "Pink exterior, gold interior",
+          "zh": "粉外壁金内壁"
+        }
+      },
+      {
+        "image": "../../assets/images/products/single-sided-gold-scalloped-rim-cups-m49-410-04.webp",
+        "name": {
+          "en": "Brown exterior, gold interior",
+          "zh": "棕外壁金内壁"
+        }
+      },
+      {
+        "image": "../../assets/images/products/single-sided-gold-scalloped-rim-cups-m49-410-05.webp",
+        "name": {
+          "en": "Teal exterior, gold interior",
+          "zh": "青绿外壁金内壁"
+        }
+      }
+    ]
+  }
 }
