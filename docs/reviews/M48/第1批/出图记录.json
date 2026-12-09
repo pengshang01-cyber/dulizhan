@@ -1,0 +1,273 @@
+{
+  "r01-a1": {
+    "产品": "防油蛋糕纸托",
+    "款式": "白色",
+    "结果": "本次送审",
+    "参考": [
+      "ref/p002.jpg",
+      "ref/p010.jpg",
+      "old-main.jpg",
+      "ref/lighting.jpg"
+    ],
+    "提示词": "Product catalog photograph, one complete empty circular pleated WHITE greaseproof cupcake liner on a pure #ffffff studio sweep. Make a NEW single product photo based on these factory references. Reference 1 use the white liner in the middle for colour and fine regular flutes. 2 the white liners in the front: only ONE thin liner, no nested stack. 3 is the correct fluted white paper shape, missing edge in that old photo must be complete. 4 is the light ONLY; the paper stays uncoated matte, do not copy its film gloss, dimensions or fold pattern. Genuine thin fluted baking paper, even dense small pleats running the entire slightly splayed wall into a fine wavy cut edge, around forty ridges around the circumference, flat circular bottom clearly seen inside. No rolled lip, doubled rim or thick plastic. Fix the studio angle for this series: tabletop level, optical axis aimed down at the centre of the open liner from 30 degrees above horizontal, front perfectly level; the entire back lip and the near lip are visible around the opening. Centre the empty cup at x=50%, y=50% in a square 2048 x 2048 canvas; full outer width 79% with ample symmetrical pure white breathing room, realistic height from the references. Soft diffuse upper front-left light, subtle neutral contact shadow just under the base. Smooth continuous scalloped rim and crisp paper edges with gentle natural shading even white on white. Product borders must be fully present. Absolutely no props, labels, plates, nested liners, food, hands, montage, watermarks or detached paper chips. Direct catalog photographic output only.",
+    "生成原图像素": [
+      1254,
+      1254
+    ],
+    "生成原图 SHA256": "536c14ccf4c1c567551b9c0c86682459970586018e35f6ac7e58e841212ec8ad"
+  },
+  "r02-a1": {
+    "产品": "防油蛋糕纸托",
+    "款式": "绿色",
+    "结果": "本次送审",
+    "参考": [
+      "raw/r01-a1.png",
+      "ref/p001.jpg",
+      "ref/p006.jpg"
+    ],
+    "提示词": "Factory ecommerce single-product illustration. Preserve all materials and details. Target colour fresh apple green, from upper right position above the red in image 2; bright green identical to apple green on the left of the factory group. Preserve the exact round liner from image 1: use the same camera position, same silhouette, same height, same flat base position, unchanged opening ellipse, same visible narrow flutes and wave count, same crop, scale, x/y centre (no tilt or yaw), fully closed undamaged edge and natural soft contact shadow. White background #ffffff. Product occupies approximately 79 percent of the width. It is a SINGLE empty very thin matte greaseproof fluted paper cupcake liner, upright. Entire front wall, clean pleats, inside wall and thin wavy top edge intact. No rolled lip, stack, loose chips, holder, extra objects or lettering. Generate a new, clean photoreal product shot matching the composition of 1. Match the hue/value of the factory colour from references 2 and 3 on inside and outside, keeping translucent paper shading and folds. Do not sample any surrounding trays or regenerate the group. Square 2048 x 2048 photographic image.",
+    "生成原图像素": [
+      1254,
+      1254
+    ],
+    "生成原图 SHA256": "86eadee75e91ee98ed76c46a83074fc5e784ecd9ab035f79cb52778c2a05a8ee"
+  },
+  "r03-a1": {
+    "产品": "防油蛋糕纸托",
+    "款式": "红色",
+    "结果": "颜色偏深，重新出图",
+    "参考": [
+      "raw/r01-a1.png",
+      "ref/p001.jpg",
+      "ref/p006.jpg"
+    ],
+    "提示词": "Factory ecommerce single-product illustration. Preserve all materials and details. Target colour the deep crimson red paper, from the red on the top right of the tray in image 2, not either pink; the same deep ruby cup centered on the wooden display in image 3. Preserve the exact round liner from image 1: use the same camera position, same silhouette, same height, same flat base position, unchanged opening ellipse, same visible narrow flutes and wave count, same crop, scale, x/y centre (no tilt or yaw), fully closed undamaged edge and natural soft contact shadow. White background #ffffff. Product occupies approximately 79 percent of the width. It is a SINGLE empty very thin matte greaseproof fluted paper cupcake liner, upright. Entire front wall, clean pleats, inside wall and thin wavy top edge intact. No rolled lip, stack, loose chips, holder, extra objects or lettering. Generate a new, clean photoreal product shot matching the composition of 1. Match the hue/value of the factory colour from references 2 and 3 on inside and outside, keeping translucent paper shading and folds. Do not sample any surrounding trays or regenerate the group. Square 2048 x 2048 photographic image.",
+    "生成原图像素": [
+      1254,
+      1254
+    ],
+    "生成原图 SHA256": "7d25d758446fca830e0002e132925daca9d9b81fcbe9066ace55e04e89fbcf7e"
+  },
+  "r03-a2": {
+    "产品": "防油蛋糕纸托",
+    "款式": "红色",
+    "结果": "本次送审",
+    "参考": [
+      "raw/r01-a1.png",
+      "ref/p001.jpg",
+      "ref/p006.jpg"
+    ],
+    "提示词": "Generate a new high-detail square single-product white studio photograph (requested 2048x2048). The FIRST reference is only the fixed camera/geometry: replace the white liner by the RED printed-paper-free fluted greaseproof liner. Match that same upright pose, circular opening, thin matte unrolled corrugated rim, forty narrow flutes total, visible bottom and full clean unbroken sidewall. Exact same front/rear angle, floating nothing, soft short shadow, plain white seamless background, 78% frame width, same centred outline and same height as the first reference. The SECOND image is the original factory photo: the red liner to the right of the middle, NOT the rose-pink liners. The third reference shows side view. CRITICAL COLOUR: under studio light the interior flat base should read a muted cool raspberry red (sample median from the direct overhead factory photograph sRGB 226 98 130), NOT a deep saturated crimson, burgundy, candy scarlet or warm orange-red; its walls stay a richer proper red as in photo 2. Match the real dyed paper: faintly fibrous, matte, soft pink-red bounced light in its open interior, red side folds, no glossy plastic. Do not change the colour into pale pink. Exactly one complete new liner, no props, trays, text, or separate cutout, no text anywhere.",
+    "生成原图像素": [
+      1254,
+      1254
+    ],
+    "生成原图 SHA256": "1aea82e688d6dd2012356b7e49ff2e65619b092e2234eb58ee5e399bc5d284fa"
+  },
+  "r04-a1": {
+    "产品": "防油蛋糕纸托",
+    "款式": "粉色",
+    "结果": "本次送审",
+    "参考": [
+      "raw/r01-a1.png",
+      "ref/p001.jpg",
+      "ref/p006.jpg"
+    ],
+    "提示词": "Factory ecommerce single-product illustration. Preserve all materials and details. Target colour soft pale pink, from the pale pink on the right of the factory tray in image 2, and pink on the left-hand raised stand in 3; no neon magenta. Preserve the exact round liner from image 1: use the same camera position, same silhouette, same height, same flat base position, unchanged opening ellipse, same visible narrow flutes and wave count, same crop, scale, x/y centre (no tilt or yaw), fully closed undamaged edge and natural soft contact shadow. White background #ffffff. Product occupies approximately 79 percent of the width. It is a SINGLE empty very thin matte greaseproof fluted paper cupcake liner, upright. Entire front wall, clean pleats, inside wall and thin wavy top edge intact. No rolled lip, stack, loose chips, holder, extra objects or lettering. Generate a new, clean photoreal product shot matching the composition of 1. Match the hue/value of the factory colour from references 2 and 3 on inside and outside, keeping translucent paper shading and folds. Do not sample any surrounding trays or regenerate the group. Square 2048 x 2048 photographic image.",
+    "生成原图像素": [
+      1254,
+      1254
+    ],
+    "生成原图 SHA256": "9ed26f97f07d58bf29fe7fc170f932357a7e047b1d2e48e01a4345ae59b817bd"
+  },
+  "r05-a1": {
+    "产品": "防油蛋糕纸托",
+    "款式": "浅蓝色",
+    "结果": "本次送审",
+    "参考": [
+      "raw/r01-a1.png",
+      "ref/p001.jpg",
+      "ref/p006.jpg"
+    ],
+    "提示词": "Factory ecommerce single-product illustration. Preserve all materials and details. Target colour light turquoise sky blue, from the cyan/light blue in the top centre of the tray and on the left at the bottom, not royal blue. Preserve the exact round liner from image 1: use the same camera position, same silhouette, same height, same flat base position, unchanged opening ellipse, same visible narrow flutes and wave count, same crop, scale, x/y centre (no tilt or yaw), fully closed undamaged edge and natural soft contact shadow. White background #ffffff. Product occupies approximately 79 percent of the width. It is a SINGLE empty very thin matte greaseproof fluted paper cupcake liner, upright. Entire front wall, clean pleats, inside wall and thin wavy top edge intact. No rolled lip, stack, loose chips, holder, extra objects or lettering. Generate a new, clean photoreal product shot matching the composition of 1. Match the hue/value of the factory colour from references 2 and 3 on inside and outside, keeping translucent paper shading and folds. Do not sample any surrounding trays or regenerate the group. Square 2048 x 2048 photographic image.",
+    "生成原图像素": [
+      1254,
+      1254
+    ],
+    "生成原图 SHA256": "df8e0531cf9c4b13c1a4772c2e6f920c76a7bcb0a757e807e40abea351d563f8"
+  },
+  "r06-a1": {
+    "产品": "防油蛋糕纸托",
+    "款式": "黄色",
+    "结果": "本次送审",
+    "参考": [
+      "raw/r01-a1.png",
+      "ref/p001.jpg",
+      "ref/p006.jpg"
+    ],
+    "提示词": "Factory ecommerce single-product illustration. Preserve all materials and details. Target colour bright yellow, from yellow near the upper left of the tray; match the lemon-yellow paper on the lower right of 3 and distinguish it from orange. Preserve the exact round liner from image 1: use the same camera position, same silhouette, same height, same flat base position, unchanged opening ellipse, same visible narrow flutes and wave count, same crop, scale, x/y centre (no tilt or yaw), fully closed undamaged edge and natural soft contact shadow. White background #ffffff. Product occupies approximately 79 percent of the width. It is a SINGLE empty very thin matte greaseproof fluted paper cupcake liner, upright. Entire front wall, clean pleats, inside wall and thin wavy top edge intact. No rolled lip, stack, loose chips, holder, extra objects or lettering. Generate a new, clean photoreal product shot matching the composition of 1. Match the hue/value of the factory colour from references 2 and 3 on inside and outside, keeping translucent paper shading and folds. Do not sample any surrounding trays or regenerate the group. Square 2048 x 2048 photographic image.",
+    "生成原图像素": [
+      1254,
+      1254
+    ],
+    "生成原图 SHA256": "b893f9830104b8e17a2cb510f586e8e4b6653cb00871806e3904f708243b4d8a"
+  },
+  "r07-a1": {
+    "产品": "防油蛋糕纸托",
+    "款式": "深棕色",
+    "结果": "本次送审",
+    "参考": [
+      "raw/r01-a1.png",
+      "ref/p001.jpg",
+      "ref/p006.jpg"
+    ],
+    "提示词": "Factory ecommerce single-product illustration. Preserve all materials and details. Target colour deep cocoa brown, from the dark brown cup in the middle of the tray; rich dark chocolate paper, not black. Preserve the exact round liner from image 1: use the same camera position, same silhouette, same height, same flat base position, unchanged opening ellipse, same visible narrow flutes and wave count, same crop, scale, x/y centre (no tilt or yaw), fully closed undamaged edge and natural soft contact shadow. White background #ffffff. Product occupies approximately 79 percent of the width. It is a SINGLE empty very thin matte greaseproof fluted paper cupcake liner, upright. Entire front wall, clean pleats, inside wall and thin wavy top edge intact. No rolled lip, stack, loose chips, holder, extra objects or lettering. Generate a new, clean photoreal product shot matching the composition of 1. Match the hue/value of the factory colour from references 2 and 3 on inside and outside, keeping translucent paper shading and folds. Do not sample any surrounding trays or regenerate the group. Square 2048 x 2048 photographic image.",
+    "生成原图像素": [
+      1254,
+      1254
+    ],
+    "生成原图 SHA256": "842544243b33311d817f44db3b1afe7d7276fbceb545b753fbfcc55bfcd7672e"
+  },
+  "r08-a1": {
+    "产品": "防油蛋糕纸托",
+    "款式": "橙色",
+    "结果": "本次送审",
+    "参考": [
+      "raw/r01-a1.png",
+      "ref/p001.jpg",
+      "ref/p013.jpg"
+    ],
+    "提示词": "Factory ecommerce single-product illustration. Preserve all materials and details. Target colour warm saturated orange, from orange cup at the lower left of the factory tray; note the amber orange on its inside as in the additional dedicated factory photo. Preserve the exact round liner from image 1: use the same camera position, same silhouette, same height, same flat base position, unchanged opening ellipse, same visible narrow flutes and wave count, same crop, scale, x/y centre (no tilt or yaw), fully closed undamaged edge and natural soft contact shadow. White background #ffffff. Product occupies approximately 79 percent of the width. It is a SINGLE empty very thin matte greaseproof fluted paper cupcake liner, upright. Entire front wall, clean pleats, inside wall and thin wavy top edge intact. No rolled lip, stack, loose chips, holder, extra objects or lettering. Generate a new, clean photoreal product shot matching the composition of 1. Match the hue/value of the factory colour from references 2 and 3 on inside and outside, keeping translucent paper shading and folds. Do not sample any surrounding trays or regenerate the group. Square 2048 x 2048 photographic image.",
+    "生成原图像素": [
+      1254,
+      1254
+    ],
+    "生成原图 SHA256": "df7a19e142f4ed6759a8774722e2a9b533d49142c89049ef4932717e7f027251"
+  },
+  "s01-a1": {
+    "产品": "正方形纸托",
+    "款式": "黄底玫瑰",
+    "结果": "前面露出的纸边偏浅，重新出图",
+    "参考": [
+      "ref/p104.jpg",
+      "ref/p110.jpg",
+      "ref/p117.jpg",
+      "ref/lighting.jpg"
+    ],
+    "提示词": "Create one faithful ecommerce studio photograph of exactly ONE EMPTY inverted pale buttery YELLOW rose-print square paper baking liner on a pure white seamless surface, opening facing down, flat printed outer square bottom facing the camera. Two original yellow-factory references show the print: use the complete yellow square face in upper middle of reference 1 as the authoritative image map for the visible bottom. It has a prominent pink rose left of centre in lower-left region, one ivory rose slightly above and to its right, tiny blue blossoms, green leaves and pointed pink rosebuds in their exact matching locations and directions, the small sprigs toward the top, the small bud cluster on the right. Preserve the actual pattern and its scale, direction, details and colour relationships. No invented flowers, text or decorative substitutions. Reference 2 shows the same arrangement in larger detail and how the folded corners and fairly flat sidewalls really look. Reference 3 illustrates the upside-down resting pose: only ONE yellow liner; preserve faithful thin square form, rounded corners with folded paper fanning downward, no round rim, no dome. Use reference 4 only for illumination, not for shape. Camera high at about 65–70 degrees above table, centred on and square to the front: straight front bottom edge horizontal, four corners visible, a shallow strip of front wall, no diagonal or diamond rotation. The flat printed base area should be completely legible, with neat natural corner pleats. A 2048 by 2048 square composition, product centered x/y 50%, overall width around 79%, all sides fully in frame and sitting naturally on a faint soft shadow under front/side edge. Soft studio lighting from upper front-left, white background completely clean. Do not cut a product out of the factory pictures. Recreate a complete intact product photo, no second liner, props, text, watermarks or debris, no contact sheet.",
+    "生成原图像素": [
+      1254,
+      1254
+    ],
+    "生成原图 SHA256": "788663f0bc5617c8867302a658fb321f77f8cd0a7d34fa12579c40c6b1de2aa1"
+  },
+  "s01-a2": {
+    "产品": "正方形纸托",
+    "款式": "黄底玫瑰",
+    "结果": "本次送审",
+    "参考": [
+      "ref/p112.jpg",
+      "ref/p104.jpg",
+      "ref/lighting.jpg"
+    ],
+    "提示词": "Generate ONE entirely new high-resolution square product image of an inverted square greaseproof PAPER liner, yellow pastel ground with the printed roses in reference 2; no nested copies. Reference 1: use the PINK item at BOTTOM LEFT for exact SHAPE, CAMERA and POSE ONLY, not its paper colour or motif. In absolute terms its visible outer silhouette in that 860 px image spans x110..435 y492..792. Its top back edge stretches from around x172..376 at y501, then both sides splay outward to x110..435 at the FRONT. The 4 rounded corners visibly soften the squared outline. The smallest (upward facing) printed bottom is clearly narrower than the flared downward cut mouth. The front pleated skirt is a full 30 to 32 percent of the visible object height: clearly show a generous 90-pixel-deep front wall below the upward bottom face, deep real folds bunched in both front corners, a gentle undulating front cut edge raised at centre, and flat central wall with print. Do not make a box with tall sides straight up in the photograph, or a flat square with almost no front skirt. Camera centred, front edge level and horizontal, look DOWN from exactly the moderately steep angle in this reference, four corners complete, single upside-down liner resting on its opening only. Reference 2: accurately reproduce the UPPER square bottom face in the YELLOW factory source: large rose-pink rose lower left, cream rose diagonally above & to the right, its leafy runner and small delicate turquoise flower sprigs, separate little rosebud clusters and their register. Keep exact pattern directions and repeats onto the wall. NOT pink paper, do not copy motif arrangement of pink, no material from lighting ref except light. Pure white #fff seamless, short soft grounded shadow, no scenery. Paper has the slight fibre and fine matte texture of real baking paper; no rolled edge. Just one complete centred paper product occupying 78% of square 2048x2048 frame, no text, no logo, full silhouette.",
+    "生成原图像素": [
+      1254,
+      1254
+    ],
+    "生成原图 SHA256": "8028a07c8e85be3c26321c71ec3f77ef63d178e499157de79730cc575836130b"
+  },
+  "s02-a1": {
+    "产品": "正方形纸托",
+    "款式": "蓝底玫瑰",
+    "结果": "前面露出的纸边偏浅，重新出图",
+    "参考": [
+      "raw/s01-a1.png",
+      "ref/p105.jpg"
+    ],
+    "提示词": "Create a clean NEW catalog photo of precisely ONE thin square paper cake liner inverted, the empty opening facing DOWN. Use reference 1 as the exact fixed camera and framing: ALL four corners and the printed bottom visible, straight front and back edges level horizontally, never diagonally or leaning, centre and scale and the skirting pleats in EXACTLY the same locations. Retain the paper folds and soft contact shadow. Match 2 as the AUTHORITATIVE print: copy the specific large printed square bottom facing the viewer in the TOP HALF of that factory photo, with the exact existing flower sizes, leaf directions, repeated buds, small blue sprigs, positions and background. Follow that shade and that floral registration even where they differ from reference 1. No new roses or leaves; no mirroring or rotating the pattern, no invented text, no printed border. White #ffffff tabletop and backdrop, no stack, detached pieces, text, props or other product. Entire complete upside-down product with unchanged silhouette and visible sidewall below the bottom. Square 2048 by 2048, subject width about 79%. Target print: pale sky BLUE ground. Main pink rose toward the lower middle; ivory rose above and to its left, smaller pink rose at the lower-right edge, cream blossom and buds on the right.",
+    "生成原图像素": [
+      1254,
+      1254
+    ],
+    "生成原图 SHA256": "df064043060af4bd4c9dcfd0d79d71c64c0bc35793b5ce510b69b7e8d2281489"
+  },
+  "s02-a2": {
+    "产品": "正方形纸托",
+    "款式": "蓝底玫瑰",
+    "结果": "本次送审",
+    "参考": [
+      "raw/s01-a2.png",
+      "ref/p105.jpg",
+      "ref/p112.jpg"
+    ],
+    "提示词": "Create ONE new complete clean catalog image, square 2048, of a PALE SKY BLUE floral square paper liner turned upside-down / open end down. Use FIRST image as the exact CAMERA, silhouette, placement, number/grouping of corner pleats and PAPER HEIGHT master. Wide skirt spreading to the front corners, the front wall below the bottom face clearly occupies about 30% of object height. Same axis, outer-edge silhouette, rounded away corners, front plane facing the camera, front cut edge horizontal, same projected width and same footprint and contact shadow. Use the SECOND factory image's FRONT-FACING top printed square as the sole authority for colours, print order, relative sizes, exact orientation and positional registration: upward face: large pink rose lower centre, ivory rose above left, two slender buds point up, second partial red rose at lower right, top border tiny yellow rose and drooping buds and partial cream rose, just as in original. This print layout DIFFERS from master number 1. Preserve the small details and soft matte paper, not plastic, no rolled edge. The THIRD image shows how the paper shape looks when it rests on its open rim; the PINK bottom left is shape only; do not bring other objects into the image. All four corners and edges unbroken, clean white studio seamless background, natural subtle shadows in creases and at contact, no fragments, no words, no tray, no other items. One product centred, room all around.",
+    "生成原图像素": [
+      1254,
+      1254
+    ],
+    "生成原图 SHA256": "3203f917e4e7a582c75a0336ada11c94ac3fb02bb69c5fee5b167591b1dde75b"
+  },
+  "s03-a1": {
+    "产品": "正方形纸托",
+    "款式": "绿底玫瑰",
+    "结果": "前面露出的纸边偏浅，重新出图",
+    "参考": [
+      "raw/s01-a1.png",
+      "ref/p103.jpg"
+    ],
+    "提示词": "Create a clean NEW catalog photo of precisely ONE thin square paper cake liner inverted, the empty opening facing DOWN. Use reference 1 as the exact fixed camera and framing: ALL four corners and the printed bottom visible, straight front and back edges level horizontally, never diagonally or leaning, centre and scale and the skirting pleats in EXACTLY the same locations. Retain the paper folds and soft contact shadow. Match 2 as the AUTHORITATIVE print: copy the specific large printed square bottom facing the viewer in the TOP HALF of that factory photo, with the exact existing flower sizes, leaf directions, repeated buds, small blue sprigs, positions and background. Follow that shade and that floral registration even where they differ from reference 1. No new roses or leaves; no mirroring or rotating the pattern, no invented text, no printed border. White #ffffff tabletop and backdrop, no stack, detached pieces, text, props or other product. Entire complete upside-down product with unchanged silhouette and visible sidewall below the bottom. Square 2048 by 2048, subject width about 79%. Target print: pale apple GREEN ground. In photo 2 the main pink rose is low and slightly to the right of the centre of the square, ivory rose above and to its left; tiny sprigs upper left and small two red buds and green leaves upper right. Preserve even the little bottom-left sprig.",
+    "生成原图像素": [
+      1254,
+      1254
+    ],
+    "生成原图 SHA256": "655f528f44628679ce7ae723dd4495d0c781e8ca430bbe2059c80bf4ce038e89"
+  },
+  "s03-a2": {
+    "产品": "正方形纸托",
+    "款式": "绿底玫瑰",
+    "结果": "本次送审",
+    "参考": [
+      "raw/s01-a2.png",
+      "ref/p103.jpg",
+      "ref/p112.jpg"
+    ],
+    "提示词": "Create ONE new complete clean catalog image, square 2048, of a PALE APPLE GREEN floral square paper liner turned upside-down / open end down. Use FIRST image as the exact CAMERA, silhouette, placement, number/grouping of corner pleats and PAPER HEIGHT master. Wide skirt spreading to the front corners, the front wall below the bottom face clearly occupies about 30% of object height. Same axis, outer-edge silhouette, rounded away corners, front plane facing the camera, front cut edge horizontal, same projected width and same footprint and contact shadow. Use the SECOND factory image's FRONT-FACING top printed square as the sole authority for colours, print order, relative sizes, exact orientation and positional registration: upward face: main rose in lower right along its green runner to cream rose above left near centre; upper left sprig and tiny blue flowers and 2 drooping buds in upper right and little sprig lower left, just like original; no new rose on the lower left. This print layout DIFFERS from master number 1. Preserve the small details and soft matte paper, not plastic, no rolled edge. The THIRD image shows how the paper shape looks when it rests on its open rim; the PINK bottom left is shape only; do not bring other objects into the image. All four corners and edges unbroken, clean white studio seamless background, natural subtle shadows in creases and at contact, no fragments, no words, no tray, no other items. One product centred, room all around.",
+    "生成原图像素": [
+      1254,
+      1254
+    ],
+    "生成原图 SHA256": "4c8b3dae5997143d2b338b4bf3c8ba79cccb355cf0343679ed7a0cd97b7910b6"
+  },
+  "s04-a1": {
+    "产品": "正方形纸托",
+    "款式": "粉底玫瑰",
+    "结果": "前面露出的纸边偏浅，重新出图",
+    "参考": [
+      "raw/s01-a1.png",
+      "ref/p106.jpg"
+    ],
+    "提示词": "Create a clean NEW catalog photo of precisely ONE thin square paper cake liner inverted, the empty opening facing DOWN. Use reference 1 as the exact fixed camera and framing: ALL four corners and the printed bottom visible, straight front and back edges level horizontally, never diagonally or leaning, centre and scale and the skirting pleats in EXACTLY the same locations. Retain the paper folds and soft contact shadow. Match 2 as the AUTHORITATIVE print: copy the specific large printed square bottom facing the viewer in the TOP HALF of that factory photo, with the exact existing flower sizes, leaf directions, repeated buds, small blue sprigs, positions and background. Follow that shade and that floral registration even where they differ from reference 1. No new roses or leaves; no mirroring or rotating the pattern, no invented text, no printed border. White #ffffff tabletop and backdrop, no stack, detached pieces, text, props or other product. Entire complete upside-down product with unchanged silhouette and visible sidewall below the bottom. Square 2048 by 2048, subject width about 79%. Target print: pale blush PINK ground. Main pink rose in the lower left part of the face, ivory rose diagonally above left; ivory flowers at the upper-right edge and middle right, small pink rose near lower right; delicate blue and green sprigs.",
+    "生成原图像素": [
+      1254,
+      1254
+    ],
+    "生成原图 SHA256": "aede4fd3f4f48294838b54411773e992589cd8d6e635bce2bee9b67c5e73ec47"
+  },
+  "s04-a2": {
+    "产品": "正方形纸托",
+    "款式": "粉底玫瑰",
+    "结果": "本次送审",
+    "参考": [
+      "raw/s01-a2.png",
+      "ref/p106.jpg",
+      "ref/p112.jpg"
+    ],
+    "提示词": "Create ONE new complete clean catalog image, square 2048, of a LIGHT BLUSH PINK floral square paper liner turned upside-down / open end down. Use FIRST image as the exact CAMERA, silhouette, placement, number/grouping of corner pleats and PAPER HEIGHT master. Wide skirt spreading to the front corners, the front wall below the bottom face clearly occupies about 30% of object height. Same axis, outer-edge silhouette, rounded away corners, front plane facing the camera, front cut edge horizontal, same projected width and same footprint and contact shadow. Use the SECOND factory image's FRONT-FACING top printed square as the sole authority for colours, print order, relative sizes, exact orientation and positional registration: upward face: large pink rose left of centre in lower third, ivory rose upper-left of it, two red buds pointing up, small second rose at lower right, cream roses touching right boundary; top middle has downward buds and blue sprigs. Preserve the exact flower arrangement on the ORIGINAL sheet. This print layout DIFFERS from master number 1. Preserve the small details and soft matte paper, not plastic, no rolled edge. The THIRD image shows how the paper shape looks when it rests on its open rim; the PINK bottom left is shape only; do not bring other objects into the image. All four corners and edges unbroken, clean white studio seamless background, natural subtle shadows in creases and at contact, no fragments, no words, no tray, no other items. One product centred, room all around.",
+    "生成原图像素": [
+      1254,
+      1254
+    ],
+    "生成原图 SHA256": "59538d3458be61e3543d49b8c19186434c94fd3b1aa9e176ec194932e02050dd"
+  }
+}
