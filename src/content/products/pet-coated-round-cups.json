@@ -742,5 +742,46 @@
   },
   "featured": false,
   "order": 51,
-  "photoFirst": true
+  "photoFirst": true,
+  "styleGallery": {
+    "printable": true,
+    "styles": [
+      {
+        "name": {
+          "en": "White",
+          "zh": "素白"
+        },
+        "image": "../../assets/images/products/pet-coated-round-cups-white-m32.webp",
+        "pantone": "Opaque White"
+      },
+      {
+        "name": {
+          "en": "Aqua gingham",
+          "zh": "青白格"
+        },
+        "image": "../../assets/images/products/pet-coated-round-cups-m47-p695.webp"
+      },
+      {
+        "name": {
+          "en": "Yellow gingham",
+          "zh": "黄白格"
+        },
+        "image": "../../assets/images/products/pet-coated-round-cups-m47-p696.webp"
+      },
+      {
+        "name": {
+          "en": "Pink gingham",
+          "zh": "粉白格"
+        },
+        "image": "../../assets/images/products/pet-coated-round-cups-m47-p697.webp"
+      },
+      {
+        "name": {
+          "en": "Green gingham",
+          "zh": "绿白格"
+        },
+        "image": "../../assets/images/products/pet-coated-round-cups-m47-p698.webp"
+      }
+    ]
+  }
 }

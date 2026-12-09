@@ -2,7 +2,10 @@
   "sku": "TODO_SKU_SQUARE_MOLDED_BAKING_CUPS",
   "slug": "square-molded-baking-cups",
   "category": "muffin-molded-cups.json",
-  "title": { "en": "Square Molded Baking Cups", "zh": "正方机制杯" },
+  "title": {
+    "en": "Square Molded Baking Cups",
+    "zh": "正方机制杯"
+  },
   "summary": {
     "en": "This molded cup gives a square cake portion its own paper container. Measure both the portion and the spacing of the tray pockets before choosing the size.",
     "zh": "正方机制杯可作为单份方块糕点的纸容器。选型时可一起核对点心宽度和陈列盘每个格位的大小。"
@@ -47,11 +50,17 @@
       }
     }
   ],
-  "material": { "en": "PE-coated cupstock", "zh": "PE 淋膜口杯纸" },
+  "material": {
+    "en": "PE-coated cupstock",
+    "zh": "PE 淋膜口杯纸"
+  },
   "gsm": 260,
   "sizes": [
     {
-      "name": { "en": "48×48×49 mm", "zh": "48×48×49 mm" },
+      "name": {
+        "en": "48×48×49 mm",
+        "zh": "48×48×49 mm"
+      },
       "heightMm": 49,
       "shape": "rectangular",
       "length": 48,
@@ -60,7 +69,10 @@
       "widthUnit": "mm",
       "packages": [
         {
-          "packaging": { "en": "100 pcs / OPP bag", "zh": "100 只 / OPP 袋" },
+          "packaging": {
+            "en": "100 pcs / OPP bag",
+            "zh": "100 只 / OPP 袋"
+          },
           "cartonLoading": {
             "en": "100 pcs × 50 packs",
             "zh": "100 只 × 50 条"
@@ -86,5 +98,45 @@
   },
   "featured": false,
   "order": 30,
-  "moreColorsOnRequest": true
+  "moreColorsOnRequest": true,
+  "styleGallery": {
+    "printable": true,
+    "styles": [
+      {
+        "name": {
+          "en": "Bakery motifs",
+          "zh": "烘焙图案"
+        },
+        "image": "../../assets/images/products/square-molded-baking-cups-m43-05-01-bakery.webp"
+      },
+      {
+        "name": {
+          "en": "Striped pastries",
+          "zh": "彩色条纹甜点印花"
+        },
+        "image": "../../assets/images/products/square-molded-baking-cups-m47-p719.webp"
+      },
+      {
+        "name": {
+          "en": "Desserts on pink",
+          "zh": "粉底彩色甜点印花"
+        },
+        "image": "../../assets/images/products/square-molded-baking-cups-m47-p720.webp"
+      },
+      {
+        "name": {
+          "en": "Desserts on aqua",
+          "zh": "青底甜点印花"
+        },
+        "image": "../../assets/images/products/square-molded-baking-cups-m47-p721.webp"
+      },
+      {
+        "name": {
+          "en": "Fruit on white",
+          "zh": "白底水果印花"
+        },
+        "image": "../../assets/images/products/square-molded-baking-cups-m47-p722.webp"
+      }
+    ]
+  }
 }

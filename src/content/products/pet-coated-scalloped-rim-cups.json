@@ -2,7 +2,10 @@
   "sku": "TODO_SKU_PET_COATED_SCALLOPED_RIM_CUPS",
   "slug": "pet-coated-scalloped-rim-cups",
   "category": "tulip-shaped-baking-cups.json",
-  "title": { "en": "PET-Coated Scalloped-Rim Cups", "zh": "PET 淋膜花边杯" },
+  "title": {
+    "en": "PET-Coated Scalloped-Rim Cups",
+    "zh": "PET 淋膜花边杯"
+  },
   "summary": {
     "en": "A scalloped upper edge surrounds the dessert in this PET-coated paper cup. Choose the size by the base and check the highest part of the scallop against the top of the box.",
     "zh": "淋膜花边杯的波浪形杯口围在甜点外侧。先按杯底选规格，再核对花边最高处与盒顶的距离。"
@@ -97,11 +100,17 @@
       "scene": "display"
     }
   ],
-  "material": { "en": "PET-coated paper", "zh": "PET 淋膜纸" },
+  "material": {
+    "en": "PET-coated paper",
+    "zh": "PET 淋膜纸"
+  },
   "gsm": 110,
   "sizes": [
     {
-      "name": { "en": "4435", "zh": "4435" },
+      "name": {
+        "en": "4435",
+        "zh": "4435"
+      },
       "baseDiameterMm": 44,
       "heightMm": 35,
       "shape": "round",
@@ -115,7 +124,10 @@
       ]
     },
     {
-      "name": { "en": "5040", "zh": "5040" },
+      "name": {
+        "en": "5040",
+        "zh": "5040"
+      },
       "baseDiameterMm": 50,
       "heightMm": 40,
       "shape": "round",
@@ -129,18 +141,30 @@
       ]
     },
     {
-      "name": { "en": "5045", "zh": "5045" },
+      "name": {
+        "en": "5045",
+        "zh": "5045"
+      },
       "baseDiameterMm": 50,
       "heightMm": 45,
       "shape": "shaped",
       "topWideMm": 83,
       "topNarrowMm": 68,
-      "material": { "en": "PET-coated paper", "zh": "PET 淋膜纸" },
+      "material": {
+        "en": "PET-coated paper",
+        "zh": "PET 淋膜纸"
+      },
       "unitWeight": "2.2 g",
       "packages": [
         {
-          "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
-          "cartonLoading": { "en": "50 pcs × 60 packs", "zh": "50 只 × 60 条" },
+          "packaging": {
+            "en": "50 pcs / OPP bag",
+            "zh": "50 只 / OPP 袋"
+          },
+          "cartonLoading": {
+            "en": "50 pcs × 60 packs",
+            "zh": "50 只 × 60 条"
+          },
           "packWeight": "213.5 g",
           "packSize": "8 × 8 × 29.5 cm",
           "cartonWeight": "6.8 kg",
@@ -152,24 +176,85 @@
     }
   ],
   "colors": [
-    { "en": "Natural kraft", "zh": "本色", "swatch": "#be9b70" },
-    { "en": "Lavender", "zh": "浅紫色", "swatch": "#b5a1cb" },
-    { "en": "Pink", "zh": "粉色", "swatch": "#d591a8" },
-    { "en": "Mint green", "zh": "薄荷绿", "swatch": "#71b9a6" },
-    { "en": "Yellow-green", "zh": "黄绿色", "swatch": "#aeb63a" },
-    { "en": "Blue", "zh": "蓝色", "swatch": "#438eae" },
-    { "en": "Green", "zh": "绿色", "swatch": "#6a9a4b" },
-    { "en": "Purple", "zh": "紫色", "swatch": "#8d5eaa" },
-    { "en": "Magenta", "zh": "玫红色", "swatch": "#c44081" },
-    { "en": "Orange", "zh": "橙色", "swatch": "#d78232" },
-    { "en": "Red", "zh": "红色", "swatch": "#c33938" },
-    { "en": "Brown", "zh": "棕色", "swatch": "#78584b" },
-    { "en": "White", "zh": "白色", "swatch": "#ffffff" }
+    {
+      "en": "Natural kraft",
+      "zh": "本色",
+      "swatch": "#be9b70"
+    },
+    {
+      "en": "Lavender",
+      "zh": "浅紫色",
+      "swatch": "#b5a1cb"
+    },
+    {
+      "en": "Pink",
+      "zh": "粉色",
+      "swatch": "#d591a8"
+    },
+    {
+      "en": "Mint green",
+      "zh": "薄荷绿",
+      "swatch": "#71b9a6"
+    },
+    {
+      "en": "Yellow-green",
+      "zh": "黄绿色",
+      "swatch": "#aeb63a"
+    },
+    {
+      "en": "Blue",
+      "zh": "蓝色",
+      "swatch": "#438eae"
+    },
+    {
+      "en": "Green",
+      "zh": "绿色",
+      "swatch": "#6a9a4b"
+    },
+    {
+      "en": "Purple",
+      "zh": "紫色",
+      "swatch": "#8d5eaa"
+    },
+    {
+      "en": "Magenta",
+      "zh": "玫红色",
+      "swatch": "#c44081"
+    },
+    {
+      "en": "Orange",
+      "zh": "橙色",
+      "swatch": "#d78232"
+    },
+    {
+      "en": "Red",
+      "zh": "红色",
+      "swatch": "#c33938"
+    },
+    {
+      "en": "Brown",
+      "zh": "棕色",
+      "swatch": "#78584b"
+    },
+    {
+      "en": "White",
+      "zh": "白色",
+      "swatch": "#ffffff"
+    }
   ],
   "patterns": [
-    { "en": "Solid color", "zh": "纯色" },
-    { "en": "Polka dots", "zh": "波点" },
-    { "en": "Printed", "zh": "印花" }
+    {
+      "en": "Solid color",
+      "zh": "纯色"
+    },
+    {
+      "en": "Polka dots",
+      "zh": "波点"
+    },
+    {
+      "en": "Printed",
+      "zh": "印花"
+    }
   ],
   "customizable": "TODO_CUSTOMIZABLE",
   "seoTitle": {
@@ -181,5 +266,34 @@
     "zh": "淋膜花边杯的波浪形杯口围在甜点外侧。先按杯底选规格，再核对花边最高处与盒顶的距离。"
   },
   "featured": false,
-  "order": 97
+  "order": 97,
+  "styleGallery": {
+    "printable": true,
+    "styles": [
+      {
+        "name": {
+          "en": "White",
+          "zh": "白色"
+        },
+        "image": "../../assets/images/products/pet-coated-scalloped-rim-cups-m43-04-09-white.webp",
+        "pantone": "Opaque White"
+      },
+      {
+        "name": {
+          "en": "Natural kraft",
+          "zh": "本色"
+        },
+        "image": "../../assets/images/products/pet-coated-scalloped-rim-cups-m43-04-09-kraft.webp",
+        "pantone": "2309U"
+      },
+      {
+        "name": {
+          "en": "Brown",
+          "zh": "棕色"
+        },
+        "image": "../../assets/images/products/pet-coated-scalloped-rim-cups-m43-04-09-brown.webp",
+        "pantone": "Black 5U"
+      }
+    ]
+  }
 }

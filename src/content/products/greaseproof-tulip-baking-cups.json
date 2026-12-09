@@ -2,7 +2,10 @@
   "sku": "TODO_SKU_GREASEPROOF_TULIP_BAKING_CUPS",
   "slug": "greaseproof-tulip-baking-cups",
   "category": "tulip-shaped-baking-cups.json",
-  "title": { "en": "Greaseproof Tulip Baking Cups", "zh": "防油纸郁金香杯" },
+  "title": {
+    "en": "Greaseproof Tulip Baking Cups",
+    "zh": "防油纸郁金香杯"
+  },
   "summary": {
     "en": "Tall paper corners frame a muffin or cupcake in this greaseproof tulip cup. Match the bottom to the pan first, then choose the height of the points for your display.",
     "zh": "防油纸郁金香杯的纸角向上伸出，可围住玛芬或小蛋糕。先用杯底配模孔，再按陈列需要挑选尖角高度。"
@@ -22,6 +25,13 @@
     }
   ],
   "images": [
+    {
+      "image": "../../assets/images/products/greaseproof-tulip-baking-cups-m47-p653.webp",
+      "alt": {
+        "en": "Greaseproof Tulip Baking Cups — White",
+        "zh": "防油纸郁金香杯（白色）产品图"
+      }
+    },
     {
       "image": "../../assets/images/products/greaseproof-tulip-baking-cups-01.webp",
       "alt": {
@@ -44,7 +54,10 @@
   "gsm": "40 / 50 / 60",
   "sizes": [
     {
-      "name": { "en": "110", "zh": "110" },
+      "name": {
+        "en": "110",
+        "zh": "110"
+      },
       "baseDiameterMm": 35,
       "topDiameterMm": 65,
       "shape": "shaped",
@@ -56,7 +69,10 @@
       },
       "packages": [
         {
-          "packaging": { "en": "200 pcs / OPP bag", "zh": "200 只 / OPP 袋" },
+          "packaging": {
+            "en": "200 pcs / OPP bag",
+            "zh": "200 只 / OPP 袋"
+          },
           "cartonLoading": {
             "en": "200 pcs × 50 packs",
             "zh": "200 只 × 50 条"
@@ -67,14 +83,20 @@
       "paperWeight": "40 / 50 / 60"
     },
     {
-      "name": { "en": "140 · 50×70 mm", "zh": "140 · 50×70 mm" },
+      "name": {
+        "en": "140 · 50×70 mm",
+        "zh": "140 · 50×70 mm"
+      },
       "baseDiameterMm": 50,
       "heightMm": 70,
       "shape": "shaped",
       "paperWeight": "40 / 50 / 60"
     },
     {
-      "name": { "en": "150", "zh": "150" },
+      "name": {
+        "en": "150",
+        "zh": "150"
+      },
       "baseDiameterMm": 50,
       "shape": "shaped",
       "lowHeightMm": 50,
@@ -86,7 +108,10 @@
       },
       "packages": [
         {
-          "packaging": { "en": "200 pcs / OPP bag", "zh": "200 只 / OPP 袋" },
+          "packaging": {
+            "en": "200 pcs / OPP bag",
+            "zh": "200 只 / OPP 袋"
+          },
           "cartonLoading": {
             "en": "200 pcs × 20 packs",
             "zh": "200 只 × 20 条"
@@ -97,7 +122,10 @@
           "cartonSpec": "38 × 36 × 28 cm"
         },
         {
-          "packaging": { "en": "200 pcs / OPP bag", "zh": "200 只 / OPP 袋" },
+          "packaging": {
+            "en": "200 pcs / OPP bag",
+            "zh": "200 只 / OPP 袋"
+          },
           "cartonLoading": {
             "en": "200 pcs × 15 packs",
             "zh": "200 只 × 15 条"
@@ -108,8 +136,14 @@
           "cartonSpec": "38 × 36 × 21 cm"
         },
         {
-          "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
-          "cartonLoading": { "en": "50 pcs × 60 packs", "zh": "50 只 × 60 条" },
+          "packaging": {
+            "en": "50 pcs / OPP bag",
+            "zh": "50 只 / OPP 袋"
+          },
+          "cartonLoading": {
+            "en": "50 pcs × 60 packs",
+            "zh": "50 只 × 60 条"
+          },
           "packWeight": "47 g",
           "packSize": "8 × 8 × 14 cm",
           "cartonWeight": "3.45 kg",
@@ -120,7 +154,10 @@
       "paperWeight": "40 / 50 / 60"
     },
     {
-      "name": { "en": "160", "zh": "160" },
+      "name": {
+        "en": "160",
+        "zh": "160"
+      },
       "baseDiameterMm": 50,
       "heightMm": 85,
       "shape": "shaped",
@@ -131,7 +168,10 @@
       "unitWeight": "0.8 g",
       "packages": [
         {
-          "packaging": { "en": "200 pcs / OPP bag", "zh": "200 只 / OPP 袋" },
+          "packaging": {
+            "en": "200 pcs / OPP bag",
+            "zh": "200 只 / OPP 袋"
+          },
           "cartonLoading": {
             "en": "200 pcs × 20 packs",
             "zh": "200 只 × 20 条"
@@ -142,14 +182,20 @@
       "paperWeight": "40 / 50 / 60"
     },
     {
-      "name": { "en": "175 · 50×100 mm", "zh": "175 · 50×100 mm" },
+      "name": {
+        "en": "175 · 50×100 mm",
+        "zh": "175 · 50×100 mm"
+      },
       "baseDiameterMm": 50,
       "heightMm": 100,
       "shape": "shaped",
       "paperWeight": "40 / 50 / 60"
     },
     {
-      "name": { "en": "175 · 60×95 mm", "zh": "175 · 60×95 mm" },
+      "name": {
+        "en": "175 · 60×95 mm",
+        "zh": "175 · 60×95 mm"
+      },
       "baseDiameterMm": 60,
       "heightMm": 95,
       "shape": "shaped",
@@ -163,7 +209,10 @@
       },
       "packages": [
         {
-          "packaging": { "en": "200 pcs / OPP bag", "zh": "200 只 / OPP 袋" },
+          "packaging": {
+            "en": "200 pcs / OPP bag",
+            "zh": "200 只 / OPP 袋"
+          },
           "cartonLoading": {
             "en": "200 pcs × 20 packs",
             "zh": "200 只 × 20 条"
@@ -171,7 +220,10 @@
         }
       ],
       "hasLid": false,
-      "name": { "en": "165", "zh": "165" },
+      "name": {
+        "en": "165",
+        "zh": "165"
+      },
       "paperWeight": "40 / 50 / 60"
     },
     {
@@ -186,7 +238,10 @@
       },
       "packages": [
         {
-          "packaging": { "en": "200 pcs / OPP bag", "zh": "200 只 / OPP 袋" },
+          "packaging": {
+            "en": "200 pcs / OPP bag",
+            "zh": "200 只 / OPP 袋"
+          },
           "cartonLoading": {
             "en": "200 pcs × 20 packs",
             "zh": "200 只 × 20 条"
@@ -194,7 +249,10 @@
         }
       ],
       "hasLid": false,
-      "name": { "en": "170", "zh": "170" },
+      "name": {
+        "en": "170",
+        "zh": "170"
+      },
       "paperWeight": "40 / 50 / 60"
     },
     {
@@ -205,7 +263,10 @@
       },
       "packages": [
         {
-          "packaging": { "en": "200 pcs / OPP bag", "zh": "200 只 / OPP 袋" },
+          "packaging": {
+            "en": "200 pcs / OPP bag",
+            "zh": "200 只 / OPP 袋"
+          },
           "cartonLoading": {
             "en": "200 pcs × 20 packs",
             "zh": "200 只 × 20 条"
@@ -213,24 +274,79 @@
         }
       ],
       "hasLid": false,
-      "name": { "en": "175", "zh": "175" },
+      "name": {
+        "en": "175",
+        "zh": "175"
+      },
       "paperWeight": "40 / 50 / 60"
     }
   ],
   "colors": [
-    { "en": "White", "zh": "白色", "swatch": "#ffffff" },
-    { "en": "Natural kraft", "zh": "本色", "swatch": "#be9b70" },
-    { "en": "Dark brown", "zh": "深棕色", "swatch": "#4b352d" },
-    { "en": "Brown", "zh": "棕色", "swatch": "#78584b" },
-    { "en": "Pink", "zh": "粉色", "swatch": "#d591a8" },
-    { "en": "Turquoise", "zh": "蓝绿色", "swatch": "#4fb5b7" },
-    { "en": "Yellow", "zh": "黄色", "swatch": "#d9b631" },
-    { "en": "Green", "zh": "绿色", "swatch": "#6a9a4b" },
-    { "en": "Orange", "zh": "橙色", "swatch": "#d78232" },
-    { "en": "Red", "zh": "红色", "swatch": "#c33938" },
-    { "en": "Blue", "zh": "蓝色", "swatch": "#438eae" },
-    { "en": "Purple", "zh": "紫色", "swatch": "#8d5eaa" },
-    { "en": "Mint green", "zh": "薄荷绿", "swatch": "#71b9a6" }
+    {
+      "en": "White",
+      "zh": "白色",
+      "swatch": "#ffffff"
+    },
+    {
+      "en": "Natural kraft",
+      "zh": "本色",
+      "swatch": "#be9b70"
+    },
+    {
+      "en": "Dark brown",
+      "zh": "深棕色",
+      "swatch": "#4b352d"
+    },
+    {
+      "en": "Brown",
+      "zh": "棕色",
+      "swatch": "#78584b"
+    },
+    {
+      "en": "Pink",
+      "zh": "粉色",
+      "swatch": "#d591a8"
+    },
+    {
+      "en": "Turquoise",
+      "zh": "蓝绿色",
+      "swatch": "#4fb5b7"
+    },
+    {
+      "en": "Yellow",
+      "zh": "黄色",
+      "swatch": "#d9b631"
+    },
+    {
+      "en": "Green",
+      "zh": "绿色",
+      "swatch": "#6a9a4b"
+    },
+    {
+      "en": "Orange",
+      "zh": "橙色",
+      "swatch": "#d78232"
+    },
+    {
+      "en": "Red",
+      "zh": "红色",
+      "swatch": "#c33938"
+    },
+    {
+      "en": "Blue",
+      "zh": "蓝色",
+      "swatch": "#438eae"
+    },
+    {
+      "en": "Purple",
+      "zh": "紫色",
+      "swatch": "#8d5eaa"
+    },
+    {
+      "en": "Mint green",
+      "zh": "薄荷绿",
+      "swatch": "#71b9a6"
+    }
   ],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
@@ -247,5 +363,255 @@
     "zh": "防油纸郁金香杯的纸角向上伸出，可围住玛芬或小蛋糕。先用杯底配模孔，再按陈列需要挑选尖角高度。"
   },
   "featured": false,
-  "order": 106
+  "order": 106,
+  "styleGallery": {
+    "printable": true,
+    "styles": [
+      {
+        "name": {
+          "en": "White",
+          "zh": "白色"
+        },
+        "image": "../../assets/images/products/greaseproof-tulip-baking-cups-m47-p653.webp"
+      },
+      {
+        "name": {
+          "en": "Purple gingham",
+          "zh": "紫白格"
+        },
+        "image": "../../assets/images/products/greaseproof-tulip-baking-cups-m47-p640.webp"
+      },
+      {
+        "name": {
+          "en": "Green gingham",
+          "zh": "绿白格"
+        },
+        "image": "../../assets/images/products/greaseproof-tulip-baking-cups-m47-p641.webp"
+      },
+      {
+        "name": {
+          "en": "Pink gingham",
+          "zh": "粉白格"
+        },
+        "image": "../../assets/images/products/greaseproof-tulip-baking-cups-m47-p642.webp"
+      },
+      {
+        "name": {
+          "en": "Yellow gingham",
+          "zh": "黄白格"
+        },
+        "image": "../../assets/images/products/greaseproof-tulip-baking-cups-m47-p643.webp"
+      },
+      {
+        "name": {
+          "en": "Gold flowers on dark brown",
+          "zh": "深棕金花"
+        },
+        "image": "../../assets/images/products/greaseproof-tulip-baking-cups-m47-p644.webp"
+      },
+      {
+        "name": {
+          "en": "Gold lettering on white",
+          "zh": "白底金字"
+        },
+        "image": "../../assets/images/products/greaseproof-tulip-baking-cups-m47-p645.webp"
+      },
+      {
+        "name": {
+          "en": "Cartoons on kraft",
+          "zh": "牛皮色卡通"
+        },
+        "image": "../../assets/images/products/greaseproof-tulip-baking-cups-m47-p646.webp"
+      },
+      {
+        "name": {
+          "en": "Bright green",
+          "zh": "亮绿色"
+        },
+        "image": "../../assets/images/products/greaseproof-tulip-baking-cups-m47-p647.webp"
+      },
+      {
+        "name": {
+          "en": "Lettering on kraft",
+          "zh": "牛皮色字纹"
+        },
+        "image": "../../assets/images/products/greaseproof-tulip-baking-cups-m47-p648.webp"
+      },
+      {
+        "name": {
+          "en": "Dark brown",
+          "zh": "深棕色"
+        },
+        "image": "../../assets/images/products/greaseproof-tulip-baking-cups-m47-p649.webp"
+      },
+      {
+        "name": {
+          "en": "Yellow",
+          "zh": "黄色"
+        },
+        "image": "../../assets/images/products/greaseproof-tulip-baking-cups-m47-p650.webp"
+      },
+      {
+        "name": {
+          "en": "Black lettering on white",
+          "zh": "白底黑色字纹"
+        },
+        "image": "../../assets/images/products/greaseproof-tulip-baking-cups-m47-p651.webp"
+      },
+      {
+        "name": {
+          "en": "Red",
+          "zh": "红色"
+        },
+        "image": "../../assets/images/products/greaseproof-tulip-baking-cups-m47-p652.webp"
+      },
+      {
+        "name": {
+          "en": "White motifs on black",
+          "zh": "黑底白色花纹"
+        },
+        "image": "../../assets/images/products/greaseproof-tulip-baking-cups-m47-p654.webp"
+      },
+      {
+        "name": {
+          "en": "Natural kraft",
+          "zh": "牛皮色"
+        },
+        "image": "../../assets/images/products/greaseproof-tulip-baking-cups-m47-p655.webp"
+      },
+      {
+        "name": {
+          "en": "Black",
+          "zh": "黑色"
+        },
+        "image": "../../assets/images/products/greaseproof-tulip-baking-cups-m47-p656.webp"
+      },
+      {
+        "name": {
+          "en": "Pale pink",
+          "zh": "淡粉色"
+        },
+        "image": "../../assets/images/products/greaseproof-tulip-baking-cups-m47-p657.webp"
+      },
+      {
+        "name": {
+          "en": "Golden yellow",
+          "zh": "橙黄色"
+        },
+        "image": "../../assets/images/products/greaseproof-tulip-baking-cups-m47-p658.webp"
+      },
+      {
+        "name": {
+          "en": "Light blue",
+          "zh": "浅蓝色"
+        },
+        "image": "../../assets/images/products/greaseproof-tulip-baking-cups-m47-p659.webp"
+      },
+      {
+        "name": {
+          "en": "Newspaper print on white",
+          "zh": "白底报纸印花"
+        },
+        "image": "../../assets/images/products/greaseproof-tulip-baking-cups-m47-p660.webp"
+      },
+      {
+        "name": {
+          "en": "Red and green plaid",
+          "zh": "红绿色方格"
+        },
+        "image": "../../assets/images/products/greaseproof-tulip-baking-cups-m47-p661.webp"
+      },
+      {
+        "name": {
+          "en": "Red and green stripes",
+          "zh": "红绿色条纹"
+        },
+        "image": "../../assets/images/products/greaseproof-tulip-baking-cups-m47-p662.webp"
+      },
+      {
+        "name": {
+          "en": "Bakery print on kraft",
+          "zh": "牛皮色烘焙图案"
+        },
+        "image": "../../assets/images/products/greaseproof-tulip-baking-cups-m47-p663.webp"
+      },
+      {
+        "name": {
+          "en": "Pale green scrolls",
+          "zh": "浅绿卷纹"
+        },
+        "image": "../../assets/images/products/greaseproof-tulip-baking-cups-m47-p664.webp"
+      },
+      {
+        "name": {
+          "en": "Dark brown linework",
+          "zh": "深棕线纹"
+        },
+        "image": "../../assets/images/products/greaseproof-tulip-baking-cups-m47-p665.webp"
+      },
+      {
+        "name": {
+          "en": "Script on kraft",
+          "zh": "牛皮色字纹"
+        },
+        "image": "../../assets/images/products/greaseproof-tulip-baking-cups-m47-p666.webp"
+      },
+      {
+        "name": {
+          "en": "Roses on yellow",
+          "zh": "黄底玫瑰"
+        },
+        "image": "../../assets/images/products/greaseproof-tulip-baking-cups-m47-p667.webp"
+      },
+      {
+        "name": {
+          "en": "Roses on green",
+          "zh": "绿底玫瑰"
+        },
+        "image": "../../assets/images/products/greaseproof-tulip-baking-cups-m47-p668.webp"
+      },
+      {
+        "name": {
+          "en": "Roses on pink",
+          "zh": "粉底玫瑰"
+        },
+        "image": "../../assets/images/products/greaseproof-tulip-baking-cups-m47-p669.webp"
+      },
+      {
+        "name": {
+          "en": "Roses on blue",
+          "zh": "蓝底玫瑰"
+        },
+        "image": "../../assets/images/products/greaseproof-tulip-baking-cups-m47-p670.webp"
+      },
+      {
+        "name": {
+          "en": "Green holiday sprigs",
+          "zh": "绿色节日印花（枝叶）"
+        },
+        "image": "../../assets/images/products/greaseproof-tulip-baking-cups-m47-p679.webp"
+      },
+      {
+        "name": {
+          "en": "Red stars",
+          "zh": "红色星纹"
+        },
+        "image": "../../assets/images/products/greaseproof-tulip-baking-cups-m47-p680.webp"
+      },
+      {
+        "name": {
+          "en": "Red holiday motifs",
+          "zh": "红色节日印花"
+        },
+        "image": "../../assets/images/products/greaseproof-tulip-baking-cups-m47-p681.webp"
+      },
+      {
+        "name": {
+          "en": "Green holiday berries",
+          "zh": "绿色节日印花（果实）"
+        },
+        "image": "../../assets/images/products/greaseproof-tulip-baking-cups-m47-p682.webp"
+      }
+    ]
+  }
 }

@@ -2,7 +2,10 @@
   "sku": "TODO_SKU_PLAIN_MOLDED_BAKING_CUPS",
   "slug": "plain-molded-baking-cups",
   "category": "muffin-molded-cups.json",
-  "title": { "en": "Plain Molded Baking Cups", "zh": "普通机制杯" },
+  "title": {
+    "en": "Plain Molded Baking Cups",
+    "zh": "普通机制杯"
+  },
   "summary": {
     "en": "The plain exterior keeps attention on the muffin or small cake in this molded baking cup. Compare the formed sizes against your portion rather than judging size by the colour of the paper.",
     "zh": "素面机制杯以简洁的杯身陈列玛芬或小蛋糕。选购时可直接拿实际份量比成形规格，纸面颜色另行选择。"
@@ -73,20 +76,35 @@
       "scene": "display"
     }
   ],
-  "material": { "en": "PE-coated cupstock", "zh": "PE 淋膜口杯纸" },
+  "material": {
+    "en": "PE-coated cupstock",
+    "zh": "PE 淋膜口杯纸"
+  },
   "gsm": 160,
   "sizes": [
     {
-      "name": { "en": "Small", "zh": "小号" },
+      "name": {
+        "en": "Small",
+        "zh": "小号"
+      },
       "baseDiameterMm": 50,
       "heightMm": 45,
       "topDiameterMm": 60,
       "shape": "round",
-      "material": { "en": "PE-coated cupstock", "zh": "PE 淋膜口杯纸" },
+      "material": {
+        "en": "PE-coated cupstock",
+        "zh": "PE 淋膜口杯纸"
+      },
       "packages": [
         {
-          "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
-          "cartonLoading": { "en": "50 pcs × 96 packs", "zh": "50 只 × 96 条" },
+          "packaging": {
+            "en": "50 pcs / OPP bag",
+            "zh": "50 只 / OPP 袋"
+          },
+          "cartonLoading": {
+            "en": "50 pcs × 96 packs",
+            "zh": "50 只 × 96 条"
+          },
           "packWeight": "94 g",
           "packSize": "6 × 6 × 28 cm",
           "cartonWeight": "10.4 kg",
@@ -97,16 +115,28 @@
       "paperWeight": 160
     },
     {
-      "name": { "en": "Medium", "zh": "中号" },
+      "name": {
+        "en": "Medium",
+        "zh": "中号"
+      },
       "baseDiameterMm": 61,
       "heightMm": 55,
       "topDiameterMm": 70,
       "shape": "round",
-      "material": { "en": "PE-coated cupstock", "zh": "PE 淋膜口杯纸" },
+      "material": {
+        "en": "PE-coated cupstock",
+        "zh": "PE 淋膜口杯纸"
+      },
       "packages": [
         {
-          "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
-          "cartonLoading": { "en": "50 pcs × 60 packs", "zh": "50 只 × 60 条" },
+          "packaging": {
+            "en": "50 pcs / OPP bag",
+            "zh": "50 只 / OPP 袋"
+          },
+          "cartonLoading": {
+            "en": "50 pcs × 60 packs",
+            "zh": "50 只 × 60 条"
+          },
           "packWeight": "131 g",
           "packSize": "7 × 7 × 28 cm",
           "cartonWeight": "8.9 kg",
@@ -130,5 +160,143 @@
   },
   "featured": false,
   "order": 45,
-  "moreColorsOnRequest": true
+  "moreColorsOnRequest": true,
+  "styleGallery": {
+    "printable": true,
+    "styles": [
+      {
+        "name": {
+          "en": "Colourful animals",
+          "zh": "彩色小动物"
+        },
+        "image": "../../assets/images/products/plain-molded-baking-cups-m43-05-03-animals.webp"
+      },
+      {
+        "name": {
+          "en": "Cakes and stars",
+          "zh": "蛋糕与星星"
+        },
+        "image": "../../assets/images/products/plain-molded-baking-cups-m43-05-03-cakes.webp"
+      },
+      {
+        "name": {
+          "en": "Pink cartoons",
+          "zh": "粉色卡通"
+        },
+        "image": "../../assets/images/products/plain-molded-baking-cups-m47-p741.webp"
+      },
+      {
+        "name": {
+          "en": "Colourful fruit",
+          "zh": "彩色水果"
+        },
+        "image": "../../assets/images/products/plain-molded-baking-cups-m47-p742.webp"
+      },
+      {
+        "name": {
+          "en": "Strawberry desserts on white",
+          "zh": "白底粉色草莓甜点"
+        },
+        "image": "../../assets/images/products/plain-molded-baking-cups-m47-p743.webp"
+      },
+      {
+        "name": {
+          "en": "Candy on aqua",
+          "zh": "青底糖果"
+        },
+        "image": "../../assets/images/products/plain-molded-baking-cups-m47-p744.webp"
+      },
+      {
+        "name": {
+          "en": "Colourful flowers on white",
+          "zh": "白底彩色花"
+        },
+        "image": "../../assets/images/products/plain-molded-baking-cups-m47-p745.webp"
+      },
+      {
+        "name": {
+          "en": "Teddy bears on blue checks",
+          "zh": "蓝格小熊"
+        },
+        "image": "../../assets/images/products/plain-molded-baking-cups-m47-p746.webp"
+      },
+      {
+        "name": {
+          "en": "Desserts on green",
+          "zh": "绿底甜点"
+        },
+        "image": "../../assets/images/products/plain-molded-baking-cups-m47-p747.webp"
+      },
+      {
+        "name": {
+          "en": "Strawberries on white",
+          "zh": "白底草莓"
+        },
+        "image": "../../assets/images/products/plain-molded-baking-cups-m47-p748.webp"
+      },
+      {
+        "name": {
+          "en": "Cats on yellow",
+          "zh": "黄底小猫"
+        },
+        "image": "../../assets/images/products/plain-molded-baking-cups-m47-p749.webp"
+      },
+      {
+        "name": {
+          "en": "Colourful motifs on white",
+          "zh": "白底彩色图案"
+        },
+        "image": "../../assets/images/products/plain-molded-baking-cups-m47-p750.webp"
+      },
+      {
+        "name": {
+          "en": "Rainbows on pink",
+          "zh": "粉底彩虹"
+        },
+        "image": "../../assets/images/products/plain-molded-baking-cups-m47-p751.webp"
+      },
+      {
+        "name": {
+          "en": "Rabbits on yellow",
+          "zh": "黄底卡通兔"
+        },
+        "image": "../../assets/images/products/plain-molded-baking-cups-m47-p752.webp"
+      },
+      {
+        "name": {
+          "en": "Cartoons with pink and blue stripes",
+          "zh": "粉蓝竖纹卡通"
+        },
+        "image": "../../assets/images/products/plain-molded-baking-cups-m47-p753.webp"
+      },
+      {
+        "name": {
+          "en": "Red reindeer",
+          "zh": "红底驯鹿"
+        },
+        "image": "../../assets/images/products/plain-molded-baking-cups-m47-p767.webp"
+      },
+      {
+        "name": {
+          "en": "Red Christmas trees",
+          "zh": "红底圣诞树"
+        },
+        "image": "../../assets/images/products/plain-molded-baking-cups-m47-p768.webp"
+      },
+      {
+        "name": {
+          "en": "Bright green festive motifs",
+          "zh": "亮绿节日图案"
+        },
+        "image": "../../assets/images/products/plain-molded-baking-cups-m47-p769.webp"
+      },
+      {
+        "name": {
+          "en": "Green Santa illustration",
+          "zh": "绿底圣诞老人"
+        },
+        "image": "../../assets/images/products/plain-molded-baking-cups-m47-p770.webp"
+      }
+    ]
+  }
 }

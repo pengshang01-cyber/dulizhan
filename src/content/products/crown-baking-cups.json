@@ -12,6 +12,13 @@
   },
   "images": [
     {
+      "image": "../../assets/images/products/crown-baking-cups-m47-p684.webp",
+      "alt": {
+        "en": "Crown Baking Cups — Natural kraft crown",
+        "zh": "皇冠纸杯（本色皇冠）产品图"
+      }
+    },
+    {
       "image": "../../assets/images/products/crown-baking-cups-m45-main.webp",
       "alt": {
         "en": "Kraft-coloured crown baking cup with a pleated wall",
@@ -59,5 +66,24 @@
   },
   "draft": true,
   "featured": false,
-  "order": 109
+  "order": 109,
+  "styleGallery": {
+    "printable": false,
+    "styles": [
+      {
+        "name": {
+          "en": "Natural kraft crown",
+          "zh": "本色皇冠"
+        },
+        "image": "../../assets/images/products/crown-baking-cups-m47-p684.webp"
+      },
+      {
+        "name": {
+          "en": "White crown",
+          "zh": "白色皇冠"
+        },
+        "image": "../../assets/images/products/crown-baking-cups-m47-p694.webp"
+      }
+    ]
+  }
 }

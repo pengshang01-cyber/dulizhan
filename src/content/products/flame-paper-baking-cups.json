@@ -2,7 +2,10 @@
   "sku": "TODO_SKU_FLAME_PAPER_BAKING_CUPS",
   "slug": "flame-paper-baking-cups",
   "category": "tulip-shaped-baking-cups.json",
-  "title": { "en": "Flame-Shaped Baking Cups", "zh": "火焰纸杯" },
+  "title": {
+    "en": "Flame-Shaped Baking Cups",
+    "zh": "火焰纸杯"
+  },
   "summary": {
     "en": "The pointed paper panels break up the outline of this baking cup around a cake. Pick the paper colour to suit the display, then compare the full rim height with the space under the lid.",
     "zh": "火焰纸杯用向上伸出的尖边勾出糕点轮廓。可以先按陈列效果选颜色，再对照杯沿最高处核对盖内空间。"
@@ -62,21 +65,36 @@
       "sizeComparison": true
     }
   ],
-  "material": { "en": "PET-coated paper", "zh": "PET 淋膜纸" },
+  "material": {
+    "en": "PET-coated paper",
+    "zh": "PET 淋膜纸"
+  },
   "gsm": 110,
   "sizes": [
     {
-      "name": { "en": "140", "zh": "140" },
+      "name": {
+        "en": "140",
+        "zh": "140"
+      },
       "baseDiameterMm": 50,
       "shape": "shaped",
       "lowHeightMm": 47,
       "highHeightMm": 73,
-      "material": { "en": "PET-coated paper", "zh": "PET 淋膜纸" },
+      "material": {
+        "en": "PET-coated paper",
+        "zh": "PET 淋膜纸"
+      },
       "unitWeight": "2.1 g",
       "packages": [
         {
-          "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
-          "cartonLoading": { "en": "50 pcs × 60 packs", "zh": "50 只 × 60 条" },
+          "packaging": {
+            "en": "50 pcs / OPP bag",
+            "zh": "50 只 / OPP 袋"
+          },
+          "cartonLoading": {
+            "en": "50 pcs × 60 packs",
+            "zh": "50 只 × 60 条"
+          },
           "packWeight": "108.5 g",
           "packSize": "8.5 × 8.5 × 25 cm",
           "cartonWeight": "7.5 kg",
@@ -88,17 +106,61 @@
     }
   ],
   "colors": [
-    { "en": "Natural kraft", "zh": "本色", "swatch": "#be9b70" },
-    { "en": "Pink", "zh": "粉色", "swatch": "#d591a8" },
-    { "en": "Mint green", "zh": "薄荷绿", "swatch": "#71b9a6" },
-    { "en": "Yellow-green", "zh": "黄绿色", "swatch": "#aeb63a" },
-    { "en": "Blue", "zh": "蓝色", "swatch": "#438eae" },
-    { "en": "Green", "zh": "绿色", "swatch": "#6a9a4b" },
-    { "en": "Purple", "zh": "紫色", "swatch": "#8d5eaa" },
-    { "en": "Magenta", "zh": "玫红色", "swatch": "#c44081" },
-    { "en": "Orange", "zh": "橙色", "swatch": "#d78232" },
-    { "en": "Red", "zh": "红色", "swatch": "#c33938" },
-    { "en": "Brown", "zh": "棕色", "swatch": "#78584b" }
+    {
+      "en": "Natural kraft",
+      "zh": "本色",
+      "swatch": "#be9b70"
+    },
+    {
+      "en": "Pink",
+      "zh": "粉色",
+      "swatch": "#d591a8"
+    },
+    {
+      "en": "Mint green",
+      "zh": "薄荷绿",
+      "swatch": "#71b9a6"
+    },
+    {
+      "en": "Yellow-green",
+      "zh": "黄绿色",
+      "swatch": "#aeb63a"
+    },
+    {
+      "en": "Blue",
+      "zh": "蓝色",
+      "swatch": "#438eae"
+    },
+    {
+      "en": "Green",
+      "zh": "绿色",
+      "swatch": "#6a9a4b"
+    },
+    {
+      "en": "Purple",
+      "zh": "紫色",
+      "swatch": "#8d5eaa"
+    },
+    {
+      "en": "Magenta",
+      "zh": "玫红色",
+      "swatch": "#c44081"
+    },
+    {
+      "en": "Orange",
+      "zh": "橙色",
+      "swatch": "#d78232"
+    },
+    {
+      "en": "Red",
+      "zh": "红色",
+      "swatch": "#c33938"
+    },
+    {
+      "en": "Brown",
+      "zh": "棕色",
+      "swatch": "#78584b"
+    }
   ],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
@@ -111,5 +173,54 @@
     "zh": "火焰纸杯用向上伸出的尖边勾出糕点轮廓。可以先按陈列效果选颜色，再对照杯沿最高处核对盖内空间。"
   },
   "featured": false,
-  "order": 58
+  "order": 58,
+  "styleGallery": {
+    "printable": true,
+    "styles": [
+      {
+        "name": {
+          "en": "White",
+          "zh": "白色"
+        },
+        "image": "../../assets/images/products/flame-paper-baking-cups-m43-04-04-white.webp",
+        "pantone": "Opaque White"
+      },
+      {
+        "name": {
+          "en": "Natural kraft",
+          "zh": "本色"
+        },
+        "image": "../../assets/images/products/flame-paper-baking-cups-m43-04-04-kraft.webp",
+        "pantone": "2309U"
+      },
+      {
+        "name": {
+          "en": "Aqua gingham",
+          "zh": "青白格纹"
+        },
+        "image": "../../assets/images/products/flame-paper-baking-cups-m47-p577.webp"
+      },
+      {
+        "name": {
+          "en": "Yellow gingham",
+          "zh": "黄白格纹"
+        },
+        "image": "../../assets/images/products/flame-paper-baking-cups-m47-p578.webp"
+      },
+      {
+        "name": {
+          "en": "Green gingham",
+          "zh": "绿白格纹"
+        },
+        "image": "../../assets/images/products/flame-paper-baking-cups-m47-p579.webp"
+      },
+      {
+        "name": {
+          "en": "Pink gingham",
+          "zh": "粉白格纹"
+        },
+        "image": "../../assets/images/products/flame-paper-baking-cups-m47-p580.webp"
+      }
+    ]
+  }
 }

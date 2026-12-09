@@ -209,5 +209,24 @@
   },
   "featured": false,
   "order": 53,
-  "photoFirst": true
+  "photoFirst": true,
+  "styleGallery": {
+    "printable": true,
+    "styles": [
+      {
+        "name": {
+          "en": "White flowers on green",
+          "zh": "绿底白花"
+        },
+        "image": "../../assets/images/products/pet-coated-square-cups-green-white-flowers-m32.webp"
+      },
+      {
+        "name": {
+          "en": "Pink gingham",
+          "zh": "粉白格"
+        },
+        "image": "../../assets/images/products/pet-coated-square-cups-pink-check-m32.webp"
+      }
+    ]
+  }
 }

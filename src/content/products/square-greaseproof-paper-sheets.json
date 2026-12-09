@@ -2,14 +2,21 @@
   "sku": "TODO_SKU_SQUARE_GREASEPROOF_PAPER_SHEETS",
   "slug": "square-greaseproof-paper-sheets",
   "category": "baking-wrapping-paper.json",
-  "title": { "en": "Square Greaseproof Paper Sheets", "zh": "正方形防油纸片" },
+  "title": {
+    "en": "Square Greaseproof Paper Sheets",
+    "zh": "正方形防油纸片"
+  },
   "summary": {
     "en": "Square Greaseproof Paper Sheets made from greaseproof paper.",
     "zh": "正方形防油纸片，材质为 防油纸。"
   },
   "images": [
     {
-      "image": "../../assets/images/categories/greaseproof-cupcake-liners-placeholder.png"
+      "image": "../../assets/images/products/square-greaseproof-paper-sheets-m47-p924.webp",
+      "alt": {
+        "en": "Square Greaseproof Paper Sheets — Fruit on a light ground",
+        "zh": "正方形防油纸片（浅底水果）产品图"
+      }
     }
   ],
   "material": {
@@ -19,7 +26,10 @@
   "gsm": 40,
   "sizes": [
     {
-      "name": { "en": "15×15 cm", "zh": "15×15 cm" },
+      "name": {
+        "en": "15×15 cm",
+        "zh": "15×15 cm"
+      },
       "shape": "sheet",
       "length": 15,
       "width": 15,
@@ -27,7 +37,10 @@
       "widthUnit": "cm"
     },
     {
-      "name": { "en": "18×18 cm", "zh": "18×18 cm" },
+      "name": {
+        "en": "18×18 cm",
+        "zh": "18×18 cm"
+      },
       "shape": "sheet",
       "length": 18,
       "width": 18,
@@ -35,7 +48,10 @@
       "widthUnit": "cm"
     },
     {
-      "name": { "en": "20×20 cm", "zh": "20×20 cm" },
+      "name": {
+        "en": "20×20 cm",
+        "zh": "20×20 cm"
+      },
       "shape": "sheet",
       "length": 20,
       "width": 20,
@@ -43,7 +59,10 @@
       "widthUnit": "cm"
     },
     {
-      "name": { "en": "22×22 cm", "zh": "22×22 cm" },
+      "name": {
+        "en": "22×22 cm",
+        "zh": "22×22 cm"
+      },
       "shape": "sheet",
       "length": 22,
       "width": 22,
@@ -51,7 +70,10 @@
       "widthUnit": "cm"
     },
     {
-      "name": { "en": "25×25 cm", "zh": "25×25 cm" },
+      "name": {
+        "en": "25×25 cm",
+        "zh": "25×25 cm"
+      },
       "shape": "sheet",
       "length": 25,
       "width": 25,
@@ -59,7 +81,10 @@
       "widthUnit": "cm"
     },
     {
-      "name": { "en": "30×30 cm", "zh": "30×30 cm" },
+      "name": {
+        "en": "30×30 cm",
+        "zh": "30×30 cm"
+      },
       "shape": "sheet",
       "length": 30,
       "width": 30,
@@ -68,15 +93,38 @@
     }
   ],
   "colors": [
-    { "en": "White", "zh": "白色", "swatch": "#ffffff" },
-    { "en": "Pink gingham", "zh": "粉格", "swatch": "#d78caa" },
-    { "en": "Yellow gingham", "zh": "黄格", "swatch": "#d1b84e" },
-    { "en": "Green gingham", "zh": "绿格", "swatch": "#8ebd75" },
-    { "en": "Blue gingham", "zh": "蓝格", "swatch": "#7fbccb" }
+    {
+      "en": "White",
+      "zh": "白色",
+      "swatch": "#ffffff"
+    },
+    {
+      "en": "Pink gingham",
+      "zh": "粉格",
+      "swatch": "#d78caa"
+    },
+    {
+      "en": "Yellow gingham",
+      "zh": "黄格",
+      "swatch": "#d1b84e"
+    },
+    {
+      "en": "Green gingham",
+      "zh": "绿格",
+      "swatch": "#8ebd75"
+    },
+    {
+      "en": "Blue gingham",
+      "zh": "蓝格",
+      "swatch": "#7fbccb"
+    }
   ],
   "patterns": [],
   "customizable": true,
-  "packaging": { "en": "500 sheets/bag", "zh": "500 张/袋" },
+  "packaging": {
+    "en": "500 sheets/bag",
+    "zh": "500 张/袋"
+  },
   "seoTitle": {
     "en": "Square Greaseproof Paper Sheets",
     "zh": "正方形防油纸片"
