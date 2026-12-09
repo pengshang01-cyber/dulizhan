@@ -12,6 +12,13 @@
   },
   "images": [
     {
+      "image": "../../assets/images/products/retail-packed-cupcake-liners-m47-p250.webp",
+      "alt": {
+        "en": "Retail-Packed Cupcake Liners — Purple unicorn card pack",
+        "zh": "精包装蛋糕纸托（紫色独角兽吸卡装）产品图"
+      }
+    },
+    {
       "image": "../../assets/images/products/retail-packed-cupcake-liners-m45-main.webp",
       "alt": {
         "en": "Purple unicorn-print cupcake liners in a retail card pack",
@@ -37,6 +44,13 @@
       "alt": {
         "en": "Clear-front card pack with printed cupcake liners",
         "zh": "透明吸卡内的印花纸托"
+      }
+    },
+    {
+      "image": "../../assets/images/products/retail-packed-cupcake-liners-m47-p253.webp",
+      "alt": {
+        "en": "Retail-Packed Cupcake Liners — Pink unicorn card pack",
+        "zh": "精包装蛋糕纸托（粉色独角兽吸卡装）产品图"
       }
     }
   ],

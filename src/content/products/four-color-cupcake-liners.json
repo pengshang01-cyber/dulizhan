@@ -2,28 +2,193 @@
   "sku": "TODO_SKU_FOUR_COLOR_CUPCAKE_LINERS",
   "slug": "four-color-cupcake-liners",
   "category": "cupcake-liners.json",
-  "title": { "en": "Four-Color Cupcake Liners", "zh": "四色蛋糕纸托" },
+  "title": {
+    "en": "Four-Color Cupcake Liners",
+    "zh": "四色蛋糕纸托"
+  },
   "summary": {
     "en": "Four-Color Cupcake Liners in the cupcake liners range.",
     "zh": "四色蛋糕纸托，属于蛋糕纸托系列。"
   },
   "images": [
     {
-      "image": "../../assets/images/categories/standard-cupcake-liners-placeholder.png"
+      "image": "../../assets/images/products/four-color-cupcake-liners-m47-p131-2.webp",
+      "alt": {
+        "en": "Four-Color Cupcake Liners — White hearts on red",
+        "zh": "四色蛋糕纸托（红底白色爱心）产品图"
+      }
     }
   ],
-  "material": { "en": "Baking paper", "zh": "蛋糕纸" },
+  "material": {
+    "en": "Baking paper",
+    "zh": "蛋糕纸"
+  },
   "gsm": 38,
-  "sizes": [{ "name": { "en": "Four colors", "zh": "四色" } }],
+  "sizes": [
+    {
+      "name": {
+        "en": "Four colors",
+        "zh": "四色"
+      }
+    }
+  ],
   "colors": [],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
-  "seoTitle": { "en": "Four-Color Cupcake Liners", "zh": "四色蛋糕纸托" },
+  "seoTitle": {
+    "en": "Four-Color Cupcake Liners",
+    "zh": "四色蛋糕纸托"
+  },
   "seoDescription": {
     "en": "Four-Color Cupcake Liners in the cupcake liners range.",
     "zh": "四色蛋糕纸托，属于蛋糕纸托系列。"
   },
   "draft": true,
   "featured": false,
-  "order": 87
+  "order": 87,
+  "styleGallery": {
+    "printable": true,
+    "styles": [
+      {
+        "name": {
+          "en": "White hearts on red",
+          "zh": "红底白色爱心"
+        },
+        "image": "../../assets/images/products/four-color-cupcake-liners-m47-p131-2.webp"
+      },
+      {
+        "name": {
+          "en": "Small pink hearts",
+          "zh": "粉色小爱心"
+        },
+        "image": "../../assets/images/products/four-color-cupcake-liners-m47-p133.webp"
+      },
+      {
+        "name": {
+          "en": "Colourful motifs",
+          "zh": "彩色图案"
+        },
+        "image": "../../assets/images/products/four-color-cupcake-liners-m47-p140.webp"
+      },
+      {
+        "name": {
+          "en": "Concentric hearts",
+          "zh": "玫红同心爱心"
+        },
+        "image": "../../assets/images/products/four-color-cupcake-liners-m47-p135.webp"
+      },
+      {
+        "name": {
+          "en": "Hearts and lettering",
+          "zh": "白底爱心字样"
+        },
+        "image": "../../assets/images/products/four-color-cupcake-liners-m47-p137.webp"
+      },
+      {
+        "name": {
+          "en": "Dessert on pink",
+          "zh": "粉底甜点图案"
+        },
+        "image": "../../assets/images/products/four-color-cupcake-liners-m47-p139.webp"
+      },
+      {
+        "name": {
+          "en": "Colourful doodles",
+          "zh": "白底彩色涂鸦"
+        },
+        "image": "../../assets/images/products/four-color-cupcake-liners-m47-p131-7.webp"
+      },
+      {
+        "name": {
+          "en": "Pink floral lettering",
+          "zh": "粉色花纹字样"
+        },
+        "image": "../../assets/images/products/four-color-cupcake-liners-m47-p138.webp"
+      },
+      {
+        "name": {
+          "en": "Heart-shaped flower",
+          "zh": "粉色花形爱心"
+        },
+        "image": "../../assets/images/products/four-color-cupcake-liners-m47-p131-9.webp"
+      },
+      {
+        "name": {
+          "en": "Pastel floral",
+          "zh": "淡彩花卉"
+        },
+        "image": "../../assets/images/products/four-color-cupcake-liners-m47-p136.webp"
+      },
+      {
+        "name": {
+          "en": "White flowers on deep blue",
+          "zh": "深蓝白花"
+        },
+        "image": "../../assets/images/products/four-color-cupcake-liners-m47-p150.webp"
+      },
+      {
+        "name": {
+          "en": "Blue-green flowers",
+          "zh": "蓝绿色花卉"
+        },
+        "image": "../../assets/images/products/four-color-cupcake-liners-m47-p149.webp"
+      },
+      {
+        "name": {
+          "en": "Pale green roses",
+          "zh": "浅绿玫瑰"
+        },
+        "image": "../../assets/images/products/four-color-cupcake-liners-m47-p147.webp"
+      },
+      {
+        "name": {
+          "en": "Pink floral",
+          "zh": "粉色花卉"
+        },
+        "image": "../../assets/images/products/four-color-cupcake-liners-m47-p148.webp"
+      },
+      {
+        "name": {
+          "en": "Pale pink flowers",
+          "zh": "浅粉花卉"
+        },
+        "image": "../../assets/images/products/four-color-cupcake-liners-m47-p146.webp"
+      },
+      {
+        "name": {
+          "en": "Pink flowers on green",
+          "zh": "绿底粉花"
+        },
+        "image": "../../assets/images/products/four-color-cupcake-liners-m47-p144.webp"
+      },
+      {
+        "name": {
+          "en": "Flowers on red",
+          "zh": "红底花卉"
+        },
+        "image": "../../assets/images/products/four-color-cupcake-liners-m47-p151.webp"
+      },
+      {
+        "name": {
+          "en": "Flowers on blue",
+          "zh": "蓝底花朵"
+        },
+        "image": "../../assets/images/products/four-color-cupcake-liners-m47-p145.webp"
+      },
+      {
+        "name": {
+          "en": "Pale blue illustration",
+          "zh": "浅蓝图案"
+        },
+        "image": "../../assets/images/products/four-color-cupcake-liners-m47-p143.webp"
+      },
+      {
+        "name": {
+          "en": "Pink and blue gradient",
+          "zh": "粉蓝渐变"
+        },
+        "image": "../../assets/images/products/four-color-cupcake-liners-m47-p155.webp"
+      }
+    ]
+  }
 }

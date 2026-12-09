@@ -2,7 +2,10 @@
   "sku": "TODO_SKU_SQUARE_PAPER_LINERS",
   "slug": "square-paper-liners",
   "category": "cupcake-liners.json",
-  "title": { "en": "Square Paper Cake Liners", "zh": "正方形纸托" },
+  "title": {
+    "en": "Square Paper Cake Liners",
+    "zh": "正方形纸托"
+  },
   "summary": {
     "en": "A square footprint makes this paper liner a useful match for small brownies and square cake portions. Measure the space at the bottom of the box if the dessert will travel in its liner.",
     "zh": "正方形纸托适合方块布朗尼或方形切件。点心需要连托装盒时，先量盒内底部能放下的边长。"
@@ -23,6 +26,13 @@
   ],
   "images": [
     {
+      "image": "../../assets/images/products/square-paper-liners-m47-p117.webp",
+      "alt": {
+        "en": "Square Paper Cake Liners — Roses on yellow",
+        "zh": "正方形纸托（黄底玫瑰）产品图"
+      }
+    },
+    {
       "image": "../../assets/images/products/square-paper-liners-01.webp",
       "alt": {
         "en": "Square Paper Cake Liners — white square liner at an angle",
@@ -37,11 +47,17 @@
       }
     }
   ],
-  "material": { "en": "Baking paper", "zh": "蛋糕纸" },
+  "material": {
+    "en": "Baking paper",
+    "zh": "蛋糕纸"
+  },
   "gsm": 40,
   "sizes": [
     {
-      "name": { "en": "45×45×25 mm", "zh": "45×45×25 mm" },
+      "name": {
+        "en": "45×45×25 mm",
+        "zh": "45×45×25 mm"
+      },
       "heightMm": 25,
       "shape": "rectangular",
       "length": 45,
@@ -50,7 +66,10 @@
       "widthUnit": "mm"
     },
     {
-      "name": { "en": "60×60×30 mm", "zh": "60×60×30 mm" },
+      "name": {
+        "en": "60×60×30 mm",
+        "zh": "60×60×30 mm"
+      },
       "heightMm": 30,
       "shape": "rectangular",
       "length": 60,
@@ -62,7 +81,10 @@
   "colors": [],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
-  "packaging": { "en": "1000 pcs/pack × 50 packs", "zh": "1000 个/包 × 50 包" },
+  "packaging": {
+    "en": "1000 pcs/pack × 50 packs",
+    "zh": "1000 个/包 × 50 包"
+  },
   "seoTitle": {
     "en": "Square Paper Cake Liners | Junbeili",
     "zh": "正方形纸托｜俊焙利"
@@ -72,5 +94,38 @@
     "zh": "正方形纸托适合方块布朗尼或方形切件。点心需要连托装盒时，先量盒内底部能放下的边长。"
   },
   "featured": false,
-  "order": 81
+  "order": 81,
+  "styleGallery": {
+    "printable": true,
+    "styles": [
+      {
+        "name": {
+          "en": "Roses on yellow",
+          "zh": "黄底玫瑰"
+        },
+        "image": "../../assets/images/products/square-paper-liners-m47-p117.webp"
+      },
+      {
+        "name": {
+          "en": "Roses on blue",
+          "zh": "蓝底玫瑰"
+        },
+        "image": "../../assets/images/products/square-paper-liners-m47-p117-2.webp"
+      },
+      {
+        "name": {
+          "en": "Roses on green",
+          "zh": "绿底玫瑰"
+        },
+        "image": "../../assets/images/products/square-paper-liners-m47-p117-3.webp"
+      },
+      {
+        "name": {
+          "en": "Roses on pink",
+          "zh": "粉底玫瑰"
+        },
+        "image": "../../assets/images/products/square-paper-liners-m47-p117-4.webp"
+      }
+    ]
+  }
 }
