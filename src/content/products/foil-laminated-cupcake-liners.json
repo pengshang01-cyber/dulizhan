@@ -23,6 +23,13 @@
   ],
   "images": [
     {
+      "image": "../../assets/images/products/foil-laminated-cupcake-liners-m49-102-01.webp",
+      "alt": {
+        "en": "Foil-Laminated Cupcake Liners — Silver",
+        "zh": "铝箔复合纸托产品图，银色"
+      }
+    },
+    {
       "image": "../../assets/images/products/foil-laminated-cupcake-liners-01.webp",
       "alt": {
         "en": "Foil-Laminated Cupcake Liners — gold exterior and white pleated interior",
@@ -264,5 +271,94 @@
     "zh": "铝箔复合纸托的褶面带金属光泽，适合展示单只小蛋糕。选型时按成形后的杯底和高度配蛋糕，再用展开规格核对型号。"
   },
   "featured": false,
-  "order": 115
+  "order": 115,
+  "styleGallery": {
+    "printable": false,
+    "styles": [
+      {
+        "image": "../../assets/images/products/foil-laminated-cupcake-liners-m49-102-01.webp",
+        "name": {
+          "en": "Silver",
+          "zh": "银色"
+        }
+      },
+      {
+        "image": "../../assets/images/products/foil-laminated-cupcake-liners-m49-102-02.webp",
+        "name": {
+          "en": "Rose gold",
+          "zh": "玫瑰金"
+        }
+      },
+      {
+        "image": "../../assets/images/products/foil-laminated-cupcake-liners-m49-102-03.webp",
+        "name": {
+          "en": "Bright green",
+          "zh": "亮绿色"
+        }
+      },
+      {
+        "image": "../../assets/images/products/foil-laminated-cupcake-liners-m49-102-04.webp",
+        "name": {
+          "en": "Yellow-green",
+          "zh": "黄绿色"
+        }
+      },
+      {
+        "image": "../../assets/images/products/foil-laminated-cupcake-liners-m49-102-05.webp",
+        "name": {
+          "en": "Blue-green",
+          "zh": "蓝绿色"
+        }
+      },
+      {
+        "image": "../../assets/images/products/foil-laminated-cupcake-liners-m49-102-06.webp",
+        "name": {
+          "en": "Blue",
+          "zh": "蓝色"
+        }
+      },
+      {
+        "image": "../../assets/images/products/foil-laminated-cupcake-liners-m49-102-07.webp",
+        "name": {
+          "en": "Deep blue",
+          "zh": "深蓝色"
+        }
+      },
+      {
+        "image": "../../assets/images/products/foil-laminated-cupcake-liners-m49-102-08.webp",
+        "name": {
+          "en": "Purple",
+          "zh": "紫色"
+        }
+      },
+      {
+        "image": "../../assets/images/products/foil-laminated-cupcake-liners-m49-102-09.webp",
+        "name": {
+          "en": "Deep green",
+          "zh": "深绿色"
+        }
+      },
+      {
+        "image": "../../assets/images/products/foil-laminated-cupcake-liners-m49-102-10.webp",
+        "name": {
+          "en": "Magenta",
+          "zh": "玫红色"
+        }
+      },
+      {
+        "image": "../../assets/images/products/foil-laminated-cupcake-liners-m49-102-11.webp",
+        "name": {
+          "en": "Gold",
+          "zh": "金色"
+        }
+      },
+      {
+        "image": "../../assets/images/products/foil-laminated-cupcake-liners-m49-102-12.webp",
+        "name": {
+          "en": "Red",
+          "zh": "红色"
+        }
+      }
+    ]
+  }
 }
