@@ -83,3 +83,13 @@ description: 按俊焙利工厂确认的尺寸和原照，用 Blender 为纸杯�
 | 同款几种尺寸没留标记，图像很像，容易认错。 | 每换一个规格，先把写了规格的纸条和这只产品同拍，再移开纸条拍外观。一款一组，不合并未认出的尺寸。 |
 
 **可回查的原始记录**包含当时的照片、数值和未解决的问题。[M18](../../reviews/M18.md) · [M19](../../reviews/M19.md) · [M20](../../reviews/M20.md) · [M21](../../reviews/M21.md) · [M31 与 M31.1](https://github.com/pengshang01-cyber/dulizhan/blob/0cd2384149310dc9ab830488cb936ab2d83d27f8/docs/reviews/M31.md) · [家族与产品对应](https://github.com/pengshang01-cyber/dulizhan/blob/0cd2384149310dc9ab830488cb936ab2d83d27f8/docs/reviews/M31/families.md) · [M32 至 M32.3](https://github.com/pengshang01-cyber/dulizhan/blob/0cd2384149310dc9ab830488cb936ab2d83d27f8/docs/reviews/M32.md)
+
+## 在本机 Blender 里边看边改
+
+1. 在 Blender 的新窗口打开项目副本。鼠标移到画面里，按 N，打开右侧 **MCP for Blender**，点 **Start MCP Server**。Codex 先读连接状态和场景名，在空场景里建一个立方体并取回截图。工厂照片和项目模型留在本机，联网素材、AI 建模和使用记录都关闭。
+2. 先复制现有模型，核对副本和原件相同，再另存一份 Blender 文件。每次改前留下一个能退回的版本。确认当前场景就是本项目后再动手。
+3. 先拍旧模型，再按同一张实物照片定好相机、拍摄距离和灯光。手机贴近拍杯子时，远处的杯底看起来会小一些。先对镜头，再判断该改哪处杯形。旧、新模型共用一个镜头，照片和模型只等比放大，保留原边缘。
+4. 改完在 Blender 里转一圈看六面，特别看褶脚、薄边、亮斑和纸片相叠的地方。把交付的小模型文件重新打开再量一遍。一个角度的外边即使很接近，也要有能看清量点的照片或工厂确认表，才能认尺寸。
+5. Windows 如果能在终端启动，Codex 却找不到工具，在连接设置里写本次安装的 `uvx.exe` 完整路径。本机用保留的官方安装文件离线启动，连接地址是本机 `127.0.0.1`。插件的安全模式支持导入、渲染、截图和另存。收到脚本提示时，按提示把建模操作写成能直接检查的一步。两三次仍接不上，保留报错给工厂看。
+
+[M50 三款实物和模型对比](../../reviews/M50.md) · [作者的安装说明](https://github.com/ahujasid/mcp-for-blender#quickstart)
