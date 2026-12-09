@@ -195,4 +195,4 @@ M20 采用工厂提供的 143 mm 原料圆片和 5039 实测几何，将同一�
 
 - 2026-12-09，M49 工厂通过两款样板，后续按 M48 的完整单只做法继续，裙边要尽量贴近原照。
 
-- 2026-12-09 M51 第四批核对尖角、圆瓣、花边及机制杯高宽比。[看图和报告](../reviews/M51-4.md)
+- 2026-12-09 M51 随原来的三个 PR 分批送审。纸塑盒看 [#69](https://github.com/pengshang01-cyber/dulizhan/pull/69)，金属卷口杯看 [#70](https://github.com/pengshang01-cyber/dulizhan/pull/70)，花边、郁金香和机制杯等看 [#71](https://github.com/pengshang01-cyber/dulizhan/pull/71)。工厂按批回复。
