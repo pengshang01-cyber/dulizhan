@@ -79,4 +79,4 @@ M47 四批工厂未通过。第一批只返工防油蛋糕纸托和正方形纸�
 
 M48 两款纸托样板已通过，原 PR #66 已合并。M49 从其余纸托开始，纸盒、卷口杯及其他款各自送审。 [第一批看图记录](../reviews/M49-1.md)
 
-- 2026-12-09 M51 第二批核对纸塑盒两头尺寸、49 个盒盘及盖的核对。[看图和报告](../reviews/M51-2.md)
+- 2026-12-09 M51 随原来的三个 PR 分批送审。纸塑盒看 [#69](https://github.com/pengshang01-cyber/dulizhan/pull/69)，金属卷口杯看 [#70](https://github.com/pengshang01-cyber/dulizhan/pull/70)，花边、郁金香和机制杯等看 [#71](https://github.com/pengshang01-cyber/dulizhan/pull/71)。工厂按批回复。
