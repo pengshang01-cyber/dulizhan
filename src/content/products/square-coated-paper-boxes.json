@@ -23,6 +23,13 @@
   ],
   "images": [
     {
+      "image": "../../assets/images/products/square-coated-paper-boxes-m49-204-01.webp",
+      "alt": {
+        "en": "Square Coated Paper Cake Boxes — Bakery motifs on kraft · Open box",
+        "zh": "正方形淋膜纸盒产品图，本色烘焙图案 · 空盒"
+      }
+    },
+    {
       "image": "../../assets/images/products/square-coated-paper-boxes-m16-photo.webp",
       "alt": {
         "en": "Open cream square paper box with rolled edges",
@@ -168,5 +175,94 @@
     "zh": "正方形淋膜纸盒的长宽占位接近，可按方形或圆形食品选盒。先定盒身规格，再选择相配的盖子。"
   },
   "featured": false,
-  "order": 90
+  "order": 90,
+  "styleGallery": {
+    "printable": true,
+    "styles": [
+      {
+        "image": "../../assets/images/products/square-coated-paper-boxes-m49-204-01.webp",
+        "name": {
+          "en": "Bakery motifs on kraft · Open box",
+          "zh": "本色烘焙图案 · 空盒"
+        }
+      },
+      {
+        "image": "../../assets/images/products/square-coated-paper-boxes-m49-204-02.webp",
+        "name": {
+          "en": "Bakery motifs on kraft · With matching lid",
+          "zh": "本色烘焙图案 · 带盖效果"
+        }
+      },
+      {
+        "image": "../../assets/images/products/square-coated-paper-boxes-m49-204-03.webp",
+        "name": {
+          "en": "Kraft bear and heart print · open box",
+          "zh": "本色小熊爱心 · 空盒"
+        }
+      },
+      {
+        "image": "../../assets/images/products/square-coated-paper-boxes-m49-204-04.webp",
+        "name": {
+          "en": "Kraft bear and heart print · with lid",
+          "zh": "本色小熊爱心 · 带盖效果"
+        }
+      },
+      {
+        "image": "../../assets/images/products/square-coated-paper-boxes-m49-204-05.webp",
+        "name": {
+          "en": "Small lettering on kraft · Open box",
+          "zh": "本色小字 · 空盒"
+        }
+      },
+      {
+        "image": "../../assets/images/products/square-coated-paper-boxes-m49-204-06.webp",
+        "name": {
+          "en": "Small lettering on kraft · With matching lid",
+          "zh": "本色小字 · 带盖效果"
+        }
+      },
+      {
+        "image": "../../assets/images/products/square-coated-paper-boxes-m49-204-07.webp",
+        "name": {
+          "en": "Handwritten lettering on kraft · Open box",
+          "zh": "本色手写字 · 空盒"
+        }
+      },
+      {
+        "image": "../../assets/images/products/square-coated-paper-boxes-m49-204-08.webp",
+        "name": {
+          "en": "Handwritten lettering on kraft · With matching lid",
+          "zh": "本色手写字 · 带盖效果"
+        }
+      },
+      {
+        "image": "../../assets/images/products/square-coated-paper-boxes-m49-204-09.webp",
+        "name": {
+          "en": "Multicolour sprigs on kraft · Open box",
+          "zh": "本色彩色小花 · 空盒"
+        }
+      },
+      {
+        "image": "../../assets/images/products/square-coated-paper-boxes-m49-204-10.webp",
+        "name": {
+          "en": "Multicolour sprigs on kraft · With matching lid",
+          "zh": "本色彩色小花 · 带盖效果"
+        }
+      },
+      {
+        "image": "../../assets/images/products/square-coated-paper-boxes-m49-204-11.webp",
+        "name": {
+          "en": "Orange flowers on black · Open box",
+          "zh": "黑底橙花 · 空盒"
+        }
+      },
+      {
+        "image": "../../assets/images/products/square-coated-paper-boxes-m49-204-12.webp",
+        "name": {
+          "en": "Orange flowers on black · With matching lid",
+          "zh": "黑底橙花 · 带盖效果"
+        }
+      }
+    ]
+  }
 }
