@@ -23,6 +23,13 @@
   ],
   "images": [
     {
+      "image": "../../assets/images/products/greaseproof-cupcake-liners-m48-white.webp",
+      "alt": {
+        "zh": "白色防油蛋糕纸托产品图",
+        "en": "White pleated greaseproof cupcake liner"
+      }
+    },
+    {
       "image": "../../assets/images/products/greaseproof-cupcake-liners-01.webp",
       "alt": {
         "en": "Greaseproof Cupcake Liners — white fluted greaseproof liner",
@@ -142,5 +149,66 @@
     "zh": "这款防油蛋糕纸托可放进连模的模孔，用于单只纸杯蛋糕。复购时同时核对底径、侧壁高度和纸片展开尺寸。"
   },
   "featured": false,
-  "order": 75
+  "order": 75,
+  "styleGallery": {
+    "printable": true,
+    "styles": [
+      {
+        "name": {
+          "en": "White",
+          "zh": "白色"
+        },
+        "image": "../../assets/images/products/greaseproof-cupcake-liners-m48-white.webp"
+      },
+      {
+        "name": {
+          "en": "Green",
+          "zh": "绿色"
+        },
+        "image": "../../assets/images/products/greaseproof-cupcake-liners-m48-green.webp"
+      },
+      {
+        "name": {
+          "en": "Red",
+          "zh": "红色"
+        },
+        "image": "../../assets/images/products/greaseproof-cupcake-liners-m48-red.webp"
+      },
+      {
+        "name": {
+          "en": "Pink",
+          "zh": "粉色"
+        },
+        "image": "../../assets/images/products/greaseproof-cupcake-liners-m48-pink.webp"
+      },
+      {
+        "name": {
+          "en": "Light blue",
+          "zh": "浅蓝色"
+        },
+        "image": "../../assets/images/products/greaseproof-cupcake-liners-m48-light-blue.webp"
+      },
+      {
+        "name": {
+          "en": "Yellow",
+          "zh": "黄色"
+        },
+        "image": "../../assets/images/products/greaseproof-cupcake-liners-m48-yellow.webp"
+      },
+      {
+        "name": {
+          "en": "Dark brown",
+          "zh": "深棕色"
+        },
+        "image": "../../assets/images/products/greaseproof-cupcake-liners-m48-dark-brown.webp"
+      },
+      {
+        "name": {
+          "en": "Orange",
+          "zh": "橙色"
+        },
+        "image": "../../assets/images/products/greaseproof-cupcake-liners-m48-orange.webp"
+      }
+    ]
+  }
 }

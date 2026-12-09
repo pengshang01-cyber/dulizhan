@@ -23,6 +23,13 @@
   ],
   "images": [
     {
+      "image": "../../assets/images/products/square-paper-liners-m48-roses-yellow.webp",
+      "alt": {
+        "zh": "黄底玫瑰正方形纸托产品图，倒扣展示底部花纹",
+        "en": "Square paper cake liner, inverted to show the roses on yellow"
+      }
+    },
+    {
       "image": "../../assets/images/products/square-paper-liners-01.webp",
       "alt": {
         "en": "Square Paper Cake Liners — white square liner at an angle",
@@ -72,5 +79,38 @@
     "zh": "正方形纸托适合方块布朗尼或方形切件。点心需要连托装盒时，先量盒内底部能放下的边长。"
   },
   "featured": false,
-  "order": 81
+  "order": 81,
+  "styleGallery": {
+    "printable": true,
+    "styles": [
+      {
+        "name": {
+          "en": "Roses on yellow",
+          "zh": "黄底玫瑰"
+        },
+        "image": "../../assets/images/products/square-paper-liners-m48-roses-yellow.webp"
+      },
+      {
+        "name": {
+          "en": "Roses on blue",
+          "zh": "蓝底玫瑰"
+        },
+        "image": "../../assets/images/products/square-paper-liners-m48-roses-blue.webp"
+      },
+      {
+        "name": {
+          "en": "Roses on green",
+          "zh": "绿底玫瑰"
+        },
+        "image": "../../assets/images/products/square-paper-liners-m48-roses-green.webp"
+      },
+      {
+        "name": {
+          "en": "Roses on pink",
+          "zh": "粉底玫瑰"
+        },
+        "image": "../../assets/images/products/square-paper-liners-m48-roses-pink.webp"
+      }
+    ]
+  }
 }
