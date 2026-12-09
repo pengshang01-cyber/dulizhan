@@ -73,11 +73,17 @@
       "sizeComparison": true
     }
   ],
-  "material": { "en": "PET-coated paper", "zh": "PET 淋膜纸" },
+  "material": {
+    "en": "PET-coated paper",
+    "zh": "PET 淋膜纸"
+  },
   "gsm": 110,
   "sizes": [
     {
-      "name": { "en": "2525", "zh": "2525" },
+      "name": {
+        "en": "2525",
+        "zh": "2525"
+      },
       "baseDiameterMm": 25,
       "heightMm": 25,
       "topDiameterMm": 35,
@@ -92,16 +98,25 @@
       ]
     },
     {
-      "name": { "en": "3830", "zh": "3830" },
+      "name": {
+        "en": "3830",
+        "zh": "3830"
+      },
       "baseDiameterMm": 38,
       "heightMm": 30,
       "topDiameterMm": 50,
       "shape": "round",
-      "material": { "en": "PET-coated paper", "zh": "PET 淋膜纸" },
+      "material": {
+        "en": "PET-coated paper",
+        "zh": "PET 淋膜纸"
+      },
       "unitWeight": "0.8 g",
       "packages": [
         {
-          "packaging": { "en": "100 pcs / OPP bag", "zh": "100 只 / OPP 袋" },
+          "packaging": {
+            "en": "100 pcs / OPP bag",
+            "zh": "100 只 / OPP 袋"
+          },
           "cartonLoading": {
             "en": "100 pcs × 30 packs",
             "zh": "100 只 × 30 条"
@@ -116,16 +131,25 @@
       "paperWeight": 110
     },
     {
-      "name": { "en": "4435", "zh": "4435" },
+      "name": {
+        "en": "4435",
+        "zh": "4435"
+      },
       "baseDiameterMm": 44,
       "heightMm": 35,
       "topDiameterMm": 58,
       "shape": "round",
-      "material": { "en": "PET-coated paper", "zh": "PET 淋膜纸" },
+      "material": {
+        "en": "PET-coated paper",
+        "zh": "PET 淋膜纸"
+      },
       "unitWeight": "1.2 g",
       "packages": [
         {
-          "packaging": { "en": "100 pcs / OPP bag", "zh": "100 只 / OPP 袋" },
+          "packaging": {
+            "en": "100 pcs / OPP bag",
+            "zh": "100 只 / OPP 袋"
+          },
           "cartonLoading": {
             "en": "100 pcs × 30 packs",
             "zh": "100 只 × 30 条"
@@ -140,17 +164,29 @@
       "paperWeight": 110
     },
     {
-      "name": { "en": "5039", "zh": "5039" },
+      "name": {
+        "en": "5039",
+        "zh": "5039"
+      },
       "baseDiameterMm": 50,
       "heightMm": 39,
       "topDiameterMm": 69,
       "shape": "round",
-      "material": { "en": "PET-coated paper", "zh": "PET 淋膜纸" },
+      "material": {
+        "en": "PET-coated paper",
+        "zh": "PET 淋膜纸"
+      },
       "unitWeight": "1.5 g",
       "packages": [
         {
-          "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
-          "cartonLoading": { "en": "50 pcs × 60 packs", "zh": "50 只 × 60 条" },
+          "packaging": {
+            "en": "50 pcs / OPP bag",
+            "zh": "50 只 / OPP 袋"
+          },
+          "cartonLoading": {
+            "en": "50 pcs × 60 packs",
+            "zh": "50 只 × 60 条"
+          },
           "packWeight": "89.5 g",
           "packSize": "7 × 7 × 16 cm",
           "cartonWeight": "6.1 kg",
@@ -161,17 +197,29 @@
       "paperWeight": 110
     },
     {
-      "name": { "en": "6040", "zh": "6040" },
+      "name": {
+        "en": "6040",
+        "zh": "6040"
+      },
       "baseDiameterMm": 60,
       "heightMm": 40,
       "topDiameterMm": 80,
       "shape": "round",
-      "material": { "en": "PET-coated paper", "zh": "PET 淋膜纸" },
+      "material": {
+        "en": "PET-coated paper",
+        "zh": "PET 淋膜纸"
+      },
       "unitWeight": "1.9 g",
       "packages": [
         {
-          "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
-          "cartonLoading": { "en": "50 pcs × 60 packs", "zh": "50 只 × 60 条" },
+          "packaging": {
+            "en": "50 pcs / OPP bag",
+            "zh": "50 只 / OPP 袋"
+          },
+          "cartonLoading": {
+            "en": "50 pcs × 60 packs",
+            "zh": "50 只 × 60 条"
+          },
           "packWeight": "102 g",
           "packSize": "8 × 8 × 16 cm",
           "cartonWeight": "6.8 kg",
@@ -182,7 +230,10 @@
       "paperWeight": 110
     },
     {
-      "name": { "en": "7540", "zh": "7540" },
+      "name": {
+        "en": "7540",
+        "zh": "7540"
+      },
       "baseDiameterMm": 75,
       "heightMm": 40,
       "topDiameterMm": 90,
@@ -197,17 +248,29 @@
       ]
     },
     {
-      "name": { "en": "8928", "zh": "8928" },
+      "name": {
+        "en": "8928",
+        "zh": "8928"
+      },
       "baseDiameterMm": 89,
       "heightMm": 28,
       "topDiameterMm": 103,
       "shape": "round",
-      "material": { "en": "PET-coated paper", "zh": "PET 淋膜纸" },
+      "material": {
+        "en": "PET-coated paper",
+        "zh": "PET 淋膜纸"
+      },
       "unitWeight": "2.1 g",
       "packages": [
         {
-          "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
-          "cartonLoading": { "en": "50 pcs × 60 packs", "zh": "50 只 × 60 条" },
+          "packaging": {
+            "en": "50 pcs / OPP bag",
+            "zh": "50 只 / OPP 袋"
+          },
+          "cartonLoading": {
+            "en": "50 pcs × 60 packs",
+            "zh": "50 只 × 60 条"
+          },
           "packWeight": "112 g",
           "cartonSpec": "62 × 28 × 52"
         }
@@ -217,21 +280,78 @@
     }
   ],
   "colors": [
-    { "en": "Lavender", "zh": "浅紫色", "swatch": "#b5a1cb" },
-    { "en": "Pink", "zh": "粉色", "swatch": "#d591a8" },
-    { "en": "Mint green", "zh": "薄荷绿", "swatch": "#71b9a6" },
-    { "en": "Magenta", "zh": "玫红色", "swatch": "#c44081" },
-    { "en": "Orange", "zh": "橙色", "swatch": "#d78232" },
-    { "en": "Yellow-green", "zh": "黄绿色", "swatch": "#aeb63a" },
-    { "en": "Blue", "zh": "蓝色", "swatch": "#438eae" },
-    { "en": "Green", "zh": "绿色", "swatch": "#6a9a4b" },
-    { "en": "Purple", "zh": "紫色", "swatch": "#8d5eaa" },
-    { "en": "Red", "zh": "红色", "swatch": "#c33938" },
-    { "en": "Brown", "zh": "棕色", "swatch": "#78584b" },
-    { "en": "White", "zh": "白色", "swatch": "#ffffff" },
-    { "en": "Natural kraft", "zh": "本色", "swatch": "#be9b70" }
+    {
+      "en": "Lavender",
+      "zh": "浅紫色",
+      "swatch": "#b5a1cb"
+    },
+    {
+      "en": "Pink",
+      "zh": "粉色",
+      "swatch": "#d591a8"
+    },
+    {
+      "en": "Mint green",
+      "zh": "薄荷绿",
+      "swatch": "#71b9a6"
+    },
+    {
+      "en": "Magenta",
+      "zh": "玫红色",
+      "swatch": "#c44081"
+    },
+    {
+      "en": "Orange",
+      "zh": "橙色",
+      "swatch": "#d78232"
+    },
+    {
+      "en": "Yellow-green",
+      "zh": "黄绿色",
+      "swatch": "#aeb63a"
+    },
+    {
+      "en": "Blue",
+      "zh": "蓝色",
+      "swatch": "#438eae"
+    },
+    {
+      "en": "Green",
+      "zh": "绿色",
+      "swatch": "#6a9a4b"
+    },
+    {
+      "en": "Purple",
+      "zh": "紫色",
+      "swatch": "#8d5eaa"
+    },
+    {
+      "en": "Red",
+      "zh": "红色",
+      "swatch": "#c33938"
+    },
+    {
+      "en": "Brown",
+      "zh": "棕色",
+      "swatch": "#78584b"
+    },
+    {
+      "en": "White",
+      "zh": "白色",
+      "swatch": "#ffffff"
+    },
+    {
+      "en": "Natural kraft",
+      "zh": "本色",
+      "swatch": "#be9b70"
+    }
   ],
-  "patterns": [{ "en": "Polka dot", "zh": "波点" }],
+  "patterns": [
+    {
+      "en": "Polka dot",
+      "zh": "波点"
+    }
+  ],
   "customizable": true,
   "seoTitle": {
     "en": "PET-Coated Round Rolled-Rim Baking Cups | Junbeili",
@@ -242,5 +362,33 @@
     "zh": "PET 淋膜圆形卷口杯的侧壁有压褶，杯口卷成一圈。5039 规格可在在线定制页同时看平纸上的设计和成杯后褶子遮住的位置。"
   },
   "featured": false,
-  "order": 14
+  "order": 14,
+  "styleGallery": {
+    "printable": true,
+    "styles": [
+      {
+        "name": {
+          "en": "White",
+          "zh": "素白"
+        },
+        "image": "../../assets/images/products/pet-coated-round-rolled-rim-baking-cups-white5039.webp",
+        "pantone": "Opaque White"
+      },
+      {
+        "name": {
+          "en": "Natural kraft",
+          "zh": "本色"
+        },
+        "image": "../../assets/images/products/pet-coated-round-rolled-rim-baking-cups-kraft3830.webp",
+        "pantone": "2309U"
+      },
+      {
+        "name": {
+          "en": "Pink gingham",
+          "zh": "粉白格"
+        },
+        "image": "../../assets/images/products/pet-coated-round-rolled-rim-baking-cups-m47-p307.webp"
+      }
+    ]
+  }
 }

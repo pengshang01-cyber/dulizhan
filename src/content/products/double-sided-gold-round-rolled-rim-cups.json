@@ -95,7 +95,10 @@
   "gsm": 110,
   "sizes": [
     {
-      "name": { "en": "3830", "zh": "3830" },
+      "name": {
+        "en": "3830",
+        "zh": "3830"
+      },
       "baseDiameterMm": 38,
       "heightMm": 30,
       "topDiameterMm": 50,
@@ -107,7 +110,10 @@
       "unitWeight": "1.1 g",
       "packages": [
         {
-          "packaging": { "en": "100 pcs / OPP bag", "zh": "100 只 / OPP 袋" },
+          "packaging": {
+            "en": "100 pcs / OPP bag",
+            "zh": "100 只 / OPP 袋"
+          },
           "cartonLoading": {
             "en": "100 pcs × 30 packs",
             "zh": "100 只 × 30 条"
@@ -121,7 +127,10 @@
       "paperWeight": 110
     },
     {
-      "name": { "en": "4435", "zh": "4435" },
+      "name": {
+        "en": "4435",
+        "zh": "4435"
+      },
       "baseDiameterMm": 44,
       "heightMm": 35,
       "topDiameterMm": 58,
@@ -133,7 +142,10 @@
       "unitWeight": "1.5 g",
       "packages": [
         {
-          "packaging": { "en": "100 pcs / OPP bag", "zh": "100 只 / OPP 袋" },
+          "packaging": {
+            "en": "100 pcs / OPP bag",
+            "zh": "100 只 / OPP 袋"
+          },
           "cartonLoading": {
             "en": "100 pcs × 30 packs",
             "zh": "100 只 × 30 条"
@@ -147,7 +159,10 @@
       "paperWeight": 110
     },
     {
-      "name": { "en": "5039", "zh": "5039" },
+      "name": {
+        "en": "5039",
+        "zh": "5039"
+      },
       "baseDiameterMm": 50,
       "heightMm": 39,
       "topDiameterMm": 68,
@@ -159,8 +174,14 @@
       "unitWeight": "1.9 g",
       "packages": [
         {
-          "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
-          "cartonLoading": { "en": "50 pcs × 60 packs", "zh": "50 只 × 60 条" },
+          "packaging": {
+            "en": "50 pcs / OPP bag",
+            "zh": "50 只 / OPP 袋"
+          },
+          "cartonLoading": {
+            "en": "50 pcs × 60 packs",
+            "zh": "50 只 × 60 条"
+          },
           "packWeight": "93.6 g",
           "packSize": "7 × 7 × 16 cm",
           "cartonWeight": "6.3 kg",
@@ -171,7 +192,10 @@
       "paperWeight": 110
     },
     {
-      "name": { "en": "6040", "zh": "6040" },
+      "name": {
+        "en": "6040",
+        "zh": "6040"
+      },
       "baseDiameterMm": 60,
       "heightMm": 40,
       "topDiameterMm": 80,
@@ -183,8 +207,14 @@
       "unitWeight": "2.2 g",
       "packages": [
         {
-          "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
-          "cartonLoading": { "en": "50 pcs × 60 packs", "zh": "50 只 × 60 条" },
+          "packaging": {
+            "en": "50 pcs / OPP bag",
+            "zh": "50 只 / OPP 袋"
+          },
+          "cartonLoading": {
+            "en": "50 pcs × 60 packs",
+            "zh": "50 只 × 60 条"
+          },
           "packWeight": "112 g",
           "packSize": "8 × 8 × 16 cm",
           "cartonWeight": "7.4 kg",
@@ -195,7 +225,13 @@
       "paperWeight": 110
     }
   ],
-  "colors": [{ "en": "Gold", "zh": "金色", "swatch": "#c6a244" }],
+  "colors": [
+    {
+      "en": "Gold",
+      "zh": "金色",
+      "swatch": "#c6a244"
+    }
+  ],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
   "seoTitle": {
@@ -207,5 +243,45 @@
     "zh": "圆形卷口杯内外都要金色时，可选这款双面金杯。选型号时可对照规格表中的底径和高度，配合实际糕点大小。"
   },
   "featured": false,
-  "order": 28
+  "order": 28,
+  "styleGallery": {
+    "printable": false,
+    "styles": [
+      {
+        "name": {
+          "en": "Gold",
+          "zh": "金色"
+        },
+        "image": "../../assets/images/products/double-sided-gold-round-rolled-rim-cups-m43-03-15-gold.webp"
+      },
+      {
+        "name": {
+          "en": "Metallic red",
+          "zh": "金属红"
+        },
+        "image": "../../assets/images/products/double-sided-gold-round-rolled-rim-cups-m43-03-15-redfoil.webp"
+      },
+      {
+        "name": {
+          "en": "Metallic rose",
+          "zh": "金属玫红"
+        },
+        "image": "../../assets/images/products/double-sided-gold-round-rolled-rim-cups-m43-03-15-rose.webp"
+      },
+      {
+        "name": {
+          "en": "Champagne",
+          "zh": "香槟色"
+        },
+        "image": "../../assets/images/products/double-sided-gold-round-rolled-rim-cups-m43-03-15-champagne.webp"
+      },
+      {
+        "name": {
+          "en": "Silver",
+          "zh": "银色"
+        },
+        "image": "../../assets/images/products/double-sided-gold-round-rolled-rim-cups-m43-03-15-silver.webp"
+      }
+    ]
+  }
 }

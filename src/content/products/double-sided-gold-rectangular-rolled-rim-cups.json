@@ -96,7 +96,10 @@
   "gsm": 110,
   "sizes": [
     {
-      "name": { "en": "80×40×40 mm", "zh": "80×40×40 mm" },
+      "name": {
+        "en": "80×40×40 mm",
+        "zh": "80×40×40 mm"
+      },
       "heightMm": 40,
       "shape": "rectangular",
       "baseLengthMm": 80,
@@ -109,8 +112,14 @@
       },
       "packages": [
         {
-          "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
-          "cartonLoading": { "en": "50 pcs × 60 packs", "zh": "50 只 × 60 条" },
+          "packaging": {
+            "en": "50 pcs / OPP bag",
+            "zh": "50 只 / OPP 袋"
+          },
+          "cartonLoading": {
+            "en": "50 pcs × 60 packs",
+            "zh": "50 只 × 60 条"
+          },
           "packSize": "11 × 6 × 20 cm",
           "cartonSpec": "57 × 37 × 42"
         }
@@ -121,10 +130,16 @@
         "baseLengthMm": 110,
         "baseWidthMm": 65,
         "heightMm": 25,
-        "material": { "en": "PET", "zh": "PET" },
+        "material": {
+          "en": "PET",
+          "zh": "PET"
+        },
         "packages": [
           {
-            "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
+            "packaging": {
+              "en": "50 pcs / OPP bag",
+              "zh": "50 只 / OPP 袋"
+            },
             "cartonLoading": {
               "en": "50 pcs × 60 packs",
               "zh": "50 只 × 60 条"
@@ -139,7 +154,13 @@
       "paperWeight": 110
     }
   ],
-  "colors": [{ "en": "Gold", "zh": "金色", "swatch": "#c6a244" }],
+  "colors": [
+    {
+      "en": "Gold",
+      "zh": "金色",
+      "swatch": "#c6a244"
+    }
+  ],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
   "seoTitle": {
@@ -151,5 +172,31 @@
     "zh": "双面金长方形卷口杯可盛小条蛋糕或条状点心，开口四周有卷边。杯内和杯外都能看到金色。"
   },
   "featured": false,
-  "order": 24
+  "order": 24,
+  "styleGallery": {
+    "printable": false,
+    "styles": [
+      {
+        "name": {
+          "en": "Gold",
+          "zh": "金色"
+        },
+        "image": "../../assets/images/products/double-sided-gold-rectangular-rolled-rim-cups-m43-03-11-gold.webp"
+      },
+      {
+        "name": {
+          "en": "Champagne",
+          "zh": "香槟色"
+        },
+        "image": "../../assets/images/products/double-sided-gold-rectangular-rolled-rim-cups-m43-03-11-champagne.webp"
+      },
+      {
+        "name": {
+          "en": "Silver",
+          "zh": "银色"
+        },
+        "image": "../../assets/images/products/double-sided-gold-rectangular-rolled-rim-cups-m43-03-11-silver.webp"
+      }
+    ]
+  }
 }

@@ -30,6 +30,13 @@
   ],
   "images": [
     {
+      "image": "../../assets/images/products/single-sided-gold-rectangular-rolled-rim-cups-m47-p465.webp",
+      "alt": {
+        "en": "Single-Sided Gold Rectangular Rolled-Rim Cups — Purple and blue rosettes",
+        "zh": "单面金长方形卷口杯（紫蓝圆花）产品图"
+      }
+    },
+    {
       "image": "../../assets/images/products/single-sided-gold-rectangular-rolled-rim-cups-m15-photo.webp",
       "alt": {
         "en": "Single-Sided Gold Rectangular Rolled-Rim Cups in size 80×40×40 mm",
@@ -74,7 +81,10 @@
   "gsm": 110,
   "sizes": [
     {
-      "name": { "en": "80×40×40 mm", "zh": "80×40×40 mm" },
+      "name": {
+        "en": "80×40×40 mm",
+        "zh": "80×40×40 mm"
+      },
       "heightMm": 40,
       "shape": "rectangular",
       "baseLengthMm": 80,
@@ -88,8 +98,14 @@
       "unitWeight": "2.5 g",
       "packages": [
         {
-          "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
-          "cartonLoading": { "en": "50 pcs × 60 packs", "zh": "50 只 × 60 条" },
+          "packaging": {
+            "en": "50 pcs / OPP bag",
+            "zh": "50 只 / OPP 袋"
+          },
+          "cartonLoading": {
+            "en": "50 pcs × 60 packs",
+            "zh": "50 只 × 60 条"
+          },
           "packWeight": "132.4 g",
           "packSize": "11 × 6 × 20 cm",
           "cartonWeight": "8.95 kg",
@@ -102,10 +118,16 @@
         "baseLengthMm": 110,
         "baseWidthMm": 65,
         "heightMm": 25,
-        "material": { "en": "PET", "zh": "PET" },
+        "material": {
+          "en": "PET",
+          "zh": "PET"
+        },
         "packages": [
           {
-            "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
+            "packaging": {
+              "en": "50 pcs / OPP bag",
+              "zh": "50 只 / OPP 袋"
+            },
             "cartonLoading": {
               "en": "50 pcs × 60 packs",
               "zh": "50 只 × 60 条"
@@ -121,15 +143,48 @@
     }
   ],
   "colors": [
-    { "en": "Gold interior", "zh": "金色内壁", "swatch": "#c6a244" },
-    { "en": "White exterior", "zh": "白色外壁", "swatch": "#ffffff" },
-    { "en": "Red exterior", "zh": "红色外壁", "swatch": "#c33938" },
-    { "en": "Pink exterior", "zh": "粉色外壁", "swatch": "#d591a8" },
-    { "en": "Brown exterior", "zh": "棕色外壁", "swatch": "#78584b" },
-    { "en": "Blue exterior", "zh": "蓝色外壁", "swatch": "#438eae" },
-    { "en": "Mint green exterior", "zh": "薄荷绿外壁", "swatch": "#71b9a6" }
+    {
+      "en": "Gold interior",
+      "zh": "金色内壁",
+      "swatch": "#c6a244"
+    },
+    {
+      "en": "White exterior",
+      "zh": "白色外壁",
+      "swatch": "#ffffff"
+    },
+    {
+      "en": "Red exterior",
+      "zh": "红色外壁",
+      "swatch": "#c33938"
+    },
+    {
+      "en": "Pink exterior",
+      "zh": "粉色外壁",
+      "swatch": "#d591a8"
+    },
+    {
+      "en": "Brown exterior",
+      "zh": "棕色外壁",
+      "swatch": "#78584b"
+    },
+    {
+      "en": "Blue exterior",
+      "zh": "蓝色外壁",
+      "swatch": "#438eae"
+    },
+    {
+      "en": "Mint green exterior",
+      "zh": "薄荷绿外壁",
+      "swatch": "#71b9a6"
+    }
   ],
-  "patterns": [{ "en": "Gold print", "zh": "金色印花" }],
+  "patterns": [
+    {
+      "en": "Gold print",
+      "zh": "金色印花"
+    }
+  ],
   "customizable": "TODO_CUSTOMIZABLE",
   "packagingDetails": {
     "en": "80×40×40 mm — MOQ 2 cartons",
@@ -144,5 +199,73 @@
     "zh": "单面金长方形卷口杯以金色内壁衬托条状甜点，外壁颜色可另选。配包装时应分别核对方底和最外圈卷口。"
   },
   "featured": false,
-  "order": 23
+  "order": 23,
+  "styleGallery": {
+    "printable": true,
+    "styles": [
+      {
+        "name": {
+          "en": "Purple and blue rosettes",
+          "zh": "紫蓝圆花"
+        },
+        "image": "../../assets/images/products/single-sided-gold-rectangular-rolled-rim-cups-m47-p465.webp"
+      },
+      {
+        "name": {
+          "en": "Purple and orange flowers",
+          "zh": "紫橙花朵"
+        },
+        "image": "../../assets/images/products/single-sided-gold-rectangular-rolled-rim-cups-m47-p466.webp"
+      },
+      {
+        "name": {
+          "en": "Red and green flowers",
+          "zh": "红绿花纹"
+        },
+        "image": "../../assets/images/products/single-sided-gold-rectangular-rolled-rim-cups-m47-p467.webp"
+      },
+      {
+        "name": {
+          "en": "Pink and yellow blossoms",
+          "zh": "粉黄花朵"
+        },
+        "image": "../../assets/images/products/single-sided-gold-rectangular-rolled-rim-cups-m47-p468.webp"
+      },
+      {
+        "name": {
+          "en": "Orange and blue floral",
+          "zh": "橙蓝花纹"
+        },
+        "image": "../../assets/images/products/single-sided-gold-rectangular-rolled-rim-cups-m47-p469.webp"
+      },
+      {
+        "name": {
+          "en": "Green and orange leaves",
+          "zh": "绿橙叶纹"
+        },
+        "image": "../../assets/images/products/single-sided-gold-rectangular-rolled-rim-cups-m47-p470.webp"
+      },
+      {
+        "name": {
+          "en": "Purple-red floral",
+          "zh": "紫红花纹"
+        },
+        "image": "../../assets/images/products/single-sided-gold-rectangular-rolled-rim-cups-m47-p471.webp"
+      },
+      {
+        "name": {
+          "en": "Blue and yellow rays",
+          "zh": "蓝黄放射花"
+        },
+        "image": "../../assets/images/products/single-sided-gold-rectangular-rolled-rim-cups-m47-p472.webp"
+      },
+      {
+        "name": {
+          "en": "Blue-green geometric flowers",
+          "zh": "蓝绿几何花"
+        },
+        "image": "../../assets/images/products/single-sided-gold-rectangular-rolled-rim-cups-m47-p473.webp"
+      }
+    ]
+  }
 }

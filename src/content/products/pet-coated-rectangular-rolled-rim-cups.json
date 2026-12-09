@@ -66,22 +66,37 @@
       "scene": "closeup"
     }
   ],
-  "material": { "en": "PET-coated paper", "zh": "PET 淋膜纸" },
+  "material": {
+    "en": "PET-coated paper",
+    "zh": "PET 淋膜纸"
+  },
   "gsm": 110,
   "sizes": [
     {
-      "name": { "en": "80×40×40 mm", "zh": "80×40×40 mm" },
+      "name": {
+        "en": "80×40×40 mm",
+        "zh": "80×40×40 mm"
+      },
       "heightMm": 40,
       "shape": "rectangular",
       "baseLengthMm": 80,
       "baseWidthMm": 40,
       "topLengthMm": 110,
       "topWidthMm": 65,
-      "material": { "en": "PET-coated paper", "zh": "PET 淋膜纸" },
+      "material": {
+        "en": "PET-coated paper",
+        "zh": "PET 淋膜纸"
+      },
       "packages": [
         {
-          "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
-          "cartonLoading": { "en": "50 pcs × 60 packs", "zh": "50 只 × 60 条" },
+          "packaging": {
+            "en": "50 pcs / OPP bag",
+            "zh": "50 只 / OPP 袋"
+          },
+          "cartonLoading": {
+            "en": "50 pcs × 60 packs",
+            "zh": "50 只 × 60 条"
+          },
           "packWeight": "132.4 g",
           "packSize": "11 × 6 × 20 cm",
           "cartonWeight": "8.9 kg",
@@ -94,10 +109,16 @@
         "baseLengthMm": 110,
         "baseWidthMm": 65,
         "heightMm": 25,
-        "material": { "en": "PET", "zh": "PET" },
+        "material": {
+          "en": "PET",
+          "zh": "PET"
+        },
         "packages": [
           {
-            "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
+            "packaging": {
+              "en": "50 pcs / OPP bag",
+              "zh": "50 只 / OPP 袋"
+            },
             "cartonLoading": {
               "en": "50 pcs × 60 packs",
               "zh": "50 只 × 60 条"
@@ -112,7 +133,13 @@
       "paperWeight": 110
     }
   ],
-  "colors": [{ "en": "Natural kraft", "zh": "本色", "swatch": "#be9b70" }],
+  "colors": [
+    {
+      "en": "Natural kraft",
+      "zh": "本色",
+      "swatch": "#be9b70"
+    }
+  ],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
   "seoTitle": {
@@ -124,5 +151,54 @@
     "zh": "PET 淋膜长方形卷口杯的直边和转角折面适合长方形糕点。可用杯底长边配点心，拿较宽的卷口配外盒。"
   },
   "featured": false,
-  "order": 21
+  "order": 21,
+  "styleGallery": {
+    "printable": true,
+    "styles": [
+      {
+        "name": {
+          "en": "Pink on white paper",
+          "zh": "白纸印粉色"
+        },
+        "image": "../../assets/images/products/pet-coated-rectangular-rolled-rim-cups-pinkrect.webp"
+      },
+      {
+        "name": {
+          "en": "White",
+          "zh": "白色"
+        },
+        "image": "../../assets/images/products/pet-coated-rectangular-rolled-rim-cups-m47-p430.webp",
+        "pantone": "Opaque White"
+      },
+      {
+        "name": {
+          "en": "Natural kraft",
+          "zh": "本色"
+        },
+        "image": "../../assets/images/products/pet-coated-rectangular-rolled-rim-cups-m47-p431.webp",
+        "pantone": "2309U"
+      },
+      {
+        "name": {
+          "en": "Pink and blue gradient",
+          "zh": "粉蓝渐变"
+        },
+        "image": "../../assets/images/products/pet-coated-rectangular-rolled-rim-cups-m47-p433.webp"
+      },
+      {
+        "name": {
+          "en": "Purple gingham",
+          "zh": "紫白格"
+        },
+        "image": "../../assets/images/products/pet-coated-rectangular-rolled-rim-cups-m47-p432.webp"
+      },
+      {
+        "name": {
+          "en": "Red gingham",
+          "zh": "红白格"
+        },
+        "image": "../../assets/images/products/pet-coated-rectangular-rolled-rim-cups-m47-p432-2.webp"
+      }
+    ]
+  }
 }
