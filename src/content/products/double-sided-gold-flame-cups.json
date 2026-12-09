@@ -27,7 +27,7 @@
   "photoFirst": true,
   "images": [
     {
-      "image": "../../assets/images/products/double-sided-gold-flame-cups-m43-04-06-gold.webp",
+      "image": "../../assets/images/products/double-sided-gold-flame-cups-m51-408-01.webp",
       "alt": {
         "en": "Double-Sided Gold Flame Baking Cups — gold inside and out",
         "zh": "双面金火焰杯（内外金色）产品图"
@@ -35,7 +35,7 @@
       "viewId": "m43-04-06-gold"
     },
     {
-      "image": "../../assets/images/products/double-sided-gold-flame-cups-m43-04-06-rose.webp",
+      "image": "../../assets/images/products/double-sided-gold-flame-cups-m51-408-02.webp",
       "alt": {
         "en": "Double-Sided Gold Flame Baking Cups — metallic rose pink",
         "zh": "双面金火焰杯（玫瑰粉金属色）产品图"
@@ -43,7 +43,7 @@
       "viewId": "m43-04-06-rose"
     },
     {
-      "image": "../../assets/images/products/double-sided-gold-flame-cups-m43-04-06-champagne.webp",
+      "image": "../../assets/images/products/double-sided-gold-flame-cups-m51-408-03.webp",
       "alt": {
         "en": "Double-Sided Gold Flame Baking Cups — pale champagne",
         "zh": "双面金火焰杯（浅香槟色）产品图"
@@ -51,7 +51,7 @@
       "viewId": "m43-04-06-champagne"
     },
     {
-      "image": "../../assets/images/products/double-sided-gold-flame-cups-m43-04-06-silver.webp",
+      "image": "../../assets/images/products/double-sided-gold-flame-cups-m51-408-04.webp",
       "alt": {
         "en": "Double-Sided Gold Flame Baking Cups — silver",
         "zh": "双面金火焰杯（银色）产品图"
@@ -129,28 +129,28 @@
     "printable": false,
     "styles": [
       {
-        "image": "../../assets/images/products/double-sided-gold-flame-cups-m43-04-06-gold.webp",
+        "image": "../../assets/images/products/double-sided-gold-flame-cups-m51-408-01.webp",
         "name": {
           "en": "Gold",
           "zh": "金色"
         }
       },
       {
-        "image": "../../assets/images/products/double-sided-gold-flame-cups-m43-04-06-rose.webp",
+        "image": "../../assets/images/products/double-sided-gold-flame-cups-m51-408-02.webp",
         "name": {
           "en": "Metallic rose",
           "zh": "玫瑰金属色"
         }
       },
       {
-        "image": "../../assets/images/products/double-sided-gold-flame-cups-m43-04-06-champagne.webp",
+        "image": "../../assets/images/products/double-sided-gold-flame-cups-m51-408-03.webp",
         "name": {
           "en": "Champagne",
           "zh": "浅香槟"
         }
       },
       {
-        "image": "../../assets/images/products/double-sided-gold-flame-cups-m43-04-06-silver.webp",
+        "image": "../../assets/images/products/double-sided-gold-flame-cups-m51-408-04.webp",
         "name": {
           "en": "Silver",
           "zh": "银色"

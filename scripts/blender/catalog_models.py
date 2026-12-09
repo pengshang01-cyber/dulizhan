@@ -154,6 +154,7 @@ def srgb(value):
     return x/12.92 if x<=.04045 else ((x+.055)/1.055)**2.4
 
 def material(record,side,grain=None):
+    from materials.foil_materials import product_surface
     app=record["appearance"]
     raw=app[side].lstrip("#")
     rgba=[srgb(int(raw[i:i+2],16)) for i in (0,2,4)]+[1]
@@ -181,6 +182,12 @@ def material(record,side,grain=None):
         mat.node_tree.links.new(texture.outputs["Color"],normal.inputs["Color"])
         mat.node_tree.links.new(normal.outputs["Normal"],bs.inputs["Normal"])
         mat.use_backface_culling=True
+    foil_surface = product_surface(record["slug"], side)
+    if foil_surface is not None:
+        colour, metallic, roughness = foil_surface
+        bs.inputs["Base Color"].default_value = colour
+        bs.inputs["Metallic"].default_value = metallic
+        bs.inputs["Roughness"].default_value = roughness
     return mat
 
 def build():

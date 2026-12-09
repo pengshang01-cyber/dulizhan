@@ -1,0 +1,173 @@
+{
+  "notice": "取色来自工厂照片，仅作看图和建模用。反光和粗糙度按同一影棚调节。",
+  "materials": {
+    "gold": {
+      "name": "金色",
+      "english": "Gold",
+      "reference": "03-15-V04a",
+      "original": "8dcc5b42029119986fd697e9a3eddbc7.mp4",
+      "sha256": "1a0a1a9772811e150a297c6c124ef9c9e7b87b3d6cb07699470649a664226449",
+      "region": [0.27, 0.59, 0.68, 0.687],
+      "sourceArea": "金色圆杯下方正面，跨一条窄高光",
+      "metallic": 0.94,
+      "roughness": 0.23,
+      "shadowRgb": [153, 116, 51],
+      "midtoneRgb": [159, 122, 52],
+      "highlightRgb": [252, 207, 103]
+    },
+    "silver": {
+      "name": "银色",
+      "english": "Silver",
+      "reference": "03-15-V05a",
+      "original": "f19b534d69a787d3aa0171687398d213.mp4",
+      "sha256": "d244d6ef2f83755af4278070753c4d8ac8a3dafada6847e5d7f587b65999551e",
+      "region": [0.32, 0.635, 0.64, 0.72],
+      "sourceArea": "银色圆杯正面",
+      "metallic": 0.94,
+      "roughness": 0.19,
+      "shadowRgb": [140, 141, 137],
+      "midtoneRgb": [145, 147, 143],
+      "highlightRgb": [233, 235, 231]
+    },
+    "rosegold": {
+      "name": "玫瑰金",
+      "english": "Rose gold",
+      "reference": "P185",
+      "original": "01 蛋糕纸托/18 铝箔复合纸托/retouch_2025042417150827.jpg",
+      "sha256": "8ccad042a36b157f43292105669652df9ac49c616033ed136ca245164e11cdb3",
+      "region": [0.14, 0.57, 0.43, 0.685],
+      "sourceArea": "玫瑰金纸托外侧中段，仅取金属面",
+      "metallic": 0.94,
+      "roughness": 0.24,
+      "shadowRgb": [179, 99, 85],
+      "midtoneRgb": [209, 163, 150],
+      "highlightRgb": [218, 174, 164]
+    },
+    "pinkfoil": {
+      "name": "玫瑰粉",
+      "english": "Rose pink",
+      "reference": "04-06-P12",
+      "original": "e8eb0f6a789dce1d8182683d3cf0a24c.jpg",
+      "sha256": "6e6fb3f0a4841908188dfc8538dd15a2d9ac89eb26aec9e00bdf77ff8f12bba5",
+      "region": [0.385, 0.49, 0.67, 0.56],
+      "sourceArea": "玫瑰粉火焰杯的前瓣",
+      "metallic": 0.94,
+      "roughness": 0.21,
+      "shadowRgb": [185, 133, 137],
+      "midtoneRgb": [186, 135, 139],
+      "highlightRgb": [222, 172, 176]
+    },
+    "magenta": {
+      "name": "金属玫红",
+      "english": "Metallic magenta",
+      "reference": "P775",
+      "original": "05 机制杯与马芬杯/05 金银色机制杯/retouch_2022101514443699.jpg",
+      "sha256": "aa06b205db00355fa0b6d6d9fe56212cf8247da06693a5a3deddade675c6101c",
+      "region": [0.185, 0.56, 0.294, 0.613],
+      "sourceArea": "从左数第二摞，最下层的外壁",
+      "metallic": 0.94,
+      "roughness": 0.22,
+      "shadowRgb": [41, 57, 112],
+      "midtoneRgb": [208, 76, 137],
+      "highlightRgb": [214, 80, 142]
+    },
+    "champagne": {
+      "name": "香槟色",
+      "english": "Champagne",
+      "reference": "03-15-V03a",
+      "original": "7173f2300d3ea942540cb2aeeba8c3f0.mp4",
+      "sha256": "76d62e7a124973bf4ef7c0b67ca19d2761406856e50802ad6909aa7da91f1e93",
+      "region": [0.34, 0.77, 0.65, 0.854],
+      "sourceArea": "香槟圆杯正面",
+      "metallic": 0.94,
+      "roughness": 0.23,
+      "shadowRgb": [152, 126, 98],
+      "midtoneRgb": [154, 128, 100],
+      "highlightRgb": [243, 220, 193]
+    },
+    "red": {
+      "name": "金属红",
+      "english": "Metallic red",
+      "reference": "03-15-V01a",
+      "original": "09c6411e2f40af6ae5f4da46edbc764c.mp4",
+      "sha256": "2f14c169a0becf855c9076702c5a636a6e2915d06ed599862a9db515e040fe7d",
+      "region": [0.33, 0.585, 0.64, 0.66],
+      "sourceArea": "红色圆杯正面",
+      "metallic": 0.94,
+      "roughness": 0.21,
+      "shadowRgb": [132, 43, 46],
+      "midtoneRgb": [137, 48, 52],
+      "highlightRgb": [208, 74, 83]
+    },
+    "blue": {
+      "name": "金属蓝",
+      "english": "Metallic blue",
+      "reference": "P775",
+      "original": "05 机制杯与马芬杯/05 金银色机制杯/retouch_2022101514443699.jpg",
+      "sha256": "aa06b205db00355fa0b6d6d9fe56212cf8247da06693a5a3deddade675c6101c",
+      "region": [0.047, 0.594, 0.164, 0.657],
+      "sourceArea": "最左蓝色一摞的下部",
+      "metallic": 0.94,
+      "roughness": 0.23,
+      "shadowRgb": [15, 152, 208],
+      "midtoneRgb": [17, 163, 217],
+      "highlightRgb": [20, 169, 221]
+    },
+    "green": {
+      "name": "金属绿",
+      "english": "Metallic green",
+      "reference": "P775",
+      "original": "05 机制杯与马芬杯/05 金银色机制杯/retouch_2022101514443699.jpg",
+      "sha256": "aa06b205db00355fa0b6d6d9fe56212cf8247da06693a5a3deddade675c6101c",
+      "region": [0.328, 0.548, 0.417, 0.6],
+      "sourceArea": "从左数第三摞的下部",
+      "metallic": 0.94,
+      "roughness": 0.23,
+      "shadowRgb": [17, 67, 64],
+      "midtoneRgb": [26, 160, 98],
+      "highlightRgb": [25, 168, 109]
+    },
+    "purple": {
+      "name": "金属紫",
+      "english": "Metallic purple",
+      "reference": "P775",
+      "original": "05 机制杯与马芬杯/05 金银色机制杯/retouch_2022101514443699.jpg",
+      "sha256": "aa06b205db00355fa0b6d6d9fe56212cf8247da06693a5a3deddade675c6101c",
+      "region": [0.447, 0.553, 0.539, 0.611],
+      "sourceArea": "从左数第四摞的下部",
+      "metallic": 0.94,
+      "roughness": 0.23,
+      "shadowRgb": [155, 89, 176],
+      "midtoneRgb": [173, 94, 186],
+      "highlightRgb": [176, 98, 190]
+    }
+  },
+  "defaultSurfaces": {
+    "double-sided-gold-round-rolled-rim-cups": {
+      "inside": "gold",
+      "outside": "gold"
+    },
+    "double-sided-gold-square-rolled-rim-cups": {
+      "inside": "gold",
+      "outside": "gold"
+    },
+    "double-sided-gold-rectangular-rolled-rim-cups": {
+      "inside": "gold",
+      "outside": "gold"
+    },
+    "single-sided-gold-flame-cups": {
+      "inside": "gold"
+    },
+    "double-sided-gold-flame-cups": {
+      "inside": "gold",
+      "outside": "gold"
+    },
+    "single-sided-gold-scalloped-rim-cups": {
+      "inside": "gold"
+    },
+    "metallic-molded-baking-cups": {
+      "outside": "gold",
+      "inside": "white-paper"
+    }
+  }
+}
