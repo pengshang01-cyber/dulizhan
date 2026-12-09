@@ -2,7 +2,10 @@
   "sku": "TODO_SKU_SQUARE_PAPER_TRAYS_WITH_LIDS",
   "slug": "square-paper-trays-with-lids",
   "category": "cake-boxes.json",
-  "title": { "en": "Square Paper Trays with Lids", "zh": "方形纸塑盒" },
+  "title": {
+    "en": "Square Paper Trays with Lids",
+    "zh": "方形纸塑盒"
+  },
   "summary": {
     "en": "The square footprint of this paper tray works for a compact dessert presentation. The lid is part of the listed set, so check the space both around and above the product.",
     "zh": "方形纸塑盒可用于紧凑陈列的小份甜点。规格包含配盖，装入样品时可同时检查四周和顶部的余量。"
@@ -26,6 +29,13 @@
     }
   ],
   "images": [
+    {
+      "image": "../../assets/images/products/square-paper-trays-with-lids-m47-p280.webp",
+      "alt": {
+        "en": "Square Paper Trays with Lids — Light green gingham",
+        "zh": "方形纸塑盒（浅绿白格）产品图"
+      }
+    },
     {
       "image": "../../assets/images/products/square-paper-trays-with-lids-m16-photo.webp",
       "alt": {
@@ -57,22 +67,37 @@
       "scene": "closeup"
     }
   ],
-  "material": { "en": "PET-coated paper", "zh": "PET 淋膜纸" },
+  "material": {
+    "en": "PET-coated paper",
+    "zh": "PET 淋膜纸"
+  },
   "gsm": 230,
   "sizes": [
     {
-      "name": { "en": "120 × 110 mm", "zh": "120 × 110 mm" },
+      "name": {
+        "en": "120 × 110 mm",
+        "zh": "120 × 110 mm"
+      },
       "shape": "rectangular",
       "baseLengthMm": 120,
       "baseWidthMm": 110,
       "topLengthMm": 135,
       "topWidthMm": 125,
       "heightMm": 35,
-      "material": { "en": "PET-coated paper", "zh": "PET 淋膜纸" },
+      "material": {
+        "en": "PET-coated paper",
+        "zh": "PET 淋膜纸"
+      },
       "packages": [
         {
-          "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
-          "cartonLoading": { "en": "50 pcs × 20 packs", "zh": "50 只 × 20 条" }
+          "packaging": {
+            "en": "50 pcs / OPP bag",
+            "zh": "50 只 / OPP 袋"
+          },
+          "cartonLoading": {
+            "en": "50 pcs × 20 packs",
+            "zh": "50 只 × 20 条"
+          }
         }
       ],
       "hasLid": true,
@@ -81,10 +106,16 @@
         "baseLengthMm": 135,
         "baseWidthMm": 125,
         "heightMm": 35,
-        "material": { "en": "PET", "zh": "PET" },
+        "material": {
+          "en": "PET",
+          "zh": "PET"
+        },
         "packages": [
           {
-            "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
+            "packaging": {
+              "en": "50 pcs / OPP bag",
+              "zh": "50 只 / OPP 袋"
+            },
             "cartonLoading": {
               "en": "50 pcs × 20 packs",
               "zh": "50 只 × 20 条"
@@ -96,17 +127,50 @@
     }
   ],
   "colors": [
-    { "en": "White", "zh": "白色", "swatch": "#ffffff" },
-    { "en": "Natural kraft", "zh": "本色", "swatch": "#be9b70" },
-    { "en": "Green gingham", "zh": "绿格", "swatch": "#8ebd75" },
-    { "en": "Pink gingham", "zh": "粉格", "swatch": "#d78caa" },
-    { "en": "Blue gingham", "zh": "蓝格", "swatch": "#7fbccb" },
-    { "en": "Yellow gingham", "zh": "黄格", "swatch": "#d1b84e" }
+    {
+      "en": "White",
+      "zh": "白色",
+      "swatch": "#ffffff"
+    },
+    {
+      "en": "Natural kraft",
+      "zh": "本色",
+      "swatch": "#be9b70"
+    },
+    {
+      "en": "Green gingham",
+      "zh": "绿格",
+      "swatch": "#8ebd75"
+    },
+    {
+      "en": "Pink gingham",
+      "zh": "粉格",
+      "swatch": "#d78caa"
+    },
+    {
+      "en": "Blue gingham",
+      "zh": "蓝格",
+      "swatch": "#7fbccb"
+    },
+    {
+      "en": "Yellow gingham",
+      "zh": "黄格",
+      "swatch": "#d1b84e"
+    }
   ],
   "patterns": [
-    { "en": "Solid color", "zh": "纯色" },
-    { "en": "Checked", "zh": "格纹" },
-    { "en": "Printed", "zh": "印花" }
+    {
+      "en": "Solid color",
+      "zh": "纯色"
+    },
+    {
+      "en": "Checked",
+      "zh": "格纹"
+    },
+    {
+      "en": "Printed",
+      "zh": "印花"
+    }
   ],
   "customizable": "TODO_CUSTOMIZABLE",
   "seoTitle": {
@@ -118,5 +182,38 @@
     "zh": "方形纸塑盒可用于紧凑陈列的小份甜点。规格包含配盖，装入样品时可同时检查四周和顶部的余量。"
   },
   "featured": false,
-  "order": 73
+  "order": 73,
+  "styleGallery": {
+    "printable": true,
+    "styles": [
+      {
+        "name": {
+          "en": "Light green gingham",
+          "zh": "浅绿白格"
+        },
+        "image": "../../assets/images/products/square-paper-trays-with-lids-m47-p280.webp"
+      },
+      {
+        "name": {
+          "en": "Aqua gingham",
+          "zh": "青绿白格"
+        },
+        "image": "../../assets/images/products/square-paper-trays-with-lids-m47-p281.webp"
+      },
+      {
+        "name": {
+          "en": "Yellow gingham",
+          "zh": "黄白格"
+        },
+        "image": "../../assets/images/products/square-paper-trays-with-lids-m47-p282.webp"
+      },
+      {
+        "name": {
+          "en": "Pink gingham",
+          "zh": "粉白格"
+        },
+        "image": "../../assets/images/products/square-paper-trays-with-lids-m47-p283.webp"
+      }
+    ]
+  }
 }

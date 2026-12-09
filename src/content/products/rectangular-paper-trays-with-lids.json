@@ -2,7 +2,10 @@
   "sku": "TODO_SKU_RECTANGULAR_PAPER_TRAYS_WITH_LIDS",
   "slug": "rectangular-paper-trays-with-lids",
   "category": "cake-boxes.json",
-  "title": { "en": "Rectangular Paper Trays with Lids", "zh": "长方形纸塑盒" },
+  "title": {
+    "en": "Rectangular Paper Trays with Lids",
+    "zh": "长方形纸塑盒"
+  },
   "summary": {
     "en": "This rectangular paper tray and lid are listed as a paired format for presenting a dessert. Measure the portion on its longest side and check clearance under the lid.",
     "zh": "长方形纸塑盒把纸托和配套盖作为一组，可用于展示单份甜点。先量成品最长边，再看盖内高度是否够用。"
@@ -26,6 +29,13 @@
     }
   ],
   "images": [
+    {
+      "image": "../../assets/images/products/rectangular-paper-trays-with-lids-m47-p286.webp",
+      "alt": {
+        "en": "Rectangular Paper Trays with Lids — Pink gingham",
+        "zh": "长方形纸塑盒（粉白格）产品图"
+      }
+    },
     {
       "image": "../../assets/images/products/rectangular-paper-trays-with-lids-m16-photo.webp",
       "alt": {
@@ -65,22 +75,37 @@
       "scene": "display"
     }
   ],
-  "material": { "en": "PET-coated paper", "zh": "PET 淋膜纸" },
+  "material": {
+    "en": "PET-coated paper",
+    "zh": "PET 淋膜纸"
+  },
   "gsm": 230,
   "sizes": [
     {
-      "name": { "en": "175 × 70 mm", "zh": "175 × 70 mm" },
+      "name": {
+        "en": "175 × 70 mm",
+        "zh": "175 × 70 mm"
+      },
       "shape": "rectangular",
       "baseLengthMm": 175,
       "baseWidthMm": 70,
       "topLengthMm": 190,
       "topWidthMm": 85,
       "heightMm": 35,
-      "material": { "en": "PET-coated paper", "zh": "PET 淋膜纸" },
+      "material": {
+        "en": "PET-coated paper",
+        "zh": "PET 淋膜纸"
+      },
       "packages": [
         {
-          "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
-          "cartonLoading": { "en": "50 pcs × 20 packs", "zh": "50 只 × 20 条" }
+          "packaging": {
+            "en": "50 pcs / OPP bag",
+            "zh": "50 只 / OPP 袋"
+          },
+          "cartonLoading": {
+            "en": "50 pcs × 20 packs",
+            "zh": "50 只 × 20 条"
+          }
         }
       ],
       "hasLid": true,
@@ -89,10 +114,16 @@
         "baseLengthMm": 190,
         "baseWidthMm": 85,
         "heightMm": 35,
-        "material": { "en": "PET", "zh": "PET" },
+        "material": {
+          "en": "PET",
+          "zh": "PET"
+        },
         "packages": [
           {
-            "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
+            "packaging": {
+              "en": "50 pcs / OPP bag",
+              "zh": "50 只 / OPP 袋"
+            },
             "cartonLoading": {
               "en": "50 pcs × 20 packs",
               "zh": "50 只 × 20 条"
@@ -104,17 +135,50 @@
     }
   ],
   "colors": [
-    { "en": "White", "zh": "白色", "swatch": "#ffffff" },
-    { "en": "Natural kraft", "zh": "本色", "swatch": "#be9b70" },
-    { "en": "Green gingham", "zh": "绿格", "swatch": "#8ebd75" },
-    { "en": "Pink gingham", "zh": "粉格", "swatch": "#d78caa" },
-    { "en": "Blue gingham", "zh": "蓝格", "swatch": "#7fbccb" },
-    { "en": "Yellow gingham", "zh": "黄格", "swatch": "#d1b84e" }
+    {
+      "en": "White",
+      "zh": "白色",
+      "swatch": "#ffffff"
+    },
+    {
+      "en": "Natural kraft",
+      "zh": "本色",
+      "swatch": "#be9b70"
+    },
+    {
+      "en": "Green gingham",
+      "zh": "绿格",
+      "swatch": "#8ebd75"
+    },
+    {
+      "en": "Pink gingham",
+      "zh": "粉格",
+      "swatch": "#d78caa"
+    },
+    {
+      "en": "Blue gingham",
+      "zh": "蓝格",
+      "swatch": "#7fbccb"
+    },
+    {
+      "en": "Yellow gingham",
+      "zh": "黄格",
+      "swatch": "#d1b84e"
+    }
   ],
   "patterns": [
-    { "en": "Solid color", "zh": "纯色" },
-    { "en": "Checked", "zh": "格纹" },
-    { "en": "Printed", "zh": "印花" }
+    {
+      "en": "Solid color",
+      "zh": "纯色"
+    },
+    {
+      "en": "Checked",
+      "zh": "格纹"
+    },
+    {
+      "en": "Printed",
+      "zh": "印花"
+    }
   ],
   "customizable": "TODO_CUSTOMIZABLE",
   "seoTitle": {
@@ -126,5 +190,38 @@
     "zh": "长方形纸塑盒把纸托和配套盖作为一组，可用于展示单份甜点。先量成品最长边，再看盖内高度是否够用。"
   },
   "featured": false,
-  "order": 74
+  "order": 74,
+  "styleGallery": {
+    "printable": true,
+    "styles": [
+      {
+        "name": {
+          "en": "Pink gingham",
+          "zh": "粉白格"
+        },
+        "image": "../../assets/images/products/rectangular-paper-trays-with-lids-m47-p286.webp"
+      },
+      {
+        "name": {
+          "en": "Yellow gingham",
+          "zh": "黄白格"
+        },
+        "image": "../../assets/images/products/rectangular-paper-trays-with-lids-m47-p287.webp"
+      },
+      {
+        "name": {
+          "en": "Aqua gingham",
+          "zh": "青绿白格"
+        },
+        "image": "../../assets/images/products/rectangular-paper-trays-with-lids-m47-p288.webp"
+      },
+      {
+        "name": {
+          "en": "Light green gingham",
+          "zh": "浅绿白格"
+        },
+        "image": "../../assets/images/products/rectangular-paper-trays-with-lids-m47-p289.webp"
+      }
+    ]
+  }
 }
