@@ -1,0 +1,48 @@
+---
+import { Image, getImage } from "astro:assets";
+import { localized, t, type Locale } from "../i18n/utils";
+import type { Product } from "../lib/products";
+
+type Style = NonNullable<Product["data"]["styleGallery"]>["styles"][number];
+interface Props {
+  style: Style;
+  locale: Locale;
+}
+const { style, locale } = Astro.props;
+const name = localized(style.name, locale);
+const full = await getImage({
+  src: style.image,
+  width: Math.min(style.image.width, 1200),
+  format: "webp",
+  quality: 90,
+});
+---
+
+<li class="min-w-0">
+  <a
+    class="group block rounded-control focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-copper-dark"
+    href={full.src}
+    data-style-name={name}
+    data-style-pantone={style.pantone}
+    aria-label={t("styles.enlarge", locale, { name })}
+  >
+    <div class="overflow-hidden rounded-panel border border-line bg-white group-hover:border-copper">
+      <Image
+        src={style.image}
+        widths={[144, 288, 480]}
+        sizes="(min-width: 80rem) 17rem, (min-width: 48rem) 23vw, 29vw"
+        format="webp"
+        class="aspect-square w-full object-contain"
+        alt=""
+        loading="lazy"
+        decoding="async"
+      />
+    </div>
+    <span class="mt-2 block text-sm font-semibold leading-snug text-ink">
+      {name}
+    </span>
+    {style.pantone && (
+      <span class="block text-xs text-ink-soft">Pantone {style.pantone}</span>
+    )}
+  </a>
+</li>

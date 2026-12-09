@@ -26,7 +26,7 @@
   ],
   "images": [
     {
-      "image": "../../assets/images/products/single-sided-gold-round-rolled-rim-cups-redgold.webp",
+      "image": "../../assets/images/products/single-sided-gold-round-rolled-rim-cups-redgold-m46-light.webp",
       "alt": {
         "en": "5039 rolled-rim cup with red exterior and gold lining product image",
         "zh": "5039 红外壁单面金杯产品图"
@@ -35,7 +35,7 @@
       "patternExample": true
     },
     {
-      "image": "../../assets/images/products/single-sided-gold-round-rolled-rim-cups-floralgold.webp",
+      "image": "../../assets/images/products/single-sided-gold-round-rolled-rim-cups-floralgold-m46-light.webp",
       "alt": {
         "en": "5039 rolled-rim cup with patterned exterior and gold lining product image",
         "zh": "5039 花外壁单面金杯产品图"
@@ -203,7 +203,7 @@
     { "en": "Green exterior", "zh": "绿色外壁", "swatch": "#6a9a4b" }
   ],
   "patterns": [],
-  "customizable": "TODO_CUSTOMIZABLE",
+  "customizable": true,
   "packagingDetails": {
     "en": "3830 — MOQ 2 cartons\n4435 — MOQ 2 cartons\n5039 — MOQ 2 cartons",
     "zh": "3830 — 起订量 2 箱\n4435 — 起订量 2 箱\n5039 — 起订量 2 箱"
@@ -218,5 +218,42 @@
   },
   "featured": false,
   "order": 27,
-  "photoFirst": true
+  "photoFirst": true,
+  "styleGallery": {
+    "printable": true,
+    "styles": [
+      {
+        "name": { "en": "Red exterior", "zh": "红色外壁" },
+        "image": "../../assets/images/products/single-sided-gold-round-rolled-rim-cups-redgold-m46-light.webp"
+      },
+      {
+        "name": { "en": "Pastel floral exterior", "zh": "浅底花卉外壁" },
+        "image": "../../assets/images/products/single-sided-gold-round-rolled-rim-cups-floralgold-m46-light.webp"
+      },
+      {
+        "name": { "en": "Small flowers on pale yellow", "zh": "淡黄碎花" },
+        "image": "../../assets/images/products/single-sided-gold-round-rolled-rim-cups-style-p485.webp"
+      },
+      {
+        "name": { "en": "Orange and brown waves", "zh": "橙棕波纹" },
+        "image": "../../assets/images/products/single-sided-gold-round-rolled-rim-cups-style-p498.webp"
+      },
+      {
+        "name": { "en": "Floral patchwork", "zh": "彩花拼块" },
+        "image": "../../assets/images/products/single-sided-gold-round-rolled-rim-cups-style-p499.webp"
+      },
+      {
+        "name": { "en": "Pink stripes and gold hearts", "zh": "粉条金心" },
+        "image": "../../assets/images/products/single-sided-gold-round-rolled-rim-cups-style-p501.webp"
+      },
+      {
+        "name": { "en": "Multicolored diamonds", "zh": "彩色菱形" },
+        "image": "../../assets/images/products/single-sided-gold-round-rolled-rim-cups-style-p511.webp"
+      },
+      {
+        "name": { "en": "Lilac geometric print", "zh": "浅紫几何纹" },
+        "image": "../../assets/images/products/single-sided-gold-round-rolled-rim-cups-style-p515.webp"
+      }
+    ]
+  }
 }

@@ -21,7 +21,7 @@
       "zh": "支持 OEM 与 ODM"
     },
     {
-      "en": "2,000+ patterns available",
+      "en": "A choice of prints and patterns",
       "zh": "多种花色可选"
     }
   ],
@@ -164,13 +164,6 @@
       "label": {
         "en": "Export Countries",
         "zh": "出口国家"
-      }
-    },
-    {
-      "value": "2,000+",
-      "label": {
-        "en": "Colors & Patterns",
-        "zh": "花色款式"
       }
     }
   ],
