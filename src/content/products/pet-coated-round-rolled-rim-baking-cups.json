@@ -242,5 +242,117 @@
     "zh": "PET 淋膜圆形卷口杯的侧壁有压褶，杯口卷成一圈。5039 规格可在在线定制页同时看平纸上的设计和成杯后褶子遮住的位置。"
   },
   "featured": false,
-  "order": 14
+  "order": 14,
+  "styleGallery": {
+    "printable": true,
+    "styles": [
+      {
+        "image": "../../assets/images/products/pet-coated-round-rolled-rim-baking-cups-white5039.webp",
+        "name": {
+          "en": "White",
+          "zh": "素白"
+        },
+        "pantone": "Opaque White"
+      },
+      {
+        "image": "../../assets/images/products/pet-coated-round-rolled-rim-baking-cups-kraft3830.webp",
+        "name": {
+          "en": "Natural kraft",
+          "zh": "本色"
+        },
+        "pantone": "2309U"
+      },
+      {
+        "image": "../../assets/images/products/pet-coated-round-rolled-rim-baking-cups-m49-301-03.webp",
+        "name": {
+          "en": "Pink gingham",
+          "zh": "粉白格"
+        }
+      },
+      {
+        "image": "../../assets/images/products/pet-coated-round-rolled-rim-baking-cups-m49-301-04.webp",
+        "name": {
+          "en": "Yellow gingham",
+          "zh": "黄白格"
+        }
+      },
+      {
+        "image": "../../assets/images/products/pet-coated-round-rolled-rim-baking-cups-m49-301-05.webp",
+        "name": {
+          "en": "Green gingham",
+          "zh": "绿白格"
+        }
+      },
+      {
+        "image": "../../assets/images/products/pet-coated-round-rolled-rim-baking-cups-m49-301-06.webp",
+        "name": {
+          "en": "Aqua gingham",
+          "zh": "青白格"
+        }
+      },
+      {
+        "image": "../../assets/images/products/pet-coated-round-rolled-rim-baking-cups-m49-301-07.webp",
+        "name": {
+          "en": "Cartoon on yellow",
+          "zh": "黄色卡通"
+        }
+      },
+      {
+        "image": "../../assets/images/products/pet-coated-round-rolled-rim-baking-cups-m49-301-08.webp",
+        "name": {
+          "en": "Cartoon on blue",
+          "zh": "蓝色卡通"
+        }
+      },
+      {
+        "image": "../../assets/images/products/pet-coated-round-rolled-rim-baking-cups-m49-301-09.webp",
+        "name": {
+          "en": "Cartoon on pink",
+          "zh": "粉色卡通"
+        }
+      },
+      {
+        "image": "../../assets/images/products/pet-coated-round-rolled-rim-baking-cups-m49-301-10.webp",
+        "name": {
+          "en": "Cartoon on purple",
+          "zh": "紫色卡通"
+        }
+      },
+      {
+        "image": "../../assets/images/products/pet-coated-round-rolled-rim-baking-cups-m49-301-11.webp",
+        "name": {
+          "en": "Rainbow motifs",
+          "zh": "彩虹印花"
+        }
+      },
+      {
+        "image": "../../assets/images/products/pet-coated-round-rolled-rim-baking-cups-m49-301-12.webp",
+        "name": {
+          "en": "Cartoon on light green",
+          "zh": "浅绿卡通"
+        }
+      },
+      {
+        "image": "../../assets/images/products/pet-coated-round-rolled-rim-baking-cups-m49-301-13.webp",
+        "name": {
+          "en": "Motif on pale pink",
+          "zh": "浅粉印花"
+        }
+      },
+      {
+        "image": "../../assets/images/products/pet-coated-round-rolled-rim-baking-cups-m49-301-14.webp",
+        "name": {
+          "en": "Pink motifs on blue",
+          "zh": "蓝底粉色图案"
+        }
+      },
+      {
+        "image": "../../assets/images/products/pet-coated-round-rolled-rim-baking-cups-m49-301-15.webp",
+        "name": {
+          "en": "Cartoon on lavender",
+          "zh": "淡紫卡通"
+        }
+      }
+    ]
+  }
 }

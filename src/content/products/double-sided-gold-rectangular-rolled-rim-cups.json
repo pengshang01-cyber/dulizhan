@@ -27,7 +27,7 @@
   "photoFirst": true,
   "images": [
     {
-      "image": "../../assets/images/products/double-sided-gold-rectangular-rolled-rim-cups-m43-03-11-gold.webp",
+      "image": "../../assets/images/products/double-sided-gold-rectangular-rolled-rim-cups-m51-d-gold.webp",
       "alt": {
         "en": "Double-Sided Gold Rectangular Rolled-Rim Cups — Gold on both sides",
         "zh": "双面金长方形卷口杯产品图，双面金"
@@ -35,7 +35,23 @@
       "viewId": "m43-03-11-gold"
     },
     {
-      "image": "../../assets/images/products/double-sided-gold-rectangular-rolled-rim-cups-m43-03-11-champagne.webp",
+      "image": "../../assets/images/products/double-sided-gold-rectangular-rolled-rim-cups-m51-d-silver.webp",
+      "alt": {
+        "en": "Double-Sided Gold Rectangular Rolled-Rim Cups — Silver on both sides",
+        "zh": "双面金长方形卷口杯产品图，双面银"
+      },
+      "viewId": "m43-03-11-silver"
+    },
+    {
+      "image": "../../assets/images/products/double-sided-gold-rectangular-rolled-rim-cups-m51-d-rose.webp",
+      "alt": {
+        "en": "Double-Sided Gold Rectangular Rolled-Rim Cups — Rose gold on both sides",
+        "zh": "双面金长方形卷口杯产品图，双面玫瑰金"
+      },
+      "viewId": "m43-03-11-rose"
+    },
+    {
+      "image": "../../assets/images/products/double-sided-gold-rectangular-rolled-rim-cups-m51-d-champagne.webp",
       "alt": {
         "en": "Double-Sided Gold Rectangular Rolled-Rim Cups — Champagne gold on both sides",
         "zh": "双面金长方形卷口杯产品图，双面香槟金"
@@ -43,12 +59,20 @@
       "viewId": "m43-03-11-champagne"
     },
     {
-      "image": "../../assets/images/products/double-sided-gold-rectangular-rolled-rim-cups-m43-03-11-silver.webp",
+      "image": "../../assets/images/products/double-sided-gold-rectangular-rolled-rim-cups-m51-d-red.webp",
       "alt": {
-        "en": "Double-Sided Gold Rectangular Rolled-Rim Cups — Silver on both sides",
-        "zh": "双面金长方形卷口杯产品图，双面银"
+        "en": "Double-Sided Gold Rectangular Rolled-Rim Cups — Scarlet on both sides",
+        "zh": "双面金长方形卷口杯产品图，双面大红"
       },
-      "viewId": "m43-03-11-silver"
+      "viewId": "m43-03-11-redfoil"
+    },
+    {
+      "image": "../../assets/images/products/double-sided-gold-rectangular-rolled-rim-cups-m51-d-red-gold.webp",
+      "alt": {
+        "en": "Double-Sided Gold Rectangular Rolled-Rim Cups — Scarlet outside, gold inside",
+        "zh": "双面金长方形卷口杯产品图，红金（外红内金）"
+      },
+      "viewId": "m43-03-11-redgold"
     },
     {
       "image": "../../assets/images/products/double-sided-gold-rectangular-rolled-rim-cups-01.webp",
@@ -191,5 +215,52 @@
     "zh": "长方底适合条状点心和小蛋糕。可选双面金、双面银、双面玫瑰金、双面香槟金、双面大红，或外大红、内金的红金款。"
   },
   "featured": false,
-  "order": 24
+  "order": 24,
+  "styleGallery": {
+    "printable": false,
+    "styles": [
+      {
+        "image": "../../assets/images/products/double-sided-gold-rectangular-rolled-rim-cups-m51-d-gold.webp",
+        "name": {
+          "en": "Gold on both sides",
+          "zh": "双面金"
+        }
+      },
+      {
+        "image": "../../assets/images/products/double-sided-gold-rectangular-rolled-rim-cups-m51-d-silver.webp",
+        "name": {
+          "en": "Silver on both sides",
+          "zh": "双面银"
+        }
+      },
+      {
+        "image": "../../assets/images/products/double-sided-gold-rectangular-rolled-rim-cups-m51-d-rose.webp",
+        "name": {
+          "en": "Rose gold on both sides",
+          "zh": "双面玫瑰金"
+        }
+      },
+      {
+        "image": "../../assets/images/products/double-sided-gold-rectangular-rolled-rim-cups-m51-d-champagne.webp",
+        "name": {
+          "en": "Champagne gold on both sides",
+          "zh": "双面香槟金"
+        }
+      },
+      {
+        "image": "../../assets/images/products/double-sided-gold-rectangular-rolled-rim-cups-m51-d-red.webp",
+        "name": {
+          "en": "Scarlet on both sides",
+          "zh": "双面大红"
+        }
+      },
+      {
+        "image": "../../assets/images/products/double-sided-gold-rectangular-rolled-rim-cups-m51-d-red-gold.webp",
+        "name": {
+          "en": "Scarlet outside, gold inside",
+          "zh": "红金（外红内金）"
+        }
+      }
+    ]
+  }
 }

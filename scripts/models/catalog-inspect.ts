@@ -15,6 +15,7 @@ type RecordGeometry = {
   photoModel?: { listedPlane?: string };
   factoryPhoto?: { listedPlane?: string; shape?: string };
   rimMm?: number;
+  rimWaves?: { count: number };
 };
 type Doc = {
   bufferViews: {
@@ -32,9 +33,9 @@ type Doc = {
   meshes: { primitives: { attributes: { POSITION: number } }[] }[];
   accessors: { bufferView: number }[];
 };
-export async function standardErrors(v: RecordGeometry) {
+export async function readCatalogPositions(url: string) {
   await MeshoptDecoder.ready;
-  const buf = await readFile("public" + v.url),
+  const buf = await readFile("public" + url),
     len = buf.readUInt32LE(12),
     obj: Doc = JSON.parse(buf.toString("utf8", 20, 20 + len)),
     bin = buf.subarray(28 + len);
@@ -65,6 +66,11 @@ export async function standardErrors(v: RecordGeometry) {
         coords[i + 2]! * 1000,
       ]);
   }
+  return points;
+}
+
+export async function standardErrors(v: RecordGeometry) {
+  const points = await readCatalogPositions(v.url);
   function bounds(pts: number[][], axis: number) {
     let min = Infinity,
       max = -Infinity;
@@ -83,7 +89,7 @@ export async function standardErrors(v: RecordGeometry) {
   const mouthDepth =
     v.factoryPhoto?.shape === "square-fold"
       ? (v.rimMm ?? 0) / 2 + 0.01
-      : v.pleatPlan
+      : v.pleatPlan || v.rimWaves
         ? (high - low) * 0.15
         : 0.01;
   const base = points.filter((p) => p[1]! <= low + 0.01),

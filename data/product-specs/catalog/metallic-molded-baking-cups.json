@@ -9,7 +9,7 @@
   "published": true,
   "family": "molded",
   "familyName": "机制杯、马芬杯和甜品杯",
-  "source": "data-import/confirmed-materials-2026-12.xlsx · 产品规格",
+  "source": "data-import/factory-materials-2026-12-10-328fa847672a.xlsx · 产品规格 202、203 行",
   "material": {
     "en": "PE-coated cupstock with an outer film",
     "zh": "PE 淋膜口杯纸加外覆膜"
@@ -52,7 +52,12 @@
       "rimMm": 0,
       "missing": [],
       "estimated": [],
-      "url": "/models/catalog/metallic-molded-baking-cups/small.glb"
+      "url": "/models/catalog/metallic-molded-baking-cups/small.glb",
+      "rimWaves": {
+        "count": 18,
+        "source": "工厂 2026-12-10 确认，小号和中号、金色和银色均适用。",
+        "profileNote": "波浪高低参照工厂照片，未量具体深度。"
+      }
     },
     {
       "id": "medium",
@@ -83,11 +88,16 @@
       "rimMm": 0,
       "missing": [],
       "estimated": [],
-      "url": "/models/catalog/metallic-molded-baking-cups/medium.glb"
+      "url": "/models/catalog/metallic-molded-baking-cups/medium.glb",
+      "rimWaves": {
+        "count": 18,
+        "source": "工厂 2026-12-10 确认，小号和中号、金色和银色均适用。",
+        "profileNote": "波浪高低参照工厂照片，未量具体深度。"
+      }
     }
   ],
   "materialSource": {
-    "file": "data-import/factory-materials-2026-12-10.xlsx",
+    "file": "data-import/factory-materials-2026-12-10-328fa847672a.xlsx",
     "productRows": [202, 203],
     "materialRows": [19]
   }

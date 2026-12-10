@@ -30,6 +30,13 @@
   ],
   "images": [
     {
+      "image": "../../assets/images/products/single-sided-gold-rectangular-rolled-rim-cups-m49-305-24.webp",
+      "alt": {
+        "en": "Single-Sided Gold Rectangular Rolled-Rim Cups — White exterior, gold inside",
+        "zh": "单面金长方形卷口杯产品图，白外壁金内壁"
+      }
+    },
+    {
       "image": "../../assets/images/products/single-sided-gold-rectangular-rolled-rim-cups-m15-photo.webp",
       "alt": {
         "en": "Single-Sided Gold Rectangular Rolled-Rim Cups in size 80×40×40 mm",
@@ -192,5 +199,178 @@
     "zh": "单面金长方形卷口杯以金色内壁衬托条状甜点，外壁颜色可另选。配包装时应分别核对方底和最外圈卷口。"
   },
   "featured": false,
-  "order": 23
+  "order": 23,
+  "styleGallery": {
+    "printable": true,
+    "styles": [
+      {
+        "image": "../../assets/images/products/single-sided-gold-rectangular-rolled-rim-cups-m49-305-24.webp",
+        "name": {
+          "en": "White exterior, gold inside",
+          "zh": "白外壁金内壁"
+        }
+      },
+      {
+        "image": "../../assets/images/products/single-sided-gold-rectangular-rolled-rim-cups-m49-305-01.webp",
+        "name": {
+          "en": "Purple and blue rosettes",
+          "zh": "紫蓝圆花"
+        }
+      },
+      {
+        "image": "../../assets/images/products/single-sided-gold-rectangular-rolled-rim-cups-m49-305-02.webp",
+        "name": {
+          "en": "Purple and orange flowers",
+          "zh": "紫橙花朵"
+        }
+      },
+      {
+        "image": "../../assets/images/products/single-sided-gold-rectangular-rolled-rim-cups-m49-305-03.webp",
+        "name": {
+          "en": "Red and green flowers",
+          "zh": "红绿花纹"
+        }
+      },
+      {
+        "image": "../../assets/images/products/single-sided-gold-rectangular-rolled-rim-cups-m49-305-04.webp",
+        "name": {
+          "en": "Pink and yellow blossoms",
+          "zh": "粉黄花朵"
+        }
+      },
+      {
+        "image": "../../assets/images/products/single-sided-gold-rectangular-rolled-rim-cups-m49-305-05.webp",
+        "name": {
+          "en": "Orange and blue floral",
+          "zh": "橙蓝花纹"
+        }
+      },
+      {
+        "image": "../../assets/images/products/single-sided-gold-rectangular-rolled-rim-cups-m49-305-06.webp",
+        "name": {
+          "en": "Green and orange leaves",
+          "zh": "绿橙叶纹"
+        }
+      },
+      {
+        "image": "../../assets/images/products/single-sided-gold-rectangular-rolled-rim-cups-m49-305-07.webp",
+        "name": {
+          "en": "Purple-red floral",
+          "zh": "紫红花纹"
+        }
+      },
+      {
+        "image": "../../assets/images/products/single-sided-gold-rectangular-rolled-rim-cups-m49-305-08.webp",
+        "name": {
+          "en": "Blue and yellow rays",
+          "zh": "蓝黄放射花"
+        }
+      },
+      {
+        "image": "../../assets/images/products/single-sided-gold-rectangular-rolled-rim-cups-m49-305-09.webp",
+        "name": {
+          "en": "Blue-green geometric flowers",
+          "zh": "蓝绿几何花"
+        }
+      },
+      {
+        "image": "../../assets/images/products/single-sided-gold-rectangular-rolled-rim-cups-m49-305-10.webp",
+        "name": {
+          "en": "Orange flower emblem",
+          "zh": "橙色花朵"
+        }
+      },
+      {
+        "image": "../../assets/images/products/single-sided-gold-rectangular-rolled-rim-cups-m49-305-11.webp",
+        "name": {
+          "en": "Dessert illustration on yellow",
+          "zh": "黄底甜点图案"
+        }
+      },
+      {
+        "image": "../../assets/images/products/single-sided-gold-rectangular-rolled-rim-cups-m49-305-12.webp",
+        "name": {
+          "en": "Brown checks",
+          "zh": "棕色格纹"
+        }
+      },
+      {
+        "image": "../../assets/images/products/single-sided-gold-rectangular-rolled-rim-cups-m49-305-13.webp",
+        "name": {
+          "en": "Orange geometry",
+          "zh": "金橙几何花"
+        }
+      },
+      {
+        "image": "../../assets/images/products/single-sided-gold-rectangular-rolled-rim-cups-m49-305-14.webp",
+        "name": {
+          "en": "Multicolour flowers",
+          "zh": "浅底彩色花纹"
+        }
+      },
+      {
+        "image": "../../assets/images/products/single-sided-gold-rectangular-rolled-rim-cups-m49-305-15.webp",
+        "name": {
+          "en": "Grey geometry",
+          "zh": "灰色几何花"
+        }
+      },
+      {
+        "image": "../../assets/images/products/single-sided-gold-rectangular-rolled-rim-cups-m49-305-16.webp",
+        "name": {
+          "en": "Gold flowers on black",
+          "zh": "黑底金色花纹"
+        }
+      },
+      {
+        "image": "../../assets/images/products/single-sided-gold-rectangular-rolled-rim-cups-m49-305-17.webp",
+        "name": {
+          "en": "Aqua checks",
+          "zh": "浅青格纹"
+        }
+      },
+      {
+        "image": "../../assets/images/products/single-sided-gold-rectangular-rolled-rim-cups-m49-305-18.webp",
+        "name": {
+          "en": "Small flowers on pale yellow",
+          "zh": "淡黄碎花"
+        }
+      },
+      {
+        "image": "../../assets/images/products/single-sided-gold-rectangular-rolled-rim-cups-m49-305-19.webp",
+        "name": {
+          "en": "Fine sprigs on white",
+          "zh": "白底细花"
+        }
+      },
+      {
+        "image": "../../assets/images/products/single-sided-gold-rectangular-rolled-rim-cups-m49-305-20.webp",
+        "name": {
+          "en": "Aqua exterior, gold inside",
+          "zh": "青绿外壁金内壁"
+        }
+      },
+      {
+        "image": "../../assets/images/products/single-sided-gold-rectangular-rolled-rim-cups-m49-305-21.webp",
+        "name": {
+          "en": "Brown exterior, gold inside",
+          "zh": "棕外壁金内壁"
+        }
+      },
+      {
+        "image": "../../assets/images/products/single-sided-gold-rectangular-rolled-rim-cups-m49-305-22.webp",
+        "name": {
+          "en": "Pink exterior, gold inside",
+          "zh": "粉外壁金内壁"
+        }
+      },
+      {
+        "image": "../../assets/images/products/single-sided-gold-rectangular-rolled-rim-cups-m49-305-23.webp",
+        "name": {
+          "en": "Red exterior, gold inside",
+          "zh": "红外壁金内壁"
+        }
+      }
+    ]
+  }
 }

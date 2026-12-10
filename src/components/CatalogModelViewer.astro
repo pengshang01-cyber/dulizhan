@@ -19,6 +19,8 @@ const page = files["../../data/product-specs/catalog/" + slug + ".json"];
 const variants = page ? (await page()).default.variants : [];
 function sizeNote(v: CatalogVariant) {
   const parts: string[] = [];
+  if (v.rimWaves)
+    parts.push(t("model.rimWaves", locale, { count: v.rimWaves.count }));
   if (v.photoModel) {
     parts.push(t("model.photoFolds", locale, { count: v.photoModel.count }));
     if (v.form === "round" && !v.listedMm?.topDiameter)
