@@ -1,0 +1,36 @@
+---
+import { t, type Locale } from "../../i18n/utils";
+import {
+  exhibitionDates,
+  exhibitionPath,
+  meetingLink,
+  type Exhibition,
+} from "../../lib/exhibitions";
+import { localePath } from "../../i18n/routing";
+interface Props {
+  locale: Locale;
+  event: Exhibition;
+}
+const { locale, event } = Astro.props;
+---
+
+<aside class="show-notice" data-exhibition={event.slug}>
+  <div>
+    <p class="m54-kicker">{t("m54.exhibitions", locale)}</p>
+    <h3>
+      <a href={localePath(exhibitionPath(event), locale)}>
+        {event.name[locale]}
+      </a>
+    </h3>
+    <p>
+      <time datetime={event.startDate}>{exhibitionDates(event, locale)}</time> ·{" "}
+      {event.city[locale]} · {event.venue[locale]}
+    </p>
+    <strong>
+      {t("m54.booth", locale, { hall: event.hall, booth: event.booth })}
+    </strong>
+  </div>
+  <a class="m54-btn" href={meetingLink(event, locale)}>
+    {t("m54.eventCall", locale)} <span aria-hidden="true">↗</span>
+  </a>
+</aside>

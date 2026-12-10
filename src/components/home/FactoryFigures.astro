@@ -1,0 +1,29 @@
+---
+import { site } from "../../config/site";
+import { confirmedLocalized, t, type Locale } from "../../i18n/utils";
+import { confirmedText } from "../../lib/placeholders";
+interface Props {
+  locale: Locale;
+}
+const { locale } = Astro.props;
+---
+
+<section class="figure-band" aria-label={t("m54.facts", locale)}>
+  <div class="m54-wrap">
+    <h2>{t("m54.facts", locale)}</h2>
+    <dl>
+      {site.stats
+        .map((stat) => ({
+          label: confirmedLocalized(stat.label, locale),
+          value: confirmedText((locale === "zh" && stat.valueZh) || stat.value),
+        }))
+        .filter((s) => s.label && s.value)
+        .map((s) => (
+          <div>
+            <dt>{s.label}</dt>
+            <dd>{s.value}</dd>
+          </div>
+        ))}
+    </dl>
+  </div>
+</section>

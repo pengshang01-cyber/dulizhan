@@ -28,10 +28,10 @@
   "domain": "https://junbeili.com",
   "logo": "../assets/images/site/junbeili-logo.png",
   "ogImage": "../assets/images/site/factory-exterior-share.webp",
-  "homeHeroImage": "../assets/images/site/factory-exterior.webp",
+  "homeHeroImage": "../assets/images/site/m54-workshop-wide.webp",
   "homeHeroAlt": {
-    "en": "Junbeili factory buildings in Foshan, Guangdong",
-    "zh": "俊焙利佛山工厂外景"
+    "en": "Rows of cup-forming machines inside the Junbeili workshop in Foshan",
+    "zh": "佛山俊焙利车间内成排的纸杯成型设备"
   },
   "aboutGallery": [
     {
@@ -42,59 +42,24 @@
       }
     },
     {
-      "image": "../assets/images/site/factory-01.webp",
+      "image": "../assets/images/site/m54-workshop-wide.webp",
       "caption": {
-        "en": "Overhead view of the workshop and its rows of production equipment",
-        "zh": "从上方拍摄的车间设备全景"
+        "en": "Rows of cup-forming machines inside the Junbeili workshop in Foshan",
+        "zh": "佛山俊焙利车间内成排的纸杯成型设备"
       }
     },
     {
-      "image": "../assets/images/site/factory-04.webp",
+      "image": "../assets/images/site/m54-paper-feed.webp",
       "caption": {
-        "en": "Production area with equipment and stainless-steel work surfaces",
-        "zh": "配有生产设备和不锈钢工作台的区域"
+        "en": "A paper roll at a workshop feed station",
+        "zh": "车间内的卷纸与工作台"
       }
     },
     {
-      "image": "../assets/images/site/factory-02.webp",
+      "image": "../assets/images/site/m54-forming.webp",
       "caption": {
-        "en": "Rows of equipment on the green workshop floor",
-        "zh": "绿色地面车间内成排的设备"
-      }
-    },
-    {
-      "image": "../assets/images/site/factory-07.webp",
-      "caption": {
-        "en": "Paper cup equipment beside the workshop windows",
-        "zh": "车间窗边的纸杯设备"
-      }
-    },
-    {
-      "image": "../assets/images/site/factory-03.webp",
-      "caption": {
-        "en": "Blue enclosed machines along a workshop aisle",
-        "zh": "车间通道两侧的蓝色封闭式设备"
-      }
-    },
-    {
-      "image": "../assets/images/site/factory-08.webp",
-      "caption": {
-        "en": "A wide view of the production floor and equipment in the distance",
-        "zh": "车间地面与远处设备的宽幅视角"
-      }
-    },
-    {
-      "image": "../assets/images/site/factory-05.webp",
-      "caption": {
-        "en": "Close-up of metal forming parts and the machine platform",
-        "zh": "金属成型部件和设备台面特写"
-      }
-    },
-    {
-      "image": "../assets/images/site/factory-06.webp",
-      "caption": {
-        "en": "Interior of a machine with blue side panels",
-        "zh": "蓝色操作门内的设备细节"
+        "en": "Forming tools on a rolled-rim cup machine",
+        "zh": "卷口杯设备上的模具与转盘"
       }
     }
   ],
@@ -146,23 +111,46 @@
   },
   "stats": [
     {
+      "id": "founded",
       "value": "2002",
       "label": {
-        "en": "Founded",
+        "en": "Year founded",
         "zh": "成立年份"
       }
     },
     {
-      "value": "8,000,000",
+      "value": "70+",
       "label": {
-        "en": "Daily Capacity (pcs/day)",
-        "zh": "日产能（个/日）"
+        "en": "Employees",
+        "zh": "员工"
       }
+    },
+    {
+      "value": "12,000+",
+      "label": {
+        "en": "Factory area (m²)",
+        "zh": "厂房面积（平方米）"
+      }
+    },
+    {
+      "value": "200+",
+      "label": {
+        "en": "Machines",
+        "zh": "设备（台）"
+      }
+    },
+    {
+      "value": "1 billion+",
+      "label": {
+        "en": "Pieces produced annually",
+        "zh": "年产量（只）"
+      },
+      "valueZh": "10 亿+"
     },
     {
       "value": "30+",
       "label": {
-        "en": "Export Countries",
+        "en": "Export countries",
         "zh": "出口国家"
       }
     }
@@ -186,5 +174,16 @@
   "quotationTerms": {
     "en": "We quote in USD or CNY. Choose FOB, EXW or CIF to suit your order. Quotations are valid for 30 days.",
     "zh": "可用美元或人民币报价，按客户要求报 FOB、EXW 或 CIF。报价有效期为 30 天。"
+  },
+  "factoryProfile": {
+    "tradeShowPhotos": [
+      {
+        "image": "../assets/images/site/m54-past-stand.webp",
+        "caption": {
+          "en": "Junbeili’s sample display at a past trade show",
+          "zh": "往届展会上的俊焙利样品台"
+        }
+      }
+    ]
   }
 }

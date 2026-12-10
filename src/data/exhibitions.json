@@ -1,0 +1,25 @@
+[
+  {
+    "slug": "bakery-china-2027",
+    "name": {
+      "zh": "第 29 届中国国际焙烤展览会",
+      "en": "Bakery China 2027"
+    },
+    "startDate": "2027-05-17",
+    "endDate": "2027-05-20",
+    "venue": {
+      "zh": "国家会展中心（虹桥）",
+      "en": "National Exhibition and Convention Center (Shanghai)"
+    },
+    "city": {
+      "zh": "上海",
+      "en": "Shanghai"
+    },
+    "hall": "2.1",
+    "booth": "21A45",
+    "subject": {
+      "zh": "Bakery China 2027 展位见面",
+      "en": "Bakery China 2027 booth meeting"
+    }
+  }
+]

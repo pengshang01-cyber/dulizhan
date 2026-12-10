@@ -1,0 +1,113 @@
+---
+import { getImage } from "astro:assets";
+import { site } from "../../config/site";
+import { resolveSiteImage } from "../../lib/site-images";
+import { localePath } from "../../i18n/routing";
+import { t, confirmedLocalized, type Locale } from "../../i18n/utils";
+interface Props {
+  locale: Locale;
+}
+const { locale } = Astro.props;
+const path = (name: string) => "../assets/images/site/m54-" + name + ".webp";
+const sources = [
+  {
+    wide: site.homeHeroImage,
+    mobile: path("workshop-mobile"),
+    tag: "m54.foshan",
+    link: "/about/",
+    alt: confirmedLocalized(site.homeHeroAlt, locale) ?? "",
+  },
+  {
+    wide: path("printed-wide"),
+    mobile: path("printed-mobile"),
+    tag: "m54.s1tag",
+    link: "/customize/5039/",
+    alt: t("m54.s1alt", locale),
+  },
+  {
+    wide: path("bakery-box-wide"),
+    mobile: path("bakery-box-mobile"),
+    tag: "m54.s2tag",
+    link: "/products/",
+    alt: t("m54.s2alt", locale),
+  },
+];
+const slides = await Promise.all(
+  sources.map(async (slide, index) => {
+    const wide = resolveSiteImage(slide.wide),
+      mobile = resolveSiteImage(slide.mobile);
+    if (!wide || !mobile) return { ...slide, index, image: null };
+    const [desktop, small, retina] = await Promise.all([
+      getImage({ src: wide, width: 1152, format: "webp", quality: 71 }),
+      getImage({ src: mobile, width: 480, format: "webp", quality: 69 }),
+      getImage({ src: mobile, width: 760, format: "webp", quality: 71 }),
+    ]);
+    return {
+      ...slide,
+      index,
+      image: { desktop: desktop.src, small: small.src, retina: retina.src },
+    };
+  }),
+);
+---
+
+<section
+  class="hero-carousel"
+  id="home-hero"
+  aria-label={t("m54.hero", locale)}
+>
+  <h1 class="sr-only">{t("m54.hero", locale)}</h1>
+  {slides.map((s) => (
+    <input
+      class="hero-radio sr-only"
+      type="radio"
+      name="home-slides"
+      id={"hero-pick-" + s.index}
+      checked={s.index === 0}
+      aria-label={t("m54.sl" + s.index, locale)}
+    />
+  ))}
+  <div class="hero-slides">
+    {slides.map((s) => (
+      <div class="hero-slide" data-slide={s.index}>
+        <div class="hero-copy">
+          <p class="m54-kicker">{t(s.tag, locale)}</p>
+          <h2>{t("m54.s" + s.index + "title", locale)}</h2>
+          <p>{t("m54.s" + s.index + "desc", locale)}</p>
+          <a class="m54-btn light" href={localePath(s.link, locale)}>
+            {t("m54.s" + s.index + "link", locale)}
+            <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+        {s.image ? (
+          <picture class="hero-photo">
+            <source
+              media="(max-width: 700px)"
+              sizes="100vw"
+              srcset={s.image.small + " 480w, " + s.image.retina + " 760w"}
+            />
+            <img
+              src={s.image.desktop}
+              width="1152"
+              height="758"
+              alt={s.alt}
+              loading={s.index === 0 ? "eager" : "lazy"}
+              fetchpriority={s.index === 0 ? "high" : "low"}
+              data-home-hero={s.index === 0 ? true : undefined}
+            />
+          </picture>
+        ) : (
+          <p class="hero-photo">{t("m54.photoPending", locale)}</p>
+        )}
+      </div>
+    ))}
+  </div>
+  <div class="hero-tabs" role="group" aria-label={t("m54.slideChoice", locale)}>
+    {slides.map((s) => (
+      <label for={"hero-pick-" + s.index}>
+        <i aria-hidden="true"></i>
+        {t("m54.sl" + s.index, locale)}
+      </label>
+    ))}
+  </div>
+</section>

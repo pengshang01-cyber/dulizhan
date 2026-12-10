@@ -1623,6 +1623,14 @@ content:
             description: 以文字保存。成立年份填 2002；逗号和加号也要保留，例如 8,000,000 或 30+。
             type: string
             required: true
+          - name: id
+            label: 指标标识
+            description: 成立年份使用 founded，方便首页读取。其他指标可留空。
+            type: string
+          - name: valueZh
+            label: 中文数字写法
+            description: 需要用中文单位时填写，例如 10 亿+。留空时两种语言共用上方数字。
+            type: string
           - name: label
             label: 指标名称
             description: 英文必填；中文选填，留空时中文页面使用英文。

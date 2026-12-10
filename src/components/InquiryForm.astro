@@ -64,6 +64,13 @@ const contactFields =
   novalidate
   class="mt-8"
 >
+  <p
+    data-meeting-topic
+    hidden
+    class="mb-6 rounded-panel border border-line bg-paper p-4 font-semibold"
+  >
+    {t("m54.subject", locale)} · <span></span>
+  </p>
   <noscript>
     <p class="mb-6 border border-copper bg-paper p-4">
       {t("form.noJavascript", locale)}

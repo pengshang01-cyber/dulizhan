@@ -1,239 +1,109 @@
 ---
+import { t, type Locale, confirmedLocalized } from "../../i18n/utils";
 import { localePath } from "../../i18n/routing";
-import type { Locale } from "../../i18n/utils";
-const { locale = "en" } = Astro.props;
-import { t } from "../../i18n/utils";
-import { Image } from "astro:assets";
-import Button from "../Button.astro";
-import CheckList from "../CheckList.astro";
-import Container from "../Container.astro";
-import DisplayHeading from "../DisplayHeading.astro";
-import Eyebrow from "../Eyebrow.astro";
-import FaqAccordion from "../FaqAccordion.astro";
-import CustomizationSteps from "../CustomizationSteps.astro";
-import QuoteButton from "../QuoteButton.astro";
-import SectionHeading from "../SectionHeading.astro";
-import FactoryTrust from "../FactoryTrust.astro";
-import CoatedCupShowcase from "../home/CoatedCupShowcase.astro";
-import CategoryGrid from "../home/CategoryGrid.astro";
-import FactoryVideo from "../home/FactoryVideo.astro";
-import { site } from "../../config/site";
-import { confirmedText } from "../../lib/placeholders";
-import { getFaqs } from "../../lib/faq";
-import { confirmedLocalized } from "../../i18n/utils";
-import { resolveSiteImage } from "../../lib/site-images";
 import BaseLayout from "../../layouts/BaseLayout.astro";
-
-const heroImage = resolveSiteImage(site.homeHeroImage);
-const heroAlt = confirmedLocalized(site.homeHeroAlt, locale) ?? "";
-
-const intro = t(
-  "pages.index.bulk_orders_and_custom_printing_for_bakeries_packaging",
-  locale,
-);
-const benefits = [
-  {
-    title: t("pages.index.wide_range_of_prints_colors", locale),
-    description: t(
-      "pages.index.choose_from_a_broad_library_of_patterns_solid",
-      locale,
-    ),
-    icon: "M4 4h6v6H4z M14 4h6v6h-6z M4 14h6v6H4z M14 14h6v6h-6z",
-  },
-  {
-    title: t("pages.index.food_grade_paper", locale),
-    description: t(
-      "pages.index.made_from_food_grade_grease_resistant_paper_material",
-      locale,
-    ),
-    icon: "m12 3 7 3v5c0 4-2.6 7.4-7 10-4.4-2.6-7-6-7-10V6l7-3Z M9 12l2 2 4-4",
-  },
-  {
-    title: t("pages.index.factory_direct_pricing", locale),
-    description: t(
-      "pages.index.buy_straight_from_the_production_line_with_pricing",
-      locale,
-    ),
-    icon: "M4 8h16v12H4z M3 4h18v4H3z M9 12h6",
-  },
-  {
-    title: t("pages.index.custom_logo_size_color", locale),
-    description: t(
-      "pages.index.print_your_logo_match_your_brand_colors_and",
-      locale,
-    ),
-    icon: "m4 16 11-11a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z M13 7l4 4 M13 20h8",
-  },
-];
-
-const videoId = confirmedText(site.youtubeVideoId);
-const featuredFaqs = getFaqs(locale).filter(({ featured }) => featured);
+import { site } from "../../config/site";
+import { getBlogPosts } from "../../lib/blog";
+import { blogHref } from "../../lib/blog-rules";
+import { exhibitions, exhibitionEnds } from "../../lib/exhibitions";
+import FactoryCarousel from "../home/FactoryCarousel.astro";
+import CustomerCards from "../home/CustomerCards.astro";
+import FamilyCards from "../home/FamilyCards.astro";
+import FactoryFigures from "../home/FactoryFigures.astro";
+import CustomThreeSteps from "../home/CustomThreeSteps.astro";
+import ExhibitionNotice from "../home/ExhibitionNotice.astro";
+import { Image } from "astro:assets";
+import "../../styles/factory-pages.css";
 interface Props {
-  locale?: Locale;
+  locale: Locale;
 }
+const { locale } = Astro.props;
+const posts = (await getBlogPosts(locale)).slice(0, 3);
+const founded = site.stats.find((x) => x.id === "founded")?.value;
 ---
 
 <BaseLayout
   locale={locale}
   mobileQuoteHref={localePath("/contact/#quote", locale)}
 >
-  <section id="home-hero" aria-labelledby="hero-title">
-    <Container
-      class:list={[
-        "grid items-center gap-6 py-8 sm:gap-12 sm:py-16 lg:gap-14 lg:py-20",
-        heroImage && "lg:grid-cols-[1.1fr_1fr]",
-      ]}
-    >
-      <div class="min-w-0">
-        <Eyebrow class="mb-5">
-          {t("pages.index.wholesale_baking_essentials", locale)}
-        </Eyebrow>
-        <DisplayHeading
-          id="hero-title"
-          first={t("pages.index.cupcake_liners_baking_cups", locale)}
-          second={t("pages.index.made_factory_direct", locale)}
-        />
-        <p class="mt-5 max-w-lg text-base leading-relaxed text-ink-soft sm:mt-6 sm:text-lg">
-          {intro}
-        </p>
-        <div class="mt-6 flex flex-wrap gap-3 sm:mt-8">
-          <QuoteButton locale={locale} />
-          <Button href={localePath("/products/", locale)} variant="secondary">
-            {t("pages.index.view_products", locale)}
-          </Button>
-        </div>
-        <CheckList
-          items={[
-            t("pages.index.food_grade_paper_2", locale),
-            t("pages.index.custom_printing_oem", locale),
-          ]}
-          class="mt-6 text-ink-soft sm:flex sm:flex-wrap sm:gap-x-6"
-        />
+  <div class="m54">
+    <FactoryCarousel locale={locale} />
+    <div class="m54-wrap intro-strip">
+      <p>
+        {founded
+          ? t("m54.intro", locale, { year: founded })
+          : t("m54.aboutIntro", locale)}
+      </p>
+    </div>
+    <section class="m54-wrap m54-section customers">
+      <div class="section-head">
+        <h2>{t("m54.soltitle", locale)}</h2>
       </div>
-      {heroImage && (
-        <div class="min-w-0 rounded-panel border border-line bg-paper p-2 shadow-panel sm:p-3">
-          <Image
-            src={heroImage}
-            alt={heroAlt}
-            data-home-hero
-            widths={[384, 648, 704, 960, 1200]}
-            sizes="(min-width: 80rem) 35rem, (min-width: 64rem) 46vw, calc(100vw - 2.5rem)"
-            format="webp"
-            loading="eager"
-            fetchpriority="high"
-            class="block h-auto w-full rounded-control"
-          />
-        </div>
-      )}
-    </Container>
-  </section>
-
-  <FactoryTrust locale={locale} certificateId="certificates" />
-  <CategoryGrid locale={locale} />
-  <CoatedCupShowcase locale={locale} />
-
-  <section
-    aria-labelledby="benefits-title"
-    class="border-y border-line bg-paper py-14 sm:py-20"
-  >
-    <Container>
-      <SectionHeading
-        eyebrow={t("pages.index.the_factory_advantage", locale)}
-        title={t("pages.index.why_buyers_choose_us", locale)}
-        id="benefits-title"
-      />
-      <ul class="mt-8 grid gap-x-5 gap-y-8 min-[340px]:grid-cols-2 sm:gap-x-8 lg:grid-cols-4">
-        {benefits.map(({ title, description, icon }) => (
-          <li class="border-t border-line pt-6">
-            <span
-              aria-hidden="true"
-              class="grid size-11 place-items-center rounded-control border border-copper text-copper"
-            >
-              <svg
-                viewBox="0 0 24 24"
-                class="size-6"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.5"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d={icon}></path>
-              </svg>
-            </span>
-            <h3 class="mt-4 font-display text-xl leading-tight font-normal sm:text-card-title">
-              {title}
-            </h3>
-            <p class="mt-3 text-sm leading-relaxed text-ink-soft">
-              {description}
-            </p>
-          </li>
-        ))}
-      </ul>
-    </Container>
-  </section>
-
-  <section aria-labelledby="custom-title" class="dark-surface py-14 sm:py-20">
-    <Container>
-      <div class="flex flex-col items-start gap-6 sm:flex-row sm:items-end sm:justify-between">
-        <SectionHeading
-          eyebrow={t("pages.index.custom_printing_oem", locale)}
-          title={t("pages.index.custom_printing", locale)}
-          id="custom-title"
-          description={t(
-            "pages.index.work_through_the_design_and_sample_before_confirming",
-            locale,
-          )}
-        />
-        <Button
-          href={localePath("/custom/", locale)}
-          variant="secondary"
-          class="shrink-0"
-        >
-          {t("pages.index.explore_custom_oem", locale)}{" "}
-          <span aria-hidden="true">→</span>
-        </Button>
-      </div>
-      <CustomizationSteps locale={locale} />
-    </Container>
-  </section>
-
-  {videoId && /^[A-Za-z0-9_-]{11}$/.test(videoId) && (
-    <FactoryVideo locale={locale} videoId={videoId} />
-  )}
-
-  {featuredFaqs.length > 0 && (
-    <section
-      id="home-faq"
-      aria-labelledby="home-faq-title"
-      class="border-b border-line py-14 sm:py-20"
-    >
-      <Container class="grid items-start gap-8 lg:grid-cols-[0.82fr_1.18fr] lg:gap-16">
-        <SectionHeading
-          eyebrow={t("pages.index.before_you_order", locale)}
-          title={t("pages.index.frequently_asked_questions", locale)}
-          id="home-faq-title"
-        />
-        <FaqAccordion items={featuredFaqs} firstOpen />
-      </Container>
+      <CustomerCards locale={locale} />
     </section>
-  )}
-
-  <section
-    aria-labelledby="home-quote-title"
-    class="dark-surface border-b border-sand/20 py-14 sm:py-20"
-  >
-    <Container class="flex flex-col items-start gap-7 lg:flex-row lg:items-center lg:justify-between">
-      <SectionHeading
-        eyebrow={t("pages.index.let_s_talk_about_your_next_order", locale)}
-        title={t("pages.index.request_a_factory_quote", locale)}
-        id="home-quote-title"
-        description={t(
-          "pages.index.send_your_preferred_cup_style_dimensions_order_quantity",
-          locale,
-        )}
-      />
-      <QuoteButton locale={locale} class="shrink-0" />
-    </Container>
-  </section>
+    <section class="families m54-section">
+      <div class="m54-wrap">
+        <div class="section-head">
+          <h2>{t("m54.families", locale)}</h2>
+          <a class="m54-text" href={localePath("/products/", locale)}>
+            {t("m54.allProducts", locale)} ↗
+          </a>
+        </div>
+        <FamilyCards locale={locale} />
+      </div>
+    </section>
+    <FactoryFigures locale={locale} />
+    <CustomThreeSteps locale={locale} />
+    <section class="m54-wrap quality-line">
+      <div>
+        <h2>{t("nav.quality", locale)}</h2>
+        <p>{t("m54.qualityPending", locale)}</p>
+      </div>
+      <a class="m54-text" href={localePath("/quality/", locale)}>
+        {t("m54.qualityLink", locale)} ↗
+      </a>
+    </section>
+    <section class="m54-wrap m54-section">
+      {exhibitions
+        .filter((e) => Date.now() < exhibitionEnds(e))
+        .map((event) => (
+          <ExhibitionNotice locale={locale} event={event} />
+        ))}
+      <div class="section-head">
+        <h2>{t("m54.news", locale)}</h2>
+        <a class="m54-text" href={localePath("/blog/", locale)}>
+          {t("m54.allNews", locale)} ↗
+        </a>
+      </div>
+      <div class="news-grid">
+        {posts.map((p) => (
+          <a href={blogHref(p.id, locale)}>
+            <Image
+              src={p.data.cover}
+              alt=""
+              widths={[320, 560]}
+              sizes="(max-width:700px) 30vw, 32vw"
+              loading="lazy"
+              format="webp"
+            />
+            <div>
+              <time datetime={p.data.date}>{p.data.date}</time>
+              <h3>{confirmedLocalized(p.data.title, locale)}</h3>
+            </div>
+          </a>
+        ))}
+      </div>
+    </section>
+    <section class="quote-band">
+      <div class="m54-wrap">
+        <div>
+          <h2>{t("m54.inquiryTitle", locale)}</h2>
+          <p>{t("m54.inquiryDesc", locale)}</p>
+        </div>
+        <a class="m54-btn light" href={localePath("/contact/#quote", locale)}>
+          {t("m54.quote", locale)} ↗
+        </a>
+      </div>
+    </section>
+  </div>
 </BaseLayout>

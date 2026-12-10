@@ -1,0 +1,121 @@
+---
+import { Image } from "astro:assets";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { t, confirmedLocalized, type Locale } from "../../i18n/utils";
+import { site } from "../../config/site";
+import { localePath } from "../../i18n/routing";
+import { resolveSiteImage } from "../../lib/site-images";
+import {
+  exhibitions,
+  exhibitionPath,
+  exhibitionDates,
+  meetingLink,
+  type Exhibition,
+} from "../../lib/exhibitions";
+import ExhibitionNotice from "../home/ExhibitionNotice.astro";
+import "../../styles/factory-pages.css";
+interface Props {
+  locale: Locale;
+  event?: Exhibition;
+}
+const { locale, event } = Astro.props;
+const heading = event?.name[locale] ?? t("m54.exhibitions", locale);
+const stand = event
+  ? t("m54.booth", locale, { hall: event.hall, booth: event.booth })
+  : "";
+const desc = event
+  ? [exhibitionDates(event, locale), event.venue[locale], stand].join(" · ")
+  : t("m54.exintro", locale);
+const archive = site.factoryProfile.tradeShowPhotos[0];
+const image = resolveSiteImage(archive?.image);
+const schema = event
+  ? {
+      "@context": "https://schema.org",
+      "@type": "Event",
+      name: event.name[locale],
+      startDate: event.startDate,
+      endDate: event.endDate,
+      url: new URL(localePath(exhibitionPath(event), locale), site.domain).href,
+      location: {
+        "@type": "Place",
+        name: event.venue[locale],
+        address: {
+          "@type": "PostalAddress",
+          addressLocality: event.city[locale],
+          addressCountry: "CN",
+        },
+      },
+      description: t("m54.eventIntro", locale),
+    }
+  : undefined;
+---
+
+<BaseLayout
+  locale={locale}
+  title={heading + " | " + confirmedLocalized(site.shortName, locale)}
+  description={desc}
+  structuredData={schema}
+>
+  <div class="m54">
+    <section class="inner-lead">
+      <div class="m54-wrap">
+        <a
+          class="m54-text"
+          href={localePath(event ? "/blog/exhibitions/" : "/blog/", locale)}
+        >
+          ← {t(event ? "m54.exhibitions" : "nav.blog", locale)}
+        </a>
+        <h1>{heading}</h1>
+        <p>{t(event ? "m54.eventIntro" : "m54.exintro", locale)}</p>
+      </div>
+    </section>
+    <section class="m54-wrap m54-section">
+      {event ? (
+        <div class="inner-split">
+          <div>
+            <dl class="event-dl">
+              <div>
+                <dt>{t("m54.eventTime", locale)}</dt>
+                <dd>
+                  <time datetime={event.startDate}>
+                    {exhibitionDates(event, locale)}
+                  </time>
+                </dd>
+              </div>
+              <div>
+                <dt>{t("m54.eventWhere", locale)}</dt>
+                <dd>
+                  {event.city[locale]} · {event.venue[locale]}
+                </dd>
+              </div>
+              <div>
+                <dt>{t("m54.eventStand", locale)}</dt>
+                <dd>{stand}</dd>
+              </div>
+            </dl>
+            <a class="m54-btn" href={meetingLink(event, locale)}>
+              {t("m54.eventCall", locale)} ↗
+            </a>
+          </div>
+          {archive && image && (
+            <figure>
+              <Image
+                src={image}
+                alt={confirmedLocalized(archive.caption, locale) ?? ""}
+                widths={[420, 650, 850]}
+                sizes="(max-width:700px) 90vw, 42vw"
+                loading="lazy"
+                format="webp"
+              />
+              <figcaption class="exhibit-caption">
+                {confirmedLocalized(archive.caption, locale)}
+              </figcaption>
+            </figure>
+          )}
+        </div>
+      ) : (
+        exhibitions.map((e) => <ExhibitionNotice locale={locale} event={e} />)
+      )}
+    </section>
+  </div>
+</BaseLayout>

@@ -1,0 +1,232 @@
+.factory-header {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  background: #fffefa;
+  color: #193d32;
+  border-bottom: 1px solid #dbded4;
+}
+.nav-shell {
+  position: relative;
+  max-width: 1440px;
+  margin: auto;
+  min-height: 76px;
+  padding: 0 clamp(18px, 3.2vw, 50px);
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  justify-content: space-between;
+}
+.nav-logo img {
+  width: auto;
+  height: 59px;
+  display: block;
+}
+.nav-desktop,
+.nav-tools {
+  display: flex;
+  align-items: center;
+}
+.nav-desktop {
+  gap: clamp(12px, 1.35vw, 24px);
+}
+.nav-desktop > a,
+.nav-drop > summary {
+  font-size: clamp(13px, 1.06vw, 16px);
+  font-weight: 700;
+  white-space: nowrap;
+  padding: 20px 0;
+  cursor: pointer;
+}
+.factory-header summary {
+  list-style: none;
+  cursor: pointer;
+}
+.factory-header summary::-webkit-details-marker {
+  display: none;
+}
+.nav-drop > summary:after,
+.nav-accordion > summary:after,
+.nav-sub > summary:after {
+  content: "";
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  border-bottom: 1.5px solid;
+  border-right: 1.5px solid;
+  transform: translateY(-3px) rotate(45deg);
+  margin-left: 7px;
+}
+.nav-drop[open] > summary,
+.nav-desktop a:hover,
+.nav-panel a:hover {
+  color: #9b481e;
+}
+.nav-tools {
+  gap: 8px;
+}
+.nav-panel {
+  background: #fffefa;
+}
+.nav-drop > .nav-panel {
+  position: absolute;
+  top: 100%;
+  left: clamp(18px, 3.2vw, 50px);
+  right: clamp(18px, 3.2vw, 50px);
+  padding: 22px 34px 28px;
+  box-shadow: 0 17px 32px #173c301c;
+  border: 1px solid #d8dfd6;
+  border-top: 3px solid #b87449;
+  border-radius: 0 0 12px 12px;
+  max-height: calc(100dvh - 125px);
+  overflow: auto;
+}
+.nav-overview {
+  display: inline-flex;
+  align-items: center;
+  gap: 18px;
+  font-size: 1.1rem;
+  font-weight: 800;
+  padding: 3px 0 11px;
+}
+.nav-columns {
+  border-top: 1px solid #d6ded5;
+  display: grid;
+  grid-template-columns: 1.55fr 1.05fr 0.85fr;
+  gap: 26px;
+  padding-top: 16px;
+}
+.nav-columns section + section {
+  border-left: 1px solid #d6ded5;
+  padding-left: 24px;
+}
+.nav-columns h2 {
+  font-size: 0.78rem;
+  font-family: inherit;
+  font-weight: 800;
+  color: #8a4b2b;
+  letter-spacing: 0.04em;
+  margin-bottom: 6px;
+}
+.nav-columns li a {
+  font-size: 0.87rem;
+  display: block;
+  padding: 5px 0;
+  line-height: 1.35;
+}
+.nav-columns:not(.nav-single) > section:first-child ul {
+  columns: 2;
+  column-gap: 15px;
+}
+.nav-columns li {
+  break-inside: avoid;
+}
+.nav-single {
+  display: block;
+}
+.nav-single ul {
+  display: flex;
+  gap: 26px;
+  flex-wrap: wrap;
+}
+.nav-mobile {
+  display: none;
+}
+[data-top-bar] {
+  background: #163e32;
+  color: #faf9ef;
+}
+footer {
+  background: #183c31;
+}
+@media (max-width: 1100px) {
+  .nav-desktop {
+    display: none;
+  }
+  .nav-mobile {
+    display: block;
+  }
+  .nav-mobile > summary {
+    width: 44px;
+    height: 44px;
+    display: grid;
+    place-items: center;
+    border: 1px solid #ccd4c8;
+    border-radius: 50%;
+  }
+  .burger {
+    display: block;
+    width: 19px;
+    height: 11px;
+    border-block: 2px solid;
+  }
+  .nav-shell {
+    min-height: 65px;
+  }
+  .nav-logo img {
+    height: 48px;
+  }
+  .nav-mobile > nav {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 100%;
+    background: #fffefa;
+    border-bottom: 1px solid #ccd4c8;
+    box-shadow: 0 15px 22px #173c3012;
+    max-height: calc(100dvh - 105px);
+    overflow: auto;
+    padding: 12px 20px 20px;
+  }
+  .nav-mobile > nav > a,
+  .nav-accordion > summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 13px 2px;
+    border-bottom: 1px solid #dee3dc;
+    font-size: 1rem;
+    font-weight: 700;
+  }
+  .nav-mobile .nav-panel {
+    padding: 10px 5px 8px 12px;
+  }
+  .nav-overview {
+    font-size: 0.9rem;
+  }
+  .nav-columns {
+    display: block;
+    padding: 2px 0;
+  }
+  .nav-sub > summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 6px;
+    font-weight: 700;
+  }
+  .nav-sub ul {
+    padding: 0 8px;
+  }
+  .nav-single ul {
+    display: grid;
+    gap: 0;
+  }
+  .nav-single h2 {
+    margin-top: 6px;
+  }
+  .nav-mobile [data-language-switch] {
+    padding: 3px 0 8px;
+  }
+}
+@media (max-width: 630px) {
+  .nav-language {
+    display: none;
+  }
+  .nav-shell {
+    min-height: 60px;
+  }
+  .nav-logo img {
+    height: 44px;
+  }
+}

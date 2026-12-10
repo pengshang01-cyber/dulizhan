@@ -1,188 +1,113 @@
 ---
-import { localePath } from "../../i18n/routing";
-import type { Locale } from "../../i18n/utils";
-const { locale = "en" } = Astro.props;
-import { t } from "../../i18n/utils";
 import { Image } from "astro:assets";
-import Button from "../Button.astro";
-import CheckList from "../CheckList.astro";
-import Container from "../Container.astro";
-import DisplayHeading from "../DisplayHeading.astro";
-import Eyebrow from "../Eyebrow.astro";
-import FactoryTrust from "../FactoryTrust.astro";
-import QuoteButton from "../QuoteButton.astro";
-import SectionHeading from "../SectionHeading.astro";
-import { site } from "../../config/site";
-import { teamMembers } from "../../lib/content-data";
-import { confirmedLocalized } from "../../i18n/utils";
-import { resolveSiteImage } from "../../lib/site-images";
 import BaseLayout from "../../layouts/BaseLayout.astro";
-
-const company = confirmedLocalized(site.companyName, locale);
-const factoryImages = site.aboutGallery.flatMap(({ image, caption }) => {
-  const photo = resolveSiteImage(image);
-  return photo
-    ? [{ image: photo, label: confirmedLocalized(caption, locale) }]
-    : [];
-});
-const team = teamMembers.flatMap(({ name, role, image }) => {
-  const member = confirmedLocalized(name, locale);
-  const photo = member && resolveSiteImage(image);
-  return member && photo
-    ? [{ name: member, role: confirmedLocalized(role, locale), image: photo }]
-    : [];
-});
+import { site } from "../../config/site";
+import { resolveSiteImage } from "../../lib/site-images";
+import { localePath } from "../../i18n/routing";
+import { confirmedLocalized, t, type Locale } from "../../i18n/utils";
+import FactoryFigures from "../home/FactoryFigures.astro";
+import "../../styles/factory-pages.css";
 interface Props {
-  locale?: Locale;
+  locale: Locale;
 }
+const { locale } = Astro.props;
+const photos = site.aboutGallery.flatMap((e) => {
+  const img = resolveSiteImage(e.image);
+  return img ? [{ img, alt: confirmedLocalized(e.caption, locale) ?? "" }] : [];
+});
+const [exterior, ...inside] = photos;
+const shows = site.factoryProfile.tradeShowPhotos.flatMap((e) => {
+  const img = resolveSiteImage(e.image);
+  return img ? [{ img, alt: confirmedLocalized(e.caption, locale) ?? "" }] : [];
+});
 ---
 
 <BaseLayout locale={locale}>
-  <section aria-labelledby="about-hero-title" class="border-b border-line">
-    <Container class="grid items-start gap-9 py-12 sm:py-20 lg:grid-cols-[1.15fr_0.85fr] lg:gap-16">
-      <div>
-        <Eyebrow class="mb-5">
-          {t("pages.about.meet_your_manufacturing_partner", locale)}
-        </Eyebrow>
-        <DisplayHeading
-          id="about-hero-title"
-          first={t("pages.about.baking_cups", locale)}
-          second={t("pages.about.straight_from_the_factory", locale)}
-        />
-        <p class="mt-6 max-w-2xl text-base leading-relaxed text-ink-soft sm:text-lg">
-          {t(
-            "pages.about.we_make_paper_baking_cups_for_wholesale_buyers",
-            locale,
-          )}
-        </p>
-        <div class="mt-7 flex flex-wrap gap-3">
-          <QuoteButton locale={locale} />
-          <Button href={localePath("/products/", locale)} variant="secondary">
-            {t("pages.about.browse_products", locale)}
-          </Button>
-        </div>
-      </div>
-      <div class="rounded-panel border border-line bg-white p-6 shadow-panel sm:p-8">
-        {company && (
-          <h2 class="font-display text-card-title font-normal wrap-anywhere">
-            {company}
+  <div class="m54">
+    <section class="inner-lead">
+      <div class="m54-wrap inner-split">
+        <div>
+          <p class="m54-kicker">{t("m54.foshan", locale)}</p>
+          <h1>{t("nav.about", locale)}</h1>
+          <h2 style="font-size:1.25rem">
+            {confirmedLocalized(site.companyName, locale)}
           </h2>
+          <p class="m54-copy">{t("m54.aboutIntro", locale)}</p>
+          <a class="m54-btn" href={localePath("/contact/#quote", locale)}>
+            {t("m54.quote", locale)} ↗
+          </a>
+        </div>
+        {exterior && (
+          <Image
+            src={exterior.img}
+            alt={exterior.alt}
+            widths={[480, 720, 1000]}
+            sizes="(max-width:700px) 100vw, 46vw"
+            loading="eager"
+            fetchpriority="high"
+            format="webp"
+          />
         )}
-        <CheckList
-          class={
-            company
-              ? "mt-6 border-t border-line pt-6 text-sm text-ink-soft"
-              : "text-sm text-ink-soft"
-          }
-          items={[
-            t("pages.about.food_grade_paper", locale),
-            t("pages.about.factory_direct_wholesale_pricing", locale),
-            t("pages.about.custom_logo_size_color_and_packaging", locale),
-          ]}
-        />
       </div>
-    </Container>
-  </section>
-
-  <FactoryTrust locale={locale} certificateId="about-certificates" />
-
-  {factoryImages.length > 0 && (
-    <section
-      aria-labelledby="factory-images-title"
-      class="bg-paper py-14 sm:py-20"
-    >
-      <Container>
-        <SectionHeading
-          eyebrow={t("pages.about.a_look_inside", locale)}
-          title={t("pages.about.workshop_equipment", locale)}
-          id="factory-images-title"
-        />
-        <div data-about-gallery class="mt-8 grid gap-5 sm:grid-cols-2">
-          {factoryImages.map(({ image, label }, index) => (
-            <figure
-              class:list={[
-                "overflow-hidden rounded-panel border border-line bg-white",
-                index === 0 && "sm:col-span-2",
-              ]}
-            >
+    </section>
+    <FactoryFigures locale={locale} />
+    <section class="m54-wrap m54-section">
+      <div class="section-head">
+        <h2>{t("m54.inside", locale)}</h2>
+      </div>
+      {inside.length ? (
+        <div class="factory-album" data-about-gallery>
+          {inside.map((p) => (
+            <figure>
               <Image
-                src={image}
-                alt={label ?? ""}
-                widths={index === 0 ? [384, 648, 960, 1280] : [384, 648, 960]}
-                sizes={
-                  index === 0
-                    ? "(min-width: 80rem) 72rem, calc(100vw - 2.5rem)"
-                    : "(min-width: 80rem) 35rem, (min-width: 40rem) 45vw, calc(100vw - 2.5rem)"
-                }
-                format="webp"
+                src={p.img}
+                alt={p.alt}
+                widths={[320, 640, 880]}
+                sizes="(max-width:700px) 45vw, 46vw"
                 loading="lazy"
-                class:list={[
-                  "block w-full",
-                  index === 0 ? "h-auto" : "aspect-[3/2] object-cover",
-                ]}
+                format="webp"
               />
-              {label && (
-                <figcaption class="border-t border-line p-5">
-                  <span class="font-display text-card-title">{label}</span>
-                </figcaption>
-              )}
+              <figcaption>{p.alt}</figcaption>
             </figure>
           ))}
         </div>
-      </Container>
+      ) : (
+        <p>{t("m54.photoPending", locale)}</p>
+      )}
     </section>
-  )}
-
-  {team.length > 0 && (
-    <section
-      id="about-team"
-      aria-labelledby="about-team-title"
-      class="border-b border-line py-14 sm:py-20"
-    >
-      <Container>
-        <SectionHeading
-          eyebrow={t("pages.about.the_people_behind_your_order", locale)}
-          title={t("pages.about.meet_our_team", locale)}
-          id="about-team-title"
-        />
-        <ul class="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-          {team.map(({ name, role, image }) => (
-            <li class="overflow-hidden rounded-panel border border-line bg-white">
-              <Image
-                src={image}
-                alt={name}
-                widths={[384, 768]}
-                sizes="(min-width: 64rem) 30vw, (min-width: 40rem) 45vw, calc(100vw - 2.5rem)"
-                format="webp"
-                loading="lazy"
-                class="aspect-[4/3] w-full object-cover"
-              />
-              <div class="p-6">
-                <h3 class="font-display text-card-title font-normal">{name}</h3>
-                {role && <p class="mt-3 text-sm text-ink-soft">{role}</p>}
-              </div>
-            </li>
+    <section class="families m54-section">
+      <div class="m54-wrap">
+        <h2>{t("m54.process", locale)}</h2>
+        <p class="process-note">{t("m54.processPending", locale)}</p>
+        <ol class="workflow">
+          {["m54.paper", "m54.form", "m54.check", "m54.pack"].map((k) => (
+            <li>{t(k, locale)}</li>
           ))}
-        </ul>
-      </Container>
+        </ol>
+      </div>
     </section>
-  )}
-
-  <section
-    aria-labelledby="about-quote-title"
-    class="dark-surface border-b border-sand/20 py-14 sm:py-20"
-  >
-    <Container class="flex flex-col items-start gap-7 lg:flex-row lg:items-center lg:justify-between">
-      <SectionHeading
-        eyebrow={t("pages.about.work_with_us", locale)}
-        title={t("pages.about.let_s_plan_your_next_order", locale)}
-        id="about-quote-title"
-        description={t(
-          "pages.about.tell_us_which_cups_you_need_we_will",
-          locale,
-        )}
-      />
-      <QuoteButton locale={locale} class="shrink-0" />
-    </Container>
-  </section>
+    {shows.length > 0 && (
+      <section class="m54-wrap m54-section">
+        <div class="section-head">
+          <h2>{t("m54.past", locale)}</h2>
+          <a class="m54-text" href={localePath("/blog/exhibitions/", locale)}>
+            {t("m54.exhibitions", locale)} ↗
+          </a>
+        </div>
+        {shows.map((p) => (
+          <figure class="wide-photo">
+            <Image
+              src={p.img}
+              alt={p.alt}
+              widths={[440, 760]}
+              sizes="(max-width:700px) 85vw, 540px"
+              loading="lazy"
+              format="webp"
+            />
+            <figcaption class="exhibit-caption">{p.alt}</figcaption>
+          </figure>
+        ))}
+      </section>
+    )}
+  </div>
 </BaseLayout>

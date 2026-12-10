@@ -1,135 +1,182 @@
 ---
+import { Image } from "astro:assets";
 import { t, confirmedLocalized, type Locale } from "../i18n/utils";
+import { localePath, unlocalizedPath } from "../i18n/routing";
+import LanguageSwitch from "./LanguageSwitch.astro";
+import InquiryLink from "./InquiryLink.astro";
+import NavigationPanel from "./NavigationPanel.astro";
+import { resolveSiteImage } from "../lib/site-images";
+import { navigation, site } from "../config/site";
+import { getVisibleCategories } from "../lib/products";
+import { getBrowseGroups, browsePath } from "../lib/catalog-browse";
+import solutions from "../data/solutions.json";
+import "../styles/navigation.css";
 interface Props {
   locale?: Locale;
   languagePaths?: Partial<Record<Locale, string>>;
 }
 const { locale = "en", languagePaths } = Astro.props;
-import { localePath, unlocalizedPath } from "../i18n/routing";
-import LanguageSwitch from "./LanguageSwitch.astro";
-import { Image } from "astro:assets";
-import { resolveSiteImage } from "../lib/site-images";
-import { navigation, site } from "../config/site";
-import Container from "./Container.astro";
-import QuoteButton from "./QuoteButton.astro";
-import InquiryLink from "./InquiryLink.astro";
-
-const logoImage = resolveSiteImage(site.logo);
-const brand =
-  confirmedLocalized(site.shortName, locale) ??
-  confirmedLocalized(site.companyName, locale);
-const current = unlocalizedPath(Astro.url.pathname).replace(/\/?$/, "/");
+const logo = resolveSiteImage(site.logo);
+const cur = unlocalizedPath(Astro.url.pathname);
+const [categories, filters] = await Promise.all([
+  getVisibleCategories(),
+  getBrowseGroups(),
+]);
+const panels = {
+  "/products/": [
+    {
+      label: t("m54.categories", locale),
+      links: categories.map((c) => ({
+        label: confirmedLocalized(c.label, locale) ?? c.id,
+        path: "/products/" + c.id + "/",
+      })),
+    },
+    ...(["materials", "uses"] as const).map((group) => ({
+      label: t("m54." + group, locale),
+      links: filters
+        .filter((f) => f.group === group)
+        .map((f) => ({
+          label: t("m54.browse." + f.id, locale),
+          path: browsePath(f.id),
+        })),
+    })),
+  ],
+  "/solutions/": [
+    {
+      label: t("m54.soltitle", locale),
+      links: solutions.map((s) => ({
+        label: s.name[locale],
+        path: "/solutions/" + s.slug + "/",
+      })),
+    },
+  ],
+  "/blog/": [
+    {
+      label: t("m54.summaryNews", locale),
+      links: [
+        { label: t("m54.exhibitions", locale), path: "/blog/exhibitions/" },
+      ],
+    },
+  ],
+};
+const items = navigation.map((item) => ({
+  ...item,
+  label: t(item.key, locale),
+  groups: panels[item.href as keyof typeof panels],
+  overview: {
+    label: t(
+      item.href === "/products/"
+        ? "m54.allProducts"
+        : item.href === "/solutions/"
+          ? "m54.allSolutions"
+          : "m54.allNews",
+      locale,
+    ),
+    path: item.href,
+  },
+}));
 ---
 
-<header class="sticky top-0 z-30 border-b border-line bg-cream/95 backdrop-blur-md">
-  <Container class="flex min-h-18 items-center justify-between gap-2.5 py-3">
+<header class="factory-header">
+  <div class="nav-shell">
     <a
+      class="nav-logo"
       href={localePath("/", locale)}
-      class="flex min-w-0 shrink-0 items-center gap-2.5"
+      aria-label={t("nav.home", locale)}
     >
-      <span class="sr-only">{t("nav.home", locale)}</span>
-      {logoImage ? (
+      {logo ? (
         <Image
-          src={logoImage}
-          alt=""
-          width={256}
-          widths={[96, 144, 192, 256]}
-          sizes="(min-width: 64rem) 134px, 90px"
+          src={logo}
+          alt={confirmedLocalized(site.shortName, locale) ?? ""}
+          width={150}
+          widths={[96, 150, 220]}
+          sizes="100px"
           format="webp"
           loading="eager"
           data-site-logo
-          class="h-12 w-auto shrink-0 object-contain lg:h-18"
         />
       ) : (
-        <span class="brand-mark hidden sm:grid" aria-hidden="true"></span>
-      )}
-      {!logoImage && brand && (
-        <span class="block text-base leading-tight font-bold">{brand}</span>
+        confirmedLocalized(site.shortName, locale)
       )}
     </a>
-
-    <nav aria-label={t("nav.main", locale)} class="hidden shrink-0 lg:block">
-      <ul class="flex items-center gap-1">
-        {navigation.map(({ key, href }) => (
-          <li>
-            <a
-              href={localePath(href, locale)}
-              aria-current={
-                current === href || (href !== "/" && current.startsWith(href))
-                  ? "page"
-                  : undefined
-              }
-              class="inline-flex min-h-10 items-center border-b border-transparent px-1 text-[1.0625rem] font-semibold whitespace-nowrap text-ink-soft transition-colors hover:text-copper aria-[current=page]:border-copper aria-[current=page]:text-copper xl:px-2"
-            >
-              {t(key, locale)}
-            </a>
-          </li>
-        ))}
-      </ul>
-    </nav>
-
-    <div class="flex shrink-0 items-center gap-2">
-      <LanguageSwitch
-        locale={locale}
-        paths={languagePaths}
-        class="hidden sm:flex"
-      />
-      <InquiryLink locale={locale} />
-      <QuoteButton locale={locale} class="shrink-0" />
-      <details class="group lg:hidden" data-mobile-menu>
-        <summary class="grid size-11 cursor-pointer list-none place-items-center rounded-control border border-line text-ink hover:bg-paper group-open:bg-paper [&::-webkit-details-marker]:hidden">
-          <span class="sr-only">{t("nav.menu", locale)}</span>
-          <span aria-hidden="true" class="relative block h-3.5 w-4.5">
-            <span class="absolute inset-x-0 top-0 h-0.5 rounded-full bg-current group-open:translate-y-1.5 group-open:rotate-45"></span>
-            <span class="absolute inset-x-0 top-1.5 h-0.5 rounded-full bg-current group-open:opacity-0"></span>
-            <span class="absolute inset-x-0 top-3 h-0.5 rounded-full bg-current group-open:-translate-y-1.5 group-open:-rotate-45"></span>
-          </span>
-        </summary>
-        <nav
-          aria-label={t("nav.mobile", locale)}
-          class="absolute inset-x-0 top-full max-h-[calc(100dvh-6rem)] overflow-y-auto border-b border-line bg-cream shadow-panel"
-        >
-          <Container class="py-3">
-            <LanguageSwitch
+    <nav class="nav-desktop" aria-label={t("nav.main", locale)}>
+      {items.map((n) =>
+        n.groups ? (
+          <details class="nav-drop" name="desktop-mega">
+            <summary aria-current={cur.startsWith(n.href) ? "true" : undefined}>
+              {n.label}
+            </summary>
+            <NavigationPanel
               locale={locale}
-              paths={languagePaths}
-              class="mb-3 border-b border-line px-3 pb-3"
+              groups={n.groups}
+              overview={n.overview}
             />
-            <ul class="grid gap-0.5">
-              {navigation.map(({ key, href }) => (
-                <li>
-                  <a
-                    href={localePath(href, locale)}
-                    aria-current={
-                      current === href ||
-                      (href !== "/" && current.startsWith(href))
-                        ? "page"
-                        : undefined
-                    }
-                    class="block w-fit border-b border-transparent px-3 py-2.5 text-base font-semibold hover:text-copper aria-[current=page]:border-copper aria-[current=page]:text-copper"
-                  >
-                    {t(key, locale)}
-                  </a>
-                </li>
-              ))}
-            </ul>
-          </Container>
+          </details>
+        ) : (
+          <a
+            aria-current={cur === n.href ? "page" : undefined}
+            href={localePath(n.href, locale)}
+          >
+            {n.label}
+          </a>
+        ),
+      )}
+    </nav>
+    <div class="nav-tools">
+      <div class="nav-language">
+        <LanguageSwitch locale={locale} paths={languagePaths} />
+      </div>
+      <InquiryLink locale={locale} />
+      <details data-mobile-menu class="nav-mobile">
+        <summary>
+          <span class="sr-only">{t("nav.menu", locale)}</span>
+          <span class="burger" aria-hidden="true"></span>
+        </summary>
+        <nav aria-label={t("nav.mobile", locale)}>
+          <LanguageSwitch locale={locale} paths={languagePaths} />
+          {items.map((n) =>
+            n.groups ? (
+              <details class="nav-accordion" name="mobile-sections">
+                <summary>{n.label}</summary>
+                <NavigationPanel
+                  locale={locale}
+                  groups={n.groups}
+                  overview={n.overview}
+                  mobile
+                />
+              </details>
+            ) : (
+              <a href={localePath(n.href, locale)}>{n.label}</a>
+            ),
+          )}
         </nav>
       </details>
     </div>
-  </Container>
+  </div>
 </header>
-
 <script>
-  const menu = document.querySelector<HTMLDetailsElement>("[data-mobile-menu]");
-  menu?.addEventListener("keydown", (event) => {
-    if (event.key !== "Escape" || !menu.open) return;
-    menu.open = false;
-    menu.querySelector("summary")?.focus();
-  });
-  menu?.addEventListener("focusout", (event) => {
-    if (menu.open && !menu.contains(event.relatedTarget as Node | null)) {
-      menu.open = false;
+  const header = document.querySelector(".factory-header");
+  function closeOutside(target: EventTarget | null) {
+    if (!(target instanceof Node)) return;
+    for (const d of header?.querySelectorAll<HTMLDetailsElement>(
+      "details[open]",
+    ) ?? [])
+      if (!d.contains(target)) d.open = false;
+  }
+  document.addEventListener("click", (event) => closeOutside(event.target));
+  document.addEventListener("focusin", (event) => closeOutside(event.target));
+  header?.addEventListener("keydown", (event) => {
+    if (
+      !(event instanceof KeyboardEvent) ||
+      event.key !== "Escape" ||
+      !(event.target instanceof Element)
+    )
+      return;
+    const d = event.target.closest<HTMLDetailsElement>("details[open]");
+    if (d) {
+      d.open = false;
+      d.querySelector("summary")?.focus();
+      event.preventDefault();
     }
   });
 </script>
