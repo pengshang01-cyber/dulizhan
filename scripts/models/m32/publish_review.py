@@ -1,5 +1,6 @@
 """汇总照片的原始编号与逐规格审核。没有可靠的对应物、计数、轮廓三项证据时不能升档。"""
 from pathlib import Path
+from material_basis import material_basis
 import csv
 import io
 import json
@@ -23,7 +24,7 @@ def append_manifest(groups, sources):
             writer.writerow([src["file"],group["slug"],src["source"],
                              "工厂拍摄审核 · "+item["view"],"",note.replace("\n"," "),0,
                              "只复制核对，原件未改。SHA-256 "+src["sha256"],
-                             "M32 工厂资料 "+item["id"]])
+                             "M32 工厂资料 "+item["id"],material_basis(group["slug"])])
     payload=kept.rstrip(b"\r\n")+b"\n"+additions.getvalue().encode("utf8")
     if raw!=payload:
         path.write_bytes(payload)

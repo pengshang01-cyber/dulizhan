@@ -2,7 +2,10 @@
   "sku": "TODO_SKU_SQUARE_GOLD_CAKE_CARDS",
   "slug": "square-gold-cake-cards",
   "category": "cake-boards.json",
-  "title": { "en": "Square Gold Cake Cards", "zh": "正方形金卡垫" },
+  "title": {
+    "en": "Square Gold Cake Cards",
+    "zh": "正方形金卡垫"
+  },
   "summary": {
     "en": "A square gold card can frame a small cake or a pastry cut to straight edges. Compare the listed card dimensions with the box opening before finalising the presentation.",
     "zh": "正方形金卡垫可衬托小蛋糕或直边切件。确定摆法前，先用所选卡垫的实际尺寸核对盒口。"
@@ -19,6 +22,10 @@
     {
       "en": "Colors include Gold.",
       "zh": "颜色可选金色。"
+    },
+    {
+      "en": "The top is gold and the reverse is white.",
+      "zh": "正面金色，背面白色。"
     }
   ],
   "images": [
@@ -61,17 +68,26 @@
       "scene": "display"
     }
   ],
-  "material": { "en": "Food-grade white card", "zh": "食品级白卡" },
+  "material": {
+    "en": "Food-grade white card",
+    "zh": "食品级白卡"
+  },
   "gsm": 700,
   "sizes": [
     {
-      "name": { "en": "90×82 mm", "zh": "90×82 mm" },
+      "name": {
+        "en": "90×82 mm",
+        "zh": "90×82 mm"
+      },
       "shape": "sheet",
       "length": 90,
       "width": 82,
       "lengthUnit": "mm",
       "widthUnit": "mm",
-      "material": { "en": "Food-grade white card", "zh": "食品级白卡" },
+      "material": {
+        "en": "Food-grade white card",
+        "zh": "食品级白卡"
+      },
       "packages": [
         {
           "packaging": {
@@ -90,13 +106,19 @@
       "paperWeight": 700
     },
     {
-      "name": { "en": "72×72 mm", "zh": "72×72 mm" },
+      "name": {
+        "en": "72×72 mm",
+        "zh": "72×72 mm"
+      },
       "shape": "sheet",
       "length": 72,
       "width": 72,
       "lengthUnit": "mm",
       "widthUnit": "mm",
-      "material": { "en": "Food-grade white card", "zh": "食品级白卡" },
+      "material": {
+        "en": "Food-grade white card",
+        "zh": "食品级白卡"
+      },
       "packages": [
         {
           "packaging": {
@@ -115,7 +137,13 @@
       "paperWeight": 700
     }
   ],
-  "colors": [{ "en": "Gold", "zh": "金色", "swatch": "#c6a244" }],
+  "colors": [
+    {
+      "en": "Gold",
+      "zh": "金色",
+      "swatch": "#c6a244"
+    }
+  ],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
   "seoTitle": {

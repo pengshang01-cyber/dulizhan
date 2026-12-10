@@ -2,15 +2,18 @@
   "sku": "TODO_SKU_BOAT_SHAPED_PAPER_TRAYS",
   "slug": "boat-shaped-paper-trays",
   "category": "paper-bowls-trays.json",
-  "title": { "en": "Boat-Shaped Paper Trays", "zh": "船形纸盒" },
+  "title": {
+    "en": "Boat-Shaped Paper Trays",
+    "zh": "船形纸盒"
+  },
   "summary": {
     "en": "Serve finger foods or bakery portions in an open paper boat with raised sides. Compare the bottom footprint with the serving and the wider opening with the counter tray.",
     "zh": "船形纸盒的开口便于放入长条点心或小吃。按食物配盒底，再用盒口宽度安排陈列盘上的间距。"
   },
   "buyerPoints": [
     {
-      "en": "Material: PE-coated paper.",
-      "zh": "材料：PE 淋膜纸。"
+      "en": "Made from 280 g/m² PE-coated paper.",
+      "zh": "使用 280 g/m² 的 PE 淋膜纸。"
     },
     {
       "en": "Base length: 73–168 mm.",
@@ -37,64 +40,97 @@
       }
     }
   ],
-  "material": { "en": "PE-coated paper", "zh": "PE 淋膜纸" },
+  "material": {
+    "en": "PE-coated paper",
+    "zh": "PE 淋膜纸"
+  },
   "sizes": [
     {
-      "name": { "en": "No. 1", "zh": "1号" },
+      "name": {
+        "en": "No. 1",
+        "zh": "1号"
+      },
       "heightMm": 19,
       "shape": "shaped",
       "baseLengthMm": 73,
       "baseWidthMm": 47,
       "topLengthMm": 100,
-      "topWidthMm": 75
+      "topWidthMm": 75,
+      "paperWeight": 280
     },
     {
-      "name": { "en": "No. 2", "zh": "2号" },
+      "name": {
+        "en": "No. 2",
+        "zh": "2号"
+      },
       "heightMm": 23,
       "shape": "shaped",
       "baseLengthMm": 85,
       "baseWidthMm": 52,
       "topLengthMm": 130,
-      "topWidthMm": 85
+      "topWidthMm": 85,
+      "paperWeight": 280
     },
     {
-      "name": { "en": "No. 3", "zh": "3号" },
+      "name": {
+        "en": "No. 3",
+        "zh": "3号"
+      },
       "heightMm": 25,
       "shape": "shaped",
       "baseLengthMm": 100,
       "baseWidthMm": 61,
       "topLengthMm": 150,
-      "topWidthMm": 100
+      "topWidthMm": 100,
+      "paperWeight": 280
     },
     {
-      "name": { "en": "No. 4", "zh": "4号" },
+      "name": {
+        "en": "No. 4",
+        "zh": "4号"
+      },
       "heightMm": 30,
       "shape": "shaped",
       "baseLengthMm": 138,
       "baseWidthMm": 88,
       "topLengthMm": 155,
-      "topWidthMm": 105
+      "topWidthMm": 105,
+      "paperWeight": 280
     },
     {
-      "name": { "en": "No. 5", "zh": "5号" },
+      "name": {
+        "en": "No. 5",
+        "zh": "5号"
+      },
       "heightMm": 35,
       "shape": "shaped",
       "baseLengthMm": 138,
       "baseWidthMm": 88,
       "topLengthMm": 205,
-      "topWidthMm": 125
+      "topWidthMm": 125,
+      "paperWeight": 280
     },
     {
-      "name": { "en": "No. 6", "zh": "6号" },
+      "name": {
+        "en": "No. 6",
+        "zh": "6号"
+      },
       "heightMm": 50,
       "shape": "shaped",
       "baseLengthMm": 168,
       "baseWidthMm": 95,
       "topLengthMm": 225,
-      "topWidthMm": 135
+      "topWidthMm": 135,
+      "paperWeight": 280
     }
   ],
-  "colors": [{ "en": "Natural kraft", "zh": "本色", "swatch": "#be9b70" }],
+  "colors": [
+    {
+      "en": "Natural kraft",
+      "zh": "本色",
+      "swatch": "#be9b70"
+    }
+  ],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
   "packagingDetails": {
@@ -110,5 +146,6 @@
     "zh": "船形纸盒的开口便于放入长条点心或小吃。按食物配盒底，再用盒口宽度安排陈列盘上的间距。"
   },
   "featured": false,
-  "order": 95
+  "order": 95,
+  "gsm": 280
 }

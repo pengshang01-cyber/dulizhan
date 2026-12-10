@@ -2,15 +2,18 @@
   "sku": "TODO_SKU_CHIFFON_CAKE_PAPER_MOLDS",
   "slug": "chiffon-cake-paper-molds",
   "category": "paper-baking-molds.json",
-  "title": { "en": "Chiffon Cake Paper Molds", "zh": "纸质戚风蛋糕模" },
+  "title": {
+    "en": "Chiffon Cake Paper Molds",
+    "zh": "纸质戚风蛋糕模"
+  },
   "summary": {
     "en": "This paper mold gives a chiffon cake a round outer form. Select the size for your cake and check how the finished cake will be supported and packed after cooling.",
     "zh": "纸质戚风蛋糕模用于制作圆形戚风。可按目标蛋糕直径选模，再核对冷却后的承托和装盒方式。"
   },
   "buyerPoints": [
     {
-      "en": "Material: PE-coated paper.",
-      "zh": "材料：PE 淋膜纸。"
+      "en": "Made from 280 g/m² PE-coated paper.",
+      "zh": "使用 280 g/m² 的 PE 淋膜纸。"
     },
     {
       "en": "Base diameter: 93–180 mm.",
@@ -44,31 +47,52 @@
       }
     }
   ],
-  "material": { "en": "PE-coated paper", "zh": "PE 淋膜纸" },
+  "material": {
+    "en": "PE-coated paper",
+    "zh": "PE 淋膜纸"
+  },
   "sizes": [
     {
-      "name": { "en": "4 in", "zh": "4 英寸" },
+      "name": {
+        "en": "4 in",
+        "zh": "4 英寸"
+      },
       "baseDiameterMm": 93,
       "heightMm": 60,
       "topDiameterMm": 110,
-      "shape": "round"
+      "shape": "round",
+      "paperWeight": 280
     },
     {
-      "name": { "en": "6 in", "zh": "6 英寸" },
+      "name": {
+        "en": "6 in",
+        "zh": "6 英寸"
+      },
       "baseDiameterMm": 145,
       "heightMm": 65,
       "topDiameterMm": 165,
-      "shape": "round"
+      "shape": "round",
+      "paperWeight": 280
     },
     {
-      "name": { "en": "8 in", "zh": "8 英寸" },
+      "name": {
+        "en": "8 in",
+        "zh": "8 英寸"
+      },
       "baseDiameterMm": 180,
       "heightMm": 60,
       "topDiameterMm": 205,
-      "shape": "round"
+      "shape": "round",
+      "paperWeight": 280
     }
   ],
-  "colors": [{ "en": "White", "zh": "白色", "swatch": "#ffffff" }],
+  "colors": [
+    {
+      "en": "White",
+      "zh": "白色",
+      "swatch": "#ffffff"
+    }
+  ],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
   "packagingDetails": {
@@ -84,5 +108,6 @@
     "zh": "纸质戚风蛋糕模用于制作圆形戚风。可按目标蛋糕直径选模，再核对冷却后的承托和装盒方式。"
   },
   "featured": false,
-  "order": 42
+  "order": 42,
+  "gsm": 280
 }

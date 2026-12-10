@@ -15,12 +15,12 @@
     "zh": "食品级白卡"
   },
   "appearance": {
-    "outside": "#c6a244",
+    "outside": "#f5f5f5",
     "inside": "#c6a244",
     "finish": "foil",
     "insideMetallic": true,
-    "outsideMetallic": true,
-    "colorSource": "采用商品现有色块；没有对应色块时按表中材质示意，非印刷色号。"
+    "outsideMetallic": false,
+    "colorSource": "工厂 2026-12-10 确认里外两面。屏幕显示色参考材质库中的工厂照片。"
   },
   "variants": [
     {
@@ -89,5 +89,10 @@
       ],
       "url": "/models/catalog/square-gold-cake-cards/72x72-mm.glb"
     }
-  ]
+  ],
+  "materialSource": {
+    "file": "data-import/factory-materials-2026-12-10.xlsx",
+    "productRows": [306, 307],
+    "materialRows": [23]
+  }
 }

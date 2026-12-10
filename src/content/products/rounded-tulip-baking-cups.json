@@ -2,7 +2,10 @@
   "sku": "TODO_SKU_ROUNDED_TULIP_BAKING_CUPS",
   "slug": "rounded-tulip-baking-cups",
   "category": "tulip-shaped-baking-cups.json",
-  "title": { "en": "Rounded Tulip Baking Cups", "zh": "圆角郁金香纸杯" },
+  "title": {
+    "en": "Rounded Tulip Baking Cups",
+    "zh": "圆角郁金香纸杯"
+  },
   "summary": {
     "en": "Rounded tips soften the silhouette of this tulip-style paper cup. Compare it with a pointed tulip sample if the paper edge will be visible above the finished muffin.",
     "zh": "圆角郁金香纸杯用较圆的纸角围住糕点。玛芬上方要露出纸边时，可将它与尖角款装样对比。"
@@ -19,6 +22,10 @@
     {
       "en": "Packing for 150: 200 pcs / OPP bag.",
       "zh": "150 的包装：200 只 / OPP 袋。"
+    },
+    {
+      "en": "Paper options include white, natural kraft.",
+      "zh": "可选白色、本色。"
     }
   ],
   "images": [
@@ -44,7 +51,10 @@
   "gsm": "40 / 50 / 60",
   "sizes": [
     {
-      "name": { "en": "150", "zh": "150" },
+      "name": {
+        "en": "150",
+        "zh": "150"
+      },
       "baseDiameterMm": 50,
       "topDiameterMm": 75,
       "shape": "shaped",
@@ -56,7 +66,10 @@
       },
       "packages": [
         {
-          "packaging": { "en": "200 pcs / OPP bag", "zh": "200 只 / OPP 袋" },
+          "packaging": {
+            "en": "200 pcs / OPP bag",
+            "zh": "200 只 / OPP 袋"
+          },
           "cartonLoading": {
             "en": "200 pcs × 20 packs",
             "zh": "200 只 × 20 条"
@@ -67,7 +80,16 @@
       "paperWeight": "40 / 50 / 60"
     }
   ],
-  "colors": [],
+  "colors": [
+    {
+      "en": "White",
+      "zh": "白色"
+    },
+    {
+      "en": "Natural kraft",
+      "zh": "本色"
+    }
+  ],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
   "seoTitle": {
