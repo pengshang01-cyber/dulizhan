@@ -102,14 +102,46 @@ describe("工厂材料表", () => {
             name: string;
             pbrMetallicRoughness: {
               metallicFactor: number;
+              roughnessFactor: number;
               baseColorFactor: number[];
+            };
+            normalTexture?: { scale?: number };
+            extensions?: {
+              KHR_materials_clearcoat?: {
+                clearcoatFactor: number;
+                clearcoatRoughnessFactor: number;
+              };
             };
           }[];
         };
         for (const [side, colour] of Object.entries(sides)) {
-          const m = doc.materials.find(
+          const material = doc.materials.find(
             (m) => m.name.split(".")[0] === side,
-          )!.pbrMetallicRoughness;
+          )!;
+          const m = material.pbrMetallicRoughness;
+          if (colour === "gold") {
+            const gold = swatches.materials.gold;
+            expect(gold.approval.sample).toBe("D");
+            expect(m.metallicFactor).toBeCloseTo(gold.metallic);
+            expect(m.roughnessFactor).toBeCloseTo(gold.roughness);
+            for (const [i, channel] of gold.renderSrgb.entries()) {
+              const srgb = channel / 255;
+              const linear =
+                srgb <= 0.04045
+                  ? srgb / 12.92
+                  : ((srgb + 0.055) / 1.055) ** 2.4;
+              expect(m.baseColorFactor[i]).toBeCloseTo(linear, 5);
+            }
+            const coat = material.extensions?.KHR_materials_clearcoat;
+            expect(coat?.clearcoatFactor).toBeCloseTo(gold.clearcoat.weight);
+            expect(coat?.clearcoatRoughnessFactor).toBeCloseTo(
+              gold.clearcoat.roughness,
+            );
+            if (material.normalTexture)
+              expect(material.normalTexture.scale).toBeCloseTo(
+                gold.normalStrength,
+              );
+          }
           if (colour === "white-paper") {
             expect(m.metallicFactor).toBe(0);
             expect(Math.min(...m.baseColorFactor.slice(0, 3))).toBeGreaterThan(

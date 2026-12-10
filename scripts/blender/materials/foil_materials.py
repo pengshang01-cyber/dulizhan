@@ -33,9 +33,35 @@ def settings(swatch):
     return [*colour, 1.0], swatch["metallic"], swatch["roughness"]
 
 
-def product_surface(slug, side):
+def product_swatch(slug, side):
     key = library()["defaultSurfaces"].get(slug, {}).get(side)
-    return settings(swatches()[key]) if key else None
+    return swatches()[key] if key else None
+
+
+def product_surface(slug, side):
+    swatch = product_swatch(slug, side)
+    return settings(swatch) if swatch else None
+
+
+def apply_swatch(material, swatch):
+    node = material.node_tree.nodes.get("Principled BSDF")
+    colour, metallic, roughness = settings(swatch)
+    node.inputs["Base Color"].default_value = colour
+    node.inputs["Metallic"].default_value = metallic
+    node.inputs["Roughness"].default_value = roughness
+    material.diffuse_color = colour
+    coat = swatch.get("clearcoat")
+    if coat:
+        node.inputs["Coat Weight"].default_value = coat["weight"]
+        node.inputs["Coat Roughness"].default_value = coat["roughness"]
+        node.inputs["Coat IOR"].default_value = coat["ior"]
+    if "normalStrength" in swatch:
+        for texture in material.node_tree.nodes:
+            if texture.type == "NORMAL_MAP":
+                texture.inputs["Strength"].default_value = swatch["normalStrength"]
+    if "approval" in swatch:
+        material["factory_sample"] = swatch["approval"]["sample"]
+        material["sample_date"] = swatch["approval"]["date"]
 
 
 def foil(name):
@@ -47,12 +73,7 @@ def foil(name):
         return existing
     material = bpy.data.materials.new(key)
     material.use_nodes = True
-    node = material.node_tree.nodes.get("Principled BSDF")
-    colour, metallic, roughness = settings(spec)
-    node.inputs["Base Color"].default_value = colour
-    node.inputs["Metallic"].default_value = metallic
-    node.inputs["Roughness"].default_value = roughness
-    material.diffuse_color = colour
+    apply_swatch(material, spec)
     material["factory_photo"] = spec["reference"]
     material["source_date"] = library()["date"]
     material.use_fake_user = True
