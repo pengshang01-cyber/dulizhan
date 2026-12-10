@@ -27,6 +27,13 @@
   ],
   "images": [
     {
+      "image": "../../assets/images/products/square-paper-trays-with-lids-m51-202-01.webp",
+      "alt": {
+        "en": "Square Paper Trays with Lids — Light green gingham · Open box",
+        "zh": "方形纸塑盒产品图，浅绿白格 · 空盒"
+      }
+    },
+    {
       "image": "../../assets/images/products/square-paper-trays-with-lids-m16-photo.webp",
       "alt": {
         "en": "Green gingham square paper tray with its transparent lid",
@@ -118,5 +125,66 @@
     "zh": "方形纸塑盒可用于紧凑陈列的小份甜点。规格包含配盖，装入样品时可同时检查四周和顶部的余量。"
   },
   "featured": false,
-  "order": 73
+  "order": 73,
+  "styleGallery": {
+    "printable": true,
+    "styles": [
+      {
+        "image": "../../assets/images/products/square-paper-trays-with-lids-m51-202-01.webp",
+        "name": {
+          "en": "Light green gingham · Open box",
+          "zh": "浅绿白格 · 空盒"
+        }
+      },
+      {
+        "image": "../../assets/images/products/square-paper-trays-with-lids-m51-202-02.webp",
+        "name": {
+          "en": "Light green gingham · With matching lid",
+          "zh": "浅绿白格 · 带盖效果"
+        }
+      },
+      {
+        "image": "../../assets/images/products/square-paper-trays-with-lids-m51-202-03.webp",
+        "name": {
+          "en": "Aqua gingham · Open box",
+          "zh": "青绿白格 · 空盒"
+        }
+      },
+      {
+        "image": "../../assets/images/products/square-paper-trays-with-lids-m51-202-04.webp",
+        "name": {
+          "en": "Aqua gingham · With matching lid",
+          "zh": "青绿白格 · 带盖效果"
+        }
+      },
+      {
+        "image": "../../assets/images/products/square-paper-trays-with-lids-m51-202-05.webp",
+        "name": {
+          "en": "Yellow gingham · Open box",
+          "zh": "黄白格 · 空盒"
+        }
+      },
+      {
+        "image": "../../assets/images/products/square-paper-trays-with-lids-m51-202-06.webp",
+        "name": {
+          "en": "Yellow gingham · With matching lid",
+          "zh": "黄白格 · 带盖效果"
+        }
+      },
+      {
+        "image": "../../assets/images/products/square-paper-trays-with-lids-m51-202-07.webp",
+        "name": {
+          "en": "Pink gingham · Open box",
+          "zh": "粉白格 · 空盒"
+        }
+      },
+      {
+        "image": "../../assets/images/products/square-paper-trays-with-lids-m51-202-08.webp",
+        "name": {
+          "en": "Pink gingham · With matching lid",
+          "zh": "粉白格 · 带盖效果"
+        }
+      }
+    ]
+  }
 }

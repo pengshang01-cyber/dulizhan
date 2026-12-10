@@ -27,6 +27,13 @@
   ],
   "images": [
     {
+      "image": "../../assets/images/products/rectangular-paper-trays-with-lids-m51-203-01.webp",
+      "alt": {
+        "en": "Rectangular Paper Trays with Lids — Pink gingham · Open box",
+        "zh": "长方形纸塑盒产品图，粉白格 · 空盒"
+      }
+    },
+    {
       "image": "../../assets/images/products/rectangular-paper-trays-with-lids-m16-photo.webp",
       "alt": {
         "en": "Pink gingham rectangular paper tray with fitted transparent lid",
@@ -126,5 +133,66 @@
     "zh": "长方形纸塑盒把纸托和配套盖作为一组，可用于展示单份甜点。先量成品最长边，再看盖内高度是否够用。"
   },
   "featured": false,
-  "order": 74
+  "order": 74,
+  "styleGallery": {
+    "printable": true,
+    "styles": [
+      {
+        "image": "../../assets/images/products/rectangular-paper-trays-with-lids-m51-203-01.webp",
+        "name": {
+          "en": "Pink gingham · Open box",
+          "zh": "粉白格 · 空盒"
+        }
+      },
+      {
+        "image": "../../assets/images/products/rectangular-paper-trays-with-lids-m51-203-02.webp",
+        "name": {
+          "en": "Pink gingham · With matching lid",
+          "zh": "粉白格 · 带盖效果"
+        }
+      },
+      {
+        "image": "../../assets/images/products/rectangular-paper-trays-with-lids-m51-203-03.webp",
+        "name": {
+          "en": "Yellow gingham · Open box",
+          "zh": "黄白格 · 空盒"
+        }
+      },
+      {
+        "image": "../../assets/images/products/rectangular-paper-trays-with-lids-m51-203-04.webp",
+        "name": {
+          "en": "Yellow gingham · With matching lid",
+          "zh": "黄白格 · 带盖效果"
+        }
+      },
+      {
+        "image": "../../assets/images/products/rectangular-paper-trays-with-lids-m51-203-05.webp",
+        "name": {
+          "en": "Aqua gingham · Open box",
+          "zh": "青绿白格 · 空盒"
+        }
+      },
+      {
+        "image": "../../assets/images/products/rectangular-paper-trays-with-lids-m51-203-06.webp",
+        "name": {
+          "en": "Aqua gingham · With matching lid",
+          "zh": "青绿白格 · 带盖效果"
+        }
+      },
+      {
+        "image": "../../assets/images/products/rectangular-paper-trays-with-lids-m51-203-07.webp",
+        "name": {
+          "en": "Light green gingham · Open box",
+          "zh": "浅绿白格 · 空盒"
+        }
+      },
+      {
+        "image": "../../assets/images/products/rectangular-paper-trays-with-lids-m51-203-08.webp",
+        "name": {
+          "en": "Light green gingham · With matching lid",
+          "zh": "浅绿白格 · 带盖效果"
+        }
+      }
+    ]
+  }
 }
