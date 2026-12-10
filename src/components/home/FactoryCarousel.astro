@@ -74,7 +74,7 @@ const slides = await Promise.all(
           <p class="m54-kicker">{t(s.tag, locale)}</p>
           <h2>{t("m54.s" + s.index + "title", locale)}</h2>
           <p>{t("m54.s" + s.index + "desc", locale)}</p>
-          <a class="m54-btn light" href={localePath(s.link, locale)}>
+          <a class="m54-btn" href={localePath(s.link, locale)}>
             {t("m54.s" + s.index + "link", locale)}
             <span aria-hidden="true">↗</span>
           </a>
