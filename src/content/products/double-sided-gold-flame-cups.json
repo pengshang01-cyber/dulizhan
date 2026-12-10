@@ -7,21 +7,21 @@
     "zh": "双面金火焰杯"
   },
   "summary": {
-    "en": "The pointed rim of this flame cup sits above a dessert, with gold visible on both faces of the paper. Check the height to the tips when choosing a box for the finished portion.",
-    "zh": "双面金火焰杯的尖形杯沿围在点心四周，纸面内外都呈金色。装盒时除了看杯底，也要量到杯尖的最高处。"
+    "en": "The pointed rim rises around an individual dessert. Choose gold, silver, rose gold, champagne gold or scarlet on both sides, or scarlet outside with gold inside.",
+    "zh": "火焰形杯沿围住单份点心。可选双面金、双面银、双面玫瑰金、双面香槟金、双面大红，或外大红、内金的红金款。"
   },
   "buyerPoints": [
     {
-      "en": "Material: Double-sided gold PET-coated paper, 110 g/m².",
-      "zh": "材料：双面金 PET 淋膜纸，110 g/m²。"
+      "en": "Metallic PET-coated paper, 110 g/m².",
+      "zh": "材料为双面金属色 PET 淋膜纸，110 g/m²。"
     },
     {
       "en": "Base diameter: 50 mm.",
       "zh": "底径：50 mm。"
     },
     {
-      "en": "Colors include Gold.",
-      "zh": "颜色可选金色。"
+      "en": "Choose gold, silver, rose gold, champagne gold or scarlet on both sides, or scarlet outside with gold inside.",
+      "zh": "可选双面金、双面银、双面玫瑰金、双面香槟金、双面大红，或外大红、内金的红金款。"
     }
   ],
   "photoFirst": true,
@@ -29,32 +29,24 @@
     {
       "image": "../../assets/images/products/double-sided-gold-flame-cups-m43-04-06-gold.webp",
       "alt": {
-        "en": "Double-Sided Gold Flame Baking Cups — gold inside and out",
-        "zh": "双面金火焰杯（内外金色）产品图"
+        "en": "Double-Sided Gold Flame Baking Cups — Gold on both sides",
+        "zh": "双面金火焰杯产品图，双面金"
       },
       "viewId": "m43-04-06-gold"
     },
     {
-      "image": "../../assets/images/products/double-sided-gold-flame-cups-m43-04-06-rose.webp",
-      "alt": {
-        "en": "Double-Sided Gold Flame Baking Cups — metallic rose pink",
-        "zh": "双面金火焰杯（玫瑰粉金属色）产品图"
-      },
-      "viewId": "m43-04-06-rose"
-    },
-    {
       "image": "../../assets/images/products/double-sided-gold-flame-cups-m43-04-06-champagne.webp",
       "alt": {
-        "en": "Double-Sided Gold Flame Baking Cups — pale champagne",
-        "zh": "双面金火焰杯（浅香槟色）产品图"
+        "en": "Double-Sided Gold Flame Baking Cups — Champagne gold on both sides",
+        "zh": "双面金火焰杯产品图，双面香槟金"
       },
       "viewId": "m43-04-06-champagne"
     },
     {
       "image": "../../assets/images/products/double-sided-gold-flame-cups-m43-04-06-silver.webp",
       "alt": {
-        "en": "Double-Sided Gold Flame Baking Cups — silver",
-        "zh": "双面金火焰杯（银色）产品图"
+        "en": "Double-Sided Gold Flame Baking Cups — Silver on both sides",
+        "zh": "双面金火焰杯产品图，双面银"
       },
       "viewId": "m43-04-06-silver"
     },
@@ -88,7 +80,10 @@
   "gsm": 110,
   "sizes": [
     {
-      "name": { "en": "140", "zh": "140" },
+      "name": {
+        "en": "140",
+        "zh": "140"
+      },
       "baseDiameterMm": 50,
       "shape": "shaped",
       "lowHeightMm": 47,
@@ -100,8 +95,14 @@
       "unitWeight": "2.1 g",
       "packages": [
         {
-          "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
-          "cartonLoading": { "en": "50 pcs × 60 packs", "zh": "50 只 × 60 条" },
+          "packaging": {
+            "en": "50 pcs / OPP bag",
+            "zh": "50 只 / OPP 袋"
+          },
+          "cartonLoading": {
+            "en": "50 pcs × 60 packs",
+            "zh": "50 只 × 60 条"
+          },
           "packWeight": "116 g",
           "packSize": "7.5 × 7.5 × 19 cm",
           "cartonWeight": "7.95 kg",
@@ -112,7 +113,32 @@
       "paperWeight": 110
     }
   ],
-  "colors": [{ "en": "Gold", "zh": "金色", "swatch": "#c6a244" }],
+  "colors": [
+    {
+      "en": "Gold on both sides",
+      "zh": "双面金"
+    },
+    {
+      "en": "Silver on both sides",
+      "zh": "双面银"
+    },
+    {
+      "en": "Rose gold on both sides",
+      "zh": "双面玫瑰金"
+    },
+    {
+      "en": "Champagne gold on both sides",
+      "zh": "双面香槟金"
+    },
+    {
+      "en": "Scarlet on both sides",
+      "zh": "双面大红"
+    },
+    {
+      "en": "Scarlet outside, gold inside",
+      "zh": "红金（外红内金）"
+    }
+  ],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
   "seoTitle": {
@@ -120,8 +146,8 @@
     "zh": "双面金火焰杯｜俊焙利"
   },
   "seoDescription": {
-    "en": "The pointed rim of this flame cup sits above a dessert, with gold visible on both faces of the paper.",
-    "zh": "双面金火焰杯的尖形杯沿围在点心四周，纸面内外都呈金色。装盒时除了看杯底，也要量到杯尖的最高处。"
+    "en": "Flame-shaped baking cup in gold, silver, rose gold, champagne gold or scarlet on both sides, or scarlet outside with gold inside.",
+    "zh": "火焰形杯沿围住单份点心。可选双面金、双面银、双面玫瑰金、双面香槟金、双面大红，或外大红、内金的红金款。"
   },
   "featured": false,
   "order": 60

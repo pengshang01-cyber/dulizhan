@@ -6,6 +6,12 @@ import { format, resolveConfig } from "prettier";
 
 import written from "../../data-import/factory-answers-2026-12-07.json" with { type: "json" };
 
+import {
+  loadMaterials,
+  confirmed280,
+  currentName,
+} from "../materials/source.ts";
+
 const revisedMaterials = new Map(
   written.materials.flatMap(({ products, material }) =>
     products.map((name) => [name, material] as const),
@@ -87,6 +93,7 @@ export async function factoryRows(root: string) {
   )
     throw Error("工厂表缺列或已改名");
   const usedIds = new Set<number>();
+  const { book: current } = await loadMaterials(root);
   return sheet.data.slice(1).map((cells, i): FactoryRow => {
     const row = hasIds ? Number(cells.at(-1)) : i + 2;
     if (!Number.isSafeInteger(row) || row < 2 || usedIds.has(row))
@@ -121,10 +128,20 @@ export async function factoryRows(root: string) {
         thickness = { en: weightCell.slice(2), zh: weightCell.slice(2) };
       else throw Error("请核对克重或厚度，第 " + (i + 2) + " 行");
     }
+    // The old workbook supplies stable IDs and previously released values only. New differences require review.
+    const approved =
+      confirmed280.has(name) &&
+      current.specs.find((r) => r.name === name && r.size === size);
+    if (
+      approved &&
+      approved.material === "PE 淋膜纸" &&
+      approved.weight === "280"
+    )
+      grade = 280;
     return {
       row,
       category: category!,
-      name,
+      name: currentName(name),
       size:
         name === written.roseGold.name ? written.roseGold.size : (size ?? ""),
       dimensions:

@@ -70,5 +70,10 @@
         "note": "两个长侧面平整，转角叠折，卷边顺着转角走。"
       }
     }
-  ]
+  ],
+  "materialSource": {
+    "file": "data-import/factory-materials-2026-12-10.xlsx",
+    "productRows": [136],
+    "materialRows": [6]
+  }
 }

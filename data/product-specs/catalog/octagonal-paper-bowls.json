@@ -39,7 +39,7 @@
         "height": 35.0
       },
       "dimensionsText": "底长90 底宽90 口长124 口宽124 高35",
-      "grammageGsm": null,
+      "grammageGsm": 280,
       "thickness": null,
       "form": "octagon",
       "style": "smooth",
@@ -74,7 +74,7 @@
         "height": 35.0
       },
       "dimensionsText": "底长103 底宽103 口长141 口宽141 高35",
-      "grammageGsm": null,
+      "grammageGsm": 280,
       "thickness": null,
       "form": "octagon",
       "style": "smooth",
@@ -109,7 +109,7 @@
         "height": 42.0
       },
       "dimensionsText": "底长99 底宽99 口长141 口宽141 高42",
-      "grammageGsm": null,
+      "grammageGsm": 280,
       "thickness": null,
       "form": "octagon",
       "style": "smooth",
@@ -144,7 +144,7 @@
         "height": 45.0
       },
       "dimensionsText": "底长110 底宽110 口长152 口宽152 高45",
-      "grammageGsm": null,
+      "grammageGsm": 280,
       "thickness": null,
       "form": "octagon",
       "style": "smooth",
@@ -179,7 +179,7 @@
         "height": 54.0
       },
       "dimensionsText": "底长106 底宽106 口长152 口宽152 高54",
-      "grammageGsm": null,
+      "grammageGsm": 280,
       "thickness": null,
       "form": "octagon",
       "style": "smooth",
@@ -214,7 +214,7 @@
         "height": 50.0
       },
       "dimensionsText": "底长133 底宽133 口长178 口宽178 高50",
-      "grammageGsm": null,
+      "grammageGsm": 280,
       "thickness": null,
       "form": "octagon",
       "style": "smooth",
@@ -249,7 +249,7 @@
         "height": 60.0
       },
       "dimensionsText": "底长127 底宽127 口长178 口宽178 高60",
-      "grammageGsm": null,
+      "grammageGsm": 280,
       "thickness": null,
       "form": "octagon",
       "style": "smooth",
@@ -284,7 +284,7 @@
         "height": 48.0
       },
       "dimensionsText": "底长154 底宽154 口长180 口宽180 高48",
-      "grammageGsm": null,
+      "grammageGsm": 280,
       "thickness": null,
       "form": "octagon",
       "style": "smooth",
@@ -303,5 +303,10 @@
       ],
       "url": "/models/catalog/octagonal-paper-bowls/1400-ml.glb"
     }
-  ]
+  ],
+  "materialSource": {
+    "file": "data-import/factory-materials-2026-12-10.xlsx",
+    "productRows": [324, 325, 326, 327, 328, 329, 330, 331],
+    "materialRows": [17]
+  }
 }

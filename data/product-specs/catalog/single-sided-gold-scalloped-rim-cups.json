@@ -60,5 +60,10 @@
       ],
       "url": "/models/catalog/single-sided-gold-scalloped-rim-cups/5045.glb"
     }
-  ]
+  ],
+  "materialSource": {
+    "file": "data-import/factory-materials-2026-12-10.xlsx",
+    "productRows": [170],
+    "materialRows": [4]
+  }
 }

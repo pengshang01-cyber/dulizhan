@@ -6,6 +6,7 @@ import json
 import shutil
 import textwrap
 from pathlib import Path
+from material_basis import material_basis
 from PIL import Image, ImageDraw, ImageFont, ImageOps
 
 ROOT = Path(__file__).resolve().parents[3]
@@ -211,7 +212,7 @@ def main():
         r["references"]=[{"id":idx,"sha256":index[idx]["sha256"],"file":Path(index[idx]["source"]).name} for idx in ids]
         r["exportSHA256"]=hashlib.sha256((MEDIA/(key+"-ai.webp")).read_bytes()).hexdigest()
         audit= r["shapeShort"]+"；最大颜色差值 %.2f；"%selected["maxColor"]+r["reason"]
-        registry.append([clean_path((MEDIA/(key+"-ai.webp")).relative_to(ROOT)), "pet-coated-"+GROUP[key[:2]]+"-cups", " | ".join(index[i]["source"] for i in ids),"AI 依据工厂实拍重新生成","审核页 checks.json / "+key+" / 第 "+str(r["selected"])+" 版",audit,str(len(r["attempts"])-1),"三张原照一起生成；全画面等比排版为 2048 方图，白底、WebP。",r["status"]+"；仅工厂预览。"])
+        registry.append([clean_path((MEDIA/(key+"-ai.webp")).relative_to(ROOT)), "pet-coated-"+GROUP[key[:2]]+"-cups", " | ".join(index[i]["source"] for i in ids),"AI 依据工厂实拍重新生成","审核页 checks.json / "+key+" / 第 "+str(r["selected"])+" 版",audit,str(len(r["attempts"])-1),"三张原照一起生成；全画面等比排版为 2048 方图，白底、WebP。",r["status"]+"；仅工厂预览。",material_basis("pet-coated-"+GROUP[key[:2]]+"-cups")])
         results.append(r)
     source_extra=load(WORK/"bounds.json")["source07_26"]
     save_json(REVIEW/"checks.json",{"version":"M32.2","generator":"Codex 内置图片工具，未返回具体模型版本","sourceOutline07_26":source_extra,"rows":results})

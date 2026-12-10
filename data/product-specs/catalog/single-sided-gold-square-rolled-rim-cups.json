@@ -64,5 +64,10 @@
       ],
       "url": "/models/catalog/single-sided-gold-square-rolled-rim-cups/65x65x35-mm.glb"
     }
-  ]
+  ],
+  "materialSource": {
+    "file": "data-import/factory-materials-2026-12-10.xlsx",
+    "productRows": [131],
+    "materialRows": [4]
+  }
 }

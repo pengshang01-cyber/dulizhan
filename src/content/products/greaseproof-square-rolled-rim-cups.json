@@ -20,8 +20,8 @@
       "zh": "底部长：65 mm。"
     },
     {
-      "en": "Colors include White, Natural kraft, Pink, Yellow, Blue.",
-      "zh": "颜色可选白色、本色、粉色、黄色、蓝色。"
+      "en": "Paper options include white, natural kraft, coffee, yellow, pink, blue, green, red, orange, black.",
+      "zh": "可选白色、本色、咖色、黄色、粉色、蓝色、绿色、红色、橙色、黑色。"
     }
   ],
   "images": [
@@ -77,7 +77,10 @@
   "gsm": 80,
   "sizes": [
     {
-      "name": { "en": "65×65×35 mm", "zh": "65×65×35 mm" },
+      "name": {
+        "en": "65×65×35 mm",
+        "zh": "65×65×35 mm"
+      },
       "heightMm": 35,
       "shape": "rectangular",
       "baseLengthMm": 65,
@@ -91,8 +94,14 @@
       "unitWeight": "2.2 g",
       "packages": [
         {
-          "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
-          "cartonLoading": { "en": "50 pcs × 60 packs", "zh": "50 只 × 60 条" },
+          "packaging": {
+            "en": "50 pcs / OPP bag",
+            "zh": "50 只 / OPP 袋"
+          },
+          "cartonLoading": {
+            "en": "50 pcs × 60 packs",
+            "zh": "50 只 × 60 条"
+          },
           "packWeight": "114 g",
           "packSize": "8.5 × 8.5 × 19 cm",
           "cartonWeight": "7.7 kg",
@@ -105,11 +114,17 @@
         "baseLengthMm": 88,
         "baseWidthMm": 88,
         "heightMm": 25,
-        "material": { "en": "PET", "zh": "PET" },
+        "material": {
+          "en": "PET",
+          "zh": "PET"
+        },
         "unitWeight": "3.3 g",
         "packages": [
           {
-            "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
+            "packaging": {
+              "en": "50 pcs / OPP bag",
+              "zh": "50 只 / OPP 袋"
+            },
             "cartonLoading": {
               "en": "50 pcs × 60 packs",
               "zh": "50 只 × 60 条"
@@ -122,16 +137,54 @@
     }
   ],
   "colors": [
-    { "en": "White", "zh": "白色", "swatch": "#ffffff" },
-    { "en": "Natural kraft", "zh": "本色", "swatch": "#be9b70" },
-    { "en": "Pink", "zh": "粉色", "swatch": "#d591a8" },
-    { "en": "Yellow", "zh": "黄色", "swatch": "#d9b631" },
-    { "en": "Blue", "zh": "蓝色", "swatch": "#438eae" },
-    { "en": "Green", "zh": "绿色", "swatch": "#6a9a4b" },
-    { "en": "Orange", "zh": "橙色", "swatch": "#d78232" },
-    { "en": "Red", "zh": "红色", "swatch": "#c33938" },
-    { "en": "Dark brown", "zh": "深棕色", "swatch": "#4b352d" },
-    { "en": "Charcoal", "zh": "炭灰色", "swatch": "#4e5556" }
+    {
+      "en": "White",
+      "zh": "白色",
+      "swatch": "#ffffff"
+    },
+    {
+      "en": "Natural kraft",
+      "zh": "本色",
+      "swatch": "#be9b70"
+    },
+    {
+      "en": "Coffee",
+      "zh": "咖色"
+    },
+    {
+      "en": "Yellow",
+      "zh": "黄色",
+      "swatch": "#d9b631"
+    },
+    {
+      "en": "Pink",
+      "zh": "粉色",
+      "swatch": "#d591a8"
+    },
+    {
+      "en": "Blue",
+      "zh": "蓝色",
+      "swatch": "#438eae"
+    },
+    {
+      "en": "Green",
+      "zh": "绿色",
+      "swatch": "#6a9a4b"
+    },
+    {
+      "en": "Red",
+      "zh": "红色",
+      "swatch": "#c33938"
+    },
+    {
+      "en": "Orange",
+      "zh": "橙色",
+      "swatch": "#d78232"
+    },
+    {
+      "en": "Black",
+      "zh": "黑色"
+    }
   ],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
