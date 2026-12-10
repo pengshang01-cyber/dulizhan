@@ -72,6 +72,10 @@ def rings(v,flat=False):
     pleats=v["pleats"] or 0
     rim=v["rimMm"] or 0
     n=192 if not pleats else max(192,pleats*8)
+    rim_waves = v.get("rimWaves")
+    if rim_waves:
+        # Four axes and both the high and low point of every scallop fall on vertices.
+        n = rim_waves["count"] * 16
     if form=="triangle":
         n=((n+11)//12)*12
     def ring(x,y,z,scale=0):
@@ -93,6 +97,10 @@ def rings(v,flat=False):
                 a*=inset
                 b*=inset
             vz=z
+            if rim_waves and scale == 1:
+                # Photos show rounded crests meeting in shallow notches.
+                crest = abs(cos(angle * rim_waves["count"] / 2))
+                vz -= min(h * .055, 3) * (1 - crest)
             if style in ("petal","scallop") and scale:
                 wave=(1-cos(angle*pleats))*.5
                 vz-=h*scale*(.30 if style=="petal" else .13)*wave
@@ -133,13 +141,14 @@ def rings(v,flat=False):
     top_z=h-(rim/2 if rim else 0)
     rx=tx-rim if rim else tx
     ry=ty-rim if rim else ty
-    for t in (.12,.58,1):
+    wall_levels = (.12, .58, .89, 1) if rim_waves else (.12, .58, 1)
+    for t in wall_levels:
         following=ring(bx+(rx-bx)*t,by+(ry-by)*t,top_z*t,t)
         m.bridge(outer,following,0)
         outer=following
     inside=ring(rx-2*wall,ry-2*wall,top_z,1)
     m.bridge(outer,inside,0)
-    for t in (.58,.12,0):
+    for t in (*reversed(wall_levels[:-1]), 0):
         following=ring(bx-2*wall+(rx-bx)*t,by-2*wall+(ry-by)*t,wall+(top_z-wall)*t,t)
         m.bridge(inside,following,1)
         inside=following

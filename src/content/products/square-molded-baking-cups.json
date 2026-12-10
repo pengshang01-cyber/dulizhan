@@ -116,5 +116,122 @@
   },
   "featured": false,
   "order": 30,
-  "moreColorsOnRequest": true
+  "moreColorsOnRequest": true,
+  "styleGallery": {
+    "printable": true,
+    "styles": [
+      {
+        "image": "../../assets/images/products/square-molded-baking-cups-m43-05-01-bakery.webp",
+        "name": {
+          "en": "Bakery motifs",
+          "zh": "烘焙图案"
+        }
+      },
+      {
+        "image": "../../assets/images/products/square-molded-baking-cups-m49-411-02.webp",
+        "name": {
+          "en": "Striped pastries",
+          "zh": "彩色条纹甜点印花"
+        }
+      },
+      {
+        "image": "../../assets/images/products/square-molded-baking-cups-m49-411-03.webp",
+        "name": {
+          "en": "Desserts on pink",
+          "zh": "粉底彩色甜点印花"
+        }
+      },
+      {
+        "image": "../../assets/images/products/square-molded-baking-cups-m49-411-04.webp",
+        "name": {
+          "en": "Desserts on aqua",
+          "zh": "青底甜点印花"
+        }
+      },
+      {
+        "image": "../../assets/images/products/square-molded-baking-cups-m49-411-05.webp",
+        "name": {
+          "en": "Fruit on white",
+          "zh": "白底水果印花"
+        }
+      },
+      {
+        "image": "../../assets/images/products/square-molded-baking-cups-m49-411-06.webp",
+        "name": {
+          "en": "Pale lilac character",
+          "zh": "淡紫卡通"
+        }
+      },
+      {
+        "image": "../../assets/images/products/square-molded-baking-cups-m49-411-07.webp",
+        "name": {
+          "en": "Pale pink character",
+          "zh": "淡粉卡通"
+        }
+      },
+      {
+        "image": "../../assets/images/products/square-molded-baking-cups-m49-411-08.webp",
+        "name": {
+          "en": "Strawberries on pink",
+          "zh": "粉色草莓图案"
+        }
+      },
+      {
+        "image": "../../assets/images/products/square-molded-baking-cups-m49-411-09.webp",
+        "name": {
+          "en": "Green gingham character",
+          "zh": "绿白格卡通"
+        }
+      },
+      {
+        "image": "../../assets/images/products/square-molded-baking-cups-m49-411-10.webp",
+        "name": {
+          "en": "Pink-violet gradient",
+          "zh": "粉紫渐变"
+        }
+      },
+      {
+        "image": "../../assets/images/products/square-molded-baking-cups-m49-411-11.webp",
+        "name": {
+          "en": "Blue rainbow",
+          "zh": "蓝色彩虹"
+        }
+      },
+      {
+        "image": "../../assets/images/products/square-molded-baking-cups-m49-411-12.webp",
+        "name": {
+          "en": "Yellow gingham",
+          "zh": "黄白格"
+        }
+      },
+      {
+        "image": "../../assets/images/products/square-molded-baking-cups-m49-411-13.webp",
+        "name": {
+          "en": "Pink gingham",
+          "zh": "粉白格"
+        }
+      },
+      {
+        "image": "../../assets/images/products/square-molded-baking-cups-m49-411-14.webp",
+        "name": {
+          "en": "Yellow gingham",
+          "zh": "黄白格"
+        }
+      },
+      {
+        "image": "../../assets/images/products/square-molded-baking-cups-m49-411-15.webp",
+        "name": {
+          "en": "Aqua gingham",
+          "zh": "青白格"
+        }
+      },
+      {
+        "image": "../../assets/images/products/square-molded-baking-cups-m49-411-16.webp",
+        "name": {
+          "en": "Green gingham",
+          "zh": "绿白格"
+        }
+      }
+    ]
+  }
 }

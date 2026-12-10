@@ -9,6 +9,13 @@
   },
   "images": [
     {
+      "image": "../../assets/images/products/square-greaseproof-paper-sheets-m49-427-01.webp",
+      "alt": {
+        "en": "Square Greaseproof Paper Sheets — Yellow and green fruit",
+        "zh": "正方形防油纸片产品图，黄绿水果（整张）"
+      }
+    },
+    {
       "image": "../../assets/images/categories/greaseproof-cupcake-liners-placeholder.png"
     }
   ],
@@ -87,5 +94,59 @@
   },
   "draft": true,
   "featured": false,
-  "order": 6
+  "order": 6,
+  "styleGallery": {
+    "printable": true,
+    "styles": [
+      {
+        "image": "../../assets/images/products/square-greaseproof-paper-sheets-m49-427-01.webp",
+        "name": {
+          "en": "Yellow and green fruit",
+          "zh": "黄绿水果（整张）"
+        }
+      },
+      {
+        "image": "../../assets/images/products/square-greaseproof-paper-sheets-m49-427-03.webp",
+        "name": {
+          "en": "Strawberries and watermelon",
+          "zh": "草莓西瓜"
+        }
+      },
+      {
+        "image": "../../assets/images/products/square-greaseproof-paper-sheets-m49-427-04.webp",
+        "name": {
+          "en": "Orange bakery motifs",
+          "zh": "橙色烘焙花纹"
+        }
+      },
+      {
+        "image": "../../assets/images/products/square-greaseproof-paper-sheets-m49-427-07.webp",
+        "name": {
+          "en": "Purple gingham",
+          "zh": "紫白格"
+        }
+      },
+      {
+        "image": "../../assets/images/products/square-greaseproof-paper-sheets-m49-427-08.webp",
+        "name": {
+          "en": "Pink gingham",
+          "zh": "粉白格"
+        }
+      },
+      {
+        "image": "../../assets/images/products/square-greaseproof-paper-sheets-m49-427-09.webp",
+        "name": {
+          "en": "Yellow gingham",
+          "zh": "黄白格"
+        }
+      },
+      {
+        "image": "../../assets/images/products/square-greaseproof-paper-sheets-m49-427-10.webp",
+        "name": {
+          "en": "Green gingham",
+          "zh": "绿白格"
+        }
+      }
+    ]
+  }
 }

@@ -27,7 +27,7 @@
   "photoFirst": true,
   "images": [
     {
-      "image": "../../assets/images/products/double-sided-gold-flame-cups-m43-04-06-gold.webp",
+      "image": "../../assets/images/products/double-sided-gold-flame-cups-m51-d-gold.webp",
       "alt": {
         "en": "Double-Sided Gold Flame Baking Cups — Gold on both sides",
         "zh": "双面金火焰杯产品图，双面金"
@@ -35,7 +35,23 @@
       "viewId": "m43-04-06-gold"
     },
     {
-      "image": "../../assets/images/products/double-sided-gold-flame-cups-m43-04-06-champagne.webp",
+      "image": "../../assets/images/products/double-sided-gold-flame-cups-m51-d-silver.webp",
+      "alt": {
+        "en": "Double-Sided Gold Flame Baking Cups — Silver on both sides",
+        "zh": "双面金火焰杯产品图，双面银"
+      },
+      "viewId": "m43-04-06-silver"
+    },
+    {
+      "image": "../../assets/images/products/double-sided-gold-flame-cups-m51-d-rose.webp",
+      "alt": {
+        "en": "Double-Sided Gold Flame Baking Cups — Rose gold on both sides",
+        "zh": "双面金火焰杯产品图，双面玫瑰金"
+      },
+      "viewId": "m43-04-06-rose"
+    },
+    {
+      "image": "../../assets/images/products/double-sided-gold-flame-cups-m51-d-champagne.webp",
       "alt": {
         "en": "Double-Sided Gold Flame Baking Cups — Champagne gold on both sides",
         "zh": "双面金火焰杯产品图，双面香槟金"
@@ -43,12 +59,20 @@
       "viewId": "m43-04-06-champagne"
     },
     {
-      "image": "../../assets/images/products/double-sided-gold-flame-cups-m43-04-06-silver.webp",
+      "image": "../../assets/images/products/double-sided-gold-flame-cups-m51-d-red.webp",
       "alt": {
-        "en": "Double-Sided Gold Flame Baking Cups — Silver on both sides",
-        "zh": "双面金火焰杯产品图，双面银"
+        "en": "Double-Sided Gold Flame Baking Cups — Scarlet on both sides",
+        "zh": "双面金火焰杯产品图，双面大红"
       },
-      "viewId": "m43-04-06-silver"
+      "viewId": "m43-04-06-redfoil"
+    },
+    {
+      "image": "../../assets/images/products/double-sided-gold-flame-cups-m51-d-red-gold.webp",
+      "alt": {
+        "en": "Double-Sided Gold Flame Baking Cups — Scarlet outside, gold inside",
+        "zh": "双面金火焰杯产品图，红金（外红内金）"
+      },
+      "viewId": "m43-04-06-redgold"
     },
     {
       "image": "../../assets/images/products/double-sided-gold-flame-cups-01.webp",
@@ -150,5 +174,52 @@
     "zh": "火焰形杯沿围住单份点心。可选双面金、双面银、双面玫瑰金、双面香槟金、双面大红，或外大红、内金的红金款。"
   },
   "featured": false,
-  "order": 60
+  "order": 60,
+  "styleGallery": {
+    "printable": false,
+    "styles": [
+      {
+        "image": "../../assets/images/products/double-sided-gold-flame-cups-m51-d-gold.webp",
+        "name": {
+          "en": "Gold on both sides",
+          "zh": "双面金"
+        }
+      },
+      {
+        "image": "../../assets/images/products/double-sided-gold-flame-cups-m51-d-silver.webp",
+        "name": {
+          "en": "Silver on both sides",
+          "zh": "双面银"
+        }
+      },
+      {
+        "image": "../../assets/images/products/double-sided-gold-flame-cups-m51-d-rose.webp",
+        "name": {
+          "en": "Rose gold on both sides",
+          "zh": "双面玫瑰金"
+        }
+      },
+      {
+        "image": "../../assets/images/products/double-sided-gold-flame-cups-m51-d-champagne.webp",
+        "name": {
+          "en": "Champagne gold on both sides",
+          "zh": "双面香槟金"
+        }
+      },
+      {
+        "image": "../../assets/images/products/double-sided-gold-flame-cups-m51-d-red.webp",
+        "name": {
+          "en": "Scarlet on both sides",
+          "zh": "双面大红"
+        }
+      },
+      {
+        "image": "../../assets/images/products/double-sided-gold-flame-cups-m51-d-red-gold.webp",
+        "name": {
+          "en": "Scarlet outside, gold inside",
+          "zh": "红金（外红内金）"
+        }
+      }
+    ]
+  }
 }

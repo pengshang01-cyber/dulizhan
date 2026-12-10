@@ -9,6 +9,7 @@ export type CatalogVariant = {
     group: string;
   };
   photoModel?: { photo: string; count: number; iou: number };
+  rimWaves?: { count: number };
   form?: string;
   listedMm?: { topDiameter?: number };
   modelLevel: "rough" | "standard" | "refined";

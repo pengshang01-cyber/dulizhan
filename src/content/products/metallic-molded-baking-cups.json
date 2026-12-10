@@ -20,27 +20,41 @@
       "zh": "底径：50–61 mm。"
     },
     {
-      "en": "Colors include Gold, Silver.",
-      "zh": "颜色可选金、银。"
+      "en": "Choose a gold or silver exterior. Both have a white paper lining.",
+      "zh": "外壁可选金色或银色，里面是白纸。"
     },
     {
-      "en": "The outside is gold or silver. The inside is white.",
-      "zh": "外面可选金色或银色，里面是白色。"
+      "en": "The small and medium sizes both have 18 scallops around the rim.",
+      "zh": "小号和中号的杯口一圈都有 18 个波浪。"
     }
   ],
   "images": [
     {
-      "image": "../../assets/images/products/metallic-molded-baking-cups-01.webp",
+      "image": "../../assets/images/products/metallic-molded-baking-cups-m53-small-gold.webp",
       "alt": {
-        "en": "Metallic Molded Baking Cups — gold exterior with a pale lining",
-        "zh": "金银色机制杯，金色外壁与白色内壁"
+        "en": "Small molded baking cup with a gold exterior, white lining and scalloped rim",
+        "zh": "小号金银色机制杯产品图，金色外壁、白色内壁和波浪杯口"
       }
     },
     {
-      "image": "../../assets/images/products/metallic-molded-baking-cups-02.webp",
+      "image": "../../assets/images/products/metallic-molded-baking-cups-m53-small-silver.webp",
       "alt": {
-        "en": "Metallic Molded Baking Cups — silver exterior with a pale lining",
-        "zh": "金银色机制杯，银色外壁与白色内壁"
+        "en": "Small molded baking cup with a silver exterior, white lining and scalloped rim",
+        "zh": "小号金银色机制杯产品图，银色外壁、白色内壁和波浪杯口"
+      }
+    },
+    {
+      "image": "../../assets/images/products/metallic-molded-baking-cups-m53-medium-gold.webp",
+      "alt": {
+        "en": "Medium molded baking cup with a gold exterior, white lining and scalloped rim",
+        "zh": "中号金银色机制杯产品图，金色外壁、白色内壁和波浪杯口"
+      }
+    },
+    {
+      "image": "../../assets/images/products/metallic-molded-baking-cups-m53-medium-silver.webp",
+      "alt": {
+        "en": "Medium molded baking cup with a silver exterior, white lining and scalloped rim",
+        "zh": "中号金银色机制杯产品图，银色外壁、白色内壁和波浪杯口"
       }
     }
   ],
@@ -134,5 +148,23 @@
   },
   "featured": false,
   "order": 47,
-  "moreColorsOnRequest": true
+  "styleGallery": {
+    "printable": true,
+    "styles": [
+      {
+        "image": "../../assets/images/products/metallic-molded-baking-cups-m53-small-gold.webp",
+        "name": {
+          "en": "Gold",
+          "zh": "金色"
+        }
+      },
+      {
+        "image": "../../assets/images/products/metallic-molded-baking-cups-m53-small-silver.webp",
+        "name": {
+          "en": "Silver",
+          "zh": "银色"
+        }
+      }
+    ]
+  }
 }

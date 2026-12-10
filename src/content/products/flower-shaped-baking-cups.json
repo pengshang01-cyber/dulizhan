@@ -23,6 +23,13 @@
   ],
   "images": [
     {
+      "image": "../../assets/images/products/flower-shaped-baking-cups-m51-404-01.webp",
+      "alt": {
+        "en": "Flower-Shaped Baking Cups — Purple",
+        "zh": "花朵杯产品图，紫色"
+      }
+    },
+    {
       "image": "../../assets/images/products/flower-shaped-baking-cups-01.webp",
       "alt": {
         "en": "Flower-Shaped Baking Cups — pink petal-shaped liner",
@@ -57,5 +64,66 @@
     "zh": "花朵杯的花瓣形上沿围成花朵轮廓，适合单份点心展示。选型时可从上方看打开的样杯，确定希望露出多少纸边。"
   },
   "featured": false,
-  "order": 96
+  "order": 96,
+  "styleGallery": {
+    "printable": true,
+    "styles": [
+      {
+        "image": "../../assets/images/products/flower-shaped-baking-cups-m51-404-01.webp",
+        "name": {
+          "en": "Purple",
+          "zh": "紫色"
+        }
+      },
+      {
+        "image": "../../assets/images/products/flower-shaped-baking-cups-m51-404-03.webp",
+        "name": {
+          "en": "Red",
+          "zh": "红色"
+        }
+      },
+      {
+        "image": "../../assets/images/products/flower-shaped-baking-cups-m51-404-04.webp",
+        "name": {
+          "en": "Bright green",
+          "zh": "亮绿"
+        }
+      },
+      {
+        "image": "../../assets/images/products/flower-shaped-baking-cups-m51-404-05.webp",
+        "name": {
+          "en": "Yellow",
+          "zh": "黄色"
+        }
+      },
+      {
+        "image": "../../assets/images/products/flower-shaped-baking-cups-m51-404-06.webp",
+        "name": {
+          "en": "Magenta",
+          "zh": "玫红"
+        }
+      },
+      {
+        "image": "../../assets/images/products/flower-shaped-baking-cups-m51-404-07.webp",
+        "name": {
+          "en": "Dark grey",
+          "zh": "深灰"
+        }
+      },
+      {
+        "image": "../../assets/images/products/flower-shaped-baking-cups-m51-404-08.webp",
+        "name": {
+          "en": "Dark brown",
+          "zh": "深棕"
+        }
+      },
+      {
+        "image": "../../assets/images/products/flower-shaped-baking-cups-m51-404-09.webp",
+        "name": {
+          "en": "Turquoise",
+          "zh": "青蓝"
+        }
+      }
+    ]
+  }
 }

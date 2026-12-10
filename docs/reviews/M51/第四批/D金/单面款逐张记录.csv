@@ -1,0 +1,21 @@
+﻿编号,产品,款式,调金部位,依据,核对原图,金面以外最大改动（压缩前）,压缩后保护区均方根差（0–255）,文件字节,交付文件 SHA256
+F01,单面金火焰杯,红外壁金内壁,里面,产品规格163；材料库4,data-import/local/M43/refs/04-05-P03.jpg,0,0.52,264884,3dab43f4b47a8fbc5fe8d5c7f27921eda2728aac8006acf1475fe6db3220a176
+F02,单面金火焰杯,彩色扇花金内壁,里面,产品规格163；材料库4,data-import/local/M43/refs/04-05-P05.jpg,0,1.17,146552,0991ae0873c7524da0647bc20063a637f7126f5d0746696ec095a382d958380b
+F03,单面金火焰杯,棕外壁金内壁,里面,产品规格163；材料库4,data-import/local/M49/ref/P582.jpg,0,0.61,121900,f599a42383048b56ca4cce0ddf8690df60a318cc5b3542a182208936863d43ae
+F04,单面金火焰杯,青绿外壁金内壁,里面,产品规格163；材料库4,data-import/local/M49/ref/P583.jpg,0,0.64,116812,36372e8f377f7147daf8a693da4d79dd83ea3cd13d03c76fd6301bb106a2b857
+F05,单面金火焰杯,白外壁金内壁,里面,产品规格163；材料库4,data-import/local/M49/ref/P584.jpg,0,0.58,106338,e33f9d844a978ffc26f421f98bacc9c3ab51f71d50408348e88e2b9adac00369
+F06,单面金火焰杯,粉外壁金内壁,里面,产品规格163；材料库4,data-import/local/M49/ref/P585.jpg,0,0.6,108408,74f54a4b7210329629ed7ab087c3379f19427b110f1d5258553e9afa85ccc74a
+F07,单面金火焰杯,红底花纹金内壁,里面,产品规格163；材料库4,data-import/local/M49/ref/P598.jpg,0,1.37,197640,c4e28fc5c25b41a7c126d644791e77908aa74380d98d8ef723655dfe2c32c9ea
+F08,单面金火焰杯,红绿花纹金内壁,里面,产品规格163；材料库4,data-import/local/M49/ref/P599.jpg,0,1.21,175080,70d4f98a5bb9ec31312d40345f6e4cfabe79883b79b57bbd067c63985fa581d8
+F09,单面金火焰杯,绿橙花纹金内壁,里面,产品规格163；材料库4,data-import/local/M49/ref/P600.jpg,0,1.84,183606,a43234e9d039d0ad7a9ae8ca85b854c4c585fe12afadcd21fd57822a17143373
+F10,单面金火焰杯,紫橙印花金内壁,里面,产品规格163；材料库4,data-import/local/M49/ref/P601.jpg,0,1.1,154838,8109ce5a3035776896e39a796276bacbf364b283f0bea7bd08d091400740ae45
+F11,单面金火焰杯,蓝绿花纹金内壁,里面,产品规格163；材料库4,data-import/local/M49/ref/P602.jpg,0,1.34,157912,59d18690f5d89dc43391a23700c119d1844b465b385952083d00e39c122f5edb
+F12,单面金火焰杯,青绿花纹金内壁,里面,产品规格163；材料库4,data-import/local/M49/ref/P604.jpg,0,1.12,162014,a707af9d65153877c8aee105add2266171eed2808f9e020ecbd826416a2e8208
+F13,单面金火焰杯,彩色花朵金内壁,里面,产品规格163；材料库4,data-import/local/M49/ref/P605.jpg,0,1.01,154182,5dbbcfad1f157fb3d3e6f381e3b043e37ba15643d57f3396b7f1ab4309881151
+F14,单面金火焰杯,白底彩花金内壁,里面,产品规格163；材料库4,data-import/local/M49/ref/P606.jpg,0,1.27,160398,cebd1dc4ea6b36937923b8ca80b77ebbf8ddb337d7aa5645032402fc86c76a47
+L01,单面金花边杯,白外壁金内壁,里面,产品规格170；材料库4,data-import/local/M49/ref/P623.jpg,0,0.24,147850,d980e8e313826f95b66c46a41b8c25a6ee7b3aa2bd4a6d275123e5361ac80443
+L02,单面金花边杯,红外壁金内壁,里面,产品规格170；材料库4,data-import/local/M49/ref/P621.jpg,0,0.6,91318,9a585e1e5ffd294ce61a8cc64dfc44322382f7137b4f7cf1f520b97058e633b4
+L03,单面金花边杯,粉外壁金内壁,里面,产品规格170；材料库4,data-import/local/M49/ref/P622.jpg,0,0.37,73006,f3c306afb6e947cef9a5d5eba0648869bc3046b3bbf286dcb1212fc840ff2485
+L04,单面金花边杯,棕外壁金内壁,里面,产品规格170；材料库4,data-import/local/M49/ref/P624.jpg,0,0.56,122846,10b1cf94d333857dddee718a4b573f564eee160dea871bbff81d39a08b7ee78e
+L05,单面金花边杯,青绿外壁金内壁,里面,产品规格170；材料库4,data-import/local/M49/ref/P625.jpg,0,0.4,77892,20af84a2bd0c15b9660d718124122e93fad1fa1ff2dcf21512fc9ab9e4abdf5f
+M01,金银色机制杯,金色,外面,产品规格202、203；材料库19,data-import/local/M49/ref/P775.jpg,0,0.26,151128,ee5193e5396a36e46b12bdf41c1015a79ac3efc6c7acaba0507a58dfde46bba6
