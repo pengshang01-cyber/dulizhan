@@ -2,7 +2,10 @@
   "sku": "TODO_SKU_HEXAGONAL_BAKING_CUPS",
   "slug": "hexagonal-baking-cups",
   "category": "muffin-molded-cups.json",
-  "title": { "en": "Hexagonal Baking Cups", "zh": "六角杯" },
+  "title": {
+    "en": "Hexagonal Baking Cups",
+    "zh": "六角杯"
+  },
   "summary": {
     "en": "Six flat sides give this molded baking cup a different footprint from a round muffin cup. When setting out a display, check the space across the corners as well as across two flat sides.",
     "zh": "六角机制杯以六条边围成杯身，占位与圆形玛芬杯不同。安排陈列时除对边宽度外，也要考虑两个转角之间的距离。"
@@ -19,6 +22,10 @@
     {
       "en": "Packing for 60×50 mm: 100 pcs / OPP bag.",
       "zh": "60×50 mm 的包装：100 只 / OPP 袋。"
+    },
+    {
+      "en": "Paper options include white, natural kraft and printed designs.",
+      "zh": "可选白色、本色和印花。"
     }
   ],
   "images": [
@@ -37,17 +44,29 @@
       }
     }
   ],
-  "material": { "en": "PE-coated cupstock", "zh": "PE 淋膜口杯纸" },
+  "material": {
+    "en": "PE-coated cupstock",
+    "zh": "PE 淋膜口杯纸"
+  },
   "gsm": 260,
   "sizes": [
     {
-      "name": { "en": "60×50 mm", "zh": "60×50 mm" },
+      "name": {
+        "en": "60×50 mm",
+        "zh": "60×50 mm"
+      },
       "heightMm": 50,
-      "specification": { "en": "60×50 mm", "zh": "60×50 mm" },
+      "specification": {
+        "en": "60×50 mm",
+        "zh": "60×50 mm"
+      },
       "shape": "shaped",
       "packages": [
         {
-          "packaging": { "en": "100 pcs / OPP bag", "zh": "100 只 / OPP 袋" },
+          "packaging": {
+            "en": "100 pcs / OPP bag",
+            "zh": "100 只 / OPP 袋"
+          },
           "cartonLoading": {
             "en": "100 pcs × 50 packs",
             "zh": "100 只 × 50 条"
@@ -60,8 +79,22 @@
       ]
     }
   ],
-  "colors": [],
-  "patterns": [],
+  "colors": [
+    {
+      "en": "White",
+      "zh": "白色"
+    },
+    {
+      "en": "Natural kraft",
+      "zh": "本色"
+    }
+  ],
+  "patterns": [
+    {
+      "en": "Printed designs",
+      "zh": "印花"
+    }
+  ],
   "customizable": "TODO_CUSTOMIZABLE",
   "seoTitle": {
     "en": "Hexagonal Baking Cups | Junbeili",

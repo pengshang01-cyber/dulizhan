@@ -203,5 +203,10 @@
       },
       "url": "/models/catalog/double-sided-gold-round-rolled-rim-cups/6040.glb"
     }
-  ]
+  ],
+  "materialSource": {
+    "file": "data-import/factory-materials-2026-12-10.xlsx",
+    "productRows": [145, 146, 147, 148],
+    "materialRows": [6]
+  }
 }

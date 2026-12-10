@@ -2,7 +2,10 @@
   "sku": "TODO_SKU_STRAW_HAT_BAKING_CUPS",
   "slug": "straw-hat-baking-cups",
   "category": "tulip-shaped-baking-cups.json",
-  "title": { "en": "Straw-Hat Baking Cups", "zh": "草帽纸杯" },
+  "title": {
+    "en": "Straw-Hat Baking Cups",
+    "zh": "草帽纸杯"
+  },
   "summary": {
     "en": "The flared brim gives this cup its straw-hat outline. Account for the outer brim as well as the base when arranging several portions in a tray or box.",
     "zh": "草帽纸杯向外展开的杯沿形成帽檐状轮廓。同盘或同盒摆多只时，除了量杯底，还要给外沿留出位置。"
@@ -17,8 +20,8 @@
       "zh": "底径：45 mm。"
     },
     {
-      "en": "Colors include Natural kraft, White, Dark brown.",
-      "zh": "颜色可选本色、白色、深棕色。"
+      "en": "Paper options include white, natural kraft, coffee.",
+      "zh": "可选白色、本色、咖色。"
     }
   ],
   "images": [
@@ -75,7 +78,10 @@
   "gsm": 80,
   "sizes": [
     {
-      "name": { "en": "45 × 50 mm", "zh": "45 × 50 mm" },
+      "name": {
+        "en": "45 × 50 mm",
+        "zh": "45 × 50 mm"
+      },
       "baseDiameterMm": 45,
       "heightMm": 50,
       "shape": "shaped",
@@ -87,7 +93,10 @@
       },
       "packages": [
         {
-          "packaging": { "en": "30 pcs / OPP bag", "zh": "30 只 / OPP 袋" },
+          "packaging": {
+            "en": "30 pcs / OPP bag",
+            "zh": "30 只 / OPP 袋"
+          },
           "cartonLoading": {
             "en": "30 pcs × 100 packs",
             "zh": "30 只 × 100 条"
@@ -103,9 +112,20 @@
     }
   ],
   "colors": [
-    { "en": "Natural kraft", "zh": "本色", "swatch": "#be9b70" },
-    { "en": "White", "zh": "白色", "swatch": "#ffffff" },
-    { "en": "Dark brown", "zh": "深棕色", "swatch": "#4b352d" }
+    {
+      "en": "White",
+      "zh": "白色",
+      "swatch": "#ffffff"
+    },
+    {
+      "en": "Natural kraft",
+      "zh": "本色",
+      "swatch": "#be9b70"
+    },
+    {
+      "en": "Coffee",
+      "zh": "咖色"
+    }
   ],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",

@@ -1,6 +1,8 @@
 # 当前状态
 
-更新：2026-12-09
+更新：2026-12-10
+
+- M52 已归档 12 月 10 日材料表。工厂已选第四版 D 金，其余颜色采用第二版，差异与已确认的资料分开记录。[审核报告](../reviews/M52.md)
 
 - M8 已通过 PR #15 合并，正式域名为 `https://junbeili.com`。
 - M9 已通过 PR #16 合并，M9.1 已通过 PR #17 合并。[M9 PR](https://github.com/pengshang01-cyber/dulizhan/pull/16) · [M9.1 PR](https://github.com/pengshang01-cyber/dulizhan/pull/17)

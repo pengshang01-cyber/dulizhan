@@ -7,8 +7,8 @@
     "zh": "单面玫瑰金圆形卷口杯"
   },
   "summary": {
-    "en": "This round rolled-rim cup has a printable white exterior and a rose-gold interior. It measures 50 mm across the base, 70 mm across the opening and 39 mm high.",
-    "zh": "这款圆形卷口杯外面是可印刷的白色纸面，里面是玫瑰金。底径 50 mm、口径 70 mm、高 39 mm。"
+    "en": "This round rolled-rim cup has a printable white exterior and a rose-gold interior. It measures 50 mm across the base, 70 mm across the opening and 39 mm high. This lining is made to order. Please ask for a quote.",
+    "zh": "这款圆形卷口杯外面是可印刷的白色纸面，里面是玫瑰金。底径 50 mm、口径 70 mm、高 39 mm。 玫瑰金内壁只接定制，请询价。"
   },
   "buyerPoints": [
     {
@@ -27,13 +27,6 @@
         "en": "Rose Gold Round Rolled-Rim Cups — printed pink exterior and metallic lining",
         "zh": "单面玫瑰金圆形卷口杯，粉色印花外壁和金属色内壁"
       }
-    },
-    {
-      "image": "../../assets/images/products/rose-gold-round-rolled-rim-cups-02.webp",
-      "alt": {
-        "en": "Rose Gold Round Rolled-Rim Cups — printed pink base",
-        "zh": "单面玫瑰金圆形卷口杯，粉色印花杯底"
-      }
     }
   ],
   "material": {
@@ -43,7 +36,10 @@
   "gsm": 110,
   "sizes": [
     {
-      "name": { "en": "50 × 70 × 39 mm", "zh": "50 × 70 × 39 mm" },
+      "name": {
+        "en": "50 × 70 × 39 mm",
+        "zh": "50 × 70 × 39 mm"
+      },
       "shape": "round",
       "baseDiameterMm": 50,
       "topDiameterMm": 70,
@@ -51,8 +47,16 @@
     }
   ],
   "colors": [
-    { "en": "White exterior", "zh": "白色外壁", "swatch": "#faf8f4" },
-    { "en": "Rose-gold interior", "zh": "玫瑰金内壁", "swatch": "#c58591" }
+    {
+      "en": "White exterior",
+      "zh": "白色外壁",
+      "swatch": "#faf8f4"
+    },
+    {
+      "en": "Rose-gold interior",
+      "zh": "玫瑰金内壁",
+      "swatch": "#c58591"
+    }
   ],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",

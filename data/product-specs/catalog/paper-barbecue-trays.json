@@ -39,7 +39,7 @@
         "height": 22.0
       },
       "dimensionsText": "底长198 底宽124 口长248 口宽174 高22",
-      "grammageGsm": null,
+      "grammageGsm": 280,
       "thickness": null,
       "form": "rectangle",
       "style": "smooth",
@@ -72,7 +72,7 @@
         "height": 22.0
       },
       "dimensionsText": "底长156 底宽116 口长203 口宽163 高22",
-      "grammageGsm": null,
+      "grammageGsm": 280,
       "thickness": null,
       "form": "rectangle",
       "style": "smooth",
@@ -105,7 +105,7 @@
         "height": 43.0
       },
       "dimensionsText": "底长155 底宽85 口长209 口宽139 高43",
-      "grammageGsm": null,
+      "grammageGsm": 280,
       "thickness": null,
       "form": "rectangle",
       "style": "smooth",
@@ -138,7 +138,7 @@
         "height": 24.0
       },
       "dimensionsText": "底长125 底宽102 口长170 口宽148 高24",
-      "grammageGsm": null,
+      "grammageGsm": 280,
       "thickness": null,
       "form": "rectangle",
       "style": "smooth",
@@ -171,7 +171,7 @@
         "height": 16.0
       },
       "dimensionsText": "底长137 底宽89 口长170 口宽122 高16",
-      "grammageGsm": null,
+      "grammageGsm": 280,
       "thickness": null,
       "form": "rectangle",
       "style": "smooth",
@@ -204,7 +204,7 @@
         "height": 24.0
       },
       "dimensionsText": "底长149 底宽85 口长205 口宽141 高24",
-      "grammageGsm": null,
+      "grammageGsm": 280,
       "thickness": null,
       "form": "rectangle",
       "style": "smooth",
@@ -221,5 +221,10 @@
       "estimated": [],
       "url": "/models/catalog/paper-barbecue-trays/no-6.glb"
     }
-  ]
+  ],
+  "materialSource": {
+    "file": "data-import/factory-materials-2026-12-10.xlsx",
+    "productRows": [337, 338, 339, 340, 341, 342],
+    "materialRows": [17]
+  }
 }

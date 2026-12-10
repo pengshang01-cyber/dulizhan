@@ -37,7 +37,7 @@
         "height": 60.0
       },
       "dimensionsText": "底径93 口径110 高60",
-      "grammageGsm": null,
+      "grammageGsm": 280,
       "thickness": null,
       "form": "round",
       "style": "smooth",
@@ -70,7 +70,7 @@
         "height": 65.0
       },
       "dimensionsText": "底径145 口径165 高65",
-      "grammageGsm": null,
+      "grammageGsm": 280,
       "thickness": null,
       "form": "round",
       "style": "smooth",
@@ -103,7 +103,7 @@
         "height": 60.0
       },
       "dimensionsText": "底径180 口径205 高60",
-      "grammageGsm": null,
+      "grammageGsm": 280,
       "thickness": null,
       "form": "round",
       "style": "smooth",
@@ -122,5 +122,10 @@
       ],
       "url": "/models/catalog/chiffon-cake-paper-molds/8-in.glb"
     }
-  ]
+  ],
+  "materialSource": {
+    "file": "data-import/factory-materials-2026-12-10.xlsx",
+    "productRows": [231, 232, 233],
+    "materialRows": [17]
+  }
 }

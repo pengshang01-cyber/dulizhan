@@ -20,8 +20,8 @@
       "zh": "底径：38–60 mm。"
     },
     {
-      "en": "Colors include White, Natural kraft, Pink, Yellow-green, Blue.",
-      "zh": "颜色可选白色、本色、粉色、黄绿色、蓝色。"
+      "en": "Paper options include white, natural kraft, coffee, yellow, pink, blue, green, red, orange, black.",
+      "zh": "可选白色、本色、咖色、黄色、粉色、蓝色、绿色、红色、橙色、黑色。"
     }
   ],
   "photoFirst": true,
@@ -35,36 +35,12 @@
       "viewId": "m43-03-02-white"
     },
     {
-      "image": "../../assets/images/products/greaseproof-round-rolled-rim-baking-cups-m43-03-02-lemon-m46-light.webp",
-      "alt": {
-        "en": "Greaseproof Round Rolled-Rim Baking Cups — yellow-green",
-        "zh": "防油纸圆形卷口杯（黄绿色）产品图"
-      },
-      "viewId": "m43-03-02-lemon"
-    },
-    {
-      "image": "../../assets/images/products/greaseproof-round-rolled-rim-baking-cups-m43-03-02-brown-m46-light.webp",
-      "alt": {
-        "en": "Greaseproof Round Rolled-Rim Baking Cups — brown",
-        "zh": "防油纸圆形卷口杯（棕色）产品图"
-      },
-      "viewId": "m43-03-02-brown"
-    },
-    {
       "image": "../../assets/images/products/greaseproof-round-rolled-rim-baking-cups-m43-03-02-pink-m46-light.webp",
       "alt": {
         "en": "Greaseproof Round Rolled-Rim Baking Cups — pink",
         "zh": "防油纸圆形卷口杯（粉色）产品图"
       },
       "viewId": "m43-03-02-pink"
-    },
-    {
-      "image": "../../assets/images/products/greaseproof-round-rolled-rim-baking-cups-m43-03-02-blue-m46-light.webp",
-      "alt": {
-        "en": "Greaseproof Round Rolled-Rim Baking Cups — blue-grey",
-        "zh": "防油纸圆形卷口杯（蓝灰色）产品图"
-      },
-      "viewId": "m43-03-02-blue"
     },
     {
       "image": "../../assets/images/products/greaseproof-round-rolled-rim-baking-cups-m43-03-02-red-m46-light.webp",
@@ -101,8 +77,8 @@
     {
       "image": "../../assets/images/products/greaseproof-round-rolled-rim-baking-cups-m43-03-02-charcoal-m46-light.webp",
       "alt": {
-        "en": "Greaseproof Round Rolled-Rim Baking Cups — charcoal grey",
-        "zh": "防油纸圆形卷口杯（炭灰色）产品图"
+        "en": "Greaseproof Round Rolled-Rim Baking Cups — black",
+        "zh": "防油纸圆形卷口杯产品图，黑色"
       },
       "viewId": "m43-03-02-charcoal"
     },
@@ -166,7 +142,10 @@
   "gsm": 80,
   "sizes": [
     {
-      "name": { "en": "3830", "zh": "3830" },
+      "name": {
+        "en": "3830",
+        "zh": "3830"
+      },
       "baseDiameterMm": 38,
       "heightMm": 30,
       "topDiameterMm": 50,
@@ -178,7 +157,10 @@
       "unitWeight": "0.7 g",
       "packages": [
         {
-          "packaging": { "en": "100 pcs / OPP bag", "zh": "100 只 / OPP 袋" },
+          "packaging": {
+            "en": "100 pcs / OPP bag",
+            "zh": "100 只 / OPP 袋"
+          },
           "cartonLoading": {
             "en": "100 pcs × 30 packs",
             "zh": "100 只 × 30 条"
@@ -193,7 +175,10 @@
       "paperWeight": 80
     },
     {
-      "name": { "en": "4435", "zh": "4435" },
+      "name": {
+        "en": "4435",
+        "zh": "4435"
+      },
       "baseDiameterMm": 44,
       "heightMm": 35,
       "topDiameterMm": 58,
@@ -205,7 +190,10 @@
       "unitWeight": "1 g",
       "packages": [
         {
-          "packaging": { "en": "100 pcs / OPP bag", "zh": "100 只 / OPP 袋" },
+          "packaging": {
+            "en": "100 pcs / OPP bag",
+            "zh": "100 只 / OPP 袋"
+          },
           "cartonLoading": {
             "en": "100 pcs × 30 packs",
             "zh": "100 只 × 30 条"
@@ -220,7 +208,10 @@
       "paperWeight": 80
     },
     {
-      "name": { "en": "5039", "zh": "5039" },
+      "name": {
+        "en": "5039",
+        "zh": "5039"
+      },
       "baseDiameterMm": 50,
       "heightMm": 39,
       "topDiameterMm": 68,
@@ -232,8 +223,14 @@
       "unitWeight": "1.3 g",
       "packages": [
         {
-          "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
-          "cartonLoading": { "en": "50 pcs × 60 packs", "zh": "50 只 × 60 条" },
+          "packaging": {
+            "en": "50 pcs / OPP bag",
+            "zh": "50 只 / OPP 袋"
+          },
+          "cartonLoading": {
+            "en": "50 pcs × 60 packs",
+            "zh": "50 只 × 60 条"
+          },
           "packWeight": "64 g",
           "packSize": "7 × 7 × 16 cm",
           "cartonWeight": "4.5 kg",
@@ -244,7 +241,10 @@
       "paperWeight": 80
     },
     {
-      "name": { "en": "6040", "zh": "6040" },
+      "name": {
+        "en": "6040",
+        "zh": "6040"
+      },
       "baseDiameterMm": 60,
       "heightMm": 40,
       "topDiameterMm": 80,
@@ -256,8 +256,14 @@
       "unitWeight": "1.5 g",
       "packages": [
         {
-          "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
-          "cartonLoading": { "en": "50 pcs × 60 packs", "zh": "50 只 × 60 条" },
+          "packaging": {
+            "en": "50 pcs / OPP bag",
+            "zh": "50 只 / OPP 袋"
+          },
+          "cartonLoading": {
+            "en": "50 pcs × 60 packs",
+            "zh": "50 只 × 60 条"
+          },
           "packWeight": "74.5 g",
           "packSize": "8 × 8 × 16 cm",
           "cartonWeight": "5.15 kg",
@@ -269,16 +275,53 @@
     }
   ],
   "colors": [
-    { "en": "White", "zh": "白色", "swatch": "#ffffff" },
-    { "en": "Natural kraft", "zh": "本色", "swatch": "#be9b70" },
-    { "en": "Pink", "zh": "粉色", "swatch": "#d591a8" },
-    { "en": "Yellow-green", "zh": "黄绿色", "swatch": "#aeb63a" },
-    { "en": "Blue", "zh": "蓝色", "swatch": "#438eae" },
-    { "en": "Green", "zh": "绿色", "swatch": "#6a9a4b" },
-    { "en": "Orange", "zh": "橙色", "swatch": "#d78232" },
-    { "en": "Brown", "zh": "棕色", "swatch": "#78584b" },
-    { "en": "Red", "zh": "红色", "swatch": "#c33938" },
-    { "en": "Charcoal", "zh": "炭灰色", "swatch": "#4e5556" }
+    {
+      "en": "White",
+      "zh": "白色",
+      "swatch": "#ffffff"
+    },
+    {
+      "en": "Natural kraft",
+      "zh": "本色",
+      "swatch": "#be9b70"
+    },
+    {
+      "en": "Coffee",
+      "zh": "咖色"
+    },
+    {
+      "en": "Yellow",
+      "zh": "黄色"
+    },
+    {
+      "en": "Pink",
+      "zh": "粉色",
+      "swatch": "#d591a8"
+    },
+    {
+      "en": "Blue",
+      "zh": "蓝色",
+      "swatch": "#438eae"
+    },
+    {
+      "en": "Green",
+      "zh": "绿色",
+      "swatch": "#6a9a4b"
+    },
+    {
+      "en": "Red",
+      "zh": "红色",
+      "swatch": "#c33938"
+    },
+    {
+      "en": "Orange",
+      "zh": "橙色",
+      "swatch": "#d78232"
+    },
+    {
+      "en": "Black",
+      "zh": "黑色"
+    }
   ],
   "patterns": [],
   "customizable": true,
@@ -296,43 +339,52 @@
     "printable": true,
     "styles": [
       {
-        "name": { "en": "White", "zh": "白色" },
+        "name": {
+          "en": "White",
+          "zh": "白色"
+        },
         "image": "../../assets/images/products/greaseproof-round-rolled-rim-baking-cups-m43-03-02-white-m46-light.webp"
       },
       {
-        "name": { "en": "Natural kraft", "zh": "本色" },
+        "name": {
+          "en": "Natural kraft",
+          "zh": "本色"
+        },
         "image": "../../assets/images/products/greaseproof-round-rolled-rim-baking-cups-m43-03-02-kraft-m46-light.webp"
       },
       {
-        "name": { "en": "Pink", "zh": "粉色" },
+        "name": {
+          "en": "Pink",
+          "zh": "粉色"
+        },
         "image": "../../assets/images/products/greaseproof-round-rolled-rim-baking-cups-m43-03-02-pink-m46-light.webp"
       },
       {
-        "name": { "en": "Yellow-green", "zh": "黄绿色" },
-        "image": "../../assets/images/products/greaseproof-round-rolled-rim-baking-cups-m43-03-02-lemon-m46-light.webp"
-      },
-      {
-        "name": { "en": "Blue-grey", "zh": "蓝灰色" },
-        "image": "../../assets/images/products/greaseproof-round-rolled-rim-baking-cups-m43-03-02-blue-m46-light.webp"
-      },
-      {
-        "name": { "en": "Green", "zh": "绿色" },
+        "name": {
+          "en": "Green",
+          "zh": "绿色"
+        },
         "image": "../../assets/images/products/greaseproof-round-rolled-rim-baking-cups-m43-03-02-green-m46-light.webp"
       },
       {
-        "name": { "en": "Orange", "zh": "橙色" },
+        "name": {
+          "en": "Orange",
+          "zh": "橙色"
+        },
         "image": "../../assets/images/products/greaseproof-round-rolled-rim-baking-cups-m43-03-02-orange-m46-light.webp"
       },
       {
-        "name": { "en": "Brown", "zh": "棕色" },
-        "image": "../../assets/images/products/greaseproof-round-rolled-rim-baking-cups-m43-03-02-brown-m46-light.webp"
-      },
-      {
-        "name": { "en": "Red", "zh": "红色" },
+        "name": {
+          "en": "Red",
+          "zh": "红色"
+        },
         "image": "../../assets/images/products/greaseproof-round-rolled-rim-baking-cups-m43-03-02-red-m46-light.webp"
       },
       {
-        "name": { "en": "Charcoal", "zh": "炭灰色" },
+        "name": {
+          "en": "Black",
+          "zh": "黑色"
+        },
         "image": "../../assets/images/products/greaseproof-round-rolled-rim-baking-cups-m43-03-02-charcoal-m46-light.webp"
       }
     ]

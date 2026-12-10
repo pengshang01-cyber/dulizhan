@@ -8,6 +8,7 @@ TEMP=ROOT/"data-import/local/series"
 TAU=2*pi
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from round_catalog_reference import PET, profile_for, appearance_for
+from materials.foil_materials import apply_swatch, product_swatch
 from folded_catalog_mesh import add_grain_uv, paper_grain, pleated_mesh
 
 def boundary(form,s,angle,rx,ry):
@@ -181,6 +182,9 @@ def material(record,side,grain=None):
         mat.node_tree.links.new(texture.outputs["Color"],normal.inputs["Color"])
         mat.node_tree.links.new(normal.outputs["Normal"],bs.inputs["Normal"])
         mat.use_backface_culling=True
+    swatch = product_swatch(record["slug"], side)
+    if swatch is not None:
+        apply_swatch(mat, swatch)
     return mat
 
 def build():
@@ -270,7 +274,4 @@ def build():
     print("M31 Blender exports:",len(audit))
 if __name__=="__main__":
     sys.path.insert(0,str(ROOT/"scripts/models"))
-    if not os.environ.get("M311_SELECTED_ROWS") and os.environ.get("M311_PLEATS_ONLY")!="1":
-        from catalog_prepare import prepare
-        prepare()
     build()
