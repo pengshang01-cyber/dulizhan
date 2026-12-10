@@ -1,17 +1,17 @@
-﻿编号,产品,颜色或款式,依据,原照编号,材质参考,同款基准,和基准轮廓重合（%）,采用第几次,结果,要看什么,网站文件或用途
-202-01,方形纸塑盒,浅绿白格 · 空盒,对照工厂原照,P280,,202-01-a2,100.0,2,给工厂看,盒身四壁外张，空盒各面保留格纹。,src/assets/images/products/square-paper-trays-with-lids-m51-202-01.webp
-202-02,方形纸塑盒,浅绿白格 · 带盖效果,对照工厂原照,P280,,202-02-a1,100.0,1,给工厂看,盖沿扣在开口上，四边完整。字和图案留在盖面。,src/assets/images/products/square-paper-trays-with-lids-m51-202-02.webp
-202-03,方形纸塑盒,青绿白格 · 空盒,对照工厂原照,P281,,202-01-a2,98.4,1,给工厂看,盒身四壁外张，空盒各面保留格纹。,src/assets/images/products/square-paper-trays-with-lids-m51-202-03.webp
-202-04,方形纸塑盒,青绿白格 · 带盖效果,对照工厂原照,P281,,202-02-a1,97.3,1,给工厂看,盖沿扣在开口上，四边完整。字和图案留在盖面。,src/assets/images/products/square-paper-trays-with-lids-m51-202-04.webp
-202-05,方形纸塑盒,黄白格 · 空盒,对照工厂原照,P282,,202-01-a2,98.4,1,给工厂看,盒身四壁外张，空盒各面保留格纹。,src/assets/images/products/square-paper-trays-with-lids-m51-202-05.webp
-202-06,方形纸塑盒,黄白格 · 带盖效果,对照工厂原照,P282,,202-02-a1,96.7,1,给工厂看,盖沿扣在开口上，四边完整。字和图案留在盖面。,src/assets/images/products/square-paper-trays-with-lids-m51-202-06.webp
-202-07,方形纸塑盒,粉白格 · 空盒,对照工厂原照,P283,,202-01-a2,97.3,1,给工厂看,盒身四壁外张，空盒各面保留格纹。,src/assets/images/products/square-paper-trays-with-lids-m51-202-07.webp
-202-08,方形纸塑盒,粉白格 · 带盖效果,对照工厂原照,P283,,202-02-a1,96.8,1,给工厂看,盖沿扣在开口上，四边完整。字和图案留在盖面。,src/assets/images/products/square-paper-trays-with-lids-m51-202-08.webp
-203-01,长方形纸塑盒,粉白格 · 空盒,对照工厂原照,P286,,203-01-a2,100.0,2,给工厂看,盒身四壁外张，空盒各面保留格纹。,src/assets/images/products/rectangular-paper-trays-with-lids-m51-203-01.webp
-203-02,长方形纸塑盒,粉白格 · 带盖效果,对照工厂原照,P286,,203-02-a1,100.0,1,给工厂看,盖沿扣在开口上，四边完整。字和图案留在盖面。,src/assets/images/products/rectangular-paper-trays-with-lids-m51-203-02.webp
-203-03,长方形纸塑盒,黄白格 · 空盒,对照工厂原照,P287,,203-01-a2,98.9,1,给工厂看,盒身四壁外张，空盒各面保留格纹。,src/assets/images/products/rectangular-paper-trays-with-lids-m51-203-03.webp
-203-04,长方形纸塑盒,黄白格 · 带盖效果,对照工厂原照,P287,,203-02-a1,93.4,1,给工厂看,盖沿扣在开口上，四边完整。字和图案留在盖面。,src/assets/images/products/rectangular-paper-trays-with-lids-m51-203-04.webp
-203-05,长方形纸塑盒,青绿白格 · 空盒,对照工厂原照,P288,,203-01-a2,98.4,1,给工厂看,盒身四壁外张，空盒各面保留格纹。,src/assets/images/products/rectangular-paper-trays-with-lids-m51-203-05.webp
-203-06,长方形纸塑盒,青绿白格 · 带盖效果,对照工厂原照,P288,,203-02-a1,94.0,2,给工厂看,盖沿扣在开口上，四边完整。可见蓝底四字“永远可爱”。,src/assets/images/products/rectangular-paper-trays-with-lids-m51-203-06.webp
-203-07,长方形纸塑盒,浅绿白格 · 空盒,对照工厂原照,P289,,203-01-a2,97.3,1,给工厂看,盒身四壁外张，空盒各面保留格纹。,src/assets/images/products/rectangular-paper-trays-with-lids-m51-203-07.webp
-203-08,长方形纸塑盒,浅绿白格 · 带盖效果,对照工厂原照,P289,,203-02-a1,94.3,1,给工厂看,盖沿扣在开口上，四边完整。字和图案留在盖面。,src/assets/images/products/rectangular-paper-trays-with-lids-m51-203-08.webp
+﻿编号,产品,颜色或款式,依据,原照编号,材质参考,同款基准,和基准轮廓重合（%）,采用第几次,结果,要看什么,网站文件或用途,工厂表依据
+202-01,方形纸塑盒,浅绿白格 · 空盒,对照工厂原照,P280,,202-01-a2,100.0,2,给工厂看,盒身四壁外张，空盒各面保留格纹。,src/assets/images/products/square-paper-trays-with-lids-m51-202-01.webp,产品规格313；材料库2
+202-02,方形纸塑盒,浅绿白格 · 带盖效果,对照工厂原照,P280,,202-02-a1,100.0,1,给工厂看,盖沿扣在开口上，四边完整。字和图案留在盖面。,src/assets/images/products/square-paper-trays-with-lids-m51-202-02.webp,产品规格313；材料库2
+202-03,方形纸塑盒,青绿白格 · 空盒,对照工厂原照,P281,,202-01-a2,98.4,1,给工厂看,盒身四壁外张，空盒各面保留格纹。,src/assets/images/products/square-paper-trays-with-lids-m51-202-03.webp,产品规格313；材料库2
+202-04,方形纸塑盒,青绿白格 · 带盖效果,对照工厂原照,P281,,202-02-a1,97.3,1,给工厂看,盖沿扣在开口上，四边完整。字和图案留在盖面。,src/assets/images/products/square-paper-trays-with-lids-m51-202-04.webp,产品规格313；材料库2
+202-05,方形纸塑盒,黄白格 · 空盒,对照工厂原照,P282,,202-01-a2,98.4,1,给工厂看,盒身四壁外张，空盒各面保留格纹。,src/assets/images/products/square-paper-trays-with-lids-m51-202-05.webp,产品规格313；材料库2
+202-06,方形纸塑盒,黄白格 · 带盖效果,对照工厂原照,P282,,202-02-a1,96.7,1,给工厂看,盖沿扣在开口上，四边完整。字和图案留在盖面。,src/assets/images/products/square-paper-trays-with-lids-m51-202-06.webp,产品规格313；材料库2
+202-07,方形纸塑盒,粉白格 · 空盒,对照工厂原照,P283,,202-01-a2,97.3,1,给工厂看,盒身四壁外张，空盒各面保留格纹。,src/assets/images/products/square-paper-trays-with-lids-m51-202-07.webp,产品规格313；材料库2
+202-08,方形纸塑盒,粉白格 · 带盖效果,对照工厂原照,P283,,202-02-a1,96.8,1,给工厂看,盖沿扣在开口上，四边完整。字和图案留在盖面。,src/assets/images/products/square-paper-trays-with-lids-m51-202-08.webp,产品规格313；材料库2
+203-01,长方形纸塑盒,粉白格 · 空盒,对照工厂原照,P286,,203-01-a2,100.0,2,给工厂看,盒身四壁外张，空盒各面保留格纹。,src/assets/images/products/rectangular-paper-trays-with-lids-m51-203-01.webp,产品规格314；材料库2
+203-02,长方形纸塑盒,粉白格 · 带盖效果,对照工厂原照,P286,,203-02-a1,100.0,1,给工厂看,盖沿扣在开口上，四边完整。字和图案留在盖面。,src/assets/images/products/rectangular-paper-trays-with-lids-m51-203-02.webp,产品规格314；材料库2
+203-03,长方形纸塑盒,黄白格 · 空盒,对照工厂原照,P287,,203-01-a2,98.9,1,给工厂看,盒身四壁外张，空盒各面保留格纹。,src/assets/images/products/rectangular-paper-trays-with-lids-m51-203-03.webp,产品规格314；材料库2
+203-04,长方形纸塑盒,黄白格 · 带盖效果,对照工厂原照,P287,,203-02-a1,93.4,1,给工厂看,盖沿扣在开口上，四边完整。字和图案留在盖面。,src/assets/images/products/rectangular-paper-trays-with-lids-m51-203-04.webp,产品规格314；材料库2
+203-05,长方形纸塑盒,青绿白格 · 空盒,对照工厂原照,P288,,203-01-a2,98.4,1,给工厂看,盒身四壁外张，空盒各面保留格纹。,src/assets/images/products/rectangular-paper-trays-with-lids-m51-203-05.webp,产品规格314；材料库2
+203-06,长方形纸塑盒,青绿白格 · 带盖效果,对照工厂原照,P288,,203-02-a1,94.0,2,给工厂看,盖沿扣在开口上，四边完整。可见蓝底四字“永远可爱”。,src/assets/images/products/rectangular-paper-trays-with-lids-m51-203-06.webp,产品规格314；材料库2
+203-07,长方形纸塑盒,浅绿白格 · 空盒,对照工厂原照,P289,,203-01-a2,97.3,1,给工厂看,盒身四壁外张，空盒各面保留格纹。,src/assets/images/products/rectangular-paper-trays-with-lids-m51-203-07.webp,产品规格314；材料库2
+203-08,长方形纸塑盒,浅绿白格 · 带盖效果,对照工厂原照,P289,,203-02-a1,94.3,1,给工厂看,盖沿扣在开口上，四边完整。字和图案留在盖面。,src/assets/images/products/rectangular-paper-trays-with-lids-m51-203-08.webp,产品规格314；材料库2
