@@ -1,148 +1,410 @@
 {
-  "notice": "取色来自工厂照片，仅作看图和建模用。反光和粗糙度按同一影棚调节。",
+  "date": "2026-12-10",
+  "status": "工厂复看第二版，其他颜色都还好，金色继续用杯样核对；批量出图待确认。",
+  "notice": "显示色来自工厂照片或图册。粗糙度和反光参数为同一灯光下的显示设置。",
   "materials": {
     "gold": {
-      "name": "金色",
-      "english": "Gold",
+      "name": "金",
       "reference": "03-15-V04a",
-      "original": "8dcc5b42029119986fd697e9a3eddbc7.mp4",
-      "sha256": "1a0a1a9772811e150a297c6c124ef9c9e7b87b3d6cb07699470649a664226449",
-      "region": [0.27, 0.59, 0.68, 0.687],
-      "sourceArea": "金色圆杯下方正面，跨一条窄高光",
+      "shadowRgb": [150, 114, 50],
+      "midtoneRgb": [160, 122, 52],
+      "highlightRgb": [252, 207, 103],
       "metallic": 0.94,
-      "roughness": 0.23,
-      "shadowRgb": [153, 116, 51],
-      "midtoneRgb": [159, 122, 52],
-      "highlightRgb": [252, 207, 103]
+      "roughness": 0.2,
+      "renderSrgb": [238, 197, 86],
+      "reviewNote": "01、07 和所有用金色的面共用，提亮金色，保留高光。"
     },
     "silver": {
-      "name": "银色",
-      "english": "Silver",
+      "name": "银",
       "reference": "03-15-V05a",
-      "original": "f19b534d69a787d3aa0171687398d213.mp4",
-      "sha256": "d244d6ef2f83755af4278070753c4d8ac8a3dafada6847e5d7f587b65999551e",
-      "region": [0.32, 0.635, 0.64, 0.72],
-      "sourceArea": "银色圆杯正面",
+      "shadowRgb": [139, 140, 136],
+      "midtoneRgb": [146, 148, 144],
+      "highlightRgb": [232, 234, 230],
       "metallic": 0.94,
-      "roughness": 0.19,
-      "shadowRgb": [140, 141, 137],
-      "midtoneRgb": [145, 147, 143],
-      "highlightRgb": [233, 235, 231]
+      "roughness": 0.19
     },
     "rosegold": {
       "name": "玫瑰金",
-      "english": "Rose gold",
-      "reference": "P185",
-      "original": "01 蛋糕纸托/18 铝箔复合纸托/retouch_2025042417150827.jpg",
-      "sha256": "8ccad042a36b157f43292105669652df9ac49c616033ed136ca245164e11cdb3",
-      "region": [0.14, 0.57, 0.43, 0.685],
-      "sourceArea": "玫瑰金纸托外侧中段，仅取金属面",
+      "reference": "03-15-V02a",
+      "shadowRgb": [107, 48, 45],
+      "midtoneRgb": [154, 113, 106],
+      "highlightRgb": [248, 199, 192],
       "metallic": 0.94,
-      "roughness": 0.24,
-      "shadowRgb": [179, 99, 85],
-      "midtoneRgb": [209, 163, 150],
-      "highlightRgb": [218, 174, 164]
-    },
-    "pinkfoil": {
-      "name": "玫瑰粉",
-      "english": "Rose pink",
-      "reference": "04-06-P12",
-      "original": "e8eb0f6a789dce1d8182683d3cf0a24c.jpg",
-      "sha256": "6e6fb3f0a4841908188dfc8538dd15a2d9ac89eb26aec9e00bdf77ff8f12bba5",
-      "region": [0.385, 0.49, 0.67, 0.56],
-      "sourceArea": "玫瑰粉火焰杯的前瓣",
-      "metallic": 0.94,
-      "roughness": 0.21,
-      "shadowRgb": [185, 133, 137],
-      "midtoneRgb": [186, 135, 139],
-      "highlightRgb": [222, 172, 176]
-    },
-    "magenta": {
-      "name": "金属玫红",
-      "english": "Metallic magenta",
-      "reference": "P775",
-      "original": "05 机制杯与马芬杯/05 金银色机制杯/retouch_2022101514443699.jpg",
-      "sha256": "aa06b205db00355fa0b6d6d9fe56212cf8247da06693a5a3deddade675c6101c",
-      "region": [0.185, 0.56, 0.294, 0.613],
-      "sourceArea": "从左数第二摞，最下层的外壁",
-      "metallic": 0.94,
-      "roughness": 0.22,
-      "shadowRgb": [41, 57, 112],
-      "midtoneRgb": [208, 76, 137],
-      "highlightRgb": [214, 80, 142]
+      "roughness": 0.23
     },
     "champagne": {
-      "name": "香槟色",
-      "english": "Champagne",
+      "name": "香槟金",
       "reference": "03-15-V03a",
-      "original": "7173f2300d3ea942540cb2aeeba8c3f0.mp4",
-      "sha256": "76d62e7a124973bf4ef7c0b67ca19d2761406856e50802ad6909aa7da91f1e93",
-      "region": [0.34, 0.77, 0.65, 0.854],
-      "sourceArea": "香槟圆杯正面",
-      "metallic": 0.94,
-      "roughness": 0.23,
-      "shadowRgb": [152, 126, 98],
+      "shadowRgb": [152, 125, 98],
       "midtoneRgb": [154, 128, 100],
-      "highlightRgb": [243, 220, 193]
+      "highlightRgb": [242, 220, 193],
+      "metallic": 0.94,
+      "roughness": 0.18,
+      "renderSrgb": [197, 164, 125],
+      "reviewNote": "04 按工厂视频的外壁中间色校正，保留有金色的暗部。"
     },
     "red": {
-      "name": "金属红",
-      "english": "Metallic red",
+      "name": "大红",
       "reference": "03-15-V01a",
-      "original": "09c6411e2f40af6ae5f4da46edbc764c.mp4",
+      "shadowRgb": [131, 42, 45],
+      "midtoneRgb": [138, 49, 53],
+      "highlightRgb": [207, 73, 82],
+      "metallic": 0.94,
+      "roughness": 0.2,
+      "renderSrgb": [146, 41, 50],
+      "reviewNote": "05、06 共用同一大红，调深外壁；05 里面也用同一红。"
+    },
+    "foil-pink": {
+      "name": "粉",
+      "reference": "LB-03",
+      "shadowRgb": [167, 77, 79],
+      "midtoneRgb": [188, 112, 116],
+      "highlightRgb": [202, 134, 138],
+      "metallic": 0.94,
+      "roughness": 0.26
+    },
+    "foil-green": {
+      "name": "绿",
+      "reference": "LB-05",
+      "shadowRgb": [45, 124, 70],
+      "midtoneRgb": [47, 154, 90],
+      "highlightRgb": [49, 169, 103],
+      "metallic": 0.94,
+      "roughness": 0.26
+    },
+    "foil-magenta": {
+      "name": "玫红",
+      "reference": "LB-06",
+      "shadowRgb": [165, 48, 134],
+      "midtoneRgb": [169, 66, 150],
+      "highlightRgb": [168, 75, 156],
+      "metallic": 0.94,
+      "roughness": 0.26
+    },
+    "foil-navy": {
+      "name": "深蓝",
+      "reference": "LB-07",
+      "shadowRgb": [31, 74, 159],
+      "midtoneRgb": [37, 82, 163],
+      "highlightRgb": [42, 92, 170],
+      "metallic": 0.94,
+      "roughness": 0.26
+    },
+    "foil-purple": {
+      "name": "紫",
+      "reference": "LB-08",
+      "shadowRgb": [66, 57, 145],
+      "midtoneRgb": [79, 72, 156],
+      "highlightRgb": [87, 80, 161],
+      "metallic": 0.94,
+      "roughness": 0.26
+    },
+    "foil-black": {
+      "name": "黑",
+      "reference": "LB-09",
+      "shadowRgb": [35, 45, 58],
+      "midtoneRgb": [72, 86, 94],
+      "highlightRgb": [94, 106, 114],
+      "metallic": 0.94,
+      "roughness": 0.26
+    },
+    "white-paper": {
+      "name": "白纸",
+      "reference": "LB-02",
+      "shadowRgb": [184, 188, 191],
+      "midtoneRgb": [196, 199, 202],
+      "highlightRgb": [200, 203, 206],
+      "metallic": 0,
+      "roughness": 0.45,
+      "region": [0.2, 0.42, 0.44, 0.49],
+      "displayNeutralWhite": true
+    }
+  },
+  "finishes": {
+    "double-gold": {
+      "name": "双面金",
+      "outside": "gold",
+      "inside": "gold",
+      "reference": "03-15-V04a",
+      "basis": "材料库6；颜色花色66"
+    },
+    "double-silver": {
+      "name": "双面银",
+      "outside": "silver",
+      "inside": "silver",
+      "reference": "03-15-V05a",
+      "basis": "材料库6；颜色花色49"
+    },
+    "double-rose": {
+      "name": "双面玫瑰金",
+      "outside": "rosegold",
+      "inside": "rosegold",
+      "reference": "03-15-V02a",
+      "basis": "材料库6；颜色花色141"
+    },
+    "double-champagne": {
+      "name": "双面香槟金",
+      "outside": "champagne",
+      "inside": "champagne",
+      "reference": "03-15-V03a",
+      "basis": "材料库6；颜色花色142"
+    },
+    "double-red": {
+      "name": "双面大红",
+      "outside": "red",
+      "inside": "red",
+      "reference": "03-15-V01a",
+      "basis": "材料库6；颜色花色143"
+    },
+    "double-red-gold": {
+      "name": "红金",
+      "outside": "red",
+      "inside": "gold",
+      "reference": "03-07-V03a",
+      "basis": "材料库6；颜色花色144"
+    },
+    "liner-gold": {
+      "name": "铝箔纸托 · 金",
+      "outside": "gold",
+      "inside": "white-paper",
+      "reference": "LB-01",
+      "basis": "产品规格56–67；颜色花色114"
+    },
+    "liner-silver": {
+      "name": "铝箔纸托 · 银",
+      "outside": "silver",
+      "inside": "white-paper",
+      "reference": "LB-02",
+      "basis": "产品规格56–67；颜色花色115"
+    },
+    "liner-foil-pink": {
+      "name": "铝箔纸托 · 粉",
+      "outside": "foil-pink",
+      "inside": "white-paper",
+      "reference": "LB-03",
+      "basis": "产品规格56–67；颜色花色116"
+    },
+    "liner-red": {
+      "name": "铝箔纸托 · 红",
+      "outside": "red",
+      "inside": "white-paper",
+      "reference": "LB-04",
+      "basis": "产品规格56–67；颜色花色117"
+    },
+    "liner-foil-green": {
+      "name": "铝箔纸托 · 绿",
+      "outside": "foil-green",
+      "inside": "white-paper",
+      "reference": "LB-05",
+      "basis": "产品规格56–67；颜色花色118"
+    },
+    "liner-foil-magenta": {
+      "name": "铝箔纸托 · 玫红",
+      "outside": "foil-magenta",
+      "inside": "white-paper",
+      "reference": "LB-06",
+      "basis": "产品规格56–67；颜色花色119"
+    },
+    "liner-foil-navy": {
+      "name": "铝箔纸托 · 深蓝",
+      "outside": "foil-navy",
+      "inside": "white-paper",
+      "reference": "LB-07",
+      "basis": "产品规格56–67；颜色花色120"
+    },
+    "liner-foil-purple": {
+      "name": "铝箔纸托 · 紫",
+      "outside": "foil-purple",
+      "inside": "white-paper",
+      "reference": "LB-08",
+      "basis": "产品规格56–67；颜色花色121"
+    },
+    "liner-foil-black": {
+      "name": "铝箔纸托 · 黑",
+      "outside": "foil-black",
+      "inside": "white-paper",
+      "reference": "LB-09",
+      "basis": "产品规格56–67；颜色花色122"
+    },
+    "single-gold": {
+      "name": "单面金",
+      "outside": "paper-exterior",
+      "inside": "gold",
+      "reference": "single-gold",
+      "basis": "材料库4；颜色花色50–64"
+    },
+    "single-rose": {
+      "name": "单面玫瑰金（仅定制）",
+      "outside": "paper-exterior",
+      "inside": "rosegold",
+      "reference": "rose-inside",
+      "basis": "材料库5；颜色花色65、145",
+      "customOrderOnly": true
+    },
+    "molded-gold": {
+      "name": "金银色机制杯 · 金",
+      "outside": "gold",
+      "inside": "white-paper",
+      "reference": "molded-gold",
+      "basis": "产品规格202–203；材料库19；颜色花色131"
+    },
+    "molded-silver": {
+      "name": "金银色机制杯 · 银",
+      "outside": "silver",
+      "inside": "white-paper",
+      "reference": "molded-silver",
+      "basis": "产品规格202–203；材料库19；颜色花色132"
+    }
+  },
+  "references": {
+    "03-15-V04a": {
+      "original": "03 卷口杯/15 双面金圆形卷口杯/8dcc5b42029119986fd697e9a3eddbc7.mp4",
+      "sha256": "1a0a1a9772811e150a297c6c124ef9c9e7b87b3d6cb07699470649a664226449",
+      "area": "圆杯正面受光处",
+      "region": [0.27, 0.59, 0.68, 0.687],
+      "proof": "docs/reviews/M52/references/03-15-V04a.jpg",
+      "displayCrop": [0.13, 0.375, 0.89, 0.77]
+    },
+    "03-15-V05a": {
+      "original": "03 卷口杯/15 双面金圆形卷口杯/f19b534d69a787d3aa0171687398d213.mp4",
+      "sha256": "d244d6ef2f83755af4278070753c4d8ac8a3dafada6847e5d7f587b65999551e",
+      "area": "银色圆杯前壁",
+      "region": [0.32, 0.635, 0.64, 0.72],
+      "proof": "docs/reviews/M52/references/03-15-V05a.jpg"
+    },
+    "03-15-V03a": {
+      "original": "03 卷口杯/15 双面金圆形卷口杯/7173f2300d3ea942540cb2aeeba8c3f0.mp4",
+      "sha256": "76d62e7a124973bf4ef7c0b67ca19d2761406856e50802ad6909aa7da91f1e93",
+      "area": "香槟金圆杯前壁",
+      "region": [0.34, 0.77, 0.65, 0.854],
+      "proof": "docs/reviews/M52/references/03-15-V03a.jpg",
+      "displayCrop": [0.18, 0.58, 0.84, 0.925]
+    },
+    "03-15-V01a": {
+      "original": "03 卷口杯/15 双面金圆形卷口杯/09c6411e2f40af6ae5f4da46edbc764c.mp4",
       "sha256": "2f14c169a0becf855c9076702c5a636a6e2915d06ed599862a9db515e040fe7d",
+      "area": "大红圆杯前壁",
       "region": [0.33, 0.585, 0.64, 0.66],
-      "sourceArea": "红色圆杯正面",
-      "metallic": 0.94,
-      "roughness": 0.21,
-      "shadowRgb": [132, 43, 46],
-      "midtoneRgb": [137, 48, 52],
-      "highlightRgb": [208, 74, 83]
+      "proof": "docs/reviews/M52/references/03-15-V01a.jpg",
+      "displayCrop": [0.1, 0.405, 0.92, 0.775]
     },
-    "blue": {
-      "name": "金属蓝",
-      "english": "Metallic blue",
-      "reference": "P775",
-      "original": "05 机制杯与马芬杯/05 金银色机制杯/retouch_2022101514443699.jpg",
-      "sha256": "aa06b205db00355fa0b6d6d9fe56212cf8247da06693a5a3deddade675c6101c",
-      "region": [0.047, 0.594, 0.164, 0.657],
-      "sourceArea": "最左蓝色一摞的下部",
-      "metallic": 0.94,
-      "roughness": 0.23,
-      "shadowRgb": [15, 152, 208],
-      "midtoneRgb": [17, 163, 217],
-      "highlightRgb": [20, 169, 221]
+    "03-07-V03a": {
+      "original": "03 卷口杯/07 双面金正方形卷口杯/5f53a4fbfdcbf5dc9bc0b55242de4b0e.mp4",
+      "sha256": "b7be7a235abdfa011e5a83ff9455405f15fedb96a2cf344401f8d35065e2da19",
+      "area": "同一只的外壁和内壁分别可见",
+      "region": [0.27, 0.48, 0.76, 0.74],
+      "proof": "docs/reviews/M52/references/03-07-V03a.jpg",
+      "displayCrop": [0.16, 0.37, 0.85, 0.79]
     },
-    "green": {
-      "name": "金属绿",
-      "english": "Metallic green",
-      "reference": "P775",
-      "original": "05 机制杯与马芬杯/05 金银色机制杯/retouch_2022101514443699.jpg",
-      "sha256": "aa06b205db00355fa0b6d6d9fe56212cf8247da06693a5a3deddade675c6101c",
-      "region": [0.328, 0.548, 0.417, 0.6],
-      "sourceArea": "从左数第三摞的下部",
-      "metallic": 0.94,
-      "roughness": 0.23,
-      "shadowRgb": [17, 67, 64],
-      "midtoneRgb": [26, 160, 98],
-      "highlightRgb": [25, 168, 109]
+    "rose-inside": {
+      "original": "E:\\1688店铺图\\卷口杯（金银）\\微信图片_20260716194831_541_98.jpg",
+      "sha256": "ac5acee33afe4d08d6c7c1885a3b8af41f511a9ba3c61cd2f2ffe6e103f7c52d",
+      "area": "已核实玫瑰金圆杯的内壁；借此定屏幕色样",
+      "region": [0.34, 0.3, 0.57, 0.455],
+      "proof": "docs/reviews/M52/references/rose-inside.jpg"
     },
-    "purple": {
-      "name": "金属紫",
-      "english": "Metallic purple",
-      "reference": "P775",
-      "original": "05 机制杯与马芬杯/05 金银色机制杯/retouch_2022101514443699.jpg",
-      "sha256": "aa06b205db00355fa0b6d6d9fe56212cf8247da06693a5a3deddade675c6101c",
-      "region": [0.447, 0.553, 0.539, 0.611],
-      "sourceArea": "从左数第四摞的下部",
-      "metallic": 0.94,
-      "roughness": 0.23,
-      "shadowRgb": [155, 89, 176],
-      "midtoneRgb": [173, 94, 186],
-      "highlightRgb": [176, 98, 190]
+    "LB-01": {
+      "original": "中文图册 PDF 第22页（印刷页19） LB-01",
+      "sha256": "5c69ccc9cdddf031555d7962cc3593aced53078b3aba0af707a474c249329481",
+      "area": "左边正放纸托的外壁；近白处为内壁",
+      "region": [0.16, 0.55, 0.41, 0.68],
+      "proof": "docs/reviews/M52/references/LB-01.jpg"
+    },
+    "LB-02": {
+      "original": "中文图册 PDF 第22页（印刷页19） LB-02",
+      "sha256": "5c69ccc9cdddf031555d7962cc3593aced53078b3aba0af707a474c249329481",
+      "area": "左边正放纸托的外壁；近白处为内壁",
+      "region": [0.16, 0.55, 0.41, 0.68],
+      "proof": "docs/reviews/M52/references/LB-02.jpg"
+    },
+    "LB-03": {
+      "original": "中文图册 PDF 第22页（印刷页19） LB-03",
+      "sha256": "5c69ccc9cdddf031555d7962cc3593aced53078b3aba0af707a474c249329481",
+      "area": "左边正放纸托的外壁；近白处为内壁",
+      "region": [0.16, 0.55, 0.41, 0.68],
+      "proof": "docs/reviews/M52/references/LB-03.jpg"
+    },
+    "LB-04": {
+      "original": "中文图册 PDF 第22页（印刷页19） LB-04",
+      "sha256": "5c69ccc9cdddf031555d7962cc3593aced53078b3aba0af707a474c249329481",
+      "area": "左边正放纸托的外壁；近白处为内壁",
+      "region": [0.16, 0.55, 0.41, 0.68],
+      "proof": "docs/reviews/M52/references/LB-04.jpg"
+    },
+    "LB-05": {
+      "original": "中文图册 PDF 第22页（印刷页19） LB-05",
+      "sha256": "5c69ccc9cdddf031555d7962cc3593aced53078b3aba0af707a474c249329481",
+      "area": "左边正放纸托的外壁；近白处为内壁",
+      "region": [0.16, 0.55, 0.41, 0.68],
+      "proof": "docs/reviews/M52/references/LB-05.jpg"
+    },
+    "LB-06": {
+      "original": "中文图册 PDF 第22页（印刷页19） LB-06",
+      "sha256": "5c69ccc9cdddf031555d7962cc3593aced53078b3aba0af707a474c249329481",
+      "area": "左边正放纸托的外壁；近白处为内壁",
+      "region": [0.16, 0.55, 0.41, 0.68],
+      "proof": "docs/reviews/M52/references/LB-06.jpg"
+    },
+    "LB-07": {
+      "original": "中文图册 PDF 第22页（印刷页19） LB-07",
+      "sha256": "5c69ccc9cdddf031555d7962cc3593aced53078b3aba0af707a474c249329481",
+      "area": "左边正放纸托的外壁；近白处为内壁",
+      "region": [0.16, 0.55, 0.41, 0.68],
+      "proof": "docs/reviews/M52/references/LB-07.jpg"
+    },
+    "LB-08": {
+      "original": "中文图册 PDF 第22页（印刷页19） LB-08",
+      "sha256": "5c69ccc9cdddf031555d7962cc3593aced53078b3aba0af707a474c249329481",
+      "area": "左边正放纸托的外壁；近白处为内壁",
+      "region": [0.16, 0.55, 0.41, 0.68],
+      "proof": "docs/reviews/M52/references/LB-08.jpg"
+    },
+    "LB-09": {
+      "original": "中文图册 PDF 第22页（印刷页19） LB-09",
+      "sha256": "5c69ccc9cdddf031555d7962cc3593aced53078b3aba0af707a474c249329481",
+      "area": "左边正放纸托的外壁；近白处为内壁",
+      "region": [0.16, 0.55, 0.41, 0.68],
+      "proof": "docs/reviews/M52/references/LB-09.jpg"
+    },
+    "molded-gold": {
+      "original": "05 机制杯与马芬杯/05 金银色机制杯/retouch_2022101514493748.jpg",
+      "sha256": "7e04f3df3a933783f335a053b8ef2d501d4c9844f5c930c5c3e2dbe9087c1eda",
+      "area": "工厂色杯，核对外壁金属和浅色内壁",
+      "region": [0.35, 0.4, 0.7, 0.68],
+      "proof": "docs/reviews/M52/references/molded-gold.jpg"
+    },
+    "molded-silver": {
+      "original": "05 机制杯与马芬杯/05 金银色机制杯/retouch_2022101514484200.jpg",
+      "sha256": "28db94b8d62495040924ecde60f395030962b08b2719e2e64ebb2063e5dea6f8",
+      "area": "工厂色杯，核对外壁金属和浅色内壁",
+      "region": [0.35, 0.4, 0.7, 0.68],
+      "proof": "docs/reviews/M52/references/molded-silver.jpg"
+    },
+    "single-gold": {
+      "original": "E:\\1688店铺图\\卷口杯（金银）\\微信图片_20260716194845_547_98.jpg",
+      "sha256": "e721ac256e5097dd7271786b2af0efc95239eb18dfd7c22fc7caa3f453a4e58a",
+      "area": "工厂单面金圆杯：印花纸面朝外，金色朝内",
+      "region": [0.29, 0.31, 0.65, 0.43],
+      "proof": "docs/reviews/M52/references/single-gold.jpg"
+    },
+    "03-15-V02a": {
+      "original": "03 卷口杯/15 双面金圆形卷口杯/1554c887377c00a022bacdb51292170b.mp4",
+      "sha256": "4b0b64e0d94606dd1a15c8e670bd309196ea1bff7b4c9a76e6f2da5b84c49a70",
+      "area": "双面圆形卷口杯视频 V02，杯外和杯内同时可见。色名待工厂核对本图。",
+      "region": [0.34, 0.685, 0.63, 0.79],
+      "proof": "docs/reviews/M52/references/03-15-V02a.jpg",
+      "displayCrop": [0.2, 0.535, 0.8, 0.88]
     }
   },
   "defaultSurfaces": {
+    "double-sided-gold-flame-cups": {
+      "inside": "gold",
+      "outside": "gold"
+    },
+    "double-sided-gold-rectangular-rolled-rim-cups": {
+      "inside": "gold",
+      "outside": "gold"
+    },
     "double-sided-gold-round-rolled-rim-cups": {
       "inside": "gold",
       "outside": "gold"
@@ -151,23 +413,56 @@
       "inside": "gold",
       "outside": "gold"
     },
-    "double-sided-gold-rectangular-rolled-rim-cups": {
-      "inside": "gold",
-      "outside": "gold"
+    "foil-laminated-cupcake-liners": {
+      "outside": "gold",
+      "inside": "white-paper"
     },
-    "single-sided-gold-flame-cups": {
+    "gold-cake-card-strips": {
+      "outside": "white-paper",
       "inside": "gold"
     },
-    "double-sided-gold-flame-cups": {
-      "inside": "gold",
-      "outside": "gold"
+    "gold-square-dessert-trays": {
+      "outside": "gold",
+      "inside": "white-paper"
     },
-    "single-sided-gold-scalloped-rim-cups": {
+    "leaf-shaped-gold-cake-cards": {
+      "outside": "white-paper",
       "inside": "gold"
     },
     "metallic-molded-baking-cups": {
       "outside": "gold",
       "inside": "white-paper"
+    },
+    "rectangular-gold-cake-cards": {
+      "outside": "white-paper",
+      "inside": "gold"
+    },
+    "round-gold-cake-cards": {
+      "outside": "white-paper",
+      "inside": "gold"
+    },
+    "single-sided-gold-flame-cups": {
+      "inside": "gold"
+    },
+    "single-sided-gold-rectangular-rolled-rim-cups": {
+      "inside": "gold"
+    },
+    "single-sided-gold-round-rolled-rim-cups": {
+      "inside": "gold"
+    },
+    "single-sided-gold-scalloped-rim-cups": {
+      "inside": "gold"
+    },
+    "single-sided-gold-square-rolled-rim-cups": {
+      "inside": "gold"
+    },
+    "square-gold-cake-cards": {
+      "outside": "white-paper",
+      "inside": "gold"
+    },
+    "triangular-gold-cake-cards": {
+      "outside": "white-paper",
+      "inside": "gold"
     }
   }
 }

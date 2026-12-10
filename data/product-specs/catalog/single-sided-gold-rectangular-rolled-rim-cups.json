@@ -64,5 +64,10 @@
       ],
       "url": "/models/catalog/single-sided-gold-rectangular-rolled-rim-cups/80x40x40-mm.glb"
     }
-  ]
+  ],
+  "materialSource": {
+    "file": "data-import/factory-materials-2026-12-10.xlsx",
+    "productRows": [135],
+    "materialRows": [4]
+  }
 }

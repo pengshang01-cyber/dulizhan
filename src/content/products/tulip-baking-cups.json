@@ -2,7 +2,10 @@
   "sku": "TODO_SKU_TULIP_BAKING_CUPS",
   "slug": "tulip-baking-cups",
   "category": "tulip-shaped-baking-cups.json",
-  "title": { "en": "Tulip Baking Cups", "zh": "郁金香纸杯" },
+  "title": {
+    "en": "Tulip Baking Cups",
+    "zh": "郁金香纸杯"
+  },
   "summary": {
     "en": "Pointed parchment panels rise around a muffin in this tulip baking cup. Compare base size for pan fit and tip height for the appearance above the cake.",
     "zh": "郁金香纸杯以向上伸出的尖角围住玛芬。杯底用于配模孔，尖角高度决定蛋糕周围能露出多少纸边。"
@@ -19,6 +22,10 @@
     {
       "en": "Packing for 170: 200 pcs / OPP bag.",
       "zh": "170 的包装：200 只 / OPP 袋。"
+    },
+    {
+      "en": "Paper options include white, natural kraft.",
+      "zh": "可选白色、本色。"
     }
   ],
   "images": [
@@ -37,20 +44,32 @@
       }
     }
   ],
-  "material": { "en": "Silicone-coated parchment", "zh": "硅油纸" },
+  "material": {
+    "en": "Silicone-coated parchment",
+    "zh": "硅油纸"
+  },
   "gsm": 40,
   "sizes": [
     {
-      "name": { "en": "170", "zh": "170" },
+      "name": {
+        "en": "170",
+        "zh": "170"
+      },
       "baseDiameterMm": 60,
       "topDiameterMm": 100,
       "shape": "shaped",
       "lowHeightMm": 60,
       "highHeightMm": 90,
-      "material": { "en": "Silicone-coated parchment", "zh": "硅油纸" },
+      "material": {
+        "en": "Silicone-coated parchment",
+        "zh": "硅油纸"
+      },
       "packages": [
         {
-          "packaging": { "en": "200 pcs / OPP bag", "zh": "200 只 / OPP 袋" },
+          "packaging": {
+            "en": "200 pcs / OPP bag",
+            "zh": "200 只 / OPP 袋"
+          },
           "cartonLoading": {
             "en": "200 pcs × 20 packs",
             "zh": "200 只 × 20 条"
@@ -66,10 +85,16 @@
       "lowHeightMm": 40,
       "highHeightMm": 60,
       "topDiameterMm": 65,
-      "material": { "en": "Silicone-coated parchment", "zh": "硅油纸" },
+      "material": {
+        "en": "Silicone-coated parchment",
+        "zh": "硅油纸"
+      },
       "packages": [
         {
-          "packaging": { "en": "200 pcs / OPP bag", "zh": "200 只 / OPP 袋" },
+          "packaging": {
+            "en": "200 pcs / OPP bag",
+            "zh": "200 只 / OPP 袋"
+          },
           "cartonLoading": {
             "en": "200 pcs × 50 packs",
             "zh": "200 只 × 50 条"
@@ -77,7 +102,10 @@
         }
       ],
       "hasLid": false,
-      "name": { "en": "110", "zh": "110" },
+      "name": {
+        "en": "110",
+        "zh": "110"
+      },
       "paperWeight": 40
     },
     {
@@ -86,10 +114,16 @@
       "lowHeightMm": 50,
       "highHeightMm": 80,
       "topDiameterMm": 80,
-      "material": { "en": "Silicone-coated parchment", "zh": "硅油纸" },
+      "material": {
+        "en": "Silicone-coated parchment",
+        "zh": "硅油纸"
+      },
       "packages": [
         {
-          "packaging": { "en": "200 pcs / OPP bag", "zh": "200 只 / OPP 袋" },
+          "packaging": {
+            "en": "200 pcs / OPP bag",
+            "zh": "200 只 / OPP 袋"
+          },
           "cartonLoading": {
             "en": "200 pcs × 20 packs",
             "zh": "200 只 × 20 条"
@@ -100,7 +134,10 @@
           "cartonSpec": "38 × 36 × 28 cm"
         },
         {
-          "packaging": { "en": "200 pcs / OPP bag", "zh": "200 只 / OPP 袋" },
+          "packaging": {
+            "en": "200 pcs / OPP bag",
+            "zh": "200 只 / OPP 袋"
+          },
           "cartonLoading": {
             "en": "200 pcs × 15 packs",
             "zh": "200 只 × 15 条"
@@ -111,8 +148,14 @@
           "cartonSpec": "38 × 36 × 21 cm"
         },
         {
-          "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
-          "cartonLoading": { "en": "50 pcs × 60 packs", "zh": "50 只 × 60 条" },
+          "packaging": {
+            "en": "50 pcs / OPP bag",
+            "zh": "50 只 / OPP 袋"
+          },
+          "cartonLoading": {
+            "en": "50 pcs × 60 packs",
+            "zh": "50 只 × 60 条"
+          },
           "packWeight": "47 g",
           "packSize": "8 × 8 × 14 cm",
           "cartonWeight": "3.45 kg",
@@ -120,16 +163,25 @@
         }
       ],
       "hasLid": false,
-      "name": { "en": "150", "zh": "150" },
+      "name": {
+        "en": "150",
+        "zh": "150"
+      },
       "paperWeight": 40
     },
     {
       "shape": "shaped",
-      "material": { "en": "Silicone-coated parchment", "zh": "硅油纸" },
+      "material": {
+        "en": "Silicone-coated parchment",
+        "zh": "硅油纸"
+      },
       "unitWeight": "0.8 g",
       "packages": [
         {
-          "packaging": { "en": "200 pcs / OPP bag", "zh": "200 只 / OPP 袋" },
+          "packaging": {
+            "en": "200 pcs / OPP bag",
+            "zh": "200 只 / OPP 袋"
+          },
           "cartonLoading": {
             "en": "200 pcs × 20 packs",
             "zh": "200 只 × 20 条"
@@ -137,15 +189,24 @@
         }
       ],
       "hasLid": false,
-      "name": { "en": "160", "zh": "160" },
+      "name": {
+        "en": "160",
+        "zh": "160"
+      },
       "paperWeight": 40
     },
     {
       "shape": "shaped",
-      "material": { "en": "Silicone-coated parchment", "zh": "硅油纸" },
+      "material": {
+        "en": "Silicone-coated parchment",
+        "zh": "硅油纸"
+      },
       "packages": [
         {
-          "packaging": { "en": "200 pcs / OPP bag", "zh": "200 只 / OPP 袋" },
+          "packaging": {
+            "en": "200 pcs / OPP bag",
+            "zh": "200 只 / OPP 袋"
+          },
           "cartonLoading": {
             "en": "200 pcs × 20 packs",
             "zh": "200 只 × 20 条"
@@ -153,15 +214,24 @@
         }
       ],
       "hasLid": false,
-      "name": { "en": "165", "zh": "165" },
+      "name": {
+        "en": "165",
+        "zh": "165"
+      },
       "paperWeight": 40
     },
     {
       "shape": "shaped",
-      "material": { "en": "Silicone-coated parchment", "zh": "硅油纸" },
+      "material": {
+        "en": "Silicone-coated parchment",
+        "zh": "硅油纸"
+      },
       "packages": [
         {
-          "packaging": { "en": "200 pcs / OPP bag", "zh": "200 只 / OPP 袋" },
+          "packaging": {
+            "en": "200 pcs / OPP bag",
+            "zh": "200 只 / OPP 袋"
+          },
           "cartonLoading": {
             "en": "200 pcs × 20 packs",
             "zh": "200 只 × 20 条"
@@ -169,11 +239,23 @@
         }
       ],
       "hasLid": false,
-      "name": { "en": "175", "zh": "175" },
+      "name": {
+        "en": "175",
+        "zh": "175"
+      },
       "paperWeight": 40
     }
   ],
-  "colors": [],
+  "colors": [
+    {
+      "en": "White",
+      "zh": "白色"
+    },
+    {
+      "en": "Natural kraft",
+      "zh": "本色"
+    }
+  ],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
   "seoTitle": {

@@ -2,7 +2,10 @@
   "sku": "TODO_SKU_GREASEPROOF_SCALLOPED_RIM_CUPS",
   "slug": "greaseproof-scalloped-rim-cups",
   "category": "tulip-shaped-baking-cups.json",
-  "title": { "en": "Greaseproof Scalloped-Rim Cups", "zh": "防油纸花边杯" },
+  "title": {
+    "en": "Greaseproof Scalloped-Rim Cups",
+    "zh": "防油纸花边杯"
+  },
   "summary": {
     "en": "Greaseproof Scalloped-Rim Cups made from greaseproof paper.",
     "zh": "防油纸花边杯，材质为 防油纸。"
@@ -19,7 +22,10 @@
   "gsm": 80,
   "sizes": [
     {
-      "name": { "en": "50×45 mm", "zh": "50×45 mm" },
+      "name": {
+        "en": "50×45 mm",
+        "zh": "50×45 mm"
+      },
       "baseDiameterMm": 50,
       "heightMm": 45,
       "topDiameterMm": 85,
@@ -27,19 +33,42 @@
     }
   ],
   "colors": [
-    { "en": "Natural kraft", "zh": "本色", "swatch": "#be9b70" },
-    { "en": "White", "zh": "白色", "swatch": "#ffffff" },
-    { "en": "Dark brown", "zh": "深棕色", "swatch": "#4b352d" }
+    {
+      "en": "White",
+      "zh": "白色",
+      "swatch": "#ffffff"
+    },
+    {
+      "en": "Natural kraft",
+      "zh": "本色",
+      "swatch": "#be9b70"
+    },
+    {
+      "en": "Coffee",
+      "zh": "咖色"
+    }
   ],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
-  "packaging": { "en": "100 pcs/pack × 30 packs", "zh": "100 个/包 × 30 包" },
-  "seoTitle": { "en": "Greaseproof Scalloped-Rim Cups", "zh": "防油纸花边杯" },
+  "packaging": {
+    "en": "100 pcs/pack × 30 packs",
+    "zh": "100 个/包 × 30 包"
+  },
+  "seoTitle": {
+    "en": "Greaseproof Scalloped-Rim Cups",
+    "zh": "防油纸花边杯"
+  },
   "seoDescription": {
     "en": "Greaseproof Scalloped-Rim Cups made from greaseproof paper.",
     "zh": "防油纸花边杯，材质为 防油纸。"
   },
   "draft": true,
   "featured": false,
-  "order": 99
+  "order": 99,
+  "buyerPoints": [
+    {
+      "en": "Paper options include white, natural kraft, coffee.",
+      "zh": "可选白色、本色、咖色。"
+    }
+  ]
 }

@@ -7,21 +7,21 @@
     "zh": "双面金长方形卷口杯"
   },
   "summary": {
-    "en": "The long footprint suits a small loaf or bar, with a rolled rim framing the opening. Gold is visible on the inside and the outside of this rectangular cup.",
-    "zh": "双面金长方形卷口杯可盛小条蛋糕或条状点心，开口四周有卷边。杯内和杯外都能看到金色。"
+    "en": "The long base suits cake bars and small loaves. Choose gold, silver, rose gold, champagne gold or scarlet on both sides, or scarlet outside with gold inside.",
+    "zh": "长方底适合条状点心和小蛋糕。可选双面金、双面银、双面玫瑰金、双面香槟金、双面大红，或外大红、内金的红金款。"
   },
   "buyerPoints": [
     {
-      "en": "Material: Double-sided gold PET-coated paper, 110 g/m².",
-      "zh": "材料：双面金 PET 淋膜纸，110 g/m²。"
+      "en": "Metallic PET-coated paper, 110 g/m².",
+      "zh": "材料为双面金属色 PET 淋膜纸，110 g/m²。"
     },
     {
       "en": "Base length: 80 mm.",
       "zh": "底部长：80 mm。"
     },
     {
-      "en": "Colors include Gold.",
-      "zh": "颜色可选金色。"
+      "en": "Choose gold, silver, rose gold, champagne gold or scarlet on both sides, or scarlet outside with gold inside.",
+      "zh": "可选双面金、双面银、双面玫瑰金、双面香槟金、双面大红，或外大红、内金的红金款。"
     }
   ],
   "photoFirst": true,
@@ -29,24 +29,24 @@
     {
       "image": "../../assets/images/products/double-sided-gold-rectangular-rolled-rim-cups-m51-308-01.webp",
       "alt": {
-        "en": "Double-Sided Gold Rectangular Rolled-Rim Cups — gold inside and out",
-        "zh": "双面金长方形卷口杯（内外金色）产品图"
+        "en": "Double-Sided Gold Rectangular Rolled-Rim Cups — Gold on both sides",
+        "zh": "双面金长方形卷口杯产品图，双面金"
       },
       "viewId": "m43-03-11-gold"
     },
     {
       "image": "../../assets/images/products/double-sided-gold-rectangular-rolled-rim-cups-m51-308-02.webp",
       "alt": {
-        "en": "Double-Sided Gold Rectangular Rolled-Rim Cups — pale champagne",
-        "zh": "双面金长方形卷口杯（浅香槟色）产品图"
+        "en": "Double-Sided Gold Rectangular Rolled-Rim Cups — Champagne gold on both sides",
+        "zh": "双面金长方形卷口杯产品图，双面香槟金"
       },
       "viewId": "m43-03-11-champagne"
     },
     {
       "image": "../../assets/images/products/double-sided-gold-rectangular-rolled-rim-cups-m51-308-03.webp",
       "alt": {
-        "en": "Double-Sided Gold Rectangular Rolled-Rim Cups — silver",
-        "zh": "双面金长方形卷口杯（银色）产品图"
+        "en": "Double-Sided Gold Rectangular Rolled-Rim Cups — Silver on both sides",
+        "zh": "双面金长方形卷口杯产品图，双面银"
       },
       "viewId": "m43-03-11-silver"
     },
@@ -96,7 +96,10 @@
   "gsm": 110,
   "sizes": [
     {
-      "name": { "en": "80×40×40 mm", "zh": "80×40×40 mm" },
+      "name": {
+        "en": "80×40×40 mm",
+        "zh": "80×40×40 mm"
+      },
       "heightMm": 40,
       "shape": "rectangular",
       "baseLengthMm": 80,
@@ -109,8 +112,14 @@
       },
       "packages": [
         {
-          "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
-          "cartonLoading": { "en": "50 pcs × 60 packs", "zh": "50 只 × 60 条" },
+          "packaging": {
+            "en": "50 pcs / OPP bag",
+            "zh": "50 只 / OPP 袋"
+          },
+          "cartonLoading": {
+            "en": "50 pcs × 60 packs",
+            "zh": "50 只 × 60 条"
+          },
           "packSize": "11 × 6 × 20 cm",
           "cartonSpec": "57 × 37 × 42"
         }
@@ -121,10 +130,16 @@
         "baseLengthMm": 110,
         "baseWidthMm": 65,
         "heightMm": 25,
-        "material": { "en": "PET", "zh": "PET" },
+        "material": {
+          "en": "PET",
+          "zh": "PET"
+        },
         "packages": [
           {
-            "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
+            "packaging": {
+              "en": "50 pcs / OPP bag",
+              "zh": "50 只 / OPP 袋"
+            },
             "cartonLoading": {
               "en": "50 pcs × 60 packs",
               "zh": "50 只 × 60 条"
@@ -139,7 +154,32 @@
       "paperWeight": 110
     }
   ],
-  "colors": [{ "en": "Gold", "zh": "金色", "swatch": "#c6a244" }],
+  "colors": [
+    {
+      "en": "Gold on both sides",
+      "zh": "双面金"
+    },
+    {
+      "en": "Silver on both sides",
+      "zh": "双面银"
+    },
+    {
+      "en": "Rose gold on both sides",
+      "zh": "双面玫瑰金"
+    },
+    {
+      "en": "Champagne gold on both sides",
+      "zh": "双面香槟金"
+    },
+    {
+      "en": "Scarlet on both sides",
+      "zh": "双面大红"
+    },
+    {
+      "en": "Scarlet outside, gold inside",
+      "zh": "红金（外红内金）"
+    }
+  ],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
   "seoTitle": {
@@ -147,8 +187,8 @@
     "zh": "双面金长方形卷口杯｜俊焙利"
   },
   "seoDescription": {
-    "en": "The long footprint suits a small loaf or bar, with a rolled rim framing the opening. Gold is visible on the inside and the outside of this rectangular cup.",
-    "zh": "双面金长方形卷口杯可盛小条蛋糕或条状点心，开口四周有卷边。杯内和杯外都能看到金色。"
+    "en": "Rectangular rolled-rim baking cup in gold, silver, rose gold, champagne gold or scarlet on both sides, or scarlet outside with gold inside.",
+    "zh": "长方底适合条状点心和小蛋糕。可选双面金、双面银、双面玫瑰金、双面香槟金、双面大红，或外大红、内金的红金款。"
   },
   "featured": false,
   "order": 24,
@@ -158,22 +198,22 @@
       {
         "image": "../../assets/images/products/double-sided-gold-rectangular-rolled-rim-cups-m51-308-01.webp",
         "name": {
-          "en": "Gold",
-          "zh": "金色"
+          "en": "Gold on both sides",
+          "zh": "双面金"
         }
       },
       {
         "image": "../../assets/images/products/double-sided-gold-rectangular-rolled-rim-cups-m51-308-02.webp",
         "name": {
-          "en": "Champagne",
-          "zh": "香槟色"
+          "en": "Champagne gold on both sides",
+          "zh": "双面香槟金"
         }
       },
       {
         "image": "../../assets/images/products/double-sided-gold-rectangular-rolled-rim-cups-m51-308-03.webp",
         "name": {
-          "en": "Silver",
-          "zh": "银色"
+          "en": "Silver on both sides",
+          "zh": "双面银"
         }
       }
     ]

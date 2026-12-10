@@ -7,21 +7,21 @@
     "zh": "双面金正方形卷口杯"
   },
   "summary": {
-    "en": "A square base and rolled top edge frame a brownie or other square portion. Both the inside and the outside show the metallic gold finish.",
-    "zh": "双面金正方形卷口杯以方底和卷口围住布朗尼等方块点心。无论从杯内还是杯外看，都能见到金色表面。"
+    "en": "The square base and rolled rim frame a brownie or square cake. Choose gold, silver, rose gold, champagne gold or scarlet on both sides, or scarlet outside with gold inside.",
+    "zh": "方形卷口可盛布朗尼或方块蛋糕。可选双面金、双面银、双面玫瑰金、双面香槟金、双面大红，或外大红、内金的红金款。"
   },
   "buyerPoints": [
     {
-      "en": "Material: Double-sided gold PET-coated paper, 110 g/m².",
-      "zh": "材料：双面金 PET 淋膜纸，110 g/m²。"
+      "en": "Metallic PET-coated paper, 110 g/m².",
+      "zh": "材料为双面金属色 PET 淋膜纸，110 g/m²。"
     },
     {
       "en": "Base length: 65 mm.",
       "zh": "底部长：65 mm。"
     },
     {
-      "en": "Colors include Gold.",
-      "zh": "颜色可选金色。"
+      "en": "Choose gold, silver, rose gold, champagne gold or scarlet on both sides, or scarlet outside with gold inside.",
+      "zh": "可选双面金、双面银、双面玫瑰金、双面香槟金、双面大红，或外大红、内金的红金款。"
     }
   ],
   "photoFirst": true,
@@ -29,40 +29,32 @@
     {
       "image": "../../assets/images/products/double-sided-gold-square-rolled-rim-cups-m51-307-01.webp",
       "alt": {
-        "en": "Double-Sided Gold Square Rolled-Rim Cups — gold inside and out",
-        "zh": "双面金正方形卷口杯（内外金色）产品图"
+        "en": "Double-Sided Gold Square Rolled-Rim Cups — Gold on both sides",
+        "zh": "双面金正方形卷口杯产品图，双面金"
       },
       "viewId": "m43-03-07-gold"
     },
     {
-      "image": "../../assets/images/products/double-sided-gold-square-rolled-rim-cups-m51-307-02.webp",
-      "alt": {
-        "en": "Double-Sided Gold Square Rolled-Rim Cups — metallic magenta",
-        "zh": "双面金正方形卷口杯（玫红金属色）产品图"
-      },
-      "viewId": "m43-03-07-rose"
-    },
-    {
       "image": "../../assets/images/products/double-sided-gold-square-rolled-rim-cups-m51-307-03.webp",
       "alt": {
-        "en": "Double-Sided Gold Square Rolled-Rim Cups — silver",
-        "zh": "双面金正方形卷口杯（银色）产品图"
+        "en": "Double-Sided Gold Square Rolled-Rim Cups — Silver on both sides",
+        "zh": "双面金正方形卷口杯产品图，双面银"
       },
       "viewId": "m43-03-07-silver"
     },
     {
       "image": "../../assets/images/products/double-sided-gold-square-rolled-rim-cups-m51-307-04.webp",
       "alt": {
-        "en": "Double-Sided Gold Square Rolled-Rim Cups — red outside with a gold lining",
-        "zh": "双面金正方形卷口杯（红外壁金内壁）产品图"
+        "en": "Double-Sided Gold Square Rolled-Rim Cups — Scarlet outside, gold inside",
+        "zh": "双面金正方形卷口杯产品图，红金（外红内金）"
       },
       "viewId": "m43-03-07-redgold"
     },
     {
       "image": "../../assets/images/products/double-sided-gold-square-rolled-rim-cups-m51-307-05.webp",
       "alt": {
-        "en": "Double-Sided Gold Square Rolled-Rim Cups — metallic red inside and out",
-        "zh": "双面金正方形卷口杯（内外金属红）产品图"
+        "en": "Double-Sided Gold Square Rolled-Rim Cups — Scarlet on both sides",
+        "zh": "双面金正方形卷口杯产品图，双面大红"
       },
       "viewId": "m43-03-07-redfoil"
     },
@@ -104,7 +96,10 @@
   "gsm": 110,
   "sizes": [
     {
-      "name": { "en": "65×65×35 mm", "zh": "65×65×35 mm" },
+      "name": {
+        "en": "65×65×35 mm",
+        "zh": "65×65×35 mm"
+      },
       "heightMm": 35,
       "shape": "rectangular",
       "baseLengthMm": 65,
@@ -118,8 +113,14 @@
       "unitWeight": "2.5 g",
       "packages": [
         {
-          "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
-          "cartonLoading": { "en": "50 pcs × 60 packs", "zh": "50 只 × 60 条" },
+          "packaging": {
+            "en": "50 pcs / OPP bag",
+            "zh": "50 只 / OPP 袋"
+          },
+          "cartonLoading": {
+            "en": "50 pcs × 60 packs",
+            "zh": "50 只 × 60 条"
+          },
           "cartonSpec": "52 × 40 × 44"
         }
       ],
@@ -129,11 +130,17 @@
         "baseLengthMm": 88,
         "baseWidthMm": 88,
         "heightMm": 25,
-        "material": { "en": "PET", "zh": "PET" },
+        "material": {
+          "en": "PET",
+          "zh": "PET"
+        },
         "unitWeight": "3.3 g",
         "packages": [
           {
-            "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
+            "packaging": {
+              "en": "50 pcs / OPP bag",
+              "zh": "50 只 / OPP 袋"
+            },
             "cartonLoading": {
               "en": "50 pcs × 60 packs",
               "zh": "50 只 × 60 条"
@@ -145,7 +152,32 @@
       "paperWeight": 110
     }
   ],
-  "colors": [{ "en": "Gold", "zh": "金色", "swatch": "#c6a244" }],
+  "colors": [
+    {
+      "en": "Gold on both sides",
+      "zh": "双面金"
+    },
+    {
+      "en": "Silver on both sides",
+      "zh": "双面银"
+    },
+    {
+      "en": "Rose gold on both sides",
+      "zh": "双面玫瑰金"
+    },
+    {
+      "en": "Champagne gold on both sides",
+      "zh": "双面香槟金"
+    },
+    {
+      "en": "Scarlet on both sides",
+      "zh": "双面大红"
+    },
+    {
+      "en": "Scarlet outside, gold inside",
+      "zh": "红金（外红内金）"
+    }
+  ],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
   "seoTitle": {
@@ -153,8 +185,8 @@
     "zh": "双面金正方形卷口杯｜俊焙利"
   },
   "seoDescription": {
-    "en": "A square base and rolled top edge frame a brownie or other square portion. Both the inside and the outside show the metallic gold finish.",
-    "zh": "双面金正方形卷口杯以方底和卷口围住布朗尼等方块点心。无论从杯内还是杯外看，都能见到金色表面。"
+    "en": "Square rolled-rim baking cup in gold, silver, rose gold, champagne gold or scarlet on both sides, or scarlet outside with gold inside.",
+    "zh": "方形卷口可盛布朗尼或方块蛋糕。可选双面金、双面银、双面玫瑰金、双面香槟金、双面大红，或外大红、内金的红金款。"
   },
   "featured": false,
   "order": 20,
@@ -164,36 +196,29 @@
       {
         "image": "../../assets/images/products/double-sided-gold-square-rolled-rim-cups-m51-307-01.webp",
         "name": {
-          "en": "Gold",
-          "zh": "金色"
-        }
-      },
-      {
-        "image": "../../assets/images/products/double-sided-gold-square-rolled-rim-cups-m51-307-02.webp",
-        "name": {
-          "en": "Metallic rose",
-          "zh": "金属玫红"
+          "en": "Gold on both sides",
+          "zh": "双面金"
         }
       },
       {
         "image": "../../assets/images/products/double-sided-gold-square-rolled-rim-cups-m51-307-03.webp",
         "name": {
-          "en": "Silver",
-          "zh": "银色"
+          "en": "Silver on both sides",
+          "zh": "双面银"
         }
       },
       {
         "image": "../../assets/images/products/double-sided-gold-square-rolled-rim-cups-m51-307-04.webp",
         "name": {
-          "en": "Red exterior, gold interior",
-          "zh": "红外壁金内壁"
+          "en": "Scarlet outside, gold inside",
+          "zh": "红金（外红内金）"
         }
       },
       {
         "image": "../../assets/images/products/double-sided-gold-square-rolled-rim-cups-m51-307-05.webp",
         "name": {
-          "en": "Metallic red",
-          "zh": "金属红"
+          "en": "Scarlet on both sides",
+          "zh": "双面大红"
         }
       }
     ]

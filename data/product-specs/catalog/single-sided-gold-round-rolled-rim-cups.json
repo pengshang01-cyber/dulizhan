@@ -291,5 +291,10 @@
       },
       "url": "/models/catalog/single-sided-gold-round-rolled-rim-cups/50x39-mm-top-68-mm.glb"
     }
-  ]
+  ],
+  "materialSource": {
+    "file": "data-import/factory-materials-2026-12-10.xlsx",
+    "productRows": [139, 140, 141, 142, 143, 144],
+    "materialRows": [4]
+  }
 }

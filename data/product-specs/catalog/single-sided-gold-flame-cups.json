@@ -66,5 +66,10 @@
         "visiblePeaks": 4
       }
     }
-  ]
+  ],
+  "materialSource": {
+    "file": "data-import/factory-materials-2026-12-10.xlsx",
+    "productRows": [163],
+    "materialRows": [4]
+  }
 }

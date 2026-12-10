@@ -2,12 +2,18 @@
   "sku": "TODO_SKU_FOIL_STAMPED_MOLDED_BAKING_CUPS",
   "slug": "foil-stamped-molded-baking-cups",
   "category": "muffin-molded-cups.json",
-  "title": { "en": "Foil-Stamped Molded Baking Cups", "zh": "烫金机制杯" },
+  "title": {
+    "en": "Foil-Stamped Molded Baking Cups",
+    "zh": "烫金机制杯"
+  },
   "summary": {
     "en": "Foil stamping adds selected metallic details to the outside of a molded cup. Compare the artwork area on a sample with the height of the muffin you plan to display.",
     "zh": "烫金机制杯在杯身外侧以烫金细节作装饰。可用实际玛芬装样，看成品高度与杯外图案的搭配。"
   },
-  "material": { "en": "PE-coated cupstock", "zh": "PE 淋膜口杯纸" },
+  "material": {
+    "en": "PE-coated cupstock",
+    "zh": "PE 淋膜口杯纸"
+  },
   "gsm": 160,
   "buyerPoints": [
     {
@@ -21,6 +27,10 @@
     {
       "en": "Packing for Small: 50 pcs / OPP bag.",
       "zh": "小号 的包装：50 只 / OPP 袋。"
+    },
+    {
+      "en": "Gold stamping on white, coloured or printed cups",
+      "zh": "白色杯、彩色杯或印花杯上烫金"
     }
   ],
   "photoFirst": true,
@@ -55,16 +65,28 @@
       "baseDiameterMm": 50,
       "heightMm": 45,
       "topDiameterMm": 60,
-      "material": { "en": "PE-coated cupstock", "zh": "PE 淋膜口杯纸" },
+      "material": {
+        "en": "PE-coated cupstock",
+        "zh": "PE 淋膜口杯纸"
+      },
       "packages": [
         {
-          "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
-          "cartonLoading": { "en": "50 pcs × 96 packs", "zh": "50 只 × 96 条" },
+          "packaging": {
+            "en": "50 pcs / OPP bag",
+            "zh": "50 只 / OPP 袋"
+          },
+          "cartonLoading": {
+            "en": "50 pcs × 96 packs",
+            "zh": "50 只 × 96 条"
+          },
           "cartonSpec": "71 × 31 × 44"
         }
       ],
       "hasLid": false,
-      "name": { "en": "Small", "zh": "小号" },
+      "name": {
+        "en": "Small",
+        "zh": "小号"
+      },
       "paperWeight": 160
     },
     {
@@ -72,21 +94,46 @@
       "baseDiameterMm": 61,
       "heightMm": 55,
       "topDiameterMm": 70,
-      "material": { "en": "PE-coated cupstock", "zh": "PE 淋膜口杯纸" },
+      "material": {
+        "en": "PE-coated cupstock",
+        "zh": "PE 淋膜口杯纸"
+      },
       "packages": [
         {
-          "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
-          "cartonLoading": { "en": "50 pcs × 60 packs", "zh": "50 只 × 60 条" },
+          "packaging": {
+            "en": "50 pcs / OPP bag",
+            "zh": "50 只 / OPP 袋"
+          },
+          "cartonLoading": {
+            "en": "50 pcs × 60 packs",
+            "zh": "50 只 × 60 条"
+          },
           "cartonSpec": "70 × 31 × 40"
         }
       ],
       "hasLid": false,
-      "name": { "en": "Medium", "zh": "中号" },
+      "name": {
+        "en": "Medium",
+        "zh": "中号"
+      },
       "paperWeight": 160
     }
   ],
   "colors": [],
-  "patterns": [],
+  "patterns": [
+    {
+      "en": "Gold stamping on white cups",
+      "zh": "白色杯上烫金"
+    },
+    {
+      "en": "Gold stamping on coloured cups",
+      "zh": "彩色杯上烫金"
+    },
+    {
+      "en": "Gold stamping on printed cups",
+      "zh": "印花杯上烫金"
+    }
+  ],
   "customizable": "TODO_CUSTOMIZABLE",
   "seoTitle": {
     "en": "Foil-Stamped Molded Baking Cups | Junbeili",
