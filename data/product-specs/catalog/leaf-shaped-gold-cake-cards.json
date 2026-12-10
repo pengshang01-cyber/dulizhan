@@ -15,12 +15,12 @@
     "zh": "金卡纸"
   },
   "appearance": {
-    "outside": "#c6a244",
+    "outside": "#f5f5f5",
     "inside": "#c6a244",
     "finish": "foil",
     "insideMetallic": true,
-    "outsideMetallic": true,
-    "colorSource": "采用商品现有色块；没有对应色块时按表中材质示意，非印刷色号。"
+    "outsideMetallic": false,
+    "colorSource": "工厂 2026-12-10 确认里外两面。屏幕显示色参考材质库中的工厂照片。"
   },
   "variants": [
     {
@@ -53,5 +53,10 @@
       "estimated": ["底板厚暂取 0.7 mm，外形按基本轮廓示意"],
       "url": "/models/catalog/leaf-shaped-gold-cake-cards/110x75-mm.glb"
     }
-  ]
+  ],
+  "materialSource": {
+    "file": "data-import/factory-materials-2026-12-10.xlsx",
+    "productRows": [309],
+    "materialRows": [24]
+  }
 }

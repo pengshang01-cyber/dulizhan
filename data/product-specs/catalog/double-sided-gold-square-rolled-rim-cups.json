@@ -70,5 +70,10 @@
         "note": "四条平边光滑，折集中在转角，杯口有一圈卷边。"
       }
     }
-  ]
+  ],
+  "materialSource": {
+    "file": "data-import/factory-materials-2026-12-10.xlsx",
+    "productRows": [132],
+    "materialRows": [6]
+  }
 }

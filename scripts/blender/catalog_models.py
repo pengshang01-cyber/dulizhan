@@ -8,6 +8,7 @@ TEMP=ROOT/"data-import/local/series"
 TAU=2*pi
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from round_catalog_reference import PET, profile_for, appearance_for
+from materials.foil_materials import product_surface
 from folded_catalog_mesh import add_grain_uv, paper_grain, pleated_mesh
 
 def boundary(form,s,angle,rx,ry):
@@ -154,7 +155,6 @@ def srgb(value):
     return x/12.92 if x<=.04045 else ((x+.055)/1.055)**2.4
 
 def material(record,side,grain=None):
-    from materials.foil_materials import product_surface
     app=record["appearance"]
     raw=app[side].lstrip("#")
     rgba=[srgb(int(raw[i:i+2],16)) for i in (0,2,4)]+[1]
@@ -182,9 +182,9 @@ def material(record,side,grain=None):
         mat.node_tree.links.new(texture.outputs["Color"],normal.inputs["Color"])
         mat.node_tree.links.new(normal.outputs["Normal"],bs.inputs["Normal"])
         mat.use_backface_culling=True
-    foil_surface = product_surface(record["slug"], side)
-    if foil_surface is not None:
-        colour, metallic, roughness = foil_surface
+    surface = product_surface(record["slug"], side)
+    if surface is not None:
+        colour, metallic, roughness = surface
         bs.inputs["Base Color"].default_value = colour
         bs.inputs["Metallic"].default_value = metallic
         bs.inputs["Roughness"].default_value = roughness
@@ -277,7 +277,4 @@ def build():
     print("M31 Blender exports:",len(audit))
 if __name__=="__main__":
     sys.path.insert(0,str(ROOT/"scripts/models"))
-    if not os.environ.get("M311_SELECTED_ROWS") and os.environ.get("M311_PLEATS_ONLY")!="1":
-        from catalog_prepare import prepare
-        prepare()
     build()

@@ -2,7 +2,10 @@
   "sku": "TODO_SKU_LEAF_SHAPED_GOLD_CAKE_CARDS",
   "slug": "leaf-shaped-gold-cake-cards",
   "category": "cake-boards.json",
-  "title": { "en": "Leaf-Shaped Gold Cake Cards", "zh": "树叶形金卡垫" },
+  "title": {
+    "en": "Leaf-Shaped Gold Cake Cards",
+    "zh": "树叶形金卡垫"
+  },
   "summary": {
     "en": "The pointed ends of a leaf-shaped gold card form a visible outline beneath a small dessert. Check the dessert against the usable middle of the leaf as well as the card's overall length.",
     "zh": "树叶形金卡垫的两端收尖，可在小甜点下面露出叶形边缘。选尺寸时既看总长，也要看中部能托住点心的宽度。"
@@ -19,6 +22,10 @@
     {
       "en": "Colors include Gold.",
       "zh": "颜色可选金色。"
+    },
+    {
+      "en": "The top is gold and the reverse is white.",
+      "zh": "正面金色，背面白色。"
     }
   ],
   "images": [
@@ -54,11 +61,17 @@
       "scene": "display"
     }
   ],
-  "material": { "en": "Gold card", "zh": "金卡纸" },
+  "material": {
+    "en": "Gold card",
+    "zh": "金卡纸"
+  },
   "gsm": 700,
   "sizes": [
     {
-      "name": { "en": "110×75 mm", "zh": "110×75 mm" },
+      "name": {
+        "en": "110×75 mm",
+        "zh": "110×75 mm"
+      },
       "shape": "sheet",
       "length": 110,
       "width": 75,
@@ -66,10 +79,19 @@
       "widthUnit": "mm"
     }
   ],
-  "colors": [{ "en": "Gold", "zh": "金色", "swatch": "#c6a244" }],
+  "colors": [
+    {
+      "en": "Gold",
+      "zh": "金色",
+      "swatch": "#c6a244"
+    }
+  ],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
-  "packaging": { "en": "5,000 pcs/carton", "zh": "5,000 个/箱" },
+  "packaging": {
+    "en": "5,000 pcs/carton",
+    "zh": "5,000 个/箱"
+  },
   "seoTitle": {
     "en": "Leaf-Shaped Gold Cake Cards | Junbeili",
     "zh": "树叶形金卡垫｜俊焙利"

@@ -7,8 +7,8 @@
     "zh": "单面金圆形卷口杯"
   },
   "summary": {
-    "en": "The gold lining catches light around a round dessert, with the selected paper colour or design visible on the outside. Choose the cup size and outer finish together when requesting samples.",
-    "zh": "单面金圆杯的金色内壁围在糕点四周，外壁可呈现所选颜色或图案。索样时把杯体规格和外壁要求分别写清楚。"
+    "en": "The gold lining catches light around a round dessert, with the selected paper colour or design visible on the outside. Choose the cup size and outer finish together when requesting samples. A custom rose-gold lining is also available. Please ask for a quote.",
+    "zh": "单面金圆杯的金色内壁围在糕点四周，外壁可呈现所选颜色或图案。索样时把杯体规格和外壁要求分别写清楚。内壁也可定制玫瑰金，请询价。"
   },
   "buyerPoints": [
     {
@@ -72,7 +72,10 @@
   "gsm": 110,
   "sizes": [
     {
-      "name": { "en": "3830", "zh": "3830" },
+      "name": {
+        "en": "3830",
+        "zh": "3830"
+      },
       "baseDiameterMm": 38,
       "heightMm": 30,
       "topDiameterMm": 50,
@@ -84,7 +87,10 @@
       "unitWeight": "0.8 g",
       "packages": [
         {
-          "packaging": { "en": "100 pcs / OPP bag", "zh": "100 只 / OPP 袋" },
+          "packaging": {
+            "en": "100 pcs / OPP bag",
+            "zh": "100 只 / OPP 袋"
+          },
           "cartonLoading": {
             "en": "100 pcs × 30 packs",
             "zh": "100 只 × 30 条"
@@ -99,7 +105,10 @@
       "paperWeight": 110
     },
     {
-      "name": { "en": "4435", "zh": "4435" },
+      "name": {
+        "en": "4435",
+        "zh": "4435"
+      },
       "baseDiameterMm": 44,
       "heightMm": 35,
       "topDiameterMm": 58,
@@ -111,7 +120,10 @@
       "unitWeight": "1.2 g",
       "packages": [
         {
-          "packaging": { "en": "100 pcs / OPP bag", "zh": "100 只 / OPP 袋" },
+          "packaging": {
+            "en": "100 pcs / OPP bag",
+            "zh": "100 只 / OPP 袋"
+          },
           "cartonLoading": {
             "en": "100 pcs × 30 packs",
             "zh": "100 只 × 30 条"
@@ -126,7 +138,10 @@
       "paperWeight": 110
     },
     {
-      "name": { "en": "5039", "zh": "5039" },
+      "name": {
+        "en": "5039",
+        "zh": "5039"
+      },
       "baseDiameterMm": 50,
       "heightMm": 39,
       "topDiameterMm": 68,
@@ -138,8 +153,14 @@
       "unitWeight": "1.5 g",
       "packages": [
         {
-          "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
-          "cartonLoading": { "en": "50 pcs × 60 packs", "zh": "50 只 × 60 条" },
+          "packaging": {
+            "en": "50 pcs / OPP bag",
+            "zh": "50 只 / OPP 袋"
+          },
+          "cartonLoading": {
+            "en": "50 pcs × 60 packs",
+            "zh": "50 只 × 60 条"
+          },
           "packWeight": "89.5 g",
           "packSize": "7 × 7 × 16 cm",
           "cartonWeight": "6.1 kg",
@@ -150,7 +171,10 @@
       "paperWeight": 110
     },
     {
-      "name": { "en": "6040", "zh": "6040" },
+      "name": {
+        "en": "6040",
+        "zh": "6040"
+      },
       "baseDiameterMm": 60,
       "heightMm": 40,
       "topDiameterMm": 80,
@@ -162,8 +186,14 @@
       "unitWeight": "1.9 g",
       "packages": [
         {
-          "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
-          "cartonLoading": { "en": "50 pcs × 60 packs", "zh": "50 只 × 60 条" },
+          "packaging": {
+            "en": "50 pcs / OPP bag",
+            "zh": "50 只 / OPP 袋"
+          },
+          "cartonLoading": {
+            "en": "50 pcs × 60 packs",
+            "zh": "50 只 × 60 条"
+          },
           "packWeight": "102 g",
           "packSize": "8 × 8 × 16 cm",
           "cartonWeight": "6.8 kg",
@@ -174,14 +204,20 @@
       "paperWeight": 110
     },
     {
-      "name": { "en": "44×35 mm · top Ø 58 mm", "zh": "44×35 mm · 口径 58 mm" },
+      "name": {
+        "en": "44×35 mm · top Ø 58 mm",
+        "zh": "44×35 mm · 口径 58 mm"
+      },
       "baseDiameterMm": 44,
       "heightMm": 35,
       "topDiameterMm": 58,
       "shape": "round"
     },
     {
-      "name": { "en": "50×39 mm · top Ø 68 mm", "zh": "50×39 mm · 口径 68 mm" },
+      "name": {
+        "en": "50×39 mm · top Ø 68 mm",
+        "zh": "50×39 mm · 口径 68 mm"
+      },
       "baseDiameterMm": 50,
       "heightMm": 39,
       "topDiameterMm": 68,
@@ -189,18 +225,66 @@
     }
   ],
   "colors": [
-    { "en": "Gold interior", "zh": "金色内壁", "swatch": "#c6a244" },
-    { "en": "White exterior", "zh": "白色外壁", "swatch": "#ffffff" },
-    { "en": "Red exterior", "zh": "红色外壁", "swatch": "#c33938" },
-    { "en": "Pink exterior", "zh": "粉色外壁", "swatch": "#d591a8" },
-    { "en": "Brown exterior", "zh": "棕色外壁", "swatch": "#78584b" },
-    { "en": "Mint green exterior", "zh": "薄荷绿外壁", "swatch": "#71b9a6" },
-    { "en": "Blue exterior", "zh": "蓝色外壁", "swatch": "#438eae" },
-    { "en": "Lavender exterior", "zh": "浅紫色外壁", "swatch": "#b5a1cb" },
-    { "en": "Turquoise exterior", "zh": "蓝绿色外壁", "swatch": "#4fb5b7" },
-    { "en": "Purple exterior", "zh": "紫色外壁", "swatch": "#8d5eaa" },
-    { "en": "Deep blue exterior", "zh": "深蓝色外壁", "swatch": "#285797" },
-    { "en": "Green exterior", "zh": "绿色外壁", "swatch": "#6a9a4b" }
+    {
+      "en": "Gold interior",
+      "zh": "金色内壁",
+      "swatch": "#c6a244"
+    },
+    {
+      "en": "White exterior",
+      "zh": "白色外壁",
+      "swatch": "#ffffff"
+    },
+    {
+      "en": "Red exterior",
+      "zh": "红色外壁",
+      "swatch": "#c33938"
+    },
+    {
+      "en": "Pink exterior",
+      "zh": "粉色外壁",
+      "swatch": "#d591a8"
+    },
+    {
+      "en": "Brown exterior",
+      "zh": "棕色外壁",
+      "swatch": "#78584b"
+    },
+    {
+      "en": "Mint green exterior",
+      "zh": "薄荷绿外壁",
+      "swatch": "#71b9a6"
+    },
+    {
+      "en": "Blue exterior",
+      "zh": "蓝色外壁",
+      "swatch": "#438eae"
+    },
+    {
+      "en": "Lavender exterior",
+      "zh": "浅紫色外壁",
+      "swatch": "#b5a1cb"
+    },
+    {
+      "en": "Turquoise exterior",
+      "zh": "蓝绿色外壁",
+      "swatch": "#4fb5b7"
+    },
+    {
+      "en": "Purple exterior",
+      "zh": "紫色外壁",
+      "swatch": "#8d5eaa"
+    },
+    {
+      "en": "Deep blue exterior",
+      "zh": "深蓝色外壁",
+      "swatch": "#285797"
+    },
+    {
+      "en": "Green exterior",
+      "zh": "绿色外壁",
+      "swatch": "#6a9a4b"
+    }
   ],
   "patterns": [],
   "customizable": true,
@@ -223,35 +307,59 @@
     "printable": true,
     "styles": [
       {
-        "name": { "en": "Red exterior", "zh": "红色外壁" },
+        "name": {
+          "en": "Red exterior",
+          "zh": "红色外壁"
+        },
         "image": "../../assets/images/products/single-sided-gold-round-rolled-rim-cups-redgold-m46-light.webp"
       },
       {
-        "name": { "en": "Pastel floral exterior", "zh": "浅底花卉外壁" },
+        "name": {
+          "en": "Pastel floral exterior",
+          "zh": "浅底花卉外壁"
+        },
         "image": "../../assets/images/products/single-sided-gold-round-rolled-rim-cups-floralgold-m46-light.webp"
       },
       {
-        "name": { "en": "Small flowers on pale yellow", "zh": "淡黄碎花" },
+        "name": {
+          "en": "Small flowers on pale yellow",
+          "zh": "淡黄碎花"
+        },
         "image": "../../assets/images/products/single-sided-gold-round-rolled-rim-cups-style-p485.webp"
       },
       {
-        "name": { "en": "Orange and brown waves", "zh": "橙棕波纹" },
+        "name": {
+          "en": "Orange and brown waves",
+          "zh": "橙棕波纹"
+        },
         "image": "../../assets/images/products/single-sided-gold-round-rolled-rim-cups-style-p498.webp"
       },
       {
-        "name": { "en": "Floral patchwork", "zh": "彩花拼块" },
+        "name": {
+          "en": "Floral patchwork",
+          "zh": "彩花拼块"
+        },
         "image": "../../assets/images/products/single-sided-gold-round-rolled-rim-cups-style-p499.webp"
       },
       {
-        "name": { "en": "Pink stripes and gold hearts", "zh": "粉条金心" },
+        "name": {
+          "en": "Pink stripes and gold hearts",
+          "zh": "粉条金心"
+        },
         "image": "../../assets/images/products/single-sided-gold-round-rolled-rim-cups-style-p501.webp"
       },
       {
-        "name": { "en": "Multicolored diamonds", "zh": "彩色菱形" },
+        "name": {
+          "en": "Multicolored diamonds",
+          "zh": "彩色菱形"
+        },
         "image": "../../assets/images/products/single-sided-gold-round-rolled-rim-cups-style-p511.webp"
       },
       {
-        "name": { "en": "Lilac geometric print", "zh": "浅紫几何纹" },
+        "name": {
+          "en": "Lilac geometric print",
+          "zh": "浅紫几何纹"
+        },
         "image": "../../assets/images/products/single-sided-gold-round-rolled-rim-cups-style-p515.webp"
       }
     ]

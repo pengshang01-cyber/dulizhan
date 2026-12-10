@@ -2,12 +2,18 @@
   "sku": "TODO_SKU_RAISED_MOLDED_BAKING_CUPS",
   "slug": "raised-molded-baking-cups",
   "category": "muffin-molded-cups.json",
-  "title": { "en": "Raised-Profile Molded Baking Cups", "zh": "立体机制杯" },
+  "title": {
+    "en": "Raised-Profile Molded Baking Cups",
+    "zh": "立体机制杯"
+  },
   "summary": {
     "en": "Raised-Profile Molded Baking Cups made from PE-coated cupstock.",
     "zh": "立体机制杯，材质为 PE 淋膜口杯纸。"
   },
-  "material": { "en": "PE-coated cupstock", "zh": "PE 淋膜口杯纸" },
+  "material": {
+    "en": "PE-coated cupstock",
+    "zh": "PE 淋膜口杯纸"
+  },
   "gsm": 160,
   "photoFirst": true,
   "images": [
@@ -29,7 +35,9 @@
       "viewId": "m43-05-09-pinkhearts",
       "patternExample": true
     },
-    { "image": "../../assets/images/categories/muffin-cups-placeholder.png" }
+    {
+      "image": "../../assets/images/categories/muffin-cups-placeholder.png"
+    }
   ],
   "sizes": [
     {
@@ -37,16 +45,28 @@
       "baseDiameterMm": 50,
       "heightMm": 45,
       "topDiameterMm": 60,
-      "material": { "en": "PE-coated cupstock", "zh": "PE 淋膜口杯纸" },
+      "material": {
+        "en": "PE-coated cupstock",
+        "zh": "PE 淋膜口杯纸"
+      },
       "packages": [
         {
-          "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
-          "cartonLoading": { "en": "50 pcs × 96 packs", "zh": "50 只 × 96 条" },
+          "packaging": {
+            "en": "50 pcs / OPP bag",
+            "zh": "50 只 / OPP 袋"
+          },
+          "cartonLoading": {
+            "en": "50 pcs × 96 packs",
+            "zh": "50 只 × 96 条"
+          },
           "cartonSpec": "60 × 37 × 58"
         }
       ],
       "hasLid": false,
-      "name": { "en": "Small", "zh": "小号" },
+      "name": {
+        "en": "Small",
+        "zh": "小号"
+      },
       "paperWeight": 160
     },
     {
@@ -54,22 +74,51 @@
       "baseDiameterMm": 61,
       "heightMm": 55,
       "topDiameterMm": 70,
-      "material": { "en": "PE-coated cupstock", "zh": "PE 淋膜口杯纸" },
+      "material": {
+        "en": "PE-coated cupstock",
+        "zh": "PE 淋膜口杯纸"
+      },
       "packages": [
         {
-          "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
-          "cartonLoading": { "en": "50 pcs × 60 packs", "zh": "50 只 × 60 条" }
+          "packaging": {
+            "en": "50 pcs / OPP bag",
+            "zh": "50 只 / OPP 袋"
+          },
+          "cartonLoading": {
+            "en": "50 pcs × 60 packs",
+            "zh": "50 只 × 60 条"
+          }
         }
       ],
       "hasLid": false,
-      "name": { "en": "Medium", "zh": "中号" },
+      "name": {
+        "en": "Medium",
+        "zh": "中号"
+      },
       "paperWeight": 160
     }
   ],
-  "colors": [],
-  "patterns": [],
+  "colors": [
+    {
+      "en": "White",
+      "zh": "白色"
+    },
+    {
+      "en": "Natural kraft",
+      "zh": "本色"
+    }
+  ],
+  "patterns": [
+    {
+      "en": "Printed designs",
+      "zh": "印花"
+    }
+  ],
   "customizable": "TODO_CUSTOMIZABLE",
-  "seoTitle": { "en": "Raised-Profile Molded Baking Cups", "zh": "立体机制杯" },
+  "seoTitle": {
+    "en": "Raised-Profile Molded Baking Cups",
+    "zh": "立体机制杯"
+  },
   "seoDescription": {
     "en": "Raised-Profile Molded Baking Cups made from PE-coated cupstock.",
     "zh": "立体机制杯，材质为 PE 淋膜口杯纸。"
@@ -124,5 +173,11 @@
         }
       }
     ]
-  }
+  },
+  "buyerPoints": [
+    {
+      "en": "Paper options include white, natural kraft and printed designs.",
+      "zh": "可选白色、本色和印花。"
+    }
+  ]
 }

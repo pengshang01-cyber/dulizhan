@@ -2,7 +2,10 @@
   "sku": "TODO_SKU_GREASEPROOF_MUFFIN_CUPS",
   "slug": "greaseproof-muffin-cups",
   "category": "muffin-molded-cups.json",
-  "title": { "en": "Greaseproof Muffin Cups", "zh": "防油纸玛芬翻边杯" },
+  "title": {
+    "en": "Greaseproof Muffin Cups",
+    "zh": "防油纸玛芬翻边杯"
+  },
   "summary": {
     "en": "The turned edge frames a muffin in this greaseproof-paper cup. Check the height of the formed cup as well as its base when selecting a display box.",
     "zh": "防油纸玛芬翻边杯用翻起的杯边围住单只玛芬。选盒时可同时核对成形杯高和杯底尺寸。"
@@ -17,8 +20,8 @@
       "zh": "底径：50 mm。"
     },
     {
-      "en": "Colors include Natural kraft, White, Dark brown.",
-      "zh": "颜色可选本色、白色、深棕色。"
+      "en": "Paper options include white, natural kraft, coffee.",
+      "zh": "可选白色、本色、咖色。"
     }
   ],
   "images": [
@@ -44,7 +47,10 @@
   "gsm": 80,
   "sizes": [
     {
-      "name": { "en": "50×40 mm", "zh": "50×40 mm" },
+      "name": {
+        "en": "50×40 mm",
+        "zh": "50×40 mm"
+      },
       "baseDiameterMm": 50,
       "heightMm": 40,
       "topDiameterMm": 90,
@@ -52,13 +58,27 @@
     }
   ],
   "colors": [
-    { "en": "Natural kraft", "zh": "本色", "swatch": "#be9b70" },
-    { "en": "White", "zh": "白色", "swatch": "#ffffff" },
-    { "en": "Dark brown", "zh": "深棕色", "swatch": "#4b352d" }
+    {
+      "en": "White",
+      "zh": "白色",
+      "swatch": "#ffffff"
+    },
+    {
+      "en": "Natural kraft",
+      "zh": "本色",
+      "swatch": "#be9b70"
+    },
+    {
+      "en": "Coffee",
+      "zh": "咖色"
+    }
   ],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
-  "packaging": { "en": "100 pcs/pack × 30 packs", "zh": "100 个/包 × 30 包" },
+  "packaging": {
+    "en": "100 pcs/pack × 30 packs",
+    "zh": "100 个/包 × 30 包"
+  },
   "seoTitle": {
     "en": "Greaseproof Muffin Cups | Junbeili",
     "zh": "防油纸玛芬翻边杯｜俊焙利"

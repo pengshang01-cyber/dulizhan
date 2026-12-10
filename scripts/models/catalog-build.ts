@@ -3,42 +3,92 @@ import { existsSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { spawnSync } from "node:child_process";
-import { format } from "prettier";
-import { applyConfirmed } from "./confirmed-materials.ts";
+
+import { loadMaterials, currentName, sizeKey } from "../materials/source.ts";
 import { compressModel } from "../blender/compress.ts";
 const root = fileURLToPath(new URL("../../", import.meta.url)),
   work = join(root, "data-import/local/series");
 const args = process.argv.slice(2);
 const rowsArg = args.find((arg) => /^--rows=\d+(,\d+)*$/.test(arg));
 const pleatsOnly = args.includes("--pleats");
-if (args.length && !(args.length === 1 && (rowsArg || pleatsOnly)))
-  throw Error("请选择 --rows=行号,行号 或 --pleats。");
+const checkSource = args.includes("--check-source");
+if (
+  args.length &&
+  !(args.length === 1 && (rowsArg || pleatsOnly || checkSource))
+)
+  throw Error("请选择 --rows=行号,行号 、--pleats 或 --check-source。");
 const rows = rowsArg
   ? new Set(rowsArg.slice("--rows=".length).split(",").map(Number))
   : undefined;
-const subset = !!rows || pleatsOnly;
+
 await mkdir(work, { recursive: true });
-if (!subset)
-  await writeFile(
-    join(work, "catalog-rows.json"),
-    JSON.stringify(await applyConfirmed(root)),
-  );
-if (subset) {
-  const catalog = join(root, "data/product-specs/catalog");
+// Always start with the reviewed geometry. Generating models must not reimport or publish old product descriptions.
+const { book, source } = await loadMaterials(root);
+{
+  const dir = join(root, "data/product-specs/catalog");
+  type Record = {
+    slug: string;
+    product: { zh: string };
+    variants: {
+      row: number;
+      label: { zh: string };
+      pleatPlan?: object;
+      photoModel?: object;
+    }[];
+  };
   const index = await Promise.all(
-    (await readdir(catalog))
-      .filter((file) => file.endsWith(".json"))
+    (await readdir(dir))
+      .filter((f) => f.endsWith(".json"))
       .sort()
       .map(
-        async (file) =>
-          JSON.parse(await readFile(join(catalog, file), "utf8")) as {
-            variants: {
-              row: number;
-              pleatPlan?: object;
-              photoModel?: object;
-            }[];
-          },
+        async (f) => JSON.parse(await readFile(join(dir, f), "utf8")) as Record,
       ),
+  );
+  const evidence = [];
+  for (const product of index) {
+    const group = book.specs.filter(
+      (r) =>
+        currentName(r.name) === product.product.zh ||
+        currentName(r.name) === currentName(product.product.zh),
+    );
+    for (const v of product.variants) {
+      if ((rows && !rows.has(v.row)) || (pleatsOnly && !v.pleatPlan)) continue;
+      const hits = group.filter(
+        (r) => sizeKey(r.size || r.dimensions) === sizeKey(v.label.zh),
+      );
+      const r =
+        hits.length === 1
+          ? hits[0]
+          : (hits.find((r) => r.row === v.row) ??
+            group.find(
+              (r) =>
+                r.row === v.row &&
+                (!r.size ||
+                  (/展开/.test(v.label.zh) &&
+                    r.size === v.label.zh.replace(" 展开规格", ""))),
+            ));
+      const material = book.materials.find((m) => m.name === r?.material);
+      if (!r || !material)
+        throw Error(
+          "请先核对产品和材料，再做模型：" +
+            product.product.zh +
+            " " +
+            v.label.zh,
+        );
+      const palette = book.colours.filter((c) => c.material === r.material);
+      evidence.push({
+        product: product.slug,
+        variant: v.label.zh,
+        source: source.file,
+        spec: r,
+        material,
+        palette,
+      });
+    }
+  }
+  await writeFile(
+    join(work, "model-material-evidence.json"),
+    JSON.stringify(evidence, null, 2),
   );
   const covered = new Set(
     index.flatMap((p) =>
@@ -48,6 +98,10 @@ if (subset) {
   if (!covered.size || (rows && [...rows].some((row) => !covered.has(row))))
     throw Error("请先按本轮褶数生成所选规格的数据，再生成模型。");
   await writeFile(join(work, "m31-index.json"), JSON.stringify(index));
+}
+if (checkSource) {
+  console.log("建模用的产品行和材料已逐条核对。");
+  process.exit(0);
 }
 let exe = process.env.BLENDER_PATH;
 if (!exe && process.platform === "win32") {
@@ -110,17 +164,6 @@ const records = JSON.parse(
 let count = 0,
   bytes = 0;
 for (const p of records) {
-  if (!subset)
-    for (const path of [
-      join(root, "data/product-specs/catalog", p.slug + ".json"),
-      join(root, "data/product-specs", p.slug + ".json"),
-    ]) {
-      if (existsSync(path))
-        await writeFile(
-          path,
-          await format(await readFile(path, "utf8"), { filepath: path }),
-        );
-    }
   for (const v of p.variants) {
     if (
       (rows && !rows.has(v.row)) ||

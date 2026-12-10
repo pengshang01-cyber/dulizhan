@@ -155,7 +155,15 @@ describe("工厂逐规格确认表", () => {
   });
   it("表上的材料和克重逐项一致，空白不会变成范围", async () => {
     const byRow = new Map((await factoryRows(".")).map((r) => [r.row, r]));
-    expect([...byRow.values()].filter((r) => !r.weightCell)).toHaveLength(23);
+    const newlyConfirmed = [...byRow.values()].filter((r) =>
+      ["八角纸碗", "烧烤纸盘", "船形纸盒", "纸质戚风蛋糕模"].includes(r.name),
+    );
+    expect(newlyConfirmed).toHaveLength(23);
+    expect(
+      newlyConfirmed.every(
+        (r) => r.grade === 280 && r.material.zh === "PE 淋膜纸",
+      ),
+    ).toBe(true);
     for (const d of docs) {
       const p = JSON.parse(
         readFileSync("src/content/products/" + d.slug + ".json", "utf8"),

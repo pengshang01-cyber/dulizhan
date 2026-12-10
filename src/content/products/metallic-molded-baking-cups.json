@@ -22,6 +22,10 @@
     {
       "en": "Colors include Gold, Silver.",
       "zh": "颜色可选金、银。"
+    },
+    {
+      "en": "The outside is gold or silver. The inside is white.",
+      "zh": "外面可选金色或银色，里面是白色。"
     }
   ],
   "images": [
@@ -36,14 +40,14 @@
       "image": "../../assets/images/products/metallic-molded-baking-cups-01.webp",
       "alt": {
         "en": "Metallic Molded Baking Cups — gold exterior with a pale lining",
-        "zh": "金银烫金机制杯，金色外壁与浅色内壁"
+        "zh": "金银色机制杯，金色外壁与白色内壁"
       }
     },
     {
       "image": "../../assets/images/products/metallic-molded-baking-cups-02.webp",
       "alt": {
         "en": "Metallic Molded Baking Cups — silver exterior with a pale lining",
-        "zh": "金银烫金机制杯，银色外壁与浅色内壁"
+        "zh": "金银色机制杯，银色外壁与白色内壁"
       }
     }
   ],

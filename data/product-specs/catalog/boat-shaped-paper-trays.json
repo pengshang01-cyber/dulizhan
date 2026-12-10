@@ -39,7 +39,7 @@
         "height": 19.0
       },
       "dimensionsText": "底长73 底宽47 口长100 口宽75 高19",
-      "grammageGsm": null,
+      "grammageGsm": 280,
       "thickness": null,
       "form": "boat",
       "style": "smooth",
@@ -77,7 +77,7 @@
         "height": 23.0
       },
       "dimensionsText": "底长85 底宽52 口长130 口宽85 高23",
-      "grammageGsm": null,
+      "grammageGsm": 280,
       "thickness": null,
       "form": "boat",
       "style": "smooth",
@@ -115,7 +115,7 @@
         "height": 25.0
       },
       "dimensionsText": "底长100 底宽61 口长150 口宽100 高25",
-      "grammageGsm": null,
+      "grammageGsm": 280,
       "thickness": null,
       "form": "boat",
       "style": "smooth",
@@ -153,7 +153,7 @@
         "height": 30.0
       },
       "dimensionsText": "底长138 底宽88 口长155 口宽105 高30",
-      "grammageGsm": null,
+      "grammageGsm": 280,
       "thickness": null,
       "form": "boat",
       "style": "smooth",
@@ -191,7 +191,7 @@
         "height": 35.0
       },
       "dimensionsText": "底长138 底宽88 口长205 口宽125 高35",
-      "grammageGsm": null,
+      "grammageGsm": 280,
       "thickness": null,
       "form": "boat",
       "style": "smooth",
@@ -229,7 +229,7 @@
         "height": 50.0
       },
       "dimensionsText": "底长168 底宽95 口长225 口宽135 高50",
-      "grammageGsm": null,
+      "grammageGsm": 280,
       "thickness": null,
       "form": "boat",
       "style": "smooth",
@@ -251,5 +251,10 @@
       ],
       "url": "/models/catalog/boat-shaped-paper-trays/no-6.glb"
     }
-  ]
+  ],
+  "materialSource": {
+    "file": "data-import/factory-materials-2026-12-10.xlsx",
+    "productRows": [343, 344, 345, 346, 347, 348],
+    "materialRows": [17]
+  }
 }

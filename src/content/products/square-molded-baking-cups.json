@@ -2,7 +2,10 @@
   "sku": "TODO_SKU_SQUARE_MOLDED_BAKING_CUPS",
   "slug": "square-molded-baking-cups",
   "category": "muffin-molded-cups.json",
-  "title": { "en": "Square Molded Baking Cups", "zh": "正方机制杯" },
+  "title": {
+    "en": "Square Molded Baking Cups",
+    "zh": "正方机制杯"
+  },
   "summary": {
     "en": "This molded cup gives a square cake portion its own paper container. Measure both the portion and the spacing of the tray pockets before choosing the size.",
     "zh": "正方机制杯可作为单份方块糕点的纸容器。选型时可一起核对点心宽度和陈列盘每个格位的大小。"
@@ -19,6 +22,10 @@
     {
       "en": "Packing for 48×48×49 mm: 100 pcs / OPP bag.",
       "zh": "48×48×49 mm 的包装：100 只 / OPP 袋。"
+    },
+    {
+      "en": "Paper options include white, natural kraft and printed designs.",
+      "zh": "可选白色、本色和印花。"
     }
   ],
   "photoFirst": true,
@@ -47,11 +54,17 @@
       }
     }
   ],
-  "material": { "en": "PE-coated cupstock", "zh": "PE 淋膜口杯纸" },
+  "material": {
+    "en": "PE-coated cupstock",
+    "zh": "PE 淋膜口杯纸"
+  },
   "gsm": 260,
   "sizes": [
     {
-      "name": { "en": "48×48×49 mm", "zh": "48×48×49 mm" },
+      "name": {
+        "en": "48×48×49 mm",
+        "zh": "48×48×49 mm"
+      },
       "heightMm": 49,
       "shape": "rectangular",
       "length": 48,
@@ -60,7 +73,10 @@
       "widthUnit": "mm",
       "packages": [
         {
-          "packaging": { "en": "100 pcs / OPP bag", "zh": "100 只 / OPP 袋" },
+          "packaging": {
+            "en": "100 pcs / OPP bag",
+            "zh": "100 只 / OPP 袋"
+          },
           "cartonLoading": {
             "en": "100 pcs × 50 packs",
             "zh": "100 只 × 50 条"
@@ -73,8 +89,22 @@
       ]
     }
   ],
-  "colors": [],
-  "patterns": [],
+  "colors": [
+    {
+      "en": "White",
+      "zh": "白色"
+    },
+    {
+      "en": "Natural kraft",
+      "zh": "本色"
+    }
+  ],
+  "patterns": [
+    {
+      "en": "Printed designs",
+      "zh": "印花"
+    }
+  ],
   "customizable": "TODO_CUSTOMIZABLE",
   "seoTitle": {
     "en": "Square Molded Baking Cups | Junbeili",

@@ -13,6 +13,7 @@ import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { parseProductTechnicalSpec } from "../../src/lib/product-technical-schema.ts";
 import { compressModel } from "./compress.ts";
+import { loadMaterials, currentName } from "../materials/source.ts";
 
 const root = fileURLToPath(new URL("../../", import.meta.url));
 const work = join(root, ".astro", "model-studio-blender");
@@ -59,6 +60,37 @@ async function blenderExecutable() {
 await mkdir(work, { recursive: true });
 const config = join(work, "settings");
 await mkdir(config, { recursive: true });
+const { book, source } = await loadMaterials(root);
+const basis = [];
+for (const name of (await readdir(input)).filter(
+  (p) =>
+    p.endsWith(".json") &&
+    p !== "schema.json" &&
+    (!only || p === only + ".json"),
+)) {
+  const product = JSON.parse(
+    await readFile(join(root, "src/content/products", name), "utf8"),
+  ) as { title: { zh: string } };
+  const rows = book.specs.filter(
+    (r) => currentName(r.name) === product.title.zh,
+  );
+  if (!rows.length) throw Error("请先在材料表找到 " + product.title.zh);
+  for (const spec of rows) {
+    const material = book.materials.find((m) => m.name === spec.material);
+    if (!material) throw Error("材料库缺少 " + spec.material);
+    basis.push({
+      product: name,
+      source: source.file,
+      spec,
+      material,
+      colours: book.colours.filter((c) => c.material === spec.material),
+    });
+  }
+}
+await writeFile(
+  join(work, "material-evidence.json"),
+  JSON.stringify(basis, null, 2),
+);
 const executable = await blenderExecutable();
 const env = {
   ...process.env,

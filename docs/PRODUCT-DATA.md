@@ -1,5 +1,7 @@
 # 产品标准资料
 
+从 2026-12-10 起，材料、克重、尺寸、颜色统一查《材料与产品关联表》。运行 `npm run materials:check` 核对文件版本和网站差异。按产品查行用 `npm run materials:check -- --product 产品网址名`。写明口和底时分别记录两组数字。现有旧表、照片和以下历史记录便于追溯，不能替新表补空。结果见 [M52](reviews/M52.md)。
+
 每款试点使用 `data/product-specs/<网址片段>.json`。编辑器可用同目录的 [JSON Schema](../data/product-specs/schema.json) 校验字段。网站只发布当前目录中已公开产品的资料。
 
 ## 现场记录
