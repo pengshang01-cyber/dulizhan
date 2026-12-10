@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "status": "工厂复看第二版，其他颜色都还好，金色继续用杯样核对；批量出图待确认。",
+  "status": "2026-12-10 工厂已选第四版 D 金。其余颜色采用工厂核过的第二版。",
   "notice": "显示色来自工厂照片或图册。粗糙度和反光参数为同一灯光下的显示设置。",
   "materials": {
     "gold": {
@@ -9,10 +9,21 @@
       "shadowRgb": [150, 114, 50],
       "midtoneRgb": [160, 122, 52],
       "highlightRgb": [252, 207, 103],
-      "metallic": 0.94,
-      "roughness": 0.2,
-      "renderSrgb": [238, 197, 86],
-      "reviewNote": "01、07 和所有用金色的面共用，提亮金色，保留高光。"
+      "metallic": 0.985,
+      "roughness": 0.105,
+      "renderSrgb": [222, 174, 71],
+      "reviewNote": "工厂确认 D 金，杯口亮带清楚，褶间保留深金。所有实际金面共用。",
+      "clearcoat": {
+        "weight": 0.85,
+        "roughness": 0.055,
+        "ior": 1.52
+      },
+      "normalStrength": 0.065,
+      "approval": {
+        "sample": "D",
+        "date": "2026-12-10",
+        "evidence": "docs/reviews/M52/金色反光第四版.jpg"
+      }
     },
     "silver": {
       "name": "银",
