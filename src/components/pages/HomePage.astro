@@ -38,16 +38,20 @@ const founded = site.stats.find((x) => x.id === "founded")?.value;
       </p>
     </div>
     <section class="m54-wrap m54-section customers">
-      <div class="section-head" data-factory-enter="0">
-        <h2>{t("m54.soltitle", locale)}</h2>
+      <div class="section-head">
+        <h2 data-factory-enter="0">{t("m54.soltitle", locale)}</h2>
       </div>
       <CustomerCards locale={locale} />
     </section>
     <section class="families m54-section">
       <div class="m54-wrap">
-        <div class="section-head" data-factory-enter="0">
-          <h2>{t("m54.families", locale)}</h2>
-          <a class="m54-text" href={localePath("/products/", locale)}>
+        <div class="section-head">
+          <h2 data-factory-enter="0">{t("m54.families", locale)}</h2>
+          <a
+            class="m54-text"
+            data-factory-enter="110"
+            href={localePath("/products/", locale)}
+          >
             {t("m54.allProducts", locale)} ↗
           </a>
         </div>
@@ -62,15 +66,23 @@ const founded = site.stats.find((x) => x.id === "founded")?.value;
         .map((event) => (
           <ExhibitionNotice locale={locale} event={event} />
         ))}
-      <div class="section-head" data-factory-enter="0">
-        <h2>{t("m54.news", locale)}</h2>
-        <a class="m54-text" href={localePath("/blog/", locale)}>
+      <div class="section-head">
+        <h2 data-factory-enter="0">{t("m54.news", locale)}</h2>
+        <a
+          class="m54-text"
+          data-factory-enter="110"
+          href={localePath("/blog/", locale)}
+        >
           {t("m54.allNews", locale)} ↗
         </a>
       </div>
       <div class="news-grid">
         {posts.map((p, index) => (
-          <a href={blogHref(p.id, locale)} data-factory-enter={index * 42}>
+          <a
+            href={blogHref(p.id, locale)}
+            data-factory-enter={(index + 1) * 110}
+            data-factory-photo
+          >
             <span class="news-cover">
               <Image
                 src={p.data.cover}
@@ -89,13 +101,17 @@ const founded = site.stats.find((x) => x.id === "founded")?.value;
         ))}
       </div>
     </section>
-    <section class="quote-band" data-factory-enter="0">
+    <section class="quote-band">
       <div class="m54-wrap">
         <div>
-          <h2>{t("m54.inquiryTitle", locale)}</h2>
-          <p>{t("m54.inquiryDesc", locale)}</p>
+          <h2 data-factory-enter="0">{t("m54.inquiryTitle", locale)}</h2>
+          <p data-factory-enter="110">{t("m54.inquiryDesc", locale)}</p>
         </div>
-        <a class="m54-btn light" href={localePath("/contact/#quote", locale)}>
+        <a
+          class="m54-btn light"
+          data-factory-enter="110"
+          href={localePath("/contact/#quote", locale)}
+        >
           {t("m54.quote", locale)} ↗
         </a>
       </div>

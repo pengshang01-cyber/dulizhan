@@ -8,10 +8,14 @@ interface Props {
 const { locale } = Astro.props;
 ---
 
-<section class="figure-band" aria-label={t("m54.facts", locale)}>
+<section
+  class="figure-band"
+  id="factory-figures"
+  aria-label={t("m54.facts", locale)}
+>
   <div class="m54-wrap">
     <h2 data-factory-enter="0">{t("m54.facts", locale)}</h2>
-    <dl>
+    <dl data-factory-figures>
       {site.stats
         .map((stat) => {
           const value = confirmedText(
@@ -27,7 +31,7 @@ const { locale } = Astro.props;
         })
         .filter((s) => s.label && s.value)
         .map((s, index) => (
-          <div data-factory-enter={s.year ? "fade" : (index % 3) * 44}>
+          <div data-factory-enter={s.year ? "fade" : index * 110}>
             <dt>{s.label}</dt>
             <dd>
               {s.parts ? (

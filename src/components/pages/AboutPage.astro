@@ -60,7 +60,7 @@ const shows = site.factoryProfile.tradeShowPhotos.flatMap((e) => {
       {inside.length ? (
         <div class="factory-album" data-about-gallery>
           {inside.map((p, index) => (
-            <figure data-factory-enter={index * 42}>
+            <figure data-factory-enter={(index + 1) * 110} data-factory-photo>
               <Image
                 src={p.img}
                 alt={p.alt}
@@ -97,7 +97,11 @@ const shows = site.factoryProfile.tradeShowPhotos.flatMap((e) => {
           </a>
         </div>
         {shows.map((p) => (
-          <figure class="wide-photo" data-factory-enter="0">
+          <figure
+            class="wide-photo"
+            data-factory-enter="110"
+            data-factory-photo
+          >
             <Image
               src={p.img}
               alt={p.alt}

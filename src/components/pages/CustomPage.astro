@@ -200,7 +200,7 @@ interface Props {
       <ul class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {options.map(({ title, description }, index) => (
           <li
-            data-factory-enter={(index % 3) * 42}
+            data-factory-enter={(index % 3) * 110}
             class="rounded-panel border border-line bg-white p-6 sm:p-7"
           >
             <span
@@ -237,7 +237,7 @@ interface Props {
           {examples.map(({ heading, description, image, alt, href }, index) => (
             <li
               data-design-example
-              data-factory-enter={(index % 3) * 42}
+              data-factory-enter={(index % 3) * 110}
               class="overflow-hidden rounded-panel border border-line bg-white"
             >
               {image && (
@@ -300,7 +300,7 @@ interface Props {
           {policies.map(({ label, value }, index) => (
             <div
               class="rounded-panel border border-line bg-white p-6"
-              data-factory-enter={(index % 3) * 42}
+              data-factory-enter={(index % 3) * 110}
             >
               <dt class="text-xs font-bold tracking-[0.12em] text-ink-soft uppercase">
                 {label}
@@ -331,7 +331,7 @@ interface Props {
           {cases.map(({ title, summary, image, alt }, index) => (
             <article
               class="overflow-hidden rounded-panel border border-line bg-white"
-              data-factory-enter={(index % 3) * 42}
+              data-factory-enter={(index % 3) * 110}
             >
               <Image
                 src={image}

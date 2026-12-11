@@ -12,7 +12,7 @@ export function setupFactoryCarousel(root: HTMLElement) {
   let hovering =
     window.matchMedia("(hover: hover)").matches && root.matches(":hover");
   let pressed: number | undefined;
-  let visible = !("IntersectionObserver" in window);
+  let visible = typeof window.IntersectionObserver !== "function";
   let paused = false;
 
   function clearFade() {
@@ -31,25 +31,24 @@ export function setupFactoryCarousel(root: HTMLElement) {
     const previous = slides[selected];
     radios[index].checked = true;
     selected = index;
-    if (!previous || motion.matches || typeof previous.animate !== "function")
-      return;
+    if (!previous || typeof previous.animate !== "function") return;
     leaving = previous;
     previous.inert = true;
     previous.dataset.heroLeaving = "";
-    const transition = previous.animate([{ opacity: 1 }, { opacity: 0 }], {
-      duration: 500,
-      easing: "ease-in-out",
-      fill: "forwards",
-    });
-    fade = transition;
-    void transition.finished.then(
-      () => {
+    try {
+      const transition = previous.animate([{ opacity: 1 }, { opacity: 0 }], {
+        duration: motion.matches ? 400 : 500,
+        easing: "ease-in-out",
+        fill: "forwards",
+      });
+      fade = transition;
+      const finish = () => {
         if (fade === transition) clearFade();
-      },
-      () => {
-        if (fade === transition) clearFade();
-      },
-    );
+      };
+      void transition.finished.then(finish, finish);
+    } catch {
+      clearFade();
+    }
   }
 
   function schedule() {
@@ -59,7 +58,6 @@ export function setupFactoryCarousel(root: HTMLElement) {
       hovering ||
       pressed !== undefined ||
       !visible ||
-      motion.matches ||
       document.hidden ||
       root.contains(document.activeElement)
     )
@@ -110,7 +108,7 @@ export function setupFactoryCarousel(root: HTMLElement) {
   root.addEventListener("focusout", () => queueMicrotask(schedule));
   document.addEventListener("visibilitychange", schedule);
 
-  if ("IntersectionObserver" in window) {
+  if (typeof window.IntersectionObserver === "function") {
     new IntersectionObserver(
       ([entry]) => {
         visible = entry.intersectionRatio >= 0.35;
@@ -128,11 +126,7 @@ export function setupFactoryCarousel(root: HTMLElement) {
     );
     schedule();
   });
-  const respectMotion = () => {
-    toggle.hidden = motion.matches;
-    if (motion.matches) clearFade();
-    schedule();
-  };
-  motion.addEventListener("change", respectMotion);
-  respectMotion();
+  motion.addEventListener("change", clearFade);
+  toggle.hidden = false;
+  schedule();
 }

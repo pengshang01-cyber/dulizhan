@@ -55,7 +55,8 @@ const entries = categories.flatMap((id) => {
     <a
       href={localePath("/products/" + c.id + "/", locale)}
       class="family-card"
-      data-factory-enter={index * 42}
+      data-factory-enter={(index + 1) * 110}
+      data-factory-photo
     >
       <div>
         <Image
