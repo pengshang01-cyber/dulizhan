@@ -73,7 +73,6 @@ export const productSizeFields = itemFields.extend({
 });
 
 export const colorFields = localizedText.extend({
-  hidden: z.boolean().optional(),
   swatch: z.preprocess(
     (value) => (value === "" || value === null ? undefined : value),
     z

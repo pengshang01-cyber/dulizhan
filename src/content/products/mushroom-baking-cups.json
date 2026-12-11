@@ -315,7 +315,6 @@
     { "en": "Pink", "zh": "粉色", "swatch": "#d591a8" },
     { "en": "Yellow", "zh": "黄色", "swatch": "#d9b631" },
     { "en": "Green", "zh": "绿色", "swatch": "#6a9a4b" },
-    { "en": "Blue", "zh": "蓝色", "swatch": "#438eae", "hidden": true },
     { "en": "Lavender", "zh": "浅紫色", "swatch": "#b5a1cb" },
     { "en": "Brown", "zh": "棕色" },
     { "en": "Light blue-green", "zh": "浅蓝绿色" }

@@ -691,11 +691,6 @@ content:
             description: 选填经核对的示意颜色，使用 6 位十六进制颜色码，例如 #c6a244。
             type: string
             pattern: "^#[0-9A-Fa-f]{6}$"
-          - name: hidden
-            label: 暂不在页面和目录显示
-            description: 旧色名或待核对的颜色可隐藏，原来的名称会保留。
-            type: boolean
-            required: false
       - name: moreColorsOnRequest
         label: 显示更多花色可咨询
         description: 印花杯、机制杯可开启该提示，保留已确认的文字说明。

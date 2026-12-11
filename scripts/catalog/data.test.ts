@@ -40,7 +40,7 @@ describe("print catalogue", () => {
   );
 
   it.each(["en", "zh"] as const)(
-    "prints confirmed color names and omits hidden aliases (%s)",
+    "prints each factory-confirmed pudding and mushroom cup color once (%s)",
     (locale) => {
       const products = loadCatalog(locale).categories.flatMap(
         (category) => category.products,
@@ -52,6 +52,10 @@ describe("print catalogue", () => {
         (product) => product.slug === "mushroom-baking-cups",
       );
 
+      expect(pudding?.colors).toHaveLength(10);
+      expect(new Set(pudding?.colors).size).toBe(10);
+      expect(mushroom?.colors).toHaveLength(9);
+      expect(new Set(mushroom?.colors).size).toBe(9);
       expect(pudding?.colors).toEqual(
         expect.arrayContaining(
           locale === "zh" ? ["黑色", "黄色"] : ["Black", "Yellow"],
