@@ -21,7 +21,107 @@
       "zh": "颜色可选白色、本色、黄格、粉格、蓝格。"
     }
   ],
+  "photoFirst": true,
+  "matchingLid": "paper-dessert-cup-lids",
   "images": [
+    {
+      "image": "../../assets/images/products/paper-dessert-cups-m56-35-white.webp",
+      "alt": {
+        "en": "White paper dessert cup",
+        "zh": "纸质甜品杯（泡芙杯），白色"
+      },
+      "viewId": "white",
+      "lidView": "without-lid"
+    },
+    {
+      "image": "../../assets/images/products/paper-dessert-cups-m56-39-pinkcheck.webp",
+      "alt": {
+        "en": "Pink gingham paper dessert cup",
+        "zh": "纸质甜品杯（泡芙杯），粉白格"
+      },
+      "viewId": "pinkcheck",
+      "lidView": "without-lid",
+      "patternExample": true
+    },
+    {
+      "image": "../../assets/images/products/paper-dessert-cups-m56-41-greencheck.webp",
+      "alt": {
+        "en": "Apple-green gingham paper dessert cup",
+        "zh": "纸质甜品杯（泡芙杯），苹果绿白格"
+      },
+      "viewId": "greencheck",
+      "lidView": "without-lid",
+      "patternExample": true
+    },
+    {
+      "image": "../../assets/images/products/paper-dessert-cups-m56-43-yellowcheck.webp",
+      "alt": {
+        "en": "Yellow gingham paper dessert cup",
+        "zh": "纸质甜品杯（泡芙杯），黄白格"
+      },
+      "viewId": "yellowcheck",
+      "lidView": "without-lid",
+      "patternExample": true
+    },
+    {
+      "image": "../../assets/images/products/paper-dessert-cups-m56-45-mintcheck.webp",
+      "alt": {
+        "en": "Mint-green gingham paper dessert cup",
+        "zh": "纸质甜品杯（泡芙杯），薄荷绿白格"
+      },
+      "viewId": "mintcheck",
+      "lidView": "without-lid",
+      "patternExample": true
+    },
+    {
+      "image": "../../assets/images/products/paper-dessert-cups-m56-36-white-with-lid.webp",
+      "alt": {
+        "en": "White paper dessert cup under a clear dome",
+        "zh": "纸质甜品杯（泡芙杯），白色杯身装透明盖"
+      },
+      "viewId": "white-with-lid",
+      "lidView": "with-lid"
+    },
+    {
+      "image": "../../assets/images/products/paper-dessert-cups-m56-40-pinkcheck-with-lid.webp",
+      "alt": {
+        "en": "Pink gingham paper dessert cup under a clear dome",
+        "zh": "纸质甜品杯（泡芙杯），粉白格杯身装透明盖"
+      },
+      "viewId": "pinkcheck-with-lid",
+      "lidView": "with-lid",
+      "patternExample": true
+    },
+    {
+      "image": "../../assets/images/products/paper-dessert-cups-m56-42-greencheck-with-lid.webp",
+      "alt": {
+        "en": "Apple-green gingham paper dessert cup under a clear dome",
+        "zh": "纸质甜品杯（泡芙杯），苹果绿白格杯身装透明盖"
+      },
+      "viewId": "greencheck-with-lid",
+      "lidView": "with-lid",
+      "patternExample": true
+    },
+    {
+      "image": "../../assets/images/products/paper-dessert-cups-m56-44-yellowcheck-with-lid.webp",
+      "alt": {
+        "en": "Yellow gingham paper dessert cup under a clear dome",
+        "zh": "纸质甜品杯（泡芙杯），黄白格杯身装透明盖"
+      },
+      "viewId": "yellowcheck-with-lid",
+      "lidView": "with-lid",
+      "patternExample": true
+    },
+    {
+      "image": "../../assets/images/products/paper-dessert-cups-m56-46-mintcheck-with-lid.webp",
+      "alt": {
+        "en": "Mint-green gingham paper dessert cup under a clear dome",
+        "zh": "纸质甜品杯（泡芙杯），薄荷绿白格杯身装透明盖"
+      },
+      "viewId": "mintcheck-with-lid",
+      "lidView": "with-lid",
+      "patternExample": true
+    },
     {
       "image": "../../assets/images/products/paper-dessert-cups-01.webp",
       "alt": {
@@ -61,6 +161,46 @@
       "scene": "display"
     }
   ],
+  "styleGallery": {
+    "printable": true,
+    "styles": [
+      {
+        "name": {
+          "en": "White",
+          "zh": "白色"
+        },
+        "image": "../../assets/images/products/paper-dessert-cups-m56-35-white.webp"
+      },
+      {
+        "name": {
+          "en": "Pink gingham",
+          "zh": "粉白格"
+        },
+        "image": "../../assets/images/products/paper-dessert-cups-m56-39-pinkcheck.webp"
+      },
+      {
+        "name": {
+          "en": "Apple-green gingham",
+          "zh": "苹果绿白格"
+        },
+        "image": "../../assets/images/products/paper-dessert-cups-m56-41-greencheck.webp"
+      },
+      {
+        "name": {
+          "en": "Yellow gingham",
+          "zh": "黄白格"
+        },
+        "image": "../../assets/images/products/paper-dessert-cups-m56-43-yellowcheck.webp"
+      },
+      {
+        "name": {
+          "en": "Mint-green gingham",
+          "zh": "薄荷绿白格"
+        },
+        "image": "../../assets/images/products/paper-dessert-cups-m56-45-mintcheck.webp"
+      }
+    ]
+  },
   "material": { "en": "PE-coated cupstock", "zh": "PE 淋膜口杯纸" },
   "gsm": 210,
   "sizes": [

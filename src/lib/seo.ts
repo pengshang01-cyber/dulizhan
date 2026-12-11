@@ -90,8 +90,11 @@ export function productData(
     // 产品结构化数据仅引用已核对产品图。
     image: data.images
       .filter(
-        ({ scene, sizeComparison, technicalDrawing }) =>
-          !scene && !sizeComparison && !technicalDrawing,
+        ({ scene, sizeComparison, technicalDrawing, lidView }) =>
+          !scene &&
+          !sizeComparison &&
+          !technicalDrawing &&
+          lidView !== "with-lid",
       )
       .map(({ image }) => image)
       .filter(({ src }) => !/placeholder/i.test(src))

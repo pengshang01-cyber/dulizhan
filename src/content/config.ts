@@ -54,6 +54,14 @@ const products = defineCollection({
       summary: localizedText,
       buyerPoints: z.array(localizedText).optional(),
       photoFirst: z.boolean().optional(),
+      matchingLid: z.preprocess(
+        (value) => (value === "" ? undefined : value),
+        z
+          .string()
+          .transform((value) => value.replace(/\.json$/, ""))
+          .pipe(contentId)
+          .nullish(),
+      ),
       images: z
         .array(
           z.union([
@@ -65,6 +73,7 @@ const products = defineCollection({
                 contentId.optional(),
               ),
               patternExample: z.boolean().nullish(),
+              lidView: z.enum(["without-lid", "with-lid"]).nullish(),
               sizeComparison: z.boolean().nullish(),
               technicalDrawing: z.boolean().nullish(),
               scene: z.preprocess(
@@ -77,6 +86,7 @@ const products = defineCollection({
               alt: undefined,
               viewId: undefined,
               patternExample: undefined,
+              lidView: undefined,
               sizeComparison: undefined,
               technicalDrawing: undefined,
               scene: undefined,
@@ -86,10 +96,13 @@ const products = defineCollection({
         .min(1)
         .refine(
           ([cover]) =>
-            !cover?.scene && !cover?.sizeComparison && !cover?.technicalDrawing,
+            !cover?.scene &&
+            !cover?.sizeComparison &&
+            !cover?.technicalDrawing &&
+            cover?.lidView !== "with-lid",
           {
             path: [0, "image"],
-            message: "成品展示图、尺寸对比图和三视图只能作为辅图",
+            message: "成品展示图、尺寸对比图、三视图和带盖效果只能作为辅图",
           },
         )
         .refine(

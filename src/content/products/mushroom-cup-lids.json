@@ -21,7 +21,16 @@
       "zh": "颜色可选透明。"
     }
   ],
+  "photoFirst": true,
   "images": [
+    {
+      "image": "../../assets/images/products/mushroom-cup-lids-m56-77-clear.webp",
+      "alt": {
+        "en": "Clear lid for a mushroom baking cup",
+        "zh": "蘑菇杯配套盖，透明"
+      },
+      "viewId": "clear"
+    },
     {
       "image": "../../assets/images/products/mushroom-cup-lids-01.webp",
       "alt": {
