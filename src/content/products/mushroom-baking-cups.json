@@ -21,7 +21,135 @@
       "zh": "颜色可选白色、黑色、红色、粉色、黄色。"
     }
   ],
+  "photoFirst": true,
+  "matchingLid": "mushroom-cup-lids",
   "images": [
+    {
+      "image": "../../assets/images/products/mushroom-baking-cups-m56-67-white.webp",
+      "alt": {
+        "en": "White pet-coated mushroom baking cup",
+        "zh": "PET 淋膜蘑菇杯，白色"
+      },
+      "viewId": "white",
+      "lidView": "without-lid"
+    },
+    {
+      "image": "../../assets/images/products/mushroom-baking-cups-m56-61-black.webp",
+      "alt": {
+        "en": "Black pet-coated mushroom baking cup",
+        "zh": "PET 淋膜蘑菇杯，黑色"
+      },
+      "viewId": "black",
+      "lidView": "without-lid"
+    },
+    {
+      "image": "../../assets/images/products/mushroom-baking-cups-m56-63-pink.webp",
+      "alt": {
+        "en": "Pink pet-coated mushroom baking cup",
+        "zh": "PET 淋膜蘑菇杯，粉色"
+      },
+      "viewId": "pink",
+      "lidView": "without-lid"
+    },
+    {
+      "image": "../../assets/images/products/mushroom-baking-cups-m56-65-lilac.webp",
+      "alt": {
+        "en": "Lavender pet-coated mushroom baking cup",
+        "zh": "PET 淋膜蘑菇杯，浅紫色"
+      },
+      "viewId": "lilac",
+      "lidView": "without-lid"
+    },
+    {
+      "image": "../../assets/images/products/mushroom-baking-cups-m56-69-red.webp",
+      "alt": {
+        "en": "Red pet-coated mushroom baking cup",
+        "zh": "PET 淋膜蘑菇杯，红色"
+      },
+      "viewId": "red",
+      "lidView": "without-lid"
+    },
+    {
+      "image": "../../assets/images/products/mushroom-baking-cups-m56-71-yellow.webp",
+      "alt": {
+        "en": "Yellow pet-coated mushroom baking cup",
+        "zh": "PET 淋膜蘑菇杯，黄色"
+      },
+      "viewId": "yellow",
+      "lidView": "without-lid"
+    },
+    {
+      "image": "../../assets/images/products/mushroom-baking-cups-m56-75-green.webp",
+      "alt": {
+        "en": "Light green pet-coated mushroom baking cup",
+        "zh": "PET 淋膜蘑菇杯，浅绿色"
+      },
+      "viewId": "green",
+      "lidView": "without-lid"
+    },
+    {
+      "image": "../../assets/images/products/mushroom-baking-cups-m56-68-white-with-lid.webp",
+      "alt": {
+        "en": "White pet-coated mushroom baking cup under a clear dome",
+        "zh": "PET 淋膜蘑菇杯，白色杯身装透明盖"
+      },
+      "viewId": "white-with-lid",
+      "lidView": "with-lid"
+    },
+    {
+      "image": "../../assets/images/products/mushroom-baking-cups-m56-62-black-with-lid.webp",
+      "alt": {
+        "en": "Black pet-coated mushroom baking cup under a clear dome",
+        "zh": "PET 淋膜蘑菇杯，黑色杯身装透明盖"
+      },
+      "viewId": "black-with-lid",
+      "lidView": "with-lid"
+    },
+    {
+      "image": "../../assets/images/products/mushroom-baking-cups-m56-64-pink-with-lid.webp",
+      "alt": {
+        "en": "Pink pet-coated mushroom baking cup under a clear dome",
+        "zh": "PET 淋膜蘑菇杯，粉色杯身装透明盖"
+      },
+      "viewId": "pink-with-lid",
+      "lidView": "with-lid"
+    },
+    {
+      "image": "../../assets/images/products/mushroom-baking-cups-m56-66-lilac-with-lid.webp",
+      "alt": {
+        "en": "Lavender pet-coated mushroom baking cup under a clear dome",
+        "zh": "PET 淋膜蘑菇杯，浅紫色杯身装透明盖"
+      },
+      "viewId": "lilac-with-lid",
+      "lidView": "with-lid"
+    },
+    {
+      "image": "../../assets/images/products/mushroom-baking-cups-m56-70-red-with-lid.webp",
+      "alt": {
+        "en": "Red pet-coated mushroom baking cup under a clear dome",
+        "zh": "PET 淋膜蘑菇杯，红色杯身装透明盖"
+      },
+      "viewId": "red-with-lid",
+      "lidView": "with-lid"
+    },
+    {
+      "image": "../../assets/images/products/mushroom-baking-cups-m56-72-yellow-with-lid.webp",
+      "alt": {
+        "en": "Yellow pet-coated mushroom baking cup under a clear dome",
+        "zh": "PET 淋膜蘑菇杯，黄色杯身装透明盖"
+      },
+      "viewId": "yellow-with-lid",
+      "lidView": "with-lid"
+    },
+    {
+      "image": "../../assets/images/products/mushroom-baking-cups-m56-76-green-with-lid.webp",
+      "alt": {
+        "en": "Light green pet-coated mushroom baking cup under a clear dome",
+        "zh": "PET 淋膜蘑菇杯，浅绿色杯身装透明盖"
+      },
+      "viewId": "green-with-lid",
+      "lidView": "with-lid"
+    },
     {
       "image": "../../assets/images/products/mushroom-baking-cups-01.webp",
       "alt": {
@@ -37,6 +165,60 @@
       }
     }
   ],
+  "styleGallery": {
+    "printable": false,
+    "styles": [
+      {
+        "name": {
+          "en": "White",
+          "zh": "白色"
+        },
+        "image": "../../assets/images/products/mushroom-baking-cups-m56-67-white.webp"
+      },
+      {
+        "name": {
+          "en": "Black",
+          "zh": "黑色"
+        },
+        "image": "../../assets/images/products/mushroom-baking-cups-m56-61-black.webp"
+      },
+      {
+        "name": {
+          "en": "Pink",
+          "zh": "粉色"
+        },
+        "image": "../../assets/images/products/mushroom-baking-cups-m56-63-pink.webp"
+      },
+      {
+        "name": {
+          "en": "Lavender",
+          "zh": "浅紫色"
+        },
+        "image": "../../assets/images/products/mushroom-baking-cups-m56-65-lilac.webp"
+      },
+      {
+        "name": {
+          "en": "Red",
+          "zh": "红色"
+        },
+        "image": "../../assets/images/products/mushroom-baking-cups-m56-69-red.webp"
+      },
+      {
+        "name": {
+          "en": "Yellow",
+          "zh": "黄色"
+        },
+        "image": "../../assets/images/products/mushroom-baking-cups-m56-71-yellow.webp"
+      },
+      {
+        "name": {
+          "en": "Light green",
+          "zh": "浅绿色"
+        },
+        "image": "../../assets/images/products/mushroom-baking-cups-m56-75-green.webp"
+      }
+    ]
+  },
   "material": { "en": "PET-coated paper", "zh": "PET 淋膜纸" },
   "sizes": [
     {

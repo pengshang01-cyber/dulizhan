@@ -1,5 +1,5 @@
 ---
-import { localePath } from "../../i18n/routing";
+import { localePath, productHref } from "../../i18n/routing";
 import type { Locale } from "../../i18n/utils";
 import FaqAccordion from "../FaqAccordion.astro";
 import AddToInquiryButton from "../AddToInquiryButton.astro";
@@ -39,8 +39,10 @@ interface Props {
   locale?: Locale;
   product: Product;
   related: Product[];
+  matchingLid?: Product;
+  matchingCups: Product[];
 }
-const { product, related } = Astro.props;
+const { product, related, matchingLid, matchingCups } = Astro.props;
 const { data } = product;
 // 已换上产品图的款式，原先留档的占位图不进公开图库。
 const galleryImages = data.images.filter(
@@ -270,13 +272,45 @@ const faqs = data.faqs.flatMap(({ q, a }) => {
             ))}
           </ul>
         )}
-        {hasLids && (
+        {(matchingLid || hasLids) && (
           <p
             data-companion-lid
             class="mt-4 w-fit rounded-control border border-line bg-white px-3 py-2 text-sm font-semibold"
           >
-            {t("products.hasCompanionLid", locale)}
+            {matchingLid ? (
+              <>
+                <a
+                  class="text-copper-dark underline underline-offset-4"
+                  href={productHref(matchingLid.data, locale)}
+                >
+                  {t("products.matchingLidLink", locale)}
+                </a>
+                {t("products.matchingLidInquiry", locale)}
+              </>
+            ) : (
+              t("products.hasCompanionLid", locale)
+            )}
           </p>
+        )}
+        {matchingCups.length > 0 && (
+          <div
+            data-compatible-cups
+            class="mt-4 rounded-control border border-line bg-white px-3 py-2 text-sm"
+          >
+            <p class="font-semibold">{t("products.compatibleCups", locale)}</p>
+            <ul class="mt-1 space-y-1">
+              {matchingCups.map(({ data: cup }) => (
+                <li>
+                  <a
+                    class="text-copper-dark underline underline-offset-4"
+                    href={productHref(cup, locale)}
+                  >
+                    {inquiryProduct(cup, locale).title}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
         )}
         <p class="mt-7 text-xs font-extrabold tracking-[0.14em] text-copper uppercase">
           {t(

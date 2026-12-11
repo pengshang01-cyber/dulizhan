@@ -18,6 +18,14 @@ export const getProductPaths = (async () => {
     props: {
       product,
       related: relatedProducts(product, products),
+      matchingLid: products.find(
+        (item) =>
+          item !== product && item.data.slug === product.data.matchingLid,
+      ),
+      matchingCups: products.filter(
+        (item) =>
+          item !== product && item.data.matchingLid === product.data.slug,
+      ),
     },
   }));
 }) satisfies GetStaticPaths;
