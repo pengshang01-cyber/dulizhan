@@ -42,7 +42,7 @@ type ProductSource = {
   photoFirst?: boolean;
   images: (string | { image: string })[];
   sizes: unknown[];
-  colors?: LocalizedValue[];
+  colors?: (LocalizedValue & { hidden?: boolean })[];
   moreColorsOnRequest?: boolean;
   customizable: string | boolean;
 };
@@ -191,8 +191,8 @@ export function loadCatalog(locale: Locale): Catalog {
     const category = product.category.replace(/\.json$/, "");
     const rows = byCategory.get(category);
     if (!rows) throw new Error("产品所属分类不存在：" + product.slug);
-    const colors = (product.colors ?? []).flatMap(
-      (color) => confirmedLocalized(color, locale) ?? [],
+    const colors = (product.colors ?? []).flatMap((color) =>
+      color.hidden ? [] : (confirmedLocalized(color, locale) ?? []),
     );
     if (product.moreColorsOnRequest)
       colors.push(t("products.moreColorsOnRequest", locale));

@@ -17,8 +17,8 @@
       "zh": "底径：45–75 mm。"
     },
     {
-      "en": "Colors include Gold, Silver, Dark brown, Turquoise, Pink.",
-      "zh": "颜色可选金色、银色、深棕色、蓝绿色、粉色。"
+      "en": "Colors include Gold, Silver, Black, Yellow, Turquoise and Pink.",
+      "zh": "颜色可选金色、银色、黑色、黄色、蓝绿色、粉色。"
     }
   ],
   "photoFirst": true,
@@ -137,6 +137,20 @@
           "zh": "绿色"
         },
         "image": "../../assets/images/products/star-fluted-pudding-cups-m56-34-green.webp"
+      },
+      {
+        "name": {
+          "en": "Black",
+          "zh": "黑色"
+        },
+        "image": "../../assets/images/products/star-fluted-pudding-cups-m57-32-black.webp"
+      },
+      {
+        "name": {
+          "en": "Yellow",
+          "zh": "黄色"
+        },
+        "image": "../../assets/images/products/star-fluted-pudding-cups-m57-33-yellow.webp"
       }
     ]
   },
@@ -199,14 +213,21 @@
   "colors": [
     { "en": "Gold", "zh": "金色", "swatch": "#c6a244" },
     { "en": "Silver", "zh": "银色", "swatch": "#c0c5ca" },
-    { "en": "Dark brown", "zh": "深棕色", "swatch": "#4b352d" },
+    { "en": "Dark brown", "zh": "深棕色", "swatch": "#4b352d", "hidden": true },
     { "en": "Turquoise", "zh": "蓝绿色", "swatch": "#4fb5b7" },
     { "en": "Pink", "zh": "粉色", "swatch": "#d591a8" },
     { "en": "Lavender", "zh": "浅紫色", "swatch": "#b5a1cb" },
     { "en": "White", "zh": "白色", "swatch": "#ffffff" },
-    { "en": "Yellow-green", "zh": "黄绿色", "swatch": "#aeb63a" },
+    {
+      "en": "Yellow-green",
+      "zh": "黄绿色",
+      "swatch": "#aeb63a",
+      "hidden": true
+    },
     { "en": "Green", "zh": "绿色", "swatch": "#6a9a4b" },
-    { "en": "Red", "zh": "红色", "swatch": "#c33938" }
+    { "en": "Red", "zh": "红色", "swatch": "#c33938" },
+    { "en": "Black", "zh": "黑色" },
+    { "en": "Yellow", "zh": "黄色" }
   ],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",

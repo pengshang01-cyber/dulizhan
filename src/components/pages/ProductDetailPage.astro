@@ -98,6 +98,7 @@ else if (data.customizable === true)
 else if (data.customizable === false)
   customizationAnswer = "products.customizationUnavailable";
 const colors = data.colors.flatMap((value) => {
+  if (value.hidden) return [];
   const label = confirmedLocalized(value, locale);
   return label ? [{ label, swatch: value.swatch }] : [];
 });

@@ -39,6 +39,41 @@ describe("print catalogue", () => {
     },
   );
 
+  it.each(["en", "zh"] as const)(
+    "prints confirmed color names and omits hidden aliases (%s)",
+    (locale) => {
+      const products = loadCatalog(locale).categories.flatMap(
+        (category) => category.products,
+      );
+      const pudding = products.find(
+        (product) => product.slug === "star-fluted-pudding-cups",
+      );
+      const mushroom = products.find(
+        (product) => product.slug === "mushroom-baking-cups",
+      );
+
+      expect(pudding?.colors).toEqual(
+        expect.arrayContaining(
+          locale === "zh" ? ["黑色", "黄色"] : ["Black", "Yellow"],
+        ),
+      );
+      expect(pudding?.colors).not.toContain(
+        locale === "zh" ? "深棕色" : "Dark brown",
+      );
+      expect(pudding?.colors).not.toContain(
+        locale === "zh" ? "黄绿色" : "Yellow-green",
+      );
+      expect(mushroom?.colors).toEqual(
+        expect.arrayContaining(
+          locale === "zh"
+            ? ["棕色", "浅蓝绿色"]
+            : ["Brown", "Light blue-green"],
+        ),
+      );
+      expect(mushroom?.colors).not.toContain(locale === "zh" ? "蓝色" : "Blue");
+    },
+  );
+
   it("honours photo-first and uses the listed model poster when a primary photo isn't requested", () => {
     const product = {
       slug: "pet-coated-square-rolled-rim-cups",

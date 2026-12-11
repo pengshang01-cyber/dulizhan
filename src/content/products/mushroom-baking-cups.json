@@ -151,6 +151,24 @@
       "lidView": "with-lid"
     },
     {
+      "image": "../../assets/images/products/mushroom-baking-cups-m57-60-brown-with-lid.webp",
+      "alt": {
+        "en": "Brown PET-coated mushroom baking cup with a white interior under a clear lid",
+        "zh": "PET 淋膜蘑菇杯（棕色外壁、白色内壁，配透明盖）"
+      },
+      "viewId": "brown-with-lid",
+      "lidView": "with-lid"
+    },
+    {
+      "image": "../../assets/images/products/mushroom-baking-cups-m57-74-light-blue-green-with-lid.webp",
+      "alt": {
+        "en": "Light blue-green PET-coated mushroom baking cup under a clear lid",
+        "zh": "PET 淋膜蘑菇杯（浅蓝绿色，配透明盖）"
+      },
+      "viewId": "light-blue-green-with-lid",
+      "lidView": "with-lid"
+    },
+    {
       "image": "../../assets/images/products/mushroom-baking-cups-01.webp",
       "alt": {
         "en": "PET-Coated Mushroom Baking Cups — purple cup with a light rim",
@@ -216,6 +234,20 @@
           "zh": "浅绿色"
         },
         "image": "../../assets/images/products/mushroom-baking-cups-m56-75-green.webp"
+      },
+      {
+        "name": {
+          "en": "Brown",
+          "zh": "棕色"
+        },
+        "image": "../../assets/images/products/mushroom-baking-cups-m57-59-brown.webp"
+      },
+      {
+        "name": {
+          "en": "Light blue-green",
+          "zh": "浅蓝绿色"
+        },
+        "image": "../../assets/images/products/mushroom-baking-cups-m57-73-light-blue-green.webp"
       }
     ]
   },
@@ -283,8 +315,10 @@
     { "en": "Pink", "zh": "粉色", "swatch": "#d591a8" },
     { "en": "Yellow", "zh": "黄色", "swatch": "#d9b631" },
     { "en": "Green", "zh": "绿色", "swatch": "#6a9a4b" },
-    { "en": "Blue", "zh": "蓝色", "swatch": "#438eae" },
-    { "en": "Lavender", "zh": "浅紫色", "swatch": "#b5a1cb" }
+    { "en": "Blue", "zh": "蓝色", "swatch": "#438eae", "hidden": true },
+    { "en": "Lavender", "zh": "浅紫色", "swatch": "#b5a1cb" },
+    { "en": "Brown", "zh": "棕色" },
+    { "en": "Light blue-green", "zh": "浅蓝绿色" }
   ],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
