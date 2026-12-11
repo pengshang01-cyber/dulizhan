@@ -13,6 +13,7 @@ import {
   type Exhibition,
 } from "../../lib/exhibitions";
 import ExhibitionNotice from "../home/ExhibitionNotice.astro";
+import FactoryMotion from "../home/FactoryMotion.astro";
 import "../../styles/factory-pages.css";
 interface Props {
   locale: Locale;
@@ -69,10 +70,11 @@ const schema = event
         <p>{t(event ? "m54.eventIntro" : "m54.exintro", locale)}</p>
       </div>
     </section>
+    <FactoryMotion />
     <section class="m54-wrap m54-section">
       {event ? (
         <div class="inner-split">
-          <div>
+          <div data-factory-enter="0">
             <dl class="event-dl">
               <div>
                 <dt>{t("m54.eventTime", locale)}</dt>
@@ -98,7 +100,7 @@ const schema = event
             </a>
           </div>
           {archive && image && (
-            <figure>
+            <figure data-factory-enter="48">
               <Image
                 src={image}
                 alt={confirmedLocalized(archive.caption, locale) ?? ""}

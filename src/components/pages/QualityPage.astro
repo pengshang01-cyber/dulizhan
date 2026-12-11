@@ -17,7 +17,8 @@ const { locale } = Astro.props;
     " | " +
     confirmedLocalized(site.shortName, locale)
   }
-  description={t("m54.qualityMeta", locale)}
+  description={t("nav.quality", locale)}
+  noindex
 >
   <div class="m54">
     <section class="inner-lead">
@@ -26,7 +27,6 @@ const { locale } = Astro.props;
       </div>
     </section>
     <section class="m54-wrap m54-section">
-      <p class="quality-status">{t("m54.qualityPending", locale)}</p>
       <a class="m54-btn mt-7" href={localePath("/contact/#quote", locale)}>
         {t("nav.contact", locale)} ↗
       </a>

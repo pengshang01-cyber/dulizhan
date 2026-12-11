@@ -28,10 +28,11 @@
   "domain": "https://junbeili.com",
   "logo": "../assets/images/site/junbeili-logo.png",
   "ogImage": "../assets/images/site/factory-exterior-share.webp",
-  "homeHeroImage": "../assets/images/site/m54-workshop-wide.webp",
+  "homeHeroImage": "../assets/images/site/m58-workshop-wide.webp",
+  "homeHeroMobileImage": "../assets/images/site/m58-workshop-mobile.webp",
   "homeHeroAlt": {
-    "en": "Rows of cup-forming machines inside the Junbeili workshop in Foshan",
-    "zh": "佛山俊焙利车间内成排的纸杯成型设备"
+    "en": "Junbeili production workshop",
+    "zh": "俊焙利生产车间"
   },
   "aboutGallery": [
     {
@@ -42,10 +43,10 @@
       }
     },
     {
-      "image": "../assets/images/site/m54-workshop-wide.webp",
+      "image": "../assets/images/site/m58-workshop-wide.webp",
       "caption": {
-        "en": "Rows of cup-forming machines inside the Junbeili workshop in Foshan",
-        "zh": "佛山俊焙利车间内成排的纸杯成型设备"
+        "en": "Junbeili production workshop",
+        "zh": "俊焙利生产车间"
       }
     },
     {

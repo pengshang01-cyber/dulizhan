@@ -18,6 +18,7 @@ const paths = [
   {solutions.map((s, i) => (
     <a
       class="customer-card"
+      data-factory-enter={i * 42}
       href={localePath("/solutions/" + s.slug + "/", locale)}
     >
       <svg

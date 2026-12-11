@@ -6,6 +6,7 @@ import { resolveSiteImage } from "../../lib/site-images";
 import { localePath } from "../../i18n/routing";
 import { confirmedLocalized, t, type Locale } from "../../i18n/utils";
 import FactoryFigures from "../home/FactoryFigures.astro";
+import FactoryMotion from "../home/FactoryMotion.astro";
 import "../../styles/factory-pages.css";
 interface Props {
   locale: Locale;
@@ -50,15 +51,16 @@ const shows = site.factoryProfile.tradeShowPhotos.flatMap((e) => {
         )}
       </div>
     </section>
+    <FactoryMotion />
     <FactoryFigures locale={locale} />
     <section class="m54-wrap m54-section">
-      <div class="section-head">
+      <div class="section-head" data-factory-enter="0">
         <h2>{t("m54.inside", locale)}</h2>
       </div>
       {inside.length ? (
         <div class="factory-album" data-about-gallery>
-          {inside.map((p) => (
-            <figure>
+          {inside.map((p, index) => (
+            <figure data-factory-enter={index * 42}>
               <Image
                 src={p.img}
                 alt={p.alt}
@@ -76,7 +78,7 @@ const shows = site.factoryProfile.tradeShowPhotos.flatMap((e) => {
       )}
     </section>
     <section class="families m54-section">
-      <div class="m54-wrap">
+      <div class="m54-wrap" data-factory-enter="0">
         <h2>{t("m54.process", locale)}</h2>
         <p class="process-note">{t("m54.processPending", locale)}</p>
         <ol class="workflow">
@@ -88,14 +90,14 @@ const shows = site.factoryProfile.tradeShowPhotos.flatMap((e) => {
     </section>
     {shows.length > 0 && (
       <section class="m54-wrap m54-section">
-        <div class="section-head">
+        <div class="section-head" data-factory-enter="0">
           <h2>{t("m54.past", locale)}</h2>
           <a class="m54-text" href={localePath("/blog/exhibitions/", locale)}>
             {t("m54.exhibitions", locale)} ↗
           </a>
         </div>
         {shows.map((p) => (
-          <figure class="wide-photo">
+          <figure class="wide-photo" data-factory-enter="0">
             <Image
               src={p.img}
               alt={p.alt}

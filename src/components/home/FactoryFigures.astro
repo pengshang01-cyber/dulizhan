@@ -10,18 +10,43 @@ const { locale } = Astro.props;
 
 <section class="figure-band" aria-label={t("m54.facts", locale)}>
   <div class="m54-wrap">
-    <h2>{t("m54.facts", locale)}</h2>
+    <h2 data-factory-enter="0">{t("m54.facts", locale)}</h2>
     <dl>
       {site.stats
-        .map((stat) => ({
-          label: confirmedLocalized(stat.label, locale),
-          value: confirmedText((locale === "zh" && stat.valueZh) || stat.value),
-        }))
+        .map((stat) => {
+          const value = confirmedText(
+            (locale === "zh" && stat.valueZh) || stat.value,
+          );
+          const year = stat.id === "founded";
+          return {
+            label: confirmedLocalized(stat.label, locale),
+            value,
+            year,
+            parts: year ? undefined : value?.match(/^([0-9,]+)(.*)$/),
+          };
+        })
         .filter((s) => s.label && s.value)
-        .map((s) => (
-          <div>
+        .map((s, index) => (
+          <div data-factory-enter={s.year ? "fade" : (index % 3) * 44}>
             <dt>{s.label}</dt>
-            <dd>{s.value}</dd>
+            <dd>
+              {s.parts ? (
+                <>
+                  <span class="figure-digits">
+                    <span
+                      data-factory-count={Number(
+                        s.parts[1].replaceAll(",", ""),
+                      )}
+                    >
+                      {s.parts[1]}
+                    </span>
+                  </span>
+                  {s.parts[2]}
+                </>
+              ) : (
+                s.value
+              )}
+            </dd>
           </div>
         ))}
     </dl>

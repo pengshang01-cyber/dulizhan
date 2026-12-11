@@ -4,6 +4,7 @@ import { resolveSiteImage } from "../../lib/site-images";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import CustomerCards from "../home/CustomerCards.astro";
 import FamilyCards from "../home/FamilyCards.astro";
+import FactoryMotion from "../home/FactoryMotion.astro";
 import { t, confirmedLocalized, type Locale } from "../../i18n/utils";
 import { localePath } from "../../i18n/routing";
 import solutions from "../../data/solutions.json";
@@ -54,27 +55,28 @@ const intro = s ? s.summary[locale] : t("m54.solintro", locale);
         )}
       </div>
     </section>
+    <FactoryMotion />
     {s ? (
       <>
         <section class="m54-wrap m54-section text-pair">
-          <article>
+          <article data-factory-enter="0">
             <h2>{t("m54.need", locale)}</h2>
             <p>{s.need[locale]}</p>
           </article>
-          <article>
+          <article data-factory-enter="48">
             <h2>{t("m54.offer", locale)}</h2>
             <p>{s.offer[locale]}</p>
           </article>
         </section>
         <section class="families m54-section">
           <div class="m54-wrap">
-            <div class="section-head">
+            <div class="section-head" data-factory-enter="0">
               <h2>{t("m54.recommend", locale)}</h2>
             </div>
             <FamilyCards locale={locale} categories={s.categories} />
           </div>
         </section>
-        <section class="m54-wrap m54-section">
+        <section class="m54-wrap m54-section" data-factory-enter="0">
           <h2>{t("m54.storage", locale)}</h2>
           <p class="m54-copy">
             {t("m54.moq", locale)}{" "}

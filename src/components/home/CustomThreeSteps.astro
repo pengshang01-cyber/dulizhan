@@ -10,7 +10,7 @@ const { locale, compact = false } = Astro.props;
 
 <section class="m54 custom-three" aria-labelledby="custom-process-title">
   <div class="m54-wrap">
-    <div class="section-head">
+    <div class="section-head" data-factory-enter="0">
       <h2 id="custom-process-title">{t("m54.customTitle", locale)}</h2>
       {!compact && (
         <a class="m54-text" href={localePath("/custom/", locale)}>
@@ -20,7 +20,7 @@ const { locale, compact = false } = Astro.props;
     </div>
     <ol>
       {[1, 2, 3].map((n) => (
-        <li>
+        <li data-factory-enter={(n - 1) * 44}>
           <span aria-hidden="true">0{n}</span>
           <h3>{t("m54.step" + n, locale)}</h3>
         </li>
@@ -29,6 +29,7 @@ const { locale, compact = false } = Astro.props;
     <a
       class="m54-btn"
       data-track="customizer_open"
+      data-factory-enter="0"
       href={localePath("/customize/5039/", locale)}
     >
       {t("m54.s1link", locale)} <span aria-hidden="true">↗</span>

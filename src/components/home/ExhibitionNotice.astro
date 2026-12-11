@@ -14,7 +14,7 @@ interface Props {
 const { locale, event } = Astro.props;
 ---
 
-<aside class="show-notice" data-exhibition={event.slug}>
+<aside class="show-notice" data-exhibition={event.slug} data-factory-enter="0">
   <div>
     <p class="m54-kicker">{t("m54.exhibitions", locale)}</p>
     <h3>

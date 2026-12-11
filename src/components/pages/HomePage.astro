@@ -7,6 +7,7 @@ import { getBlogPosts } from "../../lib/blog";
 import { blogHref } from "../../lib/blog-rules";
 import { exhibitions, exhibitionEnds } from "../../lib/exhibitions";
 import FactoryCarousel from "../home/FactoryCarousel.astro";
+import FactoryMotion from "../home/FactoryMotion.astro";
 import CustomerCards from "../home/CustomerCards.astro";
 import FamilyCards from "../home/FamilyCards.astro";
 import FactoryFigures from "../home/FactoryFigures.astro";
@@ -28,6 +29,7 @@ const founded = site.stats.find((x) => x.id === "founded")?.value;
 >
   <div class="m54">
     <FactoryCarousel locale={locale} />
+    <FactoryMotion />
     <div class="m54-wrap intro-strip">
       <p>
         {founded
@@ -36,14 +38,14 @@ const founded = site.stats.find((x) => x.id === "founded")?.value;
       </p>
     </div>
     <section class="m54-wrap m54-section customers">
-      <div class="section-head">
+      <div class="section-head" data-factory-enter="0">
         <h2>{t("m54.soltitle", locale)}</h2>
       </div>
       <CustomerCards locale={locale} />
     </section>
     <section class="families m54-section">
       <div class="m54-wrap">
-        <div class="section-head">
+        <div class="section-head" data-factory-enter="0">
           <h2>{t("m54.families", locale)}</h2>
           <a class="m54-text" href={localePath("/products/", locale)}>
             {t("m54.allProducts", locale)} ↗
@@ -54,38 +56,31 @@ const founded = site.stats.find((x) => x.id === "founded")?.value;
     </section>
     <FactoryFigures locale={locale} />
     <CustomThreeSteps locale={locale} />
-    <section class="m54-wrap quality-line">
-      <div>
-        <h2>{t("nav.quality", locale)}</h2>
-        <p>{t("m54.qualityPending", locale)}</p>
-      </div>
-      <a class="m54-text" href={localePath("/quality/", locale)}>
-        {t("m54.qualityLink", locale)} ↗
-      </a>
-    </section>
     <section class="m54-wrap m54-section">
       {exhibitions
         .filter((e) => Date.now() < exhibitionEnds(e))
         .map((event) => (
           <ExhibitionNotice locale={locale} event={event} />
         ))}
-      <div class="section-head">
+      <div class="section-head" data-factory-enter="0">
         <h2>{t("m54.news", locale)}</h2>
         <a class="m54-text" href={localePath("/blog/", locale)}>
           {t("m54.allNews", locale)} ↗
         </a>
       </div>
       <div class="news-grid">
-        {posts.map((p) => (
-          <a href={blogHref(p.id, locale)}>
-            <Image
-              src={p.data.cover}
-              alt=""
-              widths={[320, 560]}
-              sizes="(max-width:700px) 30vw, 32vw"
-              loading="lazy"
-              format="webp"
-            />
+        {posts.map((p, index) => (
+          <a href={blogHref(p.id, locale)} data-factory-enter={index * 42}>
+            <span class="news-cover">
+              <Image
+                src={p.data.cover}
+                alt=""
+                widths={[200, 360, 560]}
+                sizes="(max-width: 700px) 100px, 30vw"
+                loading="lazy"
+                format="webp"
+              />
+            </span>
             <div>
               <time datetime={p.data.date}>{p.data.date}</time>
               <h3>{confirmedLocalized(p.data.title, locale)}</h3>
@@ -94,7 +89,7 @@ const founded = site.stats.find((x) => x.id === "founded")?.value;
         ))}
       </div>
     </section>
-    <section class="quote-band">
+    <section class="quote-band" data-factory-enter="0">
       <div class="m54-wrap">
         <div>
           <h2>{t("m54.inquiryTitle", locale)}</h2>

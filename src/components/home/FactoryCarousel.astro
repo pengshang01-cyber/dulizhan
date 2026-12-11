@@ -4,6 +4,7 @@ import { site } from "../../config/site";
 import { resolveSiteImage } from "../../lib/site-images";
 import { localePath } from "../../i18n/routing";
 import { t, confirmedLocalized, type Locale } from "../../i18n/utils";
+
 interface Props {
   locale: Locale;
 }
@@ -12,7 +13,7 @@ const path = (name: string) => "../assets/images/site/m54-" + name + ".webp";
 const sources = [
   {
     wide: site.homeHeroImage,
-    mobile: path("workshop-mobile"),
+    mobile: site.homeHeroMobileImage,
     tag: "m54.foshan",
     link: "/about/",
     alt: confirmedLocalized(site.homeHeroAlt, locale) ?? "",
@@ -32,21 +33,34 @@ const sources = [
     alt: t("m54.s2alt", locale),
   },
 ];
+const desktopSizes = "(min-width: 1600px) 928px, 58vw";
 const slides = await Promise.all(
   sources.map(async (slide, index) => {
-    const wide = resolveSiteImage(slide.wide),
-      mobile = resolveSiteImage(slide.mobile);
-    if (!wide || !mobile) return { ...slide, index, image: null };
-    const [desktop, small, retina] = await Promise.all([
-      getImage({ src: wide, width: 1152, format: "webp", quality: 71 }),
-      getImage({ src: mobile, width: 480, format: "webp", quality: 69 }),
-      getImage({ src: mobile, width: 760, format: "webp", quality: 71 }),
+    const wide = resolveSiteImage(slide.wide);
+    if (!wide)
+      return { ...slide, index, desktop: undefined, mobile: undefined };
+    const mobile = resolveSiteImage(slide.mobile) ?? wide;
+    const desktopWidth = Math.min(wide.width, index === 0 ? 1280 : 1152);
+    const mobileWidth = Math.min(mobile.width, 760);
+    const [desktop, phone] = await Promise.all([
+      getImage({
+        src: wide,
+        width: desktopWidth,
+        widths: [640, 960, desktopWidth].filter(
+          (width) => width <= desktopWidth,
+        ),
+        format: "webp",
+        quality: 72,
+      }),
+      getImage({
+        src: mobile,
+        width: mobileWidth,
+        widths: [384, 540, mobileWidth].filter((width) => width <= mobileWidth),
+        format: "webp",
+        quality: 68,
+      }),
     ]);
-    return {
-      ...slide,
-      index,
-      image: { desktop: desktop.src, small: small.src, retina: retina.src },
-    };
+    return { ...slide, index, desktop, mobile: phone };
   }),
 );
 ---
@@ -54,6 +68,7 @@ const slides = await Promise.all(
 <section
   class="hero-carousel"
   id="home-hero"
+  data-factory-carousel
   aria-label={t("m54.hero", locale)}
 >
   <h1 class="sr-only">{t("m54.hero", locale)}</h1>
@@ -79,25 +94,35 @@ const slides = await Promise.all(
             <span aria-hidden="true">↗</span>
           </a>
         </div>
-        {s.image ? (
-          <picture class="hero-photo">
-            <source
-              media="(max-width: 700px)"
-              sizes="100vw"
-              srcset={s.image.small + " 480w, " + s.image.retina + " 760w"}
-            />
-            <img
-              src={s.image.desktop}
-              width="1152"
-              height="758"
-              alt={s.alt}
-              loading={s.index === 0 ? "eager" : "lazy"}
-              fetchpriority={s.index === 0 ? "high" : "low"}
-              data-home-hero={s.index === 0 ? true : undefined}
-            />
-          </picture>
+        {s.desktop && s.mobile ? (
+          <figure class="hero-frame">
+            <picture class="hero-photo">
+              <source
+                media="(max-width: 700px)"
+                sizes="100vw"
+                srcset={s.mobile.srcSet.attribute}
+              />
+              <img
+                src={s.desktop.src}
+                srcset={s.desktop.srcSet.attribute}
+                sizes={desktopSizes}
+                width={s.desktop.attributes.width}
+                height={s.desktop.attributes.height}
+                alt={s.alt}
+                loading={s.index === 0 ? "eager" : "lazy"}
+                fetchpriority={s.index === 0 ? "high" : "low"}
+                decoding="async"
+                data-home-hero={s.index === 0 ? true : undefined}
+              />
+            </picture>
+            {s.index === 0 && s.alt && (
+              <figcaption class="hero-credit" aria-hidden="true">
+                {s.alt}
+              </figcaption>
+            )}
+          </figure>
         ) : (
-          <p class="hero-photo">{t("m54.photoPending", locale)}</p>
+          <p class="hero-frame">{t("m54.photoPending", locale)}</p>
         )}
       </div>
     ))}
@@ -109,5 +134,29 @@ const slides = await Promise.all(
         {t("m54.sl" + s.index, locale)}
       </label>
     ))}
+    <button
+      type="button"
+      class="hero-rotation"
+      data-hero-rotation
+      aria-label={t("m54.pauseSlides", locale)}
+      data-pause-label={t("m54.pauseSlides", locale)}
+      data-resume-label={t("m54.resumeSlides", locale)}
+      hidden
+    >
+      <span aria-hidden="true" data-rotation-pause>
+        Ⅱ
+      </span>
+      <span aria-hidden="true" data-rotation-play>
+        ▶
+      </span>
+    </button>
   </div>
 </section>
+
+<script>
+  import { setupFactoryCarousel } from "../../lib/factory-carousel";
+  const carousel = document.querySelector<HTMLElement>(
+    "[data-factory-carousel]",
+  );
+  if (carousel) setupFactoryCarousel(carousel);
+</script>

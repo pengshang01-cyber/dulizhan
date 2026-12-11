@@ -1,0 +1,99 @@
+<script>
+  const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
+  if (
+    !motion.matches &&
+    "IntersectionObserver" in window &&
+    typeof HTMLElement.prototype.animate === "function"
+  ) {
+    const playing = new Set<Animation>();
+    const numbers = new Intl.NumberFormat("en-US", {
+      maximumFractionDigits: 1,
+    });
+
+    function count(digits: HTMLElement) {
+      const target = Number(digits.dataset.factoryCount);
+      if (!Number.isSafeInteger(target) || target < 1) return;
+      const counter = document.createElement("span");
+      counter.className = "figure-counter";
+      counter.setAttribute("aria-hidden", "true");
+      counter.textContent = "0";
+      digits.after(counter);
+
+      // 浏览器在这段动画结束时自动恢复原数字，即使计数回调中断。
+      const duration = 1500;
+      const original = digits.animate(
+        [{ opacity: 0 }, { opacity: 0 }],
+        duration,
+      );
+      const interim = counter.animate(
+        [{ opacity: 1 }, { opacity: 1 }],
+        duration,
+      );
+      playing.add(original);
+      const start = performance.now();
+      let frame = 0;
+      const finish = () => {
+        cancelAnimationFrame(frame);
+        counter.remove();
+        interim.cancel();
+        playing.delete(original);
+      };
+      void original.finished.then(finish, finish);
+      const tick = (now: number) => {
+        const elapsed = now - start;
+        if (elapsed >= duration) return;
+        const fraction = Math.max(0, elapsed / duration);
+        const amount = target * (1 - (1 - fraction) ** 2);
+        counter.textContent = numbers.format(
+          target === 1 ? Math.floor(amount * 10) / 10 : Math.floor(amount),
+        );
+        frame = requestAnimationFrame(tick);
+      };
+      frame = requestAnimationFrame(tick);
+    }
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        for (const { target, isIntersecting } of entries) {
+          if (!isIntersecting || !(target instanceof HTMLElement)) continue;
+          observer.unobserve(target);
+          const start: Keyframe = { opacity: 0 };
+          const end: Keyframe = { opacity: 1 };
+          if (target.dataset.factoryEnter !== "fade") {
+            start.transform = "translateY(18px)";
+            end.transform = "translateY(0)";
+          }
+          const delay = Number(target.dataset.factoryEnter) || 0;
+          const entrance = target.animate([start, end], {
+            duration: 480,
+            delay,
+            easing: "cubic-bezier(.2,.7,.2,1)",
+            fill: "backwards",
+          });
+          playing.add(entrance);
+          void entrance.finished.then(
+            () => playing.delete(entrance),
+            () => playing.delete(entrance),
+          );
+          const digits = target.querySelector<HTMLElement>(
+            "[data-factory-count]",
+          );
+          if (digits) count(digits);
+        }
+      },
+      { threshold: 0.12 },
+    );
+
+    for (const element of document.querySelectorAll<HTMLElement>(
+      "[data-factory-enter]",
+    )) {
+      const box = element.getBoundingClientRect();
+      if (box.top >= innerHeight) observer.observe(element);
+    }
+    motion.addEventListener("change", () => {
+      if (!motion.matches) return;
+      observer.disconnect();
+      for (const animation of playing) animation.cancel();
+    });
+  }
+</script>

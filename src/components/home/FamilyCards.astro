@@ -51,8 +51,12 @@ const entries = categories.flatMap((id) => {
 ---
 
 <div class="family-grid">
-  {entries.map((c) => (
-    <a href={localePath("/products/" + c.id + "/", locale)} class="family-card">
+  {entries.map((c, index) => (
+    <a
+      href={localePath("/products/" + c.id + "/", locale)}
+      class="family-card"
+      data-factory-enter={index * 42}
+    >
       <div>
         <Image
           src={c.image.image}

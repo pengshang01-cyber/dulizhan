@@ -1255,7 +1255,13 @@ content:
           media: site
       - name: homeHeroImage
         label: 首页主图
-        description: 上传真实厂房外景，建议长边 1920 像素、横构图，保留两栋厂房与招牌。留空时隐藏主图。
+        description: 上传工厂确认的横构图。以原文件的清晰度为准，留空时隐藏主图。
+        type: image
+        options:
+          media: site
+      - name: homeHeroMobileImage
+        label: 首页主图（手机）
+        description: 可上传同一张图的手机裁切版，留空时使用电脑图。
         type: image
         options:
           media: site

@@ -50,6 +50,7 @@ export const siteSchema = z.object({
   logo: optionalImagePath,
   ogImage: optionalImagePath,
   homeHeroImage: optionalImagePath,
+  homeHeroMobileImage: optionalImagePath,
   homeHeroAlt: optionalLocalizedText,
   aboutGallery: mediaEntries,
   factoryProfile: z.preprocess(
@@ -129,7 +130,6 @@ export const navigation = [
   { key: "nav.solutions", href: "/solutions/" },
   { key: "nav.custom", href: "/custom/" },
   { key: "nav.about", href: "/about/" },
-  { key: "nav.quality", href: "/quality/" },
   { key: "nav.blog", href: "/blog/" },
   { key: "nav.contact", href: "/contact/" },
 ] as const;
