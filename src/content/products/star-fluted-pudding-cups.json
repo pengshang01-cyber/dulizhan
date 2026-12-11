@@ -21,7 +21,56 @@
       "zh": "颜色可选金色、银色、深棕色、蓝绿色、粉色。"
     }
   ],
+  "photoFirst": true,
   "images": [
+    {
+      "image": "../../assets/images/products/star-fluted-pudding-cups-m56-27-white.webp",
+      "alt": {
+        "en": "White star-fluted pudding cup with a white interior",
+        "zh": "星纹布丁杯，白色外壁、白色内壁"
+      },
+      "viewId": "white"
+    },
+    {
+      "image": "../../assets/images/products/star-fluted-pudding-cups-m56-28-blue.webp",
+      "alt": {
+        "en": "Turquoise star-fluted pudding cup with a white interior",
+        "zh": "星纹布丁杯，蓝绿色外壁、白色内壁"
+      },
+      "viewId": "blue"
+    },
+    {
+      "image": "../../assets/images/products/star-fluted-pudding-cups-m56-29-orange.webp",
+      "alt": {
+        "en": "Orange-toned red star-fluted pudding cup with a white interior",
+        "zh": "星纹布丁杯，红色（偏橘）外壁、白色内壁"
+      },
+      "viewId": "orange"
+    },
+    {
+      "image": "../../assets/images/products/star-fluted-pudding-cups-m56-30-lilac.webp",
+      "alt": {
+        "en": "Lavender star-fluted pudding cup with a white interior",
+        "zh": "星纹布丁杯，浅紫色外壁、白色内壁"
+      },
+      "viewId": "lilac"
+    },
+    {
+      "image": "../../assets/images/products/star-fluted-pudding-cups-m56-31-pink.webp",
+      "alt": {
+        "en": "Pink star-fluted pudding cup with a white interior",
+        "zh": "星纹布丁杯，粉色外壁、白色内壁"
+      },
+      "viewId": "pink"
+    },
+    {
+      "image": "../../assets/images/products/star-fluted-pudding-cups-m56-34-green.webp",
+      "alt": {
+        "en": "Green star-fluted pudding cup with a white interior",
+        "zh": "星纹布丁杯，绿色外壁、白色内壁"
+      },
+      "viewId": "green"
+    },
     {
       "image": "../../assets/images/products/star-fluted-pudding-cups-01.webp",
       "alt": {
@@ -44,6 +93,53 @@
       }
     }
   ],
+  "styleGallery": {
+    "printable": false,
+    "styles": [
+      {
+        "name": {
+          "en": "White",
+          "zh": "白色"
+        },
+        "image": "../../assets/images/products/star-fluted-pudding-cups-m56-27-white.webp"
+      },
+      {
+        "name": {
+          "en": "Turquoise",
+          "zh": "蓝绿色"
+        },
+        "image": "../../assets/images/products/star-fluted-pudding-cups-m56-28-blue.webp"
+      },
+      {
+        "name": {
+          "en": "Orange-toned red",
+          "zh": "红色（偏橘）"
+        },
+        "image": "../../assets/images/products/star-fluted-pudding-cups-m56-29-orange.webp"
+      },
+      {
+        "name": {
+          "en": "Lavender",
+          "zh": "浅紫色"
+        },
+        "image": "../../assets/images/products/star-fluted-pudding-cups-m56-30-lilac.webp"
+      },
+      {
+        "name": {
+          "en": "Pink",
+          "zh": "粉色"
+        },
+        "image": "../../assets/images/products/star-fluted-pudding-cups-m56-31-pink.webp"
+      },
+      {
+        "name": {
+          "en": "Green",
+          "zh": "绿色"
+        },
+        "image": "../../assets/images/products/star-fluted-pudding-cups-m56-34-green.webp"
+      }
+    ]
+  },
   "material": { "en": "PET-coated paper", "zh": "PET 淋膜纸" },
   "gsm": 220,
   "sizes": [

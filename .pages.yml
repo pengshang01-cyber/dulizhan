@@ -188,13 +188,20 @@ content:
         label: 用第一张产品照片作主图
         description: 有 3D 展示的产品，白底照片验收通过后打开。列表和详情页先显示照片，买家仍可点开 3D。
         type: boolean
+      - name: matchingLid
+        label: 配套盖
+        description: 选同款杯子对应的盖子。杯子和盖子网页会互相链接，售卖方式以询价回复为准。
+        type: reference
+        options:
+          collection: products
+          label: "{title.zh}"
       - name: images
         label: 产品图片
-        description: 第一张用作封面，只使用实拍或核对过的产品图。尺寸对比图和验收通过的成品展示只放在后续位置。
+        description: 第一张用作封面，只使用核对过的产品图。带盖效果、尺寸对比图和成品展示放在后面。
         type: object
         list:
           min: 1
-          max: 12
+          max: 16
         required: true
         fields:
           - name: image
@@ -223,6 +230,16 @@ content:
             label: 这款颜色或规格的图片链接名
             description: 选填。小写英文字母、数字和连字符。发产品链接时加 ?view=链接名 会先看到对应图片。
             type: string
+          - name: lidView
+            label: 杯盖展示方式
+            description: 只用于有配套盖的杯子照片；盖子单独的图留空。
+            type: select
+            options:
+              values:
+                - value: without-lid
+                  label: 不含盖
+                - value: with-lid
+                  label: 带盖效果
           - name: patternExample
             label: 花色示例
             description: 工厂已确认、用于展示印花或素白外观的产品图可勾选。图库会说明花色可按客户设计印刷。
