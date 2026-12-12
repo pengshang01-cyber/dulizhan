@@ -728,23 +728,29 @@ export async function importSpecs2026(root: string, planOnly: boolean) {
     if (!reviewRows.has(id) && !held.some((item) => item.id === id))
       throw new Error("发现未经审核匹配的规格序号：" + id);
 
-  // These palettes were reviewed against the later factory workbook. Preserve the
-  // approved site names when reimporting this earlier specifications workbook.
-  const reviewedMetalColors = new Set([
-    "metallic-molded-baking-cups",
-    "double-sided-gold-round-rolled-rim-cups",
-    "double-sided-gold-square-rolled-rim-cups",
-    "double-sided-gold-rectangular-rolled-rim-cups",
-    "double-sided-gold-flame-cups",
+  // 这些颜色已按较新的工厂表核定，导入旧表时保留网站资料。
+  const metalColorSource = "工厂 2026-12-10 确认的金属杯颜色";
+  const reviewedColorSources = new Map([
+    ["metallic-molded-baking-cups", metalColorSource],
+    ["double-sided-gold-round-rolled-rim-cups", metalColorSource],
+    ["double-sided-gold-square-rolled-rim-cups", metalColorSource],
+    ["double-sided-gold-rectangular-rolled-rim-cups", metalColorSource],
+    ["double-sided-gold-flame-cups", metalColorSource],
+    [
+      "star-fluted-pudding-cups",
+      "2026-12-11《材料与产品关联表》产品规格 154–156",
+    ],
+    ["mushroom-baking-cups", "2026-12-11《材料与产品关联表》产品规格 177–178"],
   ]);
   for (const product of catalog.values()) {
-    if (reviewedMetalColors.has(product.slug)) {
+    const reviewedSource = reviewedColorSources.get(product.slug);
+    if (reviewedSource) {
       delete product.moreColorsOnRequest;
       colors.push({
         slug: product.slug,
         title: product.title.zh,
         colors: product.colors,
-        sources: ["工厂 2026-12-10 确认的金属杯颜色"],
+        sources: [reviewedSource],
       });
       continue;
     }

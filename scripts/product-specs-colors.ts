@@ -65,11 +65,6 @@ const selections = [
     "中文 PDF 4，方形 PET 透明托",
   ),
   evidence(
-    "mushroom-baking-cups",
-    ["white", "black", "red", "pink", "yellow", "green", "blue", "lavender"],
-    "中文 PDF 5，蘑菇杯独立样杯",
-  ),
-  evidence(
     [
       "square-coated-paper-boxes",
       "rectangular-coated-paper-boxes",
@@ -383,22 +378,6 @@ const selections = [
     "round-foil-air-fryer-liners",
     ["silver"],
     "中文 PDF 41、英文 PDF 39，下栏圆形铝箔复合纸示例",
-  ),
-  evidence(
-    "star-fluted-pudding-cups",
-    [
-      "gold",
-      "silver",
-      "darkBrown",
-      "turquoise",
-      "pink",
-      "lavender",
-      "white",
-      "lime",
-      "green",
-      "red",
-    ],
-    "中文 PDF 42、英文 PDF 40，BD 系列及同页金银色样；45/50/75 mm 对应 Excel 行 130–132",
   ),
   evidence(
     "paper-dessert-cups",
