@@ -1,0 +1,162 @@
+---
+import { getImage } from "astro:assets";
+import { site } from "../../config/site";
+import { resolveSiteImage } from "../../lib/site-images";
+import { localePath } from "../../i18n/routing";
+import { t, confirmedLocalized, type Locale } from "../../i18n/utils";
+
+interface Props {
+  locale: Locale;
+}
+const { locale } = Astro.props;
+const path = (name: string) => "../assets/images/site/m54-" + name + ".webp";
+const sources = [
+  {
+    wide: site.homeHeroImage,
+    mobile: site.homeHeroMobileImage,
+    tag: "m54.foshan",
+    link: "/about/",
+    alt: confirmedLocalized(site.homeHeroAlt, locale) ?? "",
+  },
+  {
+    wide: path("printed-wide"),
+    mobile: path("printed-mobile"),
+    tag: "m54.s1tag",
+    link: "/customize/5039/",
+    alt: t("m54.s1alt", locale),
+  },
+  {
+    wide: path("bakery-box-wide"),
+    mobile: path("bakery-box-mobile"),
+    tag: "m54.s2tag",
+    link: "/products/",
+    alt: t("m54.s2alt", locale),
+  },
+];
+const desktopSizes = "(min-width: 1600px) 928px, 58vw";
+const slides = await Promise.all(
+  sources.map(async (slide, index) => {
+    const wide = resolveSiteImage(slide.wide);
+    if (!wide)
+      return { ...slide, index, desktop: undefined, mobile: undefined };
+    const mobile = resolveSiteImage(slide.mobile) ?? wide;
+    const desktopWidth = Math.min(wide.width, index === 0 ? 1280 : 1152);
+    const mobileWidth = Math.min(mobile.width, 760);
+    const [desktop, phone] = await Promise.all([
+      getImage({
+        src: wide,
+        width: desktopWidth,
+        widths: [640, 960, desktopWidth].filter(
+          (width) => width <= desktopWidth,
+        ),
+        format: "webp",
+        quality: 72,
+      }),
+      getImage({
+        src: mobile,
+        width: mobileWidth,
+        widths: [384, 540, mobileWidth].filter((width) => width <= mobileWidth),
+        format: "webp",
+        quality: 68,
+      }),
+    ]);
+    return { ...slide, index, desktop, mobile: phone };
+  }),
+);
+---
+
+<section
+  class="hero-carousel"
+  id="home-hero"
+  data-factory-carousel
+  aria-label={t("m54.hero", locale)}
+>
+  <h1 class="sr-only">{t("m54.hero", locale)}</h1>
+  {slides.map((s) => (
+    <input
+      class="hero-radio sr-only"
+      type="radio"
+      name="home-slides"
+      id={"hero-pick-" + s.index}
+      checked={s.index === 0}
+      aria-label={t("m54.sl" + s.index, locale)}
+    />
+  ))}
+  <div class="hero-slides">
+    {slides.map((s) => (
+      <div class="hero-slide" data-slide={s.index}>
+        <div class="hero-copy">
+          <p class="m54-kicker">{t(s.tag, locale)}</p>
+          <h2>{t("m54.s" + s.index + "title", locale)}</h2>
+          <p>{t("m54.s" + s.index + "desc", locale)}</p>
+          <a class="m54-btn" href={localePath(s.link, locale)}>
+            {t("m54.s" + s.index + "link", locale)}
+            <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+        {s.desktop && s.mobile ? (
+          <figure class="hero-frame">
+            <picture class="hero-photo">
+              <source
+                media="(max-width: 700px)"
+                sizes="100vw"
+                srcset={s.mobile.srcSet.attribute}
+              />
+              <img
+                src={s.desktop.src}
+                srcset={s.desktop.srcSet.attribute}
+                sizes={desktopSizes}
+                width={s.desktop.attributes.width}
+                height={s.desktop.attributes.height}
+                alt={s.alt}
+                loading={s.index === 0 ? "eager" : "lazy"}
+                fetchpriority={s.index === 0 ? "high" : "low"}
+                decoding="async"
+                data-home-hero={s.index === 0 ? true : undefined}
+              />
+            </picture>
+            {s.index === 0 && s.alt && (
+              <figcaption class="hero-credit" aria-hidden="true">
+                {s.alt}
+              </figcaption>
+            )}
+          </figure>
+        ) : (
+          <p class="hero-frame">{t("m54.photoPending", locale)}</p>
+        )}
+      </div>
+    ))}
+  </div>
+  <div class="hero-tabs" role="group" aria-label={t("m54.slideChoice", locale)}>
+    {slides.map((s) => (
+      <label for={"hero-pick-" + s.index}>
+        <i aria-hidden="true"></i>
+        {t("m54.sl" + s.index, locale)}
+      </label>
+    ))}
+    <button
+      type="button"
+      class="hero-rotation"
+      data-hero-rotation
+      aria-label={t("m54.pauseSlides", locale)}
+      data-pause-label={t("m54.pauseSlides", locale)}
+      data-resume-label={t("m54.resumeSlides", locale)}
+      hidden
+    >
+      <span aria-hidden="true" data-rotation-pause>
+        Ⅱ
+      </span>
+      <span aria-hidden="true" data-rotation-play>
+        ▶
+      </span>
+    </button>
+  </div>
+</section>
+
+<script>
+  import { setupFactoryCarousel } from "../../lib/factory-carousel";
+  const carousel = document.querySelector<HTMLElement>(
+    "[data-factory-carousel]",
+  );
+  if (carousel) setupFactoryCarousel(carousel);
+</script>

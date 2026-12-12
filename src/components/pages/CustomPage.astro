@@ -7,7 +7,9 @@ import { Image } from "astro:assets";
 import Button from "../Button.astro";
 import CheckList from "../CheckList.astro";
 import Container from "../Container.astro";
-import CustomizationSteps from "../CustomizationSteps.astro";
+import CustomThreeSteps from "../home/CustomThreeSteps.astro";
+import FactoryMotion from "../home/FactoryMotion.astro";
+import "../../styles/factory-pages.css";
 import DisplayHeading from "../DisplayHeading.astro";
 import Eyebrow from "../Eyebrow.astro";
 import OemOdmDetails from "../OemOdmDetails.astro";
@@ -141,6 +143,13 @@ interface Props {
         </p>
         <div class="mt-7 flex flex-wrap gap-3">
           <QuoteButton locale={locale} />
+          <Button
+            href={localePath("/customize/5039/", locale)}
+            variant="secondary"
+            data-track="customizer_open"
+          >
+            {t("m54.s1link", locale)}
+          </Button>
           <Button href={localePath("/products/", locale)} variant="secondary">
             {t("pages.custom.explore_cup_styles", locale)}
           </Button>
@@ -166,6 +175,9 @@ interface Props {
     </Container>
   </section>
 
+  <FactoryMotion />
+  <CustomThreeSteps locale={locale} compact />
+
   <Container class="py-12">
     <SectionHeading id="services-title" title={t("services.title", locale)} />
     <OemOdmDetails locale={locale} class="mt-6" />
@@ -187,7 +199,10 @@ interface Props {
       />
       <ul class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {options.map(({ title, description }, index) => (
-          <li class="rounded-panel border border-line bg-white p-6 sm:p-7">
+          <li
+            data-factory-enter={(index % 3) * 110}
+            class="rounded-panel border border-line bg-white p-6 sm:p-7"
+          >
             <span
               aria-hidden="true"
               class="grid size-10 place-items-center rounded-control border border-copper font-display text-xl text-copper"
@@ -219,9 +234,10 @@ interface Props {
           id="design-examples-title"
         />
         <ul class="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-          {examples.map(({ heading, description, image, alt, href }) => (
+          {examples.map(({ heading, description, image, alt, href }, index) => (
             <li
               data-design-example
+              data-factory-enter={(index % 3) * 110}
               class="overflow-hidden rounded-panel border border-line bg-white"
             >
               {image && (
@@ -266,24 +282,6 @@ interface Props {
   )}
 
   <section
-    aria-labelledby="custom-process-title"
-    class="dark-surface py-14 sm:py-20"
-  >
-    <Container>
-      <SectionHeading
-        eyebrow={t("pages.custom.from_artwork_to_order", locale)}
-        title={t("pages.custom.the_custom_process", locale)}
-        id="custom-process-title"
-        description={t(
-          "pages.custom.we_work_through_your_design_and_sample_with",
-          locale,
-        )}
-      />
-      <CustomizationSteps locale={locale} />
-    </Container>
-  </section>
-
-  <section
     aria-labelledby="custom-policies-title"
     class="border-b border-line py-14 sm:py-20"
   >
@@ -299,8 +297,11 @@ interface Props {
       />
       {policies.length > 0 && (
         <dl class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {policies.map(({ label, value }) => (
-            <div class="rounded-panel border border-line bg-white p-6">
+          {policies.map(({ label, value }, index) => (
+            <div
+              class="rounded-panel border border-line bg-white p-6"
+              data-factory-enter={(index % 3) * 110}
+            >
               <dt class="text-xs font-bold tracking-[0.12em] text-ink-soft uppercase">
                 {label}
               </dt>
@@ -327,8 +328,11 @@ interface Props {
           id="custom-cases-title"
         />
         <div class="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-          {cases.map(({ title, summary, image, alt }) => (
-            <article class="overflow-hidden rounded-panel border border-line bg-white">
+          {cases.map(({ title, summary, image, alt }, index) => (
+            <article
+              class="overflow-hidden rounded-panel border border-line bg-white"
+              data-factory-enter={(index % 3) * 110}
+            >
               <Image
                 src={image}
                 alt={alt}
@@ -357,6 +361,7 @@ interface Props {
 
   <section
     aria-labelledby="custom-quote-title"
+    data-factory-enter="0"
     class="dark-surface border-b border-sand/20 py-14 sm:py-20"
   >
     <Container class="flex flex-col items-start gap-7 lg:flex-row lg:items-center lg:justify-between">

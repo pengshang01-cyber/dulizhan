@@ -66,6 +66,79 @@ function successfulFetch() {
     .mockResolvedValueOnce(Response.json({ id: "test-message-id" }));
 }
 
+describe("exhibition visits", () => {
+  const slug = "bakery-china-2027";
+  it.each(["en", "zh"] as const)(
+    "puts only the chosen meeting in the %s email",
+    (locale) => {
+      const result = validateInquiryPayload({
+        ...payload,
+        locale,
+        meeting: slug,
+      });
+      if (!result.ok) throw new Error("Meeting should be accepted");
+      const message = buildInquiryEmail(result.data, new Date("2026-12-10"));
+      const topic =
+        locale === "zh"
+          ? "Bakery China 2027 展位见面"
+          : "Bakery China 2027 booth meeting";
+      for (const part of [message.subject, message.html, message.text])
+        expect(part).toContain(topic);
+      expect(buildInquiryEmail(payload, new Date()).subject).not.toContain(
+        "Bakery China",
+      );
+      expect(
+        validateInquiryPayload({ ...payload, meeting: "unlisted" }).ok,
+      ).toBe(false);
+    },
+  );
+  it.each(["/", "/zh/"])(
+    "removes just the promotion at Shanghai midnight on %s",
+    async (path) => {
+      const assets = {
+        fetch: async () =>
+          new Response(
+            '<main><aside data-exhibition="bakery-china-2027">May show</aside><aside>News</aside></main>',
+            { headers: { "content-type": "text/html", etag: "old" } },
+          ),
+      };
+      const visit = (path: string, when: string, method = "GET") =>
+        handleRequest(
+          new Request("https://junbeili.com" + path, { method }),
+          { ASSETS: assets },
+          { now: () => new Date(when) },
+        );
+      const last = "2027-05-20T23:59:59+08:00";
+      const next = "2027-05-21T00:00:00+08:00";
+      expect(await (await visit(path, last)).text()).toContain("May show");
+      const home = await visit(path, next);
+      expect(await home.text()).toBe("<main><aside>News</aside></main>");
+      expect(home.headers.has("etag")).toBe(false);
+      expect(await (await visit(path, next, "HEAD")).text()).toBe("");
+      expect(
+        await (
+          await visit(path + "blog/exhibitions/" + slug + "/", next)
+        ).text(),
+      ).toContain("May show");
+    },
+  );
+  it.each(["", "/zh"])(
+    "keeps queries when redirecting the news alias %s",
+    async (prefix) => {
+      const res = await handleRequest(
+        new Request(
+          "https://junbeili.com" + prefix + "/news/exhibitions?from=menu",
+        ),
+        environment(),
+      );
+      expect(res.status).toBe(301);
+      expect(res.headers.get("location")).toBe(
+        "https://junbeili.com" + prefix + "/blog/exhibitions/?from=menu",
+      );
+    },
+  );
+});
+
 describe("inquiry payload validation", () => {
   it("accepts the form contract with nullable line quantities", () => {
     const items = payload.items.map(({ slug, title, category, quantity }) => ({

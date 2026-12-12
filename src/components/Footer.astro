@@ -84,13 +84,15 @@ const linkClass = "rounded-control hover:text-copper";
         {t("nav.quickLinks", locale)}
       </h2>
       <ul class="mt-3.5 grid gap-2.5 text-sm">
-        {navigation.map(({ key, href }) => (
-          <li>
-            <a href={localePath(href, locale)} class={linkClass}>
-              {t(key, locale)}
-            </a>
-          </li>
-        ))}
+        {[...navigation, { key: "nav.faq", href: "/faq/" }].map(
+          ({ key, href }) => (
+            <li>
+              <a href={localePath(href, locale)} class={linkClass}>
+                {t(key, locale)}
+              </a>
+            </li>
+          ),
+        )}
       </ul>
     </nav>
 

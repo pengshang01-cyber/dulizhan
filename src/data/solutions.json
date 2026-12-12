@@ -1,0 +1,122 @@
+[
+  {
+    "slug": "food-manufacturers",
+    "name": {
+      "zh": "食品工厂",
+      "en": "Food manufacturers"
+    },
+    "summary": {
+      "zh": "按成品和设备挑杯型，拿样品试装、试烤。",
+      "en": "Match cups to the bake and equipment, then test samples on your line."
+    },
+    "need": {
+      "zh": "生产前要先确认纸杯能否放进现有托盘、成品出炉后是否好拿。",
+      "en": "Before a production run, check that the cup fits the tray and the finished bake is easy to handle."
+    },
+    "offer": {
+      "zh": "把杯底、杯口和高度发给我们，我们按已有规格选样。需要印刷时，再一起核对纸张、图案位置和样杯。",
+      "en": "Send the base, rim and height you need. We can shortlist listed sizes and review the paper, artwork placement and sample for a printed order."
+    },
+    "categories": [
+      "cupcake-liners",
+      "rolled-rim-baking-cups",
+      "paper-baking-molds"
+    ],
+    "photo": {
+      "image": "../assets/images/site/m54-paper-feed.webp",
+      "alt": {
+        "en": "Paper feeding equipment in the Foshan workshop",
+        "zh": "车间内的原纸卷和工作台"
+      }
+    }
+  },
+  {
+    "slug": "wholesalers",
+    "name": {
+      "zh": "批发商",
+      "en": "Wholesalers"
+    },
+    "summary": {
+      "zh": "按品类、包装和装箱方式整理采购清单。",
+      "en": "Build an assortment by product family, pack format and carton details."
+    },
+    "need": {
+      "zh": "备货时既要比较花色和规格，也要知道每箱装哪一种、怎样分给下游客户。",
+      "en": "An assortment needs a clear mix of sizes and prints, together with packing details for resale."
+    },
+    "offer": {
+      "zh": "告诉我们主推款和每款数量。我们按产品核对包装方式、装箱数和起订量，再按整份清单报价。",
+      "en": "Share the styles and quantities for your range. We can check the pack format, carton count and minimum for each item before quoting."
+    },
+    "categories": ["cupcake-liners", "cake-boxes", "tulip-shaped-baking-cups"],
+    "photo": {
+      "image": "../assets/images/site/m54-bakery-box-wide.webp",
+      "alt": {
+        "en": "Individual cake portions in rectangular boxes",
+        "zh": "长方纸盒中的切块蛋糕"
+      }
+    }
+  },
+  {
+    "slug": "trading-companies",
+    "name": {
+      "zh": "贸易商",
+      "en": "Trading companies"
+    },
+    "summary": {
+      "zh": "把客户的尺寸、印刷要求和目的地放进同一份询价。",
+      "en": "Combine your client’s dimensions, print brief and destination in one inquiry."
+    },
+    "need": {
+      "zh": "给客户报价前，需要统一杯型、包装、币种和交货条件，方便逐项确认。",
+      "en": "A quotation is easier to compare when the cup, packaging, currency and delivery terms are clearly specified."
+    },
+    "offer": {
+      "zh": "发来客户的规格表、图案和目的地。可按要求用美元或人民币报价，并核对 FOB、EXW 或 CIF 条款。",
+      "en": "Send the specification, artwork and destination. We can quote in USD or RMB and review FOB, EXW or CIF terms as requested."
+    },
+    "categories": [
+      "rolled-rim-baking-cups",
+      "cake-boxes",
+      "baking-wrapping-paper"
+    ],
+    "photo": {
+      "image": "../assets/images/site/m54-past-stand.webp",
+      "alt": {
+        "en": "Packaging samples on the Junbeili stand at a past show",
+        "zh": "往届展会上的样品和包装"
+      }
+    }
+  },
+  {
+    "slug": "retail-chains",
+    "name": {
+      "zh": "连锁门店",
+      "en": "Retail chains"
+    },
+    "summary": {
+      "zh": "让门店的纸杯、纸托和外带盒配合品牌图案。",
+      "en": "Coordinate branded cups, liners and takeaway boxes across your stores."
+    },
+    "need": {
+      "zh": "新品陈列和外带需要搭配合适的杯盒，也要在打样时看清 Logo 的位置。",
+      "en": "Counter displays and takeaway orders need packaging that fits the bake and shows the logo in the intended position."
+    },
+    "offer": {
+      "zh": "先选杯型和纸盒，再核对能印刷的材料。可在 5039 卷口杯上在线预览 Logo，颜色和位置以确认样为准。",
+      "en": "Choose the cup and box, then review printable materials. Try your logo on the 5039 cup online and confirm colour and placement on the proof."
+    },
+    "categories": [
+      "tulip-shaped-baking-cups",
+      "cake-boxes",
+      "pet-coated-baking-cups"
+    ],
+    "photo": {
+      "image": "../assets/images/site/m54-printed-wide.webp",
+      "alt": {
+        "en": "Printed paper cups on a bakery counter",
+        "zh": "印花纸杯的应用场景"
+      }
+    }
+  }
+]

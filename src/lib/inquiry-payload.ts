@@ -1,3 +1,4 @@
+import { meetingFor } from "./exhibitions";
 import { currentProductSlug } from "./merged-products";
 import { COUNTRY_CODES } from "./inquiry-countries";
 import { confirmedText } from "./placeholders";
@@ -50,6 +51,7 @@ export interface InquiryLine {
 }
 
 export interface InquiryPayload {
+  meeting?: string;
   name: string;
   email: string;
   company: string;
@@ -119,6 +121,12 @@ export function validateInquiryPayload(
     locale: input.locale === "zh" ? "zh" : "en",
     utm: {},
   };
+  if (input.meeting !== undefined) {
+    const event =
+      typeof input.meeting === "string" && meetingFor(input.meeting);
+    if (event) data.meeting = event.slug;
+    else fields.meeting = "invalid";
+  }
   if (data.email && !emailPattern.test(data.email)) fields.email = "invalid";
   if (
     data.country &&

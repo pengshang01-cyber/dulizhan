@@ -1,0 +1,96 @@
+---
+import { Image } from "astro:assets";
+import { resolveSiteImage } from "../../lib/site-images";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import CustomerCards from "../home/CustomerCards.astro";
+import FamilyCards from "../home/FamilyCards.astro";
+import FactoryMotion from "../home/FactoryMotion.astro";
+import { t, confirmedLocalized, type Locale } from "../../i18n/utils";
+import { localePath } from "../../i18n/routing";
+import solutions from "../../data/solutions.json";
+import { site } from "../../config/site";
+import "../../styles/factory-pages.css";
+interface Props {
+  locale: Locale;
+  solution?: (typeof solutions)[number];
+}
+const { locale, solution: s } = Astro.props;
+const photo = resolveSiteImage(s?.photo.image);
+const title = s ? s.name[locale] : t("nav.solutions", locale);
+const intro = s ? s.summary[locale] : t("m54.solintro", locale);
+---
+
+<BaseLayout
+  locale={locale}
+  title={title + " | " + confirmedLocalized(site.shortName, locale)}
+  description={intro}
+>
+  <div class="m54">
+    <section class="inner-lead">
+      <div class:list={["m54-wrap", s && "inner-split"]}>
+        <div>
+          {s && (
+            <a class="m54-text" href={localePath("/solutions/", locale)}>
+              ← {t("nav.solutions", locale)}
+            </a>
+          )}
+          <h1>{title}</h1>
+          <p>{intro}</p>
+          {s && (
+            <a class="m54-btn" href={localePath("/contact/#quote", locale)}>
+              {t("m54.quote", locale)} ↗
+            </a>
+          )}
+        </div>
+        {s && photo && (
+          <Image
+            src={photo}
+            alt={s.photo.alt[locale]}
+            widths={[440, 720, 960]}
+            sizes="(max-width:700px) 92vw, 43vw"
+            loading="eager"
+            fetchpriority="high"
+            format="webp"
+          />
+        )}
+      </div>
+    </section>
+    <FactoryMotion />
+    {s ? (
+      <>
+        <section class="m54-wrap m54-section text-pair">
+          <article data-factory-enter="0">
+            <h2>{t("m54.need", locale)}</h2>
+            <p>{s.need[locale]}</p>
+          </article>
+          <article data-factory-enter="110">
+            <h2>{t("m54.offer", locale)}</h2>
+            <p>{s.offer[locale]}</p>
+          </article>
+        </section>
+        <section class="families m54-section">
+          <div class="m54-wrap">
+            <div class="section-head" data-factory-enter="0">
+              <h2>{t("m54.recommend", locale)}</h2>
+            </div>
+            <FamilyCards locale={locale} categories={s.categories} />
+          </div>
+        </section>
+        <section class="m54-wrap m54-section" data-factory-enter="0">
+          <h2>{t("m54.storage", locale)}</h2>
+          <p class="m54-copy">
+            {t("m54.moq", locale)}{" "}
+            {confirmedLocalized(site.productionLeadTime, locale)}
+          </p>
+          <a class="m54-text" href={localePath("/contact/#quote", locale)}>
+            {t("site.getQuote", locale)} ↗
+          </a>
+        </section>
+      </>
+    ) : (
+      <section class="m54-wrap m54-section">
+        <CustomerCards locale={locale} />
+      </section>
+    )}
+  </div>
+</BaseLayout>

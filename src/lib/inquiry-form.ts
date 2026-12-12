@@ -86,6 +86,8 @@ export async function readInquiryResponse(response: Response): Promise<{
   return { ok: false, code: fallback[response.status] ?? "generic" };
 }
 
+import { meetingFor } from "./exhibitions";
+
 export function initializeInquiryForms() {
   document
     .querySelectorAll<HTMLFormElement>("form[data-inquiry-form]")
@@ -150,6 +152,14 @@ export function initializeInquiryForms() {
               ? `${product.title} · ${product.sku}`
               : product.title,
           });
+      }
+      const meetingEvent = meetingFor(
+        new URLSearchParams(window.location.search).get("meeting"),
+      );
+      const topic = form.querySelector<HTMLElement>("[data-meeting-topic]");
+      if (meetingEvent && topic) {
+        topic.querySelector("span")!.textContent = meetingEvent.subject[locale];
+        topic.hidden = false;
       }
       const requestedSlug =
         new URLSearchParams(window.location.search).get("product") ||
@@ -334,6 +344,7 @@ export function initializeInquiryForms() {
           phone: value("phone"),
           wechatId: value("wechatId"),
           productInterest: value("productInterest"),
+          ...(meetingEvent && { meeting: meetingEvent.slug }),
           productSlug: value("productSlug"),
           productTitle: catalog.get(productSlug.value)?.title,
           quantity: value("quantity"),

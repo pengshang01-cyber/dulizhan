@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>M59 首页动效</title>
+    <style>
+      body {
+        margin: 0;
+        background: #faf7f1;
+        color: #30271f;
+        font: 16px/1.6 system-ui, "Microsoft YaHei", sans-serif;
+      }
+      main { max-width: 960px; margin: auto; padding: 32px 20px 52px; }
+      h1, h2 { line-height: 1.25; }
+      a { color: #8e492d; font-weight: 600; text-underline-offset: 0.2em; }
+      .links { display: flex; flex-wrap: wrap; gap: 18px; }
+      .videos { display: grid; grid-template-columns: 1.65fr 1fr; gap: 20px; }
+      video { display: block; width: 100%; max-height: 480px; background: #36291f; object-fit: contain; }
+      figure { margin: 0; }
+      figcaption { margin-top: 6px; }
+      .table { overflow-x: auto; }
+      table { width: 100%; border-collapse: collapse; background: white; }
+      th, td { border: 1px solid #e8e1d7; padding: 9px 11px; text-align: left; }
+      @media (max-width: 650px) {
+        .videos { grid-template-columns: 1fr; }
+        th, td { padding: 7px; }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>M59 首页动效</h1>
+      <p>往下滑，可以看到卡片陆续出现，工厂数字也会滚动。系统开了减少动态效果时，内容会淡入，数字直接显示。</p>
+      <p class="links">
+        <a href="https://m54-home-navigation-dulizhan.pengshang01.workers.dev/zh/">打开中文预览</a>
+        <a href="https://m54-home-navigation-dulizhan.pengshang01.workers.dev/">打开英文预览</a>
+      </p>
+      <h2>三段录像</h2>
+      <div class="videos">
+        <figure>
+          <video controls playsinline preload="metadata" src="电脑首页滚动.webm"></video>
+          <figcaption><a href="电脑首页滚动.webm">电脑版滚动</a></figcaption>
+        </figure>
+        <figure>
+          <video controls playsinline preload="metadata" src="手机首页滚动.webm"></video>
+          <figcaption><a href="手机首页滚动.webm">375 像素手机版滚动</a></figcaption>
+        </figure>
+        <figure>
+          <video controls playsinline preload="metadata" src="电脑减少动态效果.webm"></video>
+          <figcaption><a href="电脑减少动态效果.webm">系统关闭动画时，仍可换图和淡入</a></figcaption>
+        </figure>
+      </div>
+      <h2>中英文截图</h2>
+      <div class="table">
+        <table>
+          <thead><tr><th scope="col">页面</th><th scope="col">中文电脑</th><th scope="col">中文手机</th><th scope="col">英文电脑</th><th scope="col">英文手机</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">首页</th><td><a href="screens/zh-home-desktop.png">截图</a></td><td><a href="screens/zh-home-mobile.png">截图</a></td><td><a href="screens/en-home-desktop.png">截图</a></td><td><a href="screens/en-home-mobile.png">截图</a></td></tr>
+            <tr><th scope="row">关于我们</th><td><a href="screens/zh-about-desktop.png">截图</a></td><td><a href="screens/zh-about-mobile.png">截图</a></td><td><a href="screens/en-about-desktop.png">截图</a></td><td><a href="screens/en-about-mobile.png">截图</a></td></tr>
+            <tr><th scope="row">解决方案</th><td><a href="screens/zh-solutions-desktop.png">截图</a></td><td><a href="screens/zh-solutions-mobile.png">截图</a></td><td><a href="screens/en-solutions-desktop.png">截图</a></td><td><a href="screens/en-solutions-mobile.png">截图</a></td></tr>
+            <tr><th scope="row">食品工厂方案</th><td><a href="screens/zh-food-manufacturers-desktop.png">截图</a></td><td><a href="screens/zh-food-manufacturers-mobile.png">截图</a></td><td><a href="screens/en-food-manufacturers-desktop.png">截图</a></td><td><a href="screens/en-food-manufacturers-mobile.png">截图</a></td></tr>
+            <tr><th scope="row">定制服务</th><td><a href="screens/zh-custom-desktop.png">截图</a></td><td><a href="screens/zh-custom-mobile.png">截图</a></td><td><a href="screens/en-custom-desktop.png">截图</a></td><td><a href="screens/en-custom-mobile.png">截图</a></td></tr>
+            <tr><th scope="row">展会详情</th><td><a href="screens/zh-exhibition-desktop.png">截图</a></td><td><a href="screens/zh-exhibition-mobile.png">截图</a></td><td><a href="screens/en-exhibition-desktop.png">截图</a></td><td><a href="screens/en-exhibition-mobile.png">截图</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <h2>与上一版对比</h2>
+      <div class="table">
+        <table>
+          <thead><tr><th scope="col">设备</th><th scope="col">速度</th><th scope="col">无障碍</th><th scope="col">搜索</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">手机</th><td>96 → 96</td><td>100 → 100</td><td>100 → 100</td></tr>
+            <tr><th scope="row">电脑</th><td>100 → 100</td><td>100 → 100</td><td>100 → 100</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>已试过关闭脚本、从中间刷新、点链接跳到中间、后退恢复，以及 375 像素手机浏览。</p>
+    </main>
+  </body>
+</html>
