@@ -50,6 +50,7 @@ export const siteSchema = z.object({
   logo: optionalImagePath,
   ogImage: optionalImagePath,
   homeHeroImage: optionalImagePath,
+  homeHeroMobileImage: optionalImagePath,
   homeHeroAlt: optionalLocalizedText,
   aboutGallery: mediaEntries,
   factoryProfile: z.preprocess(
@@ -83,6 +84,8 @@ export const siteSchema = z.object({
     .array(
       z.object({
         value: z.union([z.string(), z.number()]),
+        valueZh: z.string().optional(),
+        id: z.string().optional(),
         label: localizedText,
       }),
     )
@@ -123,11 +126,10 @@ export function getWhatsAppHref(number: string, message?: string) {
 }
 
 export const navigation = [
-  { key: "nav.home", href: "/" },
   { key: "nav.products", href: "/products/" },
+  { key: "nav.solutions", href: "/solutions/" },
   { key: "nav.custom", href: "/custom/" },
   { key: "nav.about", href: "/about/" },
   { key: "nav.blog", href: "/blog/" },
-  { key: "nav.faq", href: "/faq/" },
   { key: "nav.contact", href: "/contact/" },
 ] as const;

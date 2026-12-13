@@ -1,0 +1,10 @@
+---
+import Page from "../../../../components/pages/ExhibitionsPage.astro";
+import { bilingualRoutes } from "../../../../lib/bilingual-routes";
+
+export async function getStaticPaths() {
+  return bilingualRoutes();
+}
+---
+
+<Page {...Astro.props} />

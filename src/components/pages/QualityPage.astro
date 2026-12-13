@@ -1,0 +1,35 @@
+---
+import { t, type Locale, confirmedLocalized } from "../../i18n/utils";
+import { site } from "../../config/site";
+import { localePath } from "../../i18n/routing";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import "../../styles/factory-pages.css";
+interface Props {
+  locale: Locale;
+}
+const { locale } = Astro.props;
+---
+
+<BaseLayout
+  locale={locale}
+  title={
+    t("nav.quality", locale) +
+    " | " +
+    confirmedLocalized(site.shortName, locale)
+  }
+  description={t("nav.quality", locale)}
+  noindex
+>
+  <div class="m54">
+    <section class="inner-lead">
+      <div class="m54-wrap">
+        <h1>{t("nav.quality", locale)}</h1>
+      </div>
+    </section>
+    <section class="m54-wrap m54-section">
+      <a class="m54-btn mt-7" href={localePath("/contact/#quote", locale)}>
+        {t("nav.contact", locale)} ↗
+      </a>
+    </section>
+  </div>
+</BaseLayout>

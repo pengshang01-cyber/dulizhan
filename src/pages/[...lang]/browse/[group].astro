@@ -1,0 +1,15 @@
+---
+import Page from "../../../components/pages/BrowsePage.astro";
+import { bilingualRoutes } from "../../../lib/bilingual-routes";
+import { getBrowseGroups } from "../../../lib/catalog-browse";
+export async function getStaticPaths() {
+  return (await getBrowseGroups()).flatMap((group) =>
+    bilingualRoutes().map((r) => ({
+      params: { ...r.params, group: group.id },
+      props: { ...r.props, group },
+    })),
+  );
+}
+---
+
+<Page {...Astro.props} />

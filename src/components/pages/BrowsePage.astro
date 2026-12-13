@@ -1,0 +1,39 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import ProductCard from "../ProductCard.astro";
+import { t, confirmedLocalized, type Locale } from "../../i18n/utils";
+import { site } from "../../config/site";
+import { localePath } from "../../i18n/routing";
+import { getBrowseGroups } from "../../lib/catalog-browse";
+import "../../styles/factory-pages.css";
+interface Props {
+  locale: Locale;
+  group: Awaited<ReturnType<typeof getBrowseGroups>>[number];
+}
+const { locale, group } = Astro.props;
+const name = t("m54.browse." + group.id, locale),
+  intro = t("m54.browse.intro", locale, { group: name });
+---
+
+<BaseLayout
+  locale={locale}
+  title={name + " | " + confirmedLocalized(site.shortName, locale)}
+  description={intro}
+>
+  <div class="m54">
+    <section class="inner-lead">
+      <div class="m54-wrap">
+        <a class="m54-text" href={localePath("/products/", locale)}>
+          ← {t("nav.products", locale)}
+        </a>
+        <h1>{name}</h1>
+        <p>{intro}</p>
+      </div>
+    </section>
+  </div>
+  <section class="m54-wrap grid grid-cols-2 gap-4 py-12 lg:grid-cols-4">
+    {group.products.map((product, i) => (
+      <ProductCard locale={locale} product={product} priority={i < 2} />
+    ))}
+  </section>
+</BaseLayout>

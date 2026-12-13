@@ -1,0 +1,15 @@
+---
+import Page from "../../../components/pages/SolutionsPage.astro";
+import { bilingualRoutes } from "../../../lib/bilingual-routes";
+import solutions from "../../../data/solutions.json";
+export async function getStaticPaths() {
+  return solutions.flatMap((solution) =>
+    bilingualRoutes().map((r) => ({
+      params: { ...r.params, solution: solution.slug },
+      props: { ...r.props, solution },
+    })),
+  );
+}
+---
+
+<Page {...Astro.props} />

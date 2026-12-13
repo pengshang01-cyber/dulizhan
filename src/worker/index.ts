@@ -1,3 +1,8 @@
+import {
+  exhibitions,
+  exhibitionEnds,
+  homeExhibitions,
+} from "../lib/exhibitions";
 import { mergedProductPath } from "../lib/merged-products";
 import site from "../data/site.json";
 import { INQUIRY_LIMITS, validateInquiryPayload } from "../lib/inquiry-payload";
@@ -138,7 +143,10 @@ export async function handleRequest(
   dependencies: InquiryDependencies = {},
 ): Promise<Response> {
   const { hostname, pathname, search } = new URL(request.url);
-  const mergedPath = mergedProductPath(pathname);
+  const newsAlias = /^(\/zh)?\/news(?=\/|$)/.test(pathname)
+    ? pathname.replace(/^(\/zh)?\/news/, "$1/blog").replace(/\/?$/, "/")
+    : undefined;
+  const mergedPath = mergedProductPath(pathname) ?? newsAlias;
   if (mergedPath || hostname === "www.junbeili.com") {
     const target = new URL(
       hostname === "www.junbeili.com" ? "https://junbeili.com" : request.url,
@@ -150,7 +158,24 @@ export async function handleRequest(
       headers: { ...indexingHeaders, Location: target.href },
     });
   }
-  if (!pathname.startsWith("/api/")) return env.ASSETS.fetch(request);
+  if (!pathname.startsWith("/api/")) {
+    const now = dependencies.now?.() ?? new Date();
+    if (
+      ["/", "/zh/", "/index.html", "/zh/index.html"].includes(pathname) &&
+      ["GET", "HEAD"].includes(request.method) &&
+      exhibitions.some((event) => now.getTime() >= exhibitionEnds(event))
+    ) {
+      // 过期的首页绕开旧版本的条件缓存，展会详情照常访问。
+      const fresh = new Request(request, { method: "GET" });
+      fresh.headers.delete("if-none-match");
+      fresh.headers.delete("if-modified-since");
+      const result = await homeExhibitions(await env.ASSETS.fetch(fresh), now);
+      return request.method === "HEAD"
+        ? new Response(null, { status: result.status, headers: result.headers })
+        : result;
+    }
+    return env.ASSETS.fetch(request);
+  }
   if (pathname !== "/api/inquiry")
     return json({ ok: false, code: "not_found" }, 404);
   if (request.method !== "POST")
@@ -340,7 +365,16 @@ export async function handleRequest(
 }
 
 export default {
-  fetch(request: Request, env: Env): Promise<Response> {
-    return handleRequest(request, env);
+  async fetch(request: Request, env: Env): Promise<Response> {
+    const response = await handleRequest(request, env);
+    if (
+      !new URL(request.url).hostname.endsWith(
+        "-dulizhan.pengshang01.workers.dev",
+      )
+    )
+      return response;
+    const preview = new Response(response.body, response);
+    preview.headers.set("X-Robots-Tag", "noindex, nofollow");
+    return preview;
   },
 };

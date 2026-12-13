@@ -1,3 +1,4 @@
+import { meetingFor } from "../lib/exhibitions";
 import site from "../data/site.json";
 import rolledRimCategory from "../content/categories/rolled-rim-baking-cups.json";
 import { productHref } from "../i18n/routing";
@@ -11,6 +12,7 @@ import { designRows } from "./design-attachments";
 const labels = {
   en: {
     heading: "New inquiry",
+    topic: "Inquiry subject",
     name: "Name",
     email: "Email",
     company: "Company",
@@ -39,6 +41,7 @@ const labels = {
   },
   zh: {
     heading: "新询盘",
+    topic: "询盘主题",
     name: "姓名",
     email: "邮箱",
     company: "公司",
@@ -153,7 +156,11 @@ export function buildInquiryEmail(
     "50000-99999": "50,000–99,999",
     "100000-plus": "100,000+",
   };
+  const meeting = meetingFor(data.meeting ?? null);
   const fields: [string, string | ProductLink[]][] = [
+    ...(meeting
+      ? [[copy.topic, meeting.subject[data.locale]] as [string, string]]
+      : []),
     [copy.name, data.name],
     [copy.email, data.email],
     [copy.company, data.company],
@@ -182,7 +189,7 @@ export function buildInquiryEmail(
   ]).size;
   // 即使以后放宽字段校验，也不允许用户换行进入邮件主题。
   const subject =
-    `${copy.subject}${data.company || data.name || data.email} - ${country} - ${count}`.replace(
+    `${copy.subject}${meeting ? meeting.subject[data.locale] + " · " : ""}${data.company || data.name || data.email} - ${country} - ${count}`.replace(
       /[\r\n]/g,
       " ",
     );

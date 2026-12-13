@@ -1,0 +1,77 @@
+---
+import { Image } from "astro:assets";
+import { getProducts, getVisibleCategories } from "../../lib/products";
+import { confirmedLocalized, t, type Locale } from "../../i18n/utils";
+import { localePath } from "../../i18n/routing";
+interface Props {
+  locale: Locale;
+  categories?: string[];
+}
+const {
+  locale,
+  categories = [
+    "cupcake-liners",
+    "cake-boxes",
+    "rolled-rim-baking-cups",
+    "tulip-shaped-baking-cups",
+  ],
+} = Astro.props;
+const selected: Record<string, string> = {
+  "cupcake-liners": "printed-cupcake-liners",
+  "cake-boxes": "corrugated-cake-boxes",
+  "rolled-rim-baking-cups": "pet-coated-round-rolled-rim-baking-cups",
+  "tulip-shaped-baking-cups": "greaseproof-tulip-baking-cups",
+  "pet-coated-baking-cups": "pet-coated-square-baking-cups",
+};
+const all = await getProducts(),
+  visible = await getVisibleCategories();
+const entries = categories.flatMap((id) => {
+  const cat = visible.find((c) => c.id === id);
+  if (!cat) return [];
+  const data = (
+    all.find((p) => p.data.category === id && p.id === selected[id]) ??
+    all.find((p) => p.data.category === id)
+  )?.data;
+  if (!data?.images[0]) return [];
+  return [
+    {
+      id,
+      image: data.images[0],
+      name: [
+        "cupcake-liners",
+        "cake-boxes",
+        "rolled-rim-baking-cups",
+        "tulip-shaped-baking-cups",
+      ].includes(id)
+        ? t("m54.family." + id, locale)
+        : confirmedLocalized(cat.label, locale),
+    },
+  ];
+});
+---
+
+<div class="family-grid">
+  {entries.map((c, index) => (
+    <a
+      href={localePath("/products/" + c.id + "/", locale)}
+      class="family-card"
+      data-factory-enter={(index + 1) * 110}
+      data-factory-photo
+    >
+      <div>
+        <Image
+          src={c.image.image}
+          alt={confirmedLocalized(c.image.alt, locale) ?? ""}
+          widths={[250, 420, 600]}
+          sizes="(max-width:700px) 45vw, 25vw"
+          loading="lazy"
+          format="webp"
+        />
+      </div>
+      <h3>
+        {c.name}
+        <span aria-hidden="true">↗</span>
+      </h3>
+    </a>
+  ))}
+</div>

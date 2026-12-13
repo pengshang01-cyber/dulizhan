@@ -194,6 +194,8 @@ describe("truthful bilingual SEO", () => {
     "/customize/5039/",
     "/zh/customize/5039/",
     "/factory-models/",
+    "/quality/",
+    "/zh/quality/",
     "/factory-models/m32/main-photos/",
     "/factory-models/m32/",
   ])("excludes %s from sitemap", (path) =>

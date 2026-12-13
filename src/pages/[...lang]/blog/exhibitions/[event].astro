@@ -1,0 +1,15 @@
+---
+import Page from "../../../../components/pages/ExhibitionsPage.astro";
+import { bilingualRoutes } from "../../../../lib/bilingual-routes";
+import { exhibitions } from "../../../../lib/exhibitions";
+export async function getStaticPaths() {
+  return exhibitions.flatMap((event) =>
+    bilingualRoutes().map((r) => ({
+      params: { ...r.params, event: event.slug },
+      props: { ...r.props, event },
+    })),
+  );
+}
+---
+
+<Page {...Astro.props} />

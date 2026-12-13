@@ -1,0 +1,30 @@
+<script>
+  function loadMotion() {
+    void import("../../lib/factory-motion")
+      .then(({ setupFactoryMotion }) => setupFactoryMotion())
+      .catch(() => {
+        // 脚本下载失败时沿用直接显示的页面。
+      });
+  }
+
+  if (document.readyState === "complete") loadMotion();
+  else window.addEventListener("pageshow", loadMotion, { once: true });
+</script>
+
+<style is:global>
+  [data-factory-motion] [data-factory-pending]:not(:focus-within) {
+    opacity: 0;
+  }
+
+  @media print {
+    [data-factory-motion] [data-factory-enter],
+    [data-factory-motion] [data-factory-count] {
+      opacity: 1 !important;
+      transform: none !important;
+    }
+
+    [data-factory-motion] .figure-counter {
+      display: none !important;
+    }
+  }
+</style>
