@@ -374,12 +374,13 @@
         "zh": "11 cm 展开规格"
       },
       "row": 22,
-      "modelLevel": "standard",
+      "modelLevel": "refined",
       "listedMm": {
         "baseDiameter": 50.0,
+        "topDiameter": 70.0,
         "height": 30.0
       },
-      "dimensionsText": "底径50 高30",
+      "dimensionsText": "底径50 口径70 高30",
       "grammageGsm": 40,
       "thickness": null,
       "form": "round",
@@ -387,27 +388,25 @@
       "modelMm": {
         "baseX": 50.0,
         "baseY": 50.0,
-        "topX": 64.615,
-        "topY": 64.615,
+        "topX": 70.0,
+        "topY": 70.0,
         "height": 30.0
       },
-      "pleats": 40,
+      "pleats": 45,
       "rimMm": 0,
-      "missing": ["请量杯口直径", "请拍一张能看清杯口和侧面褶子的近照"],
-      "estimated": [
-        "杯口未量，暂按 5039 侧壁向外张开的角度画成 64.615 mm。",
-        "褶子压下去多深尚未测量，按 5039 的比例并区分薄纸托、淋膜杯和卷口杯。"
-      ],
+      "missing": [],
+      "estimated": ["褶深和纸厚仅作外观示意，未经实测。"],
       "pleatPlan": {
         "group": "liner",
-        "count": 40,
-        "sourceKind": "factory-family",
-        "factorySource": "工厂 2026-12-03 口头确认",
-        "basis": "工厂给的常见范围是 38–40 道，这次按 40 道画。",
+        "count": 45,
+        "sourceKind": "factory-spec",
+        "factorySource": "材料与产品关联表第 22 行，工厂 2026-12-14 补充口径并确认样板。",
+        "basis": "工厂确认照片对应底径 50、口径 70、高 30 毫米。按 P002 俯拍照数到 45 道褶，P006 核对侧壁，仅适用于展开 11 厘米规格。",
         "referenceSpec": null,
         "stockModel": false,
         "hasSizeEvidence": true
       },
+      "factoryModelApprovedOn": "2026-12-14",
       "url": "/models/catalog/greaseproof-cupcake-liners/11-cm-blank.glb"
     },
     {

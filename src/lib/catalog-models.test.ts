@@ -1,4 +1,7 @@
-import { standardErrors } from "../../scripts/models/catalog-inspect.ts";
+import {
+  readCatalogPositions,
+  standardErrors,
+} from "../../scripts/models/catalog-inspect.ts";
 import { readFileSync, readdirSync } from "node:fs";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";
@@ -97,9 +100,9 @@ describe("工厂逐规格确认表", () => {
     expect(cup.pleatPlan.sourceKind).toBe("nearest-base");
   });
 
-  it("七个样板采用工厂给的褶数，缺口径的样板保留标准档", () => {
+  it("七个样板采用逐款核对的褶数，缺口径的样板保留标准档", () => {
     for (const [row, count, level] of [
-      [22, 40, "standard"],
+      [22, 45, "refined"],
       [79, 30, "standard"],
       [116, 13, "refined"],
       [117, 18, "refined"],
@@ -118,6 +121,68 @@ describe("工厂逐规格确认表", () => {
         expect(v.missing).toContain("请数一下褶子");
       }
     }
+  });
+  it.each([
+    ["greaseproof-cupcake-liners", 22],
+    ["printed-cupcake-liners", 34],
+  ] as const)(
+    "M61 %s 的 11 厘米款口径 70 毫米，交付模型有 45 道褶",
+    async (slug, row) => {
+      const liners = docs.find((d) => d.slug === slug)!.variants;
+      const index = liners.findIndex((v) => v.row === row);
+      const approved = liners[index]!;
+      expect(approved).toMatchObject({
+        modelLevel: "refined",
+        factoryModelApprovedOn: "2026-12-14",
+        pleatPlan: { count: 45 },
+      });
+      expect(catalogChoices([approved])).toEqual([approved]);
+      expect(approved.listedMm).toEqual({
+        baseDiameter: 50,
+        topDiameter: 70,
+        height: 30,
+      });
+      const product = JSON.parse(
+        readFileSync("src/content/products/" + slug + ".json", "utf8"),
+      );
+      expect(product.sizes[index]).toMatchObject({
+        name: { en: "11 cm blank" },
+        baseDiameterMm: 50,
+        topDiameterMm: 70,
+        heightMm: 30,
+      });
+      expect(product.customizable).toBe(true);
+      // 内外两层纸在同一角度到达褶尖，只数一次。
+      const points = await readCatalogPositions(approved.url);
+      const peaks = new Set(
+        points
+          .filter(([, y]) => Math.abs(y! - 30) < 0.0001)
+          .map(([x, , z]) => Math.round((Math.atan2(z!, x!) * 180) / Math.PI)),
+      );
+      expect(peaks.size).toBe(45);
+    },
+  );
+  it("035 用白底印花的模型，内外两面各有对应的花纹图", () => {
+    const liner = sizes.find((v) => v.row === 34)!;
+    expect(liner).toMatchObject({
+      printExample: { basePaper: "white", side: "outside" },
+    });
+    const b = readFileSync("public" + liner.url);
+    const glb = JSON.parse(b.toString("utf8", 20, 20 + b.readUInt32LE(12)));
+    const layers = glb.materials.map(
+      (m: {
+        name: string;
+        pbrMetallicRoughness: { baseColorTexture: { index: number } };
+      }) => {
+        const texture =
+          glb.textures[m.pbrMetallicRoughness.baseColorTexture.index];
+        expect(glb.images[texture.source].bufferView).toBeTypeOf("number");
+        return [m.name, texture.source];
+      },
+    );
+    const print = Object.fromEntries(layers);
+    expect(Object.keys(print).sort()).toEqual(["inside", "outside"]);
+    expect(print.inside).not.toBe(print.outside);
   });
   it("六款 36 个规格逐个有记录，只有能对应实物并通过轮廓检查的才使用新模型", () => {
     type Evidence = {

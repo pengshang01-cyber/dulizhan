@@ -8,6 +8,7 @@ export type CatalogVariant = {
     sourceKind: string;
     group: string;
   };
+  printExample?: { basePaper: string; side: string };
   photoModel?: { photo: string; count: number; iou: number };
   rimWaves?: { count: number };
   form?: string;

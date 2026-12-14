@@ -19,6 +19,10 @@
     {
       "en": "Colors include Natural kraft, Pink, Mint green, Yellow-green, Blue.",
       "zh": "颜色可选本色、粉色、薄荷绿、黄绿色、蓝色。"
+    },
+    {
+      "en": "Custom printing is available on the outside of the cup.",
+      "zh": "杯子外壁支持定制印刷。"
     }
   ],
   "photoFirst": true,
@@ -101,7 +105,7 @@
     { "en": "Brown", "zh": "棕色", "swatch": "#78584b" }
   ],
   "patterns": [],
-  "customizable": "TODO_CUSTOMIZABLE",
+  "customizable": true,
   "seoTitle": {
     "en": "Flame-Shaped Baking Cups | Junbeili",
     "zh": "火焰纸杯｜俊焙利"
