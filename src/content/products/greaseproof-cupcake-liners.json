@@ -19,6 +19,10 @@
     {
       "en": "Colors include Natural kraft, White, Black, Yellow, Pink.",
       "zh": "颜色可选本色、白色、黑色、黄色、粉色。"
+    },
+    {
+      "en": "The 11 cm liner can be printed on the outside with your design or logo.",
+      "zh": "展开直径 11 厘米的纸托可在外壁印您的图案或 Logo。"
     }
   ],
   "images": [
@@ -101,6 +105,7 @@
     {
       "name": { "en": "11 cm blank", "zh": "11 cm 展开规格" },
       "baseDiameterMm": 50,
+      "topDiameterMm": 70,
       "heightMm": 30,
       "shape": "round"
     },
@@ -135,7 +140,7 @@
     { "en": "Orange", "zh": "橙色", "swatch": "#d78232" }
   ],
   "patterns": [],
-  "customizable": "TODO_CUSTOMIZABLE",
+  "customizable": true,
   "packagingDetails": {
     "en": "6 cm blank — 1000 pcs/pack × 100 packs\n6.5 cm blank — 1000 pcs/pack × 50 packs\n7 cm blank — 1000 pcs/pack × 50 packs\n7.5 cm blank — 1000 pcs/pack × 50 packs\n8 cm blank — 1000 pcs/pack × 50 packs\n9 cm blank — 1000 pcs/pack × 50 packs\n10 cm blank — 1000 pcs/pack × 50 packs\n10.5 cm blank — 1000 pcs/pack × 50 packs\n11 cm blank — 1000 pcs/pack × 50 packs\n11.5 cm blank — 1000 pcs/pack × 50 packs\n12 cm blank — 1000 pcs/pack × 50 packs\n13 cm blank — 1000 pcs/pack × 50 packs",
     "zh": "6 cm 展开规格 — 包装 1000 个/包 × 100 包\n6.5 cm 展开规格 — 包装 1000 个/包 × 50 包\n7 cm 展开规格 — 包装 1000 个/包 × 50 包\n7.5 cm 展开规格 — 包装 1000 个/包 × 50 包\n8 cm 展开规格 — 包装 1000 个/包 × 50 包\n9 cm 展开规格 — 包装 1000 个/包 × 50 包\n10 cm 展开规格 — 包装 1000 个/包 × 50 包\n10.5 cm 展开规格 — 包装 1000 个/包 × 50 包\n11 cm 展开规格 — 包装 1000 个/包 × 50 包\n11.5 cm 展开规格 — 包装 1000 个/包 × 50 包\n12 cm 展开规格 — 包装 1000 个/包 × 50 包\n13 cm 展开规格 — 包装 1000 个/包 × 50 包"

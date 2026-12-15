@@ -374,12 +374,13 @@
         "zh": "11 cm 展开规格"
       },
       "row": 34,
-      "modelLevel": "standard",
+      "modelLevel": "refined",
       "listedMm": {
         "baseDiameter": 50.0,
+        "topDiameter": 70.0,
         "height": 30.0
       },
-      "dimensionsText": "底径50 高30",
+      "dimensionsText": "底径50 口径70 高30",
       "grammageGsm": 40,
       "thickness": null,
       "form": "round",
@@ -387,27 +388,30 @@
       "modelMm": {
         "baseX": 50.0,
         "baseY": 50.0,
-        "topX": 64.615,
-        "topY": 64.615,
+        "topX": 70.0,
+        "topY": 70.0,
         "height": 30.0
       },
-      "pleats": 40,
+      "pleats": 45,
       "rimMm": 0,
-      "missing": ["请量杯口直径", "请拍一张能看清杯口和侧面褶子的近照"],
-      "estimated": [
-        "杯口未量，暂按 5039 侧壁向外张开的角度画成 64.615 mm。",
-        "褶子压下去多深尚未测量，按 5039 的比例并区分薄纸托、淋膜杯和卷口杯。"
-      ],
+      "missing": [],
+      "estimated": ["褶深、纸厚和蓝花在纸面上的位置仅作外观示意。"],
       "pleatPlan": {
         "group": "liner",
-        "count": 40,
-        "sourceKind": "factory-family",
-        "factorySource": "工厂 2026-12-03 口头确认",
-        "basis": "工厂给的常见范围是 38–40 道，这次按 40 道画。",
-        "referenceSpec": null,
+        "count": 45,
+        "sourceKind": "factory-spec",
+        "factorySource": "材料与产品关联表第 34 行。工厂 2026-12-14 确认本款与 023 同尺寸，并认可 45 道褶样板。",
+        "basis": "底径 50、口径 70、高 30 毫米。P089 照片看不清整圈，45 道褶沿用 023 已通过的形状。",
+        "referenceSpec": "023",
         "stockModel": false,
         "hasSizeEvidence": true
       },
+      "printExample": {
+        "basePaper": "white",
+        "side": "outside",
+        "source": "P089，材料库第 11 行、颜色花色第 99 行。工厂 2026-12-14 确认白底印花，蓝花为图案示例。"
+      },
+      "factoryModelApprovedOn": "2026-12-14",
       "url": "/models/catalog/printed-cupcake-liners/11-cm-blank.glb"
     },
     {

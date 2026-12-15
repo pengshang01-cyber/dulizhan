@@ -30,38 +30,38 @@
         "zh": "45×45×25 mm"
       },
       "row": 48,
-      "modelLevel": "standard",
+      "modelLevel": "refined",
+      "factoryModelApprovedOn": "2026-12-15",
       "listedMm": {
-        "height": 25.0,
-        "length": 45.0,
-        "width": 45.0
+        "baseLength": 45.0,
+        "baseWidth": 45.0,
+        "height": 25.0
       },
-      "dimensionsText": "高25 长45 宽45",
+      "dimensionsText": "底长45 底宽45 高25",
       "grammageGsm": 40,
       "thickness": null,
       "form": "rectangle",
       "style": "fluted",
       "modelMm": {
-        "baseX": 34.412,
-        "baseY": 34.412,
-        "topX": 45.0,
-        "topY": 45.0,
+        "baseX": 45.0,
+        "baseY": 45.0,
+        "topX": 61.666667,
+        "topY": 61.666667,
         "height": 25.0
       },
-      "pleats": 40,
+      "pleats": 24,
       "rimMm": 0,
-      "missing": ["请量底部的长和宽", "请拍一张能看清杯口和侧面褶子的近照"],
+      "missing": [],
       "estimated": [
-        "转角半径仅作外形示意",
-        "表中只写长宽时用作外框。底部或杯口缺尺寸的地方沿用同形纸托的示意比例。",
-        "褶子压下去多深尚未测量，按 5039 的比例并区分薄纸托、淋膜杯和卷口杯。"
+        "40 克软纸开口不固定。按工厂说明，模型开口宽 45 + 25 × 20 ÷ 30 ≈ 61.7 毫米，仅供示意。",
+        "转角弧度、褶深和单层纸厚仅供示意。"
       ],
       "pleatPlan": {
         "group": "liner",
-        "count": 40,
-        "sourceKind": "factory-family",
-        "factorySource": "工厂 2026-12-03 口头确认",
-        "basis": "工厂给的常见范围是 38–40 道，这次按 40 道画。",
+        "count": 24,
+        "sourceKind": "factory-spec",
+        "factorySource": "材料与产品关联表第 48 行。工厂 2026-12-15 认可 049 小号样板和单面外侧印刷。",
+        "basis": "同款照片 P124、P129 未标大小。按看清的一个角做每角 6 道褶，直边中间留平。",
         "referenceSpec": null,
         "stockModel": false,
         "hasSizeEvidence": true
@@ -75,39 +75,39 @@
         "zh": "60×60×30 mm"
       },
       "row": 49,
-      "modelLevel": "standard",
+      "modelLevel": "refined",
+      "factoryModelApprovedOn": "2026-12-15",
       "listedMm": {
-        "height": 30.0,
-        "length": 60.0,
-        "width": 60.0
+        "baseLength": 60.0,
+        "baseWidth": 60.0,
+        "height": 30.0
       },
-      "dimensionsText": "高30 长60 宽60",
+      "dimensionsText": "底长60 底宽60 高30",
       "grammageGsm": 40,
       "thickness": null,
       "form": "rectangle",
       "style": "fluted",
       "modelMm": {
-        "baseX": 45.882,
-        "baseY": 45.882,
-        "topX": 60.0,
-        "topY": 60.0,
+        "baseX": 60.0,
+        "baseY": 60.0,
+        "topX": 80.0,
+        "topY": 80.0,
         "height": 30.0
       },
-      "pleats": 40,
+      "pleats": 24,
       "rimMm": 0,
-      "missing": ["请量底部的长和宽", "请拍一张能看清杯口和侧面褶子的近照"],
+      "missing": [],
       "estimated": [
-        "转角半径仅作外形示意",
-        "表中只写长宽时用作外框。底部或杯口缺尺寸的地方沿用同形纸托的示意比例。",
-        "褶子压下去多深尚未测量，按 5039 的比例并区分薄纸托、淋膜杯和卷口杯。"
+        "40 克软纸开口不固定。按工厂说明，模型高 30 毫米，开口比底部共宽约 20 毫米，80 毫米仅供示意。",
+        "转角弧度、褶深和单层纸厚仅供示意。"
       ],
       "pleatPlan": {
         "group": "liner",
-        "count": 40,
-        "sourceKind": "factory-family",
-        "factorySource": "工厂 2026-12-03 口头确认",
-        "basis": "工厂给的常见范围是 38–40 道，这次按 40 道画。",
-        "referenceSpec": null,
+        "count": 24,
+        "sourceKind": "factory-spec",
+        "factorySource": "材料与产品关联表第 49 行。工厂 2026-12-15 认可 050 大号样板和单面外侧印刷。",
+        "basis": "同款照片 P124、P129 没标大小。大号沿用 049 的折法，每角 6 道，直边中间留平，经工厂看图通过。",
+        "referenceSpec": "049",
         "stockModel": false,
         "hasSizeEvidence": true
       },

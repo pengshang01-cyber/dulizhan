@@ -89,7 +89,13 @@ const pending = reviewBuild(process.env)
           class="min-w-0 max-w-full border border-line bg-white px-2 py-2"
         >
           {available.map((v) => (
-            <option value={v.url} data-size-note={sizeNote(v)}>
+            <option
+              value={v.url}
+              data-size-note={sizeNote(v)}
+              data-white-print={
+                v.printExample?.basePaper === "white" ? "true" : undefined
+              }
+            >
               {v.label[locale] || v.label.en}
             </option>
           ))}
