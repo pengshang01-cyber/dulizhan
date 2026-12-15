@@ -191,12 +191,16 @@
       },
       "row": 59,
       "modelLevel": "standard",
+      "factoryModelApprovedOn": "2026-12-15",
+      "approvalMode": "product-wide",
+      "displayColor": { "zh": "银色", "en": "Silver", "swatch": "#c0c5ca" },
       "pleatReview": {
         "blankMm": 75,
         "count": 32,
         "estimated": true,
-        "source": "按工厂 2026-12-15 确认的 6 厘米 30 道、10.5 厘米 36 道，按展开直径在两者之间估算，未逐款确认。"
+        "source": "按工厂 2026-12-15 确认的 6 厘米 30 道和 10.5 厘米 36 道，按展开直径推算。"
       },
+      "printable": false,
       "listedMm": {
         "baseDiameter": 35.0,
         "height": 20.0
@@ -213,19 +217,20 @@
         "topY": 44.744,
         "height": 20.0
       },
-      "pleats": 40,
+      "pleats": 32,
       "rimMm": 0,
-      "missing": ["请量杯口直径", "请拍一张能看清杯口和侧面褶子的近照"],
+      "missing": ["请量杯口直径"],
       "estimated": [
-        "杯口未量，暂按 5039 侧壁向外张开的角度画成 44.744 mm。",
-        "褶子压下去多深尚未测量，按 5039 的比例并区分薄纸托、淋膜杯和卷口杯。"
+        "口径约 44.7 毫米，未实测。",
+        "模型用 32 道褶，按展开直径估算。",
+        "褶深和纸厚仅作外观示意，未经实测。"
       ],
       "pleatPlan": {
         "group": "liner",
-        "count": 40,
-        "sourceKind": "factory-family",
-        "factorySource": "工厂 2026-12-03 口头确认",
-        "basis": "网站旧模型按普通纸托画了 40 道，不作为本规格的依据。新样板按 pleatReview 逐款核对。",
+        "count": 32,
+        "sourceKind": "blank-estimate",
+        "factorySource": "工厂 2026-12-15 确认 6 厘米 30 道、10.5 厘米 36 道，中间规格按展开直径推算。",
+        "basis": "工厂 2026-12-15 同意铝箔复合纸托按已通过的做法一起处理，免逐款看图。 外面银色铝箔，里面白纸。",
         "referenceSpec": null,
         "stockModel": false,
         "hasSizeEvidence": true
@@ -240,12 +245,16 @@
       },
       "row": 60,
       "modelLevel": "standard",
+      "factoryModelApprovedOn": "2026-12-15",
+      "approvalMode": "product-wide",
+      "displayColor": { "zh": "银色", "en": "Silver", "swatch": "#c0c5ca" },
       "pleatReview": {
         "blankMm": 80,
         "count": 33,
         "estimated": true,
-        "source": "按工厂 2026-12-15 确认的 6 厘米 30 道、10.5 厘米 36 道，按展开直径在两者之间估算，未逐款确认。"
+        "source": "按工厂 2026-12-15 确认的 6 厘米 30 道和 10.5 厘米 36 道，按展开直径推算。"
       },
+      "printable": false,
       "listedMm": {
         "baseDiameter": 35.0,
         "height": 22.5
@@ -262,19 +271,20 @@
         "topY": 45.962,
         "height": 22.5
       },
-      "pleats": 40,
+      "pleats": 33,
       "rimMm": 0,
-      "missing": ["请量杯口直径", "请拍一张能看清杯口和侧面褶子的近照"],
+      "missing": ["请量杯口直径"],
       "estimated": [
-        "杯口未量，暂按 5039 侧壁向外张开的角度画成 45.962 mm。",
-        "褶子压下去多深尚未测量，按 5039 的比例并区分薄纸托、淋膜杯和卷口杯。"
+        "口径约 46.0 毫米，未实测。",
+        "模型用 33 道褶，按展开直径估算。",
+        "褶深和纸厚仅作外观示意，未经实测。"
       ],
       "pleatPlan": {
         "group": "liner",
-        "count": 40,
-        "sourceKind": "factory-family",
-        "factorySource": "工厂 2026-12-03 口头确认",
-        "basis": "网站旧模型按普通纸托画了 40 道，不作为本规格的依据。新样板按 pleatReview 逐款核对。",
+        "count": 33,
+        "sourceKind": "blank-estimate",
+        "factorySource": "工厂 2026-12-15 确认 6 厘米 30 道、10.5 厘米 36 道，中间规格按展开直径推算。",
+        "basis": "工厂 2026-12-15 同意铝箔复合纸托按已通过的做法一起处理，免逐款看图。 外面银色铝箔，里面白纸。",
         "referenceSpec": null,
         "stockModel": false,
         "hasSizeEvidence": true
@@ -289,12 +299,16 @@
       },
       "row": 61,
       "modelLevel": "standard",
+      "factoryModelApprovedOn": "2026-12-15",
+      "approvalMode": "product-wide",
+      "displayColor": { "zh": "银色", "en": "Silver", "swatch": "#c0c5ca" },
       "pleatReview": {
         "blankMm": 90,
         "count": 34,
         "estimated": true,
-        "source": "按工厂 2026-12-15 确认的 6 厘米 30 道、10.5 厘米 36 道，按展开直径在两者之间估算，未逐款确认。"
+        "source": "按工厂 2026-12-15 确认的 6 厘米 30 道和 10.5 厘米 36 道，按展开直径推算。"
       },
+      "printable": false,
       "listedMm": {
         "baseDiameter": 40.0,
         "height": 25.0
@@ -311,19 +325,20 @@
         "topY": 52.179,
         "height": 25.0
       },
-      "pleats": 40,
+      "pleats": 34,
       "rimMm": 0,
-      "missing": ["请量杯口直径", "请拍一张能看清杯口和侧面褶子的近照"],
+      "missing": ["请量杯口直径"],
       "estimated": [
-        "杯口未量，暂按 5039 侧壁向外张开的角度画成 52.179 mm。",
-        "褶子压下去多深尚未测量，按 5039 的比例并区分薄纸托、淋膜杯和卷口杯。"
+        "口径约 52.2 毫米，未实测。",
+        "模型用 34 道褶，按展开直径估算。",
+        "褶深和纸厚仅作外观示意，未经实测。"
       ],
       "pleatPlan": {
         "group": "liner",
-        "count": 40,
-        "sourceKind": "factory-family",
-        "factorySource": "工厂 2026-12-03 口头确认",
-        "basis": "网站旧模型按普通纸托画了 40 道，不作为本规格的依据。新样板按 pleatReview 逐款核对。",
+        "count": 34,
+        "sourceKind": "blank-estimate",
+        "factorySource": "工厂 2026-12-15 确认 6 厘米 30 道、10.5 厘米 36 道，中间规格按展开直径推算。",
+        "basis": "工厂 2026-12-15 同意铝箔复合纸托按已通过的做法一起处理，免逐款看图。 外面银色铝箔，里面白纸。",
         "referenceSpec": null,
         "stockModel": false,
         "hasSizeEvidence": true
@@ -338,12 +353,16 @@
       },
       "row": 62,
       "modelLevel": "standard",
+      "factoryModelApprovedOn": "2026-12-15",
+      "approvalMode": "product-wide",
+      "displayColor": { "zh": "银色", "en": "Silver", "swatch": "#c0c5ca" },
       "pleatReview": {
         "blankMm": 100,
         "count": 35,
         "estimated": true,
-        "source": "按工厂 2026-12-15 确认的 6 厘米 30 道、10.5 厘米 36 道，按展开直径在两者之间估算，未逐款确认。"
+        "source": "按工厂 2026-12-15 确认的 6 厘米 30 道和 10.5 厘米 36 道，按展开直径推算。"
       },
+      "printable": false,
       "listedMm": {
         "baseDiameter": 45.0,
         "height": 27.5
@@ -360,19 +379,20 @@
         "topY": 58.397,
         "height": 27.5
       },
-      "pleats": 40,
+      "pleats": 35,
       "rimMm": 0,
-      "missing": ["请量杯口直径", "请拍一张能看清杯口和侧面褶子的近照"],
+      "missing": ["请量杯口直径"],
       "estimated": [
-        "杯口未量，暂按 5039 侧壁向外张开的角度画成 58.397 mm。",
-        "褶子压下去多深尚未测量，按 5039 的比例并区分薄纸托、淋膜杯和卷口杯。"
+        "口径约 58.4 毫米，未实测。",
+        "模型用 35 道褶，按展开直径估算。",
+        "褶深和纸厚仅作外观示意，未经实测。"
       ],
       "pleatPlan": {
         "group": "liner",
-        "count": 40,
-        "sourceKind": "factory-family",
-        "factorySource": "工厂 2026-12-03 口头确认",
-        "basis": "网站旧模型按普通纸托画了 40 道，不作为本规格的依据。新样板按 pleatReview 逐款核对。",
+        "count": 35,
+        "sourceKind": "blank-estimate",
+        "factorySource": "工厂 2026-12-15 确认 6 厘米 30 道、10.5 厘米 36 道，中间规格按展开直径推算。",
+        "basis": "工厂 2026-12-15 同意铝箔复合纸托按已通过的做法一起处理，免逐款看图。 外面银色铝箔，里面白纸。",
         "referenceSpec": null,
         "stockModel": false,
         "hasSizeEvidence": true
@@ -387,12 +407,16 @@
       },
       "row": 63,
       "modelLevel": "standard",
+      "factoryModelApprovedOn": "2026-12-15",
+      "approvalMode": "product-wide",
+      "displayColor": { "zh": "银色", "en": "Silver", "swatch": "#c0c5ca" },
       "pleatReview": {
         "blankMm": 105,
         "count": 36,
         "estimated": false,
         "source": "工厂 2026-12-15 确认"
       },
+      "printable": false,
       "listedMm": {
         "baseDiameter": 45.0,
         "height": 30.0
@@ -409,19 +433,19 @@
         "topY": 59.615,
         "height": 30.0
       },
-      "pleats": 40,
+      "pleats": 36,
       "rimMm": 0,
-      "missing": ["请量杯口直径", "请拍一张能看清杯口和侧面褶子的近照"],
+      "missing": ["请量杯口直径"],
       "estimated": [
-        "杯口未量，暂按 5039 侧壁向外张开的角度画成 59.615 mm。",
-        "褶子压下去多深尚未测量，按 5039 的比例并区分薄纸托、淋膜杯和卷口杯。"
+        "口径约 59.6 毫米，未实测。",
+        "褶深和纸厚仅作外观示意，未经实测。"
       ],
       "pleatPlan": {
         "group": "liner",
-        "count": 40,
-        "sourceKind": "factory-family",
-        "factorySource": "工厂 2026-12-03 口头确认",
-        "basis": "网站旧模型按普通纸托画了 40 道，不作为本规格的依据。新样板按 pleatReview 逐款核对。",
+        "count": 36,
+        "sourceKind": "factory-spec",
+        "factorySource": "工厂 2026-12-15 确认展开直径 10.5 厘米有 36 道褶。",
+        "basis": "工厂 2026-12-15 同意铝箔复合纸托按已通过的做法一起处理，免逐款看图。 外面银色铝箔，里面白纸。",
         "referenceSpec": null,
         "stockModel": false,
         "hasSizeEvidence": true
