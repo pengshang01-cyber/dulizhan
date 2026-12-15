@@ -31,6 +31,15 @@
       },
       "row": 56,
       "modelLevel": "standard",
+      "factoryModelApprovedOn": "2026-12-15",
+      "displayColor": { "zh": "银色", "en": "Silver", "swatch": "#c0c5ca" },
+      "pleatReview": {
+        "blankMm": 60,
+        "count": 30,
+        "estimated": false,
+        "source": "工厂 2026-12-15 确认"
+      },
+      "printable": false,
       "listedMm": {
         "baseDiameter": 25.0,
         "height": 17.5
@@ -47,19 +56,19 @@
         "topY": 33.526,
         "height": 17.5
       },
-      "pleats": 40,
+      "pleats": 30,
       "rimMm": 0,
-      "missing": ["请量杯口直径", "请拍一张能看清杯口和侧面褶子的近照"],
+      "missing": ["请量杯口直径"],
       "estimated": [
-        "杯口未量，暂按 5039 侧壁向外张开的角度画成 33.526 mm。",
+        "口径约 33.5 毫米，未实测。",
         "褶子压下去多深尚未测量，按 5039 的比例并区分薄纸托、淋膜杯和卷口杯。"
       ],
       "pleatPlan": {
         "group": "liner",
-        "count": 40,
-        "sourceKind": "factory-family",
-        "factorySource": "工厂 2026-12-03 口头确认",
-        "basis": "工厂给的常见范围是 38–40 道，这次按 40 道画。",
+        "count": 30,
+        "sourceKind": "factory-spec",
+        "factorySource": "材料与产品关联表第 56 行，工厂 2026-12-15 确认褶数和第一次修改稿。",
+        "basis": "展开直径 6 厘米，工厂确认整圈 30 道褶，银色外壁、白纸内壁，不能定制印刷。照片 P183 未标规格，只对照外观。",
         "referenceSpec": null,
         "stockModel": false,
         "hasSizeEvidence": true
@@ -74,6 +83,16 @@
       },
       "row": 57,
       "modelLevel": "standard",
+      "factoryModelApprovedOn": "2026-12-15",
+      "approvalMode": "individual",
+      "displayColor": { "zh": "银色", "en": "Silver", "swatch": "#c0c5ca" },
+      "pleatReview": {
+        "blankMm": 65,
+        "count": 31,
+        "estimated": true,
+        "source": "按工厂 2026-12-15 确认的 6 厘米 30 道和 10.5 厘米 36 道，按展开直径推算。"
+      },
+      "printable": false,
       "listedMm": {
         "baseDiameter": 25.0,
         "height": 20.0
@@ -90,19 +109,20 @@
         "topY": 34.744,
         "height": 20.0
       },
-      "pleats": 40,
+      "pleats": 31,
       "rimMm": 0,
-      "missing": ["请量杯口直径", "请拍一张能看清杯口和侧面褶子的近照"],
+      "missing": ["请量杯口直径"],
       "estimated": [
-        "杯口未量，暂按 5039 侧壁向外张开的角度画成 34.744 mm。",
-        "褶子压下去多深尚未测量，按 5039 的比例并区分薄纸托、淋膜杯和卷口杯。"
+        "口径约 34.7 毫米，未实测。",
+        "模型用 31 道褶，按展开直径估算。",
+        "褶深和纸厚仅作外观示意，未经实测。"
       ],
       "pleatPlan": {
         "group": "liner",
-        "count": 40,
-        "sourceKind": "factory-family",
-        "factorySource": "工厂 2026-12-03 口头确认",
-        "basis": "工厂给的常见范围是 38–40 道，这次按 40 道画。",
+        "count": 31,
+        "sourceKind": "blank-estimate",
+        "factorySource": "工厂 2026-12-15 确认 6 厘米 30 道、10.5 厘米 36 道，中间规格按展开直径推算。",
+        "basis": "工厂 2026-12-15 认可第一次修改的外形，31 道按两端尺寸推算，未逐个数。 外面银色铝箔，里面白纸。",
         "referenceSpec": null,
         "stockModel": false,
         "hasSizeEvidence": true
@@ -117,6 +137,16 @@
       },
       "row": 58,
       "modelLevel": "standard",
+      "factoryModelApprovedOn": "2026-12-15",
+      "approvalMode": "product-wide",
+      "displayColor": { "zh": "银色", "en": "Silver", "swatch": "#c0c5ca" },
+      "pleatReview": {
+        "blankMm": 70,
+        "count": 31,
+        "estimated": true,
+        "source": "按工厂 2026-12-15 确认的 6 厘米 30 道和 10.5 厘米 36 道，按展开直径推算。"
+      },
+      "printable": false,
       "listedMm": {
         "baseDiameter": 30.0,
         "height": 20.0
@@ -133,19 +163,20 @@
         "topY": 39.744,
         "height": 20.0
       },
-      "pleats": 40,
+      "pleats": 31,
       "rimMm": 0,
-      "missing": ["请量杯口直径", "请拍一张能看清杯口和侧面褶子的近照"],
+      "missing": ["请量杯口直径"],
       "estimated": [
-        "杯口未量，暂按 5039 侧壁向外张开的角度画成 39.744 mm。",
-        "褶子压下去多深尚未测量，按 5039 的比例并区分薄纸托、淋膜杯和卷口杯。"
+        "口径约 39.7 毫米，未实测。",
+        "模型用 31 道褶，按展开直径估算。",
+        "褶深和纸厚仅作外观示意，未经实测。"
       ],
       "pleatPlan": {
         "group": "liner",
-        "count": 40,
-        "sourceKind": "factory-family",
-        "factorySource": "工厂 2026-12-03 口头确认",
-        "basis": "工厂给的常见范围是 38–40 道，这次按 40 道画。",
+        "count": 31,
+        "sourceKind": "blank-estimate",
+        "factorySource": "工厂 2026-12-15 确认 6 厘米 30 道、10.5 厘米 36 道，中间规格按展开直径推算。",
+        "basis": "工厂 2026-12-15 同意铝箔复合纸托按已通过的做法一起处理，免逐款看图。 外面银色铝箔，里面白纸。",
         "referenceSpec": null,
         "stockModel": false,
         "hasSizeEvidence": true
@@ -160,6 +191,12 @@
       },
       "row": 59,
       "modelLevel": "standard",
+      "pleatReview": {
+        "blankMm": 75,
+        "count": 32,
+        "estimated": true,
+        "source": "按工厂 2026-12-15 确认的 6 厘米 30 道、10.5 厘米 36 道，按展开直径在两者之间估算，未逐款确认。"
+      },
       "listedMm": {
         "baseDiameter": 35.0,
         "height": 20.0
@@ -188,7 +225,7 @@
         "count": 40,
         "sourceKind": "factory-family",
         "factorySource": "工厂 2026-12-03 口头确认",
-        "basis": "工厂给的常见范围是 38–40 道，这次按 40 道画。",
+        "basis": "网站旧模型按普通纸托画了 40 道，不作为本规格的依据。新样板按 pleatReview 逐款核对。",
         "referenceSpec": null,
         "stockModel": false,
         "hasSizeEvidence": true
@@ -203,6 +240,12 @@
       },
       "row": 60,
       "modelLevel": "standard",
+      "pleatReview": {
+        "blankMm": 80,
+        "count": 33,
+        "estimated": true,
+        "source": "按工厂 2026-12-15 确认的 6 厘米 30 道、10.5 厘米 36 道，按展开直径在两者之间估算，未逐款确认。"
+      },
       "listedMm": {
         "baseDiameter": 35.0,
         "height": 22.5
@@ -231,7 +274,7 @@
         "count": 40,
         "sourceKind": "factory-family",
         "factorySource": "工厂 2026-12-03 口头确认",
-        "basis": "工厂给的常见范围是 38–40 道，这次按 40 道画。",
+        "basis": "网站旧模型按普通纸托画了 40 道，不作为本规格的依据。新样板按 pleatReview 逐款核对。",
         "referenceSpec": null,
         "stockModel": false,
         "hasSizeEvidence": true
@@ -246,6 +289,12 @@
       },
       "row": 61,
       "modelLevel": "standard",
+      "pleatReview": {
+        "blankMm": 90,
+        "count": 34,
+        "estimated": true,
+        "source": "按工厂 2026-12-15 确认的 6 厘米 30 道、10.5 厘米 36 道，按展开直径在两者之间估算，未逐款确认。"
+      },
       "listedMm": {
         "baseDiameter": 40.0,
         "height": 25.0
@@ -274,7 +323,7 @@
         "count": 40,
         "sourceKind": "factory-family",
         "factorySource": "工厂 2026-12-03 口头确认",
-        "basis": "工厂给的常见范围是 38–40 道，这次按 40 道画。",
+        "basis": "网站旧模型按普通纸托画了 40 道，不作为本规格的依据。新样板按 pleatReview 逐款核对。",
         "referenceSpec": null,
         "stockModel": false,
         "hasSizeEvidence": true
@@ -289,6 +338,12 @@
       },
       "row": 62,
       "modelLevel": "standard",
+      "pleatReview": {
+        "blankMm": 100,
+        "count": 35,
+        "estimated": true,
+        "source": "按工厂 2026-12-15 确认的 6 厘米 30 道、10.5 厘米 36 道，按展开直径在两者之间估算，未逐款确认。"
+      },
       "listedMm": {
         "baseDiameter": 45.0,
         "height": 27.5
@@ -317,7 +372,7 @@
         "count": 40,
         "sourceKind": "factory-family",
         "factorySource": "工厂 2026-12-03 口头确认",
-        "basis": "工厂给的常见范围是 38–40 道，这次按 40 道画。",
+        "basis": "网站旧模型按普通纸托画了 40 道，不作为本规格的依据。新样板按 pleatReview 逐款核对。",
         "referenceSpec": null,
         "stockModel": false,
         "hasSizeEvidence": true
@@ -332,6 +387,12 @@
       },
       "row": 63,
       "modelLevel": "standard",
+      "pleatReview": {
+        "blankMm": 105,
+        "count": 36,
+        "estimated": false,
+        "source": "工厂 2026-12-15 确认"
+      },
       "listedMm": {
         "baseDiameter": 45.0,
         "height": 30.0
@@ -360,7 +421,7 @@
         "count": 40,
         "sourceKind": "factory-family",
         "factorySource": "工厂 2026-12-03 口头确认",
-        "basis": "工厂给的常见范围是 38–40 道，这次按 40 道画。",
+        "basis": "网站旧模型按普通纸托画了 40 道，不作为本规格的依据。新样板按 pleatReview 逐款核对。",
         "referenceSpec": null,
         "stockModel": false,
         "hasSizeEvidence": true

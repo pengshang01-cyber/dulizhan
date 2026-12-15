@@ -13,6 +13,13 @@ import {
 import { factoryRows } from "../../scripts/models/confirmed-materials.ts";
 type Variant = CatalogVariant & {
   row: number;
+  factoryModelApprovedOn?: string;
+  pleatReview?: {
+    blankMm: number;
+    count: number;
+    estimated: boolean;
+    source: string;
+  };
   estimated: string[];
   missing: string[];
   pleatPlan?: {
@@ -160,6 +167,142 @@ describe("工厂逐规格确认表", () => {
           .map(([x, , z]) => Math.round((Math.atan2(z!, x!) * 180) / Math.PI)),
       );
       expect(peaks.size).toBe(45);
+    },
+  );
+  it.each([
+    [48, 45, 25],
+    [49, 60, 30],
+  ] as const)(
+    "材料表第 %i 行正方形纸托按杯底标尺寸，软纸开口只用于展示",
+    async (row, base, height) => {
+      const liners = docs.find(
+        (d) => d.slug === "square-paper-liners",
+      )!.variants;
+      const index = liners.findIndex((v) => v.row === row);
+      const approved = liners[index]!;
+      expect(approved).toMatchObject({
+        id: `${base}x${base}x${height}-mm`,
+        modelLevel: "refined",
+        factoryModelApprovedOn: "2026-12-15",
+        pleatPlan: { count: 24 },
+      });
+      expect(approved.listedMm).toEqual({
+        baseLength: base,
+        baseWidth: base,
+        height,
+      });
+      const product = JSON.parse(
+        readFileSync("src/content/products/square-paper-liners.json", "utf8"),
+      );
+      const size = product.sizes[index];
+      expect(size).toMatchObject({
+        baseLengthMm: base,
+        baseWidthMm: base,
+        heightMm: height,
+      });
+      expect(size.topLengthMm).toBeUndefined();
+      expect(size.topWidthMm).toBeUndefined();
+      expect(product.customizable).toBe(true);
+      const points = await readCatalogPositions(approved.url);
+      const lip = points.filter(([, y]) => y! > height - 1);
+      for (const axis of [0, 2]) {
+        const values = lip.map((p) => p[axis]!);
+        expect(Math.max(...values) - Math.min(...values)).toBeCloseTo(
+          base + (height * 20) / 30,
+          2,
+        );
+      }
+    },
+  );
+  it("铝箔复合纸托只认两端的褶数，中间按展开大小估算，范围外不套用", () => {
+    const foil = docs.find((d) => d.slug === "foil-laminated-cupcake-liners")!;
+    const rows = foil.variants.map((v) => [
+      v.row,
+      v.pleatReview?.count,
+      v.pleatReview?.estimated,
+    ]);
+    expect(rows.slice(0, 8)).toEqual([
+      [56, 30, false],
+      [57, 31, true],
+      [58, 31, true],
+      [59, 32, true],
+      [60, 33, true],
+      [61, 34, true],
+      [62, 35, true],
+      [63, 36, false],
+    ]);
+    for (const v of foil.variants) {
+      if (v.row > 63) {
+        expect(v.pleatReview).toBeUndefined();
+        continue;
+      }
+      const review = v.pleatReview!;
+      const blank = Number.parseFloat(v.label.en) * 10;
+      expect(review.blankMm).toBe(blank);
+      expect(review.count).toBe(Math.round(30 + ((blank - 60) * 6) / 45));
+      expect(review.source).toContain("2026-12-15");
+    }
+  });
+  it.each([
+    [56, 25, 17.5],
+    [57, 25, 20],
+    [58, 30, 20],
+  ] as const)(
+    "材料表第 %i 行铝箔纸托按确认进度核对网站形状、折数和里外颜色",
+    async (row, baseDiameter, height) => {
+      const foil = sizes.find((v) => v.row === row)!;
+      const plan = foil.pleatReview!;
+      expect(foil).toMatchObject({
+        factoryModelApprovedOn: "2026-12-15",
+        printable: false,
+        pleats: plan.count,
+        pleatPlan: {
+          count: plan.count,
+          sourceKind: plan.estimated ? "blank-estimate" : "factory-spec",
+        },
+        modelLevel: "standard",
+        displayColor: { zh: "银色", swatch: "#c0c5ca" },
+      });
+      if (row > 56)
+        expect(foil).toMatchObject({
+          approvalMode: row === 57 ? "individual" : "product-wide",
+        });
+      expect(foil.listedMm).not.toHaveProperty("topDiameter");
+      expect(foil.listedMm).toEqual({ baseDiameter, height });
+      const points = await readCatalogPositions(foil.url);
+      const peaks = new Set(
+        points
+          .filter(([, y]) => Math.abs(y! - height) < 0.0001)
+          .map(([x, , z]) => Math.round((Math.atan2(z!, x!) * 180) / Math.PI)),
+      );
+      expect(peaks.size).toBe(foil.pleatPlan!.count);
+      const bottom = points.filter(([, y]) => Math.abs(y!) < 0.0001);
+      for (const axis of [0, 2]) {
+        const coords = bottom.map((p) => p[axis]!);
+        expect(Math.max(...coords) - Math.min(...coords)).toBeCloseTo(
+          baseDiameter,
+          3,
+        );
+      }
+      const b = readFileSync("public" + foil.url);
+      const glb = JSON.parse(b.toString("utf8", 20, 20 + b.readUInt32LE(12)));
+      const [outer, inner] = glb.materials.map(
+        (m: {
+          pbrMetallicRoughness: {
+            metallicFactor: number;
+            baseColorFactor: number[];
+          };
+        }) => m.pbrMetallicRoughness,
+      );
+      expect(outer.metallicFactor).toBeGreaterThan(0.9);
+      expect(inner.metallicFactor).toBe(0);
+      for (const [i, channel] of [192, 197, 202].entries()) {
+        expect(outer.baseColorFactor[i]).toBeCloseTo(
+          ((channel / 255 + 0.055) / 1.055) ** 2.4,
+          5,
+        );
+        expect(inner.baseColorFactor[i]).toBeGreaterThan(0.9);
+      }
     },
   );
   it("035 用白底印花的模型，内外两面各有对应的花纹图", () => {
