@@ -1643,7 +1643,7 @@ content:
         fields:
           - name: value
             label: 显示数值（文字）
-            description: 以文字保存。成立年份填 2002；逗号和加号也要保留，例如 8,000,000 或 30+。
+            description: 以文字保存。开厂年份只填四位数字，中英文共用。其他数字保留逗号和加号，例如 12,000+ 或 30+。
             type: string
             required: true
           - name: id
