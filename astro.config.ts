@@ -7,6 +7,7 @@ import { localized404 } from "./scripts/static-404";
 import { indexingIntegration } from "./scripts/indexing";
 import { fileURLToPath } from "node:url";
 import { checkSeo } from "./scripts/seo-check";
+import { checkProductImages } from "./scripts/product-images";
 
 const siteUrl = configuredOrigin(site.domain);
 
@@ -37,6 +38,9 @@ export default defineConfig({
     {
       name: "public-image-check",
       hooks: {
+        "astro:build:start": () => {
+          checkProductImages(fileURLToPath(new URL(".", import.meta.url)));
+        },
         "astro:build:done": async ({ dir }) => {
           const { publicPlaceholderImages } = await checkSeo(
             fileURLToPath(dir),

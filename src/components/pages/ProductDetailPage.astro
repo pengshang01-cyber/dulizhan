@@ -348,6 +348,7 @@ const faqs = data.faqs.flatMap(({ q, a }) => {
     {data.styleGallery && data.styleGallery.styles.length > 0 && (
       <StyleGallery
         gallery={data.styleGallery}
+        images={galleryImages}
         locale={locale}
         quoteHref={quoteHref}
       />

@@ -6,16 +6,21 @@ import type { Product } from "../lib/products";
 type Style = NonNullable<Product["data"]["styleGallery"]>["styles"][number];
 interface Props {
   style: Style;
+  lid?: Style["image"];
   locale: Locale;
 }
-const { style, locale } = Astro.props;
+const { style, lid, locale } = Astro.props;
 const name = localized(style.name, locale);
-const full = await getImage({
-  src: style.image,
-  width: Math.min(style.image.width, 1200),
-  format: "webp",
-  quality: 90,
-});
+const enlarge = (src: Style["image"]) =>
+  getImage({
+    src,
+    width: Math.min(src.width, 1200),
+    format: "webp",
+    quality: 90,
+  });
+const full = await enlarge(style.image);
+const lidPhoto = lid && (await enlarge(lid));
+const lidLabel = name + " · " + t("products.shownWithLid", locale);
 ---
 
 <li class="min-w-0">
@@ -45,4 +50,14 @@ const full = await getImage({
       <span class="block text-xs text-ink-soft">Pantone {style.pantone}</span>
     )}
   </a>
+  {lidPhoto && (
+    <a
+      href={lidPhoto.src}
+      data-style-lid={lidLabel}
+      aria-label={lidLabel}
+      class="inline-flex min-h-11 items-center text-sm font-semibold text-copper-dark underline underline-offset-4 hover:text-coffee focus-visible:outline-2 focus-visible:outline-copper-dark"
+    >
+      {t("products.shownWithLid", locale)}
+    </a>
+  )}
 </li>

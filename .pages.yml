@@ -201,7 +201,7 @@ content:
         type: object
         list:
           min: 1
-          max: 18
+          max: 20
         required: true
         fields:
           - name: image

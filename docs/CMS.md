@@ -95,6 +95,23 @@ M9 的实拍待补项见 [产品图片清单](import/images-needed.md)，可按�
 
 ## 5. 上传图片
 
+### 产品图片发布前先看图
+
+产品主图、图库小图和款式集只用经过处理并核对过的图。灰底、露出转台或桌边的原片只留档。仅仅改名、裁边或压缩还不够。已撤下的图片也不要重新选回。操作示例见 [M60 撤图清单](reviews/M60/withdrawn.md)。
+
+1. 先按[产品图片工作室](skills/product-image-studio/SKILL.md)看大图，再对照图片登记表，确认背景、边缘和产品本身都合格。复用同一张已核对图片时无需再次登记。
+2. **维护人员**在确认新图后，从仓库根目录运行下面的命令。把路径换成对应文件，将输出的一行加入 `data-import/product-display.sha256`。如替换同名图片，更新原来那一行。不要把整个图片文件夹自动放行。
+
+   ```powershell
+   $picture = 'src/assets/images/products/your-product.webp'
+   (Get-FileHash -LiteralPath $picture -Algorithm SHA256).Hash.ToLowerInvariant() + '  ' + $picture
+   ```
+
+3. 运行 `npm run build`。公开产品用了未登记的图片，或已登记文件被覆盖，检查会列出产品和图片位置并停止发布。草稿改为公开时也会检查。
+4. 同一颜色的杯子和带盖图用成对的图片编号，例如 `brown` 和 `brown-with-lid`。分别选“不含盖”和“带盖效果”。款式集使用同一张不含盖图，页面就能关联对应的带盖大图。
+
+### 图片存放位置
+
 各编辑字段会打开对应媒体目录，请从字段里的上传或选择按钮进入：
 
 | 用途                         | 后台上传目录                    | 建议图片尺寸                                                    |
