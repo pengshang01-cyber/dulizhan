@@ -11,9 +11,8 @@ import StatsBar from "./StatsBar.astro";
 
 interface Props {
   locale: Locale;
-  certificateId: string;
 }
-const { locale, certificateId } = Astro.props;
+const { locale } = Astro.props;
 const profile = site.factoryProfile;
 const steps = [
   "trust.inquiry",
@@ -56,12 +55,6 @@ const galleries = [
     logo: true,
   },
 ].filter(({ images }) => images.length);
-const certificates = photos(
-  site.certificates.map(({ name, imagePath }) => ({
-    caption: name,
-    image: imagePath,
-  })),
-);
 ---
 
 <section
@@ -151,26 +144,5 @@ const certificates = photos(
         </ul>
       </div>
     ))}
-    {certificates.length > 0 && (
-      <div id={certificateId} data-certificates class="mt-8">
-        <h3 class="font-display text-card-title font-normal">
-          {t("pages.about.factory_certificates", locale)}
-        </h3>
-        <ul class="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {certificates.map(({ name, asset }) => (
-            <li class="rounded-panel border border-line bg-white p-5">
-              <Image
-                src={asset}
-                alt={name}
-                width={480}
-                format="webp"
-                class="aspect-[4/3] w-full object-contain"
-              />
-              <p class="mt-3 text-sm font-semibold">{name}</p>
-            </li>
-          ))}
-        </ul>
-      </div>
-    )}
   </Container>
 </section>

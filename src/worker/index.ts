@@ -5,6 +5,7 @@ import {
 } from "../lib/exhibitions";
 import { mergedProductPath } from "../lib/merged-products";
 import site from "../data/site.json";
+import { expired } from "../lib/factory-documents";
 import { INQUIRY_LIMITS, validateInquiryPayload } from "../lib/inquiry-payload";
 import { buildInquiryEmail } from "./email";
 import { readDesignForm, prepareDesign, emailBody } from "./design-attachments";
@@ -137,6 +138,40 @@ async function fetchJsonWithTimeout(
   }
 }
 
+// 到期时旧的静态页也必须撤下资料，包括关闭脚本和请求缓存副本的访客。
+const documentDates = site.certificates.flatMap(({ id, validUntil }) =>
+  validUntil ? [{ id, validUntil }] : [],
+);
+async function currentDocuments(response: Response, now: Date) {
+  if (
+    !response.ok ||
+    !response.headers.get("content-type")?.includes("text/html")
+  )
+    return response;
+  // 对应 FactoryDocuments 的独立资料卡和整组。按卡片先删，再判断整组。
+  const filter = (node: string, date: string) =>
+    expired(date, now) ? "" : node;
+  const html = (await response.text())
+    .replace(
+      /<article\b[^>]*\bdata-valid-until="([\d-]+)"[^>]*>[\s\S]*?<\/article>/g,
+      filter,
+    )
+    .replace(
+      /<section\b[^>]*\bdata-valid-until="([\d-]+)"[^>]*>[\s\S]*?<\/section>/g,
+      filter,
+    );
+  const headers = new Headers(response.headers);
+  for (const key of [
+    "content-length",
+    "content-encoding",
+    "etag",
+    "last-modified",
+  ])
+    headers.delete(key);
+  headers.set("Cache-Control", "no-cache");
+  return new Response(html, { status: response.status, headers });
+}
+
 export async function handleRequest(
   request: Request,
   env: Env,
@@ -160,16 +195,41 @@ export async function handleRequest(
   }
   if (!pathname.startsWith("/api/")) {
     const now = dependencies.now?.() ?? new Date();
+    const home = ["/", "/zh/", "/index.html", "/zh/index.html"].includes(
+      pathname,
+    );
+    const documents =
+      /^\/(?:zh\/)?(?:about|quality)(?:\/(?:index\.html)?)?$/.test(pathname);
     if (
-      ["/", "/zh/", "/index.html", "/zh/index.html"].includes(pathname) &&
+      pathname.startsWith("/_astro/doc-") &&
+      documentDates.some(
+        (doc) =>
+          pathname.startsWith("/_astro/doc-" + doc.id + ".") &&
+          expired(doc.validUntil, now),
+      )
+    )
+      return new Response(null, { status: 410 });
+    const filterNews =
+      home &&
+      exhibitions.some((event) => now.getTime() >= exhibitionEnds(event));
+    const filterDocuments =
+      (home || documents) &&
+      documentDates.some((doc) => expired(doc.validUntil, now));
+    if (
       ["GET", "HEAD"].includes(request.method) &&
-      exhibitions.some((event) => now.getTime() >= exhibitionEnds(event))
+      (filterNews || filterDocuments)
     ) {
-      // 过期的首页绕开旧版本的条件缓存，展会详情照常访问。
       const fresh = new Request(request, { method: "GET" });
-      fresh.headers.delete("if-none-match");
-      fresh.headers.delete("if-modified-since");
-      const result = await homeExhibitions(await env.ASSETS.fetch(fresh), now);
+      for (const name of [
+        "if-none-match",
+        "if-modified-since",
+        "range",
+        "if-range",
+      ])
+        fresh.headers.delete(name);
+      let result = await env.ASSETS.fetch(fresh);
+      if (filterDocuments) result = await currentDocuments(result, now);
+      if (filterNews) result = await homeExhibitions(result, now);
       return request.method === "HEAD"
         ? new Response(null, { status: result.status, headers: result.headers })
         : result;

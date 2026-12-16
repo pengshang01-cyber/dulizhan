@@ -6,7 +6,7 @@ import ssl
 import sys
 import time
 from concurrent.futures import ThreadPoolExecutor
-from datetime import datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.error import HTTPError, URLError
@@ -16,6 +16,7 @@ from xml.etree import ElementTree
 
 ROOT = Path(__file__).resolve().parents[1]
 CERT_WARNING_DAYS = 21
+DOCUMENT_WARNING_DAYS = 60
 MAX_TEXT = 5 * 1024 * 1024
 TIMEOUT = 12
 
@@ -101,7 +102,7 @@ def live_categories():
     return sorted(visible)
 
 
-def audit(origin, categories, get=request, cert=certificate_days):
+def audit(origin, categories, get=request, cert=certificate_days, *, documents=(), today=None):
     parsed = urlsplit(origin)
     if parsed.scheme != "https" or not parsed.hostname or parsed.path not in ("", "/"):
         raise ValueError("请在网站资料中填写完整的 HTTPS 正式域名")
@@ -112,6 +113,18 @@ def audit(origin, categories, get=request, cert=certificate_days):
     def issue(url, cause, remedy, source=None):
         where = f"（入口 {source}）" if source else ""
         problems.append(f"- `{url}` {cause}{where}。{remedy}")
+
+    today = today or datetime.now(timezone(timedelta(hours=8))).date()
+    for doc in documents:
+        if doc["kind"] != "certificate":
+            continue
+        days_left = (date.fromisoformat(doc["validUntil"]) - today).days
+        if 0 <= days_left <= DOCUMENT_WARNING_DAYS:
+            name = doc["name"]["zh"]
+            when = "今天到期，页面已隐藏" if days_left == 0 else f"还有 {days_left} 天到期"
+            issue(base + "zh/about/#certificates",
+                  f"证书 60 天内到期｜{name}（{doc['number']}）{when}，到期日 {doc['validUntil']}",
+                  "请联系工厂核对续期情况，收到新证后更新网站资料和首页预览图。")
 
     try:
         days = cert(parsed.hostname)
@@ -222,8 +235,8 @@ def audit(origin, categories, get=request, cert=certificate_days):
 
 def main():
     output = Path(sys.argv[1]) if len(sys.argv) == 2 else None
-    origin = json.loads((ROOT / "src/data/site.json").read_text(encoding="utf-8"))["domain"]
-    summary, problems = audit(origin, live_categories())
+    site = json.loads((ROOT / "src/data/site.json").read_text(encoding="utf-8"))
+    summary, problems = audit(site["domain"], live_categories(), documents=site.get("certificates", []))
     lines = ["## 网站体检", "", datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"), "", *summary, "", f"发现 {len(problems)} 处问题。", *problems]
     report = "\n".join(lines)
     print(report)

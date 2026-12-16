@@ -242,12 +242,12 @@
   {
     "topic": "Quality & Safety",
     "q": {
-      "en": "Can I review your certificates?",
-      "zh": "可以查看证书资料吗？"
+      "en": "Where can I view certificates and sample test reports?",
+      "zh": "在哪里可以查看证书和送检样品的检测报告？"
     },
     "a": {
-      "en": "We can discuss documentation for your market. Certificate information: {{site.certificates}}.",
-      "zh": "我们可以根据您的销售市场沟通所需资料。证书信息：{{site.certificates}}。"
+      "en": "Our About page lists current certifications and the production license separately from test reports. Each result applies only to the sample submitted for that report.\n\n{{site.sampleReports}}",
+      "zh": "请打开“关于我们”页，分别查看工厂的有效证件和样品检测报告。每份报告的结论仅适用于所列的送检样品。\n\n{{site.sampleReports}}"
     },
     "featured": false
   }
