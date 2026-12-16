@@ -1,4 +1,5 @@
 import unittest
+from datetime import date
 from collections import Counter
 
 from site_health import audit
@@ -7,7 +8,7 @@ from site_health import audit
 class SiteHealthTest(unittest.TestCase):
     origin = "https://factory.test"
 
-    def run_site(self, *, broken=False):
+    def run_site(self, *, broken=False, **kwargs):
         calls = Counter()
 
         def get(url, _):
@@ -35,7 +36,7 @@ class SiteHealthTest(unittest.TestCase):
                 html = '<a href="/">Home</a>'
             return 200, "text/html", url, html, {}
 
-        summary, issues = audit(self.origin, ["cups"], get, lambda _: 8 if broken else 60)
+        summary, issues = audit(self.origin, ["cups"], get, lambda _: 8 if broken else 60, **kwargs)
         return calls, "\n".join(summary), "\n".join(issues)
 
     def test_all_public_pages_and_both_category_languages(self):
@@ -47,6 +48,24 @@ class SiteHealthTest(unittest.TestCase):
         self.assertIn(self.origin + "/catalog.pdf", calls)
         self.assertNotIn("https://other.test/", calls)
         self.assertIn("60 天", summary)
+
+    def test_public_document_reminders_include_day_60_and_ignore_test_reports(self):
+        documents = [
+            {"kind": "certificate", "name": {"zh": "生产许可证"}, "number": "L1", "validUntil": "2027-03-24"},
+            {"kind": "report", "reportDate": "2027-01-23"},
+        ]
+        for day, expected in [
+            ("2027-01-22", ""), ("2027-01-23", "还有 60 天到期"),
+            ("2027-03-23", "还有 1 天到期"), ("2027-03-24", "今天到期"),
+            ("2027-03-25", ""),
+        ]:
+            _, _, issues = self.run_site(documents=documents, today=date.fromisoformat(day))
+            if expected:
+                self.assertIn(expected, issues)
+                self.assertIn("生产许可证（L1）", issues)
+                self.assertIn("2027-03-24", issues)
+            else:
+                self.assertEqual(issues, "")
 
     def test_failure_has_location_and_repair_instructions(self):
         _, _, issues = self.run_site(broken=True)

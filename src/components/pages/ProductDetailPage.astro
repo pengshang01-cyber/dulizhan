@@ -21,7 +21,8 @@ import { modelPoster } from "../../lib/product-model";
 import SectionHeading from "../SectionHeading.astro";
 import { productMeta, productData, configuredOrigin } from "../../lib/seo";
 import { site } from "../../config/site";
-import { confirmedLocalized, t } from "../../i18n/utils";
+import { productReports } from "../../lib/factory-documents";
+import { confirmedLocalized, localized, t } from "../../i18n/utils";
 import { productSpecifications } from "../../lib/product-specifications";
 import {
   publicTechnicalSpec,
@@ -44,6 +45,7 @@ interface Props {
 }
 const { product, related, matchingLid, matchingCups } = Astro.props;
 const { data } = product;
+const reports = productReports(site.certificates, data.slug, data.material?.zh);
 // 已换上产品图的款式，原先留档的占位图不进公开图库。
 const galleryImages = data.images.filter(
   ({ image }, index) => index === 0 || !/placeholder/i.test(image.src),
@@ -410,6 +412,39 @@ const faqs = data.faqs.flatMap(({ q, a }) => {
         {technical && (
           <ProductTechnicalDetails spec={technical} locale={locale} />
         )}
+      </section>
+    )}
+
+    {reports.length > 0 && (
+      <section
+        aria-labelledby="sample-reports"
+        class="mt-10 rounded-panel border border-line bg-white p-5"
+      >
+        <h2
+          id="sample-reports"
+          class="font-display text-card-title font-normal"
+        >
+          {t("documents.related", locale)}
+        </h2>
+        <p class="mt-2 text-sm leading-relaxed text-ink-soft">
+          {t("documents.disclaimer", locale)}
+        </p>
+        <ul class="mt-4 grid gap-4 text-sm">
+          {reports.map((doc) => (
+            <li class="border-t border-line pt-4">
+              <a
+                href={localePath("/about/#doc-" + doc.id, locale)}
+                class="font-bold text-copper-dark underline underline-offset-4"
+              >
+                {localized(doc.name, locale)} →
+              </a>
+              <p class="mt-2 text-ink-soft">
+                {t("documents.sample", locale)} ·{" "}
+                {localized(doc.sample, locale)} — {doc.reportDate}
+              </p>
+            </li>
+          ))}
+        </ul>
       </section>
     )}
 

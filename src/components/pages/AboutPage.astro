@@ -1,5 +1,6 @@
 ---
 import { Image } from "astro:assets";
+import FactoryDocuments from "../FactoryDocuments.astro";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import { site } from "../../config/site";
 import { resolveSiteImage } from "../../lib/site-images";
@@ -88,6 +89,7 @@ const shows = site.factoryProfile.tradeShowPhotos.flatMap((e) => {
         </ol>
       </div>
     </section>
+    <FactoryDocuments locale={locale} />
     {shows.length > 0 && (
       <section class="m54-wrap m54-section">
         <div class="section-head" data-factory-enter="0">

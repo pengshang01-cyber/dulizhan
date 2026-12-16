@@ -56,6 +56,7 @@ function checkSavedValues(fields: Field[], record: unknown, parent: string) {
           checkSavedValues(field.fields ?? [], entry, path);
           break;
         case "string":
+        case "select":
         case "text":
         case "image":
           expect(entry, path).toBeTypeOf("string");
@@ -104,7 +105,7 @@ describe("Pages CMS configuration", () => {
         tradeShowPhotos: [picture],
         clientLogos: [picture],
       },
-      certificates: [{ name: { en: "Example" }, imagePath: picture.image }],
+      certificates: rawSite.certificates,
     };
     checkSavedValues(settings.fields, saved, "site");
     const readBack = siteSchema.parse(JSON.parse(JSON.stringify(saved)));

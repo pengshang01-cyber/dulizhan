@@ -1676,8 +1676,8 @@ content:
         type: string
         default: ""
       - name: certificates
-        label: 证书
-        description: 只填写工厂真实持有且可公开的证书；没有名称或图片时不展示证书卡片。
+        label: 体系认证、生产许可与检测报告
+        description: 只登记工厂允许公开的资料。检测报告要写清送检样品，不能推广到其他产品。
         type: object
         list:
           collapsible:
@@ -1685,26 +1685,127 @@ content:
             summary: "{name.en}"
         default: []
         fields:
+          - name: kind
+            label: 资料类别
+            description: 按原件选择。检测报告和体系认证分开展示。
+            type: select
+            required: true
+            options:
+              values:
+                - { value: certificate, label: 认证或生产许可 }
+                - { value: report, label: 检测报告 }
+          - name: id
+            label: 资料简称
+            description: 填写唯一的英文小写简称，可含数字和短横线。已有简称请保留，避免页面链接失效。
+            type: string
+            required: true
           - name: name
-            label: 证书名称
-            description: 英文必填；中文选填，留空时中文页面使用英文。
+            label: 资料名称
+            description: 按工厂核对后的中英文名称填写。
             type: object
             required: true
             fields:
               - name: en
-                label: 证书名称（英文）
-                description: 填写英文；未确认的资料使用 TODO_ 开头的占位值。
+                label: 英文
+                description: 填写资料名称的英文内容，两个语言版本要一致。
                 type: string
                 required: true
               - name: zh
-                label: 证书名称（中文）
-                description: 选填；中文留空时回退显示英文。
+                label: 中文
+                description: 填写资料名称的中文内容，两个语言版本要一致。
                 type: string
-                default: ""
+                required: true
+          - name: number
+            label: 证书号或报告号
+            description: 按原件填写，保留开头的零。
+            type: string
+            required: true
+          - name: issuer
+            label: 发证或检测机构
+            description: 检测报告必填。只填写工厂已确认的机构名称。
+            type: object
+            fields:
+              - name: en
+                label: 英文
+                description: 填写发证或检测机构的英文内容，两个语言版本要一致。
+                type: string
+              - name: zh
+                label: 中文
+                description: 填写发证或检测机构的中文内容，两个语言版本要一致。
+                type: string
+          - name: scope
+            label: 证书范围或产品类别
+            description: 仅认证或许可证必填，按工厂核对过的范围填写。
+            type: object
+            fields:
+              - name: en
+                label: 英文
+                description: 填写证书范围或产品类别的英文内容，两个语言版本要一致。
+                type: string
+              - name: zh
+                label: 中文
+                description: 填写证书范围或产品类别的中文内容，两个语言版本要一致。
+                type: string
+          - name: code
+            label: FSC 代码
+            description: 仅产销监管链证书填写，和证书号分开。
+            type: string
+          - name: validFrom
+            label: 有效期开始日
+            description: 证书有明确起始日时按年-月-日填写。
+            type: string
+          - name: validUntil
+            label: 有效期至
+            description: 认证或许可证必填，按年-月-日填写。北京时间到期当天起隐藏。
+            type: string
+          - name: reportDate
+            label: 报告日期
+            description: 检测报告必填，按年-月-日填写。
+            type: string
+          - name: sample
+            label: 送检样品
+            description: 检测报告必填，写清颜色、材料和具体产品。
+            type: object
+            fields:
+              - name: en
+                label: 英文
+                description: 填写送检样品的英文内容，两个语言版本要一致。
+                type: string
+              - name: zh
+                label: 中文
+                description: 填写送检样品的中文内容，两个语言版本要一致。
+                type: string
+          - name: result
+            label: 检测结论
+            description: 检测报告必填，结论仅限所列送检样品。
+            type: object
+            fields:
+              - name: en
+                label: 英文
+                description: 填写检测结论的英文内容，两个语言版本要一致。
+                type: string
+              - name: zh
+                label: 中文
+                description: 填写检测结论的中文内容，两个语言版本要一致。
+                type: string
+          - name: basis
+            label: 检测依据
+            description: 只有工厂提供了依据的检测报告才填写。
+            type: object
+            fields:
+              - name: en
+                label: 英文
+                description: 填写检测依据的英文内容，两个语言版本要一致。
+                type: string
+              - name: zh
+                label: 中文
+                description: 填写检测依据的中文内容，两个语言版本要一致。
+                type: string
           - name: imagePath
-            label: 证书图片
-            description: 从对应媒体目录上传或选择图片；缺少实拍时使用明确标注的占位图。
+            label: 资料首页预览图
+            description: 仅选用已遮挡个人信息的 WebP 首页图，放在网站资料的 credentials 目录，文件名为 doc-资料简称.webp。不得上传完整报告。
             type: image
+            required: true
             options:
               media: site
       - name: socialLinks

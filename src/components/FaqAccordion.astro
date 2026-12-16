@@ -1,6 +1,10 @@
 ---
 interface Props {
-  items: readonly { question: string; answer: string }[];
+  items: readonly {
+    question: string;
+    answer: string;
+    link?: { href: string; label: string };
+  }[];
   firstOpen?: boolean;
   class?: string;
 }
@@ -9,7 +13,7 @@ const { items, firstOpen = false, class: className } = Astro.props;
 ---
 
 <div class:list={["grid gap-3", className]} data-faq-accordion>
-  {items.map(({ question, answer }, index) => (
+  {items.map(({ question, answer, link }, index) => (
     <details
       open={firstOpen && index === 0}
       class="group rounded-control border border-line bg-white text-ink"
@@ -32,6 +36,14 @@ const { items, firstOpen = false, class: className } = Astro.props;
       <p class="px-4 pb-5 text-sm leading-relaxed whitespace-pre-line text-ink-soft sm:px-5">
         {answer}
       </p>
+      {link && (
+        <a
+          class="mx-4 mb-5 inline-block text-sm font-bold text-copper-dark underline underline-offset-4 sm:mx-5"
+          href={link.href}
+        >
+          {link.label} →
+        </a>
+      )}
     </details>
   ))}
 </div>
