@@ -1,4 +1,5 @@
 ---
+import { englishNote } from "../../i18n/locales";
 import { localePath, productHref } from "../../i18n/routing";
 import type { Locale } from "../../i18n/utils";
 import FaqAccordion from "../FaqAccordion.astro";
@@ -16,6 +17,7 @@ import ProductSpecTable from "../ProductSpecTable.astro";
 import ProductTechnicalDetails from "../ProductTechnicalDetails.astro";
 import ProductModelGallery from "../ProductModelGallery.astro";
 import { isPrintProduct, templateBase } from "../../lib/print-products";
+import { readingOrder } from "../../i18n/locales";
 import CupCustomizer from "../CupCustomizer.astro";
 import { modelPoster } from "../../lib/product-model";
 import SectionHeading from "../SectionHeading.astro";
@@ -210,11 +212,11 @@ const faqs = data.faqs.flatMap(({ q, a }) => {
             <span class="text-sm">
               {t("customizer.templates", locale)} ·{" "}
               <a class="underline" href={template + ".svg"} download>
-                SVG
+                SVG{englishNote(locale)}
               </a>{" "}
               /{" "}
               <a class="underline" href={template + ".pdf"} download>
-                PDF
+                PDF{englishNote(locale)}
               </a>
             </span>
           </div>
@@ -250,7 +252,8 @@ const faqs = data.faqs.flatMap(({ q, a }) => {
             data-product-model
             class="mt-4 text-xs font-semibold tracking-[0.12em] wrap-anywhere text-ink-soft uppercase"
           >
-            {t("products.skuPrefix", locale)} {inquiryEntry.sku}
+            {t("products.skuPrefix", locale)}{" "}
+            <bdi dir="ltr">{inquiryEntry.sku}</bdi>
           </p>
         )}
         {summary && (
@@ -261,7 +264,7 @@ const faqs = data.faqs.flatMap(({ q, a }) => {
             data-baking-advice
             class="mt-4 border-l-2 border-copper pl-4 leading-relaxed"
           >
-            {bakingAdvice}
+            {readingOrder(bakingAdvice, locale)}
           </p>
         )}
         {buyerPoints.length > 0 && (
@@ -270,7 +273,7 @@ const faqs = data.faqs.flatMap(({ q, a }) => {
             class="mt-5 list-disc space-y-1.5 pl-5 text-sm leading-relaxed text-ink-soft"
           >
             {buyerPoints.map((point) => (
-              <li>{point}</li>
+              <li>{readingOrder(point, locale)}</li>
             ))}
           </ul>
         )}
@@ -379,7 +382,7 @@ const faqs = data.faqs.flatMap(({ q, a }) => {
                   {label}
                 </dt>
                 <dd class="mt-2 text-sm leading-relaxed wrap-anywhere">
-                  {value}
+                  {readingOrder(value, locale)}
                 </dd>
               </div>
             ))}
@@ -485,7 +488,7 @@ const faqs = data.faqs.flatMap(({ q, a }) => {
             aria-label={t("products.patterns", locale)}
           >
             {patterns.map((value) => (
-              <li>{value}</li>
+              <li>{readingOrder(value, locale)}</li>
             ))}
           </ul>
         )}
@@ -502,7 +505,7 @@ const faqs = data.faqs.flatMap(({ q, a }) => {
         {bodySections.map(([heading, value]) => (
           <section>
             <h2>{heading}</h2>
-            <p class="whitespace-pre-line">{value}</p>
+            <p class="whitespace-pre-line">{readingOrder(value, locale)}</p>
           </section>
         ))}
       </div>

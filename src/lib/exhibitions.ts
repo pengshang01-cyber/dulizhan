@@ -1,3 +1,4 @@
+import { tags } from "../i18n/locales";
 import records from "../data/exhibitions.json";
 import { localePath } from "../i18n/routing";
 import type { Locale } from "../i18n/utils";
@@ -17,12 +18,17 @@ export function exhibitionEnds(event: Exhibition) {
   return Date.parse(event.endDate + "T00:00:00+08:00") + 86400000;
 }
 export function exhibitionDates(event: Exhibition, locale: Locale) {
-  const format = new Intl.DateTimeFormat(locale === "zh" ? "zh-CN" : "en-GB", {
-    year: "numeric",
-    month: "long",
-    day: "numeric",
-    timeZone: "Asia/Shanghai",
-  });
+  const format = new Intl.DateTimeFormat(
+    locale === "en" ? "en-GB" : tags[locale],
+    {
+      numberingSystem: "latn",
+      calendar: "gregory",
+      year: "numeric",
+      month: "long",
+      day: "numeric",
+      timeZone: "Asia/Shanghai",
+    },
+  );
   return format.formatRange(new Date(event.startDate), new Date(event.endDate));
 }
 // 页面长期留在新闻栏目。过期仅影响首页预告，含没有脚本的访问。

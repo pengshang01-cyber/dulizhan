@@ -118,14 +118,10 @@ describe("定制附件", () => {
     expect(email.attachments).toHaveLength(7);
     expect(email.html).toContain("环向拉宽补偿");
     expect(email.text).toContain("杯壁单标");
-    expect(email.text).toContain(
-      "Product category: Rolled-Rim Baking Cups\nSelected product: 5039 (",
-    );
+    expect(email.text).toContain("产品类别: 卷口杯\n所选产品: 5039 (");
     const header = email.html.split("<h2>")[0];
-    expect(header).toMatch(
-      /Product category<\/td><td[^>]*>Rolled-Rim Baking Cups<\/td>/,
-    );
-    expect(header).toMatch(/Selected product<\/td><td[^>]*><a [^>]*>5039<\/a>/);
+    expect(header).toMatch(/产品类别<\/td><td[^>]*>卷口杯<\/td>/);
+    expect(header).toMatch(/所选产品<\/td><td[^>]*><a [^>]*>5039<\/a>/);
     expect(email.text).toContain("原纸：白色原纸");
     expect(email.html).toContain(">白色原纸<");
     for (const key of ["底色", "间距", "数量", "斜向角度"]) {

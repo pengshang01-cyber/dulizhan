@@ -2,7 +2,13 @@ import en from "./en.json" with { type: "json" };
 import zh from "./zh.json" with { type: "json" };
 import { confirmedText } from "../lib/placeholders.ts";
 
-export type Locale = "en" | "zh";
+import { lookup } from "./catalog.ts";
+import { formatMessage, isMarket, tags, type Locale } from "./locales.ts";
+export type { Locale } from "./locales.ts";
+function translate(source: string, locale: Locale, id?: string) {
+  if (!isMarket(locale) || !confirmedText(source)) return source;
+  return lookup(locale, source, id) ?? source + " (English)";
+}
 export interface LocalizedValue {
   en: string | number;
   zh?: string | null;
@@ -14,7 +20,7 @@ export function localized<T extends string | number>(
 ): T | string {
   if (locale === "zh" && typeof value.zh === "string" && value.zh.trim())
     return value.zh;
-  return value.en;
+  return typeof value.en === "string" ? translate(value.en, locale) : value.en;
 }
 
 export function confirmedLocalized(
@@ -24,7 +30,9 @@ export function confirmedLocalized(
   if (!value) return;
   return (
     (locale === "zh" ? confirmedText(value.zh) : undefined) ??
-    confirmedText(value.en)
+    confirmedText(
+      typeof value.en === "string" ? translate(value.en, locale) : value.en,
+    )
   );
 }
 
@@ -36,8 +44,41 @@ export function t(
   const english = (en as Record<string, string>)[key];
   if (english === undefined) throw new Error("缺少界面翻译：" + key);
   const chinese = (zh as Record<string, string>)[key];
-  const template = locale === "zh" && chinese?.trim() ? chinese : english;
-  return template.replace(/\{(\w+)\}/g, (token, name: string) =>
-    Object.hasOwn(params, name) ? String(params[name]) : token,
+  if (isMarket(locale) && key.startsWith("country."))
+    return (
+      new Intl.DisplayNames([tags[locale]], { type: "region" }).of(
+        key.slice(8),
+      ) ?? english
+    );
+  const template =
+    locale === "zh" && chinese?.trim()
+      ? chinese
+      : translate(english, locale, key);
+  return formatMessage(template, params);
+}
+export function pageMessages(locale: Locale, path: string) {
+  const prefixes = ["cookie."];
+  // 产品页底部也有独立询盘表单，选中产品、验证和错误提示均在浏览器更新。
+  const hasForm =
+    path === "/contact/" || /^\/products\/[^/]+\/[^/]+\/?$/.test(path);
+  if (hasForm)
+    prefixes.push(
+      "form.",
+      "inquiry.toDiscuss",
+      "inquiry.quantityPcs",
+      "customizer.designAttached",
+    );
+  if (path === "/inquiry/") prefixes.push("inquiry.");
+  if (
+    path.startsWith("/customize/") ||
+    /\/products\/[^/]+\/pet-coated-(round-rolled-rim-baking|rectangular-rolled-rim|square-rolled-rim)-cups\//.test(
+      path,
+    )
+  )
+    prefixes.push("customizer.");
+  return Object.fromEntries(
+    Object.keys(en)
+      .filter((k) => prefixes.some((p) => k.startsWith(p)))
+      .map((k) => [k, t(k, locale)]),
   );
 }

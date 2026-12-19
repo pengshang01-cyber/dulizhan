@@ -1,3 +1,4 @@
+import { isLocale, type Locale } from "../i18n/locales";
 import { meetingFor } from "./exhibitions";
 import { currentProductSlug } from "./merged-products";
 import { COUNTRY_CODES } from "./inquiry-countries";
@@ -65,7 +66,7 @@ export interface InquiryPayload {
   message: string;
   samples: boolean;
   items: InquiryLine[];
-  locale: "en" | "zh";
+  locale: Locale;
   sourceUrl: string;
   utm: Partial<Record<(typeof UTM_KEYS)[number], string>>;
   turnstileToken: string;
@@ -118,7 +119,7 @@ export function validateInquiryPayload(
     website: text("website"),
     samples: input.samples === true,
     items: [],
-    locale: input.locale === "zh" ? "zh" : "en",
+    locale: isLocale(input.locale) ? input.locale : "en",
     utm: {},
   };
   if (input.meeting !== undefined) {
@@ -138,7 +139,7 @@ export function validateInquiryPayload(
   if (!(QUANTITY_RANGES as readonly string[]).includes(data.quantity))
     fields.quantity = "invalid";
   if (typeof input.samples !== "boolean") fields.samples = "invalid";
-  if (input.locale !== "en" && input.locale !== "zh") fields.locale = "invalid";
+  if (!isLocale(input.locale)) fields.locale = "invalid";
   if (data.sourceUrl) {
     try {
       const source = new URL(data.sourceUrl);

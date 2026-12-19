@@ -32,7 +32,7 @@ const qr = wechat ? resolveSiteImage(site.wechatQr) : undefined;
         data-track="email_click"
         class="break-all text-copper underline hover:text-copper-dark"
       >
-        {t("site.email", locale)}: {email}
+        {t("site.email", locale)}: <bdi dir="ltr">{email}</bdi>
       </a>
     )}
     {whatsapp && (
@@ -41,7 +41,7 @@ const qr = wechat ? resolveSiteImage(site.wechatQr) : undefined;
         data-track="whatsapp_click"
         class="text-copper underline hover:text-copper-dark"
       >
-        {t("site.whatsapp", locale)}: {site.whatsappNumber}
+        {t("site.whatsapp", locale)}: <bdi dir="ltr">{site.whatsappNumber}</bdi>
       </a>
     )}
   </div>

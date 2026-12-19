@@ -1,4 +1,5 @@
 ---
+import { englishNote, assetLanguage, tags } from "../i18n/locales";
 import { Image } from "astro:assets";
 import { confirmedLocalized, t, type Locale } from "../i18n/utils";
 import { blogHref } from "../lib/blog-rules";
@@ -8,10 +9,16 @@ interface Props {
   locale: Locale;
 }
 const { post, locale } = Astro.props;
-const title = confirmedLocalized(post.data.title, locale) ?? post.id;
-const description = confirmedLocalized(post.data.description, locale);
-const dateLabel = new Intl.DateTimeFormat(locale === "zh" ? "zh-CN" : "en-US", {
+const title =
+  confirmedLocalized(post.data.title, assetLanguage(locale)) ?? post.id;
+const description = confirmedLocalized(
+  post.data.description,
+  assetLanguage(locale),
+);
+const dateLabel = new Intl.DateTimeFormat(tags[locale], {
   dateStyle: "long",
+  numberingSystem: "latn",
+  calendar: "gregory",
   timeZone: "UTC",
 }).format(new Date(post.data.date + "T00:00:00Z"));
 ---
@@ -38,20 +45,32 @@ const dateLabel = new Intl.DateTimeFormat(locale === "zh" ? "zh-CN" : "en-US", {
     >
       {dateLabel}
     </time>
-    <h2 class="mt-4 font-display text-card-title font-normal">
+    <h2
+      lang={assetLanguage(locale)}
+      dir="auto"
+      class="mt-4 font-display text-card-title font-normal"
+    >
       <a href={blogHref(post.id, locale)} class="hover:text-copper">
         {title}
+        {englishNote(locale)}
       </a>
     </h2>
     {description && (
-      <p class="mt-4 text-sm leading-relaxed text-ink-soft">{description}</p>
+      <p
+        lang={assetLanguage(locale)}
+        dir="auto"
+        class="mt-4 text-sm leading-relaxed text-ink-soft"
+      >
+        {description}
+      </p>
     )}
     <a
       href={blogHref(post.id, locale)}
       class="mt-auto pt-6 text-xs font-extrabold tracking-wider text-copper uppercase"
       aria-label={t("blog.read", locale) + ": " + title}
     >
-      {t("blog.read", locale)} <span aria-hidden="true">→</span>
+      {t("blog.read", locale)}
+      {englishNote(locale)} <span aria-hidden="true">→</span>
     </a>
   </div>
 </article>

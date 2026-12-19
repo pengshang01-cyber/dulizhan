@@ -1,0 +1,7 @@
+---
+import NotFoundPage from "../../components/pages/NotFoundPage.astro";
+import { marketPaths } from "../../lib/bilingual-routes";
+export const getStaticPaths = marketPaths;
+---
+
+<NotFoundPage locale={Astro.props.locale} />

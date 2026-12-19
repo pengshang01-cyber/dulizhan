@@ -42,11 +42,11 @@ const { href, locale } = Astro.props;
       border-top: 1px solid var(--color-line);
     }
     body:has([data-contact-float]) .mobile-quote-bar {
-      padding-right: 5rem;
+      padding-inline-end: 5rem;
     }
     body:has(.mobile-quote-space) [data-contact-float] {
       bottom: calc(0.625rem + var(--quote-safe-bottom));
-      right: 1rem;
+      inset-inline-end: 1rem;
     }
 
     body:has(.mobile-quote-space):is(

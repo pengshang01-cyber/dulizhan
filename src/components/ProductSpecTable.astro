@@ -46,11 +46,17 @@ const { name, title, columns, rows } = Astro.props;
               {columns.map(([field]) =>
                 field === "name" && row.name ? (
                   <th scope="row" class="px-4 py-4 font-semibold">
-                    {row.name}
+                    <bdi dir={/^[0-9Ø]/.test(row.name) ? "ltr" : "auto"}>
+                      {row.name}
+                    </bdi>
                   </th>
                 ) : (
                   <td class="px-4 py-4 min-w-20 wrap-break-word">
-                    {row[field]}
+                    <bdi
+                      dir={/^[0-9Ø]/.test(row[field] ?? "") ? "ltr" : "auto"}
+                    >
+                      {row[field]}
+                    </bdi>
                   </td>
                 ),
               )}
