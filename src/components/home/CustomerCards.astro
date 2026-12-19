@@ -1,5 +1,5 @@
 ---
-import { type Locale } from "../../i18n/utils";
+import { type Locale, localized } from "../../i18n/utils";
 import { localePath } from "../../i18n/routing";
 import solutions from "../../data/solutions.json";
 interface Props {
@@ -33,8 +33,8 @@ const paths = [
         <path d={paths[i]} />
       </svg>
       <div>
-        <h3>{s.name[locale]}</h3>
-        <p>{s.summary[locale]}</p>
+        <h3>{localized(s.name, locale)}</h3>
+        <p>{localized(s.summary, locale)}</p>
       </div>
       <span class="link-arrow" aria-hidden="true">
         ↗

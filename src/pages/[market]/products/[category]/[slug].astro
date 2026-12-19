@@ -1,0 +1,16 @@
+---
+import Page from "../../../../components/pages/ProductDetailPage.astro";
+import { getProductPaths } from "../../../../lib/product-paths";
+import { marketPaths } from "../../../../lib/bilingual-routes";
+export async function getStaticPaths() {
+  const paths = await getProductPaths();
+  return paths.flatMap((p) =>
+    marketPaths().map((m) => ({
+      params: { ...m.params, ...p.params },
+      props: { ...m.props, ...p.props },
+    })),
+  );
+}
+---
+
+<Page {...Astro.props} />

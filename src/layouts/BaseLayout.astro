@@ -1,5 +1,6 @@
 ---
-import { t, type Locale } from "../i18n/utils";
+import { locales, tags, openGraph } from "../i18n/locales";
+import { t, pageMessages, type Locale } from "../i18n/utils";
 import { localeFromPath, localePath, unlocalizedPath } from "../i18n/routing";
 import { site } from "../config/site";
 import { getImage } from "astro:assets";
@@ -56,12 +57,20 @@ const pageDescription = description ?? defaults?.description;
 if (!pageTitle || !pageDescription)
   throw new Error("页面缺少 SEO 文案：" + pagePath);
 const barePath = unlocalizedPath(pagePath);
-const paths = languagePaths ?? {
-  en: localePath(barePath, "en"),
-  ...(barePath.replace(/\/$/, "") !== "/styleguide" && {
-    zh: localePath(barePath, "zh"),
-  }),
-};
+const paths: Partial<Record<Locale, string>> =
+  languagePaths ??
+  Object.fromEntries(
+    locales
+      .filter(
+        (code) =>
+          code === "en" || barePath.replace(/\/$/, "") !== "/styleguide",
+      )
+      .map((code) => [code, localePath(barePath, code)]),
+  );
+const messages = JSON.stringify(pageMessages(locale, barePath)).replaceAll(
+  "<",
+  "\\u003c",
+);
 const origin = configuredOrigin(site.domain) ?? Astro.url.origin;
 const canonicalUrl = new URL(canonical?.toString() ?? pagePath, origin).href;
 const alternate = (language: Locale) => new URL(paths[language]!, origin).href;
@@ -98,12 +107,12 @@ const publishedSlugs = (await getProducts())
 ---
 
 <!doctype html>
-<html lang={locale === "zh" ? "zh-CN" : "en"}>
+<html lang={tags[locale]} dir={locale === "ar" ? "rtl" : "ltr"}>
   <head>
     <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <slot name="head" />
     {favicon && <link rel="icon" type="image/png" href={favicon.src} />}
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
     {locale === "en" && barePath !== "/" && (
       <link
         rel="preload"
@@ -116,13 +125,15 @@ const publishedSlugs = (await getProducts())
     <title>{pageTitle}</title>
     <meta name="description" content={pageDescription} />
     <link rel="canonical" href={canonicalUrl} />
-    <link rel="alternate" hreflang="en" href={alternate("en")} />
-    {paths.zh && (
-      <link rel="alternate" hreflang="zh-CN" href={alternate("zh")} />
+    {locales.map(
+      (code) =>
+        paths[code] && (
+          <link rel="alternate" hreflang={tags[code]} href={alternate(code)} />
+        ),
     )}
     <link rel="alternate" hreflang="x-default" href={alternate("en")} />
     <meta property="og:type" content={ogType} />
-    <meta property="og:locale" content={locale === "zh" ? "zh_CN" : "en_US"} />
+    <meta property="og:locale" content={openGraph[locale]} />
     <meta property="og:title" content={og?.title ?? pageTitle} />
     <meta
       property="og:description"
@@ -165,5 +176,11 @@ const publishedSlugs = (await getProducts())
     {mobileQuoteHref && <MobileQuote href={mobileQuoteHref} locale={locale} />}
     {!editorOnly && <ContactFloat locale={locale} />}
     {analyticsId && <CookieConsent locale={locale} />}
+    <script
+      type="application/json"
+      id="page-messages"
+      is:inline
+      set:html={messages}
+    />
   </body>
 </html>

@@ -218,13 +218,13 @@
       "id": "showcase.heading",
       "en": "Custom printed baking cups",
       "zh": "可定制印花的烘焙纸杯",
-      "text": "Copos personalizados impressos"
+      "text": "Formas para assar com impressão personalizada"
     },
     {
       "id": "showcase.description",
       "en": "Compare six cup shapes and see how a print sits on each one. For your own artwork, explore custom printing or try it on the 5039 round cup.",
       "zh": "六种杯型可以对照着看。同一幅图案在直边、转角和褶子上的效果各有不同。可以了解定制服务，也可以把自己的标志放在 5039 圆杯上试一试。",
-      "text": "Compare seis formas de xícara e veja como uma impressão se encaixa em cada uma delas. Para sua própria arte, explore a impressão personalizada ou experimente-a no 5039 Round Cup."
+      "text": "Compare seis modelos e veja como a estampa aparece em cada um. Conheça as opções de impressão personalizada ou teste sua arte na forma redonda 5039."
     },
     {
       "id": "showcase.services",
@@ -236,13 +236,13 @@
       "id": "showcase.preview",
       "en": "Try your logo on the 5039 cup",
       "zh": "在 5039 圆杯上试印标志",
-      "text": "Experimente o seu logotipo na xícara 5039"
+      "text": "Teste seu logotipo na forma 5039"
     },
     {
       "id": "showcase.product",
       "en": "View this cup",
       "zh": "查看这款纸杯",
-      "text": "Veja este copo"
+      "text": "Ver esta forma"
     },
     {
       "id": "products.catalogDownload",
@@ -620,7 +620,7 @@
       "id": "customizer.background",
       "en": "Cup background",
       "zh": "杯身底色",
-      "text": "fundo do copo"
+      "text": "Cor de fundo da forma"
     },
     {
       "id": "customizer.colorMode",
@@ -836,13 +836,13 @@
       "id": "customizer.choose",
       "en": "Upload artwork",
       "zh": "上传设计稿",
-      "text": "Carregar arte"
+      "text": "Enviar arte"
     },
     {
       "id": "customizer.sourceOnly",
       "en": "Production attachment only; the preview shows the unprinted cup.",
       "zh": "当前仅附制作文件，预览显示未印刷杯体。",
-      "text": "anexo de produção apenas; A visualização mostra o copo não impresso."
+      "text": "O arquivo é anexado apenas para produção. A prévia mostra a forma sem impressão."
     },
     {
       "id": "customizer.replace",
@@ -1022,7 +1022,7 @@
       "id": "pages.index.cupcake_liners_baking_cups",
       "en": "Cupcake Liners & Baking Cups",
       "zh": "蛋糕纸托与烘焙纸杯",
-      "text": "Delineadores de cupcakes e formas para assar"
+      "text": "Forminhas para cupcake e formas para assar"
     },
     {
       "id": "pages.index.made_factory_direct",
@@ -1232,7 +1232,7 @@
       "id": "pages.about.baking_cups",
       "en": "Baking Cups,",
       "zh": "烘焙纸杯，",
-      "text": "formas para assar,"
+      "text": "Formas para assar,"
     },
     {
       "id": "pages.about.straight_from_the_factory",
@@ -1406,19 +1406,19 @@
       "id": "pages.custom.we_print_your_logo_on_baking_cups_send",
       "en": "We print your logo on baking cups. Send us your artwork to start the design review.",
       "zh": "我们可在烘焙纸杯上印制您的品牌标志。请发送设计稿，我们将与您确认设计细节。",
-      "text": "Imprimimos seu logotipo em formas para assar. Envie-nos sua arte para começar a revisão do design."
+      "text": "Imprimimos seu logotipo nas formas. Envie a arte para análise."
     },
     {
       "id": "pages.custom.cup_size",
       "en": "Cup Size",
       "zh": "纸杯尺寸",
-      "text": "Tamanho do copo"
+      "text": "Tamanho da forma"
     },
     {
       "id": "pages.custom.we_support_custom_sizing_share_your_base_diameter",
       "en": "We support custom sizing. Share your base diameter, height and preferred cup style.",
       "zh": "我们支持尺寸定制。请提供底径、高度和所需杯型。",
-      "text": "Apoiamos o tamanho personalizado. Compartilhe o diâmetro da base, a altura e o estilo do copo preferido."
+      "text": "Fazemos medidas personalizadas. Informe o diâmetro da base, a altura e o modelo desejado."
     },
     {
       "id": "pages.custom.brand_colors",
@@ -1454,7 +1454,7 @@
       "id": "pages.custom.we_support_custom_packaging_tell_us_how_you",
       "en": "We support custom packaging. Tell us how you want your cups packed and presented.",
       "zh": "我们支持包装定制。请告诉我们您的装箱和展示需求。",
-      "text": "Apoiamos embalagens personalizadas. Diga-nos como você deseja que seus copos sejam embalados e apresentados."
+      "text": "Personalizamos a embalagem. Diga como deseja embalar e apresentar as formas."
     },
     {
       "id": "pages.custom.stock_moq",
@@ -1508,7 +1508,7 @@
       "id": "pages.custom.baking_cups",
       "en": "Baking Cups,",
       "zh": "烘焙纸杯，",
-      "text": "formas para assar,"
+      "text": "Formas para assar,"
     },
     {
       "id": "pages.custom.made_for_your_brand",
@@ -1520,13 +1520,13 @@
       "id": "pages.custom.we_bring_your_logo_colors_and_ideas_to",
       "en": "We bring your logo, colors and ideas to food-grade paper baking cups, with factory-direct pricing for wholesale orders.",
       "zh": "我们将您的标志、颜色和创意呈现在食品级烘焙纸杯上，为批量采购提供工厂直供价格。",
-      "text": "Trazemos seu logotipo, cores e idéias para copos de papel para alimentos, com preços diretos de fábrica para pedidos no atacado."
+      "text": "Aplicamos seu logotipo, suas cores e suas ideias em formas de papel para contato com alimentos. Oferecemos preços diretos de fábrica para o atacado."
     },
     {
       "id": "pages.custom.explore_cup_styles",
       "en": "Explore Cup Styles",
       "zh": "查看纸杯款式",
-      "text": "Explore os estilos do copo"
+      "text": "Conheça os modelos"
     },
     {
       "id": "pages.custom.start_with_your_idea",
@@ -1550,7 +1550,7 @@
       "id": "pages.custom.cup_style_and_dimensions",
       "en": "Cup style and dimensions",
       "zh": "杯型与尺寸",
-      "text": "Estilo e dimensões do copo"
+      "text": "Modelo e dimensões da forma"
     },
     {
       "id": "pages.custom.preferred_colors_and_packaging",
@@ -1580,7 +1580,7 @@
       "id": "pages.custom.we_help_you_bring_the_individual_details_together",
       "en": "We help you bring the individual details together in a baking cup that fits your brand.",
       "zh": "我们将各项细节融入纸杯设计，打造符合您品牌需求的烘焙包装。",
-      "text": "Ajudamos você a reunir os detalhes individuais em um copo de cozimento que se adequa à sua marca."
+      "text": "Ajudamos a combinar os detalhes em uma forma que reflita sua marca."
     },
     {
       "id": "pages.custom.from_artwork_to_order",
@@ -1616,7 +1616,7 @@
       "id": "pages.custom.we_will_review_the_requirements_for_your_selected",
       "en": "We will review the requirements for your selected cup style and artwork with you.",
       "zh": "我们将根据您选择的杯型和设计稿，与您确认具体要求。",
-      "text": "Analisaremos com você os requisitos para o estilo do seu copo selecionado e arte."
+      "text": "Analisamos com você os requisitos do modelo escolhido e da arte."
     },
     {
       "id": "pages.custom.custom_projects",
@@ -1658,19 +1658,19 @@
       "id": "pages.custom.share_your_artwork_and_preferred_cup_style_we",
       "en": "Share your artwork and preferred cup style. We will help you work through the details.",
       "zh": "请发送设计稿和所需杯型，我们会协助您逐项确认细节。",
-      "text": "Compartilhe sua arte e o estilo preferido do copo. Nós ajudaremos você a trabalhar com os detalhes."
+      "text": "Envie a arte e o modelo desejado. Ajudaremos a conferir os detalhes."
     },
     {
       "id": "pages.custom.custom_printed_baking_cups_oem",
       "en": "Custom-Printed Baking Cups · OEM & ODM",
       "zh": "烘焙纸杯 OEM 与 ODM 定制",
-      "text": "Copos personalizados com impressão personalizada · OEM e ODM"
+      "text": "Formas com impressão personalizada · OEM e ODM"
     },
     {
       "id": "pages.custom.we_customize_baking_cups_with_your_logo_size",
       "en": "We customize baking cups with your logo, size, colors, patterns and packaging. Explore the process and plan your wholesale order.",
       "zh": "我们支持烘焙纸杯的标志、尺寸、颜色、图案和包装定制。了解流程，规划您的批量采购。",
-      "text": "Personalizamos formas para assar com seu logotipo, tamanho, cores, padrões e embalagem. Explore o processo e planeje seu pedido de atacado."
+      "text": "Personalize logotipo, tamanho, cores, estampas e embalagem das formas. Conheça o processo e planeje sua compra no atacado."
     },
     {
       "id": "pages.faq.before_you_order",
@@ -1694,7 +1694,7 @@
       "id": "pages.faq.we_help_you_plan_your_baking_cup_order",
       "en": "We help you plan your baking cup order, from choosing a print to reviewing samples and delivery details.",
       "zh": "从挑选花色、确认样品到安排交付，我们协助您规划烘焙纸杯采购。",
-      "text": "Ajudamos você a planejar seu pedido de copa, desde a escolha de uma impressão até a revisão de amostras e detalhes de entrega."
+      "text": "Ajudamos a planejar o pedido de formas, da escolha da estampa à avaliação das amostras e dos detalhes da entrega."
     },
     {
       "id": "pages.faq.faq_topics",
@@ -2012,7 +2012,7 @@
       "id": "pages.styleguide.cupcake_liners_baking_cups",
       "en": "Cupcake Liners & Baking Cups",
       "zh": "蛋糕纸托与烘焙纸杯",
-      "text": "Delineadores de cupcakes e formas para assar"
+      "text": "Forminhas para cupcake e formas para assar"
     },
     {
       "id": "pages.styleguide.made_factory_direct",
@@ -2432,7 +2432,7 @@
       "id": "llms.title",
       "en": "Cupcake Liners & Baking Cups",
       "zh": "蛋糕纸托与烘焙纸杯",
-      "text": "Delineadores de cupcakes e formas para assar"
+      "text": "Forminhas para cupcake e formas para assar"
     },
     {
       "id": "llms.summary",
@@ -2492,7 +2492,7 @@
       "id": "contact.quoteDescription",
       "en": "We can review your product selection, custom artwork and delivery requirements together.",
       "zh": "我们可以一起确认产品款式、定制设计和交付要求。",
-      "text": "Podemos revisar a seleção de produtos, arte personalizada e requisitos de entrega juntos."
+      "text": "Podemos analisar sua seleção de produtos, a arte personalizada e as condições de entrega."
     },
     {
       "id": "contact.mapEyebrow",
@@ -2522,7 +2522,7 @@
       "id": "contact.intro",
       "en": "Tell us about your cup style, artwork and packaging needs. We can discuss quantities and help you prepare a wholesale or custom order.",
       "zh": "请告诉我们您需要的杯型、设计和包装要求，我们会与您沟通数量，协助您准备批发或定制订单。",
-      "text": "Conte-nos sobre o seu estilo de copo, arte e embalagens. Podemos discutir quantidades e ajudá-lo a preparar um pedido de atacado ou personalizado."
+      "text": "Informe o modelo, a arte e a embalagem que deseja. Podemos avaliar as quantidades e ajudar a preparar seu pedido no atacado ou personalizado."
     },
     {
       "id": "inquiry.browse",
@@ -2696,7 +2696,7 @@
       "id": "inquiry.emptyDescription",
       "en": "Browse our baking cups and add the products you would like us to quote.",
       "zh": "浏览烘焙纸杯产品，将需要报价的款式加入询价单。",
-      "text": "Navegue por nossos formas para assar e adicione os produtos que você gostaria que citamos."
+      "text": "Veja as formas e adicione os produtos para os quais deseja uma cotação."
     },
     {
       "id": "inquiry.clear",
@@ -2804,7 +2804,7 @@
       "id": "categories.eyebrow",
       "en": "Find your baking cup",
       "zh": "挑选烘焙纸杯",
-      "text": "Encontre o seu copo de cozimento"
+      "text": "Encontre sua forma"
     },
     {
       "id": "categories.heading",
@@ -2936,7 +2936,7 @@
       "id": "products.pageDescription",
       "en": "Explore baking cup styles and build an inquiry list for your wholesale or custom printing requirements.",
       "zh": "了解烘焙纸杯款式，将所需产品加入询价单，沟通批发与印刷定制需求。",
-      "text": "Explore os estilos de copa de cozimento e crie uma lista de consultas para seus requisitos de impressão por atacado ou personalizado."
+      "text": "Conheça os modelos de formas e prepare a lista para cotar pedidos no atacado ou com impressão personalizada."
     },
     {
       "id": "products.collectionEyebrow",
@@ -2948,13 +2948,13 @@
       "id": "products.heading",
       "en": "Cupcake Liners & Baking Cups",
       "zh": "蛋糕纸托与烘焙纸杯",
-      "text": "Delineadores de cupcakes e formas para assar"
+      "text": "Forminhas para cupcake e formas para assar"
     },
     {
       "id": "products.intro",
       "en": "Find your cup style, then add products to your inquiry list for a factory quote.",
       "zh": "选择所需杯型，将产品加入询价单，获取工厂报价。",
-      "text": "Encontre o estilo do seu copo e adicione produtos à sua lista de consultas para obter uma cotação de fábrica."
+      "text": "Escolha o modelo e adicione os produtos à lista para pedir uma cotação à fábrica."
     },
     {
       "id": "products.todo.summary",
@@ -3764,7 +3764,7 @@
       "id": "thankYou.nextReview",
       "en": "We’ll review your message and any products or artwork you included.",
       "zh": "我们会查看您的留言，以及随询盘发来的产品或设计稿。",
-      "text": "Analisaremos sua mensagem e todos os produtos ou arte que você incluiu."
+      "text": "Analisaremos sua mensagem, os produtos selecionados e os arquivos de arte enviados."
     },
     {
       "id": "thankYou.nextReply",
@@ -3896,7 +3896,7 @@
       "id": "seo.inquiry.description",
       "en": "Review the baking cups in your inquiry list, add optional quantities and continue to the quote form.",
       "zh": "查看已加入询价单的产品，按需填写采购数量，再继续填写询价表单。",
-      "text": "Revise os formas para assar em sua lista de consultas, adicione quantidades opcionais e continue no formulário de cotação."
+      "text": "Confira as formas na lista, informe as quantidades se desejar e siga para o formulário de cotação."
     },
     {
       "id": "seo.thankYou.title",
@@ -3908,7 +3908,7 @@
       "id": "seo.thankYou.description",
       "en": "Your inquiry has been submitted. View our reply-time information, contact options and other baking cup products.",
       "zh": "您的询盘已提交。查看预计回复时间、联系方式，并继续浏览其他烘焙纸杯产品。",
-      "text": "Sua pergunta foi enviada. Veja nossas informações sobre o tempo de resposta, opções de contato e outros produtos para copos."
+      "text": "Sua consulta foi enviada. Veja o prazo de resposta, os canais de contato e outros modelos de formas."
     },
     {
       "id": "seo.privacy.title",
@@ -3944,7 +3944,7 @@
       "id": "seo.notFound.description",
       "en": "This page could not be found. Return to our homepage, browse baking cups or contact us for a quote.",
       "zh": "暂时找不到此页面。您可以返回首页、浏览烘焙纸杯产品，或联系我们获取报价。",
-      "text": "Esta página não foi encontrada. Retorne à nossa página inicial, navegue em formas para assar ou entre em contato conosco para obter uma cotação."
+      "text": "Página não encontrada. Volte ao início, conheça as formas para assar ou peça uma cotação."
     },
     {
       "id": "seo.product.title",
@@ -4256,13 +4256,13 @@
       "id": "blog.pagedTitle",
       "en": "Baking Cup Guides | Page {page}",
       "zh": "烘焙纸杯采购指南｜第 {page} 页",
-      "text": "Guias do copo de cozimento | Página {page}"
+      "text": "Guias de formas para assar · Página {page}"
     },
     {
       "id": "blog.pagedDescription",
       "en": "Page {page} of our baking cup guides. Explore articles about sizes, printing and packaging for wholesale buyers.",
       "zh": "烘焙纸杯采购指南第 {page} 页，了解尺寸选择、印刷定制与包装相关内容。",
-      "text": "Página {page} de nossos guias de copa. Explore artigos sobre tamanhos, impressão e embalagens para compradores atacadistas."
+      "text": "Página {page} dos guias de formas para assar. Tamanhos, impressão e embalagem para compras no atacado."
     },
     {
       "id": "blog.published",
@@ -4334,7 +4334,7 @@
       "id": "blog.ctaText",
       "en": "Tell us the cup style, print requirements and packaging you need. We will discuss the details with you.",
       "zh": "告诉我们所需杯型、印刷要求与包装方式，我们会与您逐项确认。",
-      "text": "Diga-nos o estilo do copo, os requisitos de impressão e a embalagem de que você precisa. Discutiremos os detalhes com você."
+      "text": "Informe o modelo e os requisitos de impressão e embalagem. Analisaremos os detalhes com você."
     },
     {
       "id": "services.title",
@@ -4364,7 +4364,7 @@
       "id": "services.odmDescription",
       "en": "We offer cup shapes, patterns and packaging options for you to select and sell under your own brand.",
       "zh": "我们提供杯型、花色和包装方案，客户选款后贴牌。",
-      "text": "Oferecemos formas de copo, padrões e opções de embalagem para você selecionar e vender sob sua marca."
+      "text": "Escolha modelos, estampas e embalagens para vender com a sua marca."
     },
     {
       "id": "trust.eyebrow",
@@ -4568,7 +4568,7 @@
       "id": "products.compatibleCups",
       "en": "Compatible cups",
       "zh": "适用杯型",
-      "text": "Copos compatíveis"
+      "text": "Formas compatíveis"
     },
     {
       "id": "products.shownWithoutLid",
@@ -5342,7 +5342,7 @@
       "id": "m54.s1alt",
       "en": "Fruit-patterned baking cups on a baking counter",
       "zh": "印有水果图案的烘焙纸杯应用场景",
-      "text": "Copos com estampa de frutas em um balcão de cozimento"
+      "text": "Formas com estampas de frutas em um balcão de confeitaria"
     },
     {
       "id": "m54.s2tag",
@@ -5762,7 +5762,7 @@
     {
       "en": "A narrow paper boat cradles an oblong pastry while leaving its top in view. Check the width of the pastry as well as its length against the base of the liner.",
       "zh": "小船型纸托适合托住长条点心，点心上面可直接展示。除了长度，也要核对点心最宽处能不能放进托底。",
-      "text": "Um barco de papel estreito embala uma massa oblonga, deixando seu top à vista. Verifique a largura da massa, bem como seu comprimento contra a base do forro."
+      "text": "A forminha tipo barquinha acomoda doces compridos com a parte de cima à vista. Confira o comprimento e a maior largura na base."
     },
     {
       "en": "Material: Baking paper, 40 g/m².",
@@ -5812,7 +5812,7 @@
     {
       "en": "A narrow paper boat cradles an oblong pastry while leaving its top in view.",
       "zh": "小船型纸托适合托住长条点心，点心上面可直接展示。除了长度，也要核对点心最宽处能不能放进托底。",
-      "text": "Um barco de papel estreito embala uma massa oblonga, deixando seu top à vista."
+      "text": "A forminha tipo barquinha acomoda doces compridos com a parte de cima à vista."
     },
     {
       "en": "Boat-Shaped Paper Trays",
@@ -5972,7 +5972,7 @@
     {
       "en": "A formed PET-coated cup gives a Basque cheesecake its own serving container. Select the listed format and allow room for the top of the finished cake inside its box.",
       "zh": "巴斯克淋膜纸杯可作为单份巴斯克芝士蛋糕的盛装杯。按规格选好杯子后，装盒时还要给成品顶部留出空间。",
-      "text": "Um copo formado revestido de PET dá a um cheesecake basco seu próprio recipiente de servir. Selecione o formato listado e permita espaço para a parte superior do bolo acabado dentro de sua caixa."
+      "text": "A forma com revestimento de PET acomoda uma porção de cheesecake basco. Ao escolher a caixa, deixe espaço acima do bolo."
     },
     {
       "en": "Material: PET-coated paper, 110 g/m².",
@@ -6012,7 +6012,7 @@
     {
       "en": "A formed PET-coated cup gives a Basque cheesecake its own serving container.",
       "zh": "巴斯克淋膜纸杯可作为单份巴斯克芝士蛋糕的盛装杯。按规格选好杯子后，装盒时还要给成品顶部留出空间。",
-      "text": "Um copo formado revestido de PET dá a um cheesecake basco seu próprio recipiente de servir."
+      "text": "A forma com revestimento de PET acomoda uma porção de cheesecake basco."
     },
     {
       "en": "Corrugated Paper Cake Boxes",
@@ -6097,7 +6097,7 @@
     {
       "en": "Metallic PET-coated paper, 110 g/m².",
       "zh": "材料为双面金属色 PET 淋膜纸，110 g/m²。",
-      "text": "Papel metálico revestido com PET, 110 g/m²."
+      "text": "Papel revestido com PET metalizado nas duas faces, 110 g/m²."
     },
     {
       "en": "Base diameter: 50 mm.",
@@ -6462,7 +6462,7 @@
     {
       "en": "The pointed paper panels break up the outline of this baking cup around a cake. Pick the paper colour to suit the display, then compare the full rim height with the space under the lid.",
       "zh": "火焰纸杯用向上伸出的尖边勾出糕点轮廓。可以先按陈列效果选颜色，再对照杯沿最高处核对盖内空间。",
-      "text": "Os painéis de papel pontiagudo quebram o contorno desta xícara de cozimento em torno de um bolo. Escolha a cor do papel para se adequar à tela e compare a altura total do aro com o espaço sob a tampa."
+      "text": "As pontas de papel contornam o doce como chamas. Escolha a cor e verifique se a ponta mais alta cabe sob a tampa."
     },
     {
       "en": "Colors include Natural kraft, Pink, Mint green, Yellow-green, Blue.",
@@ -6537,7 +6537,7 @@
     {
       "en": "The pointed paper panels break up the outline of this baking cup around a cake.",
       "zh": "火焰纸杯用向上伸出的尖边勾出糕点轮廓。可以先按陈列效果选颜色，再对照杯沿最高处核对盖内空间。",
-      "text": "Os painéis de papel pontiagudo quebram o contorno desta xícara de cozimento em torno de um bolo."
+      "text": "As pontas de papel contornam o doce como chamas."
     },
     {
       "en": "Aqua gingham",
@@ -6567,7 +6567,7 @@
     {
       "en": "The petal-shaped edge leaves a flower outline around a small dessert. Inspect the open sample from above when choosing how much paper edge to show around the cake.",
       "zh": "花朵杯的花瓣形上沿围成花朵轮廓，适合单份点心展示。选型时可从上方看打开的样杯，确定希望露出多少纸边。",
-      "text": "A borda em forma de pétala deixa um contorno de flor em torno de uma pequena sobremesa. Inspecione a amostra aberta de cima ao escolher quanta borda de papel mostrar ao redor do bolo."
+      "text": "A borda em pétalas contorna o doce individual. Veja a amostra aberta de cima para avaliar quanto papel fica à mostra."
     },
     {
       "en": "Material: Greaseproof paper, no film coating, 40 g/m².",
@@ -6602,7 +6602,7 @@
     {
       "en": "The petal-shaped edge leaves a flower outline around a small dessert.",
       "zh": "花朵杯的花瓣形上沿围成花朵轮廓，适合单份点心展示。选型时可从上方看打开的样杯，确定希望露出多少纸边。",
-      "text": "A borda em forma de pétala deixa um contorno de flor em torno de uma pequena sobremesa."
+      "text": "A borda em pétalas contorna o doce individual."
     },
     {
       "en": "Bright green",
@@ -6637,7 +6637,7 @@
     {
       "en": "The foil-laminated exterior gives these pleated cupcake liners a metallic finish on the display tray. Choose the formed size to fit the cake and use the flat-paper measurement to identify the liner in the size list.",
       "zh": "铝箔复合纸托的褶面带金属光泽，适合展示单只小蛋糕。选型时按成形后的杯底和高度配蛋糕，再用展开规格核对型号。",
-      "text": "O exterior laminado com folha oferece a esses forros plissados de cupcake um acabamento metálico na bandeja do visor. Escolha o tamanho formado para se adequar ao bolo e use a medida de papel plano para identificar o forro na lista de tamanhos."
+      "text": "A face externa laminada com alumínio dá brilho metálico às forminhas plissadas para bolinhos. Confira a base e a altura da forma montada e confirme o modelo pelo papel aberto."
     },
     {
       "en": "Material: Foil-laminated paper, 60 g/m².",
@@ -6787,7 +6787,7 @@
     {
       "en": "The foil-laminated exterior gives these pleated cupcake liners a metallic finish on the display tray.",
       "zh": "铝箔复合纸托的褶面带金属光泽，适合展示单只小蛋糕。选型时按成形后的杯底和高度配蛋糕，再用展开规格核对型号。",
-      "text": "O exterior laminado com folha oferece a esses forros plissados de cupcake um acabamento metálico na bandeja do visor."
+      "text": "A face externa laminada com alumínio dá brilho metálico às forminhas plissadas para bolinhos."
     },
     {
       "en": "Foil-Stamped Molded Baking Cups",
@@ -6797,7 +6797,7 @@
     {
       "en": "Foil stamping adds selected metallic details to the outside of a molded cup. Compare the artwork area on a sample with the height of the muffin you plan to display.",
       "zh": "烫金机制杯在杯身外侧以烫金细节作装饰。可用实际玛芬装样，看成品高度与杯外图案的搭配。",
-      "text": "A estampagem de folha adiciona detalhes metálicos selecionados na parte externa de um copo moldado. Compare a área de arte em uma amostra com a altura do muffin que você pretende exibir."
+      "text": "A estampagem a quente cria detalhes metálicos na parte externa da forma prensada. Teste com um muffin para comparar a altura com a estampa."
     },
     {
       "en": "PE-coated cupstock",
@@ -6877,7 +6877,7 @@
     {
       "en": "Foil stamping adds selected metallic details to the outside of a molded cup.",
       "zh": "烫金机制杯在杯身外侧以烫金细节作装饰。可用实际玛芬装样，看成品高度与杯外图案的搭配。",
-      "text": "A estampagem de folha adiciona detalhes metálicos selecionados na parte externa de um copo moldado."
+      "text": "A estampagem a quente cria detalhes metálicos na parte externa da forma prensada."
     },
     {
       "en": "Colourful hearts with gold",
@@ -7142,7 +7142,7 @@
     {
       "en": "A slim gold card supports a narrow pastry while leaving its long sides visible. Compare the finished pastry with the strip and leave the amount of card you want guests to see.",
       "zh": "细长条金卡垫适合狭长糕点，摆上后仍可从侧面看见成品。可按糕点实长决定两端要露出多少金色卡面。",
-      "text": "Um cartão Slim Gold suporta uma massa estreita, deixando seus lados longos visíveis. Compare a massa acabada com a tira e deixe a quantidade de cartão que deseja que os convidados vejam."
+      "text": "A base dourada estreita deixa as laterais do doce alongado à vista. Compare os comprimentos e defina a margem dourada visível."
     },
     {
       "en": "Material: Food-grade white card, 700 g/m².",
@@ -7212,7 +7212,7 @@
     {
       "en": "A slim gold card supports a narrow pastry while leaving its long sides visible.",
       "zh": "细长条金卡垫适合狭长糕点，摆上后仍可从侧面看见成品。可按糕点实长决定两端要露出多少金色卡面。",
-      "text": "Um cartão Slim Gold suporta uma massa estreita, deixando seus lados longos visíveis."
+      "text": "A base dourada estreita deixa as laterais do doce alongado à vista."
     },
     {
       "en": "Gold Square Dessert Trays",
@@ -7322,7 +7322,7 @@
     {
       "en": "The turned edge frames a muffin in this greaseproof-paper cup. Check the height of the formed cup as well as its base when selecting a display box.",
       "zh": "防油纸玛芬翻边杯用翻起的杯边围住单只玛芬。选盒时可同时核对成形杯高和杯底尺寸。",
-      "text": "A borda virada emoldura um muffin neste copo de papel à prova de graxa. Verifique a altura do copo formado e sua base ao selecionar uma caixa de exibição."
+      "text": "A aba virada da forma de papel antigordura envolve um muffin. Confira a altura e a base da forma montada ao escolher a caixa."
     },
     {
       "en": "Material: Greaseproof paper, no film coating, 80 g/m².",
@@ -7372,7 +7372,7 @@
     {
       "en": "Greaseproof paper forms a narrow rectangular cup with a rolled lip for an oblong dessert. Compare the base and opening separately when matching a cake or takeaway box.",
       "zh": "防油纸长方形卷口杯适合长条甜点，杯口有一圈卷边。配蛋糕或外盒时，分别看底面和开口尺寸。",
-      "text": "O papel à prova de graxa forma um copo retangular estreito com um lábio enrolado para uma sobremesa oblonga. Compare a base e a abertura separadamente ao combinar um bolo ou uma caixa para viagem."
+      "text": "A forma retangular de papel antigordura com borda enrolada acomoda doces compridos. Confira a base e a abertura em relação ao doce e à caixa."
     },
     {
       "en": "Paper options include white, natural kraft, coffee, yellow, pink, blue, green, red, orange, black.",
@@ -7407,7 +7407,7 @@
     {
       "en": "Greaseproof paper forms a narrow rectangular cup with a rolled lip for an oblong dessert.",
       "zh": "防油纸长方形卷口杯适合长条甜点，杯口有一圈卷边。配蛋糕或外盒时，分别看底面和开口尺寸。",
-      "text": "O papel à prova de graxa forma um copo retangular estreito com um lábio enrolado para uma sobremesa oblonga."
+      "text": "A forma retangular de papel antigordura com borda enrolada acomoda doces compridos."
     },
     {
       "en": "Greaseproof Round Baking Trays",
@@ -7487,7 +7487,7 @@
     {
       "en": "These round greaseproof cups give individual cakes a rolled paper edge. The size codes distinguish the base and height, while the colour selection can be checked separately on a sample.",
       "zh": "防油纸圆形卷口杯可盛单只糕点，上沿为卷起的纸边。型号用于区分底径和高度，颜色可另拿样杯核对。",
-      "text": "Esses copos redondos à prova de graxa dão aos bolos individuais uma borda de papel enrolado. Os códigos de tamanho distinguem a base e a altura, enquanto a seleção de cores pode ser verificada separadamente em uma amostra."
+      "text": "Estas formas redondas de papel antigordura têm borda enrolada para bolos individuais. O código diferencia o diâmetro da base e a altura. Confira a cor na amostra."
     },
     {
       "en": "Greaseproof Round Rolled-Rim Baking Cups — white",
@@ -7567,7 +7567,7 @@
     {
       "en": "These round greaseproof cups give individual cakes a rolled paper edge.",
       "zh": "防油纸圆形卷口杯可盛单只糕点，上沿为卷起的纸边。型号用于区分底径和高度，颜色可另拿样杯核对。",
-      "text": "Esses copos redondos à prova de graxa dão aos bolos individuais uma borda de papel enrolado."
+      "text": "Estas formas redondas de papel antigordura têm borda enrolada para bolos individuais."
     },
     {
       "en": "Greaseproof Round Rolled-Rim Trays",
@@ -7577,7 +7577,7 @@
     {
       "en": "The shallow proportions of this greaseproof rolled-rim tray suit a flat, round bake. Measure the bottom of the cake and the outside of the rolled edge before choosing its box.",
       "zh": "防油纸圆盘卷口杯的高度较低，适合扁圆糕点。配外盒前先核对糕点底部，再量卷边最外沿。",
-      "text": "As proporções rasas desta bandeja de aro enrolado à prova de graxa se adequam a um assado plano e redondo. Meça a parte inferior do bolo e a parte externa da borda enrolada antes de escolher sua caixa."
+      "text": "A bandeja redonda rasa de papel antigordura com borda enrolada acomoda doces baixos. Confira a base e meça a borda externa ao escolher a caixa."
     },
     {
       "en": "Greaseproof paper is available in 80 / 100 / 120 g/m².",
@@ -7622,7 +7622,7 @@
     {
       "en": "The shallow proportions of this greaseproof rolled-rim tray suit a flat, round bake.",
       "zh": "防油纸圆盘卷口杯的高度较低，适合扁圆糕点。配外盒前先核对糕点底部，再量卷边最外沿。",
-      "text": "As proporções rasas desta bandeja de aro enrolado à prova de graxa se adequam a um assado plano e redondo."
+      "text": "A bandeja redonda rasa de papel antigordura com borda enrolada acomoda doces baixos."
     },
     {
       "en": "Greaseproof Square Rolled-Rim Cups",
@@ -7632,7 +7632,7 @@
     {
       "en": "A square base helps a small dessert sit neatly in this greaseproof cup. Compare the rim width with the available space when several cups share a box.",
       "zh": "防油纸正方形卷口杯适合方块甜点。多只共用一个盒子时，可按杯口最宽处安排每只的位置。",
-      "text": "Uma base quadrada ajuda uma pequena sobremesa perfeitamente neste copo à prova de gordura. Compare a largura do aro com o espaço disponível quando vários copos compartilham uma caixa."
+      "text": "A forma quadrada de papel antigordura com borda enrolada acomoda doces quadrados. Para colocar várias na caixa, considere a largura máxima da abertura."
     },
     {
       "en": "White greaseproof square rolled-rim cups, 85 × 85 mm rim",
@@ -7672,7 +7672,7 @@
     {
       "en": "Tall paper corners frame a muffin or cupcake in this greaseproof tulip cup. Match the bottom to the pan first, then choose the height of the points for your display.",
       "zh": "防油纸郁金香杯的纸角向上伸出，可围住玛芬或小蛋糕。先用杯底配模孔，再按陈列需要挑选尖角高度。",
-      "text": "Os cantos de papel altos emolduram um muffin ou cupcake neste copo de tulipa à prova de graxa. Combine o fundo com o pan primeiro e, em seguida, escolha a altura dos pontos para sua tela."
+      "text": "As pontas da forma tulipa de papel antigordura envolvem o muffin ou cupcake. Ajuste a base à cavidade e a altura das pontas à apresentação."
     },
     {
       "en": "Greaseproof paper is available in 40 / 50 / 60 g/m².",
@@ -7742,7 +7742,7 @@
     {
       "en": "Tall paper corners frame a muffin or cupcake in this greaseproof tulip cup.",
       "zh": "防油纸郁金香杯的纸角向上伸出，可围住玛芬或小蛋糕。先用杯底配模孔，再按陈列需要挑选尖角高度。",
-      "text": "Os cantos de papel altos emolduram um muffin ou cupcake neste copo de tulipa à prova de graxa."
+      "text": "As pontas da forma tulipa de papel antigordura envolvem o muffin ou cupcake."
     },
     {
       "en": "Purple gingham",
@@ -7872,7 +7872,7 @@
     {
       "en": "Six flat sides give this molded baking cup a different footprint from a round muffin cup. When setting out a display, check the space across the corners as well as across two flat sides.",
       "zh": "六角机制杯以六条边围成杯身，占位与圆形玛芬杯不同。安排陈列时除对边宽度外，也要考虑两个转角之间的距离。",
-      "text": "Seis lados planos dão a este copo moldado uma pegada diferente de um copo redondo de muffins. Ao definir uma tela, verifique o espaço nos cantos e também em dois lados planos."
+      "text": "A forma hexagonal ocupa um espaço diferente de uma forma redonda para muffin. Confira a distância entre lados opostos e entre vértices para a exposição."
     },
     {
       "en": "Material: PE-coated cupstock, 260 g/m².",
@@ -7922,7 +7922,7 @@
     {
       "en": "Six flat sides give this molded baking cup a different footprint from a round muffin cup.",
       "zh": "六角机制杯以六条边围成杯身，占位与圆形玛芬杯不同。安排陈列时除对边宽度外，也要考虑两个转角之间的距离。",
-      "text": "Seis lados planos dão a este copo moldado uma pegada diferente de um copo redondo de muffins."
+      "text": "A forma hexagonal ocupa um espaço diferente de uma forma redonda para muffin."
     },
     {
       "en": "Kraft-Look Molded Baking Cups",
@@ -7932,7 +7932,7 @@
     {
       "en": "These molded cups pair a kraft-coloured appearance with the listed coated cupstock. Select the size by the baked portion and compare the paper colour on a sample.",
       "zh": "牛皮色机制杯以本色外观搭配所列的淋膜杯纸。可按单份糕点选大小，再用样杯核对纸面颜色。",
-      "text": "Esses copos moldados combinam uma aparência de cor kraft com o copstock revestido listado. Selecione o tamanho pela parte assada e compare a cor do papel em uma amostra."
+      "text": "As formas prensadas na cor kraft usam o papel revestido indicado. Escolha o tamanho conforme a porção e confira o tom na amostra."
     },
     {
       "en": "Colors include Natural color.",
@@ -7972,7 +7972,7 @@
     {
       "en": "These molded cups pair a kraft-coloured appearance with the listed coated cupstock.",
       "zh": "牛皮色机制杯以本色外观搭配所列的淋膜杯纸。可按单份糕点选大小，再用样杯核对纸面颜色。",
-      "text": "Esses copos moldados combinam uma aparência de cor kraft com o copstock revestido listado."
+      "text": "As formas prensadas na cor kraft usam o papel revestido indicado."
     },
     {
       "en": "Bakery motifs",
@@ -8027,7 +8027,7 @@
     {
       "en": "This long rolled-rim tray follows the outline of a loaf or bar-shaped bake. Compare the length at the base and the clearance at both ends of the serving box.",
       "zh": "大长方卷口杯的形状适合长条蛋糕。选配包装时重点核对杯底长度，以及成品盒两端的余量。",
-      "text": "Esta longa bandeja de aro enrolado segue o contorno de um pão ou uma coze em forma de barra. Compare o comprimento na base e a folga em ambas as extremidades da caixa de servir."
+      "text": "A forma retangular grande com borda enrolada acomoda bolos compridos. Confira o comprimento da base e a folga nas pontas da caixa."
     },
     {
       "en": "Base length: 157 mm.",
@@ -8077,7 +8077,7 @@
     {
       "en": "This long rolled-rim tray follows the outline of a loaf or bar-shaped bake.",
       "zh": "大长方卷口杯的形状适合长条蛋糕。选配包装时重点核对杯底长度，以及成品盒两端的余量。",
-      "text": "Esta longa bandeja de aro enrolado segue o contorno de um pão ou uma coze em forma de barra."
+      "text": "A forma retangular grande com borda enrolada acomoda bolos compridos."
     },
     {
       "en": "Large Round Rolled-Rim Trays",
@@ -8087,7 +8087,7 @@
     {
       "en": "A broad round base and rolled edge frame a low cake for counter display. Use the tray's outside dimensions when choosing a board or box for the finished portion.",
       "zh": "大圆盘卷口杯用宽圆盘底和卷边承托较扁的糕点。要配底板或外盒时，按纸盘外部尺寸留位。",
-      "text": "Uma base larga e arredondada e a borda enrolada emolduram um bolo baixo para exibição do balcão. Use as dimensões externas da bandeja ao escolher uma placa ou caixa para a parte finalizada."
+      "text": "A bandeja redonda grande de base larga e borda enrolada acomoda doces baixos. Use as medidas externas para escolher o suporte ou a caixa."
     },
     {
       "en": "Base diameter: 155 mm.",
@@ -8137,7 +8137,7 @@
     {
       "en": "A broad round base and rolled edge frame a low cake for counter display.",
       "zh": "大圆盘卷口杯用宽圆盘底和卷边承托较扁的糕点。要配底板或外盒时，按纸盘外部尺寸留位。",
-      "text": "Uma base larga e arredondada e a borda enrolada emolduram um bolo baixo para exibição do balcão."
+      "text": "A bandeja redonda grande de base larga e borda enrolada acomoda doces baixos."
     },
     {
       "en": "Leaf-Shaped Gold Cake Cards",
@@ -8212,7 +8212,7 @@
     {
       "en": "Overlapping paper panels give this lotus cup a layered outline around the pastry. The listed paper choices and sizes let you compare the look of the folds with the cake inside.",
       "zh": "莲花杯用相互叠起的纸片围住糕点，杯口有层次。可按列出的纸种和规格挑样，把蛋糕放进去比较折边效果。",
-      "text": "Painéis de papel sobrepostos dão a este copo de lótus um contorno em camadas ao redor da massa. As opções e tamanhos de papel listados permitem comparar a aparência das dobras com o bolo interno."
+      "text": "As abas sobrepostas formam a borda em camadas da forma de lótus. Escolha papel e tamanho e compare as dobras com o bolo dentro."
     },
     {
       "en": "Silicone-coated parchment or greaseproof paper is available in 40 / 60 / 75 g/m².",
@@ -8282,7 +8282,7 @@
     {
       "en": "Overlapping paper panels give this lotus cup a layered outline around the pastry.",
       "zh": "莲花杯用相互叠起的纸片围住糕点，杯口有层次。可按列出的纸种和规格挑样，把蛋糕放进去比较折边效果。",
-      "text": "Painéis de papel sobrepostos dão a este copo de lótus um contorno em camadas ao redor da massa."
+      "text": "As abas sobrepostas formam a borda em camadas da forma de lótus."
     },
     {
       "en": "Metallic Molded Baking Cups",
@@ -8292,7 +8292,7 @@
     {
       "en": "An outer film gives these molded paper cups their gold or silver appearance. Choose the size of the cup independently from the finish used for the display.",
       "zh": "金银色机制杯的金属色外观来自杯纸外侧的膜面。可先按糕点选杯型大小，再分别比较金色和银色陈列效果。",
-      "text": "Um filme externo confere a esses copos de papel moldados sua aparência de ouro ou prata. Escolha o tamanho do copo independentemente do acabamento usado para a tela."
+      "text": "O filme externo dá às formas prensadas o acabamento dourado ou prateado. Escolha o tamanho conforme o doce e compare as duas opções na vitrine."
     },
     {
       "en": "Material: PE-coated cupstock with an outer film, 190 g/m².",
@@ -8452,7 +8452,7 @@
     {
       "en": "This formed cup is the base of the mushroom-cup family for individually packed desserts. If the display needs a cover, check the matching lid and the height above the filling together.",
       "zh": "蘑菇杯系列可用于单份甜点盛装。要加盖时请一并核对配套盖，以及甜点顶部装饰所需的空间。",
-      "text": "Este copo formado é a base da família do copo de cogumelos para sobremesas embaladas individualmente. Se o visor precisar de uma tampa, verifique a tampa correspondente e a altura acima do recheio."
+      "text": "As formas tipo cogumelo acomodam sobremesas individuais. Confira se a tampa é compatível e se há espaço para a decoração."
     },
     {
       "en": "Material: PET-coated paper. Paper weight varies by size; see the specification table.",
@@ -8607,7 +8607,7 @@
     {
       "en": "This formed cup is the base of the mushroom-cup family for individually packed desserts.",
       "zh": "蘑菇杯系列可用于单份甜点盛装。要加盖时请一并核对配套盖，以及甜点顶部装饰所需的空间。",
-      "text": "Este copo formado é a base da família do copo de cogumelos para sobremesas embaladas individualmente."
+      "text": "As formas tipo cogumelo acomodam sobremesas individuais."
     },
     {
       "en": "Mushroom Cup Lids",
@@ -8617,7 +8617,7 @@
     {
       "en": "Match this clear PET lid to the mushroom cup before planning a covered display. The opening size identifies the fit, while the dome clearance determines which decorations can sit underneath.",
       "zh": "这只透明 PET 盖配蘑菇杯使用。先按杯口选择盖子，再用成品试放，看看上方装饰是否碰盖。",
-      "text": "Coincidir esta tampa transparente PET com o copo de cogumelo antes de planejar um visor coberto. O tamanho de abertura identifica o ajuste, enquanto a folga da cúpula determina quais decorações podem sentar-se por baixo."
+      "text": "Esta tampa transparente de PET acompanha o formato das formas tipo cogumelo. Confira a abertura e teste com o doce para ver se a tampa toca na decoração."
     },
     {
       "en": "Material: Clear PET sheet.",
@@ -8672,7 +8672,7 @@
     {
       "en": "Match this clear PET lid to the mushroom cup before planning a covered display.",
       "zh": "这只透明 PET 盖配蘑菇杯使用。先按杯口选择盖子，再用成品试放，看看上方装饰是否碰盖。",
-      "text": "Combine esta tampa transparente PET com o copo de cogumelo antes de planejar um display coberto."
+      "text": "Esta tampa transparente de PET acompanha o formato das formas tipo cogumelo."
     },
     {
       "en": "Natural-Color Cupcake Liners",
@@ -8682,7 +8682,7 @@
     {
       "en": "Natural kraft colour gives a simple paper edge to a cupcake on display. The listed size refers to the paper format, so check the formed base before pairing it with an existing baking pan.",
       "zh": "本色蛋糕纸托围在小蛋糕四周，露出纸张本身的颜色。资料列有纸片规格，给现有连模配纸托时还要核对成形后的底径。",
-      "text": "A cor natural Kraft dá uma borda de papel simples a um cupcake em exibição. O tamanho listado se refere ao formato do papel, portanto, verifique a base formada antes de emparelhá-la com uma assadeira existente."
+      "text": "A forminha natural deixa a cor do papel à vista em torno do bolinho. Além do papel aberto, confira o diâmetro da base formada para a assadeira."
     },
     {
       "en": "Material: Greaseproof paper, no film coating, 38 g/m².",
@@ -8727,7 +8727,7 @@
     {
       "en": "Natural kraft colour gives a simple paper edge to a cupcake on display.",
       "zh": "本色蛋糕纸托围在小蛋糕四周，露出纸张本身的颜色。资料列有纸片规格，给现有连模配纸托时还要核对成形后的底径。",
-      "text": "A cor natural Kraft dá uma borda de papel simples a um cupcake em exibição."
+      "text": "A forminha natural deixa a cor do papel à vista em torno do bolinho."
     },
     {
       "en": "Oblong Paper Cake Liners",
@@ -8737,7 +8737,7 @@
     {
       "en": "The oblong liner offers more room along one axis for a finger cake or other narrow pastry. Specify the long side, short side and height when matching it to an insert.",
       "zh": "磨堡纸托的托底狭长，可放指形蛋糕等长条点心。配盒内托时，分别核对纸托的长边、短边和高度。",
-      "text": "O forro oblongo oferece mais espaço ao longo de um eixo para um bolo de dedo ou outra massa estreita. Especifique o lado comprido, o lado curto e a altura ao combiná-lo com uma inserção."
+      "text": "A base estreita e comprida da forminha acomoda doces alongados. Confira o comprimento, a largura e a altura para encaixar na divisória da caixa."
     },
     {
       "en": "Height: 25 mm.",
@@ -8772,7 +8772,7 @@
     {
       "en": "The oblong liner offers more room along one axis for a finger cake or other narrow pastry.",
       "zh": "磨堡纸托的托底狭长，可放指形蛋糕等长条点心。配盒内托时，分别核对纸托的长边、短边和高度。",
-      "text": "O forro oblongo oferece mais espaço ao longo de um eixo para um bolo de dedo ou outra massa estreita."
+      "text": "A base estreita e comprida da forminha acomoda doces alongados."
     },
     {
       "en": "Octagonal Paper Bowls",
@@ -8907,7 +8907,7 @@
     {
       "en": "This clear cover belongs to the paper dessert cup range. Send the cup size with the lid request so the two rims can be checked as a pair.",
       "zh": "这款透明盖用于配套甜品纸杯。询价时把使用的纸杯规格一起列出，便于核对杯口和盖边能否扣合。",
-      "text": "Esta capa transparente pertence à gama de copos de sobremesa de papel. Envie o tamanho do copo com o pedido da tampa para que as duas jantes possam ser verificadas como um par."
+      "text": "Esta tampa transparente é compatível com o pote de papel para sobremesa. Informe o tamanho do pote na consulta para conferirmos o encaixe."
     },
     {
       "en": "Clear lid for a paper dessert cup",
@@ -8937,7 +8937,7 @@
     {
       "en": "Use a paper dessert cup to portion a spooned dessert for the counter or display case. Compare the size of the portion with the cup opening, and check the matching lid if a cover is needed.",
       "zh": "甜品纸杯可分装用勺取食的点心，适合柜台陈列。按一份甜点的大小选杯口，需要加盖时再核对配套盖。",
-      "text": "Use um copo de sobremesa de papel para porcionar uma sobremesa com colher para o balcão ou vitrine. Compare o tamanho da parte com a abertura do copo e verifique a tampa correspondente se for necessária uma cobertura."
+      "text": "O pote de papel serve para expor sobremesas de colher em porções individuais. Escolha a abertura conforme a porção e confira a tampa se necessário."
     },
     {
       "en": "Material: PE-coated cupstock, 210 g/m².",
@@ -9062,7 +9062,7 @@
     {
       "en": "Use a paper dessert cup to portion a spooned dessert for the counter or display case.",
       "zh": "甜品纸杯可分装用勺取食的点心，适合柜台陈列。按一份甜点的大小选杯口，需要加盖时再核对配套盖。",
-      "text": "Use um copo de sobremesa de papel para porcionar uma sobremesa com colher para o balcão ou vitrine."
+      "text": "O pote de papel serve para expor sobremesas de colher em porções individuais."
     },
     {
       "en": "Paper Pizza Pans",
@@ -9177,7 +9177,7 @@
     {
       "en": "Use this parchment liner to dress the sides and base of a Basque cheesecake. Compare the flat paper size with the formed height, especially if the paper edge will remain on for serving.",
       "zh": "硅油纸巴斯克纸托包住蛋糕底部和四周。若上桌时保留纸边，选型时要区分平纸尺寸和成形后的边高。",
-      "text": "Use este forro de papel siliconado para vestir as laterais e a base de um cheesecake basco. Compare o tamanho do papel plano com a altura formada, especialmente se a borda do papel permanecer acesa para servir."
+      "text": "O papel siliconado cobre o fundo e as laterais do cheesecake basco. Compare o papel aberto e a altura da borda formada se for servir com o papel."
     },
     {
       "en": "Base diameter: 58–185 mm.",
@@ -9282,7 +9282,7 @@
     {
       "en": "Use this parchment liner to dress the sides and base of a Basque cheesecake.",
       "zh": "硅油纸巴斯克纸托包住蛋糕底部和四周。若上桌时保留纸边，选型时要区分平纸尺寸和成形后的边高。",
-      "text": "Use este forro de papel siliconado para vestir as laterais e a base de um cheesecake basco."
+      "text": "O papel siliconado cobre o fundo e as laterais do cheesecake basco."
     },
     {
       "en": "PET-Coated Boat-Shaped Baking Cups",
@@ -9292,7 +9292,7 @@
     {
       "en": "This PET-coated boat cup surrounds an elongated pastry with low folded paper walls. A visible pattern can sit along the long side, so lay the artwork out with the direction of the boat in mind.",
       "zh": "PET 淋膜船型纸杯以低而细长的杯壁围住条形糕点。图案会沿长边展示，排稿时可对着船型方向检查。",
-      "text": "Este copo de barco revestido com PET envolve uma massa alongada com paredes de papel dobradas. Um padrão visível pode ficar ao longo do lado comprido, então coloque a arte com a direção do barco em mente."
+      "text": "A forma tipo barquinha com revestimento de PET tem laterais baixas para doces compridos. Confira o sentido da estampa ao longo da forma."
     },
     {
       "en": "Height: 25–45 mm.",
@@ -9382,7 +9382,7 @@
     {
       "en": "This PET-coated boat cup surrounds an elongated pastry with low folded paper walls.",
       "zh": "PET 淋膜船型纸杯以低而细长的杯壁围住条形糕点。图案会沿长边展示，排稿时可对着船型方向检查。",
-      "text": "Este copo de barco revestido com PET envolve uma massa alongada com paredes de papel dobradas."
+      "text": "A forma tipo barquinha com revestimento de PET tem laterais baixas para doces compridos."
     },
     {
       "en": "Large pinwheels",
@@ -9407,7 +9407,7 @@
     {
       "en": "Two pointed ends give this PET-coated cup its leaf outline. Use the centre of the base for the dessert and allow room for the tips when packing several cups together.",
       "zh": "PET 淋膜树叶杯的两端收尖，中部适合放置糕点。多只装盒时需给两头的叶尖留位。",
-      "text": "Duas pontas pontiagudas dão a este copo o contorno da folha revestido de PET. Use o centro da base para a sobremesa e dê espaço para as pontas ao embalar vários copos."
+      "text": "As pontas dão à forma revestida de PET o contorno de uma folha. Coloque o doce no centro e reserve espaço para as duas pontas na caixa."
     },
     {
       "en": "Colors include White with print.",
@@ -9457,7 +9457,7 @@
     {
       "en": "Two pointed ends give this PET-coated cup its leaf outline.",
       "zh": "PET 淋膜树叶杯的两端收尖，中部适合放置糕点。多只装盒时需给两头的叶尖留位。",
-      "text": "Duas pontas pontiagudas dão a este copo o contorno da folha revestido de PET."
+      "text": "As pontas dão à forma revestida de PET o contorno de uma folha."
     },
     {
       "en": "PET-Coated Rectangular Baking Cups",
@@ -9467,7 +9467,7 @@
     {
       "en": "This elongated PET-coated cup gives a small loaf or pastry bar a rectangular paper surround. The long wall is a useful face to inspect when checking how a print reads on the formed cup.",
       "zh": "PET 淋膜长方形纸杯可围住小条蛋糕或长条点心。核对印花时，沿成形后的长边看图案方向最直观。",
-      "text": "Este copo alongado revestido de PET dá a um pequeno pão ou barra de pastelaria um papel retangular. A parede longa é uma face útil para inspecionar ao verificar como uma impressão é lida no copo formado."
+      "text": "A forma retangular com revestimento de PET acomoda bolinhos e doces em barra. Confira a orientação da estampa na lateral mais longa da forma pronta."
     },
     {
       "en": "Height: 25–55 mm.",
@@ -9512,7 +9512,7 @@
     {
       "en": "This elongated PET-coated cup gives a small loaf or pastry bar a rectangular paper surround.",
       "zh": "PET 淋膜长方形纸杯可围住小条蛋糕或长条点心。核对印花时，沿成形后的长边看图案方向最直观。",
-      "text": "Este copo alongado revestido de PET dá a um pequeno pão ou barra de pastelaria um papel retangular."
+      "text": "A forma retangular com revestimento de PET acomoda bolinhos e doces em barra."
     },
     {
       "en": "PET-Coated Rectangular Rolled-Rim Cups",
@@ -9522,7 +9522,7 @@
     {
       "en": "The straight sides and folded corners of this PET-coated cup suit a rectangular bake. Compare the long base with the pastry and the wider rolled mouth with its box.",
       "zh": "PET 淋膜长方形卷口杯的直边和转角折面适合长方形糕点。可用杯底长边配点心，拿较宽的卷口配外盒。",
-      "text": "Os lados retos e os cantos dobrados deste copo revestido de PET combinam com um assado retangular. Compare a base longa com a massa e a boca mais larga enrolada com a caixa."
+      "text": "As laterais retas e os cantos dobrados da forma com PET acomodam doces retangulares. Compare o comprimento da base com o doce e a borda enrolada mais larga com a caixa."
     },
     {
       "en": "Rectangular rolled-rim cup printed pink on white paper product image",
@@ -9552,7 +9552,7 @@
     {
       "en": "The straight sides and folded corners of this PET-coated cup suit a rectangular bake.",
       "zh": "PET 淋膜长方形卷口杯的直边和转角折面适合长方形糕点。可用杯底长边配点心，拿较宽的卷口配外盒。",
-      "text": "Os lados retos e os cantos dobrados deste copo revestido de PET combinam com um assado retangular."
+      "text": "As laterais retas e os cantos dobrados da forma com PET acomodam doces retangulares."
     },
     {
       "en": "Pink on white paper",
@@ -9767,7 +9767,7 @@
     {
       "en": "These round PET-coated baking cups have pressed side folds and a rolled paper rim. For custom artwork on the 5039, check the flat design and the folds of the formed cup in the online preview.",
       "zh": "PET 淋膜圆形卷口杯的侧壁有压褶，杯口卷成一圈。5039 规格可在在线定制页同时看平纸上的设计和成杯后褶子遮住的位置。",
-      "text": "Esses copos redondos revestidos com PET têm dobras laterais pressionadas e uma borda de papel enrolado. Para arte personalizadas no 5039, verifique o design plano e as dobras do copo formado na visualização online."
+      "text": "A forma redonda com revestimento de PET tem dobras prensadas nas laterais e borda enrolada. No modelo 5039, compare on-line a arte plana e as áreas ocultas pelas dobras."
     },
     {
       "en": "Base diameter: 25–89 mm.",
@@ -9802,7 +9802,7 @@
     {
       "en": "White 5039 PET-coated round rolled-rim baking cup",
       "zh": "5039 白色 PET 淋膜圆形卷口杯产品图",
-      "text": "Branco 5039 Copo redondo de aro enrolado revestido com PET"
+      "text": "Forma redonda branca 5039 com revestimento de PET e borda enrolada"
     },
     {
       "en": "Stack of 5039 PET-coated rolled-rim cups",
@@ -9882,7 +9882,7 @@
     {
       "en": "A scalloped upper edge surrounds the dessert in this PET-coated paper cup. Choose the size by the base and check the highest part of the scallop against the top of the box.",
       "zh": "淋膜花边杯的波浪形杯口围在甜点外侧。先按杯底选规格，再核对花边最高处与盒顶的距离。",
-      "text": "Uma borda superior recortada circunda a sobremesa neste copo de papel revestido com PET. Escolha o tamanho pela base e marque a parte mais alta da vieira na parte superior da caixa."
+      "text": "A borda ondulada da forma de papel com PET contorna a sobremesa. Escolha pela base e confira a distância entre a parte mais alta da borda e a tampa."
     },
     {
       "en": "Base diameter: 44–50 mm.",
@@ -9942,7 +9942,7 @@
     {
       "en": "A short raspberry custard tart in PET-Coated Scalloped-Rim Cups on a bakery tray",
       "zh": "PET 淋膜花边杯盛放覆盆子卡仕达挞，烘焙陈列",
-      "text": "Uma tarte de creme de framboesa curta em Taças de Rim-Scalloped revestidas com PET em uma bandeja de padaria"
+      "text": "Tortinha de framboesa e creme em forma com borda ondulada e revestimento de PET sobre uma bandeja de confeitaria"
     },
     {
       "en": "Solid color",
@@ -9962,7 +9962,7 @@
     {
       "en": "A scalloped upper edge surrounds the dessert in this PET-coated paper cup.",
       "zh": "淋膜花边杯的波浪形杯口围在甜点外侧。先按杯底选规格，再核对花边最高处与盒顶的距离。",
-      "text": "Uma borda superior recortada circunda a sobremesa neste copo de papel revestido com PET."
+      "text": "A borda ondulada da forma de papel com PET contorna a sobremesa."
     },
     {
       "en": "PET-Coated Square Baking Cups",
@@ -10062,7 +10062,7 @@
     {
       "en": "Straight walls meet at folded corners in this square PET-coated cup. Check the opening as well as the base if the dessert will be presented with a matching cover.",
       "zh": "PET 淋膜正方形卷口杯的四条直壁在转角处折合。若甜点要配盖展示，选型时需同时核对杯口和杯底。",
-      "text": "Paredes retas se encontram nos cantos dobrados neste copo quadrado revestido com PET. Verifique a abertura e a base se a sobremesa for apresentada com uma capa correspondente."
+      "text": "As paredes retas da forma quadrada com PET se encontram nos cantos dobrados. Para usar com tampa, confira a borda enrolada e a base."
     },
     {
       "en": "White square rolled-rim cup product image",
@@ -10102,7 +10102,7 @@
     {
       "en": "Straight walls meet at folded corners in this square PET-coated cup.",
       "zh": "PET 淋膜正方形卷口杯的四条直壁在转角处折合。若甜点要配盖展示，选型时需同时核对杯口和杯底。",
-      "text": "Paredes retas se encontram nos cantos dobrados neste copo quadrado revestido com PET."
+      "text": "As paredes retas da forma quadrada com PET se encontram nos cantos dobrados."
     },
     {
       "en": "Natural kraft with clear lid",
@@ -10117,7 +10117,7 @@
     {
       "en": "Three folded corners give this PET-coated paper cup a triangular base for a wedge-shaped dessert. Check the wider end and the tip against the portion before choosing the packaging.",
       "zh": "PET 淋膜三角形纸杯以三个转角围成三角底，适合楔形点心。选包装前可把糕点宽端和尖端分别对到杯底查看。",
-      "text": "Três cantos dobrados dão a este copo de papel revestido com PET uma base triangular para uma sobremesa em forma de cunha. Verifique a extremidade mais larga e a ponta contra a porção antes de escolher a embalagem."
+      "text": "Os três cantos dobrados da forma de papel com PET criam a base triangular para fatias. Confira a parte larga e a ponta da fatia em relação à base antes de escolher a caixa."
     },
     {
       "en": "Height: 30 mm.",
@@ -10162,7 +10162,7 @@
     {
       "en": "Three folded corners give this PET-coated paper cup a triangular base for a wedge-shaped dessert.",
       "zh": "PET 淋膜三角形纸杯以三个转角围成三角底，适合楔形点心。选包装前可把糕点宽端和尖端分别对到杯底查看。",
-      "text": "Três cantos dobrados dão a este copo de papel revestido de PET uma base triangular para uma sobremesa em forma de cunha."
+      "text": "Os três cantos dobrados da forma de papel com PET criam a base triangular para fatias."
     },
     {
       "en": "Plain Cupcake Liners",
@@ -10232,7 +10232,7 @@
     {
       "en": "The plain exterior keeps attention on the muffin or small cake in this molded baking cup. Compare the formed sizes against your portion rather than judging size by the colour of the paper.",
       "zh": "素面机制杯以简洁的杯身陈列玛芬或小蛋糕。选购时可直接拿实际份量比成形规格，纸面颜色另行选择。",
-      "text": "O exterior liso mantém a atenção no muffin ou bolo pequeno neste copo moldado. Compare os tamanhos formados com a sua porção em vez de julgar o tamanho pela cor do papel."
+      "text": "A forma prensada lisa destaca o muffin ou bolinho. Compare as medidas da forma pronta com a porção e escolha a cor do papel à parte."
     },
     {
       "en": "Plain Molded Baking Cups — animal print on white",
@@ -10272,7 +10272,7 @@
     {
       "en": "The plain exterior keeps attention on the muffin or small cake in this molded baking cup.",
       "zh": "素面机制杯以简洁的杯身陈列玛芬或小蛋糕。选购时可直接拿实际份量比成形规格，纸面颜色另行选择。",
-      "text": "O exterior liso mantém a atenção no muffin ou bolo pequeno neste copo moldado."
+      "text": "A forma prensada lisa destaca o muffin ou bolinho."
     },
     {
       "en": "Colourful animals",
@@ -10572,7 +10572,7 @@
     {
       "en": "These additional printed-liner formats extend the choice of fit around a cupcake. Compare their measurements with the pan and quote the exact size when requesting a matching print.",
       "zh": "这组印花纸托补充了其他尺寸，便于给不同大小的小蛋糕配托。询价时写明所选规格和要配的模孔尺寸，方便核对花色。",
-      "text": "Esses formatos adicionais de forro impresso estendem a escolha de ajuste em torno de um cupcake. Compare suas medidas com a panela e cite o tamanho exato ao solicitar uma impressão correspondente."
+      "text": "Estes tamanhos adicionais de forminhas estampadas atendem a cupcakes de vários tamanhos. Informe o tamanho e as medidas da cavidade para conferir a estampa."
     },
     {
       "en": "Base diameter: 35–50 mm.",
@@ -10612,7 +10612,7 @@
     {
       "en": "These additional printed-liner formats extend the choice of fit around a cupcake.",
       "zh": "这组印花纸托补充了其他尺寸，便于给不同大小的小蛋糕配托。询价时写明所选规格和要配的模孔尺寸，方便核对花色。",
-      "text": "Esses formatos adicionais de forro impresso estendem a escolha de ajuste em torno de um cupcake."
+      "text": "Estes tamanhos adicionais de forminhas estampadas atendem a cupcakes de vários tamanhos."
     },
     {
       "en": "Raised-Profile Molded Baking Cups",
@@ -10622,7 +10622,7 @@
     {
       "en": "Raised-Profile Molded Baking Cups made from PE-coated cupstock.",
       "zh": "立体机制杯，材质为 PE 淋膜口杯纸。",
-      "text": "Formas para assar moldados com perfil em relevo feitos de cupstock revestido de PE."
+      "text": "Formas prensadas em relevo de papel revestido com PE."
     },
     {
       "en": "Raised-Profile Molded Baking Cups — red hearts",
@@ -10847,7 +10847,7 @@
     {
       "en": "A rectangular molded cup suits a small loaf or a line of bite-sized pieces. The long and short edges help distinguish neighbouring sizes that look similar from the side.",
       "zh": "长方机制杯可用于小条蛋糕，或并排放置几块小点心。相邻规格侧面相似时，用杯底长边和短边区分更直观。",
-      "text": "Um copo moldado retangular combina com um pequeno pão ou uma linha de pedaços pequenos. As arestas longas e curtas ajudam a distinguir os tamanhos vizinhos que parecem semelhantes do lado."
+      "text": "A forma retangular prensada acomoda um bolinho comprido ou vários doces em fila. Diferencie tamanhos parecidos pelo comprimento e pela largura da base."
     },
     {
       "en": "Height: 30–38 mm.",
@@ -10892,7 +10892,7 @@
     {
       "en": "A rectangular molded cup suits a small loaf or a line of bite-sized pieces.",
       "zh": "长方机制杯可用于小条蛋糕，或并排放置几块小点心。相邻规格侧面相似时，用杯底长边和短边区分更直观。",
-      "text": "Um copo moldado retangular combina com um pequeno pão ou uma linha de pedaços pequenos."
+      "text": "A forma retangular prensada acomoda um bolinho comprido ou vários doces em fila."
     },
     {
       "en": "Rectangular Paper Box Lids",
@@ -11117,7 +11117,7 @@
     {
       "en": "A turned edge gives this parchment Basque liner a defined outline around the cake. Include the edge when checking clearance in a presentation box.",
       "zh": "这款硅油纸巴斯克纸托的上沿向外翻起，围在蛋糕四周。选展示盒时，要把翻边占用的宽度也算进去。",
-      "text": "Uma borda virada dá a este forro basco de papel siliconado um contorno definido ao redor do bolo. Inclua a borda ao marcar a liberação em uma caixa de apresentação."
+      "text": "A borda superior do papel siliconado para cheesecake basco vira para fora. Inclua a largura da aba ao escolher a caixa de exposição."
     },
     {
       "en": "Base diameter: 85 mm.",
@@ -11157,7 +11157,7 @@
     {
       "en": "This round rolled-rim cup has a printable white exterior and a rose-gold interior. It measures 50 mm across the base, 70 mm across the opening and 39 mm high. This lining is made to order. Please ask for a quote.",
       "zh": "这款圆形卷口杯外面是可印刷的白色纸面，里面是玫瑰金。底径 50 mm、口径 70 mm、高 39 mm。 玫瑰金内壁只接定制，请询价。",
-      "text": "Este copo redondo de aro enrolado tem um exterior branco para impressão e um interior em ouro rosa. Mede 50 mm em toda a base, 70 mm na abertura e 39 mm de altura. Este forro é feito sob pedido. Por favor, peça uma cotação."
+      "text": "Esta forma redonda com borda enrolada tem exterior branco para impressão e interior em ouro rosé. Diâmetro da base de 50 mm, abertura de 70 mm e altura de 39 mm. O interior em ouro rosé é feito somente sob encomenda. Solicite uma cotação."
     },
     {
       "en": "Material: Single-sided rose-gold PET-coated paper, 110 g/m².",
@@ -11167,7 +11167,7 @@
     {
       "en": "The metallic finish faces the food. Your artwork is printed on the white outer wall.",
       "zh": "玫瑰金面朝内，客户图案可印在白色外壁上。",
-      "text": "O acabamento metálico enfrenta a comida. Sua arte é impressa na parede externa branca."
+      "text": "A face metalizada fica voltada para o alimento. A arte é impressa na parte externa branca."
     },
     {
       "en": "Rose Gold Round Rolled-Rim Cups — printed pink exterior and metallic lining",
@@ -11262,7 +11262,7 @@
     {
       "en": "Place a round tart or individual cake on a gold card for a continuous border around its base. Decide how much of the gold edge should show before checking the fit in the box.",
       "zh": "圆形金卡垫适合圆挞或单只圆蛋糕，能在底部留一圈金色边。先确定希望露出的宽度，再核对卡垫能否放进盒内。",
-      "text": "Coloque uma torta redonda ou um bolo individual em um cartão de ouro para uma borda contínua em torno de sua base. Decida quanto da Gold Edge deve aparecer antes de marcar o ajuste na caixa."
+      "text": "A base redonda dourada deixa uma borda contínua em torno de uma torta ou de um bolo individual. Defina a margem visível antes de verificar se a base cabe na caixa."
     },
     {
       "en": "Diameter: 80–90 mm.",
@@ -11477,7 +11477,7 @@
     {
       "en": "Rounded tips soften the silhouette of this tulip-style paper cup. Compare it with a pointed tulip sample if the paper edge will be visible above the finished muffin.",
       "zh": "圆角郁金香纸杯用较圆的纸角围住糕点。玛芬上方要露出纸边时，可将它与尖角款装样对比。",
-      "text": "As pontas arredondadas suavizam a silhueta deste copo de papel estilo tulipa. Compare com uma amostra de tulipa pontiaguda se a borda do papel for visível acima do muffin acabado."
+      "text": "Os cantos arredondados da forma tulipa envolvem o doce. Compare com o modelo de pontas marcadas para ver quanto papel aparece acima do muffin."
     },
     {
       "en": "Silicone-coated parchment or greaseproof paper is available in 40 / 50 / 60 g/m².",
@@ -11507,7 +11507,7 @@
     {
       "en": "Rounded tips soften the silhouette of this tulip-style paper cup.",
       "zh": "圆角郁金香纸杯用较圆的纸角围住糕点。玛芬上方要露出纸边时，可将它与尖角款装样对比。",
-      "text": "As pontas arredondadas suavizam a silhueta deste copo de papel estilo tulipa."
+      "text": "Os cantos arredondados da forma tulipa envolvem o doce."
     },
     {
       "en": "Smooth Scalloped Cake Boards",
@@ -11572,7 +11572,7 @@
     {
       "en": "Gold on the inner face shows between the dessert and the points of this flame cup. Buyers can select the outer appearance separately from the gold lining. A custom rose-gold lining is also available. Please ask for a quote.",
       "zh": "单面金火焰杯的金色内壁会露在甜点和杯尖之间。看样时可分别确认金色内面和外壁花色。内壁也可定制玫瑰金，请询价。",
-      "text": "O ouro na face interna aparece entre a sobremesa e os pontos deste copo de chama. Os compradores podem selecionar a aparência externa separadamente do forro dourado. Um forro de ouro rosa personalizado também está disponível. Por favor, peça uma cotação."
+      "text": "O interior dourado aparece entre a sobremesa e as pontas da forma chama. Confira na amostra o dourado interno e a estampa externa separadamente. Também oferecemos interior em ouro rosé sob encomenda. Solicite uma cotação."
     },
     {
       "en": "Material: Single-sided gold PET-coated paper, 110 g/m².",
@@ -11652,7 +11652,7 @@
     {
       "en": "Gold on the inner face shows between the dessert and the points of this flame cup. Buyers can select the outer appearance separately from the gold lining.",
       "zh": "单面金火焰杯的金色内壁会露在甜点和杯尖之间。看样时可分别确认金色内面和外壁花色。",
-      "text": "O dourado interno aparece entre a sobremesa e as pontas da forma chama. Escolha o acabamento externo separadamente."
+      "text": "O interior dourado aparece entre a sobremesa e as pontas da forma chama."
     },
     {
       "en": "Red exterior, gold interior",
@@ -11727,7 +11727,7 @@
     {
       "en": "A gold inner wall frames an oblong dessert while the outer wall carries its own colour. The rectangular base and rolled lip give two different measurements to check for packaging. A custom rose-gold lining is also available. Please ask for a quote.",
       "zh": "单面金长方形卷口杯以金色内壁衬托条状甜点，外壁颜色可另选。配包装时应分别核对方底和最外圈卷口。内壁也可定制玫瑰金，请询价。",
-      "text": "Uma parede interna dourada emoldura uma sobremesa oblonga, enquanto a parede externa carrega sua própria cor. A base retangular e o lábio enrolado fornecem duas medidas diferentes para verificar a embalagem. Um forro de ouro rosa personalizado também está disponível. Por favor, peça uma cotação."
+      "text": "O interior dourado emoldura o doce alongado e a cor externa é escolhida à parte. Para embalar, confira a base retangular e a borda enrolada externa. Também oferecemos interior em ouro rosé sob encomenda. Solicite uma cotação."
     },
     {
       "en": "Colors include Gold interior, White exterior, Red exterior, Pink exterior, Brown exterior.",
@@ -11787,7 +11787,7 @@
     {
       "en": "A gold inner wall frames an oblong dessert while the outer wall carries its own colour.",
       "zh": "单面金长方形卷口杯以金色内壁衬托条状甜点，外壁颜色可另选。配包装时应分别核对方底和最外圈卷口。",
-      "text": "Uma parede interna dourada emoldura uma sobremesa oblonga, enquanto a parede externa carrega sua própria cor."
+      "text": "O interior dourado emoldura o doce alongado e a cor externa é escolhida à parte."
     },
     {
       "en": "White exterior, gold inside",
@@ -11917,7 +11917,7 @@
     {
       "en": "The gold lining catches light around a round dessert, with the selected paper colour or design visible on the outside. Choose the cup size and outer finish together when requesting samples. A custom rose-gold lining is also available. Please ask for a quote.",
       "zh": "单面金圆杯的金色内壁围在糕点四周，外壁可呈现所选颜色或图案。索样时把杯体规格和外壁要求分别写清楚。内壁也可定制玫瑰金，请询价。",
-      "text": "O forro dourado pega luz em torno de uma sobremesa redonda, com a cor de papel selecionada ou o design visível do lado de fora. Escolha o tamanho do copo e o acabamento externo juntos ao solicitar amostras. Um forro de ouro rosa personalizado também está disponível. Por favor, peça uma cotação."
+      "text": "O interior dourado envolve o doce redondo e o exterior mostra a cor ou a estampa escolhida. Informe o tamanho e o acabamento externo ao solicitar amostras. Também oferecemos interior em ouro rosé sob encomenda. Solicite uma cotação."
     },
     {
       "en": "5039 rolled-rim cup with red exterior and gold lining product image",
@@ -11992,7 +11992,7 @@
     {
       "en": "The gold lining catches light around a round dessert, with the selected paper colour or design visible on the outside.",
       "zh": "单面金圆杯的金色内壁围在糕点四周，外壁可呈现所选颜色或图案。索样时把杯体规格和外壁要求分别写清楚。",
-      "text": "O forro dourado pega luz em torno de uma sobremesa redonda, com a cor de papel selecionada ou o design visível do lado de fora."
+      "text": "O interior dourado envolve o doce redondo e o exterior mostra a cor ou a estampa escolhida."
     },
     {
       "en": "Pastel floral exterior",
@@ -12032,7 +12032,7 @@
     {
       "en": "A gold inner face is visible inside the scalloped edge of this paper dessert cup. Use a formed sample to compare the outer paper colour with the metallic lining. A custom rose-gold lining is also available. Please ask for a quote.",
       "zh": "单面金花边杯在波浪形开口内露出金色内壁。把成形杯拿在手里看，更容易区分外壁颜色与金色内面。内壁也可定制玫瑰金，请询价。",
-      "text": "Uma face interna dourada é visível dentro da borda recortada deste copo de sobremesa de papel. Use uma amostra formada para comparar a cor do papel externo com o forro metálico. Um forro de ouro rosa personalizado também está disponível. Por favor, peça uma cotação."
+      "text": "O interior dourado aparece na borda ondulada da forma. Compare a cor externa e o dourado interno em uma amostra já moldada. Também oferecemos interior em ouro rosé sob encomenda. Solicite uma cotação."
     },
     {
       "en": "Colors include Gold interior, White exterior, Red exterior, Pink exterior.",
@@ -12062,7 +12062,7 @@
     {
       "en": "A gold inner face is visible inside the scalloped edge of this paper dessert cup.",
       "zh": "单面金花边杯在波浪形开口内露出金色内壁。把成形杯拿在手里看，更容易区分外壁颜色与金色内面。",
-      "text": "Uma face interna dourada é visível dentro da borda recortada deste copo de sobremesa de papel."
+      "text": "O interior dourado aparece na borda ondulada da forma."
     },
     {
       "en": "Single-Sided Gold Square Rolled-Rim Cups",
@@ -12072,7 +12072,7 @@
     {
       "en": "Gold inside the square opening frames a single brownie or dessert portion. The outer wall can be selected separately and the rolled corners determine the space the cup occupies in a box. A custom rose-gold lining is also available. Please ask for a quote.",
       "zh": "单面金正方形卷口杯的金色内面围住单份方块甜点。外壁颜色可另选，卷口转角处的外沿决定了装盒时的占位。内壁也可定制玫瑰金，请询价。",
-      "text": "O ouro dentro da abertura quadrada emoldura um único brownie ou porção de sobremesa. A parede externa pode ser selecionada separadamente e os cantos enrolados determinam o espaço que o copo ocupa em uma caixa. Um forro de ouro rosa personalizado também está disponível. Por favor, peça uma cotação."
+      "text": "O interior dourado da forma quadrada destaca um brownie ou doce individual. Escolha a cor externa e reserve espaço na caixa para os cantos da borda enrolada. Também oferecemos interior em ouro rosé sob encomenda. Solicite uma cotação."
     },
     {
       "en": "Single-Sided Gold Square Rolled-Rim Cups — Fine sprigs on white",
@@ -12112,7 +12112,7 @@
     {
       "en": "Gold inside the square opening frames a single brownie or dessert portion.",
       "zh": "单面金正方形卷口杯的金色内面围住单份方块甜点。外壁颜色可另选，卷口转角处的外沿决定了装盒时的占位。",
-      "text": "O ouro dentro da abertura quadrada emoldura um único brownie ou porção de sobremesa."
+      "text": "O interior dourado da forma quadrada destaca um brownie ou doce individual."
     },
     {
       "en": "Teal geometric floral",
@@ -12417,7 +12417,7 @@
     {
       "en": "This molded cup gives a square cake portion its own paper container. Measure both the portion and the spacing of the tray pockets before choosing the size.",
       "zh": "正方机制杯可作为单份方块糕点的纸容器。选型时可一起核对点心宽度和陈列盘每个格位的大小。",
-      "text": "Este copo moldado fornece uma porção de bolo quadrado com seu próprio recipiente de papel. Meça a porção e o espaçamento dos bolsos da bandeja antes de escolher o tamanho."
+      "text": "A forma quadrada prensada acomoda uma fatia quadrada de bolo. Confira a largura do doce e as divisões da bandeja de exposição."
     },
     {
       "en": "Height: 49 mm.",
@@ -12562,7 +12562,7 @@
     {
       "en": "A square footprint makes this paper liner a useful match for small brownies and square cake portions. Measure the space at the bottom of the box if the dessert will travel in its liner.",
       "zh": "正方形纸托适合方块布朗尼或方形切件。点心需要连托装盒时，先量盒内底部能放下的边长。",
-      "text": "Uma pegada quadrada torna este forro de papel uma combinação útil para pequenos brownies e porções de bolo quadrado. Meça o espaço na parte inferior da caixa se a sobremesa viajar em seu forro."
+      "text": "A forminha quadrada acomoda brownies e fatias quadradas. Meça o fundo interno da caixa ao embalar o doce junto com a forminha."
     },
     {
       "en": "For ordering: measure the space at the bottom of the box if the dessert will travel in its liner.",
@@ -12592,7 +12592,7 @@
     {
       "en": "A square footprint makes this paper liner a useful match for small brownies and square cake portions.",
       "zh": "正方形纸托适合方块布朗尼或方形切件。点心需要连托装盒时，先量盒内底部能放下的边长。",
-      "text": "Uma pegada quadrada torna este forro de papel uma combinação útil para pequenos brownies e porções de bolo quadrado."
+      "text": "A forminha quadrada acomoda brownies e fatias quadradas."
     },
     {
       "en": "Square Paper Trays with Lids",
@@ -12787,7 +12787,7 @@
     {
       "en": "The fluted profile gives an individual pudding or dessert a star-like outline in the display. Choose the size for the portion and compare the visible finish around the top edge.",
       "zh": "星纹布丁杯以起伏的杯壁围出星纹轮廓，可用于单份布丁或其他甜点。按份量挑大小，再看成品周围露出的杯沿效果。",
-      "text": "O perfil canelado dá a um pudim ou sobremesa individual um contorno de estrela na tela. Escolha o tamanho da parte e compare o acabamento visível ao redor da borda superior."
+      "text": "A parede ondulada forma uma estrela ao redor de um pudim ou de outra sobremesa individual. Escolha o tamanho pela porção e confira quanto da borda fica visível."
     },
     {
       "en": "Material: PET-coated paper, 220 g/m².",
@@ -12847,7 +12847,7 @@
     {
       "en": "The fluted profile gives an individual pudding or dessert a star-like outline in the display.",
       "zh": "星纹布丁杯以起伏的杯壁围出星纹轮廓，可用于单份布丁或其他甜点。按份量挑大小，再看成品周围露出的杯沿效果。",
-      "text": "O perfil canelado dá a um pudim ou sobremesa individual um contorno de estrela na tela."
+      "text": "A parede ondulada forma uma estrela ao redor de um pudim ou de outra sobremesa individual."
     },
     {
       "en": "Straw-Hat Baking Cups",
@@ -12857,7 +12857,7 @@
     {
       "en": "The flared brim gives this cup its straw-hat outline. Account for the outer brim as well as the base when arranging several portions in a tray or box.",
       "zh": "草帽纸杯向外展开的杯沿形成帽檐状轮廓。同盘或同盒摆多只时，除了量杯底，还要给外沿留出位置。",
-      "text": "A aba alargada dá a esta xícara o contorno do chapéu de palha. Leve em conta a aba externa e a base ao organizar várias porções em uma bandeja ou caixa."
+      "text": "A aba aberta lembra um chapéu de palha. Ao colocar várias formas na bandeja ou caixa, reserve espaço para a aba além da base."
     },
     {
       "en": "Base diameter: 45 mm.",
@@ -12922,7 +12922,7 @@
     {
       "en": "These translucent chiffon liners leave the side of an individual cake partly visible through the paper. Choose the liner size for the cake and check the overall height in the serving box.",
       "zh": "半透明雪芳杯能透出单份蛋糕侧面的一部分。按蛋糕挑好纸托后，再核对连杯装入展示盒的总高度。",
-      "text": "Esses forros de chiffon translúcidos deixam a lateral de um bolo individual parcialmente visível através do papel. Escolha o tamanho do forro para o bolo e verifique a altura geral na caixa de servir."
+      "text": "A forminha translúcida para bolo chiffon deixa parte da lateral à vista. Confira a altura total com a forminha ao escolher a caixa de exposição."
     },
     {
       "en": "Material: Translucent paper, 24 g/m².",
@@ -12977,7 +12977,7 @@
     {
       "en": "These translucent chiffon liners leave the side of an individual cake partly visible through the paper.",
       "zh": "半透明雪芳杯能透出单份蛋糕侧面的一部分。按蛋糕挑好纸托后，再核对连杯装入展示盒的总高度。",
-      "text": "Esses forros de chiffon translúcidos deixam a lateral de um bolo individual parcialmente visível através do papel."
+      "text": "A forminha translúcida para bolo chiffon deixa parte da lateral à vista."
     },
     {
       "en": "Translucent Cupcake Liners",
@@ -12987,7 +12987,7 @@
     {
       "en": "A translucent wrapper lets the baked cupcake contribute to its final appearance. Compare paper colour samples with the actual cake, especially when buying several colours for one display.",
       "zh": "半透明纸托的展示效果会受到蛋糕本身颜色影响。同一组陈列要搭配多种颜色时，可以把实际糕点放进样杯再比较。",
-      "text": "Uma embalagem translúcida permite que o cupcake assado contribua para sua aparência final. Compare amostras de cores de papel com o bolo real, especialmente ao comprar várias cores para uma tela."
+      "text": "A cor do bolinho influencia o aspecto da forminha translúcida. Ao combinar cores, compare as amostras com os doces dentro."
     },
     {
       "en": "Translucent paper is available in 24 / 31 / 40 g/m².",
@@ -13062,7 +13062,7 @@
     {
       "en": "A translucent wrapper lets the baked cupcake contribute to its final appearance.",
       "zh": "半透明纸托的展示效果会受到蛋糕本身颜色影响。同一组陈列要搭配多种颜色时，可以把实际糕点放进样杯再比较。",
-      "text": "Uma embalagem translúcida permite que o cupcake assado contribua para sua aparência final."
+      "text": "A cor do bolinho influencia o aspecto da forminha translúcida."
     },
     {
       "en": "Square Translucent Cake Liners",
@@ -13072,7 +13072,7 @@
     {
       "en": "The translucent paper follows a square base and leaves the outline of a small dessert visible. Compare both base edges with the portion or tray insert you use.",
       "zh": "半透明正方杯沿方形杯底成形，适合展示有方形轮廓的小份点心。配托盘或盒内隔位时，两个方向的底边都要量。",
-      "text": "O papel translúcido segue uma base quadrada e deixa visível o contorno de uma pequena sobremesa. Compare ambas as bordas de base com a parte ou o inserto da bandeja que você usa."
+      "text": "A forminha translúcida de base quadrada acomoda um doce quadrado individual. Meça a base nas duas direções para encaixar na bandeja ou divisória."
     },
     {
       "en": "Square Translucent Cake Liners — small square translucent liner",
@@ -13092,7 +13092,7 @@
     {
       "en": "The translucent paper follows a square base and leaves the outline of a small dessert visible.",
       "zh": "半透明正方杯沿方形杯底成形，适合展示有方形轮廓的小份点心。配托盘或盒内隔位时，两个方向的底边都要量。",
-      "text": "O papel translúcido segue uma base quadrada e deixa visível o contorno de uma pequena sobremesa."
+      "text": "A forminha translúcida de base quadrada acomoda um doce quadrado individual."
     },
     {
       "en": "Triangular Gold Cake Cards",
@@ -13192,7 +13192,7 @@
     {
       "en": "Pointed parchment panels rise around a muffin in this tulip baking cup. Compare base size for pan fit and tip height for the appearance above the cake.",
       "zh": "郁金香纸杯以向上伸出的尖角围住玛芬。杯底用于配模孔，尖角高度决定蛋糕周围能露出多少纸边。",
-      "text": "Painéis de papel siliconado pontiagudos se levantam em torno de um muffin neste copo de tulipa. Compare o tamanho da base para o ajuste da panela e a altura da ponta para a aparência acima do bolo."
+      "text": "As pontas da forma tulipa de papel siliconado envolvem o muffin. Ajuste a base à cavidade e a altura das pontas à borda que deseja mostrar."
     },
     {
       "en": "Listed sizes include 170 and 175.",
@@ -13232,7 +13232,7 @@
     {
       "en": "A white liner makes a neutral border for decorated or uniced cupcakes. Check the paper choice and formed size together when matching an existing white liner.",
       "zh": "白色蛋糕纸托适合素面或已装饰的纸杯蛋糕。照已有白纸托补货时，可把用纸和成杯规格一起核对。",
-      "text": "Um forro branco faz uma borda neutra para cupcakes decorados ou uniladados. Verifique a escolha do papel e o tamanho formado juntos ao combinar um forro branco existente."
+      "text": "A forminha branca cria uma borda neutra para cupcakes decorados ou sem cobertura. Ao repetir o pedido, confira o papel e o tamanho após a formação."
     },
     {
       "en": "Material: Baking paper or greaseproof paper (no film coating), 38 g/m².",
@@ -13262,7 +13262,7 @@
     {
       "en": "A white liner makes a neutral border for decorated or uniced cupcakes.",
       "zh": "白色蛋糕纸托适合素面或已装饰的纸杯蛋糕。照已有白纸托补货时，可把用纸和成杯规格一起核对。",
-      "text": "Um forro branco faz uma borda neutra para cupcakes decorados ou uniladados."
+      "text": "A forminha branca cria uma borda neutra para cupcakes decorados ou sem cobertura."
     },
     {
       "en": "Window Cake Boxes",
@@ -13717,7 +13717,7 @@
     {
       "en": "Yes. Tell us the cup style and your shipping destination. We'll confirm sample availability and delivery details.",
       "zh": "可以。请告诉我们所需杯型和收货地点，我们会与您确认样品供应及寄送安排。",
-      "text": "Sim. Diga-nos o estilo do copo e seu destino de remessa. Confirmaremos a disponibilidade da amostra e os detalhes de entrega."
+      "text": "Sim. Informe o modelo e o destino do envio. Confirmaremos a disponibilidade de amostras e os detalhes da entrega."
     },
     {
       "en": "How long does sampling take, and what does it cost?",
@@ -13797,7 +13797,7 @@
     {
       "en": "Yes. Send us your artwork, cup style and size, and we'll check the fit and send a mockup.",
       "zh": "可以。请发送设计稿、杯型和尺寸，我们会核对适配情况，并提供效果图供您确认。",
-      "text": "Sim. Envie-nos sua arte, estilo e tamanho do copo, e verificaremos o ajuste e enviaremos uma maquete."
+      "text": "Sim. Envie a arte, o modelo e o tamanho da forma. Vamos conferir o encaixe e enviar uma simulação."
     },
     {
       "en": "Can you customize sizes, colors and packaging?",
@@ -14117,7 +14117,7 @@
     {
       "en": "Junbeili’s sample display at a past trade show",
       "zh": "往届展会上的俊焙利样品台",
-      "text": "Exibição de amostras de Junbeili em uma feira anterior"
+      "text": "Amostras da Junbeili em uma feira anterior"
     },
     {
       "en": "Food manufacturers",
@@ -14127,22 +14127,22 @@
     {
       "en": "Match cups to the bake and equipment, then test samples on your line.",
       "zh": "按成品和设备挑杯型，拿样品试装、试烤。",
-      "text": "Combine os copos com o cozimento e o equipamento e teste as amostras em sua linha."
+      "text": "Escolha a forma de acordo com o produto e os equipamentos e teste amostras na linha."
     },
     {
       "en": "Before a production run, check that the cup fits the tray and the finished bake is easy to handle.",
       "zh": "生产前要先确认纸杯能否放进现有托盘、成品出炉后是否好拿。",
-      "text": "Antes de uma execução de produção, verifique se o copo se encaixa na bandeja e o cozimento acabado é fácil de manusear."
+      "text": "Antes da produção, confira se a forma cabe na assadeira e se é fácil manusear o produto depois de assado."
     },
     {
       "en": "Send the base, rim and height you need. We can shortlist listed sizes and review the paper, artwork placement and sample for a printed order.",
       "zh": "把杯底、杯口和高度发给我们，我们按已有规格选样。需要印刷时，再一起核对纸张、图案位置和样杯。",
-      "text": "Envie a base, o aro e a altura que você precisa. Podemos listar os tamanhos listados e revisar o papel, a colocação das arte e a amostra para um pedido impresso."
+      "text": "Informe as medidas da base e da abertura e a altura. Selecionamos opções do catálogo e, para pedidos com impressão, conferimos o papel, a posição da arte e a amostra."
     },
     {
       "en": "Paper feeding equipment in the Foshan workshop",
       "zh": "车间内的原纸卷和工作台",
-      "text": "Equipamento de alimentação de papel na oficina de Foshan"
+      "text": "Bobinas de papel e bancadas na área de produção"
     },
     {
       "en": "Wholesalers",
@@ -14152,17 +14152,17 @@
     {
       "en": "Build an assortment by product family, pack format and carton details.",
       "zh": "按品类、包装和装箱方式整理采购清单。",
-      "text": "Construa uma variedade por família de produtos, formato de embalagem e detalhes da caixa."
+      "text": "Organize o mix por categoria, embalagem e quantidade por caixa."
     },
     {
       "en": "An assortment needs a clear mix of sizes and prints, together with packing details for resale.",
       "zh": "备货时既要比较花色和规格，也要知道每箱装哪一种、怎样分给下游客户。",
-      "text": "Um sortimento precisa de uma mistura clara de tamanhos e impressões, juntamente com os detalhes da embalagem para revenda."
+      "text": "Para revender, defina tamanhos e estampas e confira os detalhes da embalagem de cada item."
     },
     {
       "en": "Share the styles and quantities for your range. We can check the pack format, carton count and minimum for each item before quoting.",
       "zh": "告诉我们主推款和每款数量。我们按产品核对包装方式、装箱数和起订量，再按整份清单报价。",
-      "text": "Compartilhe os estilos e quantidades para sua gama. Podemos verificar o formato do pacote, a contagem de caixas e o mínimo para cada item antes de citar."
+      "text": "Informe os modelos e as quantidades. Antes da cotação, podemos conferir a embalagem, as unidades por caixa e o pedido mínimo de cada item."
     },
     {
       "en": "Individual cake portions in rectangular boxes",
@@ -14177,22 +14177,22 @@
     {
       "en": "Combine your client’s dimensions, print brief and destination in one inquiry.",
       "zh": "把客户的尺寸、印刷要求和目的地放进同一份询价。",
-      "text": "Combine as dimensões do seu cliente, o resumo de impressão e o destino em uma única consulta."
+      "text": "Reúna as medidas, os requisitos de impressão e o destino do cliente em uma única consulta."
     },
     {
       "en": "A quotation is easier to compare when the cup, packaging, currency and delivery terms are clearly specified.",
       "zh": "给客户报价前，需要统一杯型、包装、币种和交货条件，方便逐项确认。",
-      "text": "Uma cotação é mais fácil de comparar quando o copo, a embalagem, a moeda e os termos de entrega são claramente especificados."
+      "text": "É mais fácil comparar cotações com o modelo, a embalagem, a moeda e as condições de entrega bem definidos."
     },
     {
       "en": "Send the specification, artwork and destination. We can quote in USD or RMB and review FOB, EXW or CIF terms as requested.",
       "zh": "发来客户的规格表、图案和目的地。可按要求用美元或人民币报价，并核对 FOB、EXW 或 CIF 条款。",
-      "text": "Envie a especificação, arte e destino. Podemos citar em USD ou RMB e revisar os termos FOB, EXW ou CIF conforme solicitado."
+      "text": "Envie a especificação, a arte e o destino. Podemos cotar em USD ou RMB e analisar as condições FOB, EXW ou CIF conforme solicitado."
     },
     {
       "en": "Packaging samples on the Junbeili stand at a past show",
       "zh": "往届展会上的样品和包装",
-      "text": "Amostras de embalagem no estande de Junbeili em um show anterior"
+      "text": "Amostras de embalagens no estande da Junbeili em uma feira anterior"
     },
     {
       "en": "Retail chains",
@@ -14202,17 +14202,17 @@
     {
       "en": "Coordinate branded cups, liners and takeaway boxes across your stores.",
       "zh": "让门店的纸杯、纸托和外带盒配合品牌图案。",
-      "text": "Coordene copos de marca, forros e caixas para viagem em suas lojas."
+      "text": "Padronize as formas, as forminhas e as caixas para viagem com sua marca em todas as lojas."
     },
     {
       "en": "Counter displays and takeaway orders need packaging that fits the bake and shows the logo in the intended position.",
       "zh": "新品陈列和外带需要搭配合适的杯盒，也要在打样时看清 Logo 的位置。",
-      "text": "Expositores de balcão e pedidos para viagem precisam de uma embalagem que se encaixe no coquetel e mostre o logotipo na posição pretendida."
+      "text": "No balcão e nos pedidos para viagem, a embalagem deve acomodar o produto e mostrar o logotipo na posição prevista."
     },
     {
       "en": "Choose the cup and box, then review printable materials. Try your logo on the 5039 cup online and confirm colour and placement on the proof.",
       "zh": "先选杯型和纸盒，再核对能印刷的材料。可在 5039 卷口杯上在线预览 Logo，颜色和位置以确认样为准。",
-      "text": "Escolha o copo e a caixa e revise os materiais para impressão. Experimente o seu logotipo no 5039 Cup Online e confirme a cor e o posicionamento na prova."
+      "text": "Escolha a forma e a caixa e confira quais materiais aceitam impressão. Teste o logotipo na forma 5039 on-line e confirme cor e posição na prova."
     },
     {
       "en": "Printed paper cups on a bakery counter",

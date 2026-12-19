@@ -1,57 +1,97 @@
 ---
 import { t, type Locale } from "../i18n/utils";
-import { localePath, unlocalizedPath } from "../i18n/routing";
-
+import { locales, names, tags } from "../i18n/locales";
 interface Props {
   locale?: Locale;
-  class?: string;
   paths?: Partial<Record<Locale, string>>;
 }
-const { locale = "en", class: className, paths } = Astro.props;
-const barePath = unlocalizedPath(Astro.url.pathname);
-const currentPath = /^\/404(?:\.html)?\/?$/.test(barePath)
-  ? "/404.html"
-  : barePath;
-const hasTranslation = paths
-  ? Boolean(paths.en && paths.zh)
-  : currentPath.replace(/\/$/, "") !== "/styleguide";
+const { locale = "en", paths = {} } = Astro.props;
 ---
 
-{hasTranslation && (
-  <nav
-    aria-label={t("language.switch", locale)}
-    class:list={[
-      "flex items-center gap-2 text-xs font-semibold whitespace-nowrap",
-      className,
-    ]}
-    data-language-switch
-  >
-    <a
-      href={paths?.en ?? localePath(currentPath, "en")}
-      lang="en"
-      hreflang="en"
-      aria-current={locale === "en" ? "page" : undefined}
-      class="rounded-control py-2 text-ink-soft hover:text-copper aria-[current=page]:text-copper"
-    >
-      {t("language.en", locale)}
-    </a>
-    <span aria-hidden="true" class="text-muted">
-      /
-    </span>
-    <a
-      href={paths?.zh ?? localePath(currentPath, "zh")}
-      lang="zh-CN"
-      hreflang="zh-CN"
-      aria-current={locale === "zh" ? "page" : undefined}
-      class="rounded-control py-2 text-ink-soft hover:text-copper aria-[current=page]:text-copper"
-    >
-      {t("language.zh", locale)}
-    </a>
-  </nav>
+{paths.en && Object.keys(paths).length > 1 && (
+  <details data-language-switch class="language">
+    <summary aria-label={t("language.switch", locale) + " · " + names[locale]}>
+      <svg
+        aria-hidden="true"
+        viewBox="0 0 24 24"
+        width="17"
+        height="17"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.6"
+      >
+        <circle cx="12" cy="12" r="10" />
+        <ellipse cx="12" cy="12" rx="4.4" ry="10" />
+        <path d="M2 12h20" />
+      </svg>
+      <span lang={tags[locale]}>{names[locale]}</span>
+      <svg width="10" height="6" aria-hidden="true" viewBox="0 0 10 6">
+        <path d="m1 1 4 4 4-4" stroke="currentColor" fill="none" />
+      </svg>
+    </summary>
+    <nav aria-label={t("language.switch", locale)}>
+      {locales.map((code) => (
+        <a
+          lang={tags[code]}
+          dir={code === "ar" ? "rtl" : "ltr"}
+          href={paths[code] ?? paths.en}
+          hreflang={paths[code] ? tags[code] : "en"}
+          aria-current={locale === code ? "page" : undefined}
+        >
+          {names[code]}
+          {!paths[code] && " (English)"}
+        </a>
+      ))}
+    </nav>
+  </details>
 )}
-
+<style>
+  .language {
+    position: relative;
+    font-size: 0.86rem;
+    font-weight: 600;
+  }
+  .language summary {
+    display: flex;
+    gap: 6px;
+    align-items: center;
+    min-height: 44px;
+    white-space: nowrap;
+  }
+  .language nav {
+    position: absolute;
+    inset-inline-end: 0;
+    top: 100%;
+    background: var(--color-cream);
+    border: 1px solid var(--color-line);
+    padding: 6px;
+    border-radius: 10px;
+    z-index: 5;
+    min-width: 185px;
+    box-shadow: 0 12px 30px #36291f1c;
+    max-height: 65dvh;
+    overflow: auto;
+  }
+  .language nav a {
+    display: block;
+    padding: 10px 14px;
+    border-radius: 5px;
+  }
+  .language nav a:hover,
+  .language nav a[aria-current] {
+    background: var(--color-paper);
+    color: var(--color-copper-dark);
+  }
+  @media (max-width: 1270px) {
+    .language nav {
+      position: static;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      box-shadow: none;
+    }
+  }
+</style>
 <script>
-  // 保留初始地址及页面内后续变化的查询参数、FAQ 锚点。
   const links = document.querySelectorAll<HTMLAnchorElement>(
     "[data-language-switch] a",
   );
@@ -59,16 +99,12 @@ const hasTranslation = paths
     for (const link of links) {
       const url = new URL(link.href);
       url.search = location.search;
-      // 博客两种正文的目录 ID 不同，切换语言时回到文章顶部。
-      url.hash = /\/(?:zh\/)?blog\//.test(location.pathname)
-        ? ""
-        : location.hash;
+      url.hash = /\/blog\//.test(location.pathname) ? "" : location.hash;
       link.href = url.href;
     }
   }
   syncLanguageLinks();
   window.addEventListener("hashchange", syncLanguageLinks);
   window.addEventListener("popstate", syncLanguageLinks);
-  // pushState 不会触发 popstate；点击时再同步一次，保留最新的 query。
   links.forEach((link) => link.addEventListener("click", syncLanguageLinks));
 </script>

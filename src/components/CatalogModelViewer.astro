@@ -1,5 +1,5 @@
 ---
-import { t, type Locale } from "../i18n/utils";
+import { t, type Locale, localized } from "../i18n/utils";
 import {
   catalogChoices,
   reviewBuild,
@@ -61,7 +61,7 @@ const pending = reviewBuild(process.env)
         ? JSON.stringify(
             pending.map((v) => ({
               id: v.id,
-              label: v.label[locale] || v.label.en,
+              label: localized(v.label, locale),
               note: sizeNote(v),
               url: v.url,
             })),
@@ -90,7 +90,7 @@ const pending = reviewBuild(process.env)
         >
           {available.map((v) => (
             <option value={v.url} data-size-note={sizeNote(v)}>
-              {v.label[locale] || v.label.en}
+              {localized(v.label, locale)}
             </option>
           ))}
         </select>

@@ -124,7 +124,17 @@ function fields(doc: FactoryDocument) {
                           value && (
                             <div>
                               <dt>{label}</dt>
-                              <dd>{value}</dd>
+                              <dd>
+                                <bdi
+                                  dir={
+                                    /^[A-Z0-9粤]/.test(String(value))
+                                      ? "ltr"
+                                      : "auto"
+                                  }
+                                >
+                                  {value}
+                                </bdi>
+                              </dd>
                             </div>
                           ),
                       )}

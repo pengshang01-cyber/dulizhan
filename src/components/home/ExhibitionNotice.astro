@@ -1,5 +1,5 @@
 ---
-import { t, type Locale } from "../../i18n/utils";
+import { t, type Locale, localized } from "../../i18n/utils";
 import {
   exhibitionDates,
   exhibitionPath,
@@ -21,12 +21,12 @@ const { locale, event } = Astro.props;
     </p>
     <h3 data-factory-enter="0">
       <a href={localePath(exhibitionPath(event), locale)}>
-        {event.name[locale]}
+        {localized(event.name, locale)}
       </a>
     </h3>
     <p data-factory-enter="110">
       <time datetime={event.startDate}>{exhibitionDates(event, locale)}</time> ·{" "}
-      {event.city[locale]} · {event.venue[locale]}
+      {localized(event.city, locale)} · {localized(event.venue, locale)}
     </p>
     <strong data-factory-enter="110">
       {t("m54.booth", locale, { hall: event.hall, booth: event.booth })}

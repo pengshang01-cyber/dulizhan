@@ -1,3 +1,4 @@
+import { isMarket } from "../i18n/locales";
 import { site, type SiteConfig } from "../config/site";
 import { confirmedLocalized, t, type Locale } from "../i18n/utils";
 import { localePath, unlocalizedPath } from "../i18n/routing";
@@ -8,8 +9,8 @@ export { confirmedText, configuredOrigin };
 
 export function permanentlyNoindex(path: string) {
   if (path.startsWith("/factory-models/")) return true;
-  return /^\/(?:zh\/)?(?:inquiry|thank-you|styleguide|quality|customize\/5039|404(?:\.html)?)\/?$/.test(
-    path,
+  return /^\/(?:inquiry|thank-you|styleguide|quality|customize\/5039|404(?:\.html)?)\/?$/.test(
+    unlocalizedPath(path),
   );
 }
 
@@ -40,13 +41,19 @@ export function staticPageMeta(path: string, locale: Locale) {
 
 export function productMeta(data: ProductData, locale: Locale) {
   const name = confirmedLocalized(data.title, locale) ?? data.slug;
+  const description =
+    confirmedLocalized(data.seoDescription, locale) ||
+    t("seo.product.description", locale, { name });
+  // 部分英文搜索描述与正文共用整段介绍。只在完整首句能独立概括时缩短搜索摘要。
+  const first = description.match(/^.{30,153}?[.!?。](?=\s)/u)?.[0];
   return {
     title:
       confirmedLocalized(data.seoTitle, locale) ||
       t("seo.product.title", locale, { name }),
     description:
-      confirmedLocalized(data.seoDescription, locale) ||
-      t("seo.product.description", locale, { name }),
+      isMarket(locale) && description.length > 155 && first
+        ? first
+        : description,
   };
 }
 

@@ -1,0 +1,7 @@
+---
+import ThankYouPage from "../../components/pages/ThankYouPage.astro";
+import { marketPaths } from "../../lib/bilingual-routes";
+export const getStaticPaths = marketPaths;
+---
+
+<ThankYouPage locale={Astro.props.locale} />
