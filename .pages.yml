@@ -44,6 +44,192 @@ settings:
   content:
     merge: true
 content:
+  - name: copy-es
+    label: 翻译 · 西班牙语
+    type: file
+    path: src/i18n/markets/es.json
+    fields:
+      - name: entries
+        label: 文字对照
+        description: 搜索原文，只修改译文，保留原文、编号和数字。
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{fields.zh} · {fields.en}"
+        type: object
+        fields:
+          - name: id
+            type: string
+            label: 界面文字编号
+            description: 有编号的行请保持不变。
+          - name: en
+            type: text
+            label: 英文原文
+            description: 用来对照和定位，请勿修改。
+          - name: zh
+            type: text
+            label: 中文对照
+            description: 查看原意，请勿修改。
+          - name: text
+            type: text
+            label: 西班牙语译文
+            required: true
+            description: 保留数字、型号、单位和花括号里的代号。
+  - name: copy-fr
+    label: 翻译 · 法语
+    type: file
+    path: src/i18n/markets/fr.json
+    fields:
+      - name: entries
+        label: 文字对照
+        description: 搜索原文，只修改译文，保留原文、编号和数字。
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{fields.zh} · {fields.en}"
+        type: object
+        fields:
+          - name: id
+            type: string
+            label: 界面文字编号
+            description: 有编号的行请保持不变。
+          - name: en
+            type: text
+            label: 英文原文
+            description: 用来对照和定位，请勿修改。
+          - name: zh
+            type: text
+            label: 中文对照
+            description: 查看原意，请勿修改。
+          - name: text
+            type: text
+            label: 法语译文
+            required: true
+            description: 保留数字、型号、单位和花括号里的代号。
+  - name: copy-de
+    label: 翻译 · 德语
+    type: file
+    path: src/i18n/markets/de.json
+    fields:
+      - name: entries
+        label: 文字对照
+        description: 搜索原文，只修改译文，保留原文、编号和数字。
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{fields.zh} · {fields.en}"
+        type: object
+        fields:
+          - name: id
+            type: string
+            label: 界面文字编号
+            description: 有编号的行请保持不变。
+          - name: en
+            type: text
+            label: 英文原文
+            description: 用来对照和定位，请勿修改。
+          - name: zh
+            type: text
+            label: 中文对照
+            description: 查看原意，请勿修改。
+          - name: text
+            type: text
+            label: 德语译文
+            required: true
+            description: 保留数字、型号、单位和花括号里的代号。
+  - name: copy-pt
+    label: 翻译 · 葡萄牙语（巴西）
+    type: file
+    path: src/i18n/markets/pt.json
+    fields:
+      - name: entries
+        label: 文字对照
+        description: 搜索原文，只修改译文，保留原文、编号和数字。
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{fields.zh} · {fields.en}"
+        type: object
+        fields:
+          - name: id
+            type: string
+            label: 界面文字编号
+            description: 有编号的行请保持不变。
+          - name: en
+            type: text
+            label: 英文原文
+            description: 用来对照和定位，请勿修改。
+          - name: zh
+            type: text
+            label: 中文对照
+            description: 查看原意，请勿修改。
+          - name: text
+            type: text
+            label: 葡萄牙语（巴西）译文
+            required: true
+            description: 保留数字、型号、单位和花括号里的代号。
+  - name: copy-ru
+    label: 翻译 · 俄语
+    type: file
+    path: src/i18n/markets/ru.json
+    fields:
+      - name: entries
+        label: 文字对照
+        description: 搜索原文，只修改译文，保留原文、编号和数字。
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{fields.zh} · {fields.en}"
+        type: object
+        fields:
+          - name: id
+            type: string
+            label: 界面文字编号
+            description: 有编号的行请保持不变。
+          - name: en
+            type: text
+            label: 英文原文
+            description: 用来对照和定位，请勿修改。
+          - name: zh
+            type: text
+            label: 中文对照
+            description: 查看原意，请勿修改。
+          - name: text
+            type: text
+            label: 俄语译文
+            required: true
+            description: 保留数字、型号、单位和花括号里的代号。
+  - name: copy-ar
+    label: 翻译 · 阿拉伯语
+    type: file
+    path: src/i18n/markets/ar.json
+    fields:
+      - name: entries
+        label: 文字对照
+        description: 搜索原文，只修改译文，保留原文、编号和数字。
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{fields.zh} · {fields.en}"
+        type: object
+        fields:
+          - name: id
+            type: string
+            label: 界面文字编号
+            description: 有编号的行请保持不变。
+          - name: en
+            type: text
+            label: 英文原文
+            description: 用来对照和定位，请勿修改。
+          - name: zh
+            type: text
+            label: 中文对照
+            description: 查看原意，请勿修改。
+          - name: text
+            type: text
+            label: 阿拉伯语译文
+            required: true
+            description: 保留数字、型号、单位和花括号里的代号。
   - name: print-side-5039
     label: 5039 圆纸片印刷设置
     type: file
