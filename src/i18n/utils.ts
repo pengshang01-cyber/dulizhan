@@ -58,8 +58,17 @@ export function t(
 }
 export function pageMessages(locale: Locale, path: string) {
   const prefixes = ["cookie."];
-  if (["/contact/", "/inquiry/"].includes(path))
-    prefixes.push("form.", "inquiry.", "customizer.designAttached");
+  // 产品页底部也有独立询盘表单，选中产品、验证和错误提示均在浏览器更新。
+  const hasForm =
+    path === "/contact/" || /^\/products\/[^/]+\/[^/]+\/?$/.test(path);
+  if (hasForm)
+    prefixes.push(
+      "form.",
+      "inquiry.toDiscuss",
+      "inquiry.quantityPcs",
+      "customizer.designAttached",
+    );
+  if (path === "/inquiry/") prefixes.push("inquiry.");
   if (
     path.startsWith("/customize/") ||
     /\/products\/[^/]+\/pet-coated-(round-rolled-rim-baking|rectangular-rolled-rim|square-rolled-rim)-cups\//.test(

@@ -27,6 +27,8 @@ function extract(file: string) {
     links: string[] = [],
     json: string[] = [],
     alts = new Map<string, string>();
+  const required = new Set<string>();
+  let messages: Record<string, string> = {};
   let index = true,
     lang = "",
     dir = "";
@@ -38,6 +40,28 @@ function extract(file: string) {
     }
     if ("tagName" in n) {
       const a = Object.fromEntries(n.attrs.map((v) => [v.name, v.value]));
+      if ("data-inquiry-form" in a) {
+        for (const key of [
+          "form.selectedProduct",
+          "form.verifyReady",
+          "form.verifyError",
+          "form.error.validation_error",
+          "form.submit",
+          "form.success",
+          "inquiry.toDiscuss",
+          "inquiry.quantityPcs",
+          "customizer.designAttached",
+        ])
+          required.add(key);
+      }
+      if ("data-inquiry-items" in a) required.add("inquiry.quantityError");
+      if ("data-sheet" in a && "data-papers" in a)
+        required.add("customizer.choose");
+      if (n.tagName === "script" && a.id === "page-messages") {
+        messages = JSON.parse(
+          n.childNodes.map((v) => ("value" in v ? v.value : "")).join(""),
+        );
+      }
       if (n.tagName === "html") {
         lang = a.lang;
         dir = a.dir;
@@ -72,6 +96,9 @@ function extract(file: string) {
     if ("childNodes" in n) n.childNodes.forEach(visit);
   }
   visit(parse(read(file), { scriptingEnabled: false }));
+  for (const key of required)
+    if (!messages[key]?.trim())
+      issues.push(canonicalName(file) + " 缺少表单或交互提示 " + key);
   const all = [...text, ...attrs, ...json]
     .join("\n")
     .replace(/[\u2066\u2069]/g, "");

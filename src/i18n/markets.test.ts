@@ -7,7 +7,7 @@ import {
 } from "../../scripts/i18n/validate";
 import { locales, markets } from "./locales";
 import { localePath, localeFromPath } from "./routing";
-import { confirmedLocalized, t } from "./utils";
+import { confirmedLocalized, t, pageMessages } from "./utils";
 import { blogHref } from "../lib/blog-rules";
 
 describe("published translations", () => {
@@ -59,6 +59,31 @@ describe("published translations", () => {
       );
       expect(blogHref("post", locale)).toBe("/blog/post/");
       expect(t("customizer.page", locale, { n: 4 })).toContain("4");
+    },
+  );
+  it.each(locales)(
+    "includes interactive prompts on each inquiry route in %s",
+    (locale) => {
+      for (const path of [
+        "/contact/",
+        "/products/pet-coated-baking-cups/pet-coated-round-cups/",
+        "/products/rolled-rim-baking-cups/pet-coated-square-rolled-rim-cups/",
+      ]) {
+        const messages = pageMessages(locale, path);
+        for (const key of [
+          "form.selectedProduct",
+          "form.verifyReady",
+          "form.error.network",
+          "form.success",
+          "customizer.designAttached",
+          "inquiry.toDiscuss",
+        ])
+          expect(messages[key]).toBe(t(key, locale));
+      }
+      expect(pageMessages(locale, "/inquiry/")["inquiry.countMany"]).toBe(
+        t("inquiry.countMany", locale),
+      );
+      expect(pageMessages(locale, "/")["form.submit"]).toBeUndefined();
     },
   );
   it.each(locales)("preserves the selected item on %s pages", (locale) => {
