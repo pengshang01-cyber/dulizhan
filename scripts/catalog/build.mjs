@@ -10,6 +10,7 @@ import PDFDocument from "pdfkit";
 import makeQR from "qrcode-generator";
 import sharp from "sharp";
 import { loadCatalog } from "./data.ts";
+import { wordmarkFrame } from "../../src/lib/site-logo.ts";
 
 const require = createRequire(import.meta.url);
 const output = fileURLToPath(new URL("../../public/catalog/", import.meta.url));
@@ -158,7 +159,13 @@ async function createCatalog(locale, target) {
   if (catalog.logoPath) {
     const logo = await sharp(catalog.logoPath)
       .rotate()
-      .resize({ width: 360, height: 155, fit: "inside" })
+      .resize(
+        wordmarkFrame(locale, catalog.logoPath) ?? {
+          width: 360,
+          height: 155,
+          fit: "inside",
+        },
+      )
       .png()
       .toBuffer();
     doc.image(logo, margin, 35, {

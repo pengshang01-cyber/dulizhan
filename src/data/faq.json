@@ -242,12 +242,12 @@
   {
     "topic": "Quality & Safety",
     "q": {
-      "en": "Where can I view certificates and sample test reports?",
+      "en": "Where can I view certificates and test reports for submitted samples?",
       "zh": "在哪里可以查看证书和送检样品的检测报告？"
     },
     "a": {
-      "en": "Our About page lists current certifications and the production license separately from test reports. Each result applies only to the sample submitted for that report.\n\n{{site.sampleReports}}",
-      "zh": "请打开“关于我们”页，分别查看工厂的有效证件和样品检测报告。每份报告的结论仅适用于所列的送检样品。\n\n{{site.sampleReports}}"
+      "en": "On our About page, current certificates and the production license are listed separately from the test reports for submitted samples. Each result applies only to the sample identified in the corresponding report.\n\n{{site.sampleReports}}",
+      "zh": "请打开“关于我们”页，分别查看工厂的有效证书、生产许可证和送检样品的检测报告。每份报告的结论仅适用于该报告所列的送检样品。\n\n{{site.sampleReports}}"
     },
     "featured": false
   }

@@ -5010,9 +5010,9 @@
     },
     {
       "id": "documents.title",
-      "en": "Certificates, license & test reports",
-      "zh": "体系认证、生产许可与检测报告",
-      "text": "Certificats, licence et rapports d’essais"
+      "en": "Certificates, production license and test reports for submitted samples",
+      "zh": "体系认证、生产许可与送检样品的检测报告",
+      "text": "Certificats, licence de production et rapports d’essais sur les échantillons soumis"
     },
     {
       "id": "documents.summary",
@@ -5034,15 +5034,15 @@
     },
     {
       "id": "documents.reports",
-      "en": "Test reports",
-      "zh": "检测报告",
-      "text": "Rapports d’essais"
+      "en": "Test reports for submitted samples",
+      "zh": "送检样品的检测报告",
+      "text": "Rapports d’essais sur les échantillons soumis"
     },
     {
       "id": "documents.disclaimer",
-      "en": "Each result applies only to the sample submitted for that report.",
+      "en": "Each result applies only to the sample identified in the corresponding report.",
       "zh": "每份报告的结论仅适用于该报告所列的送检样品。",
-      "text": "Chaque résultat ne concerne que l’échantillon soumis pour le rapport correspondant."
+      "text": "Chaque résultat concerne uniquement l’échantillon indiqué dans le rapport correspondant."
     },
     {
       "id": "documents.contact",
@@ -5166,9 +5166,9 @@
     },
     {
       "id": "documents.related",
-      "en": "Related sample test reports",
-      "zh": "相关样品检测报告",
-      "text": "Rapports d’essais des échantillons concernés"
+      "en": "Related test reports for submitted samples",
+      "zh": "相关送检样品的检测报告",
+      "text": "Rapports d’essais sur les échantillons soumis au laboratoire"
     },
     {
       "id": "documents.viewCerts",
@@ -13860,14 +13860,14 @@
       "text": "Nous utilisons du papier de qualité alimentaire pour nos gobelets en papier. Envoyez-nous le nom du produit, la nourriture qu'il contiendra et votre marché de destination. Nous vérifierons le matériel de ce modèle et les documents que nous pouvons partager pour votre examen."
     },
     {
-      "en": "Where can I view certificates and sample test reports?",
+      "en": "Where can I view certificates and test reports for submitted samples?",
       "zh": "在哪里可以查看证书和送检样品的检测报告？",
-      "text": "Où puis-je afficher des certificats et des exemples de rapports de test?"
+      "text": "Où puis-je consulter les certificats et les rapports d’essais sur les échantillons soumis ?"
     },
     {
-      "en": "Our About page lists current certifications and the production license separately from test reports. Each result applies only to the sample submitted for that report.\n\n{{site.sampleReports}}",
-      "zh": "请打开“关于我们”页，分别查看工厂的有效证件和样品检测报告。每份报告的结论仅适用于所列的送检样品。\n\n{{site.sampleReports}}",
-      "text": "La page « À propos » distingue les certifications et la licence de production en cours de validité des rapports d’essais. Chaque résultat concerne uniquement l’échantillon soumis pour le rapport en question.\n\n{{site.sampleReports}}"
+      "en": "On our About page, current certificates and the production license are listed separately from the test reports for submitted samples. Each result applies only to the sample identified in the corresponding report.\n\n{{site.sampleReports}}",
+      "zh": "请打开“关于我们”页，分别查看工厂的有效证书、生产许可证和送检样品的检测报告。每份报告的结论仅适用于该报告所列的送检样品。\n\n{{site.sampleReports}}",
+      "text": "La page « À propos » présente les certificats et la licence de production en cours de validité. Les rapports d’essais sur les échantillons soumis figurent dans une section distincte. Chaque résultat concerne uniquement l’échantillon indiqué dans le rapport correspondant.\n\n{{site.sampleReports}}"
     },
     {
       "en": "Foshan Junbeili Paper Products Co., Ltd.",

@@ -13,12 +13,14 @@ const productCategories = await getVisibleCategories();
 import { getWhatsAppHref, navigation, site } from "../config/site";
 import { confirmedText } from "../lib/placeholders";
 import { resolveSiteImage } from "../lib/site-images";
+import { wordmarkFrame } from "../lib/site-logo";
 import SocialLinks from "./SocialLinks.astro";
 import Container from "./Container.astro";
 
 const company = confirmedLocalized(site.companyName, locale);
 const address = confirmedLocalized(site.factoryAddress, locale);
 const logo = resolveSiteImage(site.logo);
+const wordmark = wordmarkFrame(locale, site.logo);
 const email = confirmedText(site.email);
 const phone = confirmedText(site.phone);
 const emailContact = {
@@ -65,8 +67,9 @@ const linkClass = "rounded-control hover:text-copper";
               <Image
                 src={logo}
                 alt={company ? "" : t("nav.home", locale)}
-                width={112}
-                format="png"
+                {...(wordmark ?? { width: 112 })}
+                format={wordmark ? "webp" : "png"}
+                quality={wordmark ? 94 : undefined}
                 loading="lazy"
                 class="h-12 w-auto object-contain"
                 data-footer-logo
