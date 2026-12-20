@@ -5,6 +5,7 @@ import { localeFromPath, localePath, unlocalizedPath } from "../i18n/routing";
 import { site } from "../config/site";
 import { getImage } from "astro:assets";
 import { resolveSiteImage } from "../lib/site-images";
+import { wordmarkFrame } from "../lib/site-logo";
 import { getProducts } from "../lib/products";
 import {
   configuredOrigin,
@@ -76,12 +77,18 @@ const canonicalUrl = new URL(canonical?.toString() ?? pagePath, origin).href;
 const alternate = (language: Locale) => new URL(paths[language]!, origin).href;
 const blockIndexing = !site.allowIndexing;
 const logoSource = resolveSiteImage(site.logo);
-const favicon = logoSource
-  ? await getImage({ src: logoSource, width: 48, format: "png" })
-  : undefined;
+const wordmark = wordmarkFrame(locale, site.logo);
 const logo = logoSource
-  ? await getImage({ src: logoSource, width: 256, format: "png" })
+  ? await getImage({
+      src: logoSource,
+      ...(wordmark ?? { width: 256 }),
+      format: "png",
+    })
   : undefined;
+const favicon =
+  logoSource && !wordmark
+    ? await getImage({ src: logoSource, width: 48, format: "png" })
+    : logo;
 const shareSource = resolveSiteImage(site.ogImage);
 const defaultShareImage = shareSource
   ? await getImage({

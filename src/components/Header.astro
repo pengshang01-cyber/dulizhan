@@ -6,6 +6,7 @@ import LanguageSwitch from "./LanguageSwitch.astro";
 import InquiryLink from "./InquiryLink.astro";
 import NavigationPanel from "./NavigationPanel.astro";
 import { resolveSiteImage } from "../lib/site-images";
+import { wordmarkFrame } from "../lib/site-logo";
 import { navigation, site } from "../config/site";
 import { getVisibleCategories } from "../lib/products";
 import { getBrowseGroups, browsePath } from "../lib/catalog-browse";
@@ -17,6 +18,7 @@ interface Props {
 }
 const { locale = "en", languagePaths } = Astro.props;
 const logo = resolveSiteImage(site.logo);
+const wordmark = wordmarkFrame(locale, site.logo);
 const cur = unlocalizedPath(Astro.url.pathname);
 const [categories, filters] = await Promise.all([
   getVisibleCategories(),
@@ -88,9 +90,12 @@ const items = navigation.map((item) => ({
         <Image
           src={logo}
           alt={confirmedLocalized(site.shortName, locale) ?? ""}
-          width={150}
-          widths={[96, 150, 220]}
-          sizes="100px"
+          {...(wordmark ?? {
+            width: 150,
+            widths: [96, 150, 220],
+            sizes: "100px",
+          })}
+          quality={wordmark ? 94 : undefined}
           format="webp"
           loading="eager"
           data-site-logo

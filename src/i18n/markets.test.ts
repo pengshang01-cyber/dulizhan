@@ -9,6 +9,7 @@ import { locales, markets } from "./locales";
 import { localePath, localeFromPath } from "./routing";
 import { confirmedLocalized, t, pageMessages } from "./utils";
 import { blogHref } from "../lib/blog-rules";
+import { getFaqs } from "../lib/faq";
 
 describe("published translations", () => {
   it("checks every English and Chinese source against each reviewed snapshot", () => {
@@ -49,6 +50,32 @@ describe("published translations", () => {
         )
           expect(confirmedLocalized({ en: row[2] }, locale)).toBe(row[column]);
       }
+    },
+  );
+  it.each(locales)(
+    "ties test reports to the submitted samples throughout the %s site",
+    (locale) => {
+      const [header, ...rows] = readFileSync(
+        "docs/i18n/glossary.csv",
+        "utf8",
+      ).split(/\r?\n/);
+      const term = rows
+        .find((row) => row.startsWith("检测,送检样品的检测报告,"))
+        ?.split(",")[header.split(",").indexOf(locale)];
+      const faq = getFaqs(locale).find((item) =>
+        item.link?.href.endsWith("/about/#certificates"),
+      );
+      expect(term).toBeTruthy();
+      expect(t("documents.reports", locale)).toBe(term);
+      for (const text of [
+        faq?.question,
+        faq?.answer,
+        t("documents.title", locale),
+        t("documents.related", locale),
+      ]) {
+        expect(text?.toLowerCase()).toContain(term?.toLowerCase());
+      }
+      expect(faq?.answer).toContain(t("documents.disclaimer", locale));
     },
   );
   it.each(markets)(
