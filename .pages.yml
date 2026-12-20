@@ -1834,7 +1834,7 @@ content:
             required: true
           - name: id
             label: 指标标识
-            description: 成立年份使用 founded，方便首页读取。其他指标可留空。
+            description: 成立年份用 founded，员工用 employees，设备用 machines。其他指标可留空。
             type: string
           - name: valueZh
             label: 中文数字写法
@@ -1856,6 +1856,18 @@ content:
                 description: 选填；中文留空时回退显示英文。
                 type: string
                 default: ""
+      - name: customerTypes
+        label: 客户类型（英文）
+        description: 填写已确认的客户类型，用于搜索工具读取的英文公司资料。
+        type: string
+      - name: customPrinting
+        label: 定制印刷说明（英文）
+        description: 只写已确认的服务范围，用于搜索工具读取的英文公司资料。
+        type: string
+      - name: youtubeChannelUrl
+        label: YouTube 固定频道网址
+        description: 同一个频道的完整网址，路径以 /channel/UC 开头。仅在填写 YouTube 主页后生效，不会多出一个图标。
+        type: string
       - name: youtubeVideoId
         label: YouTube 视频编号
         description: 只填视频编号，不填整个网址；TODO_ 占位或留空时隐藏视频区块。

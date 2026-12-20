@@ -1,4 +1,5 @@
 ---
+import { companyFigures } from "../../lib/company";
 import { englishNote, assetLanguage } from "../../i18n/locales";
 import { currentCertificates } from "../../lib/factory-documents";
 import {
@@ -33,7 +34,7 @@ const photo =
   resolveSiteImage(site.homeHeroImage);
 const mobile = photo && (await mobileSlide(photo));
 const posts = (await getBlogPosts(locale)).slice(0, 3);
-const founded = site.stats.find((x) => x.id === "founded")?.value;
+const { founded } = companyFigures(site);
 ---
 
 <BaseLayout

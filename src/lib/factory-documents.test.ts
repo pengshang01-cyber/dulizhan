@@ -116,6 +116,42 @@ describe("factory documents", () => {
     },
   );
 
+  it("withdraws expired llms.txt entries in Shanghai while retaining reports", async () => {
+    const text = [
+      "## Certifications & production license",
+      "",
+      ...certificates.map(
+        (d) => "- " + d.number + " · Expires " + d.validUntil,
+      ),
+      "",
+      "## Test reports for submitted samples",
+      "",
+      ...reports.map((d) => "- " + d.number),
+    ].join("\n");
+    const get = async (at: string) =>
+      (
+        await handleRequest(
+          new Request("https://junbeili.com/llms.txt"),
+          {
+            ASSETS: {
+              fetch: async () =>
+                new Response(text, {
+                  headers: { "content-type": "text/plain; charset=utf-8" },
+                }),
+            },
+          },
+          { now: () => new Date(at) },
+        )
+      ).text();
+    expect(await get("2027-03-23T15:59:59Z")).toBe(text);
+    const during = await get("2027-03-23T16:00:00Z");
+    expect(during).not.toContain("粤XK16");
+    expect(during).toContain("0203042");
+    const after = await get("2030-01-10T16:00:00Z");
+    expect(after).not.toContain("Expires");
+    expect(after).not.toContain("Certifications & production license");
+    for (const report of reports) expect(after).toContain(report.number);
+  });
   it("withdraws expired previews and leaves the sample reports alone", async () => {
     const at = "2027-03-24T00:00:00+08:00";
     expect((await visit("/_astro/doc-license.hash.webp", at)).status).toBe(410);

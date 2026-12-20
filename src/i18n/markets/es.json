@@ -14253,6 +14253,66 @@
       "en": "1 billion+",
       "zh": "10 亿+",
       "text": "1 mil millones+"
+    },
+    {
+      "en": "How can I verify who makes my baking cups?",
+      "zh": "怎样核实烘焙纸杯由哪家工厂生产？",
+      "text": "¿Cómo puedo comprobar quién fabrica mis moldes de papel para hornear?"
+    },
+    {
+      "en": "Match the legal name and factory address on the quotation to the production license. Check what the license covers and ask for a sample in the material, size and print you plan to order.",
+      "zh": "核对报价单和生产许可证上的公司全名、工厂地址，再看许可范围。按准备订购的材料、尺寸和印花索取样品。",
+      "text": "Compare la razón social y la dirección de la fábrica de la cotización con las de la licencia de producción. Revise su alcance y pida una muestra del material, tamaño y estampado que desea encargar."
+    },
+    {
+      "en": "How many printed liners or rolled-rim cups do I need to order, and how long will it take?",
+      "zh": "印花纸托和卷口杯分别多少只起订，交期多久？",
+      "text": "¿Cuántas cápsulas impresas o moldes con borde enrollado debo pedir y cuál es el plazo?"
+    },
+    {
+      "en": "Minimums are 300 000 pieces for 11 cm printed cupcake liners, 240 000 for 5039 round rolled-rim cups and 200 000 each for square and rectangular rolled-rim cups. Different colors of the same size can count together. {{site.productionLeadTime}}",
+      "zh": "11 cm 印花蛋糕纸托 30 万只起，5039 圆形卷口杯 24 万只起，正方形和长方形卷口杯各 20 万只起。同一尺寸的不同颜色可以合计。{{site.productionLeadTime}}",
+      "text": "Los mínimos son 300 000 unidades para cápsulas impresas de 11 cm, 240 000 para moldes redondos con borde enrollado 5039 y 200 000 por forma para los cuadrados y rectangulares con borde enrollado. Se pueden sumar colores del mismo tamaño. {{site.productionLeadTime}}"
+    },
+    {
+      "en": "Which packaging does a food contact test report cover?",
+      "zh": "食品接触检测报告的结论适用于哪种包装？",
+      "text": "¿A qué envases se aplican los resultados de un ensayo de contacto alimentario?"
+    },
+    {
+      "en": "Each result applies only to the sample identified in that report. Compare the submitted sample, material, test basis and conclusion with your order. A PFAS result covers only the substances tested.",
+      "zh": "结论只适用于该报告所列的送检样品。请按订单核对样品、材料、检测依据和结论。PFAS 结果只涉及实际检测的项目。",
+      "text": "Cada resultado se aplica únicamente a la muestra indicada en ese informe. Compare la muestra enviada, el material, la norma de ensayo y la conclusión con su pedido. El resultado de PFAS solo abarca las sustancias analizadas."
+    },
+    {
+      "en": "Which tulip cups are stocked, and how do I choose a size?",
+      "zh": "郁金香杯哪些有现货，尺寸怎么选？",
+      "text": "¿Qué moldes tulipán hay en existencia y cómo elijo el tamaño?"
+    },
+    {
+      "en": "Match the base to the pan, then check the tips against the lid. Greaseproof tulip cups in 40 g/m² are stocked in all listed colors. The 50 and 60 g/m² versions are made to order. Ask about availability for silicone-coated paper and rounded tips.",
+      "zh": "先按烤盘选杯底，再看尖角会不会顶盖。防油纸郁金香杯的 40 g/m² 款所列颜色均有现货，50 和 60 g/m² 款需定做。硅油纸款和圆角款请询价确认库存。",
+      "text": "Ajuste la base al molde y compruebe que las puntas no toquen la tapa. Los moldes tulipán de papel antigrasa de 40 g/m² están en existencia en todos los colores indicados. Los de 50 y 60 g/m² se hacen por encargo. Consulte la disponibilidad del papel siliconado y las puntas redondeadas."
+    },
+    {
+      "en": "Should I choose liners, rolled-rim cups or molded cups for my production line?",
+      "zh": "生产线上用纸托、卷口杯还是机制杯？",
+      "text": "¿Qué conviene usar en mi línea de producción: cápsulas, moldes con borde enrollado o moldes prensados?"
+    },
+    {
+      "en": "Use pleated liners in pan wells. Rolled-rim cups can stand directly on a baking tray. For a molded cup, check the formed shape against the portion and test how the cups separate and feed on your equipment.",
+      "zh": "烤盘有凹位时可用带褶纸托。卷口杯可以直接放烤盘上。选机制杯时按份量核对成形后的杯型，再用自己的设备试试分杯和上料。",
+      "text": "Use cápsulas plisadas en las cavidades del molde. Los moldes con borde enrollado se pueden colocar directamente en una bandeja. Para los moldes prensados, compare la forma con la porción y pruebe la separación y alimentación en su equipo."
+    },
+    {
+      "en": "How do EXW, FOB and CIF affect my import quote?",
+      "zh": "进口烘焙包装时，EXW、FOB、CIF 报价包含什么？",
+      "text": "¿Qué cambia en la cotización de importación con EXW, FOB y CIF?"
+    },
+    {
+      "en": "Under EXW you arrange collection at the named place. Under FOB the seller delivers on board at the port of shipment. CIF includes freight and insurance to the named destination port. For both port terms, risk passes on board at origin. {{site.paymentTerms}}",
+      "zh": "EXW 由买方在约定地点提货。FOB 由卖方在装运港将货装上船。CIF 含到约定目的港的运费和保险费。后两种条款下，风险都在装运港货物上船时转移。{{site.paymentTerms}}",
+      "text": "Con EXW el comprador organiza la recogida en el lugar acordado. Con FOB el vendedor entrega a bordo en el puerto de embarque. CIF incluye flete y seguro hasta el puerto de destino indicado. En ambas modalidades portuarias el riesgo pasa al comprador al embarcar en origen. {{site.paymentTerms}}"
     }
   ]
 }

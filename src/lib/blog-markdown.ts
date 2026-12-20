@@ -1,5 +1,6 @@
 import { createSatteriMarkdownProcessor } from "@astrojs/markdown-satteri";
 import { parseFragment, serialize, type DefaultTreeAdapterMap } from "parse5";
+import { buyerGuideText } from "./blog-facts";
 import { localePath } from "../i18n/routing";
 import type { Locale } from "../i18n/utils";
 import { confirmedText, hasPlaceholder } from "./placeholders";
@@ -47,7 +48,7 @@ export async function renderBlogMarkdown(
   locale: Locale,
   image: (path: string) => Promise<OptimizedBlogImage>,
 ) {
-  const result = await (await processor).render(source);
+  const result = await (await processor).render(buyerGuideText(source, locale));
   const root = parseFragment(result.code);
   const headings: { depth: number; slug: string; text: string }[] = [];
   const ids = new Map<string, string>();

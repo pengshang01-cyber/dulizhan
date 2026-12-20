@@ -1,8 +1,7 @@
 ---
-import { site, type SocialPlatform } from "../config/site";
+import { site } from "../config/site";
 import { t, type Locale } from "../i18n/utils";
-import { configuredOrigin } from "../lib/indexing";
-import { confirmedText } from "../lib/placeholders";
+import { socialAccounts } from "../lib/social-links";
 import BrandIcon from "./BrandIcon.astro";
 
 interface Props {
@@ -11,11 +10,7 @@ interface Props {
   linkClass?: string;
 }
 const { locale, class: classes, linkClass } = Astro.props;
-const platforms = Object.keys(site.socialLinks) as SocialPlatform[];
-const socials = platforms.flatMap((platform) => {
-  const href = confirmedText(site.socialLinks[platform]);
-  return href && configuredOrigin(href) ? [{ platform, href }] : [];
-});
+const socials = socialAccounts(site);
 ---
 
 {socials.length > 0 && (

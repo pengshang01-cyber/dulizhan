@@ -120,6 +120,7 @@
       }
     },
     {
+      "id": "employees",
       "value": "70+",
       "label": {
         "en": "Employees",
@@ -134,6 +135,7 @@
       }
     },
     {
+      "id": "machines",
       "value": "200+",
       "label": {
         "en": "Machines",
@@ -156,6 +158,9 @@
       }
     }
   ],
+  "customerTypes": "Food manufacturers, wholesalers, trading companies and retail chains",
+  "customPrinting": "Custom prints and logos are available on eligible products.",
+  "youtubeChannelUrl": "https://www.youtube.com/channel/UCNUhmhbMZ1C5L_MNaP9hjZw",
   "youtubeVideoId": "TODO_YOUTUBE_VIDEO_ID",
   "certificates": [
     {
@@ -312,10 +317,10 @@
     }
   ],
   "socialLinks": {
-    "youtube": "TODO_YOUTUBE_URL",
+    "youtube": "https://www.youtube.com/@junbeili",
     "tiktok": "TODO_TIKTOK_URL",
     "instagram": "TODO_INSTAGRAM_URL",
-    "facebook": "TODO_FACEBOOK_URL",
+    "facebook": "https://www.facebook.com/profile.php?id=61597435427107",
     "pinterest": "TODO_PINTEREST_URL",
     "linkedin": "TODO_LINKEDIN_URL"
   },

@@ -76,7 +76,11 @@ const linkClass = "rounded-control hover:text-copper";
               />
             </span>
           )}
-          {company && <span class="block">{company}</span>}
+          {company && (
+            <span class="block">
+              <bdi>{company}</bdi>
+            </span>
+          )}
         </a>
       )}
       {address && <p class="mt-2.5 text-sm wrap-anywhere">{address}</p>}
@@ -161,7 +165,7 @@ const linkClass = "rounded-control hover:text-copper";
     <Container class="flex flex-wrap justify-between gap-x-6 gap-y-3 py-5 text-xs">
       {company && (
         <p class="wrap-anywhere">
-          © {new Date().getUTCFullYear()} {company}
+          © {new Date().getUTCFullYear()} <bdi>{company}</bdi>
         </p>
       )}
       <a
