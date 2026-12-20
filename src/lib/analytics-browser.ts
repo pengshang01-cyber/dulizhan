@@ -1,5 +1,6 @@
 import { CONSENT_KEY, createAnalytics } from "./analytics";
-import { t } from "../i18n/utils";
+import { documentLocale } from "../i18n/locales";
+import { t } from "../i18n/browser";
 
 type AnalyticsWindow = Window & {
   dataLayer?: IArguments[];
@@ -11,7 +12,7 @@ export function initializeAnalytics() {
   if (!panel || panel.dataset.initialized) return;
   panel.dataset.initialized = "true";
   const browser = window as AnalyticsWindow;
-  const locale = document.documentElement.lang === "zh-CN" ? "zh" : "en";
+  const locale = documentLocale();
   const status = panel.querySelector<HTMLElement>("[data-cookie-status]")!;
   let loaded = false;
   let pendingScript: HTMLScriptElement | undefined;

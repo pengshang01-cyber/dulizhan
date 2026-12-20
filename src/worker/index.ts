@@ -1,3 +1,4 @@
+import { unlocalizedPath } from "../i18n/routing";
 import {
   exhibitions,
   exhibitionEnds,
@@ -178,8 +179,12 @@ export async function handleRequest(
   dependencies: InquiryDependencies = {},
 ): Promise<Response> {
   const { hostname, pathname, search } = new URL(request.url);
-  const newsAlias = /^(\/zh)?\/news(?=\/|$)/.test(pathname)
-    ? pathname.replace(/^(\/zh)?\/news/, "$1/blog").replace(/\/?$/, "/")
+  const newsAlias = /^(\/(?:zh|es|fr|de|pt|ru|ar))?\/news(?=\/|$)/.test(
+    pathname,
+  )
+    ? pathname
+        .replace(/^(\/(?:zh|es|fr|de|pt|ru|ar))?\/news/, "$1/blog")
+        .replace(/\/?$/, "/")
     : undefined;
   const mergedPath = mergedProductPath(pathname) ?? newsAlias;
   if (mergedPath || hostname === "www.junbeili.com") {
@@ -195,11 +200,9 @@ export async function handleRequest(
   }
   if (!pathname.startsWith("/api/")) {
     const now = dependencies.now?.() ?? new Date();
-    const home = ["/", "/zh/", "/index.html", "/zh/index.html"].includes(
-      pathname,
-    );
-    const documents =
-      /^\/(?:zh\/)?(?:about|quality)(?:\/(?:index\.html)?)?$/.test(pathname);
+    const bare = unlocalizedPath(pathname);
+    const home = ["/", "/index.html"].includes(bare);
+    const documents = /^\/(?:about|quality)(?:\/(?:index\.html)?)?$/.test(bare);
     if (
       pathname.startsWith("/_astro/doc-") &&
       documentDates.some(

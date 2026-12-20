@@ -143,8 +143,9 @@ interface Props {
     readInquiryCatalog,
     inquiryDisplayItem,
   } from "../../lib/inquiry-view";
-  import { t } from "../../i18n/utils";
-  const locale = document.documentElement.lang === "zh-CN" ? "zh" : "en";
+  import { documentLocale } from "../../i18n/locales";
+  import { t } from "../../i18n/browser";
+  const locale = documentLocale();
   import {
     clearItems,
     getItems,

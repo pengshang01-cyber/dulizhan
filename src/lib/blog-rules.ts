@@ -13,7 +13,7 @@ export function visibleBlogPosts<T extends BlogVisibility>(
   return posts
     .filter(
       ({ data }) =>
-        !data.draft && (locale === "en" || Boolean(data.bodyZh?.trim())),
+        !data.draft && (locale !== "zh" || Boolean(data.bodyZh?.trim())),
     )
     .sort(
       (a, b) =>
@@ -27,7 +27,7 @@ export function blogPageHref(page: number, locale: Locale) {
   return localePath(page === 1 ? "/blog/" : "/blog/page/" + page + "/", locale);
 }
 export function blogHref(slug: string, locale: Locale) {
-  return localePath("/blog/" + slug + "/", locale);
+  return localePath("/blog/" + slug + "/", locale === "zh" ? "zh" : "en");
 }
 export function pagePosts<T>(posts: T[], page: number): T[] {
   if (!Number.isInteger(page) || page < 1 || page > blogPageCount(posts.length))

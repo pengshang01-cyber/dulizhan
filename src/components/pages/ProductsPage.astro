@@ -1,4 +1,5 @@
 ---
+import { englishNote, assetLanguage } from "../../i18n/locales";
 import type { Locale } from "../../i18n/utils";
 import Breadcrumbs from "../Breadcrumbs.astro";
 import Container from "../Container.astro";
@@ -33,13 +34,14 @@ interface Props {
         description={t("products.intro", locale)}
       />
       <Button
-        href={`/catalog/junbeili-${locale}.pdf`}
+        href={`/catalog/junbeili-${assetLanguage(locale)}.pdf`}
         variant="secondary"
         class="mt-5"
         download
         data-track="catalog_download"
       >
         {t("products.catalogDownload", locale)}
+        {englishNote(locale)}
       </Button>
     </div>
     <div class="mt-8 border-y border-line py-5">

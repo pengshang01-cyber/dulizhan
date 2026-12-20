@@ -8,9 +8,10 @@ export function currentProductSlug(slug: string): string {
 }
 
 export function mergedProductPath(path: string): string | undefined {
-  const hit = /^(\/zh)?\/products\/pet-coated-baking-cups\/([^/]+)\/?$/.exec(
-    path,
-  );
+  const hit =
+    /^(\/(?:zh|es|fr|de|pt|ru|ar))?\/products\/pet-coated-baking-cups\/([^/]+)\/?$/.exec(
+      path,
+    );
   if (!hit) return;
   const slug = aliases.get(hit[2]!);
   if (slug) return `${hit[1] ?? ""}/products/pet-coated-baking-cups/${slug}/`;

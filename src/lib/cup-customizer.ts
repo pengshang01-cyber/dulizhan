@@ -1,4 +1,4 @@
-import { t, type Locale } from "../i18n/utils";
+import { t, type Locale } from "../i18n/browser";
 import {
   CUP,
   newDesign,

@@ -1,4 +1,5 @@
 ---
+import { englishNote, assetLanguage } from "../../i18n/locales";
 import { currentCertificates } from "../../lib/factory-documents";
 import {
   t,
@@ -8,6 +9,8 @@ import {
 } from "../../i18n/utils";
 import { localePath } from "../../i18n/routing";
 import BaseLayout from "../../layouts/BaseLayout.astro";
+import { mobileSlide } from "../../lib/home-slide";
+import { resolveSiteImage } from "../../lib/site-images";
 import { site } from "../../config/site";
 import { getBlogPosts } from "../../lib/blog";
 import { blogHref } from "../../lib/blog-rules";
@@ -25,6 +28,10 @@ interface Props {
   locale: Locale;
 }
 const { locale } = Astro.props;
+const photo =
+  resolveSiteImage(site.homeHeroMobileImage) ??
+  resolveSiteImage(site.homeHeroImage);
+const mobile = photo && (await mobileSlide(photo));
 const posts = (await getBlogPosts(locale)).slice(0, 3);
 const founded = site.stats.find((x) => x.id === "founded")?.value;
 ---
@@ -33,6 +40,18 @@ const founded = site.stats.find((x) => x.id === "founded")?.value;
   locale={locale}
   mobileQuoteHref={localePath("/contact/#quote", locale)}
 >
+  <Fragment slot="head">
+    {mobile && (
+      <link
+        rel="preload"
+        as="image"
+        media="(max-width: 700px)"
+        imagesrcset={mobile.srcSet.attribute}
+        imagesizes="100vw"
+        fetchpriority="high"
+      />
+    )}
+  </Fragment>
   <div class="m54">
     <FactoryCarousel locale={locale} />
     <FactoryMotion />
@@ -128,7 +147,10 @@ const founded = site.stats.find((x) => x.id === "founded")?.value;
             </span>
             <div>
               <time datetime={p.data.date}>{p.data.date}</time>
-              <h3>{confirmedLocalized(p.data.title, locale)}</h3>
+              <h3 lang={assetLanguage(locale)} dir="auto">
+                {confirmedLocalized(p.data.title, assetLanguage(locale))}
+                {englishNote(locale)}
+              </h3>
             </div>
           </a>
         ))}

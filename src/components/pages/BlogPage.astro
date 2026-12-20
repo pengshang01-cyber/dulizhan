@@ -1,4 +1,5 @@
 ---
+import { markets } from "../../i18n/locales";
 import { t, type Locale } from "../../i18n/utils";
 import { getBlogPosts } from "../../lib/blog";
 import { blogPageCount, blogPageHref, pagePosts } from "../../lib/blog-rules";
@@ -17,10 +18,13 @@ interface Props {
 const { locale = "en", page = 1 } = Astro.props;
 const posts = await getBlogPosts(locale);
 const total = blogPageCount(posts.length);
-const other = locale === "en" ? "zh" : "en";
+const other = locale === "zh" ? "en" : "zh";
 const otherTotal = blogPageCount((await getBlogPosts(other)).length);
 const languagePaths = {
   en: blogPageHref(page, "en"),
+  ...Object.fromEntries(
+    markets.map((code) => [code, blogPageHref(page, code)]),
+  ),
   ...(page <= (locale === "zh" ? total : otherTotal) && {
     zh: blogPageHref(page, "zh"),
   }),

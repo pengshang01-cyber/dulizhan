@@ -1,4 +1,5 @@
 ---
+import { locales } from "../../../i18n/locales";
 import BaseLayout from "../../../layouts/BaseLayout.astro";
 import CupCustomizer from "../../../components/CupCustomizer.astro";
 import { CUP } from "../../../lib/blank-design";
@@ -11,8 +12,8 @@ import { t, type Locale } from "../../../i18n/utils";
 export async function getStaticPaths() {
   const product = (await getProducts()).find(({ data }) => data.slug === CUP);
   if (!product) return [];
-  return (["en", "zh"] as const).map((locale) => ({
-    params: { lang: locale === "en" ? undefined : "zh" },
+  return locales.map((locale) => ({
+    params: { lang: locale === "en" ? undefined : locale },
     props: { product, locale },
   }));
 }

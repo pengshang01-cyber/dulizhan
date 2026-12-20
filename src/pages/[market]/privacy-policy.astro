@@ -1,0 +1,7 @@
+---
+import PrivacyPage from "../../components/pages/PrivacyPage.astro";
+import { marketPaths } from "../../lib/bilingual-routes";
+export const getStaticPaths = marketPaths;
+---
+
+<PrivacyPage locale={Astro.props.locale} />
