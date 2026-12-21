@@ -1,93 +1,114 @@
 ---
-import { Image } from "astro:assets";
 import { site } from "../../config/site";
+import { factoryVideo } from "../../lib/factory-video";
+import { configuredOrigin } from "../../lib/indexing";
 import { resolveSiteImage } from "../../lib/site-images";
-import type { Locale } from "../../i18n/utils";
-const { locale = "en" } = Astro.props;
-import { t } from "../../i18n/utils";
-import Container from "../Container.astro";
-import SectionHeading from "../SectionHeading.astro";
+import { t, type Locale } from "../../i18n/utils";
+import JsonLd from "../JsonLd.astro";
 
 interface Props {
-  locale?: Locale;
-  videoId: string;
+  locale: Locale;
 }
-
-const { videoId } = Astro.props;
-const thumbnail =
-  resolveSiteImage(site.factoryVideoPoster) ??
-  "https://i.ytimg.com/vi/" + videoId + "/hqdefault.jpg";
-const thumbnailProps =
-  typeof thumbnail === "string"
-    ? { src: thumbnail, width: 480, height: 360 }
-    : { src: thumbnail, width: 480, height: 360 };
-const embed =
-  "https://www.youtube-nocookie.com/embed/" + videoId + "?autoplay=1";
+const { locale } = Astro.props;
+const video = factoryVideo(site.youtubeVideoId);
+const poster = resolveSiteImage(site.factoryVideoPoster);
+const origin = configuredOrigin(site.domain);
+const description = t("video.description", locale);
+const videoData =
+  video?.details && poster && origin
+    ? {
+        "@context": "https://schema.org",
+        "@type": "VideoObject",
+        ...video.details,
+        description,
+        thumbnailUrl: new URL(poster.src, origin).href,
+        url: video.url,
+        embedUrl: video.embedUrl,
+      }
+    : undefined;
 ---
 
-<section
-  id="factory-video"
-  aria-labelledby="factory-video-title"
-  class="border-b border-line bg-paper py-14 sm:py-20"
->
-  <Container>
-    <SectionHeading
-      eyebrow={t("pages.factoryvideo.a_closer_look", locale)}
-      title={t("pages.factoryvideo.inside_the_factory", locale)}
-      id="factory-video-title"
-    />
-    <div class="relative isolate mt-7 aspect-video min-h-[200px] w-full max-w-3xl rounded-panel bg-coffee shadow-panel">
-      <button
-        type="button"
-        data-video-embed={embed}
-        data-video-title={t("video.playerTitle", locale)}
-        class="relative isolate grid size-full cursor-pointer place-items-center overflow-hidden rounded-panel text-white"
-      >
-        <Image
-          {...thumbnailProps}
-          alt=""
-          format="webp"
-          loading="lazy"
-          decoding="async"
-          class="absolute inset-0 -z-10 size-full object-cover opacity-65"
-        />
-        <span
-          class="grid size-16 place-items-center rounded-control border border-sand bg-coffee transition-colors hover:bg-coffee-2 motion-reduce:transition-none"
-          aria-hidden="true"
+{video && poster && (
+  <section
+    id="factory-video"
+    aria-labelledby="factory-video-title"
+    class="border-b border-line"
+  >
+    <JsonLd data={videoData} />
+    <div class="m54-wrap m54-section grid items-center gap-6 md:grid-cols-[minmax(0,4fr)_minmax(0,6fr)] md:gap-12">
+      <div class="max-w-md">
+        <p class="m54-kicker text-copper-dark">
+          {t("pages.factoryvideo.a_closer_look", locale)}
+        </p>
+        <h2 class="mt-4" id="factory-video-title">
+          {t("pages.factoryvideo.inside_the_factory", locale)}
+        </h2>
+        <p class="mt-4 text-ink-soft">{description}</p>
+      </div>
+      <div class="w-full max-w-[640px] justify-self-end">
+        <div class="relative isolate aspect-video rounded-panel bg-coffee shadow-panel">
+          <button
+            type="button"
+            data-video-embed={video.embedUrl + "?autoplay=1"}
+            data-video-title={t("video.playerTitle", locale)}
+            aria-label={t("pages.factoryvideo.play_factory_video", locale)}
+            class="group relative isolate grid size-full cursor-pointer place-items-center overflow-hidden rounded-panel border border-line text-white"
+          >
+            <img
+              src={poster.src}
+              width={poster.width}
+              height={poster.height}
+              alt={t("video.posterAlt", locale)}
+              loading="lazy"
+              decoding="async"
+              class="absolute inset-0 -z-10 size-full object-cover"
+            />
+            <span
+              class="absolute top-[69%] grid size-11 -translate-y-1/2 place-items-center rounded-full border border-white bg-coffee shadow-md transition-colors group-hover:bg-copper-dark motion-reduce:transition-none sm:size-14"
+              aria-hidden="true"
+            >
+              <svg viewBox="0 0 24 24" class="size-6" fill="currentColor">
+                <path d="M8 4.9v14.2a.75.75 0 0 0 1.16.63l10.65-7.1a.75.75 0 0 0 0-1.26L9.16 4.27A.75.75 0 0 0 8 4.9Z"></path>
+              </svg>
+            </span>
+          </button>
+          <script is:inline>
+            (() => {
+              const button = document.currentScript?.previousElementSibling;
+              if (
+                !(button instanceof HTMLButtonElement) ||
+                !button.dataset.videoEmbed
+              )
+                return;
+              button.addEventListener(
+                "click",
+                () => {
+                  const player = document.createElement("iframe");
+                  player.src = button.dataset.videoEmbed;
+                  player.title = button.dataset.videoTitle ?? "";
+                  player.className = "absolute inset-0 size-full rounded-panel";
+                  player.allow =
+                    "autoplay; encrypted-media; picture-in-picture";
+                  player.allowFullscreen = true;
+                  player.referrerPolicy = "strict-origin-when-cross-origin";
+                  button.replaceWith(player);
+                  player.focus();
+                },
+                { once: true },
+              );
+            })();
+          </script>
+        </div>
+        <a
+          class="mt-4 inline-flex items-center gap-2 text-sm font-bold text-copper-dark underline underline-offset-4"
+          href={video.url}
+          target="_blank"
+          rel="noopener noreferrer"
         >
-          <svg viewBox="0 0 24 24" class="size-7" fill="currentColor">
-            <path d="M8 4.9v14.2a.75.75 0 0 0 1.16.63l10.65-7.1a.75.75 0 0 0 0-1.26L9.16 4.27A.75.75 0 0 0 8 4.9Z"></path>
-          </svg>
-        </span>
-        <span class="sr-only">
-          {t("pages.factoryvideo.play_factory_video", locale)}
-        </span>
-      </button>
-      <script is:inline>
-        (() => {
-          const button = document.currentScript?.previousElementSibling;
-          if (
-            !(button instanceof HTMLButtonElement) ||
-            !button.dataset.videoEmbed
-          )
-            return;
-          button.addEventListener(
-            "click",
-            () => {
-              const player = document.createElement("iframe");
-              player.src = button.dataset.videoEmbed;
-              player.title = button.dataset.videoTitle ?? "";
-              player.className = "absolute inset-0 size-full rounded-panel";
-              player.allow = "autoplay; encrypted-media; picture-in-picture";
-              player.allowFullscreen = true;
-              player.referrerPolicy = "strict-origin-when-cross-origin";
-              button.replaceWith(player);
-              player.focus();
-            },
-            { once: true },
-          );
-        })();
-      </script>
+          {t("video.watch", locale)}
+          <span aria-hidden="true">{locale === "ar" ? "↖" : "↗"}</span>
+        </a>
+      </div>
     </div>
-  </Container>
-</section>
+  </section>
+)}

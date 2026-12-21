@@ -1705,7 +1705,7 @@ content:
                     type: string
       - name: factoryVideoPoster
         label: 工厂视频封面
-        description: 可选；建议 1280 × 720，比例 16:9。仅配置有效 YouTube 视频 ID 后显示；不上传时沿用视频自带缩略图。
+        description: 上传对应视频的封面，建议用 16∶9 的 WebP。封面和视频编号都填好才显示，点击播放才加载 YouTube。
         type: image
         options:
           media: site

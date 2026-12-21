@@ -9,10 +9,10 @@
   "published": true,
   "family": "bowls",
   "familyName": "圆碗和八角纸碗",
-  "source": "data-import/factory-materials-2026-12-21.xlsx · 产品规格 332–336 行",
+  "source": "data-import/factory-materials-2026-12-21-da36d279e66e.xlsx · 产品规格 332–336 行",
   "material": {
-    "en": "PE-coated cupstock",
-    "zh": "PE 淋膜口杯纸"
+    "en": "PE-coated paper",
+    "zh": "PE 淋膜纸"
   },
   "appearance": {
     "outside": "#ffffff",

@@ -300,17 +300,27 @@ for (const file of simplified) {
   )
     fail("淋膜纸杯使用范围错误");
 }
-// 圆形纸碗的克重与其他口杯纸产品不同。仅检查这几处，保留其他产品的原规格。
+// 纸碗和餐盒统一用 PE 淋膜纸。其他产品仍可使用口杯纸。
+const cupstock =
+  /口杯[纸紙]|cupstock|cartulina para vasos|carton pour gobelets|Becherkarton|papel-cartão para copos|картон[а]? для стаканов|ورق أكواب مقوى/iu;
 const bowlLink = "/products/paper-bowls-trays/round-paper-bowls/";
 const bowlWeight = /\b280\s*(?:g\/m²|г\/м²|غ\/م²)/u;
 for (const locale of locales) {
-  for (const path of [bowlLink, "/products/paper-bowls-trays/", "/faq/"]) {
+  for (const path of [
+    bowlLink,
+    "/products/paper-bowls-trays/octagonal-paper-bowls/",
+    "/products/paper-bowls-trays/boat-shaped-paper-trays/",
+    "/products/paper-bowls-trays/paper-barbecue-trays/",
+    "/products/paper-bowls-trays/",
+    "/faq/",
+  ]) {
     const file = localePath(path, locale).slice(1) + "index.html";
     if (!html.includes(file)) {
       issues.push("找不到 " + file);
       continue;
     }
     const text = extract(file).all;
+    if (cupstock.test(text)) issues.push(file + " 纸碗材料仍写作口杯纸");
     if (!bowlWeight.test(text) || /\b260\s*(?:g\/m²|г\/м²|غ\/م²)/u.test(text))
       issues.push(file + " 请核对圆形纸碗的克重");
   }
@@ -321,9 +331,10 @@ const bowlLine = read("llms.txt")
 if (
   !bowlLine ||
   !bowlWeight.test(bowlLine) ||
+  !bowlLine.includes("PE-coated paper") ||
   !["4", "5", "6", "7", "8"].every((size) => bowlLine.includes(size + " in"))
 )
-  issues.push("llms.txt 缺少圆形纸碗五个规格或克重");
+  issues.push("llms.txt 请核对圆形纸碗五个规格、用纸和克重");
 console.log("简繁逐页核对 " + simplified.length + " 对");
 console.log(
   "多语言逐页核对 " +

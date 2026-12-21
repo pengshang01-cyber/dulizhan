@@ -104,13 +104,14 @@ export async function factoryRows(root: string) {
       name,
       size,
       dimensions,
-      material,
+      previousMaterial,
       previousWeight,
       shape,
       ,
       stock,
       refined,
     ] = cells.map((c) => String(c ?? "").trim());
+    let material = previousMaterial;
     if (!name || !english[material!])
       throw Error("请核对材料或产品名，第 " + (i + 2) + " 行");
     let weightCell = previousWeight;
@@ -119,8 +120,9 @@ export async function factoryRows(root: string) {
       const spec = current.specs.find(
         (r) => r.name === name && r.size === size,
       );
-      if (spec?.material !== "PE 淋膜口杯纸" || spec.weight !== "280")
+      if (spec?.material !== "PE 淋膜纸" || spec.weight !== "280")
         throw Error("请核对工厂表中圆形纸碗的材料和克重：" + size);
+      material = spec.material;
       weightCell = spec.weight;
     }
     let grade: number | string | null = null,

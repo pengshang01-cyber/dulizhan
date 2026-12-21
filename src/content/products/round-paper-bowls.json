@@ -9,8 +9,8 @@
   },
   "buyerPoints": [
     {
-      "en": "Material: PE-coated cupstock, 280 g/m².",
-      "zh": "材料：PE 淋膜口杯纸，280 g/m²。"
+      "en": "Made from 280 g/m² PE-coated paper.",
+      "zh": "使用 280 g/m² 的 PE 淋膜纸。"
     },
     {
       "en": "Base diameter: 93–180 mm.",
@@ -44,8 +44,11 @@
       }
     }
   ],
-  "material": { "en": "PE-coated cupstock", "zh": "PE 淋膜口杯纸" },
-  "moq": { "en": "Please inquire", "zh": "请询价" },
+  "material": { "en": "PE-coated paper", "zh": "PE 淋膜纸" },
+  "moq": {
+    "en": "The minimum order quantity varies by size. Tell us the size and quantity you need for a quote.",
+    "zh": "起订量随尺寸不同，请告知所需尺寸和数量，我们为您报价。"
+  },
   "gsm": 280,
   "sizes": [
     {
@@ -54,7 +57,7 @@
       "heightMm": 60,
       "topDiameterMm": 110,
       "shape": "round",
-      "material": { "en": "PE-coated cupstock", "zh": "PE 淋膜口杯纸" },
+      "material": { "en": "PE-coated paper", "zh": "PE 淋膜纸" },
       "packages": [
         {
           "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
@@ -70,7 +73,7 @@
       "heightMm": 61,
       "topDiameterMm": 150,
       "shape": "round",
-      "material": { "en": "PE-coated cupstock", "zh": "PE 淋膜口杯纸" },
+      "material": { "en": "PE-coated paper", "zh": "PE 淋膜纸" },
       "packages": [
         {
           "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
@@ -86,7 +89,7 @@
       "heightMm": 65,
       "topDiameterMm": 165,
       "shape": "round",
-      "material": { "en": "PE-coated cupstock", "zh": "PE 淋膜口杯纸" },
+      "material": { "en": "PE-coated paper", "zh": "PE 淋膜纸" },
       "packages": [
         {
           "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
@@ -102,7 +105,7 @@
       "heightMm": 70,
       "topDiameterMm": 185,
       "shape": "round",
-      "material": { "en": "PE-coated cupstock", "zh": "PE 淋膜口杯纸" },
+      "material": { "en": "PE-coated paper", "zh": "PE 淋膜纸" },
       "packages": [
         {
           "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },
@@ -118,7 +121,7 @@
       "heightMm": 61,
       "topDiameterMm": 205,
       "shape": "round",
-      "material": { "en": "PE-coated cupstock", "zh": "PE 淋膜口杯纸" },
+      "material": { "en": "PE-coated paper", "zh": "PE 淋膜纸" },
       "packages": [
         {
           "packaging": { "en": "50 pcs / OPP bag", "zh": "50 只 / OPP 袋" },

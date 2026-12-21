@@ -1155,7 +1155,7 @@
   "m54.inquiryDesc": "Tell us what you pack, the size you need and the quantity. We’ll reply with options.",
   "m54.quote": "Send an inquiry",
   "m54.aboutIntro": "At our Foshan factory we make baking cups, cupcake liners and paper boxes. Choose a material and size, then review packing and printable options.",
-  "m54.inside": "Inside the factory",
+  "m54.inside": "Factory photos",
   "m54.process": "From paper to packed products",
   "m54.processPending": "Draft process. Step names await factory confirmation.",
   "m54.paper": "Paper preparation",
@@ -1176,5 +1176,10 @@
   "m54.photoPending": "Factory photo pending",
   "m54.storage": "Lead times and order minimums",
   "m54.moq": "Minimum orders depend on the product and size.",
-  "m54.summaryNews": "News and exhibitions"
+  "m54.summaryNews": "News and exhibitions",
+  "video.posterAlt": "Junbeili factory tour video cover",
+  "video.watch": "Watch on YouTube",
+  "privacy.video": "When you click play, the YouTube player loads.",
+  "video.description": "A tour of Junbeili’s factory in Foshan, China, where we make baking cups, cupcake liners and paper packaging.",
+  "products.bowlMoq": "What is the minimum order for custom bowls?"
 }

@@ -161,7 +161,8 @@
   "customerTypes": "Food manufacturers, wholesalers, trading companies and retail chains",
   "customPrinting": "Custom prints and logos are available on eligible products.",
   "youtubeChannelUrl": "https://www.youtube.com/channel/UCNUhmhbMZ1C5L_MNaP9hjZw",
-  "youtubeVideoId": "TODO_YOUTUBE_VIDEO_ID",
+  "youtubeVideoId": "UHhEucjlUIU",
+  "factoryVideoPoster": "../assets/images/site/junbeili-factory-tour.webp",
   "certificates": [
     {
       "id": "iso9001",

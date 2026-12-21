@@ -5544,9 +5544,9 @@
     },
     {
       "id": "m54.inside",
-      "en": "Inside the factory",
-      "zh": "工厂里看一看",
-      "text": "داخل المصنع"
+      "en": "Factory photos",
+      "zh": "工厂照片",
+      "text": "صور المصنع"
     },
     {
       "id": "m54.process",
@@ -13455,9 +13455,9 @@
       "text": "أوعية وصوانٍ ورقية"
     },
     {
-      "en": "Round paper bowls use 280 g/m² PE-coated cupstock. Octagonal bowls, barbecue trays and boat-shaped trays use 280 g/m² PE-coated paper.",
-      "zh": "圆形纸碗使用 280 g/m² PE 淋膜口杯纸，八角纸碗、烧烤纸盘和船形纸盒使用 280 g/m² PE 淋膜纸。",
-      "text": "نصنع الأوعية الورقية الدائرية من ورق أكواب مقوى مطلي بمادة PE بوزن 280 g/m². ونستخدم للأوعية المثمنة وصواني الشواء والصواني على شكل قارب ورقًا مطليًا بمادة PE بوزن 280 g/m²."
+      "en": "Round and octagonal paper bowls, paper barbecue trays and boat-shaped paper trays all use 280 g/m² PE-coated paper.",
+      "zh": "圆形纸碗、八角纸碗、烧烤纸盘和船形纸盒均使用 280 g/m² PE 淋膜纸。",
+      "text": "نصنع الأوعية الورقية الدائرية والمثمنة وصواني الشواء والصواني على شكل قارب من ورق مطلي بمادة PE بوزن 280 g/m²."
     },
     {
       "en": "PET-Coated Baking Cups",
@@ -14320,14 +14320,44 @@
       "text": "ما نوع الورق المستخدم في الأوعية الدائرية؟ وهل يمكن طباعة تصميمي عليها؟"
     },
     {
-      "en": "The 4, 5, 6, 7 and 8 inch bowls all use 280 g/m² PE-coated cupstock. We can print your design on the outside. Please inquire about the minimum order for custom printing.",
-      "zh": "4、5、6、7、8 英寸的圆形纸碗均用 280 g/m² PE 淋膜口杯纸，可以在外侧印您的图案。定制起订量请询价。",
-      "text": "نستخدم للأوعية بمقاسات 4 و5 و6 و7 و8 بوصات ورق أكواب مقوى مطليًا بمادة PE بوزن 280 g/m². يمكننا طباعة تصميمكم على السطح الخارجي. يرجى طلب عرض سعر لمعرفة الحد الأدنى لطلب الأوعية بالطباعة المخصصة."
+      "en": "Round bowls in all five sizes (4, 5, 6, 7 and 8 inches) use 280 g/m² PE-coated paper. We can print your design on the outside. The minimum order quantity varies by size. Tell us the size and quantity you need for a quote.",
+      "zh": "4、5、6、7、8 英寸的圆形纸碗均使用 280 g/m² PE 淋膜纸，可以在外侧印您的图案。起订量随尺寸不同，请告知所需尺寸和数量，我们为您报价。",
+      "text": "نصنع الأوعية الدائرية بمقاسات 4 و5 و6 و7 و8 بوصات من ورق مطلي بمادة PE بوزن 280 g/m². يمكننا طباعة تصميمكم على السطح الخارجي. يختلف الحد الأدنى للطلب حسب المقاس. أخبرونا بالمقاس والكمية المطلوبين لنقدّم لكم عرض سعر."
     },
     {
-      "en": "Material: PE-coated cupstock, 280 g/m².",
-      "zh": "材料：PE 淋膜口杯纸，280 g/m²。",
-      "text": "المادة: ورق أكواب مقوى مطلي بمادة PE, 280 g/m²."
+      "en": "The minimum order quantity varies by size. Tell us the size and quantity you need for a quote.",
+      "zh": "起订量随尺寸不同，请告知所需尺寸和数量，我们为您报价。",
+      "text": "يختلف الحد الأدنى للطلب حسب المقاس. أخبرونا بالمقاس والكمية المطلوبين لنقدّم لكم عرض سعر."
+    },
+    {
+      "id": "video.posterAlt",
+      "en": "Junbeili factory tour video cover",
+      "zh": "俊焙利工厂介绍视频封面",
+      "text": "صورة غلاف فيديو جولة في مصنع Junbeili"
+    },
+    {
+      "id": "video.watch",
+      "en": "Watch on YouTube",
+      "zh": "在 YouTube 上观看",
+      "text": "المشاهدة على YouTube"
+    },
+    {
+      "id": "privacy.video",
+      "en": "When you click play, the YouTube player loads.",
+      "zh": "点击播放后会加载 YouTube 的播放器。",
+      "text": "يتم تحميل مشغّل YouTube عند الضغط على زر التشغيل."
+    },
+    {
+      "id": "video.description",
+      "en": "A tour of Junbeili’s factory in Foshan, China, where we make baking cups, cupcake liners and paper packaging.",
+      "zh": "走进俊焙利位于中国佛山的工厂，了解烘焙纸杯、蛋糕纸托和纸包装的生产。",
+      "text": "جولة في مصنع Junbeili في فوشان بالصين، حيث نصنّع أكواب الخَبز وقوالب كب كيك ورقية والعبوات الورقية."
+    },
+    {
+      "id": "products.bowlMoq",
+      "en": "What is the minimum order for custom bowls?",
+      "zh": "定制纸碗的起订量是多少？",
+      "text": "ما الحد الأدنى لطلب الأوعية الورقية المطبوعة حسب الطلب؟"
     }
   ]
 }

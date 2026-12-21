@@ -5,6 +5,8 @@ import copy from "../i18n/guide-copy.json";
 import { confirmedLocalized, t } from "../i18n/utils";
 import { loadMaterials } from "../../scripts/materials/source";
 import octagonal from "../content/products/octagonal-paper-bowls.json";
+import boats from "../content/products/boat-shaped-paper-trays.json";
+import trays from "../content/products/paper-barbecue-trays.json";
 import bowls from "../content/products/round-paper-bowls.json";
 import bowlCategory from "../content/categories/paper-bowls-trays.json";
 import chart from "../content/blog/cupcake-liner-sizes-chart.json";
@@ -23,7 +25,20 @@ describe("buyer guidance", () => {
     expect(rows.map((r) => r.size)).toEqual(sizes);
     expect(bowls.sizes.map((r) => r.name.zh)).toEqual(sizes);
     expect(bowls.gsm).toBe(280);
-    expect(bowls.material.zh).toBe("PE 淋膜口杯纸");
+    expect(bowls.material.zh).toBe("PE 淋膜纸");
+    for (const item of [bowls, octagonal, trays, boats]) {
+      const source = book.specs.filter((r) => r.name === item.title.zh);
+      expect(source.length).toBeGreaterThan(0);
+      expect(source).toHaveLength(item.sizes.length);
+      expect(item.material).toEqual(bowls.material);
+      expect(item.gsm).toBe(280);
+      for (const row of source)
+        expect(row).toMatchObject({
+          material: item.material.zh,
+          weight: "280",
+        });
+      for (const size of item.sizes) expect(size.paperWeight).toBe(280);
+    }
     for (const [i, row] of rows.entries()) {
       expect(row).toMatchObject({ weight: "280", material: bowls.material.zh });
       expect(bowls.sizes[i].paperWeight).toBe(Number(row.weight));
@@ -33,17 +48,18 @@ describe("buyer guidance", () => {
   it.each(locales)(
     "keeps the paper weight in product, category and buyer answers in %s",
     (locale) => {
-      for (const item of [bowls, octagonal])
-        expect(confirmedLocalized(item.moq, locale)).toBe(
-          t("products.pleaseInquire", locale),
-        );
+      const moq = confirmedLocalized(bowls.moq, locale)!;
+      expect(moq).toBeTruthy();
+      expect(moq).not.toMatch(/\d/);
+      expect(moq).not.toBe(t("products.pleaseInquire", locale));
+      expect(moq).toBe(confirmedLocalized(octagonal.moq, locale));
       const weight = /280 g\/m²/g;
       const material = confirmedLocalized(bowls.buyerPoints[0], locale)!;
       const category = confirmedLocalized(bowlCategory.summary, locale)!;
       expect(material.match(weight)).toHaveLength(1);
-      expect(category.match(weight)).toHaveLength(2);
+      expect(category.match(weight)).toHaveLength(1);
       const answer = getFaqs(locale).find((row) => row.answer.match(weight));
-      expect(answer).toBeDefined();
+      expect(answer?.answer).toContain(moq);
       expect(answer!.answer.match(/\d+/g)).toEqual([
         "4",
         "5",
@@ -75,9 +91,7 @@ describe("buyer guidance", () => {
         }
       expect(article.split("[liner-measurements]")).toHaveLength(2);
       expect(copy[l].intro).toMatch(/outside|外侧|外側/);
-      expect(copy[l].bowl[1][1]).toMatch(
-        /contact us for a quote|请询价|請詢價/,
-      );
+      expect(copy[l].bowl[1][1]).toBe(confirmedLocalized(bowls.moq, l));
       expect(copy[l].bowl).toHaveLength(4);
       expect(copy[l].liner).toHaveLength(6);
     },

@@ -6,6 +6,7 @@ import { getBlogPosts } from "../lib/blog";
 import { blogHref } from "../lib/blog-rules";
 import { companyFigures } from "../lib/company";
 import { currentCertificates } from "../lib/factory-documents";
+import { factoryVideo } from "../lib/factory-video";
 import { socialAccounts } from "../lib/social-links";
 import { localized, traditionalText, t } from "../i18n/utils";
 import {
@@ -81,6 +82,11 @@ export const GET: APIRoute = async () => {
       ...(alias ? [link(label + " (channel URL)", alias)] : []),
     ];
   });
+  const tour = factoryVideo(site.youtubeVideoId);
+  if (tour)
+    profiles.push(
+      link(tour.details?.name ?? t("video.playerTitle", "en"), tour.url),
+    );
   const articles = (await getBlogPosts("en")).map(
     ({ id, data }) =>
       link(data.title.en, blogHref(id, "en")) +
@@ -201,6 +207,7 @@ export const GET: APIRoute = async () => {
             " · " +
             bowls.gsm +
             " g/m²",
+          ...(typeof bowls.moq?.en === "string" ? [inline(bowls.moq.en)] : []),
         ]
       : []),
     ...(technicalLinks.length

@@ -5544,9 +5544,9 @@
     },
     {
       "id": "m54.inside",
-      "en": "Inside the factory",
-      "zh": "工厂里看一看",
-      "text": "Dentro da fábrica"
+      "en": "Factory photos",
+      "zh": "工厂照片",
+      "text": "Fotos da fábrica"
     },
     {
       "id": "m54.process",
@@ -13455,9 +13455,9 @@
       "text": "Tigelas e bandejas de papel"
     },
     {
-      "en": "Round paper bowls use 280 g/m² PE-coated cupstock. Octagonal bowls, barbecue trays and boat-shaped trays use 280 g/m² PE-coated paper.",
-      "zh": "圆形纸碗使用 280 g/m² PE 淋膜口杯纸，八角纸碗、烧烤纸盘和船形纸盒使用 280 g/m² PE 淋膜纸。",
-      "text": "As tigelas redondas de papel são feitas de papel-cartão para copos revestido com PE de 280 g/m². As tigelas octogonais, as bandejas para churrasco e as bandejas em forma de barca são feitas de papel revestido com PE de 280 g/m²."
+      "en": "Round and octagonal paper bowls, paper barbecue trays and boat-shaped paper trays all use 280 g/m² PE-coated paper.",
+      "zh": "圆形纸碗、八角纸碗、烧烤纸盘和船形纸盒均使用 280 g/m² PE 淋膜纸。",
+      "text": "As tigelas de papel redondas e octogonais, as bandejas de papel para churrasco e as bandejas de papel em forma de barca são feitas de papel revestido com PE de 280 g/m²."
     },
     {
       "en": "PET-Coated Baking Cups",
@@ -14320,14 +14320,44 @@
       "text": "Qual é o material das tigelas redondas de papel? Posso personalizá-las com a minha arte?"
     },
     {
-      "en": "The 4, 5, 6, 7 and 8 inch bowls all use 280 g/m² PE-coated cupstock. We can print your design on the outside. Please inquire about the minimum order for custom printing.",
-      "zh": "4、5、6、7、8 英寸的圆形纸碗均用 280 g/m² PE 淋膜口杯纸，可以在外侧印您的图案。定制起订量请询价。",
-      "text": "As tigelas de 4, 5, 6, 7 e 8 polegadas são feitas de papel-cartão para copos revestido com PE de 280 g/m². Podemos imprimir sua arte na parte externa. Solicite uma cotação para saber a quantidade mínima do pedido com impressão personalizada."
+      "en": "Round bowls in all five sizes (4, 5, 6, 7 and 8 inches) use 280 g/m² PE-coated paper. We can print your design on the outside. The minimum order quantity varies by size. Tell us the size and quantity you need for a quote.",
+      "zh": "4、5、6、7、8 英寸的圆形纸碗均使用 280 g/m² PE 淋膜纸，可以在外侧印您的图案。起订量随尺寸不同，请告知所需尺寸和数量，我们为您报价。",
+      "text": "As tigelas redondas de 4, 5, 6, 7 e 8 polegadas são feitas de papel revestido com PE de 280 g/m². Podemos imprimir sua arte na parte externa. A quantidade mínima do pedido varia conforme o tamanho. Informe o tamanho e a quantidade de que precisa para receber uma cotação."
     },
     {
-      "en": "Material: PE-coated cupstock, 280 g/m².",
-      "zh": "材料：PE 淋膜口杯纸，280 g/m²。",
-      "text": "Material: Papel-cartão para copos revestido com PE, 280 g/m²."
+      "en": "The minimum order quantity varies by size. Tell us the size and quantity you need for a quote.",
+      "zh": "起订量随尺寸不同，请告知所需尺寸和数量，我们为您报价。",
+      "text": "A quantidade mínima do pedido varia conforme o tamanho. Informe o tamanho e a quantidade de que precisa para receber uma cotação."
+    },
+    {
+      "id": "video.posterAlt",
+      "en": "Junbeili factory tour video cover",
+      "zh": "俊焙利工厂介绍视频封面",
+      "text": "Capa do vídeo de apresentação da fábrica da Junbeili"
+    },
+    {
+      "id": "video.watch",
+      "en": "Watch on YouTube",
+      "zh": "在 YouTube 上观看",
+      "text": "Assistir no YouTube"
+    },
+    {
+      "id": "privacy.video",
+      "en": "When you click play, the YouTube player loads.",
+      "zh": "点击播放后会加载 YouTube 的播放器。",
+      "text": "O player do YouTube é carregado quando você clica em reproduzir."
+    },
+    {
+      "id": "video.description",
+      "en": "A tour of Junbeili’s factory in Foshan, China, where we make baking cups, cupcake liners and paper packaging.",
+      "zh": "走进俊焙利位于中国佛山的工厂，了解烘焙纸杯、蛋糕纸托和纸包装的生产。",
+      "text": "Conheça a fábrica da Junbeili em Foshan, na China, onde produzimos formas para assar, forminhas para cupcake e embalagens de papel."
+    },
+    {
+      "id": "products.bowlMoq",
+      "en": "What is the minimum order for custom bowls?",
+      "zh": "定制纸碗的起订量是多少？",
+      "text": "Qual é a quantidade mínima do pedido de tigelas de papel personalizadas?"
     }
   ]
 }
