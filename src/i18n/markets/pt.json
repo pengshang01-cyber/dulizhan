@@ -13455,9 +13455,9 @@
       "text": "Tigelas e bandejas de papel"
     },
     {
-      "en": "Round and octagonal paper bowls, boat trays and barbecue trays for food service.",
-      "zh": "餐饮用圆形与八角纸碗、船形纸盒及烧烤纸盘。",
-      "text": "Tigelas de papel redondas e octogonais, barcas e bandejas para churrasco destinadas ao serviço de alimentação."
+      "en": "Round paper bowls use 280 g/m² PE-coated cupstock. Octagonal bowls, barbecue trays and boat-shaped trays use 280 g/m² PE-coated paper.",
+      "zh": "圆形纸碗使用 280 g/m² PE 淋膜口杯纸，八角纸碗、烧烤纸盘和船形纸盒使用 280 g/m² PE 淋膜纸。",
+      "text": "As tigelas redondas de papel são feitas de papel-cartão para copos revestido com PE de 280 g/m². As tigelas octogonais, as bandejas para churrasco e as bandejas em forma de barca são feitas de papel revestido com PE de 280 g/m²."
     },
     {
       "en": "PET-Coated Baking Cups",
@@ -14313,6 +14313,21 @@
       "en": "Under EXW you arrange collection at the named place. Under FOB the seller delivers on board at the port of shipment. CIF includes freight and insurance to the named destination port. For both port terms, risk passes on board at origin. {{site.paymentTerms}}",
       "zh": "EXW 由买方在约定地点提货。FOB 由卖方在装运港将货装上船。CIF 含到约定目的港的运费和保险费。后两种条款下，风险都在装运港货物上船时转移。{{site.paymentTerms}}",
       "text": "Em EXW você organiza a coleta no local combinado. Em FOB o vendedor entrega a bordo no porto de embarque. CIF inclui frete e seguro até o porto de destino indicado. Nos dois termos portuários, o risco é transferido a bordo na origem. {{site.paymentTerms}}"
+    },
+    {
+      "en": "What paper do you use for round bowls? Can you print my design?",
+      "zh": "圆形纸碗用什么纸？可以印我的图案吗？",
+      "text": "Qual é o material das tigelas redondas de papel? Posso personalizá-las com a minha arte?"
+    },
+    {
+      "en": "The 4, 5, 6, 7 and 8 inch bowls all use 280 g/m² PE-coated cupstock. We can print your design on the outside. Please inquire about the minimum order for custom printing.",
+      "zh": "4、5、6、7、8 英寸的圆形纸碗均用 280 g/m² PE 淋膜口杯纸，可以在外侧印您的图案。定制起订量请询价。",
+      "text": "As tigelas de 4, 5, 6, 7 e 8 polegadas são feitas de papel-cartão para copos revestido com PE de 280 g/m². Podemos imprimir sua arte na parte externa. Solicite uma cotação para saber a quantidade mínima do pedido com impressão personalizada."
+    },
+    {
+      "en": "Material: PE-coated cupstock, 280 g/m².",
+      "zh": "材料：PE 淋膜口杯纸，280 g/m²。",
+      "text": "Material: Papel-cartão para copos revestido com PE, 280 g/m²."
     }
   ]
 }

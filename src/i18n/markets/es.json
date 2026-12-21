@@ -13455,9 +13455,9 @@
       "text": "Tazones y bandejas de papel"
     },
     {
-      "en": "Round and octagonal paper bowls, boat trays and barbecue trays for food service.",
-      "zh": "餐饮用圆形与八角纸碗、船形纸盒及烧烤纸盘。",
-      "text": "Cuencos de papel redondos y octogonales, bandejas tipo barca y bandejas para barbacoa para el servicio de alimentos."
+      "en": "Round paper bowls use 280 g/m² PE-coated cupstock. Octagonal bowls, barbecue trays and boat-shaped trays use 280 g/m² PE-coated paper.",
+      "zh": "圆形纸碗使用 280 g/m² PE 淋膜口杯纸，八角纸碗、烧烤纸盘和船形纸盒使用 280 g/m² PE 淋膜纸。",
+      "text": "Los tazones redondos de papel se fabrican con cartulina para vasos recubierta de PE de 280 g/m². Los tazones octogonales, las bandejas para barbacoa y las bandejas tipo barca se fabrican con papel recubierto de PE de 280 g/m²."
     },
     {
       "en": "PET-Coated Baking Cups",
@@ -14313,6 +14313,21 @@
       "en": "Under EXW you arrange collection at the named place. Under FOB the seller delivers on board at the port of shipment. CIF includes freight and insurance to the named destination port. For both port terms, risk passes on board at origin. {{site.paymentTerms}}",
       "zh": "EXW 由买方在约定地点提货。FOB 由卖方在装运港将货装上船。CIF 含到约定目的港的运费和保险费。后两种条款下，风险都在装运港货物上船时转移。{{site.paymentTerms}}",
       "text": "Con EXW el comprador organiza la recogida en el lugar acordado. Con FOB el vendedor entrega a bordo en el puerto de embarque. CIF incluye flete y seguro hasta el puerto de destino indicado. En ambas modalidades portuarias el riesgo pasa al comprador al embarcar en origen. {{site.paymentTerms}}"
+    },
+    {
+      "en": "What paper do you use for round bowls? Can you print my design?",
+      "zh": "圆形纸碗用什么纸？可以印我的图案吗？",
+      "text": "¿Qué material se usa para los tazones redondos de papel? ¿Pueden imprimir mi diseño?"
+    },
+    {
+      "en": "The 4, 5, 6, 7 and 8 inch bowls all use 280 g/m² PE-coated cupstock. We can print your design on the outside. Please inquire about the minimum order for custom printing.",
+      "zh": "4、5、6、7、8 英寸的圆形纸碗均用 280 g/m² PE 淋膜口杯纸，可以在外侧印您的图案。定制起订量请询价。",
+      "text": "Los tazones de 4, 5, 6, 7 y 8 pulgadas se fabrican con cartulina para vasos recubierta de PE de 280 g/m². Podemos imprimir su diseño en el exterior. Solicite una cotización para conocer la cantidad mínima de pedido con impresión personalizada."
+    },
+    {
+      "en": "Material: PE-coated cupstock, 280 g/m².",
+      "zh": "材料：PE 淋膜口杯纸，280 g/m²。",
+      "text": "Material: Cartulina para vasos recubierta de PE, 280 g/m²."
     }
   ]
 }

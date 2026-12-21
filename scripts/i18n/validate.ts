@@ -4,6 +4,7 @@ import { pathToFileURL } from "node:url";
 import { locales, markets, type Market } from "../../src/i18n/locales.ts";
 import type { Entry } from "../../src/i18n/catalog.ts";
 import { hantSources, sources } from "./source.ts";
+import { traditionalIssue } from "./traditional.ts";
 
 // Keep codes, quantities, currency and template variables exactly as supplied.
 const literals =
@@ -45,12 +46,26 @@ function validateTraditional() {
             ? "数字、代号或变量不符"
             : prohibited.test(text)
               ? "请检查认证范围"
-              : "";
+              : traditionalIssue(text, zh);
     if (reason) issues.push("繁体 " + reason + " " + zh.slice(0, 60));
     seen.add(zh);
   }
   for (const s of source)
     if (!seen.has(s)) issues.push("繁体 缺译 " + s.slice(0, 60));
+  // 额外的搜索文案和采购问答不经过界面词条，标题、说明和嵌套问答都要检查。
+  for (const file of ["search-copy.json", "guide-copy.json"]) {
+    const copy = JSON.parse(readFileSync("src/i18n/" + file, "utf8"))[
+      "zh-hant"
+    ];
+    if (!copy) issues.push(file + " 缺少繁体文案");
+    JSON.stringify(copy, (key, value) => {
+      if (typeof value === "string") {
+        const issue = traditionalIssue(value);
+        if (issue) issues.push(file + " " + key + " " + issue);
+      }
+      return value;
+    });
+  }
   const marks = (s: string) =>
     JSON.stringify([tokens(s), s.match(/\{\{[^}]+\}\}|\]\([^)]+\)/g)]);
   for (const f of readdirSync("src/content/blog").filter((f) =>
@@ -58,6 +73,10 @@ function validateTraditional() {
   )) {
     const post = JSON.parse(readFileSync("src/content/blog/" + f, "utf8"));
     if (post.draft) continue;
+    const wording =
+      traditionalIssue(post.bodyHant ?? "", post.bodyZh) ||
+      traditionalIssue(post.coverAlt?.["zh-hant"] ?? "", post.coverAlt?.zh);
+    if (wording) issues.push(f + " " + wording);
     if (
       post.bodyZh?.trim() &&
       (!post.bodyHant?.trim() ||

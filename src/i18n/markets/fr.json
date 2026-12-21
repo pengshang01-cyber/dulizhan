@@ -13455,9 +13455,9 @@
       "text": "Bols et barquettes en papier"
     },
     {
-      "en": "Round and octagonal paper bowls, boat trays and barbecue trays for food service.",
-      "zh": "餐饮用圆形与八角纸碗、船形纸盒及烧烤纸盘。",
-      "text": "Bols en papier ronds et octogonaux, barquettes en forme de bateau et plateaux pour barbecue destinés à la restauration."
+      "en": "Round paper bowls use 280 g/m² PE-coated cupstock. Octagonal bowls, barbecue trays and boat-shaped trays use 280 g/m² PE-coated paper.",
+      "zh": "圆形纸碗使用 280 g/m² PE 淋膜口杯纸，八角纸碗、烧烤纸盘和船形纸盒使用 280 g/m² PE 淋膜纸。",
+      "text": "Les bols ronds en papier sont en carton pour gobelets enduit de PE de 280 g/m². Les bols octogonaux, les plateaux pour barbecue et les barquettes sont en papier enduit de PE de 280 g/m²."
     },
     {
       "en": "PET-Coated Baking Cups",
@@ -14313,6 +14313,21 @@
       "en": "Under EXW you arrange collection at the named place. Under FOB the seller delivers on board at the port of shipment. CIF includes freight and insurance to the named destination port. For both port terms, risk passes on board at origin. {{site.paymentTerms}}",
       "zh": "EXW 由买方在约定地点提货。FOB 由卖方在装运港将货装上船。CIF 含到约定目的港的运费和保险费。后两种条款下，风险都在装运港货物上船时转移。{{site.paymentTerms}}",
       "text": "En EXW, vous organisez l’enlèvement au lieu convenu. En FOB, le vendeur livre à bord au port d’embarquement. Le CIF inclut le fret et l’assurance jusqu’au port de destination convenu. Dans les deux cas maritimes, le risque est transféré à bord au départ. {{site.paymentTerms}}"
+    },
+    {
+      "en": "What paper do you use for round bowls? Can you print my design?",
+      "zh": "圆形纸碗用什么纸？可以印我的图案吗？",
+      "text": "Quel papier utilisez-vous pour les bols ronds ? Pouvez-vous y imprimer mon motif ?"
+    },
+    {
+      "en": "The 4, 5, 6, 7 and 8 inch bowls all use 280 g/m² PE-coated cupstock. We can print your design on the outside. Please inquire about the minimum order for custom printing.",
+      "zh": "4、5、6、7、8 英寸的圆形纸碗均用 280 g/m² PE 淋膜口杯纸，可以在外侧印您的图案。定制起订量请询价。",
+      "text": "Les bols de 4, 5, 6, 7 et 8 pouces sont en carton pour gobelets enduit de PE de 280 g/m². Nous pouvons imprimer votre motif à l’extérieur. Demandez un devis pour connaître la quantité minimale de commande avec impression personnalisée."
+    },
+    {
+      "en": "Material: PE-coated cupstock, 280 g/m².",
+      "zh": "材料：PE 淋膜口杯纸，280 g/m²。",
+      "text": "Matière: Carton pour gobelets enduit de PE, 280 g/m²."
     }
   ]
 }

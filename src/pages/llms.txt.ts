@@ -8,7 +8,11 @@ import { companyFigures } from "../lib/company";
 import { currentCertificates } from "../lib/factory-documents";
 import { socialAccounts } from "../lib/social-links";
 import { localized, traditionalText, t } from "../i18n/utils";
-import { getProducts, getVisibleCategories } from "../lib/products";
+import {
+  getProducts,
+  getVisibleCategories,
+  productHref,
+} from "../lib/products";
 import { technicalSpec } from "../lib/product-technical";
 import { confirmedText, configuredOrigin } from "../lib/seo";
 
@@ -121,7 +125,11 @@ export const GET: APIRoute = async () => {
         .filter(Boolean)
         .join(" · "),
     );
-  const technicalLinks = (await getProducts()).flatMap(({ data }) => {
+  const products = await getProducts();
+  const bowls = products.find(
+    ({ data }) => data.slug === "round-paper-bowls",
+  )?.data;
+  const technicalLinks = products.flatMap(({ data }) => {
     const spec = technicalSpec(data.slug);
     const title = confirmedText(localized(data.title, "en"));
     return spec && title
@@ -178,6 +186,21 @@ export const GET: APIRoute = async () => {
               `/products/${id}/`,
             ),
           ),
+        ]
+      : []),
+    ...(bowls && bowls.material?.en && bowls.gsm
+      ? [
+          "",
+          "## " + inline(bowls.title.en),
+          "",
+          link(bowls.title.en, productHref(bowls)) +
+            " · " +
+            bowls.sizes.map((size) => inline(size.name.en)).join(", ") +
+            " · " +
+            inline(bowls.material.en) +
+            " · " +
+            bowls.gsm +
+            " g/m²",
         ]
       : []),
     ...(technicalLinks.length

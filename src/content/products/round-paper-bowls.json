@@ -9,8 +9,8 @@
   },
   "buyerPoints": [
     {
-      "en": "Material: PE-coated cupstock, 260 g/m².",
-      "zh": "材料：PE 淋膜口杯纸，260 g/m²。"
+      "en": "Material: PE-coated cupstock, 280 g/m².",
+      "zh": "材料：PE 淋膜口杯纸，280 g/m²。"
     },
     {
       "en": "Base diameter: 93–180 mm.",
@@ -45,7 +45,8 @@
     }
   ],
   "material": { "en": "PE-coated cupstock", "zh": "PE 淋膜口杯纸" },
-  "gsm": 260,
+  "moq": { "en": "Please inquire", "zh": "请询价" },
+  "gsm": 280,
   "sizes": [
     {
       "name": { "en": "4 in", "zh": "4 英寸" },
@@ -61,7 +62,7 @@
         }
       ],
       "hasLid": true,
-      "paperWeight": 260
+      "paperWeight": 280
     },
     {
       "name": { "en": "5 in", "zh": "5 英寸" },
@@ -77,7 +78,7 @@
         }
       ],
       "hasLid": true,
-      "paperWeight": 260
+      "paperWeight": 280
     },
     {
       "name": { "en": "6 in", "zh": "6 英寸" },
@@ -93,7 +94,7 @@
         }
       ],
       "hasLid": true,
-      "paperWeight": 260
+      "paperWeight": 280
     },
     {
       "name": { "en": "7 in", "zh": "7 英寸" },
@@ -109,7 +110,7 @@
         }
       ],
       "hasLid": true,
-      "paperWeight": 260
+      "paperWeight": 280
     },
     {
       "name": { "en": "8 in", "zh": "8 英寸" },
@@ -125,7 +126,7 @@
         }
       ],
       "hasLid": true,
-      "paperWeight": 260
+      "paperWeight": 280
     }
   ],
   "colors": [

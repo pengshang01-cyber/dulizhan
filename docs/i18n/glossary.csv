@@ -193,3 +193,22 @@
 介面,产品目录,Product catalog,Catálogo de productos,Catalogue des produits,Produktkatalog,Catálogo de produtos,Каталог продукции,كتالوج المنتجات,產品型錄
 介面,在线预览,Online preview,Vista previa en línea,Aperçu en ligne,Online-Vorschau,Prévia on-line,Онлайн-просмотр,معاينة عبر الإنترنت,線上預覽
 商務,克重,Grammage,Gramaje,Grammage,Grammatur,Gramatura,Плотность бумаги,الوزن بالغرام لكل متر مربع,基重
+品管,质量检查,Quality inspection,Inspección de calidad,Contrôle qualité,Qualitätsprüfung,Inspeção de qualidade,Контроль качества,فحص الجودة,品質檢查
+品管,质量检查流程,Quality inspection procedure,Procedimiento de inspección de calidad,Procédure de contrôle qualité,Ablauf der Qualitätsprüfung,Procedimento de inspeção de qualidade,Порядок контроля качества,إجراءات فحص الجودة,品質檢查流程
+品管,质检,Quality control,Control de calidad,Contrôle qualité,Qualitätskontrolle,Controle de qualidade,Контроль качества,مراقبة الجودة,品管
+品管,质检报告,Quality inspection report,Informe de inspección de calidad,Rapport de contrôle qualité,Qualitätsprüfbericht,Relatório de inspeção de qualidade,Отчёт о контроле качества,تقرير فحص الجودة,品質檢查報告
+介面,屏幕,Screen,Pantalla,Écran,Bildschirm,Tela,Экран,الشاشة,螢幕
+介面,网络,Network,Red,Réseau,Netzwerk,Rede,Сеть,الشبكة,網路
+介面,保存,Save,Guardar,Enregistrer,Speichern,Salvar,Сохранить,حفظ,儲存
+介面,设备（手机、电脑）,Device (phone or computer),Dispositivo (teléfono o computadora),Appareil (téléphone ou ordinateur),Gerät (Smartphone oder Computer),Dispositivo (celular ou computador),Устройство (телефон или компьютер),جهاز (هاتف أو حاسوب),裝置
+工厂,生产设备,Production equipment,Equipos de producción,Équipements de production,Produktionsanlagen,Equipamentos de produção,Производственное оборудование,معدات الإنتاج,生產設備
+介面,通过 WhatsApp,Via WhatsApp,Por WhatsApp,Via WhatsApp,Über WhatsApp,Pelo WhatsApp,Через WhatsApp,عبر WhatsApp,透過 WhatsApp
+介面,数组,Array,Arreglo,Tableau,Array,Array,Массив,مصفوفة,陣列
+介面,开启,Turn on,Activar,Activer,Einschalten,Ativar,Включить,تشغيل,開啟
+介面,启用,Enable,Habilitar,Activer,Aktivieren,Habilitar,Включить,تفعيل,啟用
+介面,启动,Start,Iniciar,Démarrer,Starten,Iniciar,Запустить,بدء,啟動
+介面,竖排,Vertical layout,Disposición vertical,Disposition verticale,Vertikale Anordnung,Disposição vertical,Вертикальное расположение,ترتيب عمودي,直排
+花色,竖纹,Vertical stripes,Rayas verticales,Rayures verticales,Längsstreifen,Listras verticais,Вертикальные полосы,خطوط عمودية,直紋
+花色,竖条,Vertical bands,Bandas verticales,Bandes verticales,Vertikale Streifen,Faixas verticais,Вертикальные полосы,أشرطة عمودية,直條
+工艺,竖褶,Vertical pleats,Pliegues verticales,Plis verticaux,Senkrechte Falten,Pregas verticais,Вертикальные складки,طيات عمودية,直褶
+工艺,印制,Print,Imprimir,Imprimer,Bedrucken,Imprimir,Печатать,طباعة,印製

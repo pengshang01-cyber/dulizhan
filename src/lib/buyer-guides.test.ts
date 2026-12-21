@@ -2,6 +2,11 @@ import { describe, expect, it } from "vitest";
 import { site } from "../config/site";
 import { locales } from "../i18n/locales";
 import copy from "../i18n/guide-copy.json";
+import { confirmedLocalized, t } from "../i18n/utils";
+import { loadMaterials } from "../../scripts/materials/source";
+import octagonal from "../content/products/octagonal-paper-bowls.json";
+import bowls from "../content/products/round-paper-bowls.json";
+import bowlCategory from "../content/categories/paper-bowls-trays.json";
 import chart from "../content/blog/cupcake-liner-sizes-chart.json";
 import { getFaqs } from "./faq";
 import { faqData } from "./seo";
@@ -11,6 +16,49 @@ import imports from "../content/blog/import-baking-packaging-from-china.json";
 import quantities from "../content/blog/printed-cupcake-liner-minimum-order-lead-time.json";
 
 describe("buyer guidance", () => {
+  it("checks all round bowl sizes against the factory's December 21 update", async () => {
+    const { book } = await loadMaterials(".", "");
+    const rows = book.specs.filter((r) => r.name === "圆形纸碗");
+    const sizes = [4, 5, 6, 7, 8].map((n) => n + " 英寸");
+    expect(rows.map((r) => r.size)).toEqual(sizes);
+    expect(bowls.sizes.map((r) => r.name.zh)).toEqual(sizes);
+    expect(bowls.gsm).toBe(280);
+    expect(bowls.material.zh).toBe("PE 淋膜口杯纸");
+    for (const [i, row] of rows.entries()) {
+      expect(row).toMatchObject({ weight: "280", material: bowls.material.zh });
+      expect(bowls.sizes[i].paperWeight).toBe(Number(row.weight));
+      expect(bowls.sizes[i].material.zh).toBe(row.material);
+    }
+  });
+  it.each(locales)(
+    "keeps the paper weight in product, category and buyer answers in %s",
+    (locale) => {
+      for (const item of [bowls, octagonal])
+        expect(confirmedLocalized(item.moq, locale)).toBe(
+          t("products.pleaseInquire", locale),
+        );
+      const weight = /280 g\/m²/g;
+      const material = confirmedLocalized(bowls.buyerPoints[0], locale)!;
+      const category = confirmedLocalized(bowlCategory.summary, locale)!;
+      expect(material.match(weight)).toHaveLength(1);
+      expect(category.match(weight)).toHaveLength(2);
+      const answer = getFaqs(locale).find((row) => row.answer.match(weight));
+      expect(answer).toBeDefined();
+      expect(answer!.answer.match(/\d+/g)).toEqual([
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "280",
+      ]);
+      expect(faqData([answer!])?.mainEntity).toContainEqual({
+        "@type": "Question",
+        name: answer!.question,
+        acceptedAnswer: { "@type": "Answer", text: answer!.answer },
+      });
+    },
+  );
   it.each(["en", "zh", "zh-hant"] as const)(
     "matches the liner conversions and buyer answers in %s",
     (l) => {
@@ -26,7 +74,10 @@ describe("buyer guidance", () => {
           expect(inches).toBe(Number((mm / 25.4).toFixed(2)));
         }
       expect(article.split("[liner-measurements]")).toHaveLength(2);
-      expect(copy[l].intro).toMatch(/260 g\/m² PE.*280 g\/m² PE/);
+      expect(copy[l].intro).toMatch(/outside|外侧|外側/);
+      expect(copy[l].bowl[1][1]).toMatch(
+        /contact us for a quote|请询价|請詢價/,
+      );
       expect(copy[l].bowl).toHaveLength(4);
       expect(copy[l].liner).toHaveLength(6);
     },

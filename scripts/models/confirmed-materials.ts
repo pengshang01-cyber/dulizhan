@@ -105,7 +105,7 @@ export async function factoryRows(root: string) {
       size,
       dimensions,
       material,
-      weightCell,
+      previousWeight,
       shape,
       ,
       stock,
@@ -113,6 +113,16 @@ export async function factoryRows(root: string) {
     ] = cells.map((c) => String(c ?? "").trim());
     if (!name || !english[material!])
       throw Error("请核对材料或产品名，第 " + (i + 2) + " 行");
+    let weightCell = previousWeight;
+    // 旧表只保留原编号和已发布的值。12 月 21 日工厂单独确认了圆形纸碗的五个规格。
+    if (name === "圆形纸碗") {
+      const spec = current.specs.find(
+        (r) => r.name === name && r.size === size,
+      );
+      if (spec?.material !== "PE 淋膜口杯纸" || spec.weight !== "280")
+        throw Error("请核对工厂表中圆形纸碗的材料和克重：" + size);
+      weightCell = spec.weight;
+    }
     let grade: number | string | null = null,
       thickness: Text | null = null;
     if (weightCell && weightCell !== "不写厚度") {
@@ -128,7 +138,6 @@ export async function factoryRows(root: string) {
         thickness = { en: weightCell.slice(2), zh: weightCell.slice(2) };
       else throw Error("请核对克重或厚度，第 " + (i + 2) + " 行");
     }
-    // The old workbook supplies stable IDs and previously released values only. New differences require review.
     const approved =
       confirmed280.has(name) &&
       current.specs.find((r) => r.name === name && r.size === size);

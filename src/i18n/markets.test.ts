@@ -10,6 +10,7 @@ import { localePath, localeFromPath } from "./routing";
 import { confirmedLocalized, t, pageMessages } from "./utils";
 import { blogHref } from "../lib/blog-rules";
 import { getFaqs } from "../lib/faq";
+import { traditionalIssue } from "../../scripts/i18n/traditional";
 
 describe("published translations", () => {
   it("keeps Traditional Chinese on its own path with both regional alternates", () => {
@@ -26,6 +27,62 @@ describe("published translations", () => {
         "zh-hant",
       ),
     ).toBe("精准通检测认证（广东）有限公司");
+  });
+  it("keeps the approved Traditional Chinese wording in the glossary and rejects previous spellings", () => {
+    const glossary = new Map(
+      readFileSync("docs/i18n/glossary.csv", "utf8")
+        .trim()
+        .split(/\r?\n/)
+        .slice(1)
+        .map((row) => {
+          const cells = row.split(",");
+          return [cells[1], cells.at(-1)];
+        }),
+    );
+    for (const [zh, hant, wrong] of [
+      ["质量检查", "品質檢查", "品品管查"],
+      ["质量检查流程", "品質檢查流程", "品品管查流程"],
+      ["质检报告", "品質檢查報告", "品管報告"],
+      ["屏幕", "螢幕", "屏幕"],
+      ["网络", "網路", "網絡"],
+      ["保存", "儲存", "保存"],
+      ["设备（手机、电脑）", "裝置", "此設備上找不到稿件"],
+      ["生产设备", "生產設備", "生產裝置"],
+      ["通过 WhatsApp", "透過 WhatsApp", "通過 WhatsApp"],
+      ["数组", "陣列", "數組"],
+      ["开启", "開啟", "開啓"],
+      ["启用", "啟用", "啓用"],
+      ["启动", "啟動", "啓動"],
+      ["竖排", "直排", "竪排"],
+      ["竖纹", "直紋", "竪紋"],
+      ["竖条", "直條", "竪條"],
+      ["竖褶", "直褶", "竪褶"],
+      ["印制", "印製", "印制"],
+    ]) {
+      expect(glossary.get(zh)).toBe(hant);
+      expect(traditionalIssue(hant, zh)).toBe("");
+      expect(traditionalIssue(wrong, zh)).toBeTruthy();
+    }
+    expect(glossary.get("质检")).toBe("品管");
+  });
+  it("distinguishes quality checks, device prompts, factory equipment and registered names", () => {
+    expect(
+      traditionalIssue(
+        "產品品管區域、品管說明、成型設備、廠房與設備、烘焙設備、此設備的參數組合",
+      ),
+    ).toBe("");
+    expect(traditionalIssue("品管流程", "质量检查流程")).toBeTruthy();
+    expect(traditionalIssue("目前設備無法顯示 3D")).toBeTruthy();
+    expect(traditionalIssue("目前裝置無法顯示 3D")).toBe("");
+    for (const name of [
+      "上海赛威认证有限公司",
+      "精准通检测认证（广东）有限公司",
+    ]) {
+      expect(confirmedLocalized({ en: "Issuer", zh: name }, "zh-hant")).toBe(
+        name,
+      );
+      expect(traditionalIssue(name.replace("认证", "認證"), name)).toBeTruthy();
+    }
   });
   it("checks every English and Chinese source against each reviewed snapshot", () => {
     expect(validateLocales()).toEqual([]);

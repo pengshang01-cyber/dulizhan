@@ -8,6 +8,7 @@ import {
 } from "../../src/i18n/locales.ts";
 import { localePath, unlocalizedPath } from "../../src/i18n/routing.ts";
 import { prohibited, validateLocales } from "./validate.ts";
+import { traditionalIssue } from "./traditional.ts";
 
 type Node = DefaultTreeAdapterMap["node"];
 const issues = validateLocales();
@@ -29,6 +30,7 @@ const code =
 function extract(file: string, skipBowlGuide = false) {
   const text: string[] = [],
     attrs: string[] = [],
+    labels: string[] = [],
     links: string[] = [],
     json: string[] = [],
     alts = new Map<string, string>();
@@ -97,6 +99,15 @@ function extract(file: string, skipBowlGuide = false) {
         alts.set(a.hreflang, new URL(a.href).pathname);
       if (n.tagName === "a" && a.href?.startsWith("/"))
         links.push(unlocalizedPath(a.href));
+      if (
+        n.tagName === "meta" &&
+        /^(?:description|(?:og|twitter):(title|description))$/.test(
+          a.name ?? a.property,
+        )
+      )
+        labels.push(a.content);
+      if (a["aria-label"]) labels.push(a["aria-label"]);
+      if (a.title) labels.push(a.title);
       if (a.alt) attrs.push(a.alt);
       if (a.placeholder) attrs.push(a.placeholder);
     }
@@ -109,7 +120,7 @@ function extract(file: string, skipBowlGuide = false) {
   const all = [...text, ...attrs, ...json]
     .join("\n")
     .replace(/[\u2066\u2069]/g, "");
-  return { text, attrs, all, index, alts, links, lang, dir };
+  return { text, attrs, all, labels, index, alts, links, lang, dir };
 }
 const facts = (s: string) => [...numbers(s), ...(s.match(code) ?? [])];
 function minus(a: string[], b: string[]) {
@@ -270,12 +281,8 @@ for (const file of simplified) {
     if (hans.all.includes(name) && !hant.all.includes(name))
       fail("品牌或机构名称不符 " + name);
   }
-  if (
-    /(?:報價|產品|服務|印刷|圖案)定制|起訂量|詢盤|電子郵箱|視頻|軟件|在線預覽/.test(
-      hant.all,
-    )
-  )
-    fail("用詞尚待核對");
+  const wording = traditionalIssue([hant.all, ...hant.labels].join("\n"));
+  if (wording) fail(wording);
   if (base === "/" && !hant.all.includes("2012")) fail("开厂年份不符");
   const hasTemperature = /200\s*(?:°\s*C|℃)|392\s*°\s*F/.test(hant.all);
   const sixCups =
@@ -293,6 +300,30 @@ for (const file of simplified) {
   )
     fail("淋膜纸杯使用范围错误");
 }
+// 圆形纸碗的克重与其他口杯纸产品不同。仅检查这几处，保留其他产品的原规格。
+const bowlLink = "/products/paper-bowls-trays/round-paper-bowls/";
+const bowlWeight = /\b280\s*(?:g\/m²|г\/м²|غ\/م²)/u;
+for (const locale of locales) {
+  for (const path of [bowlLink, "/products/paper-bowls-trays/", "/faq/"]) {
+    const file = localePath(path, locale).slice(1) + "index.html";
+    if (!html.includes(file)) {
+      issues.push("找不到 " + file);
+      continue;
+    }
+    const text = extract(file).all;
+    if (!bowlWeight.test(text) || /\b260\s*(?:g\/m²|г\/м²|غ\/م²)/u.test(text))
+      issues.push(file + " 请核对圆形纸碗的克重");
+  }
+}
+const bowlLine = read("llms.txt")
+  .split("\n")
+  .find((line) => line.includes(bowlLink));
+if (
+  !bowlLine ||
+  !bowlWeight.test(bowlLine) ||
+  !["4", "5", "6", "7", "8"].every((size) => bowlLine.includes(size + " in"))
+)
+  issues.push("llms.txt 缺少圆形纸碗五个规格或克重");
 console.log("简繁逐页核对 " + simplified.length + " 对");
 console.log(
   "多语言逐页核对 " +
