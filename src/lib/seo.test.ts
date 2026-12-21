@@ -1,5 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { site } from "../config/site";
+import { locales } from "../i18n/locales";
+import { socialAccounts } from "./social-links";
 import {
   breadcrumbData,
   confirmedText,
@@ -141,6 +143,28 @@ describe("truthful bilingual SEO", () => {
       ]),
     );
   });
+  it.each(locales)(
+    "keeps the public Facebook Page URL intact in the %s icons and sameAs",
+    (locale) => {
+      const facebook = site.socialLinks.facebook;
+      // 后台以后可以换用带用户名的短网址。数字地址必须保留工厂确认的公共主页编号。
+      if (new URL(facebook).pathname === "/profile.php") {
+        expect(facebook).toBe(
+          "https://www.facebook.com/profile.php?id=61597622589396",
+        );
+      }
+      const pages = socialAccounts(site).filter(
+        ({ platform }) => platform === "facebook",
+      );
+      expect(pages.map(({ href }) => href)).toEqual([facebook]);
+      const data = JSON.parse(serializeJsonLd(organizationData(locale)));
+      expect(
+        data.sameAs.filter((url: string) =>
+          new URL(url).hostname.endsWith("facebook.com"),
+        ),
+      ).toEqual([facebook]);
+    },
+  );
   it("publishes a new profile once and drops aliases and counts when their basis is gone", () => {
     const config = {
       ...site,
