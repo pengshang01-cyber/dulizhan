@@ -1,8 +1,11 @@
 {
-  "label": { "en": "Paper Bowls & Food Trays", "zh": "纸碗与餐盒" },
+  "label": {
+    "en": "Paper Bowls & Food Trays",
+    "zh": "纸碗与餐盒"
+  },
   "summary": {
-    "en": "Round and octagonal paper bowls, boat trays and barbecue trays for food service.",
-    "zh": "餐饮用圆形与八角纸碗、船形纸盒及烧烤纸盘。"
+    "en": "Round paper bowls use 280 g/m² PE-coated cupstock. Octagonal bowls, barbecue trays and boat-shaped trays use 280 g/m² PE-coated paper.",
+    "zh": "圆形纸碗使用 280 g/m² PE 淋膜口杯纸，八角纸碗、烧烤纸盘和船形纸盒使用 280 g/m² PE 淋膜纸。"
   },
   "image": "../../assets/images/categories/paper-bowls-trays-cover.webp",
   "order": 13,

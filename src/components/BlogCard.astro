@@ -1,5 +1,5 @@
 ---
-import { englishNote, assetLanguage, tags } from "../i18n/locales";
+import { articleNote, blogLanguage, tags } from "../i18n/locales";
 import { Image } from "astro:assets";
 import { confirmedLocalized, t, type Locale } from "../i18n/utils";
 import { blogHref } from "../lib/blog-rules";
@@ -10,10 +10,10 @@ interface Props {
 }
 const { post, locale } = Astro.props;
 const title =
-  confirmedLocalized(post.data.title, assetLanguage(locale)) ?? post.id;
+  confirmedLocalized(post.data.title, blogLanguage(locale)) ?? post.id;
 const description = confirmedLocalized(
   post.data.description,
-  assetLanguage(locale),
+  blogLanguage(locale),
 );
 const dateLabel = new Intl.DateTimeFormat(tags[locale], {
   dateStyle: "long",
@@ -27,10 +27,10 @@ const dateLabel = new Intl.DateTimeFormat(tags[locale], {
   class="flex min-w-0 flex-col rounded-panel border border-line bg-white"
   data-blog-card={post.id}
 >
-  <a href={blogHref(post.id, locale)} tabindex="-1" aria-hidden="true">
+  <a href={blogHref(post.id, locale)} tabindex="-1">
     <Image
       src={post.data.cover}
-      alt=""
+      alt={post.data.coverAlt?.[locale] ?? title}
       widths={[480, 800]}
       sizes="(min-width: 1024px) 30vw, (min-width: 640px) 45vw, calc(100vw - 2.5rem)"
       format="webp"
@@ -46,18 +46,18 @@ const dateLabel = new Intl.DateTimeFormat(tags[locale], {
       {dateLabel}
     </time>
     <h2
-      lang={assetLanguage(locale)}
+      lang={tags[blogLanguage(locale)]}
       dir="auto"
       class="mt-4 font-display text-card-title font-normal"
     >
       <a href={blogHref(post.id, locale)} class="hover:text-copper">
         {title}
-        {englishNote(locale)}
+        {articleNote(locale)}
       </a>
     </h2>
     {description && (
       <p
-        lang={assetLanguage(locale)}
+        lang={tags[blogLanguage(locale)]}
         dir="auto"
         class="mt-4 text-sm leading-relaxed text-ink-soft"
       >
@@ -70,7 +70,7 @@ const dateLabel = new Intl.DateTimeFormat(tags[locale], {
       aria-label={t("blog.read", locale) + ": " + title}
     >
       {t("blog.read", locale)}
-      {englishNote(locale)} <span aria-hidden="true">→</span>
+      {articleNote(locale)} <span aria-hidden="true">→</span>
     </a>
   </div>
 </article>

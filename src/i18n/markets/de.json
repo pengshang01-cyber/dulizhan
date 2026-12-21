@@ -13455,9 +13455,9 @@
       "text": "Papierschalen und Speiseboxen"
     },
     {
-      "en": "Round and octagonal paper bowls, boat trays and barbecue trays for food service.",
-      "zh": "餐饮用圆形与八角纸碗、船形纸盒及烧烤纸盘。",
-      "text": "Runde und achteckige Papierschalen, Schiffchenschalen und Grillschalen für die Gastronomie."
+      "en": "Round paper bowls use 280 g/m² PE-coated cupstock. Octagonal bowls, barbecue trays and boat-shaped trays use 280 g/m² PE-coated paper.",
+      "zh": "圆形纸碗使用 280 g/m² PE 淋膜口杯纸，八角纸碗、烧烤纸盘和船形纸盒使用 280 g/m² PE 淋膜纸。",
+      "text": "Runde Papierschalen bestehen aus PE-beschichtetem Becherkarton mit 280 g/m². Für achteckige Papierschalen, Papierschalen für Grillgerichte und Pappschiffchen verwenden wir PE-beschichtetes Papier mit 280 g/m²."
     },
     {
       "en": "PET-Coated Baking Cups",
@@ -14313,6 +14313,21 @@
       "en": "Under EXW you arrange collection at the named place. Under FOB the seller delivers on board at the port of shipment. CIF includes freight and insurance to the named destination port. For both port terms, risk passes on board at origin. {{site.paymentTerms}}",
       "zh": "EXW 由买方在约定地点提货。FOB 由卖方在装运港将货装上船。CIF 含到约定目的港的运费和保险费。后两种条款下，风险都在装运港货物上船时转移。{{site.paymentTerms}}",
       "text": "Bei EXW organisieren Sie die Abholung am benannten Ort. Bei FOB liefert der Verkäufer an Bord im Verschiffungshafen. CIF umfasst Fracht und Versicherung bis zum benannten Bestimmungshafen. Bei beiden Schiffsklauseln geht das Risiko im Verschiffungshafen an Bord über. {{site.paymentTerms}}"
+    },
+    {
+      "en": "What paper do you use for round bowls? Can you print my design?",
+      "zh": "圆形纸碗用什么纸？可以印我的图案吗？",
+      "text": "Welches Material verwenden Sie für runde Papierschalen? Können Sie mein Motiv aufdrucken?"
+    },
+    {
+      "en": "The 4, 5, 6, 7 and 8 inch bowls all use 280 g/m² PE-coated cupstock. We can print your design on the outside. Please inquire about the minimum order for custom printing.",
+      "zh": "4、5、6、7、8 英寸的圆形纸碗均用 280 g/m² PE 淋膜口杯纸，可以在外侧印您的图案。定制起订量请询价。",
+      "text": "Für die Größen 4, 5, 6, 7 und 8 Zoll verwenden wir PE-beschichteten Becherkarton mit 280 g/m². Wir können Ihr Motiv auf die Außenseite drucken. Bitte fragen Sie die Mindestbestellmenge für den individuellen Aufdruck bei uns an."
+    },
+    {
+      "en": "Material: PE-coated cupstock, 280 g/m².",
+      "zh": "材料：PE 淋膜口杯纸，280 g/m²。",
+      "text": "Material: PE-beschichteter Becherkarton, 280 g/m²."
     }
   ]
 }

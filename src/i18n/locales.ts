@@ -1,10 +1,11 @@
 export const markets = ["es", "fr", "de", "pt", "ru", "ar"] as const;
-export const locales = ["en", "zh", ...markets] as const;
+export const locales = ["en", "zh", "zh-hant", ...markets] as const;
 export type Locale = (typeof locales)[number];
 export type Market = (typeof markets)[number];
 export const names = {
   en: "English",
-  zh: "中文",
+  zh: "简体中文",
+  "zh-hant": "繁體中文",
   es: "Español",
   ar: "العربية",
   ru: "Русский",
@@ -14,7 +15,8 @@ export const names = {
 } as const;
 export const tags = {
   en: "en",
-  zh: "zh-CN",
+  zh: "zh-Hans",
+  "zh-hant": "zh-Hant",
   es: "es",
   ar: "ar",
   ru: "ru",
@@ -25,6 +27,7 @@ export const tags = {
 export const openGraph = {
   en: "en_US",
   zh: "zh_CN",
+  "zh-hant": "zh_TW",
   es: "es_ES",
   ar: "ar_SA",
   ru: "ru_RU",
@@ -37,18 +40,32 @@ export function isLocale(value: unknown): value is Locale {
     typeof value === "string" && (locales as readonly string[]).includes(value)
   );
 }
+export function isChinese(locale: string): locale is "zh" | "zh-hant" {
+  return locale === "zh" || locale === "zh-hant";
+}
+export function alternateTags(locale: Locale) {
+  return locale === "zh-hant"
+    ? [tags[locale], "zh-TW", "zh-HK"]
+    : [tags[locale]];
+}
 export function isMarket(locale: Locale): locale is Market {
-  return locale !== "en" && locale !== "zh";
+  return locale !== "en" && !isChinese(locale);
 }
 export function documentLocale(): Locale {
-  const code = document.documentElement.lang.split("-")[0];
+  const lang = document.documentElement.lang;
+  if (lang === tags["zh-hant"]) return "zh-hant";
+  const code = lang.split("-")[0];
   return isLocale(code) ? code : "en";
 }
 export function assetLanguage(locale: Locale) {
   return locale === "zh" ? "zh" : "en";
 }
-export const englishNote = (locale: Locale) =>
+export const blogLanguage = (locale: Locale) =>
+  isChinese(locale) ? locale : "en";
+export const articleNote = (locale: Locale) =>
   isMarket(locale) ? " (English)" : "";
+export const englishNote = (locale: Locale) =>
+  locale !== "en" && assetLanguage(locale) === "en" ? " (English)" : "";
 export function formatMessage(
   template: string,
   params: Record<string, string | number> = {},

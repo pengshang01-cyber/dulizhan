@@ -199,6 +199,30 @@ content:
             label: 俄语译文
             required: true
             description: 保留数字、型号、单位和花括号里的代号。
+  - name: copy-zh-hant
+    label: 翻译 · 繁體中文
+    type: file
+    path: src/i18n/zh-hant.json
+    fields:
+      - name: entries
+        label: 简繁对照
+        description: 依简体原文逐条核对繁体文案。
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{fields.zh}"
+        fields:
+          - name: zh
+            label: 简体原句
+            type: text
+            required: true
+            description: 和原文保持一致，原文改动后请同步更新。
+          - name: text
+            type: text
+            label: 繁体译文
+            description: 保留型号、机构名、数字和花括号里的代号。
+            required: true
   - name: copy-ar
     label: 翻译 · 阿拉伯语
     type: file
@@ -1290,6 +1314,74 @@ content:
         type: date
         options:
           format: yyyy-MM-dd
+      - name: coverAlt
+        label: 封面图说明
+        type: object
+        description: 用一句话说明图片中看得到的内容，请勿重复文章标题。
+        fields:
+          - {
+              name: en,
+              label: 英语,
+              type: string,
+              description: 说明画面主体和可见细节。,
+              required: true,
+            }
+          - {
+              name: zh,
+              label: 简体中文,
+              type: string,
+              description: 说明画面主体和可见细节。,
+              required: true,
+            }
+          - {
+              name: zh-hant,
+              label: 繁體中文,
+              type: string,
+              description: 说明画面主体和可见细节。,
+              required: true,
+            }
+          - {
+              name: es,
+              label: 西班牙语,
+              type: string,
+              description: 说明画面主体和可见细节。,
+              required: true,
+            }
+          - {
+              name: fr,
+              label: 法语,
+              type: string,
+              description: 说明画面主体和可见细节。,
+              required: true,
+            }
+          - {
+              name: de,
+              label: 德语,
+              type: string,
+              description: 说明画面主体和可见细节。,
+              required: true,
+            }
+          - {
+              name: pt,
+              label: 葡萄牙语,
+              type: string,
+              description: 说明画面主体和可见细节。,
+              required: true,
+            }
+          - {
+              name: ru,
+              label: 俄语,
+              type: string,
+              description: 说明画面主体和可见细节。,
+              required: true,
+            }
+          - {
+              name: ar,
+              label: 阿拉伯语,
+              type: string,
+              description: 说明画面主体和可见细节。,
+              required: true,
+            }
       - name: cover
         label: 文章封面
         description: 上传经确认的图片，建议 1600 × 900；不要用示例 Placeholder 作为正式封面。
@@ -1340,6 +1432,14 @@ content:
           format: markdown
           media: blog
           switcher: true
+      - name: bodyHant
+        label: 繁体中文正文
+        type: rich-text
+        description: 对照简体原文更新。站内链接保持英文路径，发布时自动切换语言。
+        options:
+          format: markdown
+          switcher: true
+          media: blog
       - name: bodyZh
         label: 正文（中文）
         description: 选填；留空时不生成中文文章，不把英文正文放进中文站。

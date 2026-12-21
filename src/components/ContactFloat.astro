@@ -1,4 +1,5 @@
 ---
+import { isChinese } from "../i18n/locales";
 import type { Locale } from "../i18n/utils";
 import { site } from "../config/site";
 import { confirmedText } from "../lib/placeholders";
@@ -12,7 +13,7 @@ const { locale = "en" } = Astro.props;
 const hasWeChat = Boolean(confirmedText(site.wechatId));
 ---
 
-{locale === "zh" && hasWeChat ? (
+{isChinese(locale) && hasWeChat ? (
   <WeChatFloat locale={locale} />
 ) : (
   <WhatsAppFloat locale={locale} />

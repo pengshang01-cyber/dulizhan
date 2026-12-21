@@ -13455,9 +13455,9 @@
       "text": "أوعية وصوانٍ ورقية"
     },
     {
-      "en": "Round and octagonal paper bowls, boat trays and barbecue trays for food service.",
-      "zh": "餐饮用圆形与八角纸碗、船形纸盒及烧烤纸盘。",
-      "text": "أوعية ورقية دائرية وثمانية الأضلاع وصوانٍ على شكل قارب وصوانٍ للشواء لتقديم الطعام."
+      "en": "Round paper bowls use 280 g/m² PE-coated cupstock. Octagonal bowls, barbecue trays and boat-shaped trays use 280 g/m² PE-coated paper.",
+      "zh": "圆形纸碗使用 280 g/m² PE 淋膜口杯纸，八角纸碗、烧烤纸盘和船形纸盒使用 280 g/m² PE 淋膜纸。",
+      "text": "نصنع الأوعية الورقية الدائرية من ورق أكواب مقوى مطلي بمادة PE بوزن 280 g/m². ونستخدم للأوعية المثمنة وصواني الشواء والصواني على شكل قارب ورقًا مطليًا بمادة PE بوزن 280 g/m²."
     },
     {
       "en": "PET-Coated Baking Cups",
@@ -14313,6 +14313,21 @@
       "en": "Under EXW you arrange collection at the named place. Under FOB the seller delivers on board at the port of shipment. CIF includes freight and insurance to the named destination port. For both port terms, risk passes on board at origin. {{site.paymentTerms}}",
       "zh": "EXW 由买方在约定地点提货。FOB 由卖方在装运港将货装上船。CIF 含到约定目的港的运费和保险费。后两种条款下，风险都在装运港货物上船时转移。{{site.paymentTerms}}",
       "text": "وفق EXW يرتب المشتري الاستلام من المكان المحدد. ووفق FOB يسلّم البائع البضاعة على متن السفينة في ميناء الشحن. يشمل CIF أجرة النقل والتأمين حتى ميناء الوجهة المحدد. في الشرطين البحريين تنتقل المخاطر عند وضع البضاعة على متن السفينة في ميناء الشحن. {{site.paymentTerms}}"
+    },
+    {
+      "en": "What paper do you use for round bowls? Can you print my design?",
+      "zh": "圆形纸碗用什么纸？可以印我的图案吗？",
+      "text": "ما نوع الورق المستخدم في الأوعية الدائرية؟ وهل يمكن طباعة تصميمي عليها؟"
+    },
+    {
+      "en": "The 4, 5, 6, 7 and 8 inch bowls all use 280 g/m² PE-coated cupstock. We can print your design on the outside. Please inquire about the minimum order for custom printing.",
+      "zh": "4、5、6、7、8 英寸的圆形纸碗均用 280 g/m² PE 淋膜口杯纸，可以在外侧印您的图案。定制起订量请询价。",
+      "text": "نستخدم للأوعية بمقاسات 4 و5 و6 و7 و8 بوصات ورق أكواب مقوى مطليًا بمادة PE بوزن 280 g/m². يمكننا طباعة تصميمكم على السطح الخارجي. يرجى طلب عرض سعر لمعرفة الحد الأدنى لطلب الأوعية بالطباعة المخصصة."
+    },
+    {
+      "en": "Material: PE-coated cupstock, 280 g/m².",
+      "zh": "材料：PE 淋膜口杯纸，280 g/m²。",
+      "text": "المادة: ورق أكواب مقوى مطلي بمادة PE, 280 g/m²."
     }
   ]
 }

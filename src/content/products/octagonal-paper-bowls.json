@@ -180,5 +180,6 @@
   },
   "featured": false,
   "order": 3,
+  "moq": { "en": "Please inquire", "zh": "请询价" },
   "gsm": 280
 }

@@ -1,5 +1,6 @@
 ---
-import { locales, tags, openGraph } from "../i18n/locales";
+import { searchCopy } from "../lib/search-copy";
+import { locales, alternateTags, tags, openGraph } from "../i18n/locales";
 import {
   t,
   confirmedLocalized,
@@ -59,11 +60,17 @@ const {
   ogType = "website",
 } = Astro.props;
 const defaults = staticPageMeta(pagePath, locale);
-const pageTitle = title ?? defaults?.title;
-const pageDescription = description ?? defaults?.description;
-if (!pageTitle || !pageDescription)
+const originalTitle = title ?? defaults?.title;
+const originalDescription = description ?? defaults?.description;
+if (!originalTitle || !originalDescription)
   throw new Error("页面缺少 SEO 文案：" + pagePath);
 const barePath = unlocalizedPath(pagePath);
+const { pageTitle, pageDescription } = searchCopy(
+  barePath,
+  locale,
+  originalTitle,
+  originalDescription,
+);
 const paths: Partial<Record<Locale, string>> =
   languagePaths ??
   Object.fromEntries(
@@ -142,9 +149,10 @@ const publishedSlugs = publicProducts.map(({ data }) => data.slug).join(" ");
     <link rel="canonical" href={canonicalUrl} />
     {locales.map(
       (code) =>
-        paths[code] && (
-          <link rel="alternate" hreflang={tags[code]} href={alternate(code)} />
-        ),
+        paths[code] &&
+        alternateTags(code).map((tag) => (
+          <link rel="alternate" hreflang={tag} href={alternate(code)} />
+        )),
     )}
     <link rel="alternate" hreflang="x-default" href={alternate("en")} />
     <meta property="og:type" content={ogType} />

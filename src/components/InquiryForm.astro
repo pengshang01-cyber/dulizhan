@@ -1,4 +1,5 @@
 ---
+import { isChinese } from "../i18n/locales";
 import { exhibitions } from "../lib/exhibitions";
 import { confirmedLocalized, t, type Locale } from "../i18n/utils";
 import { localePath } from "../i18n/routing";
@@ -50,8 +51,9 @@ const fields = [
     max: INQUIRY_LIMITS.company,
   },
 ] as const;
-const contactFields =
-  locale === "zh" ? ["wechatId", "phone"] : ["phone", "wechatId"];
+const contactFields = isChinese(locale)
+  ? ["wechatId", "phone"]
+  : ["phone", "wechatId"];
 ---
 
 <form

@@ -4,18 +4,17 @@ import { getBlogPosts } from "../../../../lib/blog";
 import { blogPageCount } from "../../../../lib/blog-rules";
 import { marketPaths } from "../../../../lib/bilingual-routes";
 export async function getStaticPaths() {
-  const pages = Array.from(
-    { length: blogPageCount((await getBlogPosts("en")).length) - 1 },
-    (_, i) => ({ params: { page: String(i + 2) }, props: { page: i + 2 } }),
+  const pages = await Promise.all(
+    marketPaths().map(async ({ params, props }) => {
+      const count = blogPageCount((await getBlogPosts(props.locale)).length);
+      return Array.from({ length: count - 1 }, (_, i) => ({
+        params: { ...params, page: String(i + 2) },
+        props: { ...props, page: i + 2 },
+      }));
+    }),
   );
-  return pages.flatMap((p) =>
-    marketPaths().map((m) => ({
-      params: { ...p.params, ...m.params },
-      props: { ...p.props, ...m.props },
-    })),
-  );
+  return pages.flat();
 }
-const { page } = Astro.props;
 ---
 
-<BlogPage locale={Astro.props.locale} page={page} />
+<BlogPage {...Astro.props} />

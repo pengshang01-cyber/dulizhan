@@ -13,6 +13,7 @@ import type { Locale } from "../i18n/locales";
 const languages: Record<Locale, string> = {
   en: "英语",
   zh: "中文",
+  "zh-hant": "繁体中文",
   es: "西班牙语",
   fr: "法语",
   de: "德语",

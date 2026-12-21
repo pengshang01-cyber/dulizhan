@@ -14,6 +14,20 @@ export const blogFields = z.object({
   relatedProducts: z.array(contentId).default([]),
   draft: z.boolean().default(true),
   bodyEn: requiredText,
+  coverAlt: z
+    .object({
+      en: requiredText,
+      zh: requiredText,
+      es: requiredText,
+      fr: requiredText,
+      de: requiredText,
+      pt: requiredText,
+      ru: requiredText,
+      ar: requiredText,
+      "zh-hant": requiredText,
+    })
+    .optional(),
+  bodyHant: z.string().trim().nullish(),
   bodyZh: z
     .preprocess((value) => (value == null ? "" : value), z.string().trim())
     .default(""),

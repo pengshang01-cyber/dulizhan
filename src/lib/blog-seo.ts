@@ -1,3 +1,4 @@
+import { tags } from "../i18n/locales";
 import { configuredOrigin, type StructuredData } from "./seo";
 import { site } from "../config/site";
 import { confirmedLocalized, type Locale } from "../i18n/utils";
@@ -20,7 +21,7 @@ export function articleData(
     description: confirmedLocalized(data.description, locale),
     datePublished: data.date,
     dateModified: data.updated ?? data.date,
-    inLanguage: locale === "zh" ? "zh-CN" : "en",
+    inLanguage: tags[locale],
     ...(image && !/placeholder/i.test(data.cover.src) && { image }),
     ...(company && {
       publisher: {

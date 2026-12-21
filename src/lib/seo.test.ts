@@ -113,7 +113,8 @@ describe("truthful bilingual SEO", () => {
         telephone: site.phone,
         availableLanguage: [
           "en",
-          "zh-CN",
+          "zh-Hans",
+          "zh-Hant",
           "es",
           "fr",
           "de",

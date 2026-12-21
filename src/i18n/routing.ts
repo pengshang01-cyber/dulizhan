@@ -1,10 +1,11 @@
 import { isLocale, type Locale } from "./locales.ts";
 export function localeFromPath(path: string): Locale {
-  const code = /^\/([a-z]{2})(?=\/|\?|#|$)/.exec(path)?.[1];
+  const code = /^\/([a-z]{2}(?:-hant)?)(?=\/|\?|#|$)/.exec(path)?.[1];
   return isLocale(code) ? code : "en";
 }
 export function unlocalizedPath(path: string): string {
-  return localeFromPath(path) === "en" ? path : path.slice(3) || "/";
+  const locale = localeFromPath(path);
+  return locale === "en" ? path : path.slice(locale.length + 1) || "/";
 }
 export function localePath(path: string, locale: Locale): string {
   if (!path.startsWith("/") || path.startsWith("//")) return path;

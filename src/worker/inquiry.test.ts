@@ -66,7 +66,7 @@ function successfulFetch() {
     .mockResolvedValueOnce(Response.json({ id: "test-message-id" }));
 }
 
-it.each(["en", "zh", "es", "fr", "de", "pt", "ru", "ar"] as const)(
+it.each(["en", "zh", "zh-hant", "es", "fr", "de", "pt", "ru", "ar"] as const)(
   "accepts %s inquiries and tells sales which language to reply in",
   async (locale) => {
     const fetch = successfulFetch();
@@ -88,7 +88,7 @@ it.each(["en", "zh", "es", "fr", "de", "pt", "ru", "ar"] as const)(
 );
 describe("exhibition visits", () => {
   const slug = "bakery-china-2027";
-  it.each(["en", "zh", "es", "fr", "de", "pt", "ru", "ar"] as const)(
+  it.each(["en", "zh", "zh-hant", "es", "fr", "de", "pt", "ru", "ar"] as const)(
     "puts only the chosen meeting in the %s email",
     (locale) => {
       const result = validateInquiryPayload({

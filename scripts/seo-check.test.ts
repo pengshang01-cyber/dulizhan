@@ -24,8 +24,29 @@ afterEach(async () => {
   }
 });
 const valid =
-  '<html lang="en"><head><title>Home &amp; products</title><meta name="description" content="About our products"><link rel="canonical" href="https://example.test/"><link rel="alternate" hreflang="en" href="https://example.test/"></head><body><h1>Home</h1><svg><title>Icon label</title></svg><script type="application/ld+json">{"@type":"Organization"}</script></body></html>';
+  '<html lang="en"><head><title>Home &amp; products for wholesale buyers</title><meta name="description" content="Learn about our baking products and how to select packaging for wholesale orders."><link rel="canonical" href="https://example.test/"><link rel="alternate" hreflang="en" href="https://example.test/"></head><body><h1>Home</h1><svg><title>Icon label</title></svg><script type="application/ld+json">{"@type":"Organization"}</script></body></html>';
 describe("built HTML SEO check", () => {
+  it.each(["en", "zh-Hans", "zh-Hant"])(
+    "rejects thin titles and descriptions for %s",
+    async (lang) => {
+      const dir = await fixture(
+        valid
+          .replace('lang="en"', `lang="${lang}"`)
+          .replace(/<title>.*?<\/title>/, "<title>Test</title>")
+          .replace(
+            /name="description" content="[^"]+"/,
+            'name="description" content="Test"',
+          ),
+      );
+      const { errors } = await checkSeo(dir);
+      expect(errors).toContain(
+        `/: title 4 字符，少于 ${lang === "en" ? 30 : 15}`,
+      );
+      expect(errors).toContain(
+        `/: description 4 字符，少于 ${lang === "en" ? 70 : 40}`,
+      );
+    },
+  );
   it("counts HTML titles without mistaking SVG labels or comments for titles", async () => {
     const dir = await fixture(valid + "<!-- <title>not a title</title> -->");
     expect((await checkSeo(dir)).errors).toEqual([]);
@@ -53,8 +74,14 @@ describe("built HTML SEO check", () => {
           'rel="canonical" href="https://example.test/"',
           'rel="canonical" href="https://example.test/styleguide/"',
         )
-        .replace("Home &amp; products", "Style guide")
-        .replace("About our products", "Internal styles")
+        .replace(
+          "Home &amp; products for wholesale buyers",
+          "Internal visual design style guide",
+        )
+        .replace(
+          "Learn about our baking products and how to select packaging for wholesale orders.",
+          "Preview internal product layouts and check component styles on this private guide.",
+        )
         .replace(
           "<h1>Home</h1>",
           '<h1>Style guide</h1><p>[TODO: Model]</p><img src="/image-placeholder.webp">',
@@ -88,7 +115,10 @@ describe("built HTML SEO check", () => {
     const dir = await fixture(
       valid
         .replace("<h1>Home</h1>", "<h1>One</h1><h1>Two</h1>")
-        .replace('<meta name="description" content="About our products">', ""),
+        .replace(
+          '<meta name="description" content="Learn about our baking products and how to select packaging for wholesale orders.">',
+          "",
+        ),
     );
     const result = await checkSeo(dir);
     expect(result.errors.some((e) => e.includes("H1"))).toBe(true);
@@ -109,7 +139,7 @@ describe("built HTML SEO check", () => {
   });
   it("flags length without failing otherwise valid metadata", async () => {
     const dir = await fixture(
-      valid.replace("Home &amp; products", "x".repeat(61)),
+      valid.replace("Home &amp; products for wholesale buyers", "x".repeat(61)),
     );
     const result = await checkSeo(dir);
     expect(result.errors).toEqual([]);
