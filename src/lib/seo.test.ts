@@ -144,15 +144,10 @@ describe("truthful bilingual SEO", () => {
     );
   });
   it.each(locales)(
-    "keeps the public Facebook Page URL intact in the %s icons and sameAs",
+    "uses the official Facebook username URL in the %s icons and sameAs",
     (locale) => {
-      const facebook = site.socialLinks.facebook;
-      // 后台以后可以换用带用户名的短网址。数字地址必须保留工厂确认的公共主页编号。
-      if (new URL(facebook).pathname === "/profile.php") {
-        expect(facebook).toBe(
-          "https://www.facebook.com/profile.php?id=61597622589396",
-        );
-      }
+      const facebook = "https://www.facebook.com/junbeili";
+      expect(site.socialLinks.facebook).toBe(facebook);
       const pages = socialAccounts(site).filter(
         ({ platform }) => platform === "facebook",
       );
