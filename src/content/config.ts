@@ -11,7 +11,11 @@ import {
   paperWeight,
   requiredText,
 } from "../lib/content-fields";
-import { colorFields, productSizeFields } from "../lib/product-size-fields";
+import {
+  colorFields,
+  listedSizes,
+  productSizeFields,
+} from "../lib/product-size-fields";
 
 // 校验来源与分类 collection 相同；新增分类文件自动进入允许集合。
 const categoryIds = new Set(
@@ -44,8 +48,8 @@ const categories = defineCollection({
 });
 const products = defineCollection({
   loader: glob({ pattern: "*.json", base: "./src/content/products" }),
-  schema: ({ image }) =>
-    z.object({
+  schema: ({ image }) => {
+    const fields = z.object({
       sku: requiredText,
       slug: contentId,
       category: categoryId,
@@ -171,7 +175,12 @@ const products = defineCollection({
       draft: z.boolean().default(false),
       featured: z.boolean(),
       order: z.number().int(),
-    }),
+    });
+    return fields.transform((data) => ({
+      ...data,
+      ...listedSizes(data.sizes),
+    }));
+  },
 });
 const blog = defineCollection({
   loader: glob({ pattern: "*.json", base: "./src/content/blog" }),

@@ -85,6 +85,81 @@ describe("工厂逐规格确认表", () => {
       );
     }
   });
+  it.each([
+    ["square-paper-trays-with-lids", 313, 120, 110, 135, 125],
+    ["rectangular-paper-trays-with-lids", 314, 175, 70, 190, 85],
+  ] as const)(
+    "%s 只展示工厂确认的外侧可印盒身，保留配盖信息",
+    async (slug, row, baseLength, baseWidth, topLength, topWidth) => {
+      const variants = docs.find((doc) => doc.slug === slug)!.variants;
+      const [tray] = catalogChoices(variants);
+      expect(tray).toMatchObject({
+        row,
+        factoryModelApprovedOn: "2026-12-21",
+        printable: true,
+        printSide: "outside",
+        listedMm: { baseLength, baseWidth, topLength, topWidth, height: 35 },
+      });
+      const product = JSON.parse(
+        readFileSync(join("src/content/products", slug + ".json"), "utf8"),
+      );
+      expect(product.customizable).toBe(true);
+      expect(product.sizes[0]).toMatchObject({
+        baseLengthMm: baseLength,
+        baseWidthMm: baseWidth,
+        topLengthMm: topLength,
+        topWidthMm: topWidth,
+        heightMm: 35,
+        hasLid: true,
+      });
+      const trayError = await standardErrors(
+        variants[0] as Variant & Parameters<typeof standardErrors>[0],
+      );
+      expect(trayError).toBeLessThan(0.001);
+    },
+  );
+  it("M61 080 长方形瓦楞纸盒按含折边的外缘量，盒底和盒口分开核对", async () => {
+    const slug = "corrugated-cake-boxes";
+    const variants = docs.find((item) => item.slug === slug)!.variants;
+    const approved = variants.find((v) => v.row === 310)!;
+    expect(catalogChoices(variants)).toContain(approved);
+    expect(approved).toMatchObject({
+      factoryModelApprovedOn: "2026-12-21",
+      printable: true,
+      printSide: "outside",
+      topIncludesFlaps: true,
+      listedMm: {
+        baseLength: 150,
+        baseWidth: 65,
+        topLength: 172,
+        topWidth: 104,
+        height: 50,
+      },
+    });
+    const product = JSON.parse(
+      readFileSync("src/content/products/" + slug + ".json", "utf8"),
+    );
+    expect(product.customizable).toBe(true);
+    expect(product.sizes[0]).toMatchObject({
+      baseLengthMm: 150,
+      baseWidthMm: 65,
+      topLengthMm: 172,
+      topWidthMm: 104,
+      heightMm: 50,
+    });
+    const pts = await readCatalogPositions(approved.url);
+    const span = (set: number[][], axis: number) => {
+      const values = set.map((p) => p[axis]!);
+      return Math.max(...values) - Math.min(...values);
+    };
+    const bottom = pts.filter(([, y]) => y! < 0.01);
+    const rim = pts.filter(([, y]) => y! >= 48.5);
+    expect(span(bottom, 0)).toBeCloseTo(150, 3);
+    expect(span(bottom, 2)).toBeCloseTo(65, 3);
+    expect(span(rim, 0)).toBeCloseTo(172, 3);
+    expect(span(rim, 2)).toBeCloseTo(104, 3);
+    expect(span(pts, 1)).toBeCloseTo(50, 3);
+  });
   it("publishes the checked dimensions and two different surfaces of the rose-gold cup", () => {
     const item = JSON.parse(
       readFileSync(
@@ -332,6 +407,49 @@ describe("工厂逐规格确认表", () => {
     expect(Object.keys(print).sort()).toEqual(["inside", "outside"]);
     expect(print.inside).not.toBe(print.outside);
   });
+  it.each([
+    ["four-color-cupcake-liners", 55, 47],
+    ["colored-tub-packed-cupcake-liners", 69, 48],
+  ] as const)(
+    "%s 按照片逐款数褶，示意口径不当实测，签样不改变产品的隐藏状态",
+    async (slug, row, count) => {
+      const liner = docs.find((doc) => doc.slug === slug)!.variants[0]!;
+      expect(liner).toMatchObject({
+        row,
+        factoryModelApprovedOn: "2026-12-16",
+        pleats: count,
+        pleatPlan: { count, sourceKind: "factory-photo" },
+        printable: true,
+        printSide: "outside",
+      });
+      expect(liner.listedMm).toEqual({ baseDiameter: 50, height: 30 });
+      const product = JSON.parse(
+        readFileSync("src/content/products/" + slug + ".json", "utf8"),
+      );
+      expect(product.draft).toBe(true);
+      expect(product.customizable).toBe(true);
+      expect(product.sizes[0]).toMatchObject({
+        baseDiameterMm: 50,
+        heightMm: 30,
+      });
+      expect(product.sizes[0]).not.toHaveProperty("topDiameterMm");
+      const points = await readCatalogPositions(liner.url);
+      const tips = points.filter(([, y]) => Math.abs(y! - 30) < 0.0001);
+      expect(
+        new Set(tips.map(([x, , z]) => Math.round(Math.atan2(z!, x!) * 1000)))
+          .size,
+      ).toBe(count);
+      const base = points.filter(([, y]) => Math.abs(y!) < 0.0001);
+      for (const axis of [0, 2]) {
+        const span = (row: number[][]) => {
+          const values = row.map((p) => p[axis]!);
+          return Math.max(...values) - Math.min(...values);
+        };
+        expect(span(base)).toBeCloseTo(50, 3);
+        expect(span(points)).toBeCloseTo(70, 3);
+      }
+    },
+  );
   it("六款 36 个规格逐个有记录，只有能对应实物并通过轮廓检查的才使用新模型", () => {
     type Evidence = {
       row: number;

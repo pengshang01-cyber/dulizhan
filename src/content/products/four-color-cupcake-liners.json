@@ -21,10 +21,17 @@
   ],
   "material": { "en": "Baking paper", "zh": "蛋糕纸" },
   "gsm": 38,
-  "sizes": [{ "name": { "en": "Four colors", "zh": "四色" } }],
+  "sizes": [
+    {
+      "name": { "en": "Four colors", "zh": "四色" },
+      "shape": "round",
+      "baseDiameterMm": 50,
+      "heightMm": 30
+    }
+  ],
   "colors": [],
   "patterns": [],
-  "customizable": "TODO_CUSTOMIZABLE",
+  "customizable": true,
   "seoTitle": { "en": "Four-Color Cupcake Liners", "zh": "四色蛋糕纸托" },
   "seoDescription": {
     "en": "Four-Color Cupcake Liners in the cupcake liners range.",

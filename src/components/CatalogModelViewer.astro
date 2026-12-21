@@ -9,6 +9,7 @@ interface Props {
   slug: string;
   locale: Locale;
   title: string;
+  hiddenSizeNames: string[];
   showRough?: boolean;
 }
 const { slug, locale, title, showRough = false } = Astro.props;
@@ -16,7 +17,11 @@ const files = import.meta.glob<{ default: { variants: CatalogVariant[] } }>(
   "../../data/product-specs/catalog/*.json",
 );
 const page = files["../../data/product-specs/catalog/" + slug + ".json"];
-const variants = page ? (await page()).default.variants : [];
+const variants = page
+  ? (await page()).default.variants.filter(
+      (v) => !Astro.props.hiddenSizeNames.includes(v.label.en),
+    )
+  : [];
 function sizeNote(v: CatalogVariant) {
   const parts: string[] = [];
   if (v.rimWaves)

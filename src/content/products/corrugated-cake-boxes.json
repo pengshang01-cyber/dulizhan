@@ -13,8 +13,8 @@
       "zh": "材料：瓦楞纸，240 g/m²。"
     },
     {
-      "en": "Height: 50–52 mm.",
-      "zh": "成形高度：50–52 mm。"
+      "en": "Height: 50 mm.",
+      "zh": "成形高度：50 mm。"
     },
     {
       "en": "Colors include Natural kraft.",
@@ -51,10 +51,14 @@
       "name": { "en": "150×65×50 mm", "zh": "150×65×50 mm" },
       "heightMm": 50,
       "shape": "rectangular",
-      "length": 150,
-      "width": 65,
-      "lengthUnit": "mm",
-      "widthUnit": "mm"
+      "baseLengthMm": 150,
+      "baseWidthMm": 65,
+      "topLengthMm": 172,
+      "topWidthMm": 104,
+      "specification": {
+        "en": "The top dimensions include the folded edges.",
+        "zh": "盒口尺寸包含两侧折边。"
+      }
     },
     {
       "name": { "en": "175×75×50 mm", "zh": "175×75×50 mm" },
@@ -67,20 +71,30 @@
     },
     {
       "name": { "en": "200×65×52 mm", "zh": "200×65×52 mm" },
+      "draft": true,
       "heightMm": 52,
       "shape": "rectangular",
       "length": 200,
       "width": 65,
       "lengthUnit": "mm",
-      "widthUnit": "mm"
+      "widthUnit": "mm",
+      "packages": [
+        {
+          "packaging": { "en": "50 pcs/pack", "zh": "50 个/包" },
+          "cartonLoading": {
+            "en": "50 pcs/pack × 6 packs",
+            "zh": "50 个/包 × 6 包"
+          }
+        }
+      ]
     }
   ],
   "colors": [{ "en": "Natural kraft", "zh": "本色", "swatch": "#be9b70" }],
   "patterns": [],
-  "customizable": "TODO_CUSTOMIZABLE",
+  "customizable": true,
   "packagingDetails": {
-    "en": "150×65×50 mm — 50 pcs/pack × 6 packs\n175×75×50 mm — 50 pcs/pack × 16 packs\n200×65×52 mm — 50 pcs/pack × 6 packs",
-    "zh": "150×65×50 mm — 包装 50 个/包 × 6 包\n175×75×50 mm — 包装 50 个/包 × 16 包\n200×65×52 mm — 包装 50 个/包 × 6 包"
+    "en": "150×65×50 mm — 50 pcs/pack × 6 packs\n175×75×50 mm — 50 pcs/pack × 16 packs",
+    "zh": "150×65×50 mm — 包装 50 个/包 × 6 包\n175×75×50 mm — 包装 50 个/包 × 16 包"
   },
   "seoTitle": {
     "en": "Corrugated Paper Cake Boxes | Junbeili",

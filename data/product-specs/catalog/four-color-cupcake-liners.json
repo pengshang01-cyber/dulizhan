@@ -9,7 +9,7 @@
   "published": false,
   "family": "pleated",
   "familyName": "带褶蛋糕纸托",
-  "source": "data-import/confirmed-materials-2026-12.xlsx · 产品规格",
+  "source": "data-import/factory-materials-2026-12-11.xlsx · 产品规格第 55 行、材料库第 11 行、颜色花色第 99 行。工厂 2026-12-16 对照 P155 确认底径 50 毫米、高 30 毫米，外侧可定制印刷。",
   "material": {
     "en": "Baking paper",
     "zh": "蛋糕纸"
@@ -20,7 +20,7 @@
     "finish": "paper",
     "insideMetallic": false,
     "outsideMetallic": false,
-    "colorSource": "采用商品现有色块；没有对应色块时按表中材质示意，非印刷色号。"
+    "colorSource": "材料表颜色花色第 99 行为印花。粉蓝渐变按 P155 外侧印花作示意，工厂 2026-12-16 看图通过，非印刷色号。"
   },
   "variants": [
     {
@@ -31,8 +31,10 @@
       },
       "row": 55,
       "modelLevel": "standard",
-      "listedMm": {},
-      "dimensionsText": "",
+      "listedMm": { "baseDiameter": 50, "height": 30 },
+      "dimensionsText": "底径50 高30",
+      "printable": true,
+      "printSide": "outside",
       "grammageGsm": 38,
       "thickness": null,
       "form": "round",
@@ -40,33 +42,28 @@
       "modelMm": {
         "baseX": 50.0,
         "baseY": 50.0,
-        "topX": 69.0,
-        "topY": 69.0,
-        "height": 39.0
+        "topX": 70,
+        "topY": 70,
+        "height": 30
       },
-      "pleats": 40,
+      "pleats": 47,
       "rimMm": 0,
-      "missing": [
-        "请量底径",
-        "请量杯口直径",
-        "请量总高",
-        "请拍一张能看清杯口和侧面褶子的近照"
-      ],
+      "missing": [],
       "estimated": [
-        "杯口未量，暂按 5039 侧壁向外张开的角度画成 69 mm。",
-        "缺成杯尺寸，画图暂借 5039 的底径和高度；不能用这张图判断实物大小。",
-        "褶子压下去多深尚未测量，按 5039 的比例并区分薄纸托、淋膜杯和卷口杯。"
+        "杯口取约 70 毫米，按底径 50 毫米加 20 毫米画。工厂认可外形，口径未实测。",
+        "褶深、纸厚和粉蓝渐变位置仅供看外形。"
       ],
       "pleatPlan": {
         "group": "liner",
-        "count": 40,
-        "sourceKind": "factory-family",
-        "factorySource": "工厂 2026-12-03 口头确认",
-        "basis": "工厂给的常见范围是 38–40 道，这次按 40 道画。",
+        "count": 47,
+        "sourceKind": "factory-photo",
+        "factorySource": "工厂照片 P155 左边正放的一只。2026-12-16 工厂看过第 069 款对照图并回复“可以”。",
+        "basis": "沿照片杯口逐道标记，共数到 47 道。只用于这款纸托。",
         "referenceSpec": null,
         "stockModel": false,
-        "hasSizeEvidence": false
+        "hasSizeEvidence": true
       },
+      "factoryModelApprovedOn": "2026-12-16",
       "url": "/models/catalog/four-color-cupcake-liners/four-colors.glb"
     }
   ]

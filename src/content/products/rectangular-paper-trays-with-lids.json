@@ -123,7 +123,7 @@
     { "en": "Checked", "zh": "格纹" },
     { "en": "Printed", "zh": "印花" }
   ],
-  "customizable": "TODO_CUSTOMIZABLE",
+  "customizable": true,
   "seoTitle": {
     "en": "Rectangular Paper Trays with Lids | Junbeili",
     "zh": "长方形纸塑盒｜俊焙利"
