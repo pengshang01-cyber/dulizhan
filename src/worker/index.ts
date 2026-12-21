@@ -144,23 +144,33 @@ const documentDates = site.certificates.flatMap(({ id, validUntil }) =>
   validUntil ? [{ id, validUntil }] : [],
 );
 async function currentDocuments(response: Response, now: Date) {
+  const type = response.headers.get("content-type") ?? "";
   if (
     !response.ok ||
-    !response.headers.get("content-type")?.includes("text/html")
+    !(type.includes("text/html") || type.includes("text/plain"))
   )
     return response;
   // 对应 FactoryDocuments 的独立资料卡和整组。按卡片先删，再判断整组。
   const filter = (node: string, date: string) =>
     expired(date, now) ? "" : node;
-  const html = (await response.text())
-    .replace(
-      /<article\b[^>]*\bdata-valid-until="([\d-]+)"[^>]*>[\s\S]*?<\/article>/g,
-      filter,
-    )
-    .replace(
-      /<section\b[^>]*\bdata-valid-until="([\d-]+)"[^>]*>[\s\S]*?<\/section>/g,
-      filter,
-    );
+  const body = await response.text();
+  // llms.txt 每份证件独占一行，报告日期不是到期日。
+  const content = type.includes("text/plain")
+    ? body
+        .replace(/^- .* · Expires (\d{4}-\d{2}-\d{2})\r?\n/gm, filter)
+        .replace(
+          /^## Certifications & production license\r?\n\r?\n(?=\r?\n|$)/m,
+          "",
+        )
+    : body
+        .replace(
+          /<article\b[^>]*\bdata-valid-until="([\d-]+)"[^>]*>[\s\S]*?<\/article>/g,
+          filter,
+        )
+        .replace(
+          /<section\b[^>]*\bdata-valid-until="([\d-]+)"[^>]*>[\s\S]*?<\/section>/g,
+          filter,
+        );
   const headers = new Headers(response.headers);
   for (const key of [
     "content-length",
@@ -170,7 +180,7 @@ async function currentDocuments(response: Response, now: Date) {
   ])
     headers.delete(key);
   headers.set("Cache-Control", "no-cache");
-  return new Response(html, { status: response.status, headers });
+  return new Response(content, { status: response.status, headers });
 }
 
 export async function handleRequest(
@@ -216,7 +226,7 @@ export async function handleRequest(
       home &&
       exhibitions.some((event) => now.getTime() >= exhibitionEnds(event));
     const filterDocuments =
-      (home || documents) &&
+      (home || documents || pathname === "/llms.txt") &&
       documentDates.some((doc) => expired(doc.validUntil, now));
     if (
       ["GET", "HEAD"].includes(request.method) &&

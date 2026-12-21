@@ -14253,6 +14253,66 @@
       "en": "1 billion+",
       "zh": "10 亿+",
       "text": "1 milliard+"
+    },
+    {
+      "en": "How can I verify who makes my baking cups?",
+      "zh": "怎样核实烘焙纸杯由哪家工厂生产？",
+      "text": "Comment vérifier qui fabrique mes moules de cuisson en papier ?"
+    },
+    {
+      "en": "Match the legal name and factory address on the quotation to the production license. Check what the license covers and ask for a sample in the material, size and print you plan to order.",
+      "zh": "核对报价单和生产许可证上的公司全名、工厂地址，再看许可范围。按准备订购的材料、尺寸和印花索取样品。",
+      "text": "Comparez la raison sociale et l’adresse de l’usine figurant sur le devis avec celles de la licence de production. Vérifiez son champ d’application et demandez un échantillon du matériau, du format et du motif prévus."
+    },
+    {
+      "en": "How many printed liners or rolled-rim cups do I need to order, and how long will it take?",
+      "zh": "印花纸托和卷口杯分别多少只起订，交期多久？",
+      "text": "Quels sont les minimums de commande et les délais pour les caissettes imprimées et les moules à bord roulé ?"
+    },
+    {
+      "en": "Minimums are 300 000 pieces for 11 cm printed cupcake liners, 240 000 for 5039 round rolled-rim cups and 200 000 each for square and rectangular rolled-rim cups. Different colors of the same size can count together. {{site.productionLeadTime}}",
+      "zh": "11 cm 印花蛋糕纸托 30 万只起，5039 圆形卷口杯 24 万只起，正方形和长方形卷口杯各 20 万只起。同一尺寸的不同颜色可以合计。{{site.productionLeadTime}}",
+      "text": "Comptez au minimum 300 000 caissettes imprimées de 11 cm, 240 000 moules ronds à bord roulé 5039 et 200 000 pièces par forme pour les moules carrés et rectangulaires à bord roulé. Vous pouvez regrouper les coloris d’un même format. {{site.productionLeadTime}}"
+    },
+    {
+      "en": "Which packaging does a food contact test report cover?",
+      "zh": "食品接触检测报告的结论适用于哪种包装？",
+      "text": "À quels emballages les résultats d’un essai de contact alimentaire s’appliquent-ils ?"
+    },
+    {
+      "en": "Each result applies only to the sample identified in that report. Compare the submitted sample, material, test basis and conclusion with your order. A PFAS result covers only the substances tested.",
+      "zh": "结论只适用于该报告所列的送检样品。请按订单核对样品、材料、检测依据和结论。PFAS 结果只涉及实际检测的项目。",
+      "text": "Chaque résultat s’applique uniquement à l’échantillon désigné dans le rapport. Comparez l’échantillon soumis, le matériau, le référentiel d’essai et la conclusion à votre commande. Le résultat relatif aux PFAS ne concerne que les substances analysées."
+    },
+    {
+      "en": "Which tulip cups are stocked, and how do I choose a size?",
+      "zh": "郁金香杯哪些有现货，尺寸怎么选？",
+      "text": "Quels moules tulipe sont en stock et comment choisir le format ?"
+    },
+    {
+      "en": "Match the base to the pan, then check the tips against the lid. Greaseproof tulip cups in 40 g/m² are stocked in all listed colors. The 50 and 60 g/m² versions are made to order. Ask about availability for silicone-coated paper and rounded tips.",
+      "zh": "先按烤盘选杯底，再看尖角会不会顶盖。防油纸郁金香杯的 40 g/m² 款所列颜色均有现货，50 和 60 g/m² 款需定做。硅油纸款和圆角款请询价确认库存。",
+      "text": "Adaptez le fond à la plaque et vérifiez la hauteur des pointes sous le couvercle. Les moules tulipe en papier ingraissable de 40 g/m² sont en stock dans tous les coloris indiqués. Ceux de 50 et 60 g/m² sont fabriqués sur commande. Consultez-nous pour le papier siliconé et les bouts arrondis."
+    },
+    {
+      "en": "Should I choose liners, rolled-rim cups or molded cups for my production line?",
+      "zh": "生产线上用纸托、卷口杯还是机制杯？",
+      "text": "Pour ma ligne, faut-il des caissettes, des moules à bord roulé ou des moules en papier pressé ?"
+    },
+    {
+      "en": "Use pleated liners in pan wells. Rolled-rim cups can stand directly on a baking tray. For a molded cup, check the formed shape against the portion and test how the cups separate and feed on your equipment.",
+      "zh": "烤盘有凹位时可用带褶纸托。卷口杯可以直接放烤盘上。选机制杯时按份量核对成形后的杯型，再用自己的设备试试分杯和上料。",
+      "text": "Placez les caissettes plissées dans les empreintes de la plaque. Les moules à bord roulé tiennent directement sur la plaque de cuisson. Pour les moules en papier pressé, vérifiez le format par rapport à la portion et testez le dépilage et l’alimentation sur votre ligne."
+    },
+    {
+      "en": "How do EXW, FOB and CIF affect my import quote?",
+      "zh": "进口烘焙包装时，EXW、FOB、CIF 报价包含什么？",
+      "text": "Que couvrent les devis à l’importation en EXW, FOB et CIF ?"
+    },
+    {
+      "en": "Under EXW you arrange collection at the named place. Under FOB the seller delivers on board at the port of shipment. CIF includes freight and insurance to the named destination port. For both port terms, risk passes on board at origin. {{site.paymentTerms}}",
+      "zh": "EXW 由买方在约定地点提货。FOB 由卖方在装运港将货装上船。CIF 含到约定目的港的运费和保险费。后两种条款下，风险都在装运港货物上船时转移。{{site.paymentTerms}}",
+      "text": "En EXW, vous organisez l’enlèvement au lieu convenu. En FOB, le vendeur livre à bord au port d’embarquement. Le CIF inclut le fret et l’assurance jusqu’au port de destination convenu. Dans les deux cas maritimes, le risque est transféré à bord au départ. {{site.paymentTerms}}"
     }
   ]
 }

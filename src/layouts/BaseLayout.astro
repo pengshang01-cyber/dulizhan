@@ -1,12 +1,18 @@
 ---
 import { locales, tags, openGraph } from "../i18n/locales";
-import { t, pageMessages, type Locale } from "../i18n/utils";
+import {
+  t,
+  confirmedLocalized,
+  pageMessages,
+  type Locale,
+} from "../i18n/utils";
 import { localeFromPath, localePath, unlocalizedPath } from "../i18n/routing";
 import { site } from "../config/site";
 import { getImage } from "astro:assets";
 import { resolveSiteImage } from "../lib/site-images";
 import { wordmarkFrame } from "../lib/site-logo";
-import { getProducts } from "../lib/products";
+import { getProducts, getCategories } from "../lib/products";
+import { visibleCategories } from "../lib/category-visibility";
 import {
   configuredOrigin,
   organizationData,
@@ -102,15 +108,17 @@ const defaultShareImage = shareSource
 const defaultShareUrl =
   defaultShareImage && new URL(defaultShareImage.src, origin).href;
 const shareImage = og?.image ? new URL(og.image, origin).href : defaultShareUrl;
+const publicProducts = await getProducts();
 const organization = organizationData(
   locale,
   site,
   logo && new URL(logo.src, origin).href,
   defaultShareUrl,
+  visibleCategories(await getCategories(), publicProducts).flatMap(
+    ({ label }) => confirmedLocalized(label, locale) ?? [],
+  ),
 );
-const publishedSlugs = (await getProducts())
-  .map(({ data }) => data.slug)
-  .join(" ");
+const publishedSlugs = publicProducts.map(({ data }) => data.slug).join(" ");
 ---
 
 <!doctype html>

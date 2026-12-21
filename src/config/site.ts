@@ -122,6 +122,9 @@ export const siteSchema = z.object({
       }),
     )
     .default([]),
+  customerTypes: optionalString,
+  customPrinting: optionalString,
+  youtubeChannelUrl: optionalString,
   youtubeVideoId: optionalString,
   certificates: z
     .array(factoryDocument)
