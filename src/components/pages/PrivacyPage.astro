@@ -47,6 +47,11 @@ const sections = [
           <p class="mt-4 leading-relaxed text-ink-soft">
             {t(`privacy.${section}.text`, locale)}
           </p>
+          {section === "services" && (
+            <p class="mt-2 leading-relaxed text-ink-soft">
+              {t("privacy.video", locale)}
+            </p>
+          )}
           {section === "choice" && analyticsId && (
             <button
               type="button"

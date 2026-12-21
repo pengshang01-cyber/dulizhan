@@ -129,7 +129,7 @@ const siteImageAdvice: Record<string, string> = {
   homeHeroImage:
     "完整厂房外景，建议长边 1920 像素；同时填写首页主图说明，中文可留空",
   factoryVideoPoster:
-    "工厂视频封面，可选；建议 1280 × 720；留空沿用已配置视频的 YouTube 缩略图",
+    "工厂视频封面，建议用 16∶9 的 WebP，和 YouTube 视频编号一起填写",
   wechatQr: "实际微信二维码，建议至少 600 × 600，无裁剪，上传后用手机验证",
   imagePath: "有效证书的完整扫描，长边至少 1600，名称与图像对应",
 };
@@ -364,7 +364,7 @@ export async function collectTodos(root: string) {
     "| --- | --- | --- |",
     ...pictures,
     "",
-    "备注：页面图片统一在上述 CMS 菜单上传。首页主图、工厂图库及默认分享图为空时省略，Logo 为空时保留图标与文字。视频封面可选，留空用 YouTube 缩略图。微信二维码与证书缺失时按现有规则隐藏。文章两篇示例保持草稿，正文中的 [TODO] 在正式发布前逐项核实。",
+    "备注：页面图片统一在上述 CMS 菜单上传。首页主图、工厂图库及默认分享图为空时省略，Logo 为空时保留图标与文字。视频编号和本站封面都填好才显示视频。微信二维码与证书缺失时按现有规则隐藏。文章两篇示例保持草稿，正文中的 [TODO] 在正式发布前逐项核实。",
   );
   return { summary, section: lines.join("\n") };
 }

@@ -180,6 +180,9 @@
   },
   "featured": false,
   "order": 3,
-  "moq": { "en": "Please inquire", "zh": "请询价" },
+  "moq": {
+    "en": "The minimum order quantity varies by size. Tell us the size and quantity you need for a quote.",
+    "zh": "起订量随尺寸不同，请告知所需尺寸和数量，我们为您报价。"
+  },
   "gsm": 280
 }

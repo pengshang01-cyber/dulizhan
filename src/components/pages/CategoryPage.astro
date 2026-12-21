@@ -26,6 +26,14 @@ const bowls =
   (locale === "en" || locale === "zh" || locale === "zh-hant")
     ? guide[locale]
     : undefined;
+const bowlMoq =
+  category.id === "paper-bowls-trays" && !bowls
+    ? confirmedLocalized(
+        products.find(({ data }) => data.slug === "round-paper-bowls")?.data
+          .moq,
+        locale,
+      )
+    : undefined;
 const bakingAdvice = confirmedLocalized(category.bakingAdvice?.text, locale);
 ---
 
@@ -88,6 +96,14 @@ const bakingAdvice = confirmedLocalized(category.bakingAdvice?.text, locale);
         <ProductCard locale={locale} product={product} priority={index === 0} />
       ))}
     </section>
+    {bowlMoq && (
+      <div data-bowl-guide>
+        <BuyerQuestions
+          title={t("nav.faq", locale)}
+          questions={[[t("products.bowlMoq", locale), bowlMoq]]}
+        />
+      </div>
+    )}
     {bowls && (
       <div data-bowl-guide>
         <BuyerQuestions title={bowls.label} questions={bowls.bowl} />

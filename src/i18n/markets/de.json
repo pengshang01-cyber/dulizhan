@@ -5544,9 +5544,9 @@
     },
     {
       "id": "m54.inside",
-      "en": "Inside the factory",
-      "zh": "工厂里看一看",
-      "text": "Innerhalb der Fabrik"
+      "en": "Factory photos",
+      "zh": "工厂照片",
+      "text": "Fotos aus dem Werk"
     },
     {
       "id": "m54.process",
@@ -13455,9 +13455,9 @@
       "text": "Papierschalen und Speiseboxen"
     },
     {
-      "en": "Round paper bowls use 280 g/m² PE-coated cupstock. Octagonal bowls, barbecue trays and boat-shaped trays use 280 g/m² PE-coated paper.",
-      "zh": "圆形纸碗使用 280 g/m² PE 淋膜口杯纸，八角纸碗、烧烤纸盘和船形纸盒使用 280 g/m² PE 淋膜纸。",
-      "text": "Runde Papierschalen bestehen aus PE-beschichtetem Becherkarton mit 280 g/m². Für achteckige Papierschalen, Papierschalen für Grillgerichte und Pappschiffchen verwenden wir PE-beschichtetes Papier mit 280 g/m²."
+      "en": "Round and octagonal paper bowls, paper barbecue trays and boat-shaped paper trays all use 280 g/m² PE-coated paper.",
+      "zh": "圆形纸碗、八角纸碗、烧烤纸盘和船形纸盒均使用 280 g/m² PE 淋膜纸。",
+      "text": "Runde und achteckige Papierschalen, Papierschalen für Grillgerichte und Pappschiffchen bestehen aus PE-beschichtetem Papier mit 280 g/m²."
     },
     {
       "en": "PET-Coated Baking Cups",
@@ -14320,14 +14320,44 @@
       "text": "Welches Material verwenden Sie für runde Papierschalen? Können Sie mein Motiv aufdrucken?"
     },
     {
-      "en": "The 4, 5, 6, 7 and 8 inch bowls all use 280 g/m² PE-coated cupstock. We can print your design on the outside. Please inquire about the minimum order for custom printing.",
-      "zh": "4、5、6、7、8 英寸的圆形纸碗均用 280 g/m² PE 淋膜口杯纸，可以在外侧印您的图案。定制起订量请询价。",
-      "text": "Für die Größen 4, 5, 6, 7 und 8 Zoll verwenden wir PE-beschichteten Becherkarton mit 280 g/m². Wir können Ihr Motiv auf die Außenseite drucken. Bitte fragen Sie die Mindestbestellmenge für den individuellen Aufdruck bei uns an."
+      "en": "Round bowls in all five sizes (4, 5, 6, 7 and 8 inches) use 280 g/m² PE-coated paper. We can print your design on the outside. The minimum order quantity varies by size. Tell us the size and quantity you need for a quote.",
+      "zh": "4、5、6、7、8 英寸的圆形纸碗均使用 280 g/m² PE 淋膜纸，可以在外侧印您的图案。起订量随尺寸不同，请告知所需尺寸和数量，我们为您报价。",
+      "text": "Für runde Papierschalen in den Größen 4, 5, 6, 7 und 8 Zoll verwenden wir PE-beschichtetes Papier mit 280 g/m². Wir können Ihr Motiv auf die Außenseite drucken. Die Mindestbestellmenge variiert je nach Größe. Teilen Sie uns die gewünschte Größe und Menge mit, damit wir Ihnen ein Angebot erstellen können."
     },
     {
-      "en": "Material: PE-coated cupstock, 280 g/m².",
-      "zh": "材料：PE 淋膜口杯纸，280 g/m²。",
-      "text": "Material: PE-beschichteter Becherkarton, 280 g/m²."
+      "en": "The minimum order quantity varies by size. Tell us the size and quantity you need for a quote.",
+      "zh": "起订量随尺寸不同，请告知所需尺寸和数量，我们为您报价。",
+      "text": "Die Mindestbestellmenge variiert je nach Größe. Teilen Sie uns die gewünschte Größe und Menge mit, damit wir Ihnen ein Angebot erstellen können."
+    },
+    {
+      "id": "video.posterAlt",
+      "en": "Junbeili factory tour video cover",
+      "zh": "俊焙利工厂介绍视频封面",
+      "text": "Vorschaubild des Videos zum Werksrundgang bei Junbeili"
+    },
+    {
+      "id": "video.watch",
+      "en": "Watch on YouTube",
+      "zh": "在 YouTube 上观看",
+      "text": "Auf YouTube ansehen"
+    },
+    {
+      "id": "privacy.video",
+      "en": "When you click play, the YouTube player loads.",
+      "zh": "点击播放后会加载 YouTube 的播放器。",
+      "text": "Wenn Sie auf „Wiedergabe“ klicken, wird der YouTube-Player geladen."
+    },
+    {
+      "id": "video.description",
+      "en": "A tour of Junbeili’s factory in Foshan, China, where we make baking cups, cupcake liners and paper packaging.",
+      "zh": "走进俊焙利位于中国佛山的工厂，了解烘焙纸杯、蛋糕纸托和纸包装的生产。",
+      "text": "Besuchen Sie das Junbeili-Werk in Foshan, China. Hier stellen wir Backformen, Muffinförmchen und Verpackungen aus Papier her."
+    },
+    {
+      "id": "products.bowlMoq",
+      "en": "What is the minimum order for custom bowls?",
+      "zh": "定制纸碗的起订量是多少？",
+      "text": "Welche Mindestbestellmenge gilt für individuell bedruckte Papierschalen?"
     }
   ]
 }

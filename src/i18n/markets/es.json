@@ -5544,9 +5544,9 @@
     },
     {
       "id": "m54.inside",
-      "en": "Inside the factory",
-      "zh": "工厂里看一看",
-      "text": "Dentro de la fábrica"
+      "en": "Factory photos",
+      "zh": "工厂照片",
+      "text": "Fotos de la fábrica"
     },
     {
       "id": "m54.process",
@@ -13455,9 +13455,9 @@
       "text": "Tazones y bandejas de papel"
     },
     {
-      "en": "Round paper bowls use 280 g/m² PE-coated cupstock. Octagonal bowls, barbecue trays and boat-shaped trays use 280 g/m² PE-coated paper.",
-      "zh": "圆形纸碗使用 280 g/m² PE 淋膜口杯纸，八角纸碗、烧烤纸盘和船形纸盒使用 280 g/m² PE 淋膜纸。",
-      "text": "Los tazones redondos de papel se fabrican con cartulina para vasos recubierta de PE de 280 g/m². Los tazones octogonales, las bandejas para barbacoa y las bandejas tipo barca se fabrican con papel recubierto de PE de 280 g/m²."
+      "en": "Round and octagonal paper bowls, paper barbecue trays and boat-shaped paper trays all use 280 g/m² PE-coated paper.",
+      "zh": "圆形纸碗、八角纸碗、烧烤纸盘和船形纸盒均使用 280 g/m² PE 淋膜纸。",
+      "text": "Los tazones de papel redondos y octogonales, las bandejas de papel para barbacoa y las bandejas de cartón tipo barca se fabrican con papel recubierto de PE de 280 g/m²."
     },
     {
       "en": "PET-Coated Baking Cups",
@@ -14320,14 +14320,44 @@
       "text": "¿Qué material se usa para los tazones redondos de papel? ¿Pueden imprimir mi diseño?"
     },
     {
-      "en": "The 4, 5, 6, 7 and 8 inch bowls all use 280 g/m² PE-coated cupstock. We can print your design on the outside. Please inquire about the minimum order for custom printing.",
-      "zh": "4、5、6、7、8 英寸的圆形纸碗均用 280 g/m² PE 淋膜口杯纸，可以在外侧印您的图案。定制起订量请询价。",
-      "text": "Los tazones de 4, 5, 6, 7 y 8 pulgadas se fabrican con cartulina para vasos recubierta de PE de 280 g/m². Podemos imprimir su diseño en el exterior. Solicite una cotización para conocer la cantidad mínima de pedido con impresión personalizada."
+      "en": "Round bowls in all five sizes (4, 5, 6, 7 and 8 inches) use 280 g/m² PE-coated paper. We can print your design on the outside. The minimum order quantity varies by size. Tell us the size and quantity you need for a quote.",
+      "zh": "4、5、6、7、8 英寸的圆形纸碗均使用 280 g/m² PE 淋膜纸，可以在外侧印您的图案。起订量随尺寸不同，请告知所需尺寸和数量，我们为您报价。",
+      "text": "Los tazones redondos de 4, 5, 6, 7 y 8 pulgadas se fabrican con papel recubierto de PE de 280 g/m². Podemos imprimir su diseño en el exterior. La cantidad mínima de pedido varía según el tamaño. Indíquenos el tamaño y la cantidad que necesita para recibir una cotización."
     },
     {
-      "en": "Material: PE-coated cupstock, 280 g/m².",
-      "zh": "材料：PE 淋膜口杯纸，280 g/m²。",
-      "text": "Material: Cartulina para vasos recubierta de PE, 280 g/m²."
+      "en": "The minimum order quantity varies by size. Tell us the size and quantity you need for a quote.",
+      "zh": "起订量随尺寸不同，请告知所需尺寸和数量，我们为您报价。",
+      "text": "La cantidad mínima de pedido varía según el tamaño. Indíquenos el tamaño y la cantidad que necesita para recibir una cotización."
+    },
+    {
+      "id": "video.posterAlt",
+      "en": "Junbeili factory tour video cover",
+      "zh": "俊焙利工厂介绍视频封面",
+      "text": "Portada del video de la fábrica de Junbeili"
+    },
+    {
+      "id": "video.watch",
+      "en": "Watch on YouTube",
+      "zh": "在 YouTube 上观看",
+      "text": "Ver en YouTube"
+    },
+    {
+      "id": "privacy.video",
+      "en": "When you click play, the YouTube player loads.",
+      "zh": "点击播放后会加载 YouTube 的播放器。",
+      "text": "Al hacer clic en reproducir, se carga el reproductor de YouTube."
+    },
+    {
+      "id": "video.description",
+      "en": "A tour of Junbeili’s factory in Foshan, China, where we make baking cups, cupcake liners and paper packaging.",
+      "zh": "走进俊焙利位于中国佛山的工厂，了解烘焙纸杯、蛋糕纸托和纸包装的生产。",
+      "text": "Visite la fábrica de Junbeili en Foshan, China, donde fabricamos moldes de papel para hornear, cápsulas para cupcakes y envases de papel."
+    },
+    {
+      "id": "products.bowlMoq",
+      "en": "What is the minimum order for custom bowls?",
+      "zh": "定制纸碗的起订量是多少？",
+      "text": "¿Cuál es la cantidad mínima de pedido para tazones de papel personalizados?"
     }
   ]
 }

@@ -13,7 +13,7 @@
       ],
       [
         "What is the minimum order for custom bowls?",
-        "Please contact us for a quote. Include the bowl style, size and quantity."
+        "The minimum order quantity varies by size. Tell us the size and quantity you need for a quote."
       ],
       [
         "What is the lead time?",
@@ -65,7 +65,10 @@
         "纸碗可以印自己的图案吗？",
         "可以印在外侧。请提供设计稿和所需尺寸，我们和您核对印刷位置。"
       ],
-      ["定制纸碗的起订量是多少？", "请询价。请一并说明款式、尺寸和预计数量。"],
+      [
+        "定制纸碗的起订量是多少？",
+        "起订量随尺寸不同，请告知所需尺寸和数量，我们为您报价。"
+      ],
       ["交期多久？", "现货 3–7 天，定制约 25 天，随订单数量变化。"],
       [
         "如何询价？",
@@ -115,7 +118,7 @@
       ],
       [
         "客製紙碗的最低訂購量是多少？",
-        "請詢價。請一併告知款式、尺寸及預計數量。"
+        "最低訂購量依尺寸而異，請告知所需尺寸與數量，我們將為您報價。"
       ],
       ["交期多久？", "現貨 3–7 天，客製約 25 天，依訂購數量而定。"],
       [
