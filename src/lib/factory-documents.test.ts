@@ -127,27 +127,32 @@ describe("factory documents", () => {
       "## Test reports for submitted samples",
       "",
       ...reports.map((d) => "- " + d.number),
+      "- 圓形紙碗 · 280 g/m²",
     ].join("\n");
-    const get = async (at: string) =>
-      (
-        await handleRequest(
-          new Request("https://junbeili.com/llms.txt"),
-          {
-            ASSETS: {
-              fetch: async () =>
-                new Response(text, {
-                  headers: { "content-type": "text/plain; charset=utf-8" },
-                }),
-            },
+    const get = async (at: string) => {
+      const response = await handleRequest(
+        new Request("https://junbeili.com/llms.txt"),
+        {
+          ASSETS: {
+            fetch: async () =>
+              new Response(text, {
+                headers: { "content-type": "text/plain" },
+              }),
           },
-          { now: () => new Date(at) },
-        )
-      ).text();
+        },
+        { now: () => new Date(at) },
+      );
+      expect(response.headers.get("content-type")).toBe(
+        "text/plain; charset=utf-8",
+      );
+      return response.text();
+    };
     expect(await get("2027-03-23T15:59:59Z")).toBe(text);
     const during = await get("2027-03-23T16:00:00Z");
     expect(during).not.toContain("粤XK16");
     expect(during).toContain("0203042");
     const after = await get("2030-01-10T16:00:00Z");
+    expect(after).toContain("圓形紙碗 · 280 g/m²");
     expect(after).not.toContain("Expires");
     expect(after).not.toContain("Certifications & production license");
     for (const report of reports) expect(after).toContain(report.number);

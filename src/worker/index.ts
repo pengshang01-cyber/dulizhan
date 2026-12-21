@@ -228,6 +228,7 @@ export async function handleRequest(
     const filterDocuments =
       (home || documents || pathname === "/llms.txt") &&
       documentDates.some((doc) => expired(doc.validUntil, now));
+    let result: Response;
     if (
       ["GET", "HEAD"].includes(request.method) &&
       (filterNews || filterDocuments)
@@ -240,14 +241,27 @@ export async function handleRequest(
         "if-range",
       ])
         fresh.headers.delete(name);
-      let result = await env.ASSETS.fetch(fresh);
+      result = await env.ASSETS.fetch(fresh);
       if (filterDocuments) result = await currentDocuments(result, now);
       if (filterNews) result = await homeExhibitions(result, now);
-      return request.method === "HEAD"
-        ? new Response(null, { status: result.status, headers: result.headers })
-        : result;
+      if (request.method === "HEAD")
+        result = new Response(null, {
+          status: result.status,
+          headers: result.headers,
+        });
+    } else {
+      result = await env.ASSETS.fetch(request);
     }
-    return env.ASSETS.fetch(request);
+    // 静态文件可能只返回 text/plain，部分浏览器会把中文和 g/m² 按本地编码显示。
+    if (
+      pathname === "/llms.txt" &&
+      result.ok &&
+      result.headers.get("content-type")?.startsWith("text/plain")
+    ) {
+      result = new Response(result.body, result);
+      result.headers.set("Content-Type", "text/plain; charset=utf-8");
+    }
+    return result;
   }
   if (pathname !== "/api/inquiry")
     return json({ ok: false, code: "not_found" }, 404);
