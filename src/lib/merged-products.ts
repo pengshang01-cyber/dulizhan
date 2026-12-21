@@ -9,7 +9,7 @@ export function currentProductSlug(slug: string): string {
 
 export function mergedProductPath(path: string): string | undefined {
   const hit =
-    /^(\/(?:zh|es|fr|de|pt|ru|ar))?\/products\/pet-coated-baking-cups\/([^/]+)\/?$/.exec(
+    /^(\/(?:zh-hant|zh|es|fr|de|pt|ru|ar))?\/products\/pet-coated-baking-cups\/([^/]+)\/?$/.exec(
       path,
     );
   if (!hit) return;

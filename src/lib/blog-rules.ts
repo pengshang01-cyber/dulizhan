@@ -1,10 +1,16 @@
 import type { Locale } from "../i18n/utils";
+import { blogLanguage } from "../i18n/locales";
 import { localePath } from "../i18n/routing";
 
 export const BLOG_PAGE_SIZE = 9;
 export interface BlogVisibility {
   id: string;
-  data: { draft: boolean; bodyZh?: string | null; date: string };
+  data: {
+    draft: boolean;
+    bodyZh?: string | null;
+    bodyHant?: string | null;
+    date: string;
+  };
 }
 export function visibleBlogPosts<T extends BlogVisibility>(
   posts: T[],
@@ -13,7 +19,9 @@ export function visibleBlogPosts<T extends BlogVisibility>(
   return posts
     .filter(
       ({ data }) =>
-        !data.draft && (locale !== "zh" || Boolean(data.bodyZh?.trim())),
+        !data.draft &&
+        (locale !== "zh" || Boolean(data.bodyZh?.trim())) &&
+        (locale !== "zh-hant" || Boolean(data.bodyHant?.trim())),
     )
     .sort(
       (a, b) =>
@@ -27,7 +35,7 @@ export function blogPageHref(page: number, locale: Locale) {
   return localePath(page === 1 ? "/blog/" : "/blog/page/" + page + "/", locale);
 }
 export function blogHref(slug: string, locale: Locale) {
-  return localePath("/blog/" + slug + "/", locale === "zh" ? "zh" : "en");
+  return localePath("/blog/" + slug + "/", blogLanguage(locale));
 }
 export function pagePosts<T>(posts: T[], page: number): T[] {
   if (!Number.isInteger(page) || page < 1 || page > blogPageCount(posts.length))

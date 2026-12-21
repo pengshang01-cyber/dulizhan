@@ -2,12 +2,13 @@ import { describe, expect, it } from "vitest";
 import sharp from "sharp";
 import { fileURLToPath } from "node:url";
 import site from "../data/site.json";
-import { locales } from "../i18n/locales";
+import { locales, isChinese } from "../i18n/locales";
 import { wordmarkFrame } from "./site-logo";
 
 describe("Junbeili logo", () => {
   it("keeps the Chinese logo and does not crop an unrelated replacement", () => {
     expect(wordmarkFrame("zh", site.logo)).toBeUndefined();
+    expect(wordmarkFrame("zh-hant", site.logo)).toBeUndefined();
     expect(
       wordmarkFrame("en", "../assets/images/site/other.png"),
     ).toBeUndefined();
@@ -16,7 +17,7 @@ describe("Junbeili logo", () => {
 
   it("ends the wordmark in the transparent gap before the Chinese characters", async () => {
     const frame = wordmarkFrame("en", site.logo)!;
-    for (const locale of locales.filter((code) => code !== "zh")) {
+    for (const locale of locales.filter((code) => !isChinese(code))) {
       expect(wordmarkFrame(locale, site.logo)).toEqual(frame);
     }
     const file = fileURLToPath(

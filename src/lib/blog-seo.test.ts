@@ -36,7 +36,7 @@ describe("Article structured data", () => {
       "@type": "Article",
       headline: "采购指南",
       description: "整理采购规格。",
-      inLanguage: "zh-CN",
+      inLanguage: "zh-Hans",
       datePublished: "2026-11-17",
     });
     expect(result).not.toHaveProperty("image");

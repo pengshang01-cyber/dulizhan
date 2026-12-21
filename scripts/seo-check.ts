@@ -107,7 +107,7 @@ export async function checkSeo(directory: string) {
       nodes.find((node) => node.tagName === "html")!,
       "lang",
     );
-    const chinese = language === "zh-CN";
+    const chinese = /^zh(?:-|$)/i.test(language);
     const select = (tag: string, key?: string, value?: string) =>
       nodes.filter(
         (node) =>
@@ -148,6 +148,11 @@ export async function checkSeo(directory: string) {
       if (seen.has(key))
         errors.push(`${route}: ${name} 与 ${seen.get(key)} 重复`);
       else seen.set(key, route);
+      const minimum =
+        name === "title" ? (chinese ? 15 : 30) : chinese ? 40 : 70;
+      const length = [...value.trim()].length;
+      if (length < minimum)
+        errors.push(`${route}: ${name} ${length} 字符，少于 ${minimum}`);
       if ([...value].length > limit)
         warnings.push(
           `${route}: ${name} ${[...value].length} 字符，超过 ${limit}`,

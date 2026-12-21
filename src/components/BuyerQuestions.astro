@@ -1,0 +1,28 @@
+---
+import { faqData } from "../lib/seo";
+import JsonLd from "./JsonLd.astro";
+interface Props {
+  title: string;
+  questions: string[][];
+}
+const { title, questions } = Astro.props;
+const items = questions.map(([question, answer]) => ({ question, answer }));
+---
+
+<section
+  class="mt-12 max-w-4xl border-t border-line pt-8"
+  aria-labelledby="buyer-questions"
+>
+  <h2 class="font-display text-card-title" id="buyer-questions">
+    {title}
+  </h2>
+  <dl class="mt-4 divide-y divide-line">
+    {items.map(({ question, answer }) => (
+      <div class="py-4">
+        <dt class="font-semibold">{question}</dt>
+        <dd class="mt-2 leading-relaxed text-ink-soft">{answer}</dd>
+      </div>
+    ))}
+  </dl>
+  <JsonLd data={faqData(items)} />
+</section>

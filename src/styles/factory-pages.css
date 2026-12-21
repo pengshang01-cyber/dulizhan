@@ -548,8 +548,8 @@
   border-radius: 8px;
 }
 
-.m54 :lang(zh-CN):is(h1, h2, h3),
-html[lang="zh-CN"] .m54 :is(h1, h2, h3) {
+.m54 :lang(zh):is(h1, h2, h3),
+html:lang(zh) .m54 :is(h1, h2, h3) {
   letter-spacing: 0;
   line-height: 1.19;
 }

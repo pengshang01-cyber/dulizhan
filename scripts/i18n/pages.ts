@@ -1,6 +1,11 @@
 import { readFileSync, readdirSync } from "node:fs";
 import { parse, type DefaultTreeAdapterMap } from "parse5";
-import { locales, markets, tags } from "../../src/i18n/locales.ts";
+import {
+  locales,
+  markets,
+  tags,
+  alternateTags,
+} from "../../src/i18n/locales.ts";
 import { localePath, unlocalizedPath } from "../../src/i18n/routing.ts";
 import { prohibited, validateLocales } from "./validate.ts";
 
@@ -21,7 +26,7 @@ const canonicalName = (file: string) => "/" + file.replace(/index\.html$/, "");
 const numbers = (s: string) => s.match(/\d+(?:[.,]\d+)*/g) ?? [];
 const code =
   /[A-Z][A-Z0-9-]*\d[A-Z0-9-]+|粤XK16-205-00583|0203042|ISO 9001:2015|FDA 21 CFR 176\.170|GB 4806\.8-2022|21A45/g;
-function extract(file: string) {
+function extract(file: string, skipBowlGuide = false) {
   const text: string[] = [],
     attrs: string[] = [],
     links: string[] = [],
@@ -40,6 +45,8 @@ function extract(file: string) {
     }
     if ("tagName" in n) {
       const a = Object.fromEntries(n.attrs.map((v) => [v.name, v.value]));
+      // 纸碗采购说明仅在中英文展示。繁简逐项对照，其他市场比较共同的页面内容。
+      if (skipBowlGuide && "data-bowl-guide" in a) return;
       if ("data-inquiry-form" in a) {
         for (const key of [
           "form.selectedProduct",
@@ -126,12 +133,15 @@ for (const file of html) {
 }
 const enFiles = html.filter(
   (p) =>
-    !/^(?:zh|es|fr|de|pt|ru|ar|styleguide)\//.test(p) &&
+    !/^(?:zh-hant|zh|es|fr|de|pt|ru|ar|styleguide)\//.test(p) &&
     (!/^blog\/[^/]+/.test(p) ||
       /^blog\/(?:index\.html|page\/|exhibitions\/)/.test(p)),
 );
 for (const file of enFiles) {
-  const original = extract(file);
+  const original = extract(
+    file,
+    file === "products/paper-bowls-trays/index.html",
+  );
   const path = canonicalName(file);
   const long = new Set(
     [...original.text, ...original.attrs].filter(
@@ -147,7 +157,11 @@ for (const file of enFiles) {
     if (target.index !== original.index || target.index !== urls.has(route))
       fail("收录或网站地图不符");
     for (const code of locales)
-      if (target.alts.get(tags[code]) !== localePath(path, code))
+      if (
+        alternateTags(code).some(
+          (tag) => target.alts.get(tag) !== localePath(path, code),
+        )
+      )
         fail("缺对应语言 " + code);
     if (target.alts.get("x-default") !== path) fail("缺英文默认网址");
     const lost = minus(original.links, target.links);
@@ -190,6 +204,96 @@ for (const file of enFiles) {
     if (copied) fail("未翻译 " + copied.slice(0, 100));
   }
 }
+const simplified = html.filter((p) => p.startsWith("zh/"));
+for (const file of simplified) {
+  const route = canonicalName(file);
+  const base = unlocalizedPath(route);
+  const targetFile = "zh-hant/" + file.slice(3);
+  if (!html.includes(targetFile)) {
+    issues.push("缺少繁体页面 " + route);
+    continue;
+  }
+  const hans = extract(file);
+  const hant = extract(targetFile);
+  const fail = (s: string) => issues.push(canonicalName(targetFile) + " " + s);
+  if (hans.lang !== tags.zh || hant.lang !== tags["zh-hant"])
+    fail("中文语言标记错误");
+  if (
+    hant.index !== hans.index ||
+    hant.index !== urls.has(canonicalName(targetFile))
+  )
+    fail("网站地图或收录不符");
+  for (const doc of [hans, hant, extract(file.slice(3))]) {
+    for (const l of ["en", "zh", "zh-hant"] as const)
+      for (const tag of alternateTags(l))
+        if (doc.alts.get(tag) !== localePath(base, l))
+          fail("缺少对应语言 " + tag);
+    if (doc.alts.get("x-default") !== base) fail("默认网址错误");
+  }
+  const a = facts(hans.all),
+    b = facts(hant.all);
+  const lost = minus(a, b),
+    added = minus(b, a);
+  if (lost.length || added.length)
+    fail(
+      "数字或编号不符 -" +
+        lost.slice(0, 5).join(" ") +
+        " +" +
+        added.slice(0, 5).join(" "),
+    );
+  // 繁体网页沿用海外版目录与设计模板，文章本身有繁体版。
+  const expectedLinks = hans.links.map((path) =>
+    path.replace(
+      /^(\/(?:catalog|product-media)\/.+)-zh\.(pdf|svg)$/,
+      "$1-en.$2",
+    ),
+  );
+  if (
+    minus(expectedLinks, hant.links).length ||
+    minus(hant.links, expectedLinks).length
+  )
+    fail("站内链接不符");
+  if (
+    /\{\{(?:site|report)\.|\{(?:name|value|product|year|page|label|booth)\}/.test(
+      hant.all,
+    )
+  )
+    fail("变量未替换");
+  for (const name of [
+    "上海赛威认证有限公司",
+    "精准通检测认证（广东）有限公司",
+    "SAI Global",
+    "SGS",
+    "Soar Testing Certification (GuangDong)",
+    "Junbeili",
+  ]) {
+    if (hans.all.includes(name) && !hant.all.includes(name))
+      fail("品牌或机构名称不符 " + name);
+  }
+  if (
+    /(?:報價|產品|服務|印刷|圖案)定制|起訂量|詢盤|電子郵箱|視頻|軟件|在線預覽/.test(
+      hant.all,
+    )
+  )
+    fail("用詞尚待核對");
+  if (base === "/" && !hant.all.includes("2012")) fail("开厂年份不符");
+  const hasTemperature = /200\s*(?:°\s*C|℃)|392\s*°\s*F/.test(hant.all);
+  const sixCups =
+    /^\/products\/pet-coated-baking-cups\/(?:pet-coated-(?:boat|leaf|rectangular|round|square|triangular)-cups\/)?$/.test(
+      base,
+    );
+  const comparison =
+    base === "/blog/pet-coated-or-uncoated-baking-cups/" &&
+    /僅適用於[\s\S]{0,40}圓形、正方形、長方形、三角形、樹葉形和船型六款/.test(
+      hant.all,
+    );
+  if (
+    hasTemperature !== (sixCups || comparison) ||
+    (hasTemperature && !/30\s*分鐘/.test(hant.all))
+  )
+    fail("淋膜纸杯使用范围错误");
+}
+console.log("简繁逐页核对 " + simplified.length + " 对");
 console.log(
   "多语言逐页核对 " +
     enFiles.length +

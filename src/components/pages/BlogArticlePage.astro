@@ -1,6 +1,10 @@
 ---
+import guide from "../../i18n/guide-copy.json";
+import BuyerQuestions from "../BuyerQuestions.astro";
+import LinerMeasurements from "../LinerMeasurements.astro";
 import { getImage, Image } from "astro:assets";
 import type { ImageMetadata } from "astro";
+import { tags as languageTags } from "../../i18n/locales";
 import { site } from "../../config/site";
 import { confirmedLocalized, t, type Locale } from "../../i18n/utils";
 import { configuredOrigin } from "../../lib/seo";
@@ -32,6 +36,7 @@ const previous = posts[index + 1];
 const next = posts[index - 1];
 const languagePaths = {
   en: blogHref(post.id, "en"),
+  ...(data.bodyHant?.trim() && { "zh-hant": blogHref(post.id, "zh-hant") }),
   ...(data.bodyZh?.trim() && { zh: blogHref(post.id, "zh") }),
 };
 const images = import.meta.glob<ImageMetadata>(
@@ -39,7 +44,11 @@ const images = import.meta.glob<ImageMetadata>(
   { eager: true, import: "default" },
 );
 const rendered = await renderBlogMarkdown(
-  locale === "zh" ? data.bodyZh : data.bodyEn,
+  locale === "zh-hant"
+    ? data.bodyHant!
+    : locale === "zh"
+      ? data.bodyZh
+      : data.bodyEn,
   locale,
   async (path) => {
     const key = path.replace(/^\.\.\/\.\.\/assets\//, "/src/assets/");
@@ -57,11 +66,21 @@ const rendered = await renderBlogMarkdown(
     };
   },
 );
+const liner =
+  post.id === "cupcake-liner-sizes-chart" &&
+  (locale === "en" || locale === "zh" || locale === "zh-hant")
+    ? guide[locale]
+    : undefined;
+const [before, after] = liner
+  ? rendered.html.split("<p>[liner-measurements]</p>")
+  : [rendered.html];
+if (liner && after === undefined)
+  throw new Error("纸托文章缺少量尺寸示意图标记");
 const related = (await getProducts()).filter((product) =>
   data.relatedProducts.includes(product.data.slug),
 );
 const formatted = (date: string) =>
-  new Intl.DateTimeFormat(locale === "zh" ? "zh-CN" : "en-US", {
+  new Intl.DateTimeFormat(languageTags[locale], {
     dateStyle: "long",
     timeZone: "UTC",
   }).format(new Date(date + "T00:00:00Z"));
@@ -124,13 +143,16 @@ const url = new URL(blogHref(post.id, locale), origin).href;
     </header>
     <Image
       src={data.cover}
-      alt={t(
-        data.cover.src.includes("placeholder")
-          ? "blog.placeholder"
-          : "blog.cover",
-        locale,
-        { title },
-      )}
+      alt={
+        data.coverAlt?.[locale] ??
+        t(
+          data.cover.src.includes("placeholder")
+            ? "blog.placeholder"
+            : "blog.cover",
+          locale,
+          { title },
+        )
+      }
       widths={[480, 800, 1200, 1600]}
       sizes="(min-width: 1280px) 1200px, calc(100vw - 2.5rem)"
       format="webp"
@@ -163,11 +185,16 @@ const url = new URL(blogHref(post.id, locale), origin).href;
           </nav>
         )}
       </aside>
-      <article
-        class="blog-prose min-w-0 max-w-none"
-        data-blog-body
-        set:html={rendered.html}
-      />
+      <article class="min-w-0" data-blog-body>
+        <div class="blog-prose max-w-none" set:html={before} />
+        {liner && (
+          <>
+            <LinerMeasurements labels={liner.diagram} caption={liner.caption} />
+            <div class="blog-prose max-w-none" set:html={after} />
+            <BuyerQuestions title={liner.label} questions={liner.liner} />
+          </>
+        )}
+      </article>
     </div>
     {(previous || next) && (
       <nav

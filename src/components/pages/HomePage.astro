@@ -1,6 +1,6 @@
 ---
 import { companyFigures } from "../../lib/company";
-import { englishNote, assetLanguage } from "../../i18n/locales";
+import { articleNote, blogLanguage, tags } from "../../i18n/locales";
 import { currentCertificates } from "../../lib/factory-documents";
 import {
   t,
@@ -139,7 +139,11 @@ const { founded } = companyFigures(site);
             <span class="news-cover">
               <Image
                 src={p.data.cover}
-                alt=""
+                alt={
+                  p.data.coverAlt?.[locale] ??
+                  confirmedLocalized(p.data.title, blogLanguage(locale)) ??
+                  p.id
+                }
                 widths={[200, 360, 560]}
                 sizes="(max-width: 700px) 100px, 30vw"
                 loading="lazy"
@@ -148,9 +152,9 @@ const { founded } = companyFigures(site);
             </span>
             <div>
               <time datetime={p.data.date}>{p.data.date}</time>
-              <h3 lang={assetLanguage(locale)} dir="auto">
-                {confirmedLocalized(p.data.title, assetLanguage(locale))}
-                {englishNote(locale)}
+              <h3 lang={tags[blogLanguage(locale)]} dir="auto">
+                {confirmedLocalized(p.data.title, blogLanguage(locale))}
+                {articleNote(locale)}
               </h3>
             </div>
           </a>

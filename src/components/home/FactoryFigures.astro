@@ -24,10 +24,9 @@ const { locale } = Astro.props;
       {site.stats
         .map((stat) => {
           const value = confirmedText(
-            (locale === "zh" && stat.valueZh) ||
-              (stat.valueZh
-                ? localized({ en: stat.value }, locale)
-                : stat.value),
+            stat.valueZh
+              ? localized({ en: stat.value, zh: stat.valueZh }, locale)
+              : stat.value,
           );
           const year = stat.id === "founded";
           return {

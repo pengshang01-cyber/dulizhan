@@ -1,4 +1,5 @@
 ---
+import { isChinese } from "../i18n/locales";
 import { englishNote, assetLanguage } from "../i18n/locales";
 import { analyticsId } from "../config/analytics";
 import { t, confirmedLocalized, type Locale } from "../i18n/utils";
@@ -47,7 +48,7 @@ const wechatContact = {
   href: undefined,
 };
 const contacts = (
-  locale === "zh"
+  isChinese(locale)
     ? [wechatContact, phoneContact, emailContact]
     : [emailContact, phoneContact, whatsappContact, wechatContact]
 ).filter(({ value }) => value);

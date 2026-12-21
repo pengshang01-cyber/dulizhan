@@ -1,6 +1,8 @@
 import { describe, expect, it } from "vitest";
 import { site } from "../config/site";
 import { locales } from "../i18n/locales";
+import copy from "../i18n/guide-copy.json";
+import chart from "../content/blog/cupcake-liner-sizes-chart.json";
 import { getFaqs } from "./faq";
 import { faqData } from "./seo";
 import { buyerGuideText } from "./blog-facts";
@@ -9,6 +11,26 @@ import imports from "../content/blog/import-baking-packaging-from-china.json";
 import quantities from "../content/blog/printed-cupcake-liner-minimum-order-lead-time.json";
 
 describe("buyer guidance", () => {
+  it.each(["en", "zh", "zh-hant"] as const)(
+    "matches the liner conversions and buyer answers in %s",
+    (l) => {
+      const article =
+        l === "en" ? chart.bodyEn : l === "zh" ? chart.bodyZh : chart.bodyHant;
+      const lines = article
+        .split("\n")
+        .filter((s) => /^\| \d+(?:\.\d+)? \/ /.test(s));
+      expect(lines).toHaveLength(17);
+      for (const line of lines)
+        for (const pair of line.split("|").slice(1, 4)) {
+          const [mm, inches] = pair.split("/").map(Number);
+          expect(inches).toBe(Number((mm / 25.4).toFixed(2)));
+        }
+      expect(article.split("[liner-measurements]")).toHaveLength(2);
+      expect(copy[l].intro).toMatch(/260 g\/m² PE.*280 g\/m² PE/);
+      expect(copy[l].bowl).toHaveLength(4);
+      expect(copy[l].liner).toHaveLength(6);
+    },
+  );
   it.each(["en", "zh"] as const)(
     "uses the published samples and order terms in %s",
     (locale) => {
@@ -55,7 +77,13 @@ describe("buyer guidance", () => {
       const normalized = order!.answer.replace(/[\s,\u2066\u2069]/gu, "");
       for (const pieces of [300000, 240000, 200000]) {
         const zh = pieces / 10000 + "万";
-        expect(normalized).toContain(locale === "zh" ? zh : String(pieces));
+        expect(normalized).toContain(
+          locale === "zh"
+            ? zh
+            : locale === "zh-hant"
+              ? zh.replace("万", "萬")
+              : String(pieces),
+        );
         expect(quantities.bodyEn).toContain(pieces.toLocaleString("en-US"));
         expect(quantities.bodyZh.replaceAll(" ", "")).toContain(zh);
       }

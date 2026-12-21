@@ -1,4 +1,5 @@
 ---
+import { isChinese } from "../i18n/locales";
 import { Image } from "astro:assets";
 import { site } from "../config/site";
 import { confirmedLocalized, t, type Locale } from "../i18n/utils";
@@ -34,7 +35,7 @@ const metrics = [
   ],
   [t("trust.people", locale), confirmedText(profile.employeeCount)],
   [t("trust.lines", locale), confirmedText(profile.productionLineCount)],
-  [t("trust.regions", locale), regions.join(locale === "zh" ? "、" : ", ")],
+  [t("trust.regions", locale), regions.join(isChinese(locale) ? "、" : ", ")],
 ].filter(([, value]) => value);
 const quality = confirmedLocalized(profile.qualityControl, locale);
 const photos = (entries: typeof profile.tradeShowPhotos) =>

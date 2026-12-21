@@ -67,3 +67,42 @@ export function sources() {
       });
   return result;
 }
+
+// 繁体文案按简体原句去重，避免英文相同但中文不同的两条资料互相覆盖。
+export function hantSources() {
+  const source = new Set<string>();
+  const add = (v: unknown) => {
+    if (typeof v === "string" && v.trim() && !hasPlaceholder(v))
+      source.add(v.trim());
+  };
+  const read = (file: string) => JSON.parse(readFileSync(file, "utf8"));
+  for (const [key, value] of Object.entries(read("src/i18n/zh.json")))
+    if (!key.startsWith("country.")) add(value);
+  const visit = (v: unknown) => {
+    if (!v || typeof v !== "object") return;
+    if ("zh" in v && "en" in v && !("zh-hant" in v)) add(v.zh);
+    else for (const item of Object.values(v)) visit(item);
+  };
+  const hidden = new Set<string>();
+  for (const dir of [
+    "src/content/products",
+    "src/content/categories",
+    "src/content/blog",
+    "src/data",
+    "data/product-specs",
+    "data/product-specs/catalog",
+  ]) {
+    for (const name of readdirSync(dir).sort()) {
+      if (!name.endsWith(".json") || name === "schema.json" || hidden.has(name))
+        continue;
+      const doc = read(dir + "/" + name);
+      if (doc.draft) {
+        if (dir === "src/content/products") hidden.add(name);
+        continue;
+      }
+      visit(doc);
+    }
+  }
+  for (const row of read("src/data/site.json").stats) add(row.valueZh);
+  return source;
+}

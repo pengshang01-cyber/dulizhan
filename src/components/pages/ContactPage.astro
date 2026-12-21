@@ -1,4 +1,5 @@
 ---
+import { isChinese } from "../../i18n/locales";
 import OrderTerms from "../OrderTerms.astro";
 import { localePath } from "../../i18n/routing";
 import { t, confirmedLocalized, type Locale } from "../../i18n/utils";
@@ -58,10 +59,9 @@ const contactCards = {
     href: undefined,
   },
 };
-const order =
-  locale === "zh"
-    ? (["wechat", "phone", "whatsapp", "email", "address"] as const)
-    : (["email", "phone", "whatsapp", "address", "wechat"] as const);
+const order = isChinese(locale)
+  ? (["wechat", "phone", "whatsapp", "email", "address"] as const)
+  : (["email", "phone", "whatsapp", "address", "wechat"] as const);
 const contacts = order
   .map((key) => contactCards[key])
   .filter(({ value }) => value);

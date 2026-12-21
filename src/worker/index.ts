@@ -189,11 +189,11 @@ export async function handleRequest(
   dependencies: InquiryDependencies = {},
 ): Promise<Response> {
   const { hostname, pathname, search } = new URL(request.url);
-  const newsAlias = /^(\/(?:zh|es|fr|de|pt|ru|ar))?\/news(?=\/|$)/.test(
+  const newsAlias = /^(\/(?:zh-hant|zh|es|fr|de|pt|ru|ar))?\/news(?=\/|$)/.test(
     pathname,
   )
     ? pathname
-        .replace(/^(\/(?:zh|es|fr|de|pt|ru|ar))?\/news/, "$1/blog")
+        .replace(/^(\/(?:zh-hant|zh|es|fr|de|pt|ru|ar))?\/news/, "$1/blog")
         .replace(/\/?$/, "/")
     : undefined;
   const mergedPath = mergedProductPath(pathname) ?? newsAlias;

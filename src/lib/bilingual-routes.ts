@@ -1,4 +1,4 @@
-import { locales, markets } from "../i18n/locales";
+import { locales } from "../i18n/locales";
 export function bilingualRoutes() {
   return locales.map((locale) => ({
     params: { lang: locale === "en" ? undefined : locale },
@@ -6,8 +6,10 @@ export function bilingualRoutes() {
   }));
 }
 export function marketPaths() {
-  return markets.map((locale) => ({
-    params: { market: locale },
-    props: { locale },
-  }));
+  return locales
+    .filter((code) => code !== "zh" && code !== "en")
+    .map((locale) => ({
+      params: { market: locale },
+      props: { locale },
+    }));
 }

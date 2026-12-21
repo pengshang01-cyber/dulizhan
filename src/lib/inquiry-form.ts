@@ -282,7 +282,13 @@ export function initializeInquiryForms() {
           widgetId = api.render(widget, {
             sitekey: siteKey,
             language:
-              locale === "zh" ? "zh-cn" : locale === "pt" ? "pt-br" : locale,
+              locale === "zh-hant"
+                ? "zh-tw"
+                : locale === "zh"
+                  ? "zh-cn"
+                  : locale === "pt"
+                    ? "pt-br"
+                    : locale,
             theme: "light",
             size: widget.clientWidth < 300 ? "compact" : "flexible",
             callback: (value: string) => {

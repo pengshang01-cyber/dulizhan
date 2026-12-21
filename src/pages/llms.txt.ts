@@ -7,7 +7,7 @@ import { blogHref } from "../lib/blog-rules";
 import { companyFigures } from "../lib/company";
 import { currentCertificates } from "../lib/factory-documents";
 import { socialAccounts } from "../lib/social-links";
-import { localized, t } from "../i18n/utils";
+import { localized, traditionalText, t } from "../i18n/utils";
 import { getProducts, getVisibleCategories } from "../lib/products";
 import { technicalSpec } from "../lib/product-technical";
 import { confirmedText, configuredOrigin } from "../lib/seo";
@@ -82,6 +82,13 @@ export const GET: APIRoute = async () => {
       link(data.title.en, blogHref(id, "en")) +
       (data.bodyZh?.trim()
         ? " · " + reference(data.title.zh || "中文", blogHref(id, "zh"))
+        : "") +
+      (data.bodyHant?.trim()
+        ? " · " +
+          reference(
+            traditionalText(data.title.zh || "繁體中文"),
+            blogHref(id, "zh-hant"),
+          )
         : ""),
   );
   const certificates = currentCertificates(site.certificates).map((doc) =>
