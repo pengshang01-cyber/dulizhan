@@ -15,10 +15,7 @@
       "en": "Material: Silicone-coated parchment, 40 g/m².",
       "zh": "材料：硅油纸，40 g/m²。"
     },
-    {
-      "en": "Base diameter: 160–230 mm.",
-      "zh": "底径：160–230 mm。"
-    },
+    { "en": "Base diameter: 160–230 mm.", "zh": "底径：160–230 mm。" },
     {
       "en": "Colors include Natural kraft, White.",
       "zh": "颜色可选本色、白色。"
@@ -26,17 +23,10 @@
   ],
   "images": [
     {
-      "image": "../../assets/images/products/round-parchment-air-fryer-liners-01.webp",
+      "image": "../../assets/images/products/round-parchment-air-fryer-liners-m75-n25.webp",
       "alt": {
-        "en": "Round Parchment Air Fryer Liners — round liner with pleated walls",
-        "zh": "圆形硅油空气炸锅纸，折纹边缘的圆形空气炸锅纸"
-      }
-    },
-    {
-      "image": "../../assets/images/products/round-parchment-air-fryer-liners-02.webp",
-      "alt": {
-        "en": "Round Parchment Air Fryer Liners — round interior from above",
-        "zh": "圆形硅油空气炸锅纸，圆形纸盘俯视"
+        "en": "Round Parchment Air Fryer Liners — Natural kraft",
+        "zh": "圆形硅油空气炸锅纸产品图，本色"
       }
     }
   ],
@@ -81,5 +71,6 @@
     "zh": "圆形硅油空气炸锅纸沿圆形篮底放置。按篮底选规格，并按电器厂家的说明使用纸垫。"
   },
   "featured": false,
-  "order": 68
+  "order": 68,
+  "photoFirst": true
 }

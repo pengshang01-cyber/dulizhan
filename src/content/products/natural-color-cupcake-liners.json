@@ -12,28 +12,15 @@
       "en": "Material: Greaseproof paper, no film coating, 38 g/m².",
       "zh": "材料：防油纸，不带淋膜，38 g/m²。"
     },
-    {
-      "en": "Listed sizes include 11 cm.",
-      "zh": "规格包括11 厘米。"
-    },
-    {
-      "en": "Colors include Natural kraft.",
-      "zh": "颜色可选本色。"
-    }
+    { "en": "Listed sizes include 11 cm.", "zh": "规格包括11 厘米。" },
+    { "en": "Colors include Natural kraft.", "zh": "颜色可选本色。" }
   ],
   "images": [
     {
-      "image": "../../assets/images/products/natural-color-cupcake-liners-01.webp",
+      "image": "../../assets/images/products/natural-color-cupcake-liners-m75-n14v.webp",
       "alt": {
-        "en": "Natural-Color Cupcake Liners — natural-color liner shown from three angles",
-        "zh": "本色蛋糕纸托，本色纸托三视图"
-      }
-    },
-    {
-      "image": "../../assets/images/products/natural-color-cupcake-liners-02.webp",
-      "alt": {
-        "en": "Natural-Color Cupcake Liners — angled view of the natural-color fluted liner",
-        "zh": "本色蛋糕纸托，本色褶纹纸托斜视"
+        "en": "Natural-Color Cupcake Liners — Natural kraft",
+        "zh": "本色蛋糕纸托产品图，本色"
       }
     }
   ],
@@ -72,5 +59,6 @@
     "zh": "本色蛋糕纸托围在小蛋糕四周，露出纸张本身的颜色。资料列有纸片规格，给现有连模配纸托时还要核对成形后的底径。"
   },
   "featured": false,
-  "order": 83
+  "order": 83,
+  "photoFirst": true
 }

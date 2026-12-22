@@ -8,33 +8,14 @@
     "zh": "方形纸盒盖为透明盖，合盖后也便于看见甜点。配盖时先认准盒身型号，再依据盒口核对盖边。"
   },
   "buyerPoints": [
-    {
-      "en": "Material: Clear PET sheet.",
-      "zh": "材料：PET 透明片（塑料）。"
-    },
-    {
-      "en": "Base length: 88–133 mm.",
-      "zh": "底部长：88–133 mm。"
-    },
-    {
-      "en": "Colors include Clear.",
-      "zh": "颜色可选透明。"
-    }
+    { "en": "Material: Clear PET sheet.", "zh": "材料：PET 透明片（塑料）。" },
+    { "en": "Base length: 88–133 mm.", "zh": "底部长：88–133 mm。" },
+    { "en": "Colors include Clear.", "zh": "颜色可选透明。" }
   ],
   "images": [
     {
-      "image": "../../assets/images/products/square-paper-box-lids-m16-photo.webp",
-      "alt": {
-        "en": "Transparent mini square paper-box lid, top side up",
-        "zh": "顶面朝上的透明迷你正方形纸盒盖"
-      }
-    },
-    {
-      "image": "../../assets/images/products/square-paper-box-lids-02.webp",
-      "alt": {
-        "en": "Square Paper Box Lids — clear square lid from above",
-        "zh": "正方形纸盒盖，透明方形盒盖俯视"
-      }
+      "image": "../../assets/images/products/square-paper-box-lids-m75-s35.webp",
+      "alt": { "en": "Square Paper Box Lids", "zh": "正方形纸盒盖" }
     },
     {
       "image": "../../assets/images/products/square-paper-box-lids-mini-88-x-88-x-25-mm-m16-size-comparison.webp",
@@ -110,5 +91,6 @@
     "zh": "方形纸盒盖为透明盖，合盖后也便于看见甜点。配盖时先认准盒身型号，再依据盒口核对盖边。"
   },
   "featured": false,
-  "order": 94
+  "order": 94,
+  "photoFirst": true
 }

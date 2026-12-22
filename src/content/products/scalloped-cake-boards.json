@@ -12,10 +12,7 @@
       "en": "Material: Gold-film laminated greyboard.",
       "zh": "材料：灰板覆金膜。"
     },
-    {
-      "en": "Listed sizes include 3–14 in.",
-      "zh": "规格包括3–14 英寸。"
-    },
+    { "en": "Listed sizes include 3–14 in.", "zh": "规格包括3–14 英寸。" },
     {
       "en": "Customization is available. Include your size and design requirements when requesting a quote.",
       "zh": "可定制。询价时请写明所需规格和设计要求。"
@@ -23,11 +20,8 @@
   ],
   "images": [
     {
-      "image": "../../assets/images/products/scalloped-cake-boards-01.webp",
-      "alt": {
-        "en": "Round gold cake board with a scalloped edge",
-        "zh": "带花边的圆形金色蛋糕板"
-      }
+      "image": "../../assets/images/products/scalloped-cake-boards-m75-g34.webp",
+      "alt": { "en": "Smooth Scalloped Cake Boards", "zh": "光面花边蛋糕板" }
     }
   ],
   "material": { "en": "Gold-film laminated greyboard", "zh": "灰板覆金膜" },
@@ -54,5 +48,6 @@
     "zh": "花边蛋糕板的外圈可在蛋糕下面形成装饰边。配方盒或圆盒时，按花边最外侧量宽度。"
   },
   "featured": false,
-  "order": 104
+  "order": 104,
+  "photoFirst": true
 }

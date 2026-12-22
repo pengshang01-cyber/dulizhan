@@ -30,10 +30,10 @@
   ],
   "images": [
     {
-      "image": "../../assets/images/products/gold-cake-card-strips-m16-photo.webp",
+      "image": "../../assets/images/products/gold-cake-card-strips-m75-g32.webp",
       "alt": {
-        "en": "Slim gold cake card with its small tab, viewed from above",
-        "zh": "细长条金卡垫俯拍，可见短边与拉耳"
+        "en": "Gold Cake Card Strips",
+        "zh": "细长条金卡垫"
       }
     },
     {
@@ -117,5 +117,6 @@
     "zh": "细长条金卡垫适合狭长糕点，摆上后仍可从侧面看见成品。可按糕点实长决定两端要露出多少金色卡面。"
   },
   "featured": false,
-  "order": 113
+  "order": 113,
+  "photoFirst": true
 }

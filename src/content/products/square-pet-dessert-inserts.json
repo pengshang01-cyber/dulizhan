@@ -8,32 +8,16 @@
     "zh": "方形透明 PET 托为单份方形甜点提供独立位置。不同规格除了对杯底，也要看托高，尤其是外盒顶部空间较小时。"
   },
   "buyerPoints": [
-    {
-      "en": "Material: Clear PET sheet.",
-      "zh": "材料：PET 透明片（塑料）。"
-    },
-    {
-      "en": "Height: 30–35 mm.",
-      "zh": "成形高度：30–35 mm。"
-    },
-    {
-      "en": "Colors include Clear.",
-      "zh": "颜色可选透明。"
-    }
+    { "en": "Material: Clear PET sheet.", "zh": "材料：PET 透明片（塑料）。" },
+    { "en": "Height: 30–35 mm.", "zh": "成形高度：30–35 mm。" },
+    { "en": "Colors include Clear.", "zh": "颜色可选透明。" }
   ],
   "images": [
     {
-      "image": "../../assets/images/products/square-pet-dessert-inserts-01.webp",
+      "image": "../../assets/images/products/square-pet-dessert-inserts-m75-s21.webp",
       "alt": {
-        "en": "Square PET Dessert Inserts — clear square insert with pleated sides",
-        "zh": "方形 PET 塑料托，透明方形折纹甜品托"
-      }
-    },
-    {
-      "image": "../../assets/images/products/square-pet-dessert-inserts-02.webp",
-      "alt": {
-        "en": "Square PET Dessert Inserts — clear square opening from above",
-        "zh": "方形 PET 塑料托，透明方形托开口俯视"
+        "en": "Square PET Dessert Inserts — Transparent with yellow flowers",
+        "zh": "方形 PET 塑料托产品图，透明底黄花"
       }
     }
   ],
@@ -76,5 +60,6 @@
     "zh": "方形透明 PET 托为单份方形甜点提供独立位置。不同规格除了对杯底，也要看托高，尤其是外盒顶部空间较小时。"
   },
   "featured": false,
-  "order": 2
+  "order": 2,
+  "photoFirst": true
 }

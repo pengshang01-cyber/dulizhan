@@ -301,6 +301,21 @@ describe("Worker inquiry API", () => {
     },
   );
 
+  it.each(["", "/zh", "/zh-hant", "/es", "/fr", "/de", "/pt", "/ru", "/ar"])(
+    "开窗盒退售后保留 %s 的语种和查询条件",
+    async (prefix) => {
+      const parent = "https://junbeili.com" + prefix + "/products/cake-boxes/";
+      for (const suffix of ["", "/"]) {
+        const response = await handleRequest(
+          new Request(parent + "window-cake-boxes" + suffix + "?from=old"),
+          environment(),
+        );
+        expect(response.status).toBe(301);
+        expect(response.headers.get("Location")).toBe(parent + "?from=old");
+      }
+    },
+  );
+
   it.each([
     ["/", "GET"],
     ["/zh/contact/?from=inquiry&utm_source=m8%20review", "GET"],

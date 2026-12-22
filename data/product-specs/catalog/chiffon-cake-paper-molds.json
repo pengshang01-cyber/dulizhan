@@ -15,12 +15,12 @@
     "zh": "PE 淋膜纸"
   },
   "appearance": {
-    "outside": "#ffffff",
-    "inside": "#ffffff",
+    "outside": "#cfb995",
+    "inside": "#cfb995",
     "finish": "coated",
     "insideMetallic": false,
     "outsideMetallic": false,
-    "colorSource": "采用商品现有色块；没有对应色块时按表中材质示意，非印刷色号。"
+    "colorSource": "2026-12-22 工厂确认三个规格均为本色，按 117 号纸色示意，非印刷色号。"
   },
   "variants": [
     {
@@ -32,9 +32,9 @@
       "row": 231,
       "modelLevel": "rough",
       "listedMm": {
-        "baseDiameter": 93.0,
-        "topDiameter": 110.0,
-        "height": 60.0
+        "baseDiameter": 93,
+        "topDiameter": 110,
+        "height": 60
       },
       "dimensionsText": "底径93 口径110 高60",
       "grammageGsm": 280,
@@ -42,11 +42,11 @@
       "form": "round",
       "style": "smooth",
       "modelMm": {
-        "baseX": 93.0,
-        "baseY": 93.0,
-        "topX": 110.0,
-        "topY": 110.0,
-        "height": 60.0
+        "baseX": 93,
+        "baseY": 93,
+        "topX": 110,
+        "topY": 110,
+        "height": 60
       },
       "pleats": 0,
       "rimMm": 0,
@@ -65,9 +65,9 @@
       "row": 232,
       "modelLevel": "rough",
       "listedMm": {
-        "baseDiameter": 145.0,
-        "topDiameter": 165.0,
-        "height": 65.0
+        "baseDiameter": 145,
+        "topDiameter": 165,
+        "height": 65
       },
       "dimensionsText": "底径145 口径165 高65",
       "grammageGsm": 280,
@@ -75,11 +75,11 @@
       "form": "round",
       "style": "smooth",
       "modelMm": {
-        "baseX": 145.0,
-        "baseY": 145.0,
-        "topX": 165.0,
-        "topY": 165.0,
-        "height": 65.0
+        "baseX": 145,
+        "baseY": 145,
+        "topX": 165,
+        "topY": 165,
+        "height": 65
       },
       "pleats": 0,
       "rimMm": 0,
@@ -98,9 +98,9 @@
       "row": 233,
       "modelLevel": "rough",
       "listedMm": {
-        "baseDiameter": 180.0,
-        "topDiameter": 205.0,
-        "height": 60.0
+        "baseDiameter": 180,
+        "topDiameter": 205,
+        "height": 60
       },
       "dimensionsText": "底径180 口径205 高60",
       "grammageGsm": 280,
@@ -108,11 +108,11 @@
       "form": "round",
       "style": "smooth",
       "modelMm": {
-        "baseX": 180.0,
-        "baseY": 180.0,
-        "topX": 205.0,
-        "topY": 205.0,
-        "height": 60.0
+        "baseX": 180,
+        "baseY": 180,
+        "topX": 205,
+        "topY": 205,
+        "height": 60
       },
       "pleats": 0,
       "rimMm": 0,

@@ -30,17 +30,10 @@
   ],
   "images": [
     {
-      "image": "../../assets/images/products/rectangular-gold-cake-cards-m16-photo.webp",
+      "image": "../../assets/images/products/rectangular-gold-cake-cards-m75-g33.webp",
       "alt": {
-        "en": "Rectangular gold cake card with rounded tab, viewed from above",
-        "zh": "俯拍的大号长方形金卡垫，端部带圆形拉耳"
-      }
-    },
-    {
-      "image": "../../assets/images/products/rectangular-gold-cake-cards-02.webp",
-      "alt": {
-        "en": "Rectangular Gold Cake Cards — small rectangular gold cake card",
-        "zh": "长方形金卡垫，小长方金卡垫"
+        "en": "Rectangular Gold Cake Cards",
+        "zh": "长方形金卡垫"
       }
     },
     {
@@ -155,5 +148,6 @@
     "zh": "长方形金卡垫适合侧边笔直的长条切件。核对卡垫长宽时，既看糕点底部，也看盒内底面。"
   },
   "featured": false,
-  "order": 110
+  "order": 110,
+  "photoFirst": true
 }

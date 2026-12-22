@@ -12,6 +12,10 @@
   },
   "buyerPoints": [
     {
+      "en": "Made to order only.",
+      "zh": "仅接受定制。"
+    },
+    {
       "en": "Material: PE-coated cupstock, 260 g/m².",
       "zh": "材料：PE 淋膜口杯纸，260 g/m²。"
     },
@@ -30,24 +34,10 @@
   ],
   "images": [
     {
-      "image": "../../assets/images/products/rectangular-molded-baking-cups-01.webp",
+      "image": "../../assets/images/products/rectangular-molded-baking-cups-m75-w09.webp",
       "alt": {
-        "en": "Rectangular Molded Baking Cups — rectangular cup with striped walls",
-        "zh": "长方机制杯，条纹外壁长方机制杯"
-      }
-    },
-    {
-      "image": "../../assets/images/products/rectangular-molded-baking-cups-02.webp",
-      "alt": {
-        "en": "Rectangular Molded Baking Cups — rectangular cup with blue and green stripes",
-        "zh": "长方机制杯，蓝绿条纹长方机制杯"
-      }
-    },
-    {
-      "image": "../../assets/images/products/rectangular-molded-baking-cups-03.webp",
-      "alt": {
-        "en": "Rectangular Molded Baking Cups — floral rectangular cup",
-        "zh": "长方机制杯，印花长方机制杯"
+        "en": "Rectangular Molded Baking Cups — White",
+        "zh": "长方机制杯产品图，白色"
       }
     }
   ],
@@ -137,5 +127,10 @@
   },
   "featured": false,
   "order": 116,
-  "moreColorsOnRequest": true
+  "moreColorsOnRequest": true,
+  "leadTime": {
+    "en": "Made to order only. Allow about 25 days, depending on quantity.",
+    "zh": "仅接受定制。交期约 25 天，随数量变化。"
+  },
+  "photoFirst": true
 }

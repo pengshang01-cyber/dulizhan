@@ -14,22 +14,17 @@
       "en": "Material: PET-laminated cupstock, 210 g/m².",
       "zh": "材料：口杯纸加 PET 覆膜，210 g/m²。"
     },
-    {
-      "en": "Base length: 70 mm.",
-      "zh": "底部长：70 mm。"
-    },
-    {
-      "en": "Colors include Brown stripe.",
-      "zh": "颜色可选棕色条纹。"
-    }
+    { "en": "Base length: 70 mm.", "zh": "底部长：70 mm。" },
+    { "en": "Colors include Brown stripe.", "zh": "颜色可选棕色条纹。" }
   ],
   "images": [
     {
-      "image": "../../assets/images/products/mousse-square-dessert-trays-01.webp",
+      "image": "../../assets/images/products/mousse-square-dessert-trays-m75-p10.webp",
       "alt": {
-        "en": "Brown-striped square mousse tray with a scalloped rim",
-        "zh": "带波纹杯沿的棕色条纹方形慕斯托"
-      }
+        "en": "Square Mousse Trays — Brown stripes",
+        "zh": "方形慕斯托产品图，棕色条纹"
+      },
+      "patternExample": true
     }
   ],
   "sizes": [
@@ -68,5 +63,6 @@
     "zh": "方形慕斯托适合展示边线整齐的单份慕斯。先核对点心平底能放进托面，再选外包装。"
   },
   "featured": false,
-  "order": 122
+  "order": 122,
+  "photoFirst": true
 }

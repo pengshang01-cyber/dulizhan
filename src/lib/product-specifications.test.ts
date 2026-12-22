@@ -1,4 +1,10 @@
 import { describe, expect, it } from "vitest";
+import { locales } from "../i18n/locales";
+import { confirmedLocalized } from "../i18n/utils";
+import moldedCup from "../content/products/rectangular-molded-baking-cups.json";
+import whiteLiner from "../content/products/white-cupcake-liners.json";
+import basque from "../content/products/coated-basque-baking-cups.json";
+import chiffon from "../content/products/chiffon-cake-paper-molds.json";
 import {
   formatCartonDimensions,
   formatWeight,
@@ -212,5 +218,48 @@ describe("carton dimensions and shipment weights", () => {
     ["TODO_WEIGHT", undefined],
   ])("keeps the verified unit for %s", (input, expected) => {
     expect(formatWeight(input)).toBe(expected);
+  });
+});
+
+describe("工厂确认的品种、尺寸和交期", () => {
+  it("白色纸托按压平直径，巴斯克按内口计算", () => {
+    expect(whiteLiner.sizes[0]?.name.zh).toBe("压平直径 11 厘米");
+    expect(whiteLiner.sizes[0]).not.toHaveProperty("topDiameterMm");
+    expect(basque.sizes[0]).toMatchObject({
+      baseDiameterMm: 80,
+      topDiameterMm: 100,
+      heightMm: 50,
+    });
+    expect(
+      basque.buyerPoints.some((item) => item.zh.includes("不含外翻")),
+    ).toBe(true);
+  });
+  it("戚风模三个尺寸只用本色，巴斯克的本色和白色各有一张", () => {
+    expect(chiffon.sizes.map((s) => s.name.en)).toEqual([
+      "4 in",
+      "6 in",
+      "8 in",
+    ]);
+    expect(chiffon.colors.map((c) => c.zh)).toEqual(["本色"]);
+    expect(basque.styleGallery.styles.map((s) => s.name.zh)).toEqual([
+      "本色",
+      "白色",
+    ]);
+    expect(basque.images[0]?.image).toBe(basque.styleGallery.styles[0]?.image);
+    expect(new Set(basque.styleGallery.styles.map((s) => s.image)).size).toBe(
+      2,
+    );
+  });
+  it.each(locales)("长方机制杯只接定制，%s 不显示通用现货交期", (locale) => {
+    const copy = confirmedLocalized(moldedCup.leadTime, locale);
+    expect(copy).toContain("25");
+    expect(copy).not.toMatch(/3\s*[-–]\s*7/);
+    const { rows } = productSpecifications(
+      { ...product, leadTime: moldedCup.leadTime },
+      defaults,
+      locale,
+    );
+    expect(rows.map((row) => row[1])).toContain(copy);
+    expect(moldedCup.leadTime.zh).toContain("仅接受定制");
   });
 });

@@ -8,6 +8,11 @@ export function currentProductSlug(slug: string): string {
 }
 
 export function mergedProductPath(path: string): string | undefined {
+  const retired =
+    /^(\/(?:zh-hant|zh|es|fr|de|pt|ru|ar))?\/products\/cake-boxes\/window-cake-boxes\/?$/.exec(
+      path,
+    );
+  if (retired) return (retired[1] ?? "") + "/products/cake-boxes/";
   const hit =
     /^(\/(?:zh-hant|zh|es|fr|de|pt|ru|ar))?\/products\/pet-coated-baking-cups\/([^/]+)\/?$/.exec(
       path,

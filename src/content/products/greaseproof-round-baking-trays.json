@@ -9,31 +9,18 @@
   },
   "buyerPoints": [
     {
-      "en": "Material: Imported natural greaseproof paper, no film coating, 100 g/m².",
-      "zh": "材料：进口本色防油纸，不带淋膜，100 g/m²。"
+      "en": "Both the smaller and larger trays can be made with Chinese or Swedish greaseproof paper.",
+      "zh": "小号和大号都可用国产防油纸或瑞典进口防油纸。"
     },
-    {
-      "en": "Base diameter: 80–165 mm.",
-      "zh": "底径：80–165 mm。"
-    },
-    {
-      "en": "Colors include Natural kraft.",
-      "zh": "颜色可选本色。"
-    }
+    { "en": "Base diameter: 80–165 mm.", "zh": "底径：80–165 mm。" },
+    { "en": "Colors include Natural kraft.", "zh": "颜色可选本色。" }
   ],
   "images": [
     {
-      "image": "../../assets/images/products/greaseproof-round-baking-trays-01.webp",
+      "image": "../../assets/images/products/greaseproof-round-baking-trays-m75-n13.webp",
       "alt": {
-        "en": "Greaseproof Round Baking Trays — natural-color round baking tray",
-        "zh": "防油纸大圆盘，本色圆形防油纸烤盘"
-      }
-    },
-    {
-      "image": "../../assets/images/products/greaseproof-round-baking-trays-02.webp",
-      "alt": {
-        "en": "Greaseproof Round Baking Trays — round baking tray interior",
-        "zh": "防油纸大圆盘，圆盘内侧俯视"
+        "en": "Greaseproof Round Baking Trays — Natural kraft",
+        "zh": "防油纸大圆盘产品图，本色"
       }
     },
     {
@@ -54,8 +41,8 @@
     }
   ],
   "material": {
-    "en": "Imported natural greaseproof paper, no film coating",
-    "zh": "进口本色防油纸，不带淋膜"
+    "en": "Chinese or Swedish greaseproof paper, no film coating",
+    "zh": "国产或瑞典进口防油纸，不带淋膜"
   },
   "gsm": 100,
   "sizes": [
@@ -66,8 +53,8 @@
       "topDiameterMm": 100,
       "shape": "round",
       "material": {
-        "en": "Imported natural greaseproof paper, no film coating",
-        "zh": "进口本色防油纸，不带淋膜"
+        "en": "Chinese or Swedish greaseproof paper, no film coating",
+        "zh": "国产或瑞典进口防油纸，不带淋膜"
       },
       "packages": [
         {
@@ -127,5 +114,6 @@
     "zh": "防油纸大圆盘适合承托芝士蛋糕等圆形糕点。按英寸名称下单前，建议用蛋糕实际底径对一下盘底。"
   },
   "featured": false,
-  "order": 117
+  "order": 117,
+  "photoFirst": true
 }
