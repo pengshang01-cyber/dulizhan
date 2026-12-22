@@ -302,6 +302,25 @@ describe("Worker inquiry API", () => {
   );
 
   it.each(["", "/zh", "/zh-hant", "/es", "/fr", "/de", "/pt", "/ru", "/ar"])(
+    "郁金香 %s 的旧网址保留语言和查询条件",
+    async (prefix) => {
+      const base =
+        "https://junbeili.com" + prefix + "/products/tulip-shaped-baking-cups/";
+      for (const suffix of ["", "/"]) {
+        const res = await handleRequest(
+          new Request(
+            base + "greaseproof-tulip-baking-cups" + suffix + "?a=1&a=2",
+          ),
+          environment(),
+        );
+        expect(res.status).toBe(301);
+        expect(res.headers.get("Location")).toBe(
+          base + "tulip-baking-cups/?a=1&a=2",
+        );
+      }
+    },
+  );
+  it.each(["", "/zh", "/zh-hant", "/es", "/fr", "/de", "/pt", "/ru", "/ar"])(
     "开窗盒退售后保留 %s 的语种和查询条件",
     async (prefix) => {
       const parent = "https://junbeili.com" + prefix + "/products/cake-boxes/";

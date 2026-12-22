@@ -174,3 +174,34 @@ describe("built HTML SEO check", () => {
     expect(result.errors.some((e) => e.includes("包含 noindex"))).toBe(true);
   });
 });
+
+describe("产品图完整显示", () => {
+  it.each([
+    'class="object-cover"',
+    'class="md:hover:object-cover"',
+    'style="object-fit: cover"',
+    'class="hover:scale-110"',
+    'style="transform: scale(1.05)"',
+  ])("拒绝填满画框的产品图 %s", async (bad) => {
+    const dir = await fixture(
+      valid.replace(
+        "</body>",
+        '<img data-product-image src="/cup.webp" ' + bad + "></body>",
+      ),
+    );
+    expect((await checkSeo(dir)).errors.join(" ")).toContain(
+      "产品图必须完整显示",
+    );
+  });
+  it("允许保留完整产品，工厂照片另行取景", async () => {
+    const dir = await fixture(
+      valid.replace(
+        "</body>",
+        '<img data-product-image class="object-contain" src="/cup.webp"><img class="object-cover" src="/factory.webp"></body>',
+      ),
+    );
+    expect((await checkSeo(dir)).errors.join(" ")).not.toContain(
+      "产品图必须完整显示",
+    );
+  });
+});

@@ -1,0 +1,455 @@
+---
+import { t, type Locale } from "../i18n/utils";
+import type { Guide } from "../lib/measurement-guide";
+interface Props {
+  guide: Guide;
+  locale: Locale;
+}
+const { guide, locale } = Astro.props;
+const { kind, marks } = guide;
+const rtl = locale === "ar";
+const center = 154;
+const shallow = kind === "dish",
+  bowl = kind === "bowl";
+const rimY = shallow ? 96 : bowl ? 78 : 65,
+  baseY = shallow ? 156 : bowl ? 164 : 174;
+const foot = bowl ? 77 : shallow ? 93 : 69;
+const x1 = center - foot,
+  x2 = center + foot;
+const baseYLine = baseY + 33;
+const legs = kind === "square" || kind === "polygon" ? 126 : 166;
+const left = 164 - legs / 2 - 22,
+  right = left + legs;
+const h = kind === "box" ? 161 : 171;
+const hex = kind === "hex";
+const lid = kind === "roundLid";
+const leftEdge = kind === "board" ? 43 : 45;
+const points = (
+  cx: number,
+  cy: number,
+  rx: number,
+  ry: number,
+  count: number,
+  phase = 0,
+) =>
+  Array.from({ length: count }, (_, i) => {
+    const a = phase + (i * 2 * Math.PI) / count;
+    return [cx + rx * Math.cos(a), cy + ry * Math.sin(a)] as const;
+  });
+type Axis = [number, number, number, number];
+// 每条量线的两端贴着相应的部位。字母与表格同序；翻到右边时字母本身不翻。
+function axes(): Axis[] {
+  switch (kind) {
+    case "liner":
+      return [
+        [197, 119, 323, 119],
+        [42, 196, 140, 196],
+        [173, 81, 173, 162],
+      ];
+    case "petal":
+      return [
+        [109, 207, 227, 207],
+        [83, 21, 253, 21],
+        [37, 93, 37, 177],
+        [300, 49, 300, 177],
+      ];
+    case "sheet":
+    case "board":
+      return [
+        [leftEdge, 32, 258, 32],
+        [292, 54, 292, 187],
+      ];
+    case "roll":
+      return [
+        [50, 200, 212, 200],
+        [31, 153, 119, 82],
+      ];
+    case "roundBoard":
+      return [[71, 115, 269, 115]];
+    case "roundLid":
+      return [
+        [53, 176, 257, 176],
+        [294, 92, 294, 133],
+      ];
+    case "rectLid":
+      return [
+        [left, 185, right, 185],
+        [right + 13, 156, right + 71, 114],
+        [left - 32, 104, left - 32, 139],
+      ];
+    case "hex":
+      return [
+        [112, 205, 220, 205],
+        [302, 69, 302, 167],
+      ];
+    case "rectangle":
+    case "box":
+    case "square":
+    case "polygon":
+      return [
+        [left + 14, 204, right - 6, 204],
+        [right + 8, h + 19, right + 54, h - 14],
+        [left + 57, 24, right + 40, 24],
+        [right + 48, 87, right + 88, 59],
+        [left - 34, 94, left - 34, h],
+      ];
+    default:
+      return [
+        [x1, baseYLine, x2, baseYLine],
+        [66, rimY - 40, 242, rimY - 40],
+        [290, rimY, 290, baseY],
+      ];
+  }
+}
+const lines = axes().map(([x, y, ex, ey], i) => ({
+  x,
+  y,
+  ex,
+  ey,
+  cx: (x + ex) / 2,
+  cy: (y + ey) / 2,
+  angle: (Math.atan2(ey - y, ex - x) * 180) / Math.PI,
+  badge: marks[i]!.badge,
+}));
+const caption = marks
+  .map((m) => m.badge + " · " + t(m.label, locale))
+  .join(" / ");
+const note = guide.opening
+  ? "measure.rim"
+  : kind === "liner"
+    ? "measure.flatten"
+    : "measure.notScale";
+---
+
+<figure
+  class="guide lg:col-start-2 lg:row-start-1"
+  data-diagram={kind}
+  aria-labelledby="measure-title"
+>
+  <h3 id="measure-title">{t("measure.guide", locale)}</h3>
+  <svg
+    viewBox="0 0 340 230"
+    role="img"
+    aria-label={caption}
+    xmlns="http://www.w3.org/2000/svg"
+    focusable="false"
+  >
+    <g
+      transform={rtl ? "translate(340 0) scale(-1 1)" : undefined}
+      stroke="#4a392c"
+      stroke-linejoin="round"
+      stroke-linecap="round"
+      stroke-width="1.65"
+      fill="#fff"
+    >
+      {["cup", "dish", "bowl"].includes(kind) && (
+        <>
+          <path
+            d={`M48 ${rimY} L${x1} ${baseY} C${x1 + 6} ${baseY + 19} ${x2 - 6} ${baseY + 19} ${x2} ${baseY} L260 ${rimY} Z`}
+          />
+          <path
+            class="shade"
+            d={`M${x2} ${baseY} L260 ${rimY} L229 ${rimY + 8} L${x2 - 19} ${baseY + 10} Q${x2 - 2} ${baseY + 5} ${x2} ${baseY}`}
+          />
+          <path
+            class="fold"
+            d={`M${x1} ${baseY} C${x1} ${baseY - 18} ${x2} ${baseY - 18} ${x2} ${baseY}`}
+          />
+          <ellipse cx="154" cy={rimY} rx="106" ry="25" />
+          <ellipse cx="154" cy={rimY} rx="88" ry="17" fill="#f4e9de" />
+          <path
+            class="lead"
+            d={`M66 ${rimY}v-46 M242 ${rimY}v-46 M260 ${rimY}H297 M${x2} ${baseY}H297 M${x1} ${baseY}v39 M${x2} ${baseY}v39`}
+          />
+          <path class="spot" d={`M66 ${rimY}l1 0 M242 ${rimY}l1 0`} />
+        </>
+      )}
+      {kind === "liner" && (
+        <>
+          <path d="M20 81L42 162Q91 182 140 162L162 81Z" />
+          {Array.from({ length: 17 }, (_, i) => {
+            const u = Math.cos((Math.PI * i) / 16);
+            return (
+              <path
+                d={`M${91 + u * 70} ${81 + 15 * Math.sin((Math.PI * i) / 16)} L${91 + u * 49} ${162 + 10 * Math.sin((Math.PI * i) / 16)}`}
+                class="flute"
+              />
+            );
+          })}
+          <ellipse cx="91" cy="81" rx="71" ry="16" fill="#f4e9de" />
+          <path
+            class="lead"
+            d="M42 162v40 M140 162v40 M141 162h38 M162 81h17"
+          />
+          <circle cx="260" cy="119" r="63" />
+          {points(260, 119, 62, 62, 40).map(([x, y]) => (
+            <line
+              class="flute"
+              x1={260 + (x - 260) * 0.46}
+              y1={119 + (y - 119) * 0.46}
+              x2={x}
+              y2={y}
+            />
+          ))}
+          <circle class="fold" cx="260" cy="119" r="28" />
+        </>
+      )}
+      {kind === "petal" && (
+        <>
+          <path
+            d="M69 49Q114 111 168 42Q219 109 267 49L227 177Q168 196 109 177Z"
+            fill="#f2e7db"
+          />
+          <path d="M69 49Q111 127 166 49Q208 126 267 49L227 177Q168 197 109 177Z" />
+          <path
+            d="M69 49 Q111 137 166 49 Q178 121 210 180 M166 49Q214 137 267 49 M109 177 Q153 111 166 49"
+            fill="none"
+          />
+          <path
+            class="lead"
+            d="M83 71V16 M253 71V16 M267 49h40 M227 177H307 M109 177H31 M109 177v36 M227 177v36 M31 93H115"
+          />
+        </>
+      )}
+      {["box", "rectangle", "square", "polygon"].includes(kind) && (
+        <>
+          <path d={`M${left} 94h${legs}l-6 ${h - 94}H${left + 14}Z`} />
+          <path
+            d={`M${right} 94l58 -42L${right + 40} ${h - 33}L${right - 6} ${h}Z`}
+            fill="#f0e4d6"
+          />
+          <path d={`M${left} 94 l58 -42 h${legs} l-58 42Z`} />
+          <path
+            d={
+              kind === "polygon"
+                ? `M${left + 25} 87l-5 -8 19 -14 27 -6 h${legs - 43}l16 6 -20 15 -32 7Z`
+                : `M${left + 17} 87l40 -28H${right + 40}l-40 28Z`
+            }
+            fill="#f5ede4"
+          />
+          {kind === "polygon" && (
+            <path
+              d={`M${left + 22} 94 l8 ${h - 94} M${right - 17} 94 l-5 ${h - 94} M${right + 16} 82 L${right + 6} ${h - 8}`}
+              fill="none"
+            />
+          )}
+          <path
+            class="lead"
+            d={`M${left + 14} ${h}V210 M${right - 6} ${h}V210 M${left} 94h-40 M${left + 14} ${h}H${left - 40} M${right - 6} ${h}l19 24 M${right + 40} ${h - 33}l19 24 M${left + 57} 59V19 M${right + 40} 59V19 M${right} 87h54 M${right + 40} 59h54`}
+          />
+        </>
+      )}
+      {kind === "rectLid" && (
+        <>
+          <path d={`M${left} 105l58 -42 h${legs}l-58 42v34H${left}Z`} />
+          <path
+            d={`M${left} 105h${legs}l58 -42v34l-58 42v-34`}
+            fill="#f4eade"
+          />
+          <path
+            class="lead"
+            d={`M${left} 139v52 M${right} 139v52 M${left} 105h-38 M${left} 139h-38 M${right} 139l17 22 M${right + 58} 97l17 22`}
+          />
+        </>
+      )}
+      {lid && (
+        <>
+          <path d="M53 133L70 92Q155 61 240 92L257 133Q155 165 53 133Z" />
+          <ellipse cx="155" cy="92" rx="85" ry="16" fill="#f7efe6" />
+          <path d="M55 125Q155 155 255 125" fill="none" />
+          <path
+            class="lead"
+            d="M53 133v49 M257 133v49 M257 133h43 M240 92h60"
+          />
+        </>
+      )}
+      {hex && (
+        <>
+          <path d="M53 69L112 167H220L279 69Z" />
+          <path d="M53 69L103 44H229L279 69L229 94H103Z" fill="#f7efe6" />
+          <path d="M103 94L112 167 M229 94L220 167" fill="none" />
+          <path
+            class="lead"
+            d="M112 167v44 M220 167v44 M279 69h29 M220 167h88"
+          />
+        </>
+      )}
+      {kind === "roundBoard" && <circle cx="170" cy="115" r="99" />}
+      {["board", "sheet"].includes(kind) && (
+        <>
+          <rect
+            x={leftEdge}
+            y="54"
+            width={258 - leftEdge}
+            height="133"
+            rx={kind === "board" ? 6 : 1}
+          />
+          {kind === "board" && (
+            <rect
+              x={leftEdge + 7}
+              y="61"
+              width={244 - leftEdge}
+              height="119"
+              rx="2"
+              class="flute"
+            />
+          )}
+          <path
+            class="lead"
+            d={`M${leftEdge} 54V26 M258 54V26 M258 54h41 M258 187h41`}
+          />
+        </>
+      )}
+      {kind === "roll" && (
+        <>
+          <path d="M50 171L138 100H300L212 171Z" />
+          <path d="M138 26H300C339 26 339 100 300 100H138Z" fill="#f5ede4" />
+          <ellipse cx="138" cy="63" rx="30" ry="37" />
+          <ellipse cx="138" cy="63" rx="10" ry="13" fill="#eee0d0" />
+          <path
+            class="fold"
+            d="M107 126L119 115 M112 129L124 118 M270 126L282 115"
+          />
+          <path
+            class="lead"
+            d="M50 171V206 M212 171V206 M50 171L26 148 M138 100L115 78"
+          />
+        </>
+      )}
+      {lines.map(({ x, y, ex, ey, angle }) => (
+        <g stroke="#9b4522" fill="#9b4522" stroke-width="1.55">
+          <path d={`M${x} ${y}L${ex} ${ey}`} />
+          <path
+            transform={`translate(${x} ${y})rotate(${angle})`}
+            d="M0 0L6 -2.3L6 2.3Z"
+          />
+          <path
+            transform={`translate(${ex} ${ey})rotate(${angle + 180})`}
+            d="M0 0L6 -2.3L6 2.3Z"
+          />
+        </g>
+      ))}
+    </g>
+    {lines.map(({ cx, cy, badge }) => (
+      <g transform={`translate(${rtl ? 340 - cx : cx} ${cy})`}>
+        <circle r="11" fill="#94431e" stroke="white" stroke-width="1.4" />
+        <text
+          text-anchor="middle"
+          direction="ltr"
+          fill="white"
+          font-size="12.5"
+          font-weight="700"
+          y="4.5"
+        >
+          {badge}
+        </text>
+      </g>
+    ))}
+  </svg>
+  <ul>
+    {marks.map((m) => (
+      <li>
+        <span aria-hidden="true">{m.badge}</span>
+        {t(m.label, locale)}
+      </li>
+    ))}
+  </ul>
+  <figcaption>
+    {guide.paperSide && (
+      <span class="block">{t("measure.tulipPaper", locale)}</span>
+    )}
+    {t(note, locale)}
+  </figcaption>
+</figure>
+<style>
+  .guide {
+    align-self: start;
+    background: #fcf9f5;
+    border: 1px solid var(--color-line);
+    border-radius: 0.75rem;
+    padding: clamp(1rem, 1.6vw, 1.5rem);
+    color: var(--color-coffee);
+  }
+  h3 {
+    font-size: 1.05rem;
+    font-weight: 700;
+  }
+  svg {
+    display: block;
+    width: 100%;
+    max-width: 23rem;
+    margin: 0.5rem auto 0.9rem;
+  }
+  svg path,
+  svg line,
+  svg ellipse,
+  svg rect,
+  svg circle {
+    vector-effect: non-scaling-stroke;
+  }
+  .lead,
+  .fold,
+  .flute {
+    fill: none;
+    stroke-width: 1.05;
+  }
+  .lead {
+    stroke: #ae7158;
+    stroke-dasharray: 3 3;
+  }
+  .fold {
+    stroke: #a28c79;
+    stroke-dasharray: 4 3;
+  }
+  .flute {
+    stroke: #bbab9a;
+  }
+  .spot {
+    stroke: #9b4522;
+    stroke-width: 4;
+  }
+  .shade {
+    fill: #f2e7da;
+    stroke: none;
+  }
+  ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.56rem 1rem;
+    font-size: 0.84rem;
+    font-weight: 550;
+  }
+  li {
+    display: flex;
+    gap: 0.42rem;
+    align-items: center;
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+  li span {
+    flex: none;
+    width: 1.36rem;
+    height: 1.36rem;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: #94431e;
+    color: white;
+    font-size: 0.73rem;
+    font-weight: 650;
+  }
+  figcaption {
+    margin-top: 0.92rem;
+    border-top: 1px solid var(--color-line);
+    padding-top: 0.82rem;
+    font-size: 0.82rem;
+    line-height: 1.55;
+    color: var(--color-ink-soft);
+  }
+  @media (min-width: 64rem) and (min-height: 780px) {
+    .guide {
+      position: sticky;
+      top: 7.5rem;
+    }
+  }
+</style>

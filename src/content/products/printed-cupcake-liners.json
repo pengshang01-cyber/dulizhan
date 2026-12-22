@@ -2,7 +2,10 @@
   "sku": "TODO_SKU_PRINTED_CUPCAKE_LINERS",
   "slug": "printed-cupcake-liners",
   "category": "cupcake-liners.json",
-  "title": { "en": "Printed Cupcake Liners", "zh": "印花蛋糕纸托" },
+  "title": {
+    "en": "Printed Cupcake Liners",
+    "zh": "印花蛋糕纸托"
+  },
   "summary": {
     "en": "Use a printed liner to put the pattern around each cupcake on a tray. Check a formed sample as well as flat artwork, since part of the print can sit inside the folds.",
     "zh": "印花蛋糕纸托把图案围在每只小蛋糕外侧。看稿时建议同时看平纸和成形样杯，有些图案会收进褶子里。"
@@ -12,7 +15,10 @@
       "en": "Material: Baking paper, 40 g/m².",
       "zh": "材料：蛋糕纸，40 g/m²。"
     },
-    { "en": "Base diameter: 25–50 mm.", "zh": "底径：25–50 mm。" },
+    {
+      "en": "Base diameter: 25–50 mm.",
+      "zh": "底径：25–50 mm。"
+    },
     {
       "en": "Choose the print from a formed sample so you can see where the folds interrupt the design.",
       "zh": "选印花时可看成形样杯，确认哪些图案会收进褶子。"
@@ -21,10 +27,10 @@
   "photoFirst": true,
   "images": [
     {
-      "image": "../../assets/images/products/printed-cupcake-liners-style-p89.webp",
+      "image": "../../assets/images/products/printed-cupcake-liners-m76-upright.webp",
       "alt": {
-        "en": "Inverted cupcake liner with blue flowers across its white base",
-        "zh": "倒扣的白底蓝花印花蛋糕纸托，底部花纹完整可见"
+        "en": "Upright printed cupcake liner with blue flowers on white paper",
+        "zh": "正放的白底蓝花印花蛋糕纸托"
       },
       "patternExample": true
     },
@@ -43,15 +49,24 @@
       }
     }
   ],
-  "material": { "en": "Baking paper", "zh": "蛋糕纸" },
+  "material": {
+    "en": "Baking paper",
+    "zh": "蛋糕纸"
+  },
   "gsm": 40,
   "sizes": [
     {
-      "name": { "en": "6 cm blank", "zh": "6 cm 展开规格" },
+      "name": {
+        "en": "6 cm blank",
+        "zh": "6 cm 展开规格"
+      },
       "baseDiameterMm": 25,
       "heightMm": 17.5,
       "shape": "round",
-      "material": { "en": "Baking paper", "zh": "蛋糕纸" },
+      "material": {
+        "en": "Baking paper",
+        "zh": "蛋糕纸"
+      },
       "packages": [
         {
           "packaging": {
@@ -71,11 +86,17 @@
       "paperWeight": 40
     },
     {
-      "name": { "en": "6.5 cm blank", "zh": "6.5 cm 展开规格" },
+      "name": {
+        "en": "6.5 cm blank",
+        "zh": "6.5 cm 展开规格"
+      },
       "baseDiameterMm": 25,
       "heightMm": 20,
       "shape": "round",
-      "material": { "en": "Baking paper", "zh": "蛋糕纸" },
+      "material": {
+        "en": "Baking paper",
+        "zh": "蛋糕纸"
+      },
       "packages": [
         {
           "packaging": {
@@ -95,11 +116,17 @@
       "paperWeight": 40
     },
     {
-      "name": { "en": "7 cm blank", "zh": "7 cm 展开规格" },
+      "name": {
+        "en": "7 cm blank",
+        "zh": "7 cm 展开规格"
+      },
       "baseDiameterMm": 35,
       "heightMm": 17.5,
       "shape": "round",
-      "material": { "en": "Baking paper", "zh": "蛋糕纸" },
+      "material": {
+        "en": "Baking paper",
+        "zh": "蛋糕纸"
+      },
       "packages": [
         {
           "packaging": {
@@ -119,11 +146,17 @@
       "paperWeight": 40
     },
     {
-      "name": { "en": "7.5 cm blank", "zh": "7.5 cm 展开规格" },
+      "name": {
+        "en": "7.5 cm blank",
+        "zh": "7.5 cm 展开规格"
+      },
       "baseDiameterMm": 35,
       "heightMm": 20,
       "shape": "round",
-      "material": { "en": "Baking paper", "zh": "蛋糕纸" },
+      "material": {
+        "en": "Baking paper",
+        "zh": "蛋糕纸"
+      },
       "packages": [
         {
           "packaging": {
@@ -143,11 +176,17 @@
       "paperWeight": 40
     },
     {
-      "name": { "en": "8 cm blank", "zh": "8 cm 展开规格" },
+      "name": {
+        "en": "8 cm blank",
+        "zh": "8 cm 展开规格"
+      },
       "baseDiameterMm": 35,
       "heightMm": 22.5,
       "shape": "round",
-      "material": { "en": "Baking paper", "zh": "蛋糕纸" },
+      "material": {
+        "en": "Baking paper",
+        "zh": "蛋糕纸"
+      },
       "packages": [
         {
           "packaging": {
@@ -167,11 +206,17 @@
       "paperWeight": 40
     },
     {
-      "name": { "en": "9 cm blank", "zh": "9 cm 展开规格" },
+      "name": {
+        "en": "9 cm blank",
+        "zh": "9 cm 展开规格"
+      },
       "baseDiameterMm": 40,
       "heightMm": 25,
       "shape": "round",
-      "material": { "en": "Baking paper", "zh": "蛋糕纸" },
+      "material": {
+        "en": "Baking paper",
+        "zh": "蛋糕纸"
+      },
       "packages": [
         {
           "packaging": {
@@ -191,11 +236,47 @@
       "paperWeight": 40
     },
     {
-      "name": { "en": "10 cm blank", "zh": "10 cm 展开规格" },
+      "name": {
+        "en": "9.5 cm blank",
+        "zh": "9.5 cm 展开规格"
+      },
+      "baseDiameterMm": 40,
+      "heightMm": 27.5,
+      "shape": "round",
+      "material": {
+        "en": "Baking paper",
+        "zh": "蛋糕纸"
+      },
+      "packages": [
+        {
+          "packaging": {
+            "en": "1000 pcs / shrink wrap",
+            "zh": "1000 只 / 收缩膜"
+          },
+          "cartonLoading": {
+            "en": "1000 pcs × 50 packs",
+            "zh": "1000 只 × 50 条"
+          },
+          "packWeight": "267 g",
+          "packSize": "6 × 6 × 36",
+          "cartonWeight": "14.1 kg",
+          "cartonSpec": "58 × 35.5 × 29"
+        }
+      ],
+      "paperWeight": 40
+    },
+    {
+      "name": {
+        "en": "10 cm blank",
+        "zh": "10 cm 展开规格"
+      },
       "baseDiameterMm": 45,
       "heightMm": 27.5,
       "shape": "round",
-      "material": { "en": "Baking paper", "zh": "蛋糕纸" },
+      "material": {
+        "en": "Baking paper",
+        "zh": "蛋糕纸"
+      },
       "packages": [
         {
           "packaging": {
@@ -215,11 +296,17 @@
       "paperWeight": 40
     },
     {
-      "name": { "en": "10.5 cm blank", "zh": "10.5 cm 展开规格" },
+      "name": {
+        "en": "10.5 cm blank",
+        "zh": "10.5 cm 展开规格"
+      },
       "baseDiameterMm": 45,
       "heightMm": 30,
       "shape": "round",
-      "material": { "en": "Baking paper", "zh": "蛋糕纸" },
+      "material": {
+        "en": "Baking paper",
+        "zh": "蛋糕纸"
+      },
       "packages": [
         {
           "packaging": {
@@ -239,11 +326,17 @@
       "paperWeight": 40
     },
     {
-      "name": { "en": "11 cm blank", "zh": "11 cm 展开规格" },
+      "name": {
+        "en": "11 cm blank",
+        "zh": "11 cm 展开规格"
+      },
       "baseDiameterMm": 50,
       "heightMm": 30,
       "shape": "round",
-      "material": { "en": "Baking paper", "zh": "蛋糕纸" },
+      "material": {
+        "en": "Baking paper",
+        "zh": "蛋糕纸"
+      },
       "packages": [
         {
           "packaging": {
@@ -260,7 +353,10 @@
           "cartonSpec": "69 × 37 × 35"
         },
         {
-          "packaging": { "en": "100 pcs / PET tub", "zh": "100 只 / PET 桶" },
+          "packaging": {
+            "en": "100 pcs / PET tub",
+            "zh": "100 只 / PET 桶"
+          },
           "cartonLoading": {
             "en": "100 pcs × 200 tubs",
             "zh": "100 只 × 200 桶"
@@ -277,11 +373,17 @@
       }
     },
     {
-      "name": { "en": "11.5 cm blank", "zh": "11.5 cm 展开规格" },
+      "name": {
+        "en": "11.5 cm blank",
+        "zh": "11.5 cm 展开规格"
+      },
       "baseDiameterMm": 50,
       "heightMm": 32.5,
       "shape": "round",
-      "material": { "en": "Baking paper", "zh": "蛋糕纸" },
+      "material": {
+        "en": "Baking paper",
+        "zh": "蛋糕纸"
+      },
       "packages": [
         {
           "packaging": {
@@ -301,11 +403,17 @@
       "paperWeight": 40
     },
     {
-      "name": { "en": "12 cm blank", "zh": "12 cm 展开规格" },
+      "name": {
+        "en": "12 cm blank",
+        "zh": "12 cm 展开规格"
+      },
       "baseDiameterMm": 50,
       "heightMm": 35,
       "shape": "round",
-      "material": { "en": "Baking paper", "zh": "蛋糕纸" },
+      "material": {
+        "en": "Baking paper",
+        "zh": "蛋糕纸"
+      },
       "packages": [
         {
           "packaging": {
@@ -325,11 +433,43 @@
       "paperWeight": 40
     },
     {
-      "name": { "en": "13 cm blank", "zh": "13 cm 展开规格" },
+      "name": {
+        "en": "12.5 cm blank",
+        "zh": "12.5 cm 展开规格"
+      },
+      "baseDiameterMm": 50,
+      "heightMm": 37.5,
+      "shape": "round",
+      "material": {
+        "en": "Baking paper",
+        "zh": "蛋糕纸"
+      },
+      "packages": [
+        {
+          "packaging": {
+            "en": "1000 pcs / shrink wrap",
+            "zh": "1000 只 / 收缩膜"
+          },
+          "cartonLoading": {
+            "en": "1000 pcs × 40 packs",
+            "zh": "1000 只 × 40 条"
+          }
+        }
+      ],
+      "paperWeight": 40
+    },
+    {
+      "name": {
+        "en": "13 cm blank",
+        "zh": "13 cm 展开规格"
+      },
       "baseDiameterMm": 50,
       "heightMm": 40,
       "shape": "round",
-      "material": { "en": "Baking paper", "zh": "蛋糕纸" },
+      "material": {
+        "en": "Baking paper",
+        "zh": "蛋糕纸"
+      },
       "packages": [
         {
           "packaging": {
@@ -346,7 +486,12 @@
     }
   ],
   "colors": [],
-  "patterns": [{ "en": "Printed", "zh": "印花" }],
+  "patterns": [
+    {
+      "en": "Printed",
+      "zh": "印花"
+    }
+  ],
   "customizable": true,
   "seoTitle": {
     "en": "Printed Cupcake Liners | Junbeili",
@@ -363,144 +508,249 @@
     "printable": true,
     "styles": [
       {
-        "name": { "en": "Blue flowers on white", "zh": "白底蓝花" },
+        "name": {
+          "en": "Blue flowers on white",
+          "zh": "白底蓝花"
+        },
         "image": "../../assets/images/products/printed-cupcake-liners-style-p89.webp"
       },
       {
-        "name": { "en": "Orange butterflies", "zh": "橙色蝴蝶" },
+        "name": {
+          "en": "Orange butterflies",
+          "zh": "橙色蝴蝶"
+        },
         "image": "../../assets/images/products/printed-cupcake-liners-style-p81.webp"
       },
       {
-        "name": { "en": "Aqua bow", "zh": "水蓝蝴蝶结" },
+        "name": {
+          "en": "Aqua bow",
+          "zh": "水蓝蝴蝶结"
+        },
         "image": "../../assets/images/products/printed-cupcake-liners-style-p82.webp"
       },
       {
-        "name": { "en": "Stars on pale yellow", "zh": "浅黄星星" },
+        "name": {
+          "en": "Stars on pale yellow",
+          "zh": "浅黄星星"
+        },
         "image": "../../assets/images/products/printed-cupcake-liners-style-p84.webp"
       },
       {
-        "name": { "en": "Bow on gold", "zh": "金底蝴蝶结" },
+        "name": {
+          "en": "Bow on gold",
+          "zh": "金底蝴蝶结"
+        },
         "image": "../../assets/images/products/printed-cupcake-liners-style-p85.webp"
       },
       {
-        "name": { "en": "Flowers on purple", "zh": "紫底小花" },
+        "name": {
+          "en": "Flowers on purple",
+          "zh": "紫底小花"
+        },
         "image": "../../assets/images/products/printed-cupcake-liners-style-p86.webp"
       },
       {
-        "name": { "en": "Pale yellow florals", "zh": "淡黄花纹" },
+        "name": {
+          "en": "Pale yellow florals",
+          "zh": "淡黄花纹"
+        },
         "image": "../../assets/images/products/printed-cupcake-liners-style-p93.webp"
       },
       {
-        "name": { "en": "Red hearts on white", "zh": "白底红心" },
+        "name": {
+          "en": "Red hearts on white",
+          "zh": "白底红心"
+        },
         "image": "../../assets/images/products/printed-cupcake-liners-style-p96.webp"
       },
       {
-        "name": { "en": "Yellow square flowers", "zh": "黄色小方花" },
+        "name": {
+          "en": "Yellow square flowers",
+          "zh": "黄色小方花"
+        },
         "image": "../../assets/images/products/printed-cupcake-liners-style-p97.webp"
       },
       {
-        "name": { "en": "Blue petals", "zh": "湖蓝花瓣" },
+        "name": {
+          "en": "Blue petals",
+          "zh": "湖蓝花瓣"
+        },
         "image": "../../assets/images/products/printed-cupcake-liners-style-p63-1.webp"
       },
       {
-        "name": { "en": "Teal checks", "zh": "青绿方格" },
+        "name": {
+          "en": "Teal checks",
+          "zh": "青绿方格"
+        },
         "image": "../../assets/images/products/printed-cupcake-liners-style-p63-2.webp"
       },
       {
-        "name": { "en": "White dots on sky blue", "zh": "浅蓝白点" },
+        "name": {
+          "en": "White dots on sky blue",
+          "zh": "浅蓝白点"
+        },
         "image": "../../assets/images/products/printed-cupcake-liners-style-p63-3.webp"
       },
       {
-        "name": { "en": "White daisies on teal", "zh": "青底白菊" },
+        "name": {
+          "en": "White daisies on teal",
+          "zh": "青底白菊"
+        },
         "image": "../../assets/images/products/printed-cupcake-liners-style-p63-4.webp"
       },
       {
-        "name": { "en": "Aqua rosettes", "zh": "水蓝圆花" },
+        "name": {
+          "en": "Aqua rosettes",
+          "zh": "水蓝圆花"
+        },
         "image": "../../assets/images/products/printed-cupcake-liners-style-p63-5.webp"
       },
       {
-        "name": { "en": "Teal star lattice", "zh": "青色星线" },
+        "name": {
+          "en": "Teal star lattice",
+          "zh": "青色星线"
+        },
         "image": "../../assets/images/products/printed-cupcake-liners-style-p63-6.webp"
       },
       {
-        "name": { "en": "Green hearts and flowers", "zh": "绿心小花" },
+        "name": {
+          "en": "Green hearts and flowers",
+          "zh": "绿心小花"
+        },
         "image": "../../assets/images/products/printed-cupcake-liners-style-p64-1.webp"
       },
       {
-        "name": { "en": "Apricot flower checks", "zh": "浅橙方花" },
+        "name": {
+          "en": "Apricot flower checks",
+          "zh": "浅橙方花"
+        },
         "image": "../../assets/images/products/printed-cupcake-liners-style-p65-3.webp"
       },
       {
-        "name": { "en": "Cupcake on pink", "zh": "粉底纸杯蛋糕" },
+        "name": {
+          "en": "Cupcake on pink",
+          "zh": "粉底纸杯蛋糕"
+        },
         "image": "../../assets/images/products/printed-cupcake-liners-style-p77-1.webp"
       },
       {
-        "name": { "en": "Petals on white", "zh": "白底花瓣" },
+        "name": {
+          "en": "Petals on white",
+          "zh": "白底花瓣"
+        },
         "image": "../../assets/images/products/printed-cupcake-liners-style-p77-2.webp"
       },
       {
-        "name": { "en": "Striped cupcake", "zh": "彩条纸杯蛋糕" },
+        "name": {
+          "en": "Striped cupcake",
+          "zh": "彩条纸杯蛋糕"
+        },
         "image": "../../assets/images/products/printed-cupcake-liners-style-p77-3.webp"
       },
       {
-        "name": { "en": "Daisy on green", "zh": "绿底大雏菊" },
+        "name": {
+          "en": "Daisy on green",
+          "zh": "绿底大雏菊"
+        },
         "image": "../../assets/images/products/printed-cupcake-liners-style-p77-6.webp"
       },
       {
-        "name": { "en": "Heart lettering on pink", "zh": "粉底爱心字样" },
+        "name": {
+          "en": "Heart lettering on pink",
+          "zh": "粉底爱心字样"
+        },
         "image": "../../assets/images/products/printed-cupcake-liners-style-p77-9.webp"
       },
       {
-        "name": { "en": "Pink", "zh": "粉色" },
+        "name": {
+          "en": "Pink",
+          "zh": "粉色"
+        },
         "image": "../../assets/images/products/printed-cupcake-liners-style-p26.webp"
       },
       {
-        "name": { "en": "Coral red", "zh": "珊瑚红" },
+        "name": {
+          "en": "Coral red",
+          "zh": "珊瑚红"
+        },
         "image": "../../assets/images/products/printed-cupcake-liners-style-p27.webp"
       },
       {
-        "name": { "en": "Lemon yellow", "zh": "柠檬黄" },
+        "name": {
+          "en": "Lemon yellow",
+          "zh": "柠檬黄"
+        },
         "image": "../../assets/images/products/printed-cupcake-liners-style-p28.webp"
       },
       {
-        "name": { "en": "Raspberry", "zh": "玫红" },
+        "name": {
+          "en": "Raspberry",
+          "zh": "玫红"
+        },
         "image": "../../assets/images/products/printed-cupcake-liners-style-p29.webp"
       },
       {
-        "name": { "en": "Grass green", "zh": "草绿" },
+        "name": {
+          "en": "Grass green",
+          "zh": "草绿"
+        },
         "image": "../../assets/images/products/printed-cupcake-liners-style-p30.webp"
       },
       {
-        "name": { "en": "Orange", "zh": "橙色" },
+        "name": {
+          "en": "Orange",
+          "zh": "橙色"
+        },
         "image": "../../assets/images/products/printed-cupcake-liners-style-p31.webp"
       },
       {
-        "name": { "en": "Blue", "zh": "蓝色" },
+        "name": {
+          "en": "Blue",
+          "zh": "蓝色"
+        },
         "image": "../../assets/images/products/printed-cupcake-liners-style-p32.webp"
       },
       {
-        "name": { "en": "Dark brown", "zh": "深棕色" },
+        "name": {
+          "en": "Dark brown",
+          "zh": "深棕色"
+        },
         "image": "../../assets/images/products/printed-cupcake-liners-style-p33.webp"
       },
       {
-        "name": { "en": "Black", "zh": "黑色" },
+        "name": {
+          "en": "Black",
+          "zh": "黑色"
+        },
         "image": "../../assets/images/products/printed-cupcake-liners-style-p34.webp"
       },
       {
-        "name": { "en": "Violet", "zh": "紫色" },
+        "name": {
+          "en": "Violet",
+          "zh": "紫色"
+        },
         "image": "../../assets/images/products/printed-cupcake-liners-style-p35.webp"
       },
       {
         "image": "../../assets/images/products/printed-cupcake-liners-m75-b38.webp",
-        "name": { "en": "White rings on blue", "zh": "蓝底白圈" }
+        "name": {
+          "en": "White rings on blue",
+          "zh": "蓝底白圈"
+        }
       },
       {
         "image": "../../assets/images/products/printed-cupcake-liners-m75-r38.webp",
-        "name": { "en": "White flowers on red", "zh": "红底白花" }
+        "name": {
+          "en": "White flowers on red",
+          "zh": "红底白花"
+        }
       },
       {
         "image": "../../assets/images/products/printed-cupcake-liners-m75-p38.webp",
-        "name": { "en": "Hearts on peach checks", "zh": "蜜桃格爱心" }
+        "name": {
+          "en": "Hearts on peach checks",
+          "zh": "蜜桃格爱心"
+        }
       }
     ]
   }

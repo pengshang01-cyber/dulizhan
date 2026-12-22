@@ -83,6 +83,7 @@ function galleryLabel(view: ProductData["images"][number]) {
         hidden={index !== 0}
       >
         <Image
+          data-product-image
           src={view.image}
           alt={
             confirmedLocalized(view.alt, locale) ??
@@ -146,13 +147,13 @@ function galleryLabel(view: ProductData["images"][number]) {
                     ]}
                   >
                     <Image
+                      data-product-image
                       src={view.image}
                       alt=""
-                      width={80}
-                      height={80}
+                      width={120}
                       format="webp"
                       loading="lazy"
-                      class="size-full object-cover"
+                      class="size-full object-contain"
                     />
                   </button>
                 ))}

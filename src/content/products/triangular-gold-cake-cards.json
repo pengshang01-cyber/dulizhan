@@ -12,8 +12,8 @@
   },
   "buyerPoints": [
     {
-      "en": "Material: Food-grade white card, 700 g/m².",
-      "zh": "材料：食品级白卡，700 g/m²。"
+      "en": "Material: Food-grade white card, 650 g/m².",
+      "zh": "材料：食品级白卡，650 g/m²。"
     },
     {
       "en": "Board length: 115–118 mm.",
@@ -57,12 +57,12 @@
     "en": "Food-grade white card",
     "zh": "食品级白卡"
   },
-  "gsm": 700,
+  "gsm": 650,
   "sizes": [
     {
       "name": {
-        "en": "118×78 mm",
-        "zh": "118×78 mm"
+        "en": "Large · 118 × 78 mm",
+        "zh": "大号 · 118 × 78 mm"
       },
       "shape": "sheet",
       "length": 118,
@@ -88,12 +88,12 @@
         }
       ],
       "hasLid": false,
-      "paperWeight": 700
+      "paperWeight": 650
     },
     {
       "name": {
-        "en": "115×64 mm",
-        "zh": "115×64 mm"
+        "en": "Small · 115 × 64 mm",
+        "zh": "小号 · 115 × 64 mm"
       },
       "shape": "sheet",
       "length": 115,
@@ -119,7 +119,7 @@
         }
       ],
       "hasLid": false,
-      "paperWeight": 700
+      "paperWeight": 650
     }
   ],
   "colors": [

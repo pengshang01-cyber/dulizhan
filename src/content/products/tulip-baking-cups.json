@@ -7,8 +7,8 @@
     "zh": "郁金香纸杯"
   },
   "summary": {
-    "en": "Pointed parchment panels rise around a muffin in this tulip baking cup. Compare base size for pan fit and tip height for the appearance above the cake.",
-    "zh": "郁金香纸杯以向上伸出的尖角围住玛芬。杯底用于配模孔，尖角高度决定蛋糕周围能露出多少纸边。"
+    "en": "Tulip baking cups in silicone-coated parchment or greaseproof paper. Match the base to your pan and check both heights for lid clearance.",
+    "zh": "郁金香纸杯可选硅油纸或防油纸。先按烤盘选底径，再看低边和尖角的高度，给盒盖留足空间。"
   },
   "buyerPoints": [
     {
@@ -16,16 +16,12 @@
       "zh": "材料：硅油纸，40 g/m²。"
     },
     {
-      "en": "Listed sizes include 170 and 175.",
-      "zh": "规格包括170、175。"
+      "en": "Greaseproof paper without film coating: 40 / 50 / 60 g/m².",
+      "zh": "防油纸不带淋膜，40 / 50 / 60 g/m² 可选。"
     },
     {
-      "en": "Packing for 170: 200 pcs / OPP bag.",
-      "zh": "170 的包装：200 只 / OPP 袋。"
-    },
-    {
-      "en": "Paper options include white, natural kraft.",
-      "zh": "可选白色、本色。"
+      "en": "Silicone-coated parchment comes in white or natural kraft. The other colors shown are for greaseproof paper.",
+      "zh": "硅油纸有白色和本色，其他颜色为防油纸款。"
     }
   ],
   "images": [
@@ -45,50 +41,20 @@
     }
   ],
   "material": {
-    "en": "Silicone-coated parchment",
-    "zh": "硅油纸"
+    "en": "Silicone-coated parchment or greaseproof paper",
+    "zh": "硅油纸、防油纸可选"
   },
-  "gsm": 40,
   "sizes": [
     {
       "name": {
-        "en": "170",
-        "zh": "170"
+        "en": "110",
+        "zh": "110"
       },
-      "baseDiameterMm": 60,
-      "topDiameterMm": 100,
-      "shape": "shaped",
-      "lowHeightMm": 60,
-      "highHeightMm": 90,
-      "material": {
-        "en": "Silicone-coated parchment",
-        "zh": "硅油纸"
-      },
-      "packages": [
-        {
-          "packaging": {
-            "en": "200 pcs / OPP bag",
-            "zh": "200 只 / OPP 袋"
-          },
-          "cartonLoading": {
-            "en": "200 pcs × 20 packs",
-            "zh": "200 只 × 20 条"
-          }
-        }
-      ],
-      "hasLid": false,
-      "paperWeight": 40
-    },
-    {
       "shape": "shaped",
       "baseDiameterMm": 35,
+      "topDiameterMm": 65,
       "lowHeightMm": 40,
       "highHeightMm": 60,
-      "topDiameterMm": 65,
-      "material": {
-        "en": "Silicone-coated parchment",
-        "zh": "硅油纸"
-      },
       "packages": [
         {
           "packaging": {
@@ -101,23 +67,29 @@
           }
         }
       ],
-      "hasLid": false,
-      "name": {
-        "en": "110",
-        "zh": "110"
-      },
-      "paperWeight": 40
+      "hasLid": false
     },
     {
+      "name": {
+        "en": "140",
+        "zh": "140"
+      },
       "shape": "shaped",
       "baseDiameterMm": 50,
+      "lowHeightMm": 45,
+      "highHeightMm": 70,
+      "hasLid": false
+    },
+    {
+      "name": {
+        "en": "150",
+        "zh": "150"
+      },
+      "shape": "shaped",
+      "baseDiameterMm": 50,
+      "topDiameterMm": 80,
       "lowHeightMm": 50,
       "highHeightMm": 80,
-      "topDiameterMm": 80,
-      "material": {
-        "en": "Silicone-coated parchment",
-        "zh": "硅油纸"
-      },
       "packages": [
         {
           "packaging": {
@@ -162,45 +134,28 @@
           "cartonSpec": "46 × 33 × 35 cm"
         }
       ],
-      "hasLid": false,
+      "hasLid": false
+    },
+    {
       "name": {
         "en": "150",
         "zh": "150"
       },
-      "paperWeight": 40
+      "shape": "shaped",
+      "baseDiameterMm": 60,
+      "lowHeightMm": 45,
+      "highHeightMm": 75,
+      "hasLid": false
     },
     {
-      "shape": "shaped",
-      "material": {
-        "en": "Silicone-coated parchment",
-        "zh": "硅油纸"
-      },
-      "unitWeight": "0.8 g",
-      "packages": [
-        {
-          "packaging": {
-            "en": "200 pcs / OPP bag",
-            "zh": "200 只 / OPP 袋"
-          },
-          "cartonLoading": {
-            "en": "200 pcs × 20 packs",
-            "zh": "200 只 × 20 条"
-          }
-        }
-      ],
-      "hasLid": false,
       "name": {
         "en": "160",
         "zh": "160"
       },
-      "paperWeight": 40
-    },
-    {
       "shape": "shaped",
-      "material": {
-        "en": "Silicone-coated parchment",
-        "zh": "硅油纸"
-      },
+      "baseDiameterMm": 50,
+      "lowHeightMm": 55,
+      "highHeightMm": 85,
       "packages": [
         {
           "packaging": {
@@ -213,19 +168,62 @@
           }
         }
       ],
-      "hasLid": false,
+      "hasLid": false
+    },
+    {
+      "name": {
+        "en": "160",
+        "zh": "160"
+      },
+      "shape": "shaped",
+      "baseDiameterMm": 60,
+      "lowHeightMm": 50,
+      "highHeightMm": 80,
+      "hasLid": false
+    },
+    {
       "name": {
         "en": "165",
         "zh": "165"
       },
-      "paperWeight": 40
+      "shape": "shaped",
+      "baseDiameterMm": 50,
+      "lowHeightMm": 55,
+      "highHeightMm": 90,
+      "hasLid": false
     },
     {
-      "shape": "shaped",
-      "material": {
-        "en": "Silicone-coated parchment",
-        "zh": "硅油纸"
+      "name": {
+        "en": "165",
+        "zh": "165"
       },
+      "shape": "shaped",
+      "baseDiameterMm": 60,
+      "lowHeightMm": 50,
+      "highHeightMm": 85,
+      "hasLid": false
+    },
+    {
+      "name": {
+        "en": "170",
+        "zh": "170"
+      },
+      "shape": "shaped",
+      "baseDiameterMm": 50,
+      "lowHeightMm": 60,
+      "highHeightMm": 95,
+      "hasLid": false
+    },
+    {
+      "name": {
+        "en": "170",
+        "zh": "170"
+      },
+      "shape": "shaped",
+      "baseDiameterMm": 60,
+      "topDiameterMm": 100,
+      "lowHeightMm": 55,
+      "highHeightMm": 90,
       "packages": [
         {
           "packaging": {
@@ -238,22 +236,96 @@
           }
         }
       ],
-      "hasLid": false,
+      "hasLid": false
+    },
+    {
       "name": {
         "en": "175",
         "zh": "175"
       },
-      "paperWeight": 40
+      "shape": "shaped",
+      "baseDiameterMm": 50,
+      "lowHeightMm": 60,
+      "highHeightMm": 100,
+      "hasLid": false
+    },
+    {
+      "name": {
+        "en": "175",
+        "zh": "175"
+      },
+      "shape": "shaped",
+      "baseDiameterMm": 60,
+      "lowHeightMm": 55,
+      "highHeightMm": 95,
+      "hasLid": false
     }
   ],
   "colors": [
     {
       "en": "White",
-      "zh": "白色"
+      "zh": "白色",
+      "swatch": "#ffffff"
     },
     {
       "en": "Natural kraft",
-      "zh": "本色"
+      "zh": "本色",
+      "swatch": "#be9b70"
+    },
+    {
+      "en": "Dark brown",
+      "zh": "深棕色",
+      "swatch": "#4b352d"
+    },
+    {
+      "en": "Brown",
+      "zh": "棕色",
+      "swatch": "#78584b"
+    },
+    {
+      "en": "Pink",
+      "zh": "粉色",
+      "swatch": "#d591a8"
+    },
+    {
+      "en": "Turquoise",
+      "zh": "蓝绿色",
+      "swatch": "#4fb5b7"
+    },
+    {
+      "en": "Yellow",
+      "zh": "黄色",
+      "swatch": "#d9b631"
+    },
+    {
+      "en": "Green",
+      "zh": "绿色",
+      "swatch": "#6a9a4b"
+    },
+    {
+      "en": "Orange",
+      "zh": "橙色",
+      "swatch": "#d78232"
+    },
+    {
+      "en": "Red",
+      "zh": "红色",
+      "swatch": "#c33938"
+    },
+    {
+      "en": "Blue",
+      "zh": "蓝色",
+      "swatch": "#438eae"
+    },
+    {
+      "en": "Purple",
+      "zh": "紫色",
+      "swatch": "#8d5eaa"
+    },
+    {
+      "en": "Mint green",
+      "zh": "薄荷绿",
+      "swatch": "#71b9a6"
     }
   ],
   "patterns": [],
@@ -263,8 +335,8 @@
     "zh": "郁金香纸杯｜俊焙利"
   },
   "seoDescription": {
-    "en": "Pointed parchment panels rise around a muffin in this tulip baking cup. Compare base size for pan fit and tip height for the appearance above the cake.",
-    "zh": "郁金香纸杯以向上伸出的尖角围住玛芬。杯底用于配模孔，尖角高度决定蛋糕周围能露出多少纸边。"
+    "en": "Tulip baking cups in silicone-coated parchment or greaseproof paper. Match the base to your pan and check both heights for lid clearance.",
+    "zh": "郁金香纸杯可选硅油纸或防油纸。先按烤盘选底径，再看低边和尖角的高度，给盒盖留足空间。"
   },
   "featured": false,
   "order": 107,
@@ -273,19 +345,91 @@
     "printable": false,
     "styles": [
       {
-        "image": "../../assets/images/products/tulip-baking-cups-m75-02.webp",
         "name": {
           "en": "White",
           "zh": "白色"
-        }
+        },
+        "image": "../../assets/images/products/tulip-baking-cups-m76-f035-28.webp"
       },
       {
-        "image": "../../assets/images/products/tulip-baking-cups-m75-n02.webp",
         "name": {
           "en": "Natural kraft",
           "zh": "本色"
-        }
+        },
+        "image": "../../assets/images/products/tulip-baking-cups-m76-f035-30.webp"
+      },
+      {
+        "name": {
+          "en": "Dark brown",
+          "zh": "深棕色"
+        },
+        "image": "../../assets/images/products/tulip-baking-cups-m76-f035-24.webp"
+      },
+      {
+        "name": {
+          "en": "Pink",
+          "zh": "粉色"
+        },
+        "image": "../../assets/images/products/tulip-baking-cups-m76-f035-32.webp"
+      },
+      {
+        "name": {
+          "en": "Turquoise",
+          "zh": "蓝绿色"
+        },
+        "image": "../../assets/images/products/tulip-baking-cups-m76-f035-34.webp"
+      },
+      {
+        "name": {
+          "en": "Yellow",
+          "zh": "黄色"
+        },
+        "image": "../../assets/images/products/tulip-baking-cups-m76-f035-25.webp"
+      },
+      {
+        "name": {
+          "en": "Green",
+          "zh": "绿色"
+        },
+        "image": "../../assets/images/products/tulip-baking-cups-m76-f035-22.webp"
+      },
+      {
+        "name": {
+          "en": "Orange",
+          "zh": "橙色"
+        },
+        "image": "../../assets/images/products/tulip-baking-cups-m76-f035-33.webp"
+      },
+      {
+        "name": {
+          "en": "Red",
+          "zh": "红色"
+        },
+        "image": "../../assets/images/products/tulip-baking-cups-m76-f035-27.webp"
+      },
+      {
+        "name": {
+          "en": "Purple",
+          "zh": "紫色"
+        },
+        "image": "../../assets/images/products/tulip-baking-cups-m76-f035-13.webp"
       }
     ]
-  }
+  },
+  "paperOptions": [
+    {
+      "material": {
+        "en": "Silicone-coated parchment",
+        "zh": "硅油纸"
+      },
+      "gsm": 40
+    },
+    {
+      "material": {
+        "en": "Greaseproof paper, no film coating",
+        "zh": "防油纸，不带淋膜"
+      },
+      "gsm": "40 / 50 / 60"
+    }
+  ]
 }

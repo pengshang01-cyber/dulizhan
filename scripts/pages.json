@@ -37,7 +37,7 @@
   },
   {
     "name": "product-detail",
-    "path": "/products/tulip-shaped-baking-cups/greaseproof-tulip-baking-cups/"
+    "path": "/products/tulip-shaped-baking-cups/tulip-baking-cups/"
   },
   {
     "name": "inquiry-empty",
@@ -46,30 +46,24 @@
   {
     "name": "inquiry-filled",
     "path": "/inquiry/",
-    "inquiryProducts": ["plain-cupcake-liners", "greaseproof-tulip-baking-cups"]
+    "inquiryProducts": ["plain-cupcake-liners", "tulip-baking-cups"]
   },
   {
     "name": "inquiry-quantities",
     "path": "/inquiry/",
-    "inquiryProducts": [
-      "plain-cupcake-liners",
-      "greaseproof-tulip-baking-cups"
-    ],
+    "inquiryProducts": ["plain-cupcake-liners", "tulip-baking-cups"],
     "inquiryQuantities": {
       "plain-cupcake-liners": "10,000",
-      "greaseproof-tulip-baking-cups": ""
+      "tulip-baking-cups": ""
     }
   },
   {
     "name": "contact-inquiry",
     "path": "/contact/?from=inquiry",
-    "inquiryProducts": [
-      "plain-cupcake-liners",
-      "greaseproof-tulip-baking-cups"
-    ],
+    "inquiryProducts": ["plain-cupcake-liners", "tulip-baking-cups"],
     "inquiryQuantities": {
       "plain-cupcake-liners": "10,000",
-      "greaseproof-tulip-baking-cups": ""
+      "tulip-baking-cups": ""
     }
   },
   {
@@ -106,7 +100,7 @@
   },
   {
     "name": "zh-product-detail",
-    "path": "/zh/products/tulip-shaped-baking-cups/greaseproof-tulip-baking-cups/"
+    "path": "/zh/products/tulip-shaped-baking-cups/tulip-baking-cups/"
   },
   {
     "name": "zh-inquiry-empty",
@@ -115,30 +109,24 @@
   {
     "name": "zh-inquiry-filled",
     "path": "/zh/inquiry/",
-    "inquiryProducts": ["plain-cupcake-liners", "greaseproof-tulip-baking-cups"]
+    "inquiryProducts": ["plain-cupcake-liners", "tulip-baking-cups"]
   },
   {
     "name": "zh-inquiry-quantities",
     "path": "/zh/inquiry/",
-    "inquiryProducts": [
-      "plain-cupcake-liners",
-      "greaseproof-tulip-baking-cups"
-    ],
+    "inquiryProducts": ["plain-cupcake-liners", "tulip-baking-cups"],
     "inquiryQuantities": {
       "plain-cupcake-liners": "10,000",
-      "greaseproof-tulip-baking-cups": ""
+      "tulip-baking-cups": ""
     }
   },
   {
     "name": "zh-contact-inquiry",
     "path": "/zh/contact/?from=inquiry",
-    "inquiryProducts": [
-      "plain-cupcake-liners",
-      "greaseproof-tulip-baking-cups"
-    ],
+    "inquiryProducts": ["plain-cupcake-liners", "tulip-baking-cups"],
     "inquiryQuantities": {
       "plain-cupcake-liners": "10,000",
-      "greaseproof-tulip-baking-cups": ""
+      "tulip-baking-cups": ""
     }
   },
   {
@@ -391,7 +379,7 @@
   },
   {
     "name": "m11-colors-tulip",
-    "path": "/zh/products/tulip-shaped-baking-cups/greaseproof-tulip-baking-cups/",
+    "path": "/zh/products/tulip-shaped-baking-cups/tulip-baking-cups/",
     "milestones": ["M11"]
   },
   {

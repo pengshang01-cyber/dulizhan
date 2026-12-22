@@ -5,6 +5,7 @@ import { localePath } from "../../i18n/routing";
 import BuyerQuestions from "../BuyerQuestions.astro";
 import Breadcrumbs from "../Breadcrumbs.astro";
 import Container from "../Container.astro";
+import StyleGallery from "../StyleGallery.astro";
 import ProductCard from "../ProductCard.astro";
 import ProductCategoryNav from "../ProductCategoryNav.astro";
 import SectionHeading from "../SectionHeading.astro";
@@ -96,6 +97,14 @@ const bakingAdvice = confirmedLocalized(category.bakingAdvice?.text, locale);
         <ProductCard locale={locale} product={product} priority={index === 0} />
       ))}
     </section>
+    {category.styleGallery && (
+      <StyleGallery
+        gallery={category.styleGallery}
+        images={[]}
+        locale={locale}
+        quoteHref={localePath("/contact/#quote", locale)}
+      />
+    )}
     {bowlMoq && (
       <div data-bowl-guide>
         <BuyerQuestions

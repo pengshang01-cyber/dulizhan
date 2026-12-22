@@ -13,6 +13,7 @@ import ProductCard from "../ProductCard.astro";
 import StyleGallery from "../StyleGallery.astro";
 import ProductGallery from "../ProductGallery.astro";
 import CatalogModelViewer from "../CatalogModelViewer.astro";
+import ProductMeasurements from "../ProductMeasurements.astro";
 import ProductSpecTable from "../ProductSpecTable.astro";
 import ProductTechnicalDetails from "../ProductTechnicalDetails.astro";
 import ProductModelGallery from "../ProductModelGallery.astro";
@@ -80,6 +81,7 @@ const buyerPoints = (data.buyerPoints ?? [])
 const {
   rows: specificationRows,
   sizes,
+  guide,
   columns,
   lids,
   lidColumns,
@@ -92,9 +94,8 @@ const {
   locale,
   offersCustomPrint ? t("products.pleaseInquire", locale) : undefined,
 );
-const labels = (
-  fields: typeof columns | typeof lidColumns | typeof packageColumns,
-) => fields.map(([field, label]) => [field, t(label, locale)] as const);
+const labels = (fields: readonly (readonly [string, string])[]) =>
+  fields.map(([field, label]) => [field, t(label, locale)] as const);
 let customizationAnswer = "products.customizationUnconfirmed";
 if (pilot) customizationAnswer = "products.customizationPreview";
 else if (data.customizable === true)
@@ -394,20 +395,30 @@ const faqs = data.faqs.flatMap(({ q, a }) => {
         >
           {t("order.more", locale)}
         </a>
-        <ProductSpecTable
-          name="size"
-          title={t("products.sizes", locale)}
-          rows={sizes}
-          columns={labels(columns)}
-        />
+        <div
+          class="mt-8 grid min-w-0 items-start gap-5 lg:grid-cols-[minmax(0,1fr)_minmax(20rem,32%)] xl:gap-7"
+          data-size-guide
+        >
+          {guide && <ProductMeasurements guide={guide} locale={locale} />}
+          <ProductSpecTable
+            name="size"
+            title={t("products.sizes", locale)}
+            rows={sizes}
+            columns={labels(columns)}
+            guide={guide}
+            unknown={t("products.pleaseInquire", locale)}
+          />
+        </div>
         <ProductSpecTable
           name="lid"
+          unknown={t("products.pleaseInquire", locale)}
           title={t("products.lidSpecifications", locale)}
           rows={lids}
           columns={labels(lidColumns)}
         />
         <ProductSpecTable
           name="package"
+          unknown={t("products.pleaseInquire", locale)}
           title={t("products.packagingBySize", locale)}
           rows={packages}
           columns={labels(packageColumns)}

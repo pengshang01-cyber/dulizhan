@@ -380,3 +380,10 @@ html[dir="rtl"] :is(h1, h2, h3, h4) {
   ) {
   unicode-bidi: plaintext;
 }
+
+/* 产品图片始终放在画框内。让白边留在图片本身，窄屏和长图也不截边。 */
+img[data-product-image] {
+  object-fit: contain;
+  object-position: center;
+  background-color: white;
+}

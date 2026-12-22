@@ -151,13 +151,15 @@
   position: absolute;
   inset: 0;
 }
+.hero-photo img[data-home-hero] {
+  object-fit: cover;
+}
 .hero-photo img {
   display: none;
   position: absolute;
   inset: 0;
   height: 100%;
   width: 100%;
-  object-fit: cover;
 }
 .hero-credit {
   position: absolute;
@@ -306,7 +308,6 @@
   width: 100%;
   aspect-ratio: 1.12;
   object-fit: contain;
-  transform: scale(1.11);
 }
 .family-card h3 {
   display: flex;
@@ -424,7 +425,7 @@
   display: block;
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  padding: 0.45rem;
   object-position: center;
 }
 .news-grid time {
@@ -472,7 +473,6 @@
 .inner-split img {
   width: 100%;
   max-height: 385px;
-  object-fit: cover;
   border-radius: 12px;
 }
 .text-pair,
@@ -491,10 +491,13 @@
   line-height: 1.65;
   margin-top: 14px;
 }
+.inner-split img:not([data-product-image]),
+.factory-album img {
+  object-fit: cover;
+}
 .factory-album img {
   aspect-ratio: 1.6;
   width: 100%;
-  object-fit: cover;
   border-radius: 10px;
 }
 .factory-album figcaption,
@@ -715,16 +718,6 @@ html:lang(zh) .m54 :is(h1, h2, h3) {
   .family-card:hover,
   .news-grid a:hover {
     transform: translateY(-2px);
-  }
-  .family-card img,
-  .news-cover img {
-    transition: transform 220ms ease-out;
-  }
-  .family-card:hover img {
-    transform: scale(1.15);
-  }
-  .news-grid a:hover img {
-    transform: scale(1.04);
   }
 }
 

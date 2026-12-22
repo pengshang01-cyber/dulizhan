@@ -30,7 +30,7 @@
   ],
   "images": [
     {
-      "image": "../../assets/images/products/metallic-molded-baking-cups-m53-small-gold.webp",
+      "image": "../../assets/images/products/metallic-molded-baking-cups-m76-gold.webp",
       "alt": {
         "en": "Small molded baking cup with a gold exterior, white lining and scalloped rim",
         "zh": "小号金银色机制杯产品图，金色外壁、白色内壁和波浪杯口"
@@ -44,7 +44,7 @@
       }
     },
     {
-      "image": "../../assets/images/products/metallic-molded-baking-cups-m53-medium-gold.webp",
+      "image": "../../assets/images/products/metallic-molded-baking-cups-m76-medium-gold.webp",
       "alt": {
         "en": "Medium molded baking cup with a gold exterior, white lining and scalloped rim",
         "zh": "中号金银色机制杯产品图，金色外壁、白色内壁和波浪杯口"
@@ -152,7 +152,7 @@
     "printable": true,
     "styles": [
       {
-        "image": "../../assets/images/products/metallic-molded-baking-cups-m53-small-gold.webp",
+        "image": "../../assets/images/products/metallic-molded-baking-cups-m76-gold.webp",
         "name": {
           "en": "Gold",
           "zh": "金色"
@@ -166,5 +166,6 @@
         }
       }
     ]
-  }
+  },
+  "photoFirst": true
 }

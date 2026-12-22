@@ -39,6 +39,7 @@ const cups = (await getProducts()).filter(
                 href={productHref(data, locale)}
               >
                 <Image
+                  data-product-image
                   src={cover.image}
                   alt={confirmedLocalized(cover.alt, locale) ?? name}
                   widths={[176, 320, 440, 640]}

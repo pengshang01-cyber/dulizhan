@@ -83,6 +83,7 @@ const firstPhoto = media.findIndex((view) => view.kind === "photo");
         class="relative m-0"
       >
         <Image
+          data-product-image
           src={src}
           alt={alt}
           widths={[384, 720, 1200]}
@@ -152,6 +153,7 @@ const firstPhoto = media.findIndex((view) => view.kind === "photo");
         class="min-w-0 rounded-control border border-line bg-white p-1 text-ink-soft hover:border-copper aria-pressed:border-copper aria-pressed:text-copper-dark"
       >
         <Image
+          data-product-image
           src={src}
           width={96}
           height={54}
