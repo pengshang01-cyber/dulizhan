@@ -12,10 +12,7 @@
       "en": "Material: Baking paper, 40 g/m².",
       "zh": "材料：蛋糕纸，40 g/m²。"
     },
-    {
-      "en": "Base diameter: 25–50 mm.",
-      "zh": "底径：25–50 mm。"
-    },
+    { "en": "Base diameter: 25–50 mm.", "zh": "底径：25–50 mm。" },
     {
       "en": "Choose the print from a formed sample so you can see where the folds interrupt the design.",
       "zh": "选印花时可看成形样杯，确认哪些图案会收进褶子。"
@@ -492,6 +489,18 @@
       {
         "name": { "en": "Violet", "zh": "紫色" },
         "image": "../../assets/images/products/printed-cupcake-liners-style-p35.webp"
+      },
+      {
+        "image": "../../assets/images/products/printed-cupcake-liners-m75-b38.webp",
+        "name": { "en": "White rings on blue", "zh": "蓝底白圈" }
+      },
+      {
+        "image": "../../assets/images/products/printed-cupcake-liners-m75-r38.webp",
+        "name": { "en": "White flowers on red", "zh": "红底白花" }
+      },
+      {
+        "image": "../../assets/images/products/printed-cupcake-liners-m75-p38.webp",
+        "name": { "en": "Hearts on peach checks", "zh": "蜜桃格爱心" }
       }
     ]
   }

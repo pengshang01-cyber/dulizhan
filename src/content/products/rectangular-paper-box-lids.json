@@ -8,33 +8,14 @@
     "zh": "透明长方形纸盒盖可与相配的盒身组合，盖好后仍能看到食品。先对盒口规格，再检查盖顶能否避开成品装饰。"
   },
   "buyerPoints": [
-    {
-      "en": "Material: Clear PET sheet.",
-      "zh": "材料：PET 透明片（塑料）。"
-    },
-    {
-      "en": "Base length: 173–195 mm.",
-      "zh": "底部长：173–195 mm。"
-    },
-    {
-      "en": "Colors include Clear.",
-      "zh": "颜色可选透明。"
-    }
+    { "en": "Material: Clear PET sheet.", "zh": "材料：PET 透明片（塑料）。" },
+    { "en": "Base length: 173–195 mm.", "zh": "底部长：173–195 mm。" },
+    { "en": "Colors include Clear.", "zh": "颜色可选透明。" }
   ],
   "images": [
     {
-      "image": "../../assets/images/products/rectangular-paper-box-lids-m16-photo.webp",
-      "alt": {
-        "en": "Transparent rectangular paper-box lid, top side up",
-        "zh": "顶面朝上的透明长方形纸盒盖"
-      }
-    },
-    {
-      "image": "../../assets/images/products/rectangular-paper-box-lids-02.webp",
-      "alt": {
-        "en": "Rectangular Paper Box Lids — clear rectangular box lid in profile",
-        "zh": "长方形纸盒盖，透明长方纸盒盖侧视"
-      }
+      "image": "../../assets/images/products/rectangular-paper-box-lids-m75-l36.webp",
+      "alt": { "en": "Rectangular Paper Box Lids", "zh": "长方形纸盒盖" }
     },
     {
       "image": "../../assets/images/products/rectangular-paper-box-lids-medium-195-x-89-x-25-mm-m16-size-comparison.webp",
@@ -106,5 +87,6 @@
     "zh": "透明长方形纸盒盖可与相配的盒身组合，盖好后仍能看到食品。先对盒口规格，再检查盖顶能否避开成品装饰。"
   },
   "featured": false,
-  "order": 93
+  "order": 93,
+  "photoFirst": true
 }

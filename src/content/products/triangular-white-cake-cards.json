@@ -12,22 +12,13 @@
       "en": "Material: Food-grade white card, 700 g/m².",
       "zh": "材料：食品级白卡，700 g/m²。"
     },
-    {
-      "en": "Board length: 118 mm.",
-      "zh": "板长：118 mm。"
-    },
-    {
-      "en": "Colors include White.",
-      "zh": "颜色可选白色。"
-    }
+    { "en": "Board length: 118 mm.", "zh": "板长：118 mm。" },
+    { "en": "Colors include White.", "zh": "颜色可选白色。" }
   ],
   "images": [
     {
-      "image": "../../assets/images/products/triangular-white-cake-cards-m16-photo.webp",
-      "alt": {
-        "en": "Triangular white cake card with the original tab and decoration",
-        "zh": "保留原版装饰和圆形拉耳的三角白卡垫"
-      }
+      "image": "../../assets/images/products/triangular-white-cake-cards-m75-w30.webp",
+      "alt": { "en": "Triangular White Cake Cards", "zh": "三角形白卡垫" }
     },
     {
       "image": "../../assets/images/products/triangular-white-cake-cards-118-x-78-mm-m16-size-comparison.webp",
@@ -90,5 +81,6 @@
     "zh": "白色三角卡垫从尖端到宽端承托蛋糕切块。可沿直边核对糕点和外盒的配合。"
   },
   "featured": false,
-  "order": 65
+  "order": 65,
+  "photoFirst": true
 }

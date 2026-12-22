@@ -30,17 +30,10 @@
   ],
   "images": [
     {
-      "image": "../../assets/images/products/square-gold-cake-cards-m16-photo.webp",
+      "image": "../../assets/images/products/square-gold-cake-cards-m75-g28.webp",
       "alt": {
-        "en": "Gold near-square cake card with a side tab, viewed from above",
-        "zh": "上方俯拍的金色方形蛋糕底卡，边缘带小拉耳"
-      }
-    },
-    {
-      "image": "../../assets/images/products/square-gold-cake-cards-02.webp",
-      "alt": {
-        "en": "Square Gold Cake Cards — small square gold cake card",
-        "zh": "正方形金卡垫，小正方金卡垫"
+        "en": "Square Gold Cake Cards",
+        "zh": "正方形金卡垫"
       }
     },
     {
@@ -155,5 +148,6 @@
     "zh": "正方形金卡垫可衬托小蛋糕或直边切件。确定摆法前，先用所选卡垫的实际尺寸核对盒口。"
   },
   "featured": false,
-  "order": 112
+  "order": 112,
+  "photoFirst": true
 }

@@ -30,17 +30,10 @@
   ],
   "images": [
     {
-      "image": "../../assets/images/products/triangular-gold-cake-cards-m16-photo.webp",
+      "image": "../../assets/images/products/triangular-gold-cake-cards-m75-g31.webp",
       "alt": {
-        "en": "Triangular gold cake card with a single tab, viewed from above",
-        "zh": "上方俯拍的三角形金卡垫，边缘带拉耳"
-      }
-    },
-    {
-      "image": "../../assets/images/products/triangular-gold-cake-cards-02.webp",
-      "alt": {
-        "en": "Triangular Gold Cake Cards — small triangular gold cake card",
-        "zh": "三角形金卡垫，小三角金卡垫"
+        "en": "Triangular Gold Cake Cards",
+        "zh": "三角形金卡垫"
       }
     },
     {
@@ -147,5 +140,6 @@
     "zh": "三角形金卡垫适合扇形蛋糕切件。量尺寸时可分别看宽端，以及从尖端到后边的距离。"
   },
   "featured": false,
-  "order": 109
+  "order": 109,
+  "photoFirst": true
 }

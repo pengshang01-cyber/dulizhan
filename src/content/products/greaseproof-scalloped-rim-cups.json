@@ -12,7 +12,11 @@
   },
   "images": [
     {
-      "image": "../../assets/images/categories/tulip-baking-cups-placeholder.png"
+      "image": "../../assets/images/products/greaseproof-scalloped-rim-cups-m75-01.webp",
+      "alt": {
+        "en": "Greaseproof Scalloped-Rim Cups — Natural kraft",
+        "zh": "防油纸花边杯产品图，本色"
+      }
     }
   ],
   "material": {
@@ -70,5 +74,6 @@
       "en": "Paper options include white, natural kraft, coffee.",
       "zh": "可选白色、本色、咖色。"
     }
-  ]
+  ],
+  "photoFirst": true
 }

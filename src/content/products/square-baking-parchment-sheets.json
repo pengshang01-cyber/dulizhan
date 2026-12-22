@@ -12,10 +12,7 @@
       "en": "Material: Silicone-coated parchment, 40 g/m².",
       "zh": "材料：硅油纸，40 g/m²。"
     },
-    {
-      "en": "Sheet length: 15–30 cm.",
-      "zh": "纸片长：15–30 cm。"
-    },
+    { "en": "Sheet length: 15–30 cm.", "zh": "纸片长：15–30 cm。" },
     {
       "en": "Colors include White, Natural kraft.",
       "zh": "颜色可选白色、本色。"
@@ -27,17 +24,10 @@
   ],
   "images": [
     {
-      "image": "../../assets/images/products/square-baking-parchment-sheets-01.webp",
+      "image": "../../assets/images/products/square-baking-parchment-sheets-m75-n22.webp",
       "alt": {
-        "en": "Square Baking Parchment Sheets — white square sheets angled as a stack",
-        "zh": "正方形硅油纸片，白色方形硅油纸片堆叠"
-      }
-    },
-    {
-      "image": "../../assets/images/products/square-baking-parchment-sheets-02.webp",
-      "alt": {
-        "en": "Square Baking Parchment Sheets — square sheet seen from above",
-        "zh": "正方形硅油纸片，方形纸片俯视"
+        "en": "Square Baking Parchment Sheets — Natural kraft",
+        "zh": "正方形硅油纸片产品图，本色"
       }
     }
   ],
@@ -109,5 +99,6 @@
     "zh": "方盘垫纸、方形点心底纸或四边留量相同的包纸，都可选正方形硅油纸片。纸片已按边长分规格，可直接按用纸面积挑选。"
   },
   "featured": false,
-  "order": 4
+  "order": 4,
+  "photoFirst": true
 }

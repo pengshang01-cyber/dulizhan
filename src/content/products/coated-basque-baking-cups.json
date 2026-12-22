@@ -13,27 +13,24 @@
       "zh": "材料：PET 淋膜纸，110 g/m²。"
     },
     {
-      "en": "Base diameter: 80 mm.",
-      "zh": "底径：80 mm。"
+      "en": "The base is 80 mm across and the cup is 50 mm high. The 100 mm opening is measured inside, excluding the outward flange.",
+      "zh": "底径 80 毫米，高 50 毫米。杯口内径 100 毫米，不含外翻的薄边。"
     },
-    {
-      "en": "For ordering: select the listed format and allow room for the top of the finished cake inside its box.",
-      "zh": "配型时可参考：按规格选好杯子后，装盒时还要给成品顶部留出空间。"
-    }
+    { "en": "Available in natural kraft and white.", "zh": "本色、白色可选。" }
   ],
   "images": [
     {
-      "image": "../../assets/images/products/coated-basque-baking-cups-01.webp",
+      "image": "../../assets/images/products/coated-basque-baking-cups-m75-04.webp",
       "alt": {
-        "en": "Coated Basque Baking Cups — white laminated cup at an angle",
-        "zh": "巴斯克淋膜纸杯，白色淋膜巴斯克杯斜视"
+        "en": "Coated Basque Baking Cups — Natural kraft",
+        "zh": "巴斯克淋膜纸杯产品图，本色"
       }
     },
     {
-      "image": "../../assets/images/products/coated-basque-baking-cups-02.webp",
+      "image": "../../assets/images/products/coated-basque-baking-cups-m75-w04.webp",
       "alt": {
-        "en": "Coated Basque Baking Cups — round laminated cup from above",
-        "zh": "巴斯克淋膜纸杯，圆形淋膜杯俯视"
+        "en": "Coated Basque Baking Cups — White",
+        "zh": "巴斯克淋膜纸杯产品图，白色"
       }
     }
   ],
@@ -48,7 +45,10 @@
       "shape": "round"
     }
   ],
-  "colors": [],
+  "colors": [
+    { "en": "Natural kraft", "zh": "本色" },
+    { "en": "White", "zh": "白色" }
+  ],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
   "seoTitle": {
@@ -60,5 +60,19 @@
     "zh": "巴斯克淋膜纸杯可作为单份巴斯克芝士蛋糕的盛装杯。按规格选好杯子后，装盒时还要给成品顶部留出空间。"
   },
   "featured": false,
-  "order": 36
+  "order": 36,
+  "photoFirst": true,
+  "styleGallery": {
+    "printable": true,
+    "styles": [
+      {
+        "image": "../../assets/images/products/coated-basque-baking-cups-m75-04.webp",
+        "name": { "en": "Natural kraft", "zh": "本色" }
+      },
+      {
+        "image": "../../assets/images/products/coated-basque-baking-cups-m75-w04.webp",
+        "name": { "en": "White", "zh": "白色" }
+      }
+    ]
+  }
 }

@@ -12,10 +12,7 @@
       "en": "Material: Silicone-coated parchment, 40 g/m².",
       "zh": "材料：硅油纸，40 g/m²。"
     },
-    {
-      "en": "Roll width: 30–45 cm.",
-      "zh": "纸卷宽：30–45 cm。"
-    },
+    { "en": "Roll width: 30–45 cm.", "zh": "纸卷宽：30–45 cm。" },
     {
       "en": "Colors include White, Natural kraft.",
       "zh": "颜色可选白色、本色。"
@@ -23,17 +20,10 @@
   ],
   "images": [
     {
-      "image": "../../assets/images/products/baking-parchment-rolls-01.webp",
+      "image": "../../assets/images/products/baking-parchment-rolls-m75-w24.webp",
       "alt": {
-        "en": "Baking Parchment Rolls — paper roll with visible core",
-        "zh": "硅油纸卷，可见卷芯的硅油纸卷"
-      }
-    },
-    {
-      "image": "../../assets/images/products/baking-parchment-rolls-02.webp",
-      "alt": {
-        "en": "Baking Parchment Rolls — paper roll in profile",
-        "zh": "硅油纸卷，硅油纸卷侧视"
+        "en": "Baking Parchment Rolls — White",
+        "zh": "硅油纸卷产品图，白色"
       }
     }
   ],
@@ -92,5 +82,6 @@
     "zh": "硅油纸卷按长度（米）销售。可按烤盘或包装台选择卷宽，纸芯可定制。"
   },
   "featured": false,
-  "order": 67
+  "order": 67,
+  "photoFirst": true
 }

@@ -15,28 +15,15 @@
       "en": "Material: Silicone-coated parchment, 40 g/m².",
       "zh": "材料：硅油纸，40 g/m²。"
     },
-    {
-      "en": "Height: 45 mm.",
-      "zh": "成形高度：45 mm。"
-    },
-    {
-      "en": "Colors include Natural kraft.",
-      "zh": "颜色可选本色。"
-    }
+    { "en": "Height: 45 mm.", "zh": "成形高度：45 mm。" },
+    { "en": "Colors include Natural kraft.", "zh": "颜色可选本色。" }
   ],
   "images": [
     {
-      "image": "../../assets/images/products/rectangular-parchment-air-fryer-liners-01.webp",
+      "image": "../../assets/images/products/rectangular-parchment-air-fryer-liners-m75-n26.webp",
       "alt": {
-        "en": "Rectangular Parchment Air Fryer Liners — rectangular liner at an angle",
-        "zh": "长方形硅油空气炸锅纸，长方形空气炸锅纸斜视"
-      }
-    },
-    {
-      "image": "../../assets/images/products/rectangular-parchment-air-fryer-liners-02.webp",
-      "alt": {
-        "en": "Rectangular Parchment Air Fryer Liners — rectangular opening from above",
-        "zh": "长方形硅油空气炸锅纸，长方形开口俯视"
+        "en": "Rectangular Parchment Air Fryer Liners — Natural kraft",
+        "zh": "长方形硅油空气炸锅纸产品图，本色"
       }
     }
   ],
@@ -75,5 +62,6 @@
     "zh": "长方形硅油空气炸锅纸适合长短边不同的炸篮。先核对篮底的平整部分，再按电器说明放置和使用。"
   },
   "featured": false,
-  "order": 70
+  "order": 70,
+  "photoFirst": true
 }

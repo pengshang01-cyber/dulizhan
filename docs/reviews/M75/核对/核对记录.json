@@ -1,0 +1,771 @@
+{
+  "拍摄编号": "A 对 M71 的 index.csv，F 对 M74 的 folders.csv 和 files.csv；合照只看形状",
+  "材料依据": "factory-materials-2026-12-21-da36d279e66e.xlsx",
+  "版本": "Codex 内置图片工具，具体版本无法确认。Blender 5.3.0。",
+  "核对方法": "从左上角以像素记点。参考 A4 为 920×690，A5、A22、A47、A61、A117 为 630×840，F180-2 为 800×800。新图边缘按工具原尺寸 1254 方图记录。轮廓 match 为重合百分比，按长边缩到 500 后在 640 方格内等比缩放和平移。外观检测不代表尺寸认定。",
+  "取色说明": "points 第一组为参考照片、纸面 x、y、中性区 x、y 及可选半径；第二组为导出新图的 x、y。c/n 是参考纸面和灰白区，s/k 是新图纸面和白边，a/b 为校正后数值。raw、delta 是校正前和校正后差值，gold 是与 D 金等亮度对比。无色样用原照作提示。",
+  "照片": [
+    {
+      "编号": "01",
+      "名称": "防油纸花边杯",
+      "来源依据": "产品规格 171 · 材料库 7 · 颜色花色 86",
+      "基准": "A4",
+      "辅助": "A5、A2、A1",
+      "原有图片": "tulip-baking-cups-placeholder.png",
+      "说明": "按 4 号正面和 5 号俯角出图。",
+      "照片": [
+        {
+          "编号": "A4",
+          "文件": "8dd3b7d95546b478e6484d695b1f8e13.jpg",
+          "像素": "1706 × 1280"
+        },
+        {
+          "编号": "A5",
+          "文件": "f0f5db25fc4b3c027773acc72a86ebe8.jpg",
+          "像素": "1280 × 1706"
+        },
+        {
+          "编号": "A2",
+          "文件": "27376f26b2c33534015bf05e28f824c3.jpg",
+          "像素": "1280 × 1706"
+        },
+        {
+          "编号": "A1",
+          "文件": "125e6c4432d23da1df393665a1f205a7.jpg",
+          "像素": "1706 × 1280"
+        }
+      ],
+      "尺寸核对": "底径 50、口径 85、高 45 毫米。没有带尺照片。",
+      "边缘核对": "顶上能辨出约 18 处叠折。新图约 18 处，杯脚收得较紧。",
+      "照片叠看": {
+        "参考": "A5",
+        "原照边缘取点": "64 350 71 302 87 272 105 252 131 234 161 219 183 206 219 205 214 194 248 193 286 199 286 186 350 201 352 193 416 222 423 217 467 249 472 246 505 288 516 287 527 334 534 336 530 363 512 403 506 409 488 433 452 453 442 454 411 515 383 547 338 566 287 571 244 563 207 545 185 528 148 441 136 435 119 424 91 397 79 384",
+        "新图边缘取点": "136 485 160 395 169 385 162 382 202 327 259 298 238 284 286 254 355 234 341 215 402 207 489 204 474 185 576 189 610 194 608 177 705 188 748 204 755 186 837 212 889 234 900 221 980 276 999 298 1016 288 1056 329 1079 378 1092 377 1097 477 1108 483 1102 531 1082 557 1077 594 1042 638 1007 666 978 698 890 929 864 970 831 991 763 1017 689 1029 619 1035 541 1033 451 1014 378 988 345 951 280 676 251 660 255 648 211 623 177 586 151 540",
+        "结果": {
+          "match": 90.34,
+          "scale": 1.065,
+          "dx": 10.5,
+          "dy": -7
+        }
+      },
+      "旧模型参考": {
+        "模型": "/models/catalog/greaseproof-scalloped-rim-cups/50x45-mm.glb",
+        "俯角约": 37,
+        "仅作参考": "旧模型把边做成了圆弧。",
+        "结果": {
+          "match": 88.9,
+          "scale": 1.065,
+          "dx": -3.5,
+          "dy": -3.5
+        }
+      },
+      "颜色": {
+        "points": [
+          [
+            "A4",
+            342,
+            396,
+            59,
+            438
+          ],
+          [
+            711,
+            1461
+          ]
+        ],
+        "c": [
+          170,
+          149,
+          119
+        ],
+        "n": [
+          199,
+          199,
+          199
+        ],
+        "s": [
+          195,
+          165,
+          124
+        ],
+        "k": [
+          255,
+          255,
+          255
+        ],
+        "a": [
+          183,
+          160,
+          128
+        ],
+        "b": [
+          163,
+          138,
+          103
+        ],
+        "delta": 7.23,
+        "raw": 6.44
+      },
+      "导出": {
+        "file": "docs/reviews/M75/试点/单张新图/01-防油纸花边杯.webp",
+        "id": "01",
+        "border": 100,
+        "under248": 0,
+        "px": 1254,
+        "side": 1215,
+        "x": 15,
+        "y": -1,
+        "ratio": 80,
+        "q": 91,
+        "kb": 236.4
+      },
+      "重做次数": 0,
+      "生成": [
+        {
+          "文件名": "exec-11af3747-55fd-47b0-8f84-fe9c5c2fb89c.png",
+          "输入": [
+            "A4.jpg",
+            "A5.png",
+            "A2.png"
+          ],
+          "出图用词": "Produce ONE polished photorealistic B2B catalog product photograph, square canvas, native 2048 by 2048 or higher, in the same visual language as a studio packshot. All input photographs are visual references for ONE real product; regenerate the whole object intact. Follow only the foreground product. Absolutely one empty, upright item, whole silhouette inside the frame with equal breathing room left and right, optical center in middle, max product extent 80% of the square. Pure white seamless RGB 255 255 255, a softly feathered short pale contact shadow centered under the foot, high-key diffuse front-top light and white bounce inside the cup to show detail, a crisp thin edge all the way around. Real paper grain, exact colors, plausible folds and highlights. Keep shape, proportions and unique construction. Focus throughout, minimal perspective distortion, camera centered horizontally slightly above, see into the mouth and show the front wall and base. No embellishment, no invented logos, text, patterns, food, captions, props, other products, pedestal, horizon line, table, turntable, watermark, hands or tools. No display frame or montage. Reference 1 is A4, governing the form, front seam positions and exact warm medium natural kraft tan paper on both sides; reference 2 A5 shows how the top folds work, and reference 3 A2 shows the fold rhythm from above. Recreate this particular natural greaseproof flanged baking cup, with a flat circular 50 mm base, 85 mm at the widest rim and 45 mm tall. Light thin 80 gsm paper with about eighteen broad pressed overlapping one-direction vertical pleats, each comes up the wall from the bottom and then turns outwards as a short, broad, very flat angular folded-over tab into a slightly irregular continuous shingled flange, like A4. Preserve the many low flat staggered square-cut ends visible all round the upper perimeter and the small folds seen edge-on in front. No lace, no wavy petals, no radial fluting or curled rolled lip. Look down about 26 degrees, between the lower view A4 and higher view A5, maintaining the upright, slightly tapered stance and medium light kraft color. Both walls retain warm paper color, recesses softly lit.",
+          "选作试点": true
+        }
+      ],
+      "状态": "待看样，不公开"
+    },
+    {
+      "编号": "02",
+      "名称": "郁金香纸杯",
+      "来源依据": "产品规格 189–194 · 材料库 13 · 颜色花色 101、102",
+      "基准": "A22",
+      "辅助": "A23、A19、A18、A20",
+      "原有图片": "tulip-baking-cups-m51-403-01.webp",
+      "说明": "原照紫色只看折法。按材料表做白色，另记用纸问题。",
+      "照片": [
+        {
+          "编号": "A22",
+          "文件": "97561a77a5ec8de85e196dd0154ea80a.jpg",
+          "像素": "1280 × 1706"
+        },
+        {
+          "编号": "A23",
+          "文件": "d4c5363294eb00f2fe03a53098b7f5fd.jpg",
+          "像素": "1280 × 1706"
+        },
+        {
+          "编号": "A19",
+          "文件": "4905a799687b815310eddc1eefe823c1.jpg",
+          "像素": "1280 × 1706"
+        },
+        {
+          "编号": "A18",
+          "文件": "230d8d0cb1110d32871e932364224cac.jpg",
+          "像素": "1280 × 1706"
+        },
+        {
+          "编号": "A20",
+          "文件": "520110695aabd0f34423d98c3569d127.jpg",
+          "像素": "1280 × 1706"
+        }
+      ],
+      "尺寸核对": "17 号底部接近 50 毫米。还不能单凭这张认定规格。",
+      "边缘核对": "前面尖角略偏右，左边有一条折线。请看尖角的高度。",
+      "照片叠看": {
+        "参考": "A22",
+        "原照边缘取点": "72 141 132 234 202 110 287 196 340 145 388 193 420 161 450 104 457 145 451 240 412 464 401 509 380 523 290 540 235 537 200 525 180 503 163 455 109 366 130 346",
+        "新图边缘取点": "200 253 311 449 463 156 681 330 739 266 832 375 928 283 976 185 992 273 983 382 851 1013 831 1035 771 1055 686 1068 555 1070 498 1064 429 1047 381 1016 256 685 299 658",
+        "结果": {
+          "match": 91.92,
+          "scale": 0.987,
+          "dx": -7,
+          "dy": 3.5
+        }
+      },
+      "旧模型参考": {
+        "模型": "/models/catalog/tulip-baking-cups/150.glb",
+        "俯角约": 10,
+        "仅作参考": "旧模型把尖角做圆了。",
+        "结果": {
+          "match": 86.97,
+          "scale": 0.987,
+          "dx": 0,
+          "dy": 3.5
+        }
+      },
+      "颜色": "原照与材料表所选颜色不同，无法算同色差值",
+      "导出": {
+        "file": "docs/reviews/M75/试点/单张新图/02-郁金香纸杯.webp",
+        "id": "02",
+        "border": 100,
+        "under248": 0,
+        "px": 1254,
+        "side": 1143,
+        "x": 25,
+        "y": 42,
+        "ratio": 79.97,
+        "q": 97,
+        "kb": 149.1
+      },
+      "重做次数": 0,
+      "生成": [
+        {
+          "文件名": "exec-07e6d6e2-c251-4958-a5d4-d96a4d9c5b4d.png",
+          "输入": [
+            "A22.png",
+            "A23.png",
+            "A18.png"
+          ],
+          "出图用词": "Produce ONE polished photorealistic B2B catalog product photograph, square canvas, native 2048 by 2048 or higher, in the same visual language as a studio packshot. All input photographs are visual references for ONE real product; regenerate the whole object intact. Follow only the foreground product. Absolutely one empty, upright item, whole silhouette inside the frame with equal breathing room left and right, optical center in middle, max product extent 80% of the square. Pure white seamless RGB 255 255 255, a softly feathered short pale contact shadow centered under the foot, high-key diffuse front-top light and white bounce inside the cup to show detail, a crisp thin edge all the way around. Real paper grain, exact colors, plausible folds and highlights. Keep shape, proportions and unique construction. Focus throughout, minimal perspective distortion, camera centered horizontally slightly above, see into the mouth and show the front wall and base. No embellishment, no invented logos, text, patterns, food, captions, props, other products, pedestal, horizon line, table, turntable, watermark, hands or tools. No display frame or montage. Use these three photos of a single folded tulip baking cup ONLY as a shape and camera reference. The product option to photograph is PLAIN PAPER WHITE throughout, inside and outside, unprinted. Absolutely no purple, lilac or decorative pattern. Reference 1 A22 is primary for the precise silhouette and arrangement of the paper. Reference 2 A23 and reference 3 A18 clarify construction. Capture the sculptural asymmetry of a tulip cake liner folded from ONE square of thin slightly translucent 40 gsm silicone-coated baking paper pressed to a flat circular base. Show all FOUR slightly uneven, individually sharp pointed corners, the front one pointing upward just to the right of center, not a low flat band in front; match each overlapping diagonal paper plane, nearly upright lower wall, slim pressed pleat toward front left and small triangular tuck on right of A22. No extra petals, no regular ruffles, no rolled rim, no curl exaggeration, no cupcake. Same orientation as A22, center the front point, just high enough to see between the back and front points. Soft light gray microshadows at overlaps to separate the crisp white paper edges from the pure white backdrop. Base and tips are completely visible. No numerical labels.",
+          "选作试点": true
+        }
+      ],
+      "状态": "核对颜色，不公开"
+    },
+    {
+      "编号": "03",
+      "名称": "方形金托",
+      "来源依据": "产品规格 213 · 材料库 20 · 颜色花色 133",
+      "基准": "A47",
+      "辅助": "A41、A42、A43",
+      "原有图片": "gold-square-dessert-trays-01.webp",
+      "说明": "第一版看得偏高，小花偏大。第二版用 47 号大图对正前边，按原花纹重做。",
+      "照片": [
+        {
+          "编号": "A47",
+          "文件": "ce2deda3bc412e343288617942e9dae0.jpg",
+          "像素": "1280 × 1706"
+        },
+        {
+          "编号": "A41",
+          "文件": "4149bac02c33f1b683c66ea5c086aa08.jpg",
+          "像素": "1280 × 1706"
+        },
+        {
+          "编号": "A42",
+          "文件": "4f02cc5099e456e9c5e352d67c3e6cad.jpg",
+          "像素": "1280 × 1706"
+        },
+        {
+          "编号": "A43",
+          "文件": "6345d4e97f3c0b7b15f7267cb173daa0.jpg",
+          "像素": "1280 × 1706"
+        }
+      ],
+      "尺寸核对": "底部 70 × 70 毫米，最高处 27.5 毫米。表里没写口部尺寸。",
+      "边缘核对": "四个折角都在。金面有反光，细小花纹的位置还要对照。",
+      "照片叠看": {
+        "参考": "A47",
+        "原照边缘取点": "47 231 115 235 130 258 138 236 139 204 134 155 150 146 197 149 204 167 223 192 260 212 300 220 343 220 390 214 430 199 453 179 468 151 516 148 541 165 536 203 536 248 568 244 513 404 106 390",
+        "新图边缘取点": "91 542 100 531 125 540 220 544 229 477 221 376 255 350 347 353 370 393 423 432 501 465 568 481 633 485 701 481 793 459 852 427 883 396 904 354 995 351 1032 378 1025 467 1034 545 1127 541 1154 532 1162 545 1049 854 203 853",
+        "结果": {
+          "match": 89.89,
+          "scale": 0.987,
+          "dx": -14,
+          "dy": 0
+        }
+      },
+      "旧模型参考": {
+        "模型": "/models/catalog/gold-square-dessert-trays/70-x-70-mm.glb",
+        "俯角约": 12,
+        "仅作参考": "旧模型的上边是平的。",
+        "结果": {
+          "match": 83.8,
+          "scale": 1.013,
+          "dx": -3.5,
+          "dy": 14
+        }
+      },
+      "颜色": {
+        "points": [
+          [
+            "A47",
+            191,
+            351,
+            89,
+            510
+          ],
+          [
+            623,
+            1224
+          ]
+        ],
+        "c": [
+          183,
+          165,
+          78
+        ],
+        "n": [
+          195,
+          195,
+          195
+        ],
+        "s": [
+          220,
+          194,
+          69
+        ],
+        "k": [
+          255,
+          255,
+          255
+        ],
+        "a": [
+          201,
+          181,
+          86
+        ],
+        "b": [
+          184,
+          162,
+          56
+        ],
+        "delta": 5.57,
+        "raw": 9.49,
+        "gold": 7.29
+      },
+      "导出": {
+        "file": "docs/reviews/M75/试点/单张新图/03-方形金托.webp",
+        "id": "03b",
+        "border": 100,
+        "under248": 0,
+        "px": 1254,
+        "side": 1339,
+        "x": -43,
+        "y": -67,
+        "ratio": 79.99,
+        "q": 97,
+        "kb": 216.8
+      },
+      "重做次数": 1,
+      "生成": [
+        {
+          "文件名": "exec-1b4848e8-729e-475c-bfa0-5a14b68c8ca8.png",
+          "输入": [
+            "A47.png",
+            "A41.png",
+            "A43.png"
+          ],
+          "出图用词": "Produce ONE polished photorealistic B2B catalog product photograph, square canvas, native 2048 by 2048 or higher, in the same visual language as a studio packshot. All input photographs are visual references for ONE real product; regenerate the whole object intact. Follow only the foreground product. Absolutely one empty, upright item, whole silhouette inside the frame with equal breathing room left and right, optical center in middle, max product extent 80% of the square. Pure white seamless RGB 255 255 255, a softly feathered short pale contact shadow centered under the foot, high-key diffuse front-top light and white bounce inside the cup to show detail, a crisp thin edge all the way around. Real paper grain, exact colors, plausible folds and highlights. Keep shape, proportions and unique construction. Focus throughout, minimal perspective distortion, camera centered horizontally slightly above, see into the mouth and show the front wall and base. No embellishment, no invented logos, text, patterns, food, captions, props, other products, pedestal, horizon line, table, turntable, watermark, hands or tools. No display frame or montage. THE ITEM is a shallow square gold dessert tray, not a deep cup. Reference 1 (A47) is the exact front silhouette, camera azimuth, curve, and floral pattern to reproduce. Reference 2 (A41) clarifies the construction in 3/4 view, Ref 3 (A43) shows the white inner square. Camera square to the FRONT edge as in A47, with that edge horizontal, looking from about 17 degrees above the front. Photograph the entire tray. 70 mm by 70 mm flat square base, four tall folded sharp corners 27.5 mm high, walls slightly flaring. Every wall has a very deep smooth wide circular concave scoop all the way across the middle, dipping down to less than half the height between neighboring corner tips. Short flat, narrow ledges at each high point, no scalloping, no rolled lip, no crimping. Interior and entire visible inner floor clean bright pure WHITE paper. The OUTSIDE ONLY is rich bright reflective warm yellow GOLD foil paper with the actual A47 extremely subtle tiny pin-dotted repeating small stylized five-petal blossom and leaf motifs arranged across it. Retain exactly the tiny tone-on-tone pattern on the reference, its scale, spacing and direction. No text or additional decoration. No embossed giant roses or invented lace. The whole front panel is golden with sharp sparkling tonal highlights, never black, green or brown, corner seams slender and precisely scored. Four corners and all edges in frame.",
+          "选作试点": false
+        },
+        {
+          "文件名": "exec-d07f757c-6784-4deb-a766-6601d6821efc.png",
+          "输入": [
+            "A47.jpg",
+            "A43.png"
+          ],
+          "出图用词": "Produce ONE polished photorealistic B2B catalog product photograph, square canvas, native 2048 by 2048 or higher, in the same visual language as a studio packshot. All input photographs are visual references for ONE real product; regenerate the whole object intact. Follow only the foreground product. Absolutely one empty, upright item, whole silhouette inside the frame with equal breathing room left and right, optical center in middle, max product extent 80% of the square. Pure white seamless RGB 255 255 255, a softly feathered short pale contact shadow centered under the foot, high-key diffuse front-top light and white bounce inside the cup to show detail, a crisp thin edge all the way around. Real paper grain, exact colors, plausible folds and highlights. Keep shape, proportions and unique construction. Focus throughout, minimal perspective distortion, camera centered horizontally slightly above, see into the mouth and show the front wall and base. No embellishment, no invented logos, text, patterns, food, captions, props, other products, pedestal, horizon line, table, turntable, watermark, hands or tools. No display frame or montage. Precisely reproduce the tray in photo 1. Re-photograph in a clean white studio from that exact LOW FRONT camera position, straighten the bottom edge so it's horizontal, keep the precise gold surface and real pattern in place, center it in the SQUARE. Reference 2 is for the white inside ONLY. This is a single shallow square paper dessert tray. The flat square base measures 70 x 70 mm and its high folded corners are 27.5 mm. Every wall dips down in ONE broad, deep smoothly circular scoop to a low center; each corner remains tall with a tiny straight flat top. Very thin stock, clean score lines, crisp corners, all four edges intact. Interior all white unprinted paper with soft gray shading. Front is reflective bright medium-warm yellow gold foil with EXACTLY THE SAME very faint closely packed micro pinpricks creating small tone-on-tone floral shapes in identical arrangement to reference 1. Do not enlarge, redesign, over-accentuate or draw the pattern. Keep the reflection and the delicate microscopic debossed motifs, no painted dots. Match the entire silhouette to image 1, width twice its total visible height, looking down only around 11 degrees, front wall square-on, back corners peeking up just slightly above front corners. No extra lip or fold. Absolutely no stand, turntable, dark edges or background objects.",
+          "选作试点": true
+        }
+      ],
+      "状态": "核对花纹，不公开"
+    },
+    {
+      "编号": "04",
+      "名称": "巴斯克淋膜纸杯",
+      "来源依据": "产品规格 215 · 材料库 2 · 本款颜色栏空白",
+      "基准": "A61",
+      "辅助": "A60、A59、A63",
+      "原有图片": "coated-basque-baking-cups-01.webp",
+      "说明": "第一版左边像有缺口。第二版收紧折片，补看一整圈外沿。只看形状，不据此增列颜色。",
+      "照片": [
+        {
+          "编号": "A61",
+          "文件": "da3504f64deed18d7ba05cd61767f528.jpg",
+          "像素": "1280 × 1706"
+        },
+        {
+          "编号": "A60",
+          "文件": "ca7a745944bbb090a7a3120c79630163.jpg",
+          "像素": "1280 × 1706"
+        },
+        {
+          "编号": "A59",
+          "文件": "3633600451526c6a145b772e672c2595.jpg",
+          "像素": "1280 × 1706"
+        },
+        {
+          "编号": "A63",
+          "文件": "fcbbdbb1ca73d39cdabd1555ec58b4cc.jpg",
+          "像素": "1280 × 1706"
+        }
+      ],
+      "尺寸核对": "表里写底径 80、口径 100、高 50 毫米。请确认口径量哪里。",
+      "边缘核对": "前面有宽有窄的压折，左边折片较密，后侧反光处数不清。",
+      "照片叠看": {
+        "参考": "A61",
+        "原照边缘取点": "42 303 46 274 72 250 133 229 209 216 290 209 357 210 446 218 509 231 561 255 591 278 599 304 573 331 554 342 485 514 469 537 430 552 377 568 293 574 231 564 181 548 150 522 95 339 73 338 83 328",
+        "新图边缘取点": "95 436 114 380 158 331 224 299 308 271 416 247 516 234 617 231 739 236 865 253 965 278 1060 312 1125 365 1159 416 1154 477 1134 501 1101 529 1053 553 1004 717 950 874 926 904 881 937 830 959 722 982 603 992 489 987 399 964 336 935 288 879 192 554 144 535 160 523 113 485",
+        "结果": {
+          "match": 94.42,
+          "scale": 1.065,
+          "dx": -3.5,
+          "dy": 3.5
+        }
+      },
+      "旧模型参考": {
+        "模型": "/models/catalog/coated-basque-baking-cups/4-in.glb",
+        "俯角约": 22,
+        "仅作参考": "旧模型按表里的 4 英寸做。",
+        "结果": {
+          "match": 93.95,
+          "scale": 0.935,
+          "dx": -3.5,
+          "dy": -3.5
+        }
+      },
+      "颜色": {
+        "points": [
+          [
+            "A61",
+            199,
+            468,
+            62,
+            581
+          ],
+          [
+            668,
+            1289
+          ]
+        ],
+        "c": [
+          189,
+          174,
+          141
+        ],
+        "n": [
+          199,
+          199,
+          199
+        ],
+        "s": [
+          219,
+          200,
+          159
+        ],
+        "k": [
+          255,
+          255,
+          255
+        ],
+        "a": [
+          203,
+          187,
+          152
+        ],
+        "b": [
+          183,
+          167,
+          133
+        ],
+        "delta": 5.46,
+        "raw": 7.26
+      },
+      "导出": {
+        "file": "docs/reviews/M75/试点/单张新图/04-巴斯克淋膜纸杯.webp",
+        "id": "04b",
+        "border": 100,
+        "under248": 0,
+        "px": 1254,
+        "side": 1330,
+        "x": -38,
+        "y": -53,
+        "ratio": 80,
+        "q": 95,
+        "kb": 249.1
+      },
+      "重做次数": 1,
+      "生成": [
+        {
+          "文件名": "exec-e81325ac-9ba7-469e-9ec6-3801fb8303f8.png",
+          "输入": [
+            "A61.png",
+            "A60.png",
+            "A59.png",
+            "A63.png"
+          ],
+          "出图用词": "Produce ONE polished photorealistic B2B catalog product photograph, square canvas, native 2048 by 2048 or higher, in the same visual language as a studio packshot. All input photographs are visual references for ONE real product; regenerate the whole object intact. Follow only the foreground product. Absolutely one empty, upright item, whole silhouette inside the frame with equal breathing room left and right, optical center in middle, max product extent 80% of the square. Pure white seamless RGB 255 255 255, a softly feathered short pale contact shadow centered under the foot, high-key diffuse front-top light and white bounce inside the cup to show detail, a crisp thin edge all the way around. Real paper grain, exact colors, plausible folds and highlights. Keep shape, proportions and unique construction. Focus throughout, minimal perspective distortion, camera centered horizontally slightly above, see into the mouth and show the front wall and base. No embellishment, no invented logos, text, patterns, food, captions, props, other products, pedestal, horizon line, table, turntable, watermark, hands or tools. No display frame or montage. Reproduce ONLY the same single unprinted flanged round PET-coated paper Basque cake cup from A61 (image 1), same light warm subtly fibrous paper shade from that photo, same softly reflective glossy transparent inner film that picks up pale glints along the rim; slightly matte paper outside. This is a visual sample of the real item, not a newly invented shape. A61 controls perspective, profile, angle and placement of the front folds. A60 shows inside, A59 is the top for fold rhythm, A63 shows the location of the taper ending at the flat bottom. Capture from just above the front so the slightly elliptical opening, inner wall, top flange and outer wall show clearly. View near A61, about 20 degrees looking down. The assembled bowl has a stable broad flat circular base, a subtly tapered wall, narrow thin flat rim flaring out around the top with a very shallow double press ring and a few tiny step folds where each side pleat turns out. No rolled lip or scalloped edge. Preserve actual spacing, roughly two dozen unequal faintly pinched overlaps along the circumference as in A59. The slim triangular lapped creases begin under the rim and many fade gently into plain paper two thirds of the way down. Keep the front broad panels, very shallow irregular papery wrinkles. Bright interior is crucial, warm sheen and bright streaks with real depth; don't turn into shiny plastic, dark cardboard, pleated muffin liner or straight bucket.",
+          "选作试点": false
+        },
+        {
+          "文件名": "exec-1f17f8f6-196a-46e0-ab96-11f83e573705.png",
+          "输入": [
+            "A61.png",
+            "A59.png",
+            "A60.png"
+          ],
+          "出图用词": "Produce ONE polished photorealistic B2B catalog product photograph, square canvas, native 2048 by 2048 or higher, in the same visual language as a studio packshot. All input photographs are visual references for ONE real product; regenerate the whole object intact. Follow only the foreground product. Absolutely one empty, upright item, whole silhouette inside the frame with equal breathing room left and right, optical center in middle, max product extent 80% of the square. Pure white seamless RGB 255 255 255, a softly feathered short pale contact shadow centered under the foot, high-key diffuse front-top light and white bounce inside the cup to show detail, a crisp thin edge all the way around. Real paper grain, exact colors, plausible folds and highlights. Keep shape, proportions and unique construction. Focus throughout, minimal perspective distortion, camera centered horizontally slightly above, see into the mouth and show the front wall and base. No embellishment, no invented logos, text, patterns, food, captions, props, other products, pedestal, horizon line, table, turntable, watermark, hands or tools. No display frame or montage. Re-photograph this particular SINGLE empty unprinted PET-coated Basque baking cup precisely. Use photo 1 A61 as master for front view, proportions and pale muted wheat beige. Photo 2 A59 for pressed fold placement and inner clear film; photo 3 A60 for the way the thin shiny coating highlights the interior. Keep the low perspective and the exact pleasantly rounded outer silhouette of the first photo, ellipse of mouth about one third as high as wide. See down from only about 18–19 degrees so mainly the inner back wall is visible. Broad circular flat foot about two thirds of the width of the outer rim in the photograph, sides nearly vertical, tapering slightly down. Gentle matte paper fibers outside, very narrow tight vertical flattened pleats deepen toward the top and taper to fine wrinkles halfway down. Bright reflective transparent laminated film inside, small sharp highlights on upper inner crease. The narrow thin pressed flat lip flares outward and is continuous for the ENTIRE perimeter, particularly at left and right. Overlapping flattened folds stay tight against the flared lip, no gaps, splits, notches, torn parts, sticking-out pieces, jagged edges, curled roll, rounded beads or cutouts. Show the tiny irregular overlaps of thin pressed paper on the flange. Straight-on, softly lit, without shadow on the inside.",
+          "选作试点": true
+        }
+      ],
+      "状态": "核对口径和纸色，不公开"
+    },
+    {
+      "编号": "05",
+      "名称": "纸质戚风蛋糕模",
+      "来源依据": "产品规格 231–233 · 材料库 17 · 颜色花色 124",
+      "基准": "A117",
+      "辅助": "A118、A115、A111、A116",
+      "原有图片": "chiffon-cake-paper-molds-m49-423-01.webp",
+      "说明": "前两版看得太高，折片偏密。第三版靠近 117 号，能看清侧壁短折。按材料表做白色。",
+      "照片": [
+        {
+          "编号": "A117",
+          "文件": "c4055043764ccdcb2f81f929a6e85545.jpg",
+          "像素": "1280 × 1706"
+        },
+        {
+          "编号": "A118",
+          "文件": "e035621e6ee65f2bd07995bae71e7b72.jpg",
+          "像素": "1280 × 1706"
+        },
+        {
+          "编号": "A115",
+          "文件": "95352337f4f44292ef347893f613b42e.jpg",
+          "像素": "1280 × 1706"
+        },
+        {
+          "编号": "A111",
+          "文件": "4abdd8def5d3a2caaa88490a657fb5e7.jpg",
+          "像素": "1280 × 1706"
+        },
+        {
+          "编号": "A116",
+          "文件": "b26f7b2b07ff627d1de25c633666ea73.jpg",
+          "像素": "1280 × 1706"
+        }
+      ],
+      "尺寸核对": "表里有 4、6、8 英寸。117 号是哪一种，还需要核对。",
+      "边缘核对": "前半圈约 20 处叠折。新图保留了壁上的小皱褶和薄翻边。",
+      "照片叠看": {
+        "参考": "A117",
+        "原照边缘取点": "15 414 55 377 157 353 255 344 346 339 444 339 524 347 562 354 577 376 556 408 521 424 479 619 441 650 385 672 338 679 267 676 191 661 146 636 132 619 71 447 40 435",
+        "新图边缘取点": "91 451 93 426 107 398 141 378 227 343 341 319 495 304 650 299 795 304 959 326 1058 349 1127 384 1160 421 1159 448 1142 473 1108 500 1067 510 960 896 934 919 878 945 780 965 679 975 546 972 442 961 363 942 306 913 283 880 179 510 146 506 104 474",
+        "结果": {
+          "match": 93.85,
+          "scale": 1.052,
+          "dx": -7,
+          "dy": 3.5
+        }
+      },
+      "旧模型参考": {
+        "模型": "/models/catalog/chiffon-cake-paper-molds/4-in.glb",
+        "俯角约": 15,
+        "仅作参考": "未认定照片是哪一号。",
+        "结果": {
+          "match": 83.65,
+          "scale": 0.935,
+          "dx": -3.5,
+          "dy": 10.5
+        }
+      },
+      "颜色": "原照与材料表所选颜色不同，无法算同色差值",
+      "导出": {
+        "file": "docs/reviews/M75/试点/单张新图/05-纸质戚风蛋糕模.webp",
+        "id": "05c",
+        "border": 100,
+        "under248": 0,
+        "px": 1254,
+        "side": 1336,
+        "x": -42,
+        "y": -31,
+        "ratio": 80.01,
+        "q": 97,
+        "kb": 203.6
+      },
+      "重做次数": 2,
+      "生成": [
+        {
+          "文件名": "exec-f391fc8d-a699-4bcd-9b45-4c8f5a16c604.png",
+          "输入": [
+            "A117.png",
+            "A118.png",
+            "A111.png"
+          ],
+          "出图用词": "Produce ONE polished photorealistic B2B catalog product photograph, square canvas, native 2048 by 2048 or higher, in the same visual language as a studio packshot. All input photographs are visual references for ONE real product; regenerate the whole object intact. Follow only the foreground product. Absolutely one empty, upright item, whole silhouette inside the frame with equal breathing room left and right, optical center in middle, max product extent 80% of the square. Pure white seamless RGB 255 255 255, a softly feathered short pale contact shadow centered under the foot, high-key diffuse front-top light and white bounce inside the cup to show detail, a crisp thin edge all the way around. Real paper grain, exact colors, plausible folds and highlights. Keep shape, proportions and unique construction. Focus throughout, minimal perspective distortion, camera centered horizontally slightly above, see into the mouth and show the front wall and base. No embellishment, no invented logos, text, patterns, food, captions, props, other products, pedestal, horizon line, table, turntable, watermark, hands or tools. No display frame or montage. This item is an empty circular tapered baker's paper cake mold. Use the first photo A117 strictly for shape and stance with view slightly higher; A118 and A111 for the upper lip and inner folds. Produce the WHITE PE coated paper version (plain white inside and outside) of exactly that same shape. Ignore tan tint entirely. Plain white with fine pressed-paper fiber, a soft satin coating with gentle white highlights only. Preserve the flat round unperforated bottom, paper pinches with tiny teardrop wrinkles fading out into the front panels, closely spaced narrow pressed overlaps and shallow vertical pleats along the rim as in A117. The distinctive neat outward turned FLAT horizontal flange is thin and continuous and consists of many narrow overlapping strokes of paper around the circumference, each of them a small flat shingle, no cutouts. No tubular rolled rim. No chimney or center hole. No additional objects. Reproduce the fold spacing very closely as in A111. Keep sight of the broad ring and visible rim of inside and plenty of the side, at about 20 degrees above horizontal, between A117 and A118. Product must have the proportions of A117, with small wrinkles, tall slightly tapered sides, straight flat foot; not a shallow tart pan. Gray shading very light, just enough to trace the separate white folds, highlights retained, no clipping. No slits, no geometric corrugation, no print.",
+          "选作试点": false
+        },
+        {
+          "文件名": "exec-e229d0b7-85dc-44e2-8f5f-d092a8c75fad.png",
+          "输入": [
+            "A117.png",
+            "A111.png",
+            "A118.png"
+          ],
+          "出图用词": "Produce ONE polished photorealistic B2B catalog product photograph, square canvas, native 2048 by 2048 or higher, in the same visual language as a studio packshot. All input photographs are visual references for ONE real product; regenerate the whole object intact. Follow only the foreground product. Absolutely one empty, upright item, whole silhouette inside the frame with equal breathing room left and right, optical center in middle, max product extent 80% of the square. Pure white seamless RGB 255 255 255, a softly feathered short pale contact shadow centered under the foot, high-key diffuse front-top light and white bounce inside the cup to show detail, a crisp thin edge all the way around. Real paper grain, exact colors, plausible folds and highlights. Keep shape, proportions and unique construction. Focus throughout, minimal perspective distortion, camera centered horizontally slightly above, see into the mouth and show the front wall and base. No embellishment, no invented logos, text, patterns, food, captions, props, other products, pedestal, horizon line, table, turntable, watermark, hands or tools. No display frame or montage. A pristine plain WHITE version of the round cake baking mold in photo 1 A117. Use the original A117 lower front view for the standing profile and A111 in photo 2 for the exact rhythm of the folded paper around the top, photo 3 A118 is only to understand the inside. Approximately forty-four DISTINCT broadly spaced narrow overlaps around the full circumference at the flat outward-turned flange, twenty two along the near half. Zoom in mentally on ref 1: many of the otherwise finely pressed vertical pleats have a tiny irregular crinkle ending in a subtle V pinch halfway down the side. Reproduce that handmade quality, with real slight variation in where the creases end and in their spacing. No cut-outs, no missing pieces and NO rolled edge, no chimney. The rim is a continuous, very thin narrow flat pressed paper band. Do not change the slightly flared bowl proportions. Same exact form but the confirmed paper option to show is all WHITE, inside and outside. White sturdy PE-coated paper, a softly reflective inner surface, fine white fibers and clean light grey shading where the creases overlap, no beige. Keep the base very broad as in photo one. Show the front, a little more of the bright interior than in the first reference, seen from 19 degrees above horizontal. Opening seen as a narrow ellipse around one third as tall as it is wide. Show predominantly the front exterior and the inner back wall. The horizontal bottom of the cup is slightly elliptical. Do not add print.",
+          "选作试点": false
+        },
+        {
+          "文件名": "exec-0fe1fd52-d5c7-47de-81e4-ccd9d5f932af.png",
+          "输入": [
+            "A117.png",
+            "A118.png"
+          ],
+          "出图用词": "Produce ONE polished photorealistic B2B catalog product photograph, square canvas, native 2048 by 2048 or higher, in the same visual language as a studio packshot. All input photographs are visual references for ONE real product; regenerate the whole object intact. Follow only the foreground product. Absolutely one empty, upright item, whole silhouette inside the frame with equal breathing room left and right, optical center in middle, max product extent 80% of the square. Pure white seamless RGB 255 255 255, a softly feathered short pale contact shadow centered under the foot, high-key diffuse front-top light and white bounce inside the cup to show detail, a crisp thin edge all the way around. Real paper grain, exact colors, plausible folds and highlights. Keep shape, proportions and unique construction. Focus throughout, minimal perspective distortion, camera centered horizontally slightly above, see into the mouth and show the front wall and base. No embellishment, no invented logos, text, patterns, food, captions, props, other products, pedestal, horizon line, table, turntable, watermark, hands or tools. No display frame or montage. Illustrate the WHITE PAPER variant of the exact mold in A117, seen from that same side, almost level but slightly above, front and back lip separated by about ONE QUARTER of the visible diameter of the opening. Do not look into it as if from overhead. This low-angle photo should show very little, if any, of its inside floor. Keep shape, size and pattern of creases of the first photo as precisely as possible. All the paper is WHITE inside and outside instead of tan. This is the tall round paper baking mold, base a little smaller than mouth, upright tapered side walls, not an ordinary fluted baking liner. Many pressed overlaps, some extending only part way down from the upper flange, others all the way down; use the same variable natural spacing of A117 photo. Width and number of top flaps as in that photo, about TWENTY overlaps visible on each half, avoid overly many tiny flutes. Preserve the slightly rumpled pressed wrinkles and short folds, thin creased horizontal shelf at mouth, very flat narrow outward facing lip with overlapping flat paper edges like roof shingles around the mouth. No thick beaded rolled lip. Keep clean white, paper fiber subtly visible, tiny natural shadows at triangular pinch points. Single empty full mold without a tube in the center, no design or words, white throughout. No props, plates or platform.",
+          "选作试点": true
+        }
+      ],
+      "状态": "核对规格和纸色，不公开"
+    },
+    {
+      "编号": "06",
+      "名称": "白色蛋糕纸托",
+      "来源依据": "产品规格 50 · 材料库 12 · 颜色花色 100",
+      "基准": "F180-2",
+      "辅助": "F179 第 40、44、17、19 张及 F180 其余照片",
+      "原有图片": "white-cupcake-liners-01.webp",
+      "说明": "第一版略高、波浪密。第二版降低看下去的角度，保留单层薄边。只参照旧图外形。",
+      "照片": [
+        {
+          "编号": "F179-40",
+          "文件": "微信图片_20250719193931.jpg",
+          "像素": "1200 × 1200"
+        },
+        {
+          "编号": "F179-44",
+          "文件": "微信图片_20260117115611_761_5.jpg",
+          "像素": "1200 × 1200"
+        },
+        {
+          "编号": "F179-17",
+          "文件": "微信图片_202210130952541_副本.png",
+          "像素": "800 × 800"
+        },
+        {
+          "编号": "F179-19",
+          "文件": "微信图片_202210130952551.jpg",
+          "像素": "4096 × 4096"
+        },
+        {
+          "编号": "F180-1",
+          "文件": "微信图片_20250719172924.jpg",
+          "像素": "800 × 800"
+        },
+        {
+          "编号": "F180-2",
+          "文件": "微信图片_20250719172944.jpg",
+          "像素": "800 × 800"
+        },
+        {
+          "编号": "F180-3",
+          "文件": "微信图片_20250719172948.jpg",
+          "像素": "800 × 800"
+        },
+        {
+          "编号": "F180-4",
+          "文件": "微信图片_20250719172951.jpg",
+          "像素": "800 × 800"
+        }
+      ],
+      "尺寸核对": "材料表只写 11 厘米，没有写杯口、杯底和高度。",
+      "边缘核对": "近处半圈能看见约 22 个波峰，远处的褶较浅。",
+      "照片叠看": {
+        "参考": "F180-2",
+        "原照边缘取点": "405 461 412 450 435 436 473 424 528 416 571 417 616 423 649 436 675 455 676 471 620 554 609 563 582 572 544 577 499 574 468 565 455 553",
+        "新图边缘取点": "134 504 151 446 221 371 319 327 449 290 552 277 625 275 741 282 858 303 971 349 1039 388 1091 444 1109 507 1090 541 919 860 887 893 835 922 746 950 631 961 554 957 466 939 391 910 340 874 310 842 148 541",
+        "结果": {
+          "match": 90.07,
+          "scale": 1.065,
+          "dx": 0,
+          "dy": -7
+        }
+      },
+      "旧模型参考": {
+        "模型": "/models/catalog/white-cupcake-liners/11-cm.glb",
+        "俯角约": 25,
+        "仅作参考": "旧模型的高和宽是估的。",
+        "结果": {
+          "match": 88.35,
+          "scale": 0.935,
+          "dx": 0,
+          "dy": 10.5
+        }
+      },
+      "颜色": {
+        "points": [
+          [
+            "F180-2",
+            527,
+            538,
+            315,
+            580,
+            6
+          ],
+          [
+            907,
+            1388
+          ]
+        ],
+        "c": [
+          223,
+          209,
+          202
+        ],
+        "n": [
+          228,
+          227,
+          225
+        ],
+        "s": [
+          229,
+          227,
+          226
+        ],
+        "k": [
+          255,
+          255,
+          255
+        ],
+        "a": [
+          225,
+          211,
+          206
+        ],
+        "b": [
+          216,
+          214,
+          213
+        ],
+        "delta": 5.02,
+        "raw": 6.53
+      },
+      "导出": {
+        "file": "docs/reviews/M75/试点/单张新图/06-白色蛋糕纸托.webp",
+        "id": "06b",
+        "border": 100,
+        "under248": 0,
+        "px": 1254,
+        "side": 1219,
+        "x": 12,
+        "y": 9,
+        "ratio": 79.98,
+        "q": 97,
+        "kb": 147.9
+      },
+      "重做次数": 1,
+      "生成": [
+        {
+          "文件名": "exec-84a04b53-c4fd-425a-8476-fa6abcdc4cf8.png",
+          "输入": [
+            "F180-2.png",
+            "F179-40.png",
+            "F179-19.png"
+          ],
+          "出图用词": "Produce ONE polished photorealistic B2B catalog product photograph, square canvas, native 2048 by 2048 or higher, in the same visual language as a studio packshot. All input photographs are visual references for ONE real product; regenerate the whole object intact. Follow only the foreground product. Absolutely one empty, upright item, whole silhouette inside the frame with equal breathing room left and right, optical center in middle, max product extent 80% of the square. Pure white seamless RGB 255 255 255, a softly feathered short pale contact shadow centered under the foot, high-key diffuse front-top light and white bounce inside the cup to show detail, a crisp thin edge all the way around. Real paper grain, exact colors, plausible folds and highlights. Keep shape, proportions and unique construction. Focus throughout, minimal perspective distortion, camera centered horizontally slightly above, see into the mouth and show the front wall and base. No embellishment, no invented logos, text, patterns, food, captions, props, other products, pedestal, horizon line, table, turntable, watermark, hands or tools. No display frame or montage. Make a single classic low round plain WHITE pleated cupcake liner upright, from scratch. The right hand unfilled white paper cup in the first reference (F180 #2) is the reference for its shape and direction. Second image (F179 #40) shows its thin white corrugated sidewall on the RIGHT. The third reference F179 #19 shows its paper edges. Only interpret the appearance, not their arrangements, no cutouts or collages. Show just ONE isolated single thickness white baking paper, no other liners anywhere, no clear packaging or stacks, no kraft or brown anywhere, no props, cork, color cast or lettering. Fine paper texture lightly translucent 38 gsm pleated paper with a round flat unperforated base, regular delicate forty narrow flutes from smooth base edge to a fine wavy raw paper lip. About twenty waves visible on front half and twenty on back half; keep thin clear restrained waves, no folded tab, flange or rolled rim. It is a SHORT gently flaring cupcake liner, the opening about 1.65 times the diameter of the base, don't splay out like a plate or cone. Match the right hand single liner in reference 1 with a little more height to see into the mouth like a classic catalog photograph (about 23 degrees above horizontal). Subtle light gray shadows in thin white folds to separate them and define a crisp white edge. No hot highlights. Centered, one very light close grounding shadow on pure white.",
+          "选作试点": false
+        },
+        {
+          "文件名": "exec-deb77f7e-f24c-4d01-8ec2-6f0f9dfa1009.png",
+          "输入": [
+            "F180-2.png",
+            "F179-40.png"
+          ],
+          "出图用词": "Produce ONE polished photorealistic B2B catalog product photograph, square canvas, native 2048 by 2048 or higher, in the same visual language as a studio packshot. All input photographs are visual references for ONE real product; regenerate the whole object intact. Follow only the foreground product. Absolutely one empty, upright item, whole silhouette inside the frame with equal breathing room left and right, optical center in middle, max product extent 80% of the square. Pure white seamless RGB 255 255 255, a softly feathered short pale contact shadow centered under the foot, high-key diffuse front-top light and white bounce inside the cup to show detail, a crisp thin edge all the way around. Real paper grain, exact colors, plausible folds and highlights. Keep shape, proportions and unique construction. Focus throughout, minimal perspective distortion, camera centered horizontally slightly above, see into the mouth and show the front wall and base. No embellishment, no invented logos, text, patterns, food, captions, props, other products, pedestal, horizon line, table, turntable, watermark, hands or tools. No display frame or montage. Please produce only the EMPTY WHITE cupcake paper on the right of reference photo one, upright, at its original viewing angle and with the same silhouette and the same pleat spacing as the real cup. No packages, stack, lettering, mat or any other items. Render anew as ONE extremely thin matte white folded baking paper liner on a pure white field. The RIGHT-hand white liner in ref 2 shows the folds in the paper and the clean edge. Exactly 40 flutes around the whole circumference, around twenty along the front including at the sides, so a little broader flutes, no extra tall ripples. Each thin groove runs all the way from the undistorted flat round bottom up to a tiny wavy unrolled edge. Show a shorter, comfortably wide silhouette. The total height visible in this view is about 62 percent of the width of the product (profile incl. ellipse). Look down on it just a little, 20 degrees above horizontal like ref 1. A low, shallow, airy paper held open by its gentle folds. The bottom spans about 62 percent of the opening width. Do NOT fan the skirt out further than the upright one at right in ref 1. Thin, delicately translucent white paper so all wall folds and the back rim are visible against white. No heavy shadows, no translucency holes, no embellishment.",
+          "选作试点": true
+        }
+      ],
+      "状态": "核对尺寸，不公开"
+    }
+  ]
+}
