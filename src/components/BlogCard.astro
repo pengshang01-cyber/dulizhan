@@ -29,13 +29,14 @@ const dateLabel = new Intl.DateTimeFormat(tags[locale], {
 >
   <a href={blogHref(post.id, locale)} tabindex="-1">
     <Image
+      data-product-image
       src={post.data.cover}
       alt={post.data.coverAlt?.[locale] ?? title}
       widths={[480, 800]}
       sizes="(min-width: 1024px) 30vw, (min-width: 640px) 45vw, calc(100vw - 2.5rem)"
       format="webp"
       loading="lazy"
-      class="aspect-video w-full border-b border-line object-cover"
+      class="aspect-[3/2] w-full border-b border-line bg-white object-contain p-2"
     />
   </a>
   <div class="flex flex-1 flex-col p-6">

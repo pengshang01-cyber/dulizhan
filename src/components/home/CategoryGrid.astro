@@ -41,6 +41,7 @@ interface Props {
               class="group flex h-full flex-col overflow-hidden rounded-panel border border-line bg-white transition-colors hover:border-copper motion-reduce:transition-none"
             >
               <Image
+                data-product-image
                 src={image}
                 alt={
                   imageAlt ??
@@ -56,7 +57,7 @@ interface Props {
                 sizes="(min-width: 80rem) 24rem, (min-width: 64rem) 31vw, (min-width: 340px) 48vw, calc(100vw - 2.5rem)"
                 format="webp"
                 loading="lazy"
-                class="aspect-[4/3] w-full border-b border-line object-cover"
+                class="aspect-[4/3] w-full border-b border-line bg-white object-contain p-2"
               />
               <div class="flex flex-1 flex-col p-3.5 sm:p-5">
                 <h3

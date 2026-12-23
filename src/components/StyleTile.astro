@@ -23,7 +23,7 @@ const lidPhoto = lid && (await enlarge(lid));
 const lidLabel = name + " · " + t("products.shownWithLid", locale);
 ---
 
-<li class="min-w-0">
+<li class="min-w-0 [overflow-wrap:anywhere]">
   <a
     class="group block rounded-control focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-copper-dark"
     href={full.src}
@@ -33,6 +33,7 @@ const lidLabel = name + " · " + t("products.shownWithLid", locale);
   >
     <div class="overflow-hidden rounded-panel border border-line bg-white group-hover:border-copper">
       <Image
+        data-product-image
         src={style.image}
         widths={[144, 288, 480]}
         sizes="(min-width: 80rem) 17rem, (min-width: 48rem) 23vw, 29vw"

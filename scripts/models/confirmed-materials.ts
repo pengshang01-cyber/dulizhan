@@ -125,6 +125,12 @@ export async function factoryRows(root: string) {
       material = spec.material;
       weightCell = spec.weight;
     }
+    // 12 月 22 日工厂更正。树叶形金卡垫和其他材料不在这次范围内。
+    if (
+      material === "食品级白卡" &&
+      /^(?:三角形|正方形|长方形|圆形)[金白]卡垫$|^细长条金卡垫$/.test(name)
+    )
+      weightCell = "650";
     let grade: number | string | null = null,
       thickness: Text | null = null;
     if (weightCell && weightCell !== "不写厚度") {

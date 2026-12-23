@@ -2,7 +2,6 @@ import { getCollection, type CollectionEntry } from "astro:content";
 import { confirmedLocalized, localized, t, type Locale } from "../i18n/utils";
 import { visibleCategories } from "./category-visibility";
 import { confirmedText } from "./placeholders";
-import { structuredSizeSummary } from "./product-specifications";
 export { productHref } from "../i18n/routing";
 
 export type Product = CollectionEntry<"products">;
@@ -68,23 +67,4 @@ export function inquiryProduct(data: ProductData, locale: Locale) {
     sku: confirmedText(data.sku),
     category: data.category,
   };
-}
-export function sizeSummary(
-  sizes: ProductData["sizes"],
-  locale: Locale = "en",
-) {
-  for (const size of sizes) {
-    const structured = structuredSizeSummary(size, locale);
-    if (structured) return structured;
-    if (
-      typeof size.baseDiameterMm === "number" &&
-      typeof size.heightMm === "number"
-    )
-      return t("products.sizeSummary", locale, {
-        base: size.baseDiameterMm,
-        height: size.heightMm,
-      });
-    const specification = confirmedLocalized(size.specification, locale);
-    if (specification) return specification;
-  }
 }

@@ -142,6 +142,7 @@ const url = new URL(blogHref(post.id, locale), origin).href;
       )}
     </header>
     <Image
+      data-product-image
       src={data.cover}
       alt={
         data.coverAlt?.[locale] ??
@@ -158,7 +159,7 @@ const url = new URL(blogHref(post.id, locale), origin).href;
       format="webp"
       loading="eager"
       fetchpriority="high"
-      class="mt-10 aspect-video w-full rounded-panel border border-line object-cover"
+      class="mt-10 aspect-[3/2] max-h-[32rem] w-full rounded-panel border border-line bg-white object-contain p-2"
     />
     <div class="mt-12 grid items-start gap-10 lg:grid-cols-[15rem_minmax(0,1fr)]">
       <aside class="rounded-panel border border-line bg-white p-6 lg:sticky lg:top-28">

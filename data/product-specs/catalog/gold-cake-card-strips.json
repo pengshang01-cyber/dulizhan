@@ -32,19 +32,19 @@
       "row": 308,
       "modelLevel": "rough",
       "listedMm": {
-        "length": 130.0,
-        "width": 40.0
+        "length": 130,
+        "width": 40
       },
       "dimensionsText": "长130 宽40",
-      "grammageGsm": 700,
+      "grammageGsm": 650,
       "thickness": null,
       "form": "rectangle",
       "style": "smooth",
       "modelMm": {
-        "baseX": 130.0,
-        "baseY": 40.0,
-        "topX": 130.0,
-        "topY": 40.0,
+        "baseX": 130,
+        "baseY": 40,
+        "topX": 130,
+        "topY": 40,
         "height": 0.7
       },
       "pleats": 0,

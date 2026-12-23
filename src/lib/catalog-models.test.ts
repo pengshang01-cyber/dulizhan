@@ -172,7 +172,12 @@ describe("工厂逐规格确认表", () => {
         const r = byRow.get(v.row)!;
         expect(d.material.zh).toBe(r.material.zh);
         expect(v.grammageGsm).toBe(r.grade);
-        expect(p.sizes[i].paperWeight ?? p.gsm ?? null).toBe(r.grade);
+        const option = p.paperOptions?.find(
+          (o: { material: { zh: string } }) => o.material.zh === r.material.zh,
+        );
+        expect(p.sizes[i].paperWeight ?? p.gsm ?? option?.gsm ?? null).toBe(
+          r.grade,
+        );
         expect(p.sizes[i].thickness ?? null).toEqual(r.thickness);
       }
     }

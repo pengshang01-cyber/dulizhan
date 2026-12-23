@@ -1,5 +1,11 @@
 import { createHash } from "node:crypto";
-import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
+import {
+  readFileSync,
+  mkdirSync,
+  mkdtempSync,
+  rmSync,
+  writeFileSync,
+} from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
@@ -63,5 +69,40 @@ describe("产品图发布检查", () => {
     expect(checkProductImages(root)).toBe(0);
     writeProduct({ draft: false, images: [unreviewed] });
     expect(() => checkProductImages(root)).toThrow("未核准展示");
+  });
+});
+
+describe("商品图片的画框", () => {
+  it("整张显示，缩略图也不先裁成方块，新闻和分类不放大裁边", () => {
+    const source = (name: string) => readFileSync(join("src", name), "utf8");
+    expect(source("styles/global.css")).toMatch(
+      /img\[data-product-image\]\s*\{[^}]*object-fit:\s*contain/,
+    );
+    expect(source("styles/factory-pages.css")).not.toMatch(
+      /(?:family-card|news-cover|news-grid)[^{}]*img\s*\{[^}]*(?:object-fit:\s*cover|scale\(1\.)/,
+    );
+    for (const file of [
+      "ProductGallery",
+      "ProductCard",
+      "ProductModelGallery",
+      "BlogCard",
+      "pages/HomePage",
+      "home/FamilyCards",
+      "home/CategoryGrid",
+      "pages/BlogArticlePage",
+      "pages/CustomPage",
+      "StyleTile",
+    ]) {
+      const images =
+        source("components/" + file + ".astro").match(/<Image\s[^>]*?\/>/gs) ??
+        [];
+      expect(images.length, file).toBeGreaterThan(0);
+      for (const image of images) {
+        expect(image, file).toContain("data-product-image");
+        expect(image, file).not.toMatch(/object-cover|fit="cover"/);
+        if (image.includes("height=") && image.includes("width="))
+          expect(image, file).toContain('fit="contain"');
+      }
+    }
   });
 });

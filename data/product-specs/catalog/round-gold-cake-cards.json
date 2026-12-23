@@ -26,24 +26,24 @@
     {
       "id": "90-mm",
       "label": {
-        "zh": "直径90",
-        "en": "Ø 90 mm"
+        "en": "Large · Ø 90 mm",
+        "zh": "大号 · 直径 90 mm"
       },
       "row": 304,
       "modelLevel": "rough",
       "listedMm": {
-        "diameter": 90.0
+        "diameter": 90
       },
       "dimensionsText": "直径90",
-      "grammageGsm": 700,
+      "grammageGsm": 650,
       "thickness": null,
       "form": "round",
       "style": "smooth",
       "modelMm": {
-        "baseX": 90.0,
-        "baseY": 90.0,
-        "topX": 90.0,
-        "topY": 90.0,
+        "baseX": 90,
+        "baseY": 90,
+        "topX": 90,
+        "topY": 90,
         "height": 0.7
       },
       "pleats": 0,
@@ -55,24 +55,24 @@
     {
       "id": "80-mm",
       "label": {
-        "zh": "直径80",
-        "en": "Ø 80 mm"
+        "en": "Small · Ø 80 mm",
+        "zh": "小号 · 直径 80 mm"
       },
       "row": 305,
       "modelLevel": "rough",
       "listedMm": {
-        "diameter": 80.0
+        "diameter": 80
       },
       "dimensionsText": "直径80",
-      "grammageGsm": 700,
+      "grammageGsm": 650,
       "thickness": null,
       "form": "round",
       "style": "smooth",
       "modelMm": {
-        "baseX": 80.0,
-        "baseY": 80.0,
-        "topX": 80.0,
-        "topY": 80.0,
+        "baseX": 80,
+        "baseY": 80,
+        "topX": 80,
+        "topY": 80,
         "height": 0.7
       },
       "pleats": 0,

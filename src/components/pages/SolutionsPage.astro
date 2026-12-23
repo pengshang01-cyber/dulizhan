@@ -49,6 +49,7 @@ const intro = s ? localized(s.summary, locale) : t("m54.solintro", locale);
         </div>
         {s && photo && (
           <Image
+            data-product-image
             src={photo}
             alt={localized(s.photo.alt, locale)}
             widths={[440, 720, 960]}

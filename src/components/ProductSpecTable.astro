@@ -1,40 +1,59 @@
 ---
+import type { Guide } from "../lib/measurement-guide";
 interface Props {
   name: "size" | "lid" | "package";
   title: string;
   columns: readonly (readonly [string, string])[];
   rows: readonly Record<string, string | undefined>[];
+  guide?: Guide;
+  unknown: string;
 }
-const { name, title, columns, rows } = Astro.props;
+const { name, title, columns, rows, guide, unknown } = Astro.props;
+const heads = columns.map(([field, label]) => ({
+  field,
+  label,
+  badge: guide?.marks.find((m) => m.key === field)?.badge,
+}));
 ---
 
 {rows.length > 0 && columns.length > 0 && (
-  <>
+  <div
+    class:list={[
+      "spec-list",
+      name === "size" ? "lg:col-start-1 lg:row-start-1" : "mt-8",
+    ]}
+  >
     <h3
-      class="mt-8 font-display text-card-title font-normal"
+      class="font-display text-card-title font-normal"
       id={name + "-table-title"}
     >
       {title}
     </h3>
+    {name === "size" && heads.length === 1 && heads[0]?.field === "name" && (
+      <p class="mt-2 text-sm text-ink-soft">{unknown}</p>
+    )}
     <div
       data-size-table={name === "size" || undefined}
       data-lid-table={name === "lid" || undefined}
       data-package-table={name === "package" || undefined}
       role="region"
       aria-labelledby={name + "-table-title"}
-      tabindex="0"
-      class="mt-4 max-w-full overflow-x-auto rounded-panel border border-line bg-white"
+      class:list={[
+        "spec-region",
+        heads.length >= 5 && "many",
+        heads.length >= 8 && "wide",
+      ]}
     >
-      <table
-        class:list={[
-          "w-full border-collapse text-left text-sm",
-          columns.length >= 3 && "min-w-[34rem]",
-        ]}
-      >
-        <thead class="border-b border-line bg-paper text-xs text-ink-soft">
+      <table aria-labelledby={name + "-table-title"}>
+        <thead>
           <tr>
-            {columns.map(([, label]) => (
-              <th scope="col" class="px-4 py-4 font-bold">
+            {heads.map(({ label, badge }) => (
+              <th scope="col">
+                {badge && (
+                  <span class="mark" aria-hidden="true">
+                    {badge}
+                  </span>
+                )}
                 {label}
               </th>
             ))}
@@ -42,28 +61,194 @@ const { name, title, columns, rows } = Astro.props;
         </thead>
         <tbody>
           {rows.map((row) => (
-            <tr class="border-b border-line last:border-b-0">
-              {columns.map(([field]) =>
-                field === "name" && row.name ? (
-                  <th scope="row" class="px-4 py-4 font-semibold">
-                    <bdi dir={/^[0-9Ø]/.test(row.name) ? "ltr" : "auto"}>
-                      {row.name}
+            <tr>
+              {heads.map(({ field, label, badge }, index) => {
+                const Cell = index === 0 ? "th" : "td";
+                const value = row[field] || unknown;
+                return (
+                  <Cell
+                    scope={index === 0 ? "row" : undefined}
+                    data-size-field={field}
+                    data-label={(badge ? badge + " · " : "") + label}
+                    class:list={[value === unknown && "pending"]}
+                  >
+                    <bdi dir={/^[0-9Ø]/.test(value) ? "ltr" : "auto"}>
+                      {value}
                     </bdi>
-                  </th>
-                ) : (
-                  <td class="px-4 py-4 min-w-20 wrap-break-word">
-                    <bdi
-                      dir={/^[0-9Ø]/.test(row[field] ?? "") ? "ltr" : "auto"}
-                    >
-                      {row[field]}
-                    </bdi>
-                  </td>
-                ),
-              )}
+                  </Cell>
+                );
+              })}
             </tr>
           ))}
         </tbody>
       </table>
     </div>
-  </>
+  </div>
 )}
+<style>
+  .spec-list {
+    min-width: 0;
+    container-type: inline-size;
+  }
+  .spec-region {
+    margin-top: 1rem;
+    border: 1px solid var(--color-line);
+    background: white;
+    border-radius: 0.55rem;
+    overflow: clip;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: start;
+    line-height: 1.5;
+    font-size: 0.875rem;
+    font-variant-numeric: tabular-nums;
+  }
+  td,
+  th {
+    padding: 0.84rem 0.7rem;
+    text-align: start;
+    overflow-wrap: anywhere;
+    vertical-align: middle;
+  }
+  thead {
+    background: var(--color-paper);
+    color: var(--color-ink-soft);
+    font-size: 0.8rem;
+  }
+  tbody tr {
+    border-top: 1px solid var(--color-line);
+  }
+  tbody tr:nth-child(even) {
+    background: #fdfbf8;
+  }
+  tbody tr:hover {
+    background: #faf4ec;
+  }
+  th {
+    font-weight: 650;
+  }
+  .mark {
+    display: inline-grid;
+    place-items: center;
+    min-width: 1.29rem;
+    height: 1.29rem;
+    margin-inline-end: 0.4rem;
+    border: 1px solid #ddbeaa;
+    border-radius: 0.32rem;
+    color: var(--color-copper-dark);
+    background: #fffaf6;
+    font-size: 0.73rem;
+    vertical-align: middle;
+  }
+  .pending {
+    color: var(--color-ink-soft);
+    font-size: 0.8125rem;
+    font-weight: 400;
+  }
+  :is(td, th):is(
+      [data-size-field="flat"],
+      [data-size-field="base"],
+      [data-size-field="height"]
+    )
+    bdi[dir="ltr"] {
+    white-space: nowrap;
+  }
+  bdi {
+    display: inline-block;
+    max-width: 100%;
+  }
+  @container (max-width: 760px) {
+    .many :is(th, td) {
+      padding: 0.8rem 0.45rem;
+    }
+    .many .mark {
+      display: grid;
+      margin-bottom: 0.36rem;
+      width: 1.29rem;
+    }
+  }
+  @container (max-width: 450px) {
+    th,
+    td {
+      padding: 0.64rem 0.45rem;
+      font-size: 0.8125rem;
+    }
+    thead th {
+      font-size: 0.75rem;
+    }
+    .mark {
+      display: grid;
+      margin-bottom: 0.28rem;
+      width: 1.29rem;
+    }
+  }
+  /* 宽表按规格逐项阅读，手机无需拖着表格左右查找。 */
+  @container (max-width: 900px) {
+    .wide thead {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      clip-path: inset(50%);
+      overflow: hidden;
+    }
+    .wide :is(table, tbody, tr) {
+      display: block;
+    }
+    .wide tr:first-child {
+      border-top: none;
+    }
+    .wide tr {
+      padding: 0.55rem 0.92rem;
+    }
+    .wide tbody :is(td, th) {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 0.32rem 0;
+      text-align: end;
+    }
+    .wide tbody :is(th, td)::before {
+      content: attr(data-label);
+      text-align: start;
+      font-weight: 550;
+      color: var(--color-ink-soft);
+      flex: 0 0 47%;
+    }
+  }
+  @container (max-width: 550px) {
+    .many thead {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      clip-path: inset(50%);
+      overflow: hidden;
+    }
+    .many :is(table, tbody, tr) {
+      display: block;
+    }
+    .many tr:first-child {
+      border-top: none;
+    }
+    .many tr {
+      padding: 0.55rem 0.92rem;
+    }
+    .many tbody :is(td, th) {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 0.32rem 0;
+      text-align: end;
+    }
+    .many tbody :is(th, td)::before {
+      content: attr(data-label);
+      text-align: start;
+      font-weight: 550;
+      color: var(--color-ink-soft);
+      flex: 0 0 47%;
+    }
+  }
+</style>

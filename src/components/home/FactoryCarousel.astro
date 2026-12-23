@@ -106,6 +106,7 @@ const slides = await Promise.all(
                 loading={s.index === 0 ? "eager" : "lazy"}
                 fetchpriority={s.index === 0 ? "high" : "low"}
                 decoding="async"
+                data-product-image={s.index === 0 ? undefined : true}
                 data-home-hero={s.index === 0 ? true : undefined}
               />
             </picture>

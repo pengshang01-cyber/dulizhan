@@ -242,6 +242,7 @@ interface Props {
             >
               {image && (
                 <Image
+                  data-product-image
                   src={image}
                   alt={alt}
                   widths={[384, 768, 1200]}
@@ -334,13 +335,14 @@ interface Props {
               data-factory-enter={(index % 3) * 110}
             >
               <Image
+                data-product-image
                 src={image}
                 alt={alt}
                 widths={[384, 768]}
                 sizes="(min-width: 64rem) 30vw, (min-width: 40rem) 45vw, calc(100vw - 2.5rem)"
                 format="webp"
                 loading="lazy"
-                class="aspect-[3/2] w-full object-cover"
+                class="aspect-[3/2] w-full bg-white object-contain p-2"
               />
               <div class="p-6">
                 <h3 class="font-display text-card-title font-normal">
