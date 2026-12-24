@@ -12,6 +12,7 @@ type RecordGeometry = {
   };
   listedMm: Record<string, number>;
   topIncludesFlaps?: boolean;
+  topIncludesRim?: boolean;
   pleatPlan?: { group: string };
   photoModel?: { listedPlane?: string };
   factoryPhoto?: { listedPlane?: string; shape?: string };
@@ -90,7 +91,7 @@ export async function standardErrors(v: RecordGeometry) {
   const mouthDepth =
     v.factoryPhoto?.shape === "square-fold"
       ? (v.rimMm ?? 0) / 2 + 0.01
-      : v.pleatPlan || v.rimWaves || v.topIncludesFlaps
+      : v.pleatPlan || v.rimWaves || v.topIncludesFlaps || v.topIncludesRim
         ? (high - low) * 0.15
         : 0.01;
   const base = points.filter((p) => p[1]! <= low + 0.01),

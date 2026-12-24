@@ -125,6 +125,31 @@ describe("工厂逐规格确认表", () => {
       expect(trayError).toBeLessThan(0.001);
     },
   );
+  it("M61 085 迷你方盒量到盒口圆边最外侧，不能只量顶端", async () => {
+    const variants = docs.find(
+      (doc) => doc.slug === "square-coated-paper-boxes",
+    )!.variants;
+    const mini = variants.find((v) => v.row === 315)!;
+    expect(catalogChoices(variants)).toContain(mini);
+    expect(mini).toMatchObject({
+      factoryModelApprovedOn: "2026-12-21",
+      topIncludesRim: true,
+      printable: true,
+      printSide: "outside",
+      listedMm: {
+        baseLength: 65,
+        baseWidth: 65,
+        topLength: 85,
+        topWidth: 85,
+        height: 35,
+      },
+    });
+    expect(
+      await standardErrors(
+        mini as Variant & Parameters<typeof standardErrors>[0],
+      ),
+    ).toBeLessThan(0.001);
+  });
   it("M61 080 长方形瓦楞纸盒按含折边的外缘量，盒底和盒口分开核对", async () => {
     const slug = "corrugated-cake-boxes";
     const variants = docs.find((item) => item.slug === slug)!.variants;
@@ -520,11 +545,145 @@ describe("工厂逐规格确认表", () => {
       }
     }
   });
-  it("四款旧模型形状不对先不显示，圆形半透明纸托照常显示", () => {
-    const held = sizes.filter((v) => v.modelReviewHold);
-    expect(held.map((v) => v.row).sort((a, b) => a - b)).toEqual([
-      10, 11, 12, 13,
-    ]);
+  it.each([
+    [12, 45, 25],
+    [13, 60, 30],
+  ] as const)(
+    "半透明正方杯第 %i 行按杯底展示通过稿，软纸开口不当成实测",
+    async (row, width, height) => {
+      const { variants } = docs.find(
+        (d) => d.slug === "translucent-square-liners",
+      )!;
+      const liner = variants.find((v) => v.row === row)!;
+      expect(catalogChoices(variants)).toEqual(variants);
+      expect(catalogChoices(variants, true)).toEqual(variants);
+      expect(liner).not.toHaveProperty("modelReviewHold");
+      expect(liner).toMatchObject({
+        id: `${width}x${width}x${height}-mm`,
+        factoryModelApprovedOn: "2026-12-24",
+        modelLevel: "refined",
+        pleatPlan: { count: 24, sourceKind: "factory-photo" },
+        printable: false,
+      });
+      expect(liner.listedMm).toEqual({
+        baseLength: width,
+        baseWidth: width,
+        height,
+      });
+      const points = await readCatalogPositions(liner.url);
+      const base = points.filter((p) => Math.abs(p[1]!) < 0.01);
+      for (const axis of [0, 2]) {
+        const edges = base.map((p) => p[axis]!);
+        expect(Math.max(...edges) - Math.min(...edges)).toBeCloseTo(width, 2);
+      }
+      expect(Math.max(...points.map((p) => p[1]!))).toBeCloseTo(height, 2);
+    },
+  );
+  it("012 雪芳杯按实物做长圆底，长边平直，两头各 21 道褶", async () => {
+    const { variants } = docs.find(
+      (d) => d.slug === "translucent-chiffon-liners",
+    )!;
+    const cup = variants.find((v) => v.row === 10)!;
+    expect(catalogChoices(variants)).toEqual([cup]);
+    expect(cup).not.toHaveProperty("modelReviewHold");
+    expect(cup).toMatchObject({
+      factoryModelApprovedOn: "2026-12-24",
+      modelLevel: "refined",
+      pleatPlan: { count: 42, sourceKind: "factory-photo" },
+      photoModel: { photo: "M78-10", count: 42, listedPlane: "base" },
+      printable: false,
+      listedMm: {
+        baseLength: 100,
+        baseWidth: 50,
+        topLength: 117,
+        topWidth: 65,
+        height: 35,
+      },
+    });
+  });
+  it("065 磨堡杯用通过的黄色稿，开口示意值不写进实测尺寸", () => {
+    const { variants } = docs.find(
+      (d) => d.slug === "translucent-oblong-liners",
+    )!;
+    const cup = variants.find((v) => v.row === 11)!;
+    expect(catalogChoices(variants)).toEqual([cup]);
+    expect(cup).not.toHaveProperty("modelReviewHold");
+    expect(cup).toMatchObject({
+      factoryModelApprovedOn: "2026-12-24",
+      modelLevel: "refined",
+      pleatPlan: { count: 34, sourceKind: "photo-mirror" },
+      printable: false,
+    });
+    expect(cup.listedMm).toEqual({ baseLength: 70, baseWidth: 35, height: 25 });
+  });
+  it.each([
+    {
+      row: 10,
+      name: "012 雪芳杯",
+      length: 117,
+      width: 65,
+      height: 35,
+      crest: 32.18,
+      valley: 31,
+      countPerEnd: 21,
+    },
+    {
+      row: 11,
+      name: "065 磨堡杯",
+      length: 82.143,
+      width: 45.714,
+      height: 25,
+      crest: 22.43,
+      valley: 21.67,
+      countPerEnd: 17,
+    },
+  ])(
+    "$name 两头各有 $countPerEnd 道褶，两条长边平直",
+    async ({ row, length, width, height, crest, valley, countPerEnd }) => {
+      const cup = sizes.find((v) => v.row === row)!;
+      const points = await readCatalogPositions(cup.url);
+      const rim = points.filter(([, y]) => y! > height - 1.1);
+      // 按看样稿的开口找两头的圆心，逐一数凸起，同时检查两条直边。
+      const offset = (length - width) / 2;
+      for (const sign of [-1, 1]) {
+        const end = rim
+          .filter(([x]) => sign * x! >= offset - 0.01)
+          .map(([x, , z]) => {
+            const dx = Math.max(0, sign * x! - offset);
+            return { angle: Math.atan2(z!, dx), radius: Math.hypot(dx, z!) };
+          })
+          .sort((a, b) => a.angle - b.angle);
+        let peak = false;
+        let count = 0;
+        for (const { radius } of end) {
+          if (!peak && radius > crest) {
+            count++;
+            peak = true;
+          }
+          if (radius < valley) peak = false;
+        }
+        expect(count).toBe(countPerEnd);
+        // 065 的软纸长边略向里弯，模型的外沿最多收 0.62 毫米。
+        // 把纸厚算在内，再逐点看相邻起伏，避免把整排褶子当成长边。
+        const maxInset = row === 11 ? 0.66 : 0.5;
+        const edge = rim
+          .filter(([x, , z]) => Math.abs(x!) < offset && sign * z! > 0)
+          .sort(([a], [b]) => a! - b!);
+        expect(edge.length).toBeGreaterThan(0);
+        for (const [i, point] of edge.entries()) {
+          expect(Math.abs(point[2]!)).toBeGreaterThan(width / 2 - maxInset);
+          if (i)
+            expect(Math.abs(point[2]! - edge[i - 1]![2]!)).toBeLessThan(0.18);
+        }
+      }
+    },
+  );
+  it("四个旧模型都已换好，临时停用的模型仅在核对时可看", () => {
+    expect(sizes.filter((v) => v.modelReviewHold)).toEqual([]);
+    const held = sizes
+      .filter((v) => [10, 11, 12, 13].includes(v.row))
+      .map((v) => ({ ...v, modelReviewHold: "等工厂核对" }));
+    expect(held).toHaveLength(4);
     expect(catalogChoices(held)).toEqual([]);
     expect(catalogChoices(held, true)).toEqual([]);
     expect(catalogChoices(held, false, true)).toEqual(held);
