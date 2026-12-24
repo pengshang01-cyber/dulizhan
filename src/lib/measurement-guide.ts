@@ -119,6 +119,7 @@ const splitHeights = new Set(["tulip-baking-cups", "crown-baking-cups"]);
 // 量过外沿的产品把数字另列，不能把外径当成内径，也不减去估计的卷边。
 export const measuredOutside = (slug: string, s: Size) =>
   slug === "paper-sushi-boxes" ||
+  (slug === "corrugated-cake-boxes" && s.name.en === "150×65×50 mm") ||
   (slug === "pet-coated-round-rolled-rim-baking-cups" &&
     s.name.en === "5039") ||
   slug === "pet-coated-square-rolled-rim-cups" ||

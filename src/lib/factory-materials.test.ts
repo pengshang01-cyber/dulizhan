@@ -89,11 +89,17 @@ describe("工厂材料表", () => {
     }
   });
   it("核对实际交付模型里外两面的材质", async () => {
+    const { book } = await loadMaterials(".", "");
     for (const [slug, sides] of Object.entries(swatches.defaultSurfaces)) {
       const product = JSON.parse(
         await readFile("data/product-specs/catalog/" + slug + ".json", "utf8"),
       );
-      for (const v of product.variants as { url: string }[]) {
+      for (const v of product.variants as {
+        row: number;
+        url: string;
+        factoryModelApprovedOn?: string;
+        displayColor?: { zh: string; swatch: string };
+      }[]) {
         const bytes = await readFile("public" + v.url);
         const doc = JSON.parse(
           bytes.toString("utf8", 20, 20 + bytes.readUInt32LE(12)),
@@ -124,7 +130,28 @@ describe("工厂材料表", () => {
             expect(gold.approval.sample).toBe("D");
             expect(m.metallicFactor).toBeCloseTo(gold.metallic);
             expect(m.roughnessFactor).toBeCloseTo(gold.roughness);
-            for (const [i, channel] of gold.renderSrgb.entries()) {
+            // 逐款签样可变更外层箔色，反光、纸纹、内壁仍逐项核对。
+            let channels = gold.renderSrgb;
+            if (side === "outside" && v.displayColor) {
+              expect(v.factoryModelApprovedOn).toBeTruthy();
+              const spec = book.specs.find((r) => r.row === v.row)!;
+              expect(spec.name).toBe(product.product.zh);
+              expect(spec.colours.split("、")).toContain(v.displayColor.zh);
+              const page = JSON.parse(
+                await readFile(
+                  "src/content/products/" + slug + ".json",
+                  "utf8",
+                ),
+              );
+              expect(page.colors).toContainEqual(
+                expect.objectContaining(v.displayColor),
+              );
+              expect(v.displayColor.swatch).toMatch(/^#[a-f0-9]{6}$/i);
+              channels = Array.from(
+                Buffer.from(v.displayColor.swatch.slice(1), "hex"),
+              );
+            }
+            for (const [i, channel] of channels.entries()) {
               const srgb = channel / 255;
               const linear =
                 srgb <= 0.04045

@@ -56,6 +56,41 @@ type Dimensions = Omit<Size, "name" | "hasLid" | "lid">;
 const measurement = (value: number | string | undefined, unit = "mm") =>
   typeof value === "number" ? `${value} ${unit}` : confirmedText(value);
 
+// 同一段说明可能涵盖在售和已下架的规格。先取网站原译文，再按在售规格显示。
+export function listedProductNotes(
+  product: Pick<
+    ProductData,
+    "buyerPoints" | "packagingDetails" | "sizes" | "hiddenSizeNames"
+  >,
+  locale: Locale,
+) {
+  const hidden = product.hiddenSizeNames;
+  const buyerPoints = (product.buyerPoints ?? [])
+    .map((point) => {
+      const text = confirmedLocalized(point, locale);
+      if (!hidden.length || !text) return text;
+      const range = /^Height: (\d+(?:\.\d+)?–\d+(?:\.\d+)?) mm\.$/.exec(
+        point.en,
+      )?.[1];
+      if (!range) return text;
+      const heights = product.sizes.map((size) => size.heightMm);
+      if (!heights.length || !heights.every((h) => typeof h === "number"))
+        return;
+      const min = Math.min(...heights);
+      const max = Math.max(...heights);
+      return text.replace(range, min === max ? String(min) : min + "–" + max);
+    })
+    .filter(Boolean);
+  const packaging = confirmedLocalized(product.packagingDetails, locale);
+  const packagingDetails = hidden.length
+    ? packaging
+        ?.split("\n")
+        .filter((line) => !hidden.includes(line.split(" — ")[0]!.trim()))
+        .join("\n")
+    : packaging;
+  return { buyerPoints, packagingDetails };
+}
+
 export function formatCartonDimensions(value: string | undefined) {
   const raw = confirmedText(value);
   if (!raw) return;

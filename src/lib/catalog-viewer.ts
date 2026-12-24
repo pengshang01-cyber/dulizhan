@@ -40,7 +40,13 @@ export function setupCatalogViewer(root: HTMLElement) {
       if (request !== sequence || !root.isConnected) return;
       stage.hidden = false;
       studio ??= createStudio(canvas);
-      if (!(await studio.load(items.value)) || request !== sequence) return;
+      const whitePrint =
+        items.selectedOptions[0]?.dataset.whitePrint === "true";
+      if (
+        !(await studio.load(items.value, undefined, whitePrint)) ||
+        request !== sequence
+      )
+        return;
       open.hidden = true;
       status.textContent = "";
       root.dataset.catalogState = "ready";

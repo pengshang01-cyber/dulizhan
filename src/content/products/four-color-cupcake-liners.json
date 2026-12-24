@@ -33,12 +33,15 @@
       "name": {
         "en": "Four colors",
         "zh": "四色"
-      }
+      },
+      "shape": "round",
+      "baseDiameterMm": 50,
+      "heightMm": 30
     }
   ],
   "colors": [],
   "patterns": [],
-  "customizable": "TODO_CUSTOMIZABLE",
+  "customizable": true,
   "seoTitle": {
     "en": "Four-Color Cupcake Liners",
     "zh": "四色蛋糕纸托"

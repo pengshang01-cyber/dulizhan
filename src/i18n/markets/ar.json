@@ -14173,11 +14173,6 @@
       "text": "لكل مقاس غطاؤه الشفاف الخاص، ولا يمكن تبديل الأغطية بين المقاسات المختلفة."
     },
     {
-      "en": "Please ask us for the base size, height and paper details.",
-      "zh": "底部尺寸、高度和纸张资料请询价。",
-      "text": "يرجى الاستفسار منا عن مقاس القاعدة والارتفاع وبيانات الورق."
-    },
-    {
       "en": "Paper Sushi Boxes — kraft-colored rolled-rim tray without the lid",
       "zh": "寿司盒，本色卷边长方托，不带盖",
       "text": "علب سوشي ورقية — صينية بلون الكرافت بحافة ملفوفة، من دون غطاء"
@@ -14323,6 +14318,11 @@
       "text": "الألوان · أبيض، كرافت طبيعي، بني داكن."
     },
     {
+      "en": "Custom printing is available. Send your design or logo when requesting a quote.",
+      "zh": "可以定制印刷图案，询价时请附上图稿或 Logo。",
+      "text": "تتوفر الطباعة حسب الطلب. أرسلوا التصميم أو الشعار عند طلب عرض السعر."
+    },
+    {
       "en": "Crown Baking Cups — natural kraft cup at an angle, showing the four points",
       "zh": "皇冠纸杯，本色纸杯斜视，四个尖角",
       "text": "قوالب على شكل تاج — قالب بلون الكرافت الطبيعي، بزاوية مائلة تُظهر الأطراف الأربعة"
@@ -14368,6 +14368,41 @@
       "text": "قوالب على شكل تاج من ورق مقاوم للدهون 40 g/m²: القاعدة 50 mm والفتحة 75 mm وأربعة أطراف بارتفاع 55 mm. بالأبيض أو الكرافت الطبيعي أو البني الداكن."
     },
     {
+      "en": "Custom printing is available on the outside of the cup.",
+      "zh": "杯子外壁可以定制印刷。",
+      "text": "تتوفر الطباعة حسب الطلب على السطح الخارجي للقالب."
+    },
+    {
+      "en": "These foil-laminated liners cannot be custom printed.",
+      "zh": "这款铝箔复合纸托不能定制印刷。",
+      "text": "لا تتوفر الطباعة حسب الطلب لهذه القوالب المبطنة برقائق الألومنيوم."
+    },
+    {
+      "en": "Custom printing is available on the outside of the liner.",
+      "zh": "纸托外壁可以定制印刷。",
+      "text": "تتوفر الطباعة حسب الطلب على السطح الخارجي للقالب."
+    },
+    {
+      "en": "The tray and the lid can be ordered separately.",
+      "zh": "托和盖可以分开订购。",
+      "text": "يمكن طلب الصينية والغطاء كلٌّ على حدة."
+    },
+    {
+      "en": "Paper weight: 280 g/m².",
+      "zh": "纸张克重：280 g/m²。",
+      "text": "وزن الورق: 280 g/m²."
+    },
+    {
+      "en": "Please ask us for the base size and height.",
+      "zh": "底部尺寸和高度请询价。",
+      "text": "يرجى الاستفسار منا عن مقاس القاعدة والارتفاع."
+    },
+    {
+      "en": "The blue flowers on the 11 cm liner are printed on the outside of white paper. We can print your design or logo there.",
+      "zh": "展开 11 厘米的白底蓝花款，蓝花印在白纸外侧，也可以印您的图案或 Logo。",
+      "text": "في القالب بمقاس 11 cm تُطبع الزهور الزرقاء على الوجه الخارجي للورق الأبيض، ويمكننا طباعة تصميمكم أو شعاركم في المكان نفسه."
+    },
+    {
       "en": "Rectangular Paper Cake Liners",
       "zh": "长方形纸托",
       "text": "قوالب ورقية مستطيلة"
@@ -14376,11 +14411,6 @@
       "en": "Two straight long sides and pleated ends give this liner a round-cornered rectangular base for loaf cakes and small breads. Measure the base of the item first; if it will be boxed in the liner, check the inside height of the box too.",
       "zh": "长方形纸托的两条长边平直，褶在两头，底部是圆角长方形，适合长条蛋糕和小面包。先量点心底部的长和宽；要连托装盒的，再量一下盒内高度。",
       "text": "جانبان طويلان مستقيمان وطرفان مطويان يشكّلان قاعدة مستطيلة بزوايا مستديرة للكيك الطويل وأرغفة الخبز الصغيرة. قيسوا قاعدة المنتج أولًا، وإذا كان سيُعبّأ في علبة مع القالب فتحققوا من الارتفاع الداخلي للعلبة أيضًا."
-    },
-    {
-      "en": "Paper weight: 40 g/m².",
-      "zh": "纸张克重：40 g/m²。",
-      "text": "وزن الورق: 40 g/m²."
     },
     {
       "en": "Base 165 × 75 mm, height 40 mm.",
@@ -14428,9 +14458,14 @@
       "text": "قوالب ورقية مستطيلة | Junbeili"
     },
     {
-      "en": "Rectangular cake liners in 40 g/m² paper, 165 × 75 mm at the base and 40 mm high. White, natural kraft or dark brown, for loaf cakes and small breads.",
-      "zh": "长方形纸托，克重 40 g/m²，底部 165 × 75 mm，高 40 mm，有白色、本色和深棕色，适合长条蛋糕和小面包。",
-      "text": "قوالب مستطيلة من ورق 40 g/m²، القاعدة 165 × 75 mm والارتفاع 40 mm. بالأبيض أو الكرافت الطبيعي أو البني الداكن."
+      "en": "Rectangular cake liners in 40 g/m² greaseproof paper: base 165 × 75 mm, height 40 mm. White, natural kraft or dark brown, for loaf cakes and small breads.",
+      "zh": "长方形纸托，40 g/m² 防油纸，底部 165 × 75 mm，高 40 mm，有白色、本色和深棕色，适合长条蛋糕和小面包。",
+      "text": "قوالب مستطيلة من ورق مقاوم للدهون 40 g/m²، القاعدة 165 × 75 mm والارتفاع 40 mm. بالأبيض أو الكرافت الطبيعي أو البني الداكن."
+    },
+    {
+      "en": "Base 45 × 45 mm or 60 × 60 mm, 25–30 mm high. The paper is soft, so the opening has no fixed size.",
+      "zh": "底部 45 × 45 mm 或 60 × 60 mm，高 25–30 mm。纸软，开口大小不固定。",
+      "text": "القاعدة 45 × 45 mm أو 60 × 60 mm والارتفاع 25–30 mm. الورق لين، لذلك لا مقاس ثابتًا للفتحة."
     },
     {
       "en": "Base 100 × 50 mm, opening 117 × 65 mm, height 35 mm.",
@@ -14516,11 +14551,6 @@
       "en": "Oblong cake liners in 24 g/m² translucent paper, 70 × 35 mm at the base and 25 mm high. White, yellow or dark brown; customization available.",
       "zh": "半透明磨堡杯，24 g/m² 半透明纸，底部 70 × 35 mm，高 25 mm，有白色、黄色和深棕色，可定制。",
       "text": "قوالب مستطيلة مستديرة الأطراف من ورق شبه شفاف 24 g/m²، القاعدة 70 × 35 mm والارتفاع 25 mm. بالأبيض أو الأصفر أو البني الداكن، مع إمكانية التخصيص."
-    },
-    {
-      "en": "Base 45 × 45 mm or 60 × 60 mm, 25–30 mm high. The paper is soft, so the opening has no fixed size.",
-      "zh": "底部 45 × 45 mm 或 60 × 60 mm，高 25–30 mm。纸软，开口大小不固定。",
-      "text": "القاعدة 45 × 45 mm أو 60 × 60 mm والارتفاع 25–30 mm. الورق لين، لذلك لا مقاس ثابتًا للفتحة."
     }
   ]
 }

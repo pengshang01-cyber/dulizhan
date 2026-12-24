@@ -24,12 +24,20 @@
       "zh": "每个规格配对应的透明盖，不同规格的盖子不能混用。"
     },
     {
+      "en": "The tray and the lid can be ordered separately.",
+      "zh": "托和盖可以分开订购。"
+    },
+    {
+      "en": "Paper weight: 280 g/m².",
+      "zh": "纸张克重：280 g/m²。"
+    },
+    {
       "en": "Colors include Natural kraft.",
       "zh": "颜色可选本色。"
     },
     {
-      "en": "Please ask us for the base size, height and paper details.",
-      "zh": "底部尺寸、高度和纸张资料请询价。"
+      "en": "Please ask us for the base size and height.",
+      "zh": "底部尺寸和高度请询价。"
     }
   ],
   "images": [
@@ -70,6 +78,7 @@
     "en": "TODO_MATERIAL",
     "zh": "TODO_MATERIAL"
   },
+  "gsm": 280,
   "sizes": [
     {
       "name": {

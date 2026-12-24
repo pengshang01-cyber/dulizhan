@@ -12,8 +12,8 @@
   },
   "buyerPoints": [
     {
-      "en": "Paper weight: 40 g/m².",
-      "zh": "纸张克重：40 g/m²。"
+      "en": "Material: Greaseproof paper, no film coating, 40 g/m².",
+      "zh": "材料：防油纸，不带淋膜，40 g/m²。"
     },
     {
       "en": "Base 165 × 75 mm, height 40 mm.",
@@ -22,6 +22,10 @@
     {
       "en": "Colors include White, Natural kraft, Dark brown.",
       "zh": "颜色可选白色、本色、深棕色。"
+    },
+    {
+      "en": "Custom printing is available. Send your design or logo when requesting a quote.",
+      "zh": "可以定制印刷图案，询价时请附上图稿或 Logo。"
     }
   ],
   "images": [
@@ -69,8 +73,8 @@
     }
   ],
   "material": {
-    "en": "TODO_MATERIAL",
-    "zh": "TODO_MATERIAL"
+    "en": "Greaseproof paper, no film coating",
+    "zh": "防油纸，不带淋膜"
   },
   "gsm": 40,
   "sizes": [
@@ -104,14 +108,14 @@
     }
   ],
   "patterns": [],
-  "customizable": "TODO_CUSTOMIZABLE",
+  "customizable": true,
   "seoTitle": {
     "en": "Rectangular Paper Cake Liners | Junbeili",
     "zh": "长方形纸托｜俊焙利"
   },
   "seoDescription": {
-    "en": "Rectangular cake liners in 40 g/m² paper, 165 × 75 mm at the base and 40 mm high. White, natural kraft or dark brown, for loaf cakes and small breads.",
-    "zh": "长方形纸托，克重 40 g/m²，底部 165 × 75 mm，高 40 mm，有白色、本色和深棕色，适合长条蛋糕和小面包。"
+    "en": "Rectangular cake liners in 40 g/m² greaseproof paper: base 165 × 75 mm, height 40 mm. White, natural kraft or dark brown, for loaf cakes and small breads.",
+    "zh": "长方形纸托，40 g/m² 防油纸，底部 165 × 75 mm，高 40 mm，有白色、本色和深棕色，适合长条蛋糕和小面包。"
   },
   "featured": false,
   "order": 81,

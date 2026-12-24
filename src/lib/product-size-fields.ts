@@ -58,6 +58,7 @@ const itemFields = dimensions.extend({
 
 export const productSizeFields = itemFields.extend({
   name: localizedText,
+  draft: z.boolean().optional(),
   moq: optionalLocalizedText,
   hasLid: z.boolean().optional(),
   lid: z.preprocess(
@@ -71,6 +72,16 @@ export const productSizeFields = itemFields.extend({
     itemFields.optional(),
   ),
 });
+
+// 录入的数据保留全部规格。网页和目录共用这个筛选，模型按规格名排除同一行。
+export function listedSizes(sizes: z.infer<typeof productSizeFields>[]) {
+  return {
+    sizes: sizes.filter((size) => !size.draft),
+    hiddenSizeNames: sizes
+      .filter((size) => size.draft)
+      .map((size) => size.name.en),
+  };
+}
 
 export const colorFields = localizedText.extend({
   swatch: z.preprocess(

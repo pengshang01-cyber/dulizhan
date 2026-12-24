@@ -9,7 +9,7 @@
   "published": true,
   "family": "boxes",
   "familyName": "纸盒和带盖纸托",
-  "source": "data-import/confirmed-materials-2026-12.xlsx · 产品规格",
+  "source": "《材料与产品关联表》2026-12-21 · 产品规格第 310–312 行、材料库第 26 行、颜色花色第 139 行。本色瓦楞纸，单面外侧可印。",
   "material": {
     "en": "Corrugated board",
     "zh": "瓦楞纸"
@@ -30,30 +30,36 @@
         "zh": "150×65×50 mm"
       },
       "row": 310,
-      "modelLevel": "rough",
+      "modelLevel": "standard",
+      "factoryModelApprovedOn": "2026-12-21",
+      "printable": true,
+      "printSide": "outside",
+      "topIncludesFlaps": true,
       "listedMm": {
-        "height": 50.0,
-        "length": 150.0,
-        "width": 65.0
+        "baseLength": 150,
+        "baseWidth": 65,
+        "topLength": 172,
+        "topWidth": 104,
+        "height": 50
       },
-      "dimensionsText": "高50 长150 宽65",
+      "dimensionsText": "盒底 150×65 毫米，盒口 172×104 毫米（含折边），高 50 毫米",
+      "measurementSource": "M61 第 080 款，盒底和高度按表第 310 行，含折边的盒口由工厂 2026-12-21 补量。看图确认外形和外侧定制。",
       "grammageGsm": 240,
       "thickness": null,
       "form": "rectangle",
       "style": "smooth",
       "modelMm": {
-        "baseX": 114.706,
-        "baseY": 49.706,
-        "topX": 150.0,
-        "topY": 65.0,
-        "height": 50.0
+        "baseX": 150,
+        "baseY": 65,
+        "topX": 172,
+        "topY": 104,
+        "height": 50
       },
       "pleats": 0,
       "rimMm": 0,
-      "missing": ["请量底部的长和宽"],
+      "missing": [],
       "estimated": [
-        "图中采用的底、口、高分别是 114.706×49.706、150×65、50 mm；只把工厂表列出的数当作已量值",
-        "转角半径仅作外形示意"
+        "P270、P274、P275 没标具体规格，长边翻折的深浅、短边折痕位置和纸厚仅作示意。"
       ],
       "url": "/models/catalog/corrugated-cake-boxes/150x65x50-mm.glb"
     },

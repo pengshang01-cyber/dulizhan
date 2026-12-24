@@ -20,6 +20,8 @@
   "sizes": [
     {
       "shape": "round",
+      "baseDiameterMm": 50,
+      "heightMm": 30,
       "packages": [
         {
           "packaging": { "en": "100 pcs / PET tub", "zh": "100 只 / PET 桶" },
@@ -37,7 +39,7 @@
   ],
   "colors": [],
   "patterns": [],
-  "customizable": "TODO_CUSTOMIZABLE",
+  "customizable": true,
   "seoTitle": {
     "en": "Colored Tub-Packed Cupcake Liners",
     "zh": "彩色桶装蛋糕纸托"

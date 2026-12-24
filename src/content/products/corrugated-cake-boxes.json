@@ -51,10 +51,10 @@
       "name": { "en": "150×65×50 mm", "zh": "150×65×50 mm" },
       "heightMm": 50,
       "shape": "rectangular",
-      "length": 150,
-      "width": 65,
-      "lengthUnit": "mm",
-      "widthUnit": "mm"
+      "baseLengthMm": 150,
+      "baseWidthMm": 65,
+      "topLengthMm": 172,
+      "topWidthMm": 104
     },
     {
       "name": { "en": "175×75×50 mm", "zh": "175×75×50 mm" },
@@ -67,6 +67,7 @@
     },
     {
       "name": { "en": "200×65×52 mm", "zh": "200×65×52 mm" },
+      "draft": true,
       "heightMm": 52,
       "shape": "rectangular",
       "length": 200,
@@ -77,7 +78,7 @@
   ],
   "colors": [{ "en": "Natural kraft", "zh": "本色", "swatch": "#be9b70" }],
   "patterns": [],
-  "customizable": "TODO_CUSTOMIZABLE",
+  "customizable": true,
   "packagingDetails": {
     "en": "150×65×50 mm — 50 pcs/pack × 6 packs\n175×75×50 mm — 50 pcs/pack × 16 packs\n200×65×52 mm — 50 pcs/pack × 6 packs",
     "zh": "150×65×50 mm — 包装 50 个/包 × 6 包\n175×75×50 mm — 包装 50 个/包 × 16 包\n200×65×52 mm — 包装 50 个/包 × 6 包"

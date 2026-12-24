@@ -95,6 +95,13 @@
       "paperWeight": "24 / 31 / 40"
     },
     {
+      "name": { "en": "10 cm blank", "zh": "10 cm 展开规格" },
+      "baseDiameterMm": 40,
+      "heightMm": 30,
+      "shape": "round",
+      "paperWeight": "24 / 31 / 40"
+    },
+    {
       "name": { "en": "10.5 cm blank", "zh": "10.5 cm 展开规格" },
       "baseDiameterMm": 45,
       "heightMm": 30,

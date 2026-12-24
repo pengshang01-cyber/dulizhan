@@ -22,6 +22,10 @@
     {
       "en": "Choose the print from a formed sample so you can see where the folds interrupt the design.",
       "zh": "选印花时可看成形样杯，确认哪些图案会收进褶子。"
+    },
+    {
+      "en": "The blue flowers on the 11 cm liner are printed on the outside of white paper. We can print your design or logo there.",
+      "zh": "展开 11 厘米的白底蓝花款，蓝花印在白纸外侧，也可以印您的图案或 Logo。"
     }
   ],
   "photoFirst": true,
@@ -331,6 +335,7 @@
         "zh": "11 cm 展开规格"
       },
       "baseDiameterMm": 50,
+      "topDiameterMm": 70,
       "heightMm": 30,
       "shape": "round",
       "material": {

@@ -11,6 +11,7 @@ type RecordGeometry = {
     height: number;
   };
   listedMm: Record<string, number>;
+  topIncludesFlaps?: boolean;
   pleatPlan?: { group: string };
   photoModel?: { listedPlane?: string };
   factoryPhoto?: { listedPlane?: string; shape?: string };
@@ -85,11 +86,11 @@ export async function standardErrors(v: RecordGeometry) {
     return max - min;
   };
   const { min: low, max: high } = bounds(points, 1);
-  // A wavy lip or rolled tube reaches its widest point just below its crest.
+  // 波浪口、卷口或向外翻折的盒口，最宽处会略低于最高点。
   const mouthDepth =
     v.factoryPhoto?.shape === "square-fold"
       ? (v.rimMm ?? 0) / 2 + 0.01
-      : v.pleatPlan || v.rimWaves
+      : v.pleatPlan || v.rimWaves || v.topIncludesFlaps
         ? (high - low) * 0.15
         : 0.01;
   const base = points.filter((p) => p[1]! <= low + 0.01),

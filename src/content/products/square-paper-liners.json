@@ -16,8 +16,12 @@
       "zh": "材料：蛋糕纸，40 g/m²。"
     },
     {
-      "en": "Height: 25–30 mm.",
-      "zh": "成形高度：25–30 mm。"
+      "en": "Base 45 × 45 mm or 60 × 60 mm, 25–30 mm high. The paper is soft, so the opening has no fixed size.",
+      "zh": "底部 45 × 45 mm 或 60 × 60 mm，高 25–30 mm。纸软，开口大小不固定。"
+    },
+    {
+      "en": "Custom printing is available on the outside of the liner.",
+      "zh": "纸托外壁可以定制印刷。"
     },
     {
       "en": "For ordering: measure the space at the bottom of the box if the dessert will travel in its liner.",
@@ -61,10 +65,8 @@
       },
       "heightMm": 25,
       "shape": "rectangular",
-      "length": 45,
-      "width": 45,
-      "lengthUnit": "mm",
-      "widthUnit": "mm"
+      "baseLengthMm": 45,
+      "baseWidthMm": 45
     },
     {
       "name": {
@@ -73,15 +75,13 @@
       },
       "heightMm": 30,
       "shape": "rectangular",
-      "length": 60,
-      "width": 60,
-      "lengthUnit": "mm",
-      "widthUnit": "mm"
+      "baseLengthMm": 60,
+      "baseWidthMm": 60
     }
   ],
   "colors": [],
   "patterns": [],
-  "customizable": "TODO_CUSTOMIZABLE",
+  "customizable": true,
   "packaging": {
     "en": "1000 pcs/pack × 50 packs",
     "zh": "1000 个/包 × 50 包"
