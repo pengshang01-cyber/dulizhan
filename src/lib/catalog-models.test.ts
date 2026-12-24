@@ -508,6 +508,17 @@ describe("工厂逐规格确认表", () => {
       }
     }
   });
+  it("M78 只暂停雪芳杯和两款半透明正方杯的旧模型，保留圆纸托", () => {
+    const held = sizes.filter((v) => v.modelReviewHold);
+    expect(held.map((v) => v.row).sort((a, b) => a - b)).toEqual([10, 12, 13]);
+    expect(catalogChoices(held)).toEqual([]);
+    expect(catalogChoices(held, true)).toEqual([]);
+    expect(catalogChoices(held, false, true)).toEqual(held);
+    const round = docs.find((d) => d.slug === "translucent-cupcake-liners")!;
+    expect(round.variants).toHaveLength(8);
+    expect(catalogChoices(round.variants)).toEqual(round.variants);
+    for (const v of round.variants) expect(v.pleatPlan?.count).toBe(40);
+  });
   it("粗模列明缺什么，公开显示标准和精修规格，预览单独打开", () => {
     for (const v of sizes.filter((v) => v.modelLevel === "rough")) {
       expect(v.missing.length).toBeGreaterThan(0);
@@ -516,6 +527,7 @@ describe("工厂逐规格确认表", () => {
     expect(catalogChoices(sizes)).toEqual(
       sizes.filter(
         (v) =>
+          !v.modelReviewHold &&
           v.modelLevel !== "rough" &&
           v.pleatPlan?.hasSizeEvidence !== false &&
           v.url.startsWith("/models/catalog/"),

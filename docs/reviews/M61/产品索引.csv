@@ -6,9 +6,9 @@
 蛋糕纸托,半透明雪芳杯,公开,012,010,translucent-chiffon-liners
 蛋糕纸托,半透明正方杯,公开,013–014,012–013,translucent-square-liners
 蛋糕纸托,防油蛋糕纸托,公开,015–026,014–025,greaseproof-cupcake-liners
-蛋糕纸托,印花蛋糕纸托,公开,027–038,026–037,printed-cupcake-liners
+蛋糕纸托,印花蛋糕纸托,公开,027–038、045–046,026–037、044–045,printed-cupcake-liners
 蛋糕纸托,普通蛋糕纸托,公开,039–043,038–042,plain-cupcake-liners
-蛋糕纸托,印花蛋糕纸托补充规格,公开,044–046,043–045,printed-liner-extra-sizes
+蛋糕纸托,印花蛋糕纸托补充规格,公开,044,043,printed-liner-extra-sizes
 蛋糕纸托,小船型纸托,公开,047,046,boat-shaped-paper-liners
 蛋糕纸托,磨堡纸托,公开,048,047,oblong-cake-liners
 蛋糕纸托,正方形纸托,公开,049–050,048–049,square-paper-liners
@@ -25,13 +25,13 @@
 蛋糕纸托,白色防油蛋糕纸托,隐藏,072,070,white-greaseproof-cupcake-liners
 蛋糕纸托,彩色防油蛋糕纸托,隐藏,073,071,colored-greaseproof-cupcake-liners
 蛋糕纸托,精包装蛋糕纸托,隐藏,074,表内缺记录,retail-packed-cupcake-liners
-蛋糕盒与包装盒,开窗蛋糕盒,公开,075–079,表内缺记录,window-cake-boxes
+蛋糕盒与包装盒,开窗蛋糕盒,已停产,075–079,表内缺记录,window-cake-boxes
 蛋糕盒与包装盒,长方形瓦楞纸盒,公开,080–082,310–312,corrugated-cake-boxes
 蛋糕盒与包装盒,方形纸塑盒,公开,083,313,square-paper-trays-with-lids
 蛋糕盒与包装盒,长方形纸塑盒,公开,084,314,rectangular-paper-trays-with-lids
 蛋糕盒与包装盒,正方形淋膜纸盒,公开,085–086,315–316,square-coated-paper-boxes
 蛋糕盒与包装盒,长方形淋膜纸盒,公开,087–088,317–318,rectangular-coated-paper-boxes
-蛋糕盒与包装盒,迷你长方纸盒,公开,089,319,mini-rectangular-paper-boxes
+蛋糕盒与包装盒,迷你长方纸盒,已停产,089,319,mini-rectangular-paper-boxes
 蛋糕盒与包装盒,长方形纸盒盖,公开,090–091,320–321,rectangular-paper-box-lids
 蛋糕盒与包装盒,正方形纸盒盖,公开,092–093,322–323,square-paper-box-lids
 卷口杯,PET 淋膜圆形卷口杯,公开,094–100,115–121,pet-coated-round-rolled-rim-baking-cups
@@ -52,7 +52,7 @@
 卷口杯,双面淋膜圆形卷口杯,隐藏,127–129,126–128,double-coated-round-rolled-rim-cups
 卷口杯,金色印花正方形卷口杯,隐藏,130,137,gold-print-square-rolled-rim-cups
 卷口杯,金色印花长方形卷口杯,隐藏,131,138,gold-print-rectangular-rolled-rim-cups
-造型纸杯,防油纸郁金香杯,公开,132–140,180–188,greaseproof-tulip-baking-cups
+造型纸杯,防油纸郁金香杯,已并入郁金香纸杯，不单独公开,132–140,180–188,greaseproof-tulip-baking-cups
 造型纸杯,郁金香纸杯,公开,141–146,189–194,tulip-baking-cups
 造型纸杯,圆角郁金香纸杯,公开,147,195,rounded-tulip-baking-cups
 造型纸杯,星纹布丁杯,公开,148–150,154–156,star-fluted-pudding-cups
@@ -122,4 +122,5 @@ PET 塑料托,方形 PET 塑料托,公开,258–259,245–246,square-pet-dessert
 纸碗与餐盒,八角纸碗,公开,323–330,324–331,octagonal-paper-bowls
 纸碗与餐盒,圆形纸碗,公开,331–335,332–336,round-paper-bowls
 纸碗与餐盒,烧烤纸盘,公开,336–341,337–342,paper-barbecue-trays
+纸碗与餐盒,寿司盒（烧烤纸盒）,公开,暂不建模（不占序号）,表内缺记录,paper-sushi-boxes
 纸碗与餐盒,船形纸盒,公开,342–347,343–348,boat-shaped-paper-trays
