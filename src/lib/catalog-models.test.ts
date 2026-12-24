@@ -31,7 +31,7 @@ const docs = readdirSync(dir).map(
 );
 const sizes = docs.flatMap((d) => d.variants);
 describe("工厂逐规格确认表", () => {
-  it("合并后的 339 个编号都只出现一次，停产品和寿司盒不建模", () => {
+  it("合并后的 339 个编号都只出现一次，停产品和表里没有的三款不建模", () => {
     expect(sizes.map((v) => v.row).sort((a, b) => a - b)).toEqual(
       Array.from({ length: 347 }, (_, i) => i + 2).filter(
         (n) => ![72, 73, 74, 75, 78, 106, 107, 319].includes(n),
@@ -42,6 +42,8 @@ describe("工厂逐规格确认表", () => {
       "window-cake-boxes",
       "mini-rectangular-paper-boxes",
       "paper-sushi-boxes",
+      "crown-baking-cups",
+      "rectangular-paper-liners",
     ])
       expect(docs.some((d) => d.slug === slug)).toBe(false);
     expect(
@@ -187,6 +189,17 @@ describe("工厂逐规格确认表", () => {
       }
     }
   });
+  it("四款旧模型形状不对先不显示，圆形半透明纸托照常显示", () => {
+    const held = sizes.filter((v) => v.modelReviewHold);
+    expect(held.map((v) => v.row).sort((a, b) => a - b)).toEqual([
+      10, 11, 12, 13,
+    ]);
+    expect(catalogChoices(held)).toEqual([]);
+    expect(catalogChoices(held, true)).toEqual([]);
+    expect(catalogChoices(held, false, true)).toEqual(held);
+    const round = docs.find((d) => d.slug === "translucent-cupcake-liners")!;
+    expect(catalogChoices(round.variants)).toEqual(round.variants);
+  });
   it("粗模列明缺什么，公开显示标准和精修规格，预览单独打开", () => {
     for (const v of sizes.filter((v) => v.modelLevel === "rough")) {
       expect(v.missing.length).toBeGreaterThan(0);
@@ -195,6 +208,7 @@ describe("工厂逐规格确认表", () => {
     expect(catalogChoices(sizes)).toEqual(
       sizes.filter(
         (v) =>
+          !v.modelReviewHold &&
           v.modelLevel !== "rough" &&
           v.pleatPlan?.hasSizeEvidence !== false &&
           v.url.startsWith("/models/catalog/"),

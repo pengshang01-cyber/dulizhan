@@ -2,6 +2,7 @@ export type CatalogVariant = {
   id: string;
   label: { en: string; zh: string };
   url: string;
+  modelReviewHold?: string;
   pleatPlan?: {
     hasSizeEvidence: boolean;
     count: number;
@@ -21,10 +22,11 @@ export function catalogChoices(
 ) {
   return variants.filter(
     (v) =>
-      (v.modelLevel === "standard" &&
+      (!v.modelReviewHold || review) &&
+      ((v.modelLevel === "standard" &&
         (v.pleatPlan?.hasSizeEvidence !== false || review)) ||
-      (v.modelLevel === "refined" && v.url.startsWith("/models/catalog/")) ||
-      (v.modelLevel === "rough" && (showRough || review)),
+        (v.modelLevel === "refined" && v.url.startsWith("/models/catalog/")) ||
+        (v.modelLevel === "rough" && (showRough || review))),
   );
 }
 export function reviewBuild(env: Record<string, string | undefined>) {

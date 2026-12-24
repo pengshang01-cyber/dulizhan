@@ -7,57 +7,118 @@
     "zh": "皇冠纸杯"
   },
   "summary": {
-    "en": "This pleated paper cup has a crown-shaped rim. The photos show the pointed edge from the side and the cups arranged on a tray.",
-    "zh": "这款纸杯的杯口高低相间，像一顶皇冠。侧面能看到杯壁的褶，图库也有托盘上的摆放效果。"
+    "en": "Four points rise above a dipped rim, so the finished cake looks as if it sits in a small crown. The points stand 25 mm higher than the dips, so size the box by the points.",
+    "zh": "皇冠纸杯的杯口有四个尖角，蛋糕放进去像戴了一顶小皇冠。尖角比凹处高 25 mm，选盒子时按尖角的高度留空间。"
   },
+  "buyerPoints": [
+    {
+      "en": "Material: Greaseproof paper, no film coating, 40 g/m².",
+      "zh": "材料：防油纸，不带淋膜，40 g/m²。"
+    },
+    {
+      "en": "Base diameter 50 mm, opening 75 mm.",
+      "zh": "底径 50 mm，口径 75 mm。"
+    },
+    {
+      "en": "The points are 55 mm high and the dips between them 30 mm.",
+      "zh": "尖角处高 55 mm，凹处高 30 mm。"
+    },
+    {
+      "en": "Colors include White, Natural kraft, Dark brown.",
+      "zh": "颜色可选白色、本色、深棕色。"
+    }
+  ],
   "images": [
     {
-      "image": "../../assets/images/products/crown-baking-cups-m45-main.webp",
+      "image": "../../assets/images/products/crown-baking-cups-m79-01.webp",
       "alt": {
-        "en": "Kraft-coloured crown baking cup with a pleated wall",
-        "zh": "牛皮色皇冠纸杯，杯壁有褶"
+        "en": "Crown Baking Cups — natural kraft cup at an angle, showing the four points",
+        "zh": "皇冠纸杯，本色纸杯斜视，四个尖角"
       }
     },
     {
-      "image": "../../assets/images/products/crown-baking-cups-m45-display.webp",
+      "image": "../../assets/images/products/crown-baking-cups-m79-02.webp",
       "alt": {
-        "en": "Crown baking cups on a woven tray",
-        "zh": "编织托盘上的皇冠纸杯"
+        "en": "Crown Baking Cups — from above, with four points around a round base",
+        "zh": "皇冠纸杯，俯视，圆形杯底外有四个尖角"
       }
     },
     {
-      "image": "../../assets/images/products/crown-baking-cups-m45-colours.webp",
+      "image": "../../assets/images/products/crown-baking-cups-m79-03.webp",
       "alt": {
-        "en": "White and kraft-coloured crown baking cups",
-        "zh": "白色和牛皮色皇冠纸杯"
+        "en": "Crown Baking Cups — from the side, showing the dip between two points",
+        "zh": "皇冠纸杯，侧面，两个尖角之间的凹口"
       }
     },
     {
-      "image": "../../assets/images/products/crown-baking-cups-m45-pack.webp",
+      "image": "../../assets/images/products/crown-baking-cups-m79-04.webp",
       "alt": {
-        "en": "Kraft-coloured crown cup shown with a clear box",
-        "zh": "牛皮色皇冠纸杯与透明盒"
+        "en": "Crown Baking Cups — upside down, showing the pleated wall",
+        "zh": "皇冠纸杯，倒扣看杯壁的褶"
+      }
+    },
+    {
+      "image": "../../assets/images/products/crown-baking-cups-m79-05.webp",
+      "alt": {
+        "en": "Crown Baking Cups — white cup at an angle",
+        "zh": "皇冠纸杯，白色纸杯斜视"
+      }
+    },
+    {
+      "image": "../../assets/images/products/crown-baking-cups-m79-06.webp",
+      "alt": {
+        "en": "Crown Baking Cups — dark brown cup at an angle",
+        "zh": "皇冠纸杯，深棕色纸杯斜视"
       }
     }
   ],
   "material": {
-    "en": "TODO_MATERIAL",
-    "zh": "TODO_MATERIAL"
+    "en": "Greaseproof paper, no film coating",
+    "zh": "防油纸，不带淋膜"
   },
+  "gsm": 40,
   "sizes": [
     {
       "name": {
-        "en": "Crown Baking Cups",
-        "zh": "皇冠纸杯"
-      }
+        "en": "50 × 75 × 55 mm",
+        "zh": "50 × 75 × 55 mm"
+      },
+      "shape": "shaped",
+      "baseDiameterMm": 50,
+      "topDiameterMm": 75,
+      "lowHeightMm": 30,
+      "highHeightMm": 55,
+      "hasLid": false
     }
   ],
+  "colors": [
+    {
+      "en": "White",
+      "zh": "白色",
+      "swatch": "#ffffff"
+    },
+    {
+      "en": "Natural kraft",
+      "zh": "本色",
+      "swatch": "#be9b70"
+    },
+    {
+      "en": "Dark brown",
+      "zh": "深棕色",
+      "swatch": "#4b352d"
+    }
+  ],
+  "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
-  "packaging": {
-    "en": "A clear box is shown in the photos. Please ask which packing options are available.",
-    "zh": "照片中可见透明盒，供货包装请询价。"
+  "seoTitle": {
+    "en": "Crown Baking Cups | Junbeili",
+    "zh": "皇冠纸杯｜俊焙利"
   },
-  "draft": true,
+  "seoDescription": {
+    "en": "Crown baking cups in 40 g/m² greaseproof paper: 50 mm base, 75 mm opening, four points 55 mm high. White, natural kraft or dark brown.",
+    "zh": "皇冠纸杯，40 g/m² 防油纸，底径 50 mm，口径 75 mm，四个尖角高 55 mm，有白色、本色和深棕色。"
+  },
   "featured": false,
-  "order": 109
+  "order": 109,
+  "photoFirst": true
 }

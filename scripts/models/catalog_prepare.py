@@ -38,7 +38,9 @@ def prepare():
     for path in sorted((ROOT/"src/content/products").glob("*.json")):
         p=read(path)
         slug=p["slug"]
-        if slug in {"window-cake-boxes", "mini-rectangular-paper-boxes", "paper-sushi-boxes"}:
+        # 停产的，和确认表里没有的，都不建模。
+        if slug in {"window-cake-boxes", "mini-rectangular-paper-boxes", "paper-sushi-boxes",
+                    "crown-baking-cups", "rectangular-paper-liners", "retail-packed-cupcake-liners"}:
             groups.pop(p["title"]["zh"], None)
             continue
         source=groups.pop(p["title"]["zh"])

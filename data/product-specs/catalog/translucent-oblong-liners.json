@@ -6,7 +6,7 @@
   },
   "category": "cupcake-liners",
   "categoryName": "蛋糕纸托",
-  "published": false,
+  "published": true,
   "family": "pleated",
   "familyName": "带褶蛋糕纸托",
   "source": "data-import/confirmed-materials-2026-12.xlsx · 产品规格",
@@ -31,6 +31,7 @@
       },
       "row": 11,
       "modelLevel": "standard",
+      "modelReviewHold": "M61 065：只有两头有褶，两条长边平直。旧模型是整圈打褶，等重做后逐款确认。",
       "listedMm": {
         "baseLength": 70.0,
         "baseWidth": 35.0,

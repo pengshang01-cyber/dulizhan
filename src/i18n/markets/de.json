@@ -4520,13 +4520,13 @@
       "id": "products.lowHeight",
       "en": "Low edge height",
       "zh": "低边高度",
-      "text": "Niedrige Kantenhöhe"
+      "text": "Randhöhe (niedrigste Stelle)"
     },
     {
       "id": "products.highHeight",
       "en": "High edge height",
       "zh": "高边高度",
-      "text": "Hohe Kantenhöhe"
+      "text": "Randhöhe (höchste Stelle)"
     },
     {
       "id": "products.topWide",
@@ -6576,7 +6576,7 @@
     },
     {
       "en": "Dark brown",
-      "zh": "深棕",
+      "zh": "深棕色",
       "text": "Dunkelbraun"
     },
     {
@@ -12370,11 +12370,6 @@
       "text": "Material: Durchscheinendes Papier, 24 g/m²."
     },
     {
-      "en": "Base length: 100 mm.",
-      "zh": "底部长：100 mm。",
-      "text": "Bodenlänge: 100 mm."
-    },
-    {
       "en": "Colors include White, Orange, Dark brown.",
       "zh": "颜色可选白色、橙色、深棕色。",
       "text": "Farben · Weiß, Orange, Dunkelbraun."
@@ -14288,21 +14283,6 @@
       "text": "Durchscheinende Förmchen für Chiffon Cake — umgedreht, mit Blick auf den Boden"
     },
     {
-      "en": "Translucent Cupcake Liners — brown liner at an angle",
-      "zh": "半透明纸托，棕色纸托斜视",
-      "text": "Durchscheinende Muffinförmchen — braunes Förmchen, schräg von oben"
-    },
-    {
-      "en": "Translucent Cupcake Liners — brown liner from above",
-      "zh": "半透明纸托，棕色纸托俯视",
-      "text": "Durchscheinende Muffinförmchen — braunes Förmchen, von oben"
-    },
-    {
-      "en": "Translucent Cupcake Liners — brown liner upside down",
-      "zh": "半透明纸托，棕色纸托倒扣",
-      "text": "Durchscheinende Muffinförmchen — braunes Förmchen, umgedreht"
-    },
-    {
       "en": "Square Translucent Cake Liners — white square liner at an angle",
       "zh": "半透明正方杯，白色正方杯斜视",
       "text": "Quadratische durchscheinende Papierförmchen — weißes quadratisches Förmchen, schräg von oben"
@@ -14316,6 +14296,231 @@
       "en": "Square Translucent Cake Liners — upside down, showing the base",
       "zh": "半透明正方杯，倒扣看杯底",
       "text": "Quadratische durchscheinende Papierförmchen — umgedreht, mit Blick auf den Boden"
+    },
+    {
+      "en": "Crown Baking Cups",
+      "zh": "皇冠纸杯",
+      "text": "Kronenförmchen"
+    },
+    {
+      "en": "Four points rise above a dipped rim, so the finished cake looks as if it sits in a small crown. The points stand 25 mm higher than the dips, so size the box by the points.",
+      "zh": "皇冠纸杯的杯口有四个尖角，蛋糕放进去像戴了一顶小皇冠。尖角比凹处高 25 mm，选盒子时按尖角的高度留空间。",
+      "text": "Vier Spitzen ragen über den geschwungenen Rand, sodass der Kuchen wie in einer kleinen Krone sitzt. Die Spitzen sind 25 mm höher als die Vertiefungen. Wählen Sie die Schachtel nach der Höhe der Spitzen."
+    },
+    {
+      "en": "Base diameter 50 mm, opening 75 mm.",
+      "zh": "底径 50 mm，口径 75 mm。",
+      "text": "Bodendurchmesser 50 mm, Öffnung 75 mm."
+    },
+    {
+      "en": "The points are 55 mm high and the dips between them 30 mm.",
+      "zh": "尖角处高 55 mm，凹处高 30 mm。",
+      "text": "Die Spitzen sind 55 mm hoch, die Vertiefungen dazwischen 30 mm."
+    },
+    {
+      "en": "Colors include White, Natural kraft, Dark brown.",
+      "zh": "颜色可选白色、本色、深棕色。",
+      "text": "Farben · Weiß, Naturbraun, Dunkelbraun."
+    },
+    {
+      "en": "Crown Baking Cups — natural kraft cup at an angle, showing the four points",
+      "zh": "皇冠纸杯，本色纸杯斜视，四个尖角",
+      "text": "Kronenförmchen — naturbraunes Förmchen, schräg von oben, mit den vier Spitzen"
+    },
+    {
+      "en": "Crown Baking Cups — from above, with four points around a round base",
+      "zh": "皇冠纸杯，俯视，圆形杯底外有四个尖角",
+      "text": "Kronenförmchen — von oben, vier Spitzen um den runden Boden"
+    },
+    {
+      "en": "Crown Baking Cups — from the side, showing the dip between two points",
+      "zh": "皇冠纸杯，侧面，两个尖角之间的凹口",
+      "text": "Kronenförmchen — Seitenansicht mit der Vertiefung zwischen zwei Spitzen"
+    },
+    {
+      "en": "Crown Baking Cups — upside down, showing the pleated wall",
+      "zh": "皇冠纸杯，倒扣看杯壁的褶",
+      "text": "Kronenförmchen — umgedreht, mit Blick auf die gefaltete Wand"
+    },
+    {
+      "en": "Crown Baking Cups — white cup at an angle",
+      "zh": "皇冠纸杯，白色纸杯斜视",
+      "text": "Kronenförmchen — weißes Förmchen, schräg von oben"
+    },
+    {
+      "en": "Crown Baking Cups — dark brown cup at an angle",
+      "zh": "皇冠纸杯，深棕色纸杯斜视",
+      "text": "Kronenförmchen — dunkelbraunes Förmchen, schräg von oben"
+    },
+    {
+      "en": "50 × 75 × 55 mm",
+      "zh": "50 × 75 × 55 mm",
+      "text": "50 × 75 × 55 mm"
+    },
+    {
+      "en": "Crown Baking Cups | Junbeili",
+      "zh": "皇冠纸杯｜俊焙利",
+      "text": "Kronenförmchen | Junbeili"
+    },
+    {
+      "en": "Crown baking cups in 40 g/m² greaseproof paper: 50 mm base, 75 mm opening, four points 55 mm high. White, natural kraft or dark brown.",
+      "zh": "皇冠纸杯，40 g/m² 防油纸，底径 50 mm，口径 75 mm，四个尖角高 55 mm，有白色、本色和深棕色。",
+      "text": "Kronenförmchen aus fettdichtem Papier mit 40 g/m²: Boden 50 mm, Öffnung 75 mm, vier Spitzen 55 mm hoch. Weiß, Naturbraun oder Dunkelbraun."
+    },
+    {
+      "en": "Rectangular Paper Cake Liners",
+      "zh": "长方形纸托",
+      "text": "Rechteckige Papierförmchen"
+    },
+    {
+      "en": "Two straight long sides and pleated ends give this liner a round-cornered rectangular base for loaf cakes and small breads. Measure the base of the item first; if it will be boxed in the liner, check the inside height of the box too.",
+      "zh": "长方形纸托的两条长边平直，褶在两头，底部是圆角长方形，适合长条蛋糕和小面包。先量点心底部的长和宽；要连托装盒的，再量一下盒内高度。",
+      "text": "Zwei gerade Längsseiten und gefaltete Enden ergeben einen rechteckigen Boden mit runden Ecken für Kastenkuchen und kleine Brote. Messen Sie zuerst den Boden des Gebäcks. Wird es im Förmchen verpackt, prüfen Sie auch die Innenhöhe der Schachtel."
+    },
+    {
+      "en": "Paper weight: 40 g/m².",
+      "zh": "纸张克重：40 g/m²。",
+      "text": "Papiergewicht: 40 g/m²."
+    },
+    {
+      "en": "Base 165 × 75 mm, height 40 mm.",
+      "zh": "底部 165 × 75 mm，高 40 mm。",
+      "text": "Boden 165 × 75 mm, Höhe 40 mm."
+    },
+    {
+      "en": "Rectangular Paper Cake Liners — natural kraft liner at an angle",
+      "zh": "长方形纸托，本色纸托斜视",
+      "text": "Rechteckige Papierförmchen — naturbraunes Förmchen, schräg von oben"
+    },
+    {
+      "en": "Rectangular Paper Cake Liners — natural kraft liner from the side",
+      "zh": "长方形纸托，本色纸托侧面",
+      "text": "Rechteckige Papierförmchen — naturbraunes Förmchen, Seitenansicht"
+    },
+    {
+      "en": "Rectangular Paper Cake Liners — natural kraft liner from above",
+      "zh": "长方形纸托，本色纸托俯视",
+      "text": "Rechteckige Papierförmchen — naturbraunes Förmchen, von oben"
+    },
+    {
+      "en": "Rectangular Paper Cake Liners — upside down, showing the base",
+      "zh": "长方形纸托，倒扣看托底",
+      "text": "Rechteckige Papierförmchen — umgedreht, mit Blick auf den Boden"
+    },
+    {
+      "en": "Rectangular Paper Cake Liners — white liner at an angle",
+      "zh": "长方形纸托，白色纸托斜视",
+      "text": "Rechteckige Papierförmchen — weißes Förmchen, schräg von oben"
+    },
+    {
+      "en": "Rectangular Paper Cake Liners — dark brown liner at an angle",
+      "zh": "长方形纸托，深棕色纸托斜视",
+      "text": "Rechteckige Papierförmchen — dunkelbraunes Förmchen, schräg von oben"
+    },
+    {
+      "en": "165 × 75 mm",
+      "zh": "165 × 75 mm",
+      "text": "165 × 75 mm"
+    },
+    {
+      "en": "Rectangular Paper Cake Liners | Junbeili",
+      "zh": "长方形纸托｜俊焙利",
+      "text": "Rechteckige Papierförmchen | Junbeili"
+    },
+    {
+      "en": "Rectangular cake liners in 40 g/m² paper, 165 × 75 mm at the base and 40 mm high. White, natural kraft or dark brown, for loaf cakes and small breads.",
+      "zh": "长方形纸托，克重 40 g/m²，底部 165 × 75 mm，高 40 mm，有白色、本色和深棕色，适合长条蛋糕和小面包。",
+      "text": "Rechteckige Förmchen aus Papier mit 40 g/m², Boden 165 × 75 mm, Höhe 40 mm. Weiß, Naturbraun oder Dunkelbraun."
+    },
+    {
+      "en": "Base 100 × 50 mm, opening 117 × 65 mm, height 35 mm.",
+      "zh": "底部 100 × 50 mm，上口 117 × 65 mm，高 35 mm。",
+      "text": "Boden 100 × 50 mm, Öffnung 117 × 65 mm, Höhe 35 mm."
+    },
+    {
+      "en": "Translucent Cupcake Liners — dark brown liner at an angle",
+      "zh": "半透明纸托，深棕色纸托斜视",
+      "text": "Durchscheinende Muffinförmchen — dunkelbraunes Förmchen, schräg von oben"
+    },
+    {
+      "en": "Translucent Cupcake Liners — dark brown liner from above",
+      "zh": "半透明纸托，深棕色纸托俯视",
+      "text": "Durchscheinende Muffinförmchen — dunkelbraunes Förmchen, von oben"
+    },
+    {
+      "en": "Translucent Cupcake Liners — dark brown liner upside down",
+      "zh": "半透明纸托，深棕色纸托倒扣",
+      "text": "Durchscheinende Muffinförmchen — dunkelbraunes Förmchen, umgedreht"
+    },
+    {
+      "en": "Oblong Translucent Cake Liners",
+      "zh": "半透明磨堡杯",
+      "text": "Längliche durchscheinende Papierförmchen"
+    },
+    {
+      "en": "This small oblong liner has two flat long sides and pleats only at the ends, which suits bar-shaped cakes. The thin paper lets some of the cake color show through, so compare paper samples with the actual cake.",
+      "zh": "半透明磨堡杯是长圆形的小纸托，两条长边平直，褶只在两头，适合小条形的蛋糕。纸薄，会透出一点蛋糕的颜色，选纸色时拿实际蛋糕比一下。",
+      "text": "Das kleine längliche Förmchen hat zwei glatte Längsseiten und nur an den Enden Falten, passend für Kuchen in Riegelform. Durch das dünne Papier scheint die Kuchenfarbe etwas durch. Vergleichen Sie Papiermuster mit dem echten Kuchen."
+    },
+    {
+      "en": "Base 70 × 35 mm, height 25 mm.",
+      "zh": "底部 70 × 35 mm，高 25 mm。",
+      "text": "Boden 70 × 35 mm, Höhe 25 mm."
+    },
+    {
+      "en": "Colors include White, Yellow, Dark brown.",
+      "zh": "颜色可选白色、黄色、深棕色。",
+      "text": "Farben · Weiß, Gelb, Dunkelbraun."
+    },
+    {
+      "en": "Oblong Translucent Cake Liners — yellow liner at an angle",
+      "zh": "半透明磨堡杯，黄色纸托斜视",
+      "text": "Längliche durchscheinende Papierförmchen — gelbes Förmchen, schräg von oben"
+    },
+    {
+      "en": "Oblong Translucent Cake Liners — yellow liner from above",
+      "zh": "半透明磨堡杯，黄色纸托俯视",
+      "text": "Längliche durchscheinende Papierförmchen — gelbes Förmchen, von oben"
+    },
+    {
+      "en": "Oblong Translucent Cake Liners — upside down, showing the base",
+      "zh": "半透明磨堡杯，倒扣看杯底",
+      "text": "Längliche durchscheinende Papierförmchen — umgedreht, mit Blick auf den Boden"
+    },
+    {
+      "en": "Oblong Translucent Cake Liners — white liner at an angle",
+      "zh": "半透明磨堡杯，白色纸托斜视",
+      "text": "Längliche durchscheinende Papierförmchen — weißes Förmchen, schräg von oben"
+    },
+    {
+      "en": "Oblong Translucent Cake Liners — dark brown liner at an angle",
+      "zh": "半透明磨堡杯，深棕色纸托斜视",
+      "text": "Längliche durchscheinende Papierförmchen — dunkelbraunes Förmchen, schräg von oben"
+    },
+    {
+      "en": "70 × 35 mm",
+      "zh": "70 × 35 mm",
+      "text": "70 × 35 mm"
+    },
+    {
+      "en": "50 packs",
+      "zh": "50 条",
+      "text": "50 Packungen"
+    },
+    {
+      "en": "Oblong Translucent Cake Liners | Junbeili",
+      "zh": "半透明磨堡杯｜俊焙利",
+      "text": "Längliche durchscheinende Papierförmchen | Junbeili"
+    },
+    {
+      "en": "Oblong cake liners in 24 g/m² translucent paper, 70 × 35 mm at the base and 25 mm high. White, yellow or dark brown; customization available.",
+      "zh": "半透明磨堡杯，24 g/m² 半透明纸，底部 70 × 35 mm，高 25 mm，有白色、黄色和深棕色，可定制。",
+      "text": "Längliche Förmchen aus durchscheinendem Papier mit 24 g/m², Boden 70 × 35 mm, Höhe 25 mm. Weiß, Gelb oder Dunkelbraun; Anpassung möglich."
+    },
+    {
+      "en": "Base 45 × 45 mm or 60 × 60 mm, 25–30 mm high. The paper is soft, so the opening has no fixed size.",
+      "zh": "底部 45 × 45 mm 或 60 × 60 mm，高 25–30 mm。纸软，开口大小不固定。",
+      "text": "Boden 45 × 45 mm oder 60 × 60 mm, Höhe 25–30 mm. Das Papier ist weich, die Öffnung hat daher kein festes Maß."
     }
   ]
 }
