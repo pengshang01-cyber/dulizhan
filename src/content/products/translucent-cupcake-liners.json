@@ -33,22 +33,22 @@
     {
       "image": "../../assets/images/products/translucent-cupcake-liners-m78-01.webp",
       "alt": {
-        "en": "Translucent Cupcake Liners — brown liner at an angle",
-        "zh": "半透明纸托，棕色纸托斜视"
+        "en": "Translucent Cupcake Liners — dark brown liner at an angle",
+        "zh": "半透明纸托，深棕色纸托斜视"
       }
     },
     {
       "image": "../../assets/images/products/translucent-cupcake-liners-m78-02.webp",
       "alt": {
-        "en": "Translucent Cupcake Liners — brown liner from above",
-        "zh": "半透明纸托，棕色纸托俯视"
+        "en": "Translucent Cupcake Liners — dark brown liner from above",
+        "zh": "半透明纸托，深棕色纸托俯视"
       }
     },
     {
       "image": "../../assets/images/products/translucent-cupcake-liners-m78-03.webp",
       "alt": {
-        "en": "Translucent Cupcake Liners — brown liner upside down",
-        "zh": "半透明纸托，棕色纸托倒扣"
+        "en": "Translucent Cupcake Liners — dark brown liner upside down",
+        "zh": "半透明纸托，深棕色纸托倒扣"
       }
     }
   ],
@@ -92,6 +92,13 @@
         { "cartonLoading": { "en": "100 packs", "zh": "100 条" } }
       ],
       "hasLid": false,
+      "paperWeight": "24 / 31 / 40"
+    },
+    {
+      "name": { "en": "10 cm blank", "zh": "10 cm 展开规格" },
+      "baseDiameterMm": 40,
+      "heightMm": 30,
+      "shape": "round",
       "paperWeight": "24 / 31 / 40"
     },
     {

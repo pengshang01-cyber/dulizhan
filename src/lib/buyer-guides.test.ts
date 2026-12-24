@@ -83,7 +83,7 @@ describe("buyer guidance", () => {
       const lines = article
         .split("\n")
         .filter((s) => /^\| \d+(?:\.\d+)? \/ /.test(s));
-      expect(lines).toHaveLength(17);
+      expect(lines).toHaveLength(18);
       for (const line of lines)
         for (const pair of line.split("|").slice(1, 4)) {
           const [mm, inches] = pair.split("/").map(Number);

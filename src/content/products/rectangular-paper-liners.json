@@ -1,0 +1,123 @@
+{
+  "sku": "TODO_SKU_RECTANGULAR_PAPER_LINERS",
+  "slug": "rectangular-paper-liners",
+  "category": "cupcake-liners.json",
+  "title": {
+    "en": "Rectangular Paper Cake Liners",
+    "zh": "长方形纸托"
+  },
+  "summary": {
+    "en": "Two straight long sides and pleated ends give this liner a round-cornered rectangular base for loaf cakes and small breads. Measure the base of the item first; if it will be boxed in the liner, check the inside height of the box too.",
+    "zh": "长方形纸托的两条长边平直，褶在两头，底部是圆角长方形，适合长条蛋糕和小面包。先量点心底部的长和宽；要连托装盒的，再量一下盒内高度。"
+  },
+  "buyerPoints": [
+    {
+      "en": "Material: Greaseproof paper, no film coating, 40 g/m².",
+      "zh": "材料：防油纸，不带淋膜，40 g/m²。"
+    },
+    {
+      "en": "Base 165 × 75 mm, height 40 mm.",
+      "zh": "底部 165 × 75 mm，高 40 mm。"
+    },
+    {
+      "en": "Colors include White, Natural kraft, Dark brown.",
+      "zh": "颜色可选白色、本色、深棕色。"
+    },
+    {
+      "en": "Custom printing is available. Send your design or logo when requesting a quote.",
+      "zh": "可以定制印刷图案，询价时请附上图稿或 Logo。"
+    }
+  ],
+  "images": [
+    {
+      "image": "../../assets/images/products/rectangular-paper-liners-m79-01.webp",
+      "alt": {
+        "en": "Rectangular Paper Cake Liners — natural kraft liner at an angle",
+        "zh": "长方形纸托，本色纸托斜视"
+      }
+    },
+    {
+      "image": "../../assets/images/products/rectangular-paper-liners-m79-02.webp",
+      "alt": {
+        "en": "Rectangular Paper Cake Liners — natural kraft liner from the side",
+        "zh": "长方形纸托，本色纸托侧面"
+      }
+    },
+    {
+      "image": "../../assets/images/products/rectangular-paper-liners-m79-03.webp",
+      "alt": {
+        "en": "Rectangular Paper Cake Liners — natural kraft liner from above",
+        "zh": "长方形纸托，本色纸托俯视"
+      }
+    },
+    {
+      "image": "../../assets/images/products/rectangular-paper-liners-m79-04.webp",
+      "alt": {
+        "en": "Rectangular Paper Cake Liners — upside down, showing the base",
+        "zh": "长方形纸托，倒扣看托底"
+      }
+    },
+    {
+      "image": "../../assets/images/products/rectangular-paper-liners-m79-05.webp",
+      "alt": {
+        "en": "Rectangular Paper Cake Liners — white liner at an angle",
+        "zh": "长方形纸托，白色纸托斜视"
+      }
+    },
+    {
+      "image": "../../assets/images/products/rectangular-paper-liners-m79-06.webp",
+      "alt": {
+        "en": "Rectangular Paper Cake Liners — dark brown liner at an angle",
+        "zh": "长方形纸托，深棕色纸托斜视"
+      }
+    }
+  ],
+  "material": {
+    "en": "Greaseproof paper, no film coating",
+    "zh": "防油纸，不带淋膜"
+  },
+  "gsm": 40,
+  "sizes": [
+    {
+      "name": {
+        "en": "165 × 75 mm",
+        "zh": "165 × 75 mm"
+      },
+      "shape": "rectangular",
+      "baseLengthMm": 165,
+      "baseWidthMm": 75,
+      "heightMm": 40,
+      "hasLid": false
+    }
+  ],
+  "colors": [
+    {
+      "en": "White",
+      "zh": "白色",
+      "swatch": "#ffffff"
+    },
+    {
+      "en": "Natural kraft",
+      "zh": "本色",
+      "swatch": "#be9b70"
+    },
+    {
+      "en": "Dark brown",
+      "zh": "深棕色",
+      "swatch": "#4b352d"
+    }
+  ],
+  "patterns": [],
+  "customizable": true,
+  "seoTitle": {
+    "en": "Rectangular Paper Cake Liners | Junbeili",
+    "zh": "长方形纸托｜俊焙利"
+  },
+  "seoDescription": {
+    "en": "Rectangular cake liners in 40 g/m² greaseproof paper: base 165 × 75 mm, height 40 mm. White, natural kraft or dark brown, for loaf cakes and small breads.",
+    "zh": "长方形纸托，40 g/m² 防油纸，底部 165 × 75 mm，高 40 mm，有白色、本色和深棕色，适合长条蛋糕和小面包。"
+  },
+  "featured": false,
+  "order": 81,
+  "photoFirst": true
+}

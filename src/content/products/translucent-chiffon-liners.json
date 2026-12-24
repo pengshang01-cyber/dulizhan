@@ -13,8 +13,8 @@
       "zh": "材料：半透明纸，24 g/m²。"
     },
     {
-      "en": "Base length: 100 mm.",
-      "zh": "底部长：100 mm。"
+      "en": "Base 100 × 50 mm, opening 117 × 65 mm, height 35 mm.",
+      "zh": "底部 100 × 50 mm，上口 117 × 65 mm，高 35 mm。"
     },
     {
       "en": "Colors include White, Orange, Dark brown.",
@@ -70,6 +70,8 @@
       "shape": "rectangular",
       "baseLengthMm": 100,
       "baseWidthMm": 50,
+      "topLengthMm": 117,
+      "topWidthMm": 65,
       "heightMm": 35,
       "material": { "en": "Translucent paper", "zh": "半透明纸" },
       "packages": [

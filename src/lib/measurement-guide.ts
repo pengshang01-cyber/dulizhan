@@ -70,7 +70,7 @@ export function diagramKind({
   if (slug === "octagonal-paper-bowls") return "polygon";
   if (slug === "round-paper-bowls") return "bowl";
   if (group === "cake-boxes") return "box";
-  if (/tulip|flame|flower-shaped|lotus/.test(slug)) return "petal";
+  if (/tulip|flame|flower-shaped|lotus|crown/.test(slug)) return "petal";
   if (s?.shape === "rectangular" || s?.baseLengthMm || s?.length)
     return slug.includes("square") ? "square" : "rectangle";
   if (group === "cupcake-liners") return "liner";
@@ -114,6 +114,8 @@ function flatDiameter(s: Size) {
   const m = /(\d+(?:\.\d+)?)\s*(cm|厘米|mm|毫米)/.exec(text);
   if (m) return value(Number(m[1]), /cm|厘米/.test(m[2]!) ? "cm" : "mm");
 }
+// 只有这两款分开确认了凹处和尖角的高度，其他款没分清就不写数。
+const splitHeights = new Set(["tulip-baking-cups", "crown-baking-cups"]);
 // 量过外沿的产品把数字另列，不能把外径当成内径，也不减去估计的卷边。
 export const measuredOutside = (slug: string, s: Size) =>
   slug === "paper-sushi-boxes" ||
@@ -148,10 +150,8 @@ export function dimensionsFor(
     width: lid ? (value(s.baseWidthMm) ?? width) : width,
     height: value(s.heightMm),
     flat: flatDiameter(s),
-    // 只有郁金香纸杯分开确认了两边的高度。
-    lowHeight: slug === "tulip-baking-cups" ? value(s.lowHeightMm) : undefined,
-    highHeight:
-      slug === "tulip-baking-cups" ? value(s.highHeightMm) : undefined,
+    lowHeight: splitHeights.has(slug) ? value(s.lowHeightMm) : undefined,
+    highHeight: splitHeights.has(slug) ? value(s.highHeightMm) : undefined,
     span: value(s.baseWidthMm),
   };
 }

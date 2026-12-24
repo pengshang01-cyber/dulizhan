@@ -13,8 +13,8 @@
       "zh": "半透明纸，24 / 31 / 40 g/m² 可选。"
     },
     {
-      "en": "Height: 25–30 mm.",
-      "zh": "成形高度：25–30 mm。"
+      "en": "Base 45 × 45 mm or 60 × 60 mm, 25–30 mm high. The paper is soft, so the opening has no fixed size.",
+      "zh": "底部 45 × 45 mm 或 60 × 60 mm，高 25–30 mm。纸软，开口大小不固定。"
     },
     {
       "en": "Customization is available. Include your size and design requirements when requesting a quote.",
@@ -51,19 +51,15 @@
       "name": { "en": "45×45×25 mm", "zh": "45×45×25 mm" },
       "heightMm": 25,
       "shape": "rectangular",
-      "length": 45,
-      "width": 45,
-      "lengthUnit": "mm",
-      "widthUnit": "mm"
+      "baseLengthMm": 45,
+      "baseWidthMm": 45
     },
     {
       "name": { "en": "60×60×30 mm", "zh": "60×60×30 mm" },
       "heightMm": 30,
       "shape": "rectangular",
-      "length": 60,
-      "width": 60,
-      "lengthUnit": "mm",
-      "widthUnit": "mm"
+      "baseLengthMm": 60,
+      "baseWidthMm": 60
     }
   ],
   "colors": [],

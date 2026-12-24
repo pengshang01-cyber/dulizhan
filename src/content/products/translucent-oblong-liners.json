@@ -2,49 +2,138 @@
   "sku": "TODO_SKU_TRANSLUCENT_OBLONG_LINERS",
   "slug": "translucent-oblong-liners",
   "category": "cupcake-liners.json",
-  "title": { "en": "Oblong Translucent Cake Liners", "zh": "半透明磨堡杯" },
-  "summary": {
-    "en": "Oblong Translucent Cake Liners made from translucent paper.",
-    "zh": "半透明磨堡杯，材质为 半透明纸。"
+  "title": {
+    "en": "Oblong Translucent Cake Liners",
+    "zh": "半透明磨堡杯"
   },
-  "images": [
+  "summary": {
+    "en": "This small oblong liner has two flat long sides and pleats only at the ends, which suits bar-shaped cakes. The thin paper lets some of the cake color show through, so compare paper samples with the actual cake.",
+    "zh": "半透明磨堡杯是长圆形的小纸托，两条长边平直，褶只在两头，适合小条形的蛋糕。纸薄，会透出一点蛋糕的颜色，选纸色时拿实际蛋糕比一下。"
+  },
+  "buyerPoints": [
     {
-      "image": "../../assets/images/categories/standard-cupcake-liners-placeholder.png"
+      "en": "Material: Translucent paper, 24 g/m².",
+      "zh": "材料：半透明纸，24 g/m²。"
+    },
+    {
+      "en": "Base 70 × 35 mm, height 25 mm.",
+      "zh": "底部 70 × 35 mm，高 25 mm。"
+    },
+    {
+      "en": "Colors include White, Yellow, Dark brown.",
+      "zh": "颜色可选白色、黄色、深棕色。"
+    },
+    {
+      "en": "Customization is available. Include your size and design requirements when requesting a quote.",
+      "zh": "可定制。询价时请写明所需规格和设计要求。"
     }
   ],
-  "material": { "en": "Translucent paper", "zh": "半透明纸" },
+  "images": [
+    {
+      "image": "../../assets/images/products/translucent-oblong-liners-m79-01.webp",
+      "alt": {
+        "en": "Oblong Translucent Cake Liners — yellow liner at an angle",
+        "zh": "半透明磨堡杯，黄色纸托斜视"
+      }
+    },
+    {
+      "image": "../../assets/images/products/translucent-oblong-liners-m79-02.webp",
+      "alt": {
+        "en": "Oblong Translucent Cake Liners — yellow liner from above",
+        "zh": "半透明磨堡杯，黄色纸托俯视"
+      }
+    },
+    {
+      "image": "../../assets/images/products/translucent-oblong-liners-m79-03.webp",
+      "alt": {
+        "en": "Oblong Translucent Cake Liners — upside down, showing the base",
+        "zh": "半透明磨堡杯，倒扣看杯底"
+      }
+    },
+    {
+      "image": "../../assets/images/products/translucent-oblong-liners-m79-04.webp",
+      "alt": {
+        "en": "Oblong Translucent Cake Liners — white liner at an angle",
+        "zh": "半透明磨堡杯，白色纸托斜视"
+      }
+    },
+    {
+      "image": "../../assets/images/products/translucent-oblong-liners-m79-05.webp",
+      "alt": {
+        "en": "Oblong Translucent Cake Liners — dark brown liner at an angle",
+        "zh": "半透明磨堡杯，深棕色纸托斜视"
+      }
+    }
+  ],
+  "material": {
+    "en": "Translucent paper",
+    "zh": "半透明纸"
+  },
   "gsm": 24,
   "sizes": [
     {
-      "name": { "en": "70 × 35 mm", "zh": "70 × 35 mm" },
+      "name": {
+        "en": "70 × 35 mm",
+        "zh": "70 × 35 mm"
+      },
       "heightMm": 25,
       "shape": "rectangular",
       "baseLengthMm": 70,
       "baseWidthMm": 35,
-      "material": { "en": "Translucent paper", "zh": "半透明纸" },
+      "material": {
+        "en": "Translucent paper",
+        "zh": "半透明纸"
+      },
       "packages": [
         {
           "packaging": {
             "en": "1000 pcs / shrink wrap",
             "zh": "1000 只 / 收缩膜"
           },
-          "cartonLoading": { "en": "20 packs", "zh": "20 条" }
+          "cartonLoading": {
+            "en": "20 packs",
+            "zh": "20 条"
+          }
         },
-        { "cartonLoading": { "en": "50 packs", "zh": "50 条" } }
+        {
+          "cartonLoading": {
+            "en": "50 packs",
+            "zh": "50 条"
+          }
+        }
       ],
       "hasLid": false,
       "paperWeight": 24
     }
   ],
-  "colors": [],
+  "colors": [
+    {
+      "en": "White",
+      "zh": "白色",
+      "swatch": "#ffffff"
+    },
+    {
+      "en": "Yellow",
+      "zh": "黄色",
+      "swatch": "#d9b631"
+    },
+    {
+      "en": "Dark brown",
+      "zh": "深棕色",
+      "swatch": "#4b352d"
+    }
+  ],
   "patterns": [],
   "customizable": true,
-  "seoTitle": { "en": "Oblong Translucent Cake Liners", "zh": "半透明磨堡杯" },
-  "seoDescription": {
-    "en": "Oblong Translucent Cake Liners made from translucent paper.",
-    "zh": "半透明磨堡杯，材质为 半透明纸。"
+  "seoTitle": {
+    "en": "Oblong Translucent Cake Liners | Junbeili",
+    "zh": "半透明磨堡杯｜俊焙利"
   },
-  "draft": true,
+  "seoDescription": {
+    "en": "Oblong cake liners in 24 g/m² translucent paper, 70 × 35 mm at the base and 25 mm high. White, yellow or dark brown; customization available.",
+    "zh": "半透明磨堡杯，24 g/m² 半透明纸，底部 70 × 35 mm，高 25 mm，有白色、黄色和深棕色，可定制。"
+  },
   "featured": false,
-  "order": 12
+  "order": 12,
+  "photoFirst": true
 }

@@ -231,6 +231,48 @@ describe("按产品量尺寸", () => {
       highHeight: "约 95 mm",
     });
   });
+  it("皇冠纸杯分开列尖角和凹处的高度，用工厂确认的数，不写“约”", () => {
+    const p = productSpecifications(pick("crown-baking-cups"), site, "zh");
+    expect(p.guide?.kind).toBe("petal");
+    expect(p.sizes[0]).toMatchObject({
+      base: "50 mm",
+      top: "75 mm",
+      lowHeight: "30 mm",
+      highHeight: "55 mm",
+    });
+  });
+  it("长圆底和方底的薄纸托按杯底标长宽，软纸的开口没有固定尺寸就不写数", () => {
+    expect(
+      guideRows(pick("translucent-chiffon-liners"), "zh").rows[0],
+    ).toMatchObject({
+      baseLength: "100 mm",
+      baseWidth: "50 mm",
+      topLength: "117 mm",
+      topWidth: "65 mm",
+      height: "35 mm",
+    });
+    for (const [slug, baseLength, baseWidth, height] of [
+      ["translucent-oblong-liners", "70 mm", "35 mm", "25 mm"],
+      ["translucent-square-liners", "45 mm", "45 mm", "25 mm"],
+      ["rectangular-paper-liners", "165 mm", "75 mm", "40 mm"],
+    ] as const)
+      expect(guideRows(pick(slug), "zh").rows[0], slug).toEqual({
+        baseLength,
+        baseWidth,
+        topLength: "请询价",
+        topWidth: "请询价",
+        height,
+      });
+  });
+  it("半透明纸托按展开大小排，10 厘米款底径 40、高 30 毫米", () => {
+    const { rows } = guideRows(pick("translucent-cupcake-liners"), "zh");
+    expect(rows).toHaveLength(9);
+    expect(rows[3]).toEqual({
+      flat: "10 厘米",
+      base: "40 mm",
+      height: "30 mm",
+    });
+  });
   it("九种语言逐行核对纸张尺寸、量法、列名和规格总数", () => {
     for (const product of products) {
       const expected = guideRows(product, "en");

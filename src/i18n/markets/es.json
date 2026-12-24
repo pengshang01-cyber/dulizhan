@@ -6576,7 +6576,7 @@
     },
     {
       "en": "Dark brown",
-      "zh": "深棕",
+      "zh": "深棕色",
       "text": "Marrón oscuro"
     },
     {
@@ -12370,11 +12370,6 @@
       "text": "Material: Papel translúcido, 24 g/m²."
     },
     {
-      "en": "Base length: 100 mm.",
-      "zh": "底部长：100 mm。",
-      "text": "Longitud de la base: 100 mm."
-    },
-    {
       "en": "Colors include White, Orange, Dark brown.",
       "zh": "颜色可选白色、橙色、深棕色。",
       "text": "Colores · Blanco, Naranja, Marrón oscuro."
@@ -14178,11 +14173,6 @@
       "text": "Cada tamaño lleva su propia tapa transparente. Las tapas de tamaños distintos no son intercambiables."
     },
     {
-      "en": "Please ask us for the base size, height and paper details.",
-      "zh": "底部尺寸、高度和纸张资料请询价。",
-      "text": "Consúltenos las medidas de la base, la altura y los datos del papel."
-    },
-    {
       "en": "Paper Sushi Boxes — kraft-colored rolled-rim tray without the lid",
       "zh": "寿司盒，本色卷边长方托，不带盖",
       "text": "Cajas de papel para sushi — bandeja color kraft con borde enrollado, sin tapa"
@@ -14288,21 +14278,6 @@
       "text": "Cápsulas translúcidas para pastel chiffon — boca abajo, con la base a la vista"
     },
     {
-      "en": "Translucent Cupcake Liners — brown liner at an angle",
-      "zh": "半透明纸托，棕色纸托斜视",
-      "text": "Cápsulas translúcidas para cupcakes — cápsula marrón, en ángulo"
-    },
-    {
-      "en": "Translucent Cupcake Liners — brown liner from above",
-      "zh": "半透明纸托，棕色纸托俯视",
-      "text": "Cápsulas translúcidas para cupcakes — cápsula marrón, vista desde arriba"
-    },
-    {
-      "en": "Translucent Cupcake Liners — brown liner upside down",
-      "zh": "半透明纸托，棕色纸托倒扣",
-      "text": "Cápsulas translúcidas para cupcakes — cápsula marrón, boca abajo"
-    },
-    {
       "en": "Square Translucent Cake Liners — white square liner at an angle",
       "zh": "半透明正方杯，白色正方杯斜视",
       "text": "Cápsulas cuadradas translúcidas — cápsula cuadrada blanca, en ángulo"
@@ -14316,6 +14291,266 @@
       "en": "Square Translucent Cake Liners — upside down, showing the base",
       "zh": "半透明正方杯，倒扣看杯底",
       "text": "Cápsulas cuadradas translúcidas — boca abajo, con la base a la vista"
+    },
+    {
+      "en": "Crown Baking Cups",
+      "zh": "皇冠纸杯",
+      "text": "Moldes corona"
+    },
+    {
+      "en": "Four points rise above a dipped rim, so the finished cake looks as if it sits in a small crown. The points stand 25 mm higher than the dips, so size the box by the points.",
+      "zh": "皇冠纸杯的杯口有四个尖角，蛋糕放进去像戴了一顶小皇冠。尖角比凹处高 25 mm，选盒子时按尖角的高度留空间。",
+      "text": "Cuatro puntas sobresalen del borde curvo y el pastel parece llevar una pequeña corona. Las puntas quedan 25 mm por encima de las curvas; elija la caja según la altura de las puntas."
+    },
+    {
+      "en": "Base diameter 50 mm, opening 75 mm.",
+      "zh": "底径 50 mm，口径 75 mm。",
+      "text": "Diámetro de la base 50 mm, boca 75 mm."
+    },
+    {
+      "en": "The points are 55 mm high and the dips between them 30 mm.",
+      "zh": "尖角处高 55 mm，凹处高 30 mm。",
+      "text": "Las puntas miden 55 mm de alto y las curvas entre ellas, 30 mm."
+    },
+    {
+      "en": "Colors include White, Natural kraft, Dark brown.",
+      "zh": "颜色可选白色、本色、深棕色。",
+      "text": "Colores · Blanco, Kraft natural, Marrón oscuro."
+    },
+    {
+      "en": "Custom printing is available. Send your design or logo when requesting a quote.",
+      "zh": "可以定制印刷图案，询价时请附上图稿或 Logo。",
+      "text": "Se puede imprimir con su diseño. Envíe su arte o logotipo al solicitar la cotización."
+    },
+    {
+      "en": "Crown Baking Cups — natural kraft cup at an angle, showing the four points",
+      "zh": "皇冠纸杯，本色纸杯斜视，四个尖角",
+      "text": "Moldes corona — molde kraft natural en ángulo, con las cuatro puntas a la vista"
+    },
+    {
+      "en": "Crown Baking Cups — from above, with four points around a round base",
+      "zh": "皇冠纸杯，俯视，圆形杯底外有四个尖角",
+      "text": "Moldes corona — vista desde arriba, con cuatro puntas alrededor de la base redonda"
+    },
+    {
+      "en": "Crown Baking Cups — from the side, showing the dip between two points",
+      "zh": "皇冠纸杯，侧面，两个尖角之间的凹口",
+      "text": "Moldes corona — vista lateral, con la curva entre dos puntas"
+    },
+    {
+      "en": "Crown Baking Cups — upside down, showing the pleated wall",
+      "zh": "皇冠纸杯，倒扣看杯壁的褶",
+      "text": "Moldes corona — boca abajo, con la pared plisada a la vista"
+    },
+    {
+      "en": "Crown Baking Cups — white cup at an angle",
+      "zh": "皇冠纸杯，白色纸杯斜视",
+      "text": "Moldes corona — molde blanco, en ángulo"
+    },
+    {
+      "en": "Crown Baking Cups — dark brown cup at an angle",
+      "zh": "皇冠纸杯，深棕色纸杯斜视",
+      "text": "Moldes corona — molde marrón oscuro, en ángulo"
+    },
+    {
+      "en": "50 × 75 × 55 mm",
+      "zh": "50 × 75 × 55 mm",
+      "text": "50 × 75 × 55 mm"
+    },
+    {
+      "en": "Crown Baking Cups | Junbeili",
+      "zh": "皇冠纸杯｜俊焙利",
+      "text": "Moldes corona | Junbeili"
+    },
+    {
+      "en": "Crown baking cups in 40 g/m² greaseproof paper: 50 mm base, 75 mm opening, four points 55 mm high. White, natural kraft or dark brown.",
+      "zh": "皇冠纸杯，40 g/m² 防油纸，底径 50 mm，口径 75 mm，四个尖角高 55 mm，有白色、本色和深棕色。",
+      "text": "Moldes corona de papel antigrasa de 40 g/m²: base de 50 mm, boca de 75 mm y cuatro puntas de 55 mm. En blanco, kraft natural o marrón oscuro."
+    },
+    {
+      "en": "Custom printing is available on the outside of the cup.",
+      "zh": "杯子外壁可以定制印刷。",
+      "text": "Se puede personalizar la impresión en el exterior del molde."
+    },
+    {
+      "en": "These foil-laminated liners cannot be custom printed.",
+      "zh": "这款铝箔复合纸托不能定制印刷。",
+      "text": "Estas cápsulas laminadas con aluminio no admiten impresión personalizada."
+    },
+    {
+      "en": "Custom printing is available on the outside of the liner.",
+      "zh": "纸托外壁可以定制印刷。",
+      "text": "Se puede personalizar la impresión en el exterior de la cápsula."
+    },
+    {
+      "en": "The tray and the lid can be ordered separately.",
+      "zh": "托和盖可以分开订购。",
+      "text": "La bandeja y la tapa se pueden pedir por separado."
+    },
+    {
+      "en": "Paper weight: 280 g/m².",
+      "zh": "纸张克重：280 g/m²。",
+      "text": "Gramaje del papel: 280 g/m²."
+    },
+    {
+      "en": "Please ask us for the base size and height.",
+      "zh": "底部尺寸和高度请询价。",
+      "text": "Consúltenos las medidas de la base y la altura."
+    },
+    {
+      "en": "The blue flowers on the 11 cm liner are printed on the outside of white paper. We can print your design or logo there.",
+      "zh": "展开 11 厘米的白底蓝花款，蓝花印在白纸外侧，也可以印您的图案或 Logo。",
+      "text": "En la cápsula de 11 cm, las flores azules van impresas por fuera, sobre papel blanco. Ahí también podemos imprimir su diseño o logotipo."
+    },
+    {
+      "en": "Rectangular Paper Cake Liners",
+      "zh": "长方形纸托",
+      "text": "Cápsulas rectangulares de papel"
+    },
+    {
+      "en": "Two straight long sides and pleated ends give this liner a round-cornered rectangular base for loaf cakes and small breads. Measure the base of the item first; if it will be boxed in the liner, check the inside height of the box too.",
+      "zh": "长方形纸托的两条长边平直，褶在两头，底部是圆角长方形，适合长条蛋糕和小面包。先量点心底部的长和宽；要连托装盒的，再量一下盒内高度。",
+      "text": "Dos lados largos rectos y extremos plisados forman una base rectangular de esquinas redondeadas para pasteles alargados y panes pequeños. Mida primero la base del producto; si irá en caja con la cápsula, compruebe también la altura interior."
+    },
+    {
+      "en": "Base 165 × 75 mm, height 40 mm.",
+      "zh": "底部 165 × 75 mm，高 40 mm。",
+      "text": "Base 165 × 75 mm, altura 40 mm."
+    },
+    {
+      "en": "Rectangular Paper Cake Liners — natural kraft liner at an angle",
+      "zh": "长方形纸托，本色纸托斜视",
+      "text": "Cápsulas rectangulares de papel — cápsula kraft natural, en ángulo"
+    },
+    {
+      "en": "Rectangular Paper Cake Liners — natural kraft liner from the side",
+      "zh": "长方形纸托，本色纸托侧面",
+      "text": "Cápsulas rectangulares de papel — cápsula kraft natural, vista lateral"
+    },
+    {
+      "en": "Rectangular Paper Cake Liners — natural kraft liner from above",
+      "zh": "长方形纸托，本色纸托俯视",
+      "text": "Cápsulas rectangulares de papel — cápsula kraft natural, vista desde arriba"
+    },
+    {
+      "en": "Rectangular Paper Cake Liners — upside down, showing the base",
+      "zh": "长方形纸托，倒扣看托底",
+      "text": "Cápsulas rectangulares de papel — boca abajo, con la base a la vista"
+    },
+    {
+      "en": "Rectangular Paper Cake Liners — white liner at an angle",
+      "zh": "长方形纸托，白色纸托斜视",
+      "text": "Cápsulas rectangulares de papel — cápsula blanca, en ángulo"
+    },
+    {
+      "en": "Rectangular Paper Cake Liners — dark brown liner at an angle",
+      "zh": "长方形纸托，深棕色纸托斜视",
+      "text": "Cápsulas rectangulares de papel — cápsula marrón oscuro, en ángulo"
+    },
+    {
+      "en": "165 × 75 mm",
+      "zh": "165 × 75 mm",
+      "text": "165 × 75 mm"
+    },
+    {
+      "en": "Rectangular Paper Cake Liners | Junbeili",
+      "zh": "长方形纸托｜俊焙利",
+      "text": "Cápsulas rectangulares de papel | Junbeili"
+    },
+    {
+      "en": "Rectangular cake liners in 40 g/m² greaseproof paper: base 165 × 75 mm, height 40 mm. White, natural kraft or dark brown, for loaf cakes and small breads.",
+      "zh": "长方形纸托，40 g/m² 防油纸，底部 165 × 75 mm，高 40 mm，有白色、本色和深棕色，适合长条蛋糕和小面包。",
+      "text": "Cápsulas rectangulares de papel antigrasa de 40 g/m², base de 165 × 75 mm y 40 mm de alto. En blanco, kraft natural o marrón oscuro."
+    },
+    {
+      "en": "Base 45 × 45 mm or 60 × 60 mm, 25–30 mm high. The paper is soft, so the opening has no fixed size.",
+      "zh": "底部 45 × 45 mm 或 60 × 60 mm，高 25–30 mm。纸软，开口大小不固定。",
+      "text": "Base 45 × 45 mm o 60 × 60 mm, altura 25–30 mm. El papel es blando y la boca no tiene una medida fija."
+    },
+    {
+      "en": "Base 100 × 50 mm, opening 117 × 65 mm, height 35 mm.",
+      "zh": "底部 100 × 50 mm，上口 117 × 65 mm，高 35 mm。",
+      "text": "Base 100 × 50 mm, boca 117 × 65 mm, altura 35 mm."
+    },
+    {
+      "en": "Translucent Cupcake Liners — dark brown liner at an angle",
+      "zh": "半透明纸托，深棕色纸托斜视",
+      "text": "Cápsulas translúcidas para cupcakes — cápsula marrón oscuro, en ángulo"
+    },
+    {
+      "en": "Translucent Cupcake Liners — dark brown liner from above",
+      "zh": "半透明纸托，深棕色纸托俯视",
+      "text": "Cápsulas translúcidas para cupcakes — cápsula marrón oscuro, vista desde arriba"
+    },
+    {
+      "en": "Translucent Cupcake Liners — dark brown liner upside down",
+      "zh": "半透明纸托，深棕色纸托倒扣",
+      "text": "Cápsulas translúcidas para cupcakes — cápsula marrón oscuro, boca abajo"
+    },
+    {
+      "en": "Oblong Translucent Cake Liners",
+      "zh": "半透明磨堡杯",
+      "text": "Cápsulas alargadas translúcidas"
+    },
+    {
+      "en": "This small oblong liner has two flat long sides and pleats only at the ends, which suits bar-shaped cakes. The thin paper lets some of the cake color show through, so compare paper samples with the actual cake.",
+      "zh": "半透明磨堡杯是长圆形的小纸托，两条长边平直，褶只在两头，适合小条形的蛋糕。纸薄，会透出一点蛋糕的颜色，选纸色时拿实际蛋糕比一下。",
+      "text": "Esta pequeña cápsula alargada tiene dos lados largos lisos y pliegues solo en los extremos, adecuada para pasteles en barra. El papel fino deja ver algo del color del pastel; compare las muestras de papel con el pastel real."
+    },
+    {
+      "en": "Base 70 × 35 mm, height 25 mm.",
+      "zh": "底部 70 × 35 mm，高 25 mm。",
+      "text": "Base 70 × 35 mm, altura 25 mm."
+    },
+    {
+      "en": "Colors include White, Yellow, Dark brown.",
+      "zh": "颜色可选白色、黄色、深棕色。",
+      "text": "Colores · Blanco, Amarillo, Marrón oscuro."
+    },
+    {
+      "en": "Oblong Translucent Cake Liners — yellow liner at an angle",
+      "zh": "半透明磨堡杯，黄色纸托斜视",
+      "text": "Cápsulas alargadas translúcidas — cápsula amarilla, en ángulo"
+    },
+    {
+      "en": "Oblong Translucent Cake Liners — yellow liner from above",
+      "zh": "半透明磨堡杯，黄色纸托俯视",
+      "text": "Cápsulas alargadas translúcidas — cápsula amarilla, vista desde arriba"
+    },
+    {
+      "en": "Oblong Translucent Cake Liners — upside down, showing the base",
+      "zh": "半透明磨堡杯，倒扣看杯底",
+      "text": "Cápsulas alargadas translúcidas — boca abajo, con la base a la vista"
+    },
+    {
+      "en": "Oblong Translucent Cake Liners — white liner at an angle",
+      "zh": "半透明磨堡杯，白色纸托斜视",
+      "text": "Cápsulas alargadas translúcidas — cápsula blanca, en ángulo"
+    },
+    {
+      "en": "Oblong Translucent Cake Liners — dark brown liner at an angle",
+      "zh": "半透明磨堡杯，深棕色纸托斜视",
+      "text": "Cápsulas alargadas translúcidas — cápsula marrón oscuro, en ángulo"
+    },
+    {
+      "en": "70 × 35 mm",
+      "zh": "70 × 35 mm",
+      "text": "70 × 35 mm"
+    },
+    {
+      "en": "50 packs",
+      "zh": "50 条",
+      "text": "50 paquetes"
+    },
+    {
+      "en": "Oblong Translucent Cake Liners | Junbeili",
+      "zh": "半透明磨堡杯｜俊焙利",
+      "text": "Cápsulas alargadas translúcidas | Junbeili"
+    },
+    {
+      "en": "Oblong cake liners in 24 g/m² translucent paper, 70 × 35 mm at the base and 25 mm high. White, yellow or dark brown; customization available.",
+      "zh": "半透明磨堡杯，24 g/m² 半透明纸，底部 70 × 35 mm，高 25 mm，有白色、黄色和深棕色，可定制。",
+      "text": "Cápsulas alargadas de papel translúcido de 24 g/m², base de 70 × 35 mm y 25 mm de alto. En blanco, amarillo o marrón oscuro; se pueden personalizar."
     }
   ]
 }
