@@ -1,0 +1,175 @@
+{
+  "sku": "TODO_SKU_PAPER_SUSHI_BOXES",
+  "slug": "paper-sushi-boxes",
+  "category": "paper-bowls-trays.json",
+  "title": {
+    "en": "Paper Sushi Boxes (Barbecue Boxes)",
+    "zh": "寿司盒（烧烤纸盒）"
+  },
+  "summary": {
+    "en": "Also called barbecue boxes, these rectangular paper trays come in natural kraft color with a rolled rim, and each size takes its own clear lid. Choose a size from the length and width of one arranged serving, then check the height under the lid with a sample.",
+    "zh": "寿司盒也叫烧烤纸盒，是本色的长方形卷边纸托，每个规格配对应的透明盖。先按一份食物摆开后的长和宽选规格，再用样品核对盖内高度。"
+  },
+  "buyerPoints": [
+    {
+      "en": "Outer rim length: 140–255 mm.",
+      "zh": "外沿长：140–255 mm。"
+    },
+    {
+      "en": "The listed length and width are measured to the outside of the rolled rim, so the usable space inside is smaller.",
+      "zh": "表中的长和宽量到卷边最外沿，盒内可用的位置会小一些。"
+    },
+    {
+      "en": "Each size takes its own clear lid. Lids from different sizes are not interchangeable.",
+      "zh": "每个规格配对应的透明盖，不同规格的盖子不能混用。"
+    },
+    {
+      "en": "Colors include Natural kraft.",
+      "zh": "颜色可选本色。"
+    },
+    {
+      "en": "Please ask us for the base size, height and paper details.",
+      "zh": "底部尺寸、高度和纸张资料请询价。"
+    }
+  ],
+  "images": [
+    {
+      "image": "../../assets/images/products/paper-sushi-boxes-m78-01.webp",
+      "alt": {
+        "en": "Paper Sushi Boxes — kraft-colored rolled-rim tray without the lid",
+        "zh": "寿司盒，本色卷边长方托，不带盖"
+      },
+      "lidView": "without-lid"
+    },
+    {
+      "image": "../../assets/images/products/paper-sushi-boxes-m78-02.webp",
+      "alt": {
+        "en": "Paper Sushi Boxes — tray upside down, showing the base",
+        "zh": "寿司盒，倒扣看托底"
+      },
+      "lidView": "without-lid"
+    },
+    {
+      "image": "../../assets/images/products/paper-sushi-boxes-m78-03.webp",
+      "alt": {
+        "en": "Paper Sushi Boxes — tray with the clear lid on",
+        "zh": "寿司盒，盖上透明盖"
+      },
+      "lidView": "with-lid"
+    },
+    {
+      "image": "../../assets/images/products/paper-sushi-boxes-m78-04.webp",
+      "alt": {
+        "en": "Paper Sushi Boxes — clear lid on, from above",
+        "zh": "寿司盒，盖上透明盖俯视"
+      },
+      "lidView": "with-lid"
+    }
+  ],
+  "material": {
+    "en": "TODO_MATERIAL",
+    "zh": "TODO_MATERIAL"
+  },
+  "sizes": [
+    {
+      "name": {
+        "en": "No. 0",
+        "zh": "0号"
+      },
+      "shape": "rectangular",
+      "topLengthMm": 140,
+      "topWidthMm": 80,
+      "hasLid": true
+    },
+    {
+      "name": {
+        "en": "No. 1",
+        "zh": "1号"
+      },
+      "shape": "rectangular",
+      "topLengthMm": 160,
+      "topWidthMm": 90,
+      "hasLid": true
+    },
+    {
+      "name": {
+        "en": "No. 2",
+        "zh": "2号"
+      },
+      "shape": "rectangular",
+      "topLengthMm": 220,
+      "topWidthMm": 90,
+      "hasLid": true
+    },
+    {
+      "name": {
+        "en": "No. 3",
+        "zh": "3号"
+      },
+      "shape": "rectangular",
+      "topLengthMm": 165,
+      "topWidthMm": 115,
+      "hasLid": true
+    },
+    {
+      "name": {
+        "en": "No. 5",
+        "zh": "5号"
+      },
+      "shape": "rectangular",
+      "topLengthMm": 185,
+      "topWidthMm": 130,
+      "hasLid": true
+    },
+    {
+      "name": {
+        "en": "No. 7",
+        "zh": "7号"
+      },
+      "shape": "rectangular",
+      "topLengthMm": 220,
+      "topWidthMm": 139,
+      "hasLid": true
+    },
+    {
+      "name": {
+        "en": "No. 9",
+        "zh": "9号"
+      },
+      "shape": "rectangular",
+      "topLengthMm": 241,
+      "topWidthMm": 152,
+      "hasLid": true
+    },
+    {
+      "name": {
+        "en": "No. 11",
+        "zh": "11号"
+      },
+      "shape": "rectangular",
+      "topLengthMm": 255,
+      "topWidthMm": 181,
+      "hasLid": true
+    }
+  ],
+  "colors": [
+    {
+      "en": "Natural kraft",
+      "zh": "本色",
+      "swatch": "#be9b70"
+    }
+  ],
+  "patterns": [],
+  "customizable": "TODO_CUSTOMIZABLE",
+  "seoTitle": {
+    "en": "Paper Sushi Boxes (Barbecue Boxes) | Junbeili",
+    "zh": "寿司盒（烧烤纸盒）｜俊焙利"
+  },
+  "seoDescription": {
+    "en": "Also called barbecue boxes, these rectangular paper trays come in natural kraft color with a rolled rim, and each size takes its own clear lid.",
+    "zh": "寿司盒也叫烧烤纸盒，是本色的长方形卷边纸托，每个规格配对应的透明盖。先按一份食物摆开后的长和宽选规格，再用样品核对盖内高度。"
+  },
+  "featured": false,
+  "order": 88,
+  "photoFirst": true
+}

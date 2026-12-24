@@ -26,24 +26,31 @@
   ],
   "images": [
     {
-      "image": "../../assets/images/products/octagonal-paper-bowls-01.webp",
+      "image": "../../assets/images/products/octagonal-paper-bowls-m78-01.webp",
       "alt": {
-        "en": "Octagonal Paper Bowls — kraft-colored octagonal bowl",
-        "zh": "八角纸碗，牛皮色八角纸碗"
+        "en": "Octagonal Paper Bowls — kraft-colored bowl at an angle",
+        "zh": "八角纸碗，本色八角纸碗斜视"
       }
     },
     {
-      "image": "../../assets/images/products/octagonal-paper-bowls-02.webp",
+      "image": "../../assets/images/products/octagonal-paper-bowls-m78-02.webp",
       "alt": {
-        "en": "Octagonal Paper Bowls — octagonal opening from above",
-        "zh": "八角纸碗，八角形开口俯视"
+        "en": "Octagonal Paper Bowls — side view",
+        "zh": "八角纸碗，侧面"
       }
     },
     {
-      "image": "../../assets/images/products/octagonal-paper-bowls-03.webp",
+      "image": "../../assets/images/products/octagonal-paper-bowls-m78-03.webp",
       "alt": {
-        "en": "Octagonal Paper Bowls — wide octagonal bowl at an angle",
-        "zh": "八角纸碗，宽口八角碗斜视"
+        "en": "Octagonal Paper Bowls — opening from above",
+        "zh": "八角纸碗，开口俯视"
+      }
+    },
+    {
+      "image": "../../assets/images/products/octagonal-paper-bowls-m78-04.webp",
+      "alt": {
+        "en": "Octagonal Paper Bowls — upside down, showing the base",
+        "zh": "八角纸碗，倒扣看碗底"
       }
     }
   ],
@@ -184,5 +191,6 @@
     "en": "The minimum order quantity varies by size. Tell us the size and quantity you need for a quote.",
     "zh": "起订量随尺寸不同，请告知所需尺寸和数量，我们为您报价。"
   },
-  "gsm": 280
+  "gsm": 280,
+  "photoFirst": true
 }

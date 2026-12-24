@@ -320,20 +320,25 @@ describe("Worker inquiry API", () => {
       }
     },
   );
-  it.each(["", "/zh", "/zh-hant", "/es", "/fr", "/de", "/pt", "/ru", "/ar"])(
-    "开窗盒退售后保留 %s 的语种和查询条件",
-    async (prefix) => {
-      const parent = "https://junbeili.com" + prefix + "/products/cake-boxes/";
-      for (const suffix of ["", "/"]) {
-        const response = await handleRequest(
-          new Request(parent + "window-cake-boxes" + suffix + "?from=old"),
-          environment(),
-        );
-        expect(response.status).toBe(301);
-        expect(response.headers.get("Location")).toBe(parent + "?from=old");
-      }
-    },
-  );
+  for (const slug of ["window-cake-boxes", "mini-rectangular-paper-boxes"]) {
+    it.each(["", "/zh", "/zh-hant", "/es", "/fr", "/de", "/pt", "/ru", "/ar"])(
+      slug + " 下架后保留 %s 的语种和查询条件",
+      async (prefix) => {
+        const parent =
+          "https://junbeili.com" + prefix + "/products/cake-boxes/";
+        for (const suffix of ["", "/"]) {
+          const response = await handleRequest(
+            new Request(parent + slug + suffix + "?from=old&from=shop"),
+            environment(),
+          );
+          expect(response.status).toBe(301);
+          expect(response.headers.get("Location")).toBe(
+            parent + "?from=old&from=shop",
+          );
+        }
+      },
+    );
+  }
 
   it.each([
     ["/", "GET"],

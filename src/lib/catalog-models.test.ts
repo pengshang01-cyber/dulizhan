@@ -31,14 +31,19 @@ const docs = readdirSync(dir).map(
 );
 const sizes = docs.flatMap((d) => d.variants);
 describe("工厂逐规格确认表", () => {
-  it("合并后的 340 个编号都只出现一次，开窗盒和三款停产品不建模", () => {
+  it("合并后的 339 个编号都只出现一次，停产品和寿司盒不建模", () => {
     expect(sizes.map((v) => v.row).sort((a, b) => a - b)).toEqual(
       Array.from({ length: 347 }, (_, i) => i + 2).filter(
-        (n) => ![72, 73, 74, 75, 78, 106, 107].includes(n),
+        (n) => ![72, 73, 74, 75, 78, 106, 107, 319].includes(n),
       ),
     );
-    expect(docs).toHaveLength(121);
-    expect(docs.some((d) => d.slug === "window-cake-boxes")).toBe(false);
+    expect(docs).toHaveLength(120);
+    for (const slug of [
+      "window-cake-boxes",
+      "mini-rectangular-paper-boxes",
+      "paper-sushi-boxes",
+    ])
+      expect(docs.some((d) => d.slug === slug)).toBe(false);
     expect(
       sizes.filter((v) => !v.url.startsWith("/models/catalog/")),
     ).toHaveLength(3);

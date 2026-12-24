@@ -6,7 +6,10 @@ interface Props {
   locale: Locale;
 }
 const { guide, locale } = Astro.props;
-const { kind, marks } = guide;
+const { kind, outsideOnly } = guide;
+const marks = outsideOnly
+  ? [{ badge: "A", label: "measure.outsideRect" as const }]
+  : guide.marks;
 const rtl = locale === "ar";
 const center = 154;
 const shallow = kind === "dish",
@@ -39,6 +42,11 @@ const points = (
 type Axis = [number, number, number, number];
 // 每条量线的两端贴着相应的部位。字母与表格同序；翻到右边时字母本身不翻。
 function axes(): Axis[] {
+  if (outsideOnly)
+    return [
+      [left + 58, 24, right + 58, 24],
+      [right + 34, 94, right + 92, 52],
+    ];
   switch (kind) {
     case "liner":
       return [
@@ -109,16 +117,17 @@ const lines = axes().map(([x, y, ex, ey], i) => ({
   cx: (x + ex) / 2,
   cy: (y + ey) / 2,
   angle: (Math.atan2(ey - y, ex - x) * 180) / Math.PI,
-  badge: marks[i]!.badge,
+  badge: marks[outsideOnly ? 0 : i]!.badge,
 }));
 const caption = marks
   .map((m) => m.badge + " · " + t(m.label, locale))
   .join(" / ");
-const note = guide.opening
-  ? "measure.rim"
-  : kind === "liner"
-    ? "measure.flatten"
-    : "measure.notScale";
+const note =
+  guide.opening && !outsideOnly
+    ? "measure.rim"
+    : kind === "liner"
+      ? "measure.flatten"
+      : "measure.notScale";
 ---
 
 <figure
@@ -235,7 +244,11 @@ const note = guide.opening
           )}
           <path
             class="lead"
-            d={`M${left + 14} ${h}V210 M${right - 6} ${h}V210 M${left} 94h-40 M${left + 14} ${h}H${left - 40} M${right - 6} ${h}l19 24 M${right + 40} ${h - 33}l19 24 M${left + 57} 59V19 M${right + 40} 59V19 M${right} 87h54 M${right + 40} 59h54`}
+            d={
+              outsideOnly
+                ? `M${left + 58} 52V19 M${right + 58} 52V19 M${right} 94h40 M${right + 58} 52h40`
+                : `M${left + 14} ${h}V210 M${right - 6} ${h}V210 M${left} 94h-40 M${left + 14} ${h}H${left - 40} M${right - 6} ${h}l19 24 M${right + 40} ${h - 33}l19 24 M${left + 57} 59V19 M${right + 40} 59V19 M${right} 87h54 M${right + 40} 59h54`
+            }
           />
         </>
       )}

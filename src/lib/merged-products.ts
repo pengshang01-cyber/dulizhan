@@ -25,7 +25,11 @@ export function mergedProductPath(path: string): string | undefined {
   if (!hit) return;
   const [, prefix = "", category, slug] = hit;
   const parent = prefix + "/products/" + category + "/";
-  if (category === "cake-boxes" && slug === "window-cake-boxes") return parent;
+  if (
+    category === "cake-boxes" &&
+    (slug === "window-cake-boxes" || slug === "mini-rectangular-paper-boxes")
+  )
+    return parent;
   const target = aliases.get(slug!);
   if (target && target.category === category) return parent + target.slug + "/";
 }

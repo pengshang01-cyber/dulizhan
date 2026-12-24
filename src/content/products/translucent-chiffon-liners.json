@@ -27,6 +27,27 @@
   ],
   "images": [
     {
+      "image": "../../assets/images/products/translucent-chiffon-liners-m78-01.webp",
+      "alt": {
+        "en": "Translucent Chiffon Cake Liners — dark brown oblong liner at an angle",
+        "zh": "半透明雪芳杯，深棕色长圆形纸托斜视"
+      }
+    },
+    {
+      "image": "../../assets/images/products/translucent-chiffon-liners-m78-02.webp",
+      "alt": {
+        "en": "Translucent Chiffon Cake Liners — dark brown liner from the side",
+        "zh": "半透明雪芳杯，深棕色纸托侧面"
+      }
+    },
+    {
+      "image": "../../assets/images/products/translucent-chiffon-liners-m78-03.webp",
+      "alt": {
+        "en": "Translucent Chiffon Cake Liners — upside down, showing the base",
+        "zh": "半透明雪芳杯，倒扣看杯底"
+      }
+    },
+    {
       "image": "../../assets/images/products/translucent-chiffon-liners-01.webp",
       "alt": {
         "en": "Translucent Chiffon Cake Liners — yellow oblong liner at an angle",
@@ -75,5 +96,6 @@
     "zh": "半透明雪芳杯能透出单份蛋糕侧面的一部分。按蛋糕挑好纸托后，再核对连杯装入展示盒的总高度。"
   },
   "featured": false,
-  "order": 11
+  "order": 11,
+  "photoFirst": true
 }

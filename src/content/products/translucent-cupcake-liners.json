@@ -29,6 +29,27 @@
         "en": "Translucent Cupcake Liners — White",
         "zh": "半透明纸托产品图，白色"
       }
+    },
+    {
+      "image": "../../assets/images/products/translucent-cupcake-liners-m78-01.webp",
+      "alt": {
+        "en": "Translucent Cupcake Liners — brown liner at an angle",
+        "zh": "半透明纸托，棕色纸托斜视"
+      }
+    },
+    {
+      "image": "../../assets/images/products/translucent-cupcake-liners-m78-02.webp",
+      "alt": {
+        "en": "Translucent Cupcake Liners — brown liner from above",
+        "zh": "半透明纸托，棕色纸托俯视"
+      }
+    },
+    {
+      "image": "../../assets/images/products/translucent-cupcake-liners-m78-03.webp",
+      "alt": {
+        "en": "Translucent Cupcake Liners — brown liner upside down",
+        "zh": "半透明纸托，棕色纸托倒扣"
+      }
     }
   ],
   "material": { "en": "Translucent paper", "zh": "半透明纸" },

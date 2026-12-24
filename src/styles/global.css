@@ -250,6 +250,7 @@ html:lang(zh) .display-heading-phrase {
 }
 .blog-prose table {
   display: block;
+  width: max-content;
   max-width: 100%;
   overflow-x: auto;
   border-collapse: collapse;

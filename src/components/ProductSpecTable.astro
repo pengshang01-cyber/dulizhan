@@ -12,7 +12,10 @@ const { name, title, columns, rows, guide, unknown } = Astro.props;
 const heads = columns.map(([field, label]) => ({
   field,
   label,
-  badge: guide?.marks.find((m) => m.key === field)?.badge,
+  badge:
+    guide?.outsideOnly && field === "outside"
+      ? "A"
+      : guide?.marks.find((m) => m.key === field)?.badge,
 }));
 ---
 

@@ -114,8 +114,9 @@ function flatDiameter(s: Size) {
   const m = /(\d+(?:\.\d+)?)\s*(cm|厘米|mm|毫米)/.exec(text);
   if (m) return value(Number(m[1]), /cm|厘米/.test(m[2]!) ? "cm" : "mm");
 }
-// 早先量过外沿的三款把数字另列，不能把外径当成内径，也不减去估计的卷边。
+// 量过外沿的产品把数字另列，不能把外径当成内径，也不减去估计的卷边。
 export const measuredOutside = (slug: string, s: Size) =>
+  slug === "paper-sushi-boxes" ||
   (slug === "pet-coated-round-rolled-rim-baking-cups" &&
     s.name.en === "5039") ||
   slug === "pet-coated-square-rolled-rim-cups" ||
@@ -165,6 +166,7 @@ export function guideFor(p: GuideSource) {
     kind,
     marks,
     paperSide: p.slug === "tulip-baking-cups",
+    outsideOnly: p.slug === "paper-sushi-boxes",
     opening: marks.some(({ key }) => key === "top" || key === "topLength"),
   };
 }
@@ -226,6 +228,16 @@ export function cardDimensions(p: GuideSource, locale: Locale) {
     const r = range(rows.map((row) => row[mark.key]));
     return r ? [{ ...r, label: t(mark.label, locale) }] : [];
   });
+  if (g.outsideOnly) {
+    const length = range(p.sizes.map((s) => value(s.topLengthMm)));
+    const width = range(p.sizes.map((s) => value(s.topWidthMm)));
+    if (length && width)
+      options.push({
+        label: t("measure.outsideRect", locale),
+        text: length.text + " × " + width.text,
+        variable: length.variable || width.variable,
+      });
+  }
   const pieces: string[] = [];
   if (total > 1) {
     const best = g.paperSide ? undefined : options.find((v) => v.variable);

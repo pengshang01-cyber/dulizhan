@@ -23,17 +23,24 @@
   ],
   "images": [
     {
-      "image": "../../assets/images/products/translucent-square-liners-01.webp",
+      "image": "../../assets/images/products/translucent-square-liners-m78-01.webp",
       "alt": {
-        "en": "Square Translucent Cake Liners — small square translucent liner",
-        "zh": "半透明正方杯，小号半透明方形纸托"
+        "en": "Square Translucent Cake Liners — white square liner at an angle",
+        "zh": "半透明正方杯，白色正方杯斜视"
       }
     },
     {
-      "image": "../../assets/images/products/translucent-square-liners-02.webp",
+      "image": "../../assets/images/products/translucent-square-liners-m78-02.webp",
       "alt": {
-        "en": "Square Translucent Cake Liners — square opening from above",
-        "zh": "半透明正方杯，方形开口俯视"
+        "en": "Square Translucent Cake Liners — square base and pleated corners from above",
+        "zh": "半透明正方杯，方形杯底和四角褶边俯视"
+      }
+    },
+    {
+      "image": "../../assets/images/products/translucent-square-liners-m78-03.webp",
+      "alt": {
+        "en": "Square Translucent Cake Liners — upside down, showing the base",
+        "zh": "半透明正方杯，倒扣看杯底"
       }
     }
   ],
@@ -72,5 +79,6 @@
     "zh": "半透明正方杯沿方形杯底成形，适合展示有方形轮廓的小份点心。配托盘或盒内隔位时，两个方向的底边都要量。"
   },
   "featured": false,
-  "order": 13
+  "order": 13,
+  "photoFirst": true
 }

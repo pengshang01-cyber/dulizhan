@@ -38,7 +38,8 @@ def prepare():
     for path in sorted((ROOT/"src/content/products").glob("*.json")):
         p=read(path)
         slug=p["slug"]
-        if slug=="window-cake-boxes":
+        if slug in {"window-cake-boxes", "mini-rectangular-paper-boxes", "paper-sushi-boxes"}:
+            groups.pop(p["title"]["zh"], None)
             continue
         source=groups.pop(p["title"]["zh"])
         cat=p["category"].removesuffix(".json")
