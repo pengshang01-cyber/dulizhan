@@ -5,6 +5,32 @@ import { catalogCover, loadCatalog, sizeLines } from "./data.ts";
 
 describe("print catalogue", () => {
   it.each(["en", "zh"] as const)(
+    "下架 082 后，长方形瓦楞纸盒在目录中仍保留两种在售规格 (%s)",
+    (locale) => {
+      const box = loadCatalog(locale)
+        .categories.flatMap((category) => category.products)
+        .find((product) => product.slug === "corrugated-cake-boxes");
+      expect(box?.sizes.map((line) => line.split(" — ")[0])).toEqual([
+        "150×65×50 mm",
+        "175×75×50 mm",
+      ]);
+      expect(box?.sizes[0]).toContain(
+        locale === "zh"
+          ? "外沿长 × 宽 172 × 104 mm"
+          : "Outer rim length × width 172 × 104 mm",
+      );
+      const hidden = {
+        name: { en: "Off sale" },
+        draft: true,
+        hasLid: true,
+        lid: { heightMm: 5 },
+      };
+      expect(sizeLines([hidden], locale)).toEqual([]);
+      expect(sizeLines([{ ...hidden, draft: false }], locale)).toHaveLength(2);
+    },
+  );
+
+  it.each(["en", "zh"] as const)(
     "includes each published product once and links to its own language (%s)",
     (locale) => {
       const catalog = loadCatalog(locale);

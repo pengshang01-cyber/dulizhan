@@ -564,6 +564,11 @@ content:
                 description: 选填；中文留空时回退显示英文。
                 type: string
                 default: ""
+          - name: draft
+            label: 暂时隐藏这个规格
+            description: 只隐藏这一行及其包装和配盖，保留其他规格。另请核对产品介绍和包装详情里的尺寸。
+            type: boolean
+            default: false
           - &m11-shape
             name: shape
             label: 规格形状

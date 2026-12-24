@@ -87,7 +87,7 @@
     { "en": "Brown", "zh": "棕色", "swatch": "#78584b" }
   ],
   "patterns": [],
-  "customizable": "TODO_CUSTOMIZABLE",
+  "customizable": true,
   "seoTitle": {
     "en": "Flame-Shaped Baking Cups | Junbeili",
     "zh": "火焰纸杯｜俊焙利"

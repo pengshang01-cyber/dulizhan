@@ -61,10 +61,8 @@
       },
       "heightMm": 25,
       "shape": "rectangular",
-      "length": 45,
-      "width": 45,
-      "lengthUnit": "mm",
-      "widthUnit": "mm"
+      "baseLengthMm": 45,
+      "baseWidthMm": 45
     },
     {
       "name": {
@@ -73,15 +71,13 @@
       },
       "heightMm": 30,
       "shape": "rectangular",
-      "length": 60,
-      "width": 60,
-      "lengthUnit": "mm",
-      "widthUnit": "mm"
+      "baseLengthMm": 60,
+      "baseWidthMm": 60
     }
   ],
   "colors": [],
   "patterns": [],
-  "customizable": "TODO_CUSTOMIZABLE",
+  "customizable": true,
   "packaging": {
     "en": "1000 pcs/pack × 50 packs",
     "zh": "1000 个/包 × 50 包"

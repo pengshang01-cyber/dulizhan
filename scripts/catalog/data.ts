@@ -11,7 +11,10 @@ import {
 import { confirmedText } from "../../src/lib/placeholders.ts";
 import { modelPosterPaths } from "../../src/lib/model-poster-paths.ts";
 import { isPrintProduct, printSizes } from "../../src/lib/print-products.ts";
-import { productSizeFields } from "../../src/lib/product-size-fields.ts";
+import {
+  listedSizes,
+  productSizeFields,
+} from "../../src/lib/product-size-fields.ts";
 import { measuredOutside } from "../../src/lib/measurement-guide.ts";
 import { dimensionCells } from "../../src/lib/product-specifications.ts";
 import type { SiteConfig } from "../../src/config/site.ts";
@@ -109,8 +112,10 @@ export function sizeLines(
   slug = "",
 ): string[] {
   const lines: string[] = [];
-  for (const entry of entries) {
-    const size = productSizeFields.parse(entry);
+  const { sizes } = listedSizes(
+    entries.map((entry) => productSizeFields.parse(entry)),
+  );
+  for (const size of sizes) {
     function line(dimensions: Parameters<typeof dimensionCells>[0]) {
       const cells = dimensionCells(dimensions, locale);
       const parts: string[] = [];

@@ -331,6 +331,7 @@
         "zh": "11 cm 展开规格"
       },
       "baseDiameterMm": 50,
+      "topDiameterMm": 70,
       "heightMm": 30,
       "shape": "round",
       "material": {

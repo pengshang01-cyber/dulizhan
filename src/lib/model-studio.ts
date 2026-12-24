@@ -54,10 +54,9 @@ export function createStudio(
     Math.min(viewport?.pixelRatio ?? (window.devicePixelRatio || 1), 2),
   );
   // 平纸片按屏幕颜色绘制；成杯打样共用 M21 的中性灯光和亮度曲线。
-  renderer.toneMapping = neutralLights
+  const defaultToneMapping = neutralLights
     ? THREE.NeutralToneMapping
     : THREE.ACESFilmicToneMapping;
-  renderer.toneMappingExposure = 0.94;
   renderer.shadowMap.enabled = true;
   renderer.shadowMap.type = THREE.PCFShadowMap;
   const scene = new THREE.Scene();
@@ -258,7 +257,7 @@ export function createStudio(
     invalidate();
   }
   element?.addEventListener("keydown", keyboard);
-  async function load(url: string, bytes?: ArrayBuffer) {
+  async function load(url: string, bytes?: ArrayBuffer, whitePrint = false) {
     const sequence = ++ticket;
     const asset = bytes
       ? await loader.parseAsync(
@@ -275,6 +274,11 @@ export function createStudio(
       scene.remove(model);
       disposeModel(model);
     }
+    // 白纸上的浅色印花在原灯光下会过亮。只在新规格加载成功后切换，换回素纸时恢复原值。
+    renderer.toneMapping = whitePrint
+      ? THREE.NeutralToneMapping
+      : defaultToneMapping;
+    renderer.toneMappingExposure = whitePrint ? 0.43 : 0.94;
     model = next;
     scene.add(model);
     moveLid = shape === "square-rolled-rim" ? removableLid(model) : undefined;

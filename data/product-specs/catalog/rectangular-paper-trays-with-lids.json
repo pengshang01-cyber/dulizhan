@@ -9,7 +9,7 @@
   "published": true,
   "family": "boxes",
   "familyName": "纸盒和带盖纸托",
-  "source": "data-import/confirmed-materials-2026-12.xlsx · 产品规格",
+  "source": "《材料与产品关联表》2026-12-21 · 产品规格第 314 行、材料库第 2 行、颜色花色第 41 行。白色纸塑盒，单面外侧可印。",
   "material": {
     "en": "PET-coated paper",
     "zh": "PET 淋膜纸"
@@ -30,7 +30,10 @@
         "zh": "175 × 70 mm"
       },
       "row": 314,
-      "modelLevel": "rough",
+      "modelLevel": "standard",
+      "factoryModelApprovedOn": "2026-12-21",
+      "printable": true,
+      "printSide": "outside",
       "listedMm": {
         "baseLength": 175.0,
         "baseWidth": 70.0,
@@ -39,6 +42,7 @@
         "height": 35.0
       },
       "dimensionsText": "底长175 底宽70 口长190 口宽85 高35",
+      "measurementSource": "M61 第 084 款，盒底、盒口和高度按第 314 行。工厂 2026-12-21 确认白色盒身和外侧印刷，本次不含盖子。",
       "grammageGsm": 230,
       "thickness": null,
       "form": "rectangle",
@@ -52,14 +56,8 @@
       },
       "pleats": 0,
       "rimMm": 0,
-      "missing": [
-        "请拍转角怎样折、盒口朝上拍一张",
-        "请核对配盖的边和扣合后的高度"
-      ],
-      "estimated": [
-        "图中采用的底、口、高分别是 175×70、190×85、35 mm；只把工厂表列出的数当作已量值",
-        "转角半径仅作外形示意"
-      ],
+      "missing": ["配盖的边和扣合后的高度未核对，模型只展示盒身。"],
+      "estimated": ["P293、P285 对照盒身外形。纸边厚薄和四角折痕深浅是估的。"],
       "url": "/models/catalog/rectangular-paper-trays-with-lids/175-x-70-mm.glb"
     }
   ]

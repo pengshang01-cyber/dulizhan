@@ -8,7 +8,11 @@ import {
   diagramKind,
   type GuideSource,
 } from "./measurement-guide";
-import { productSpecifications } from "./product-specifications";
+import {
+  listedProductNotes,
+  productSpecifications,
+} from "./product-specifications";
+import { listedSizes } from "./product-size-fields";
 import { site } from "../config/site";
 import type { ProductData } from "./products";
 
@@ -47,6 +51,39 @@ describe("按产品量尺寸", () => {
         t("measure.outsideRect", locale),
       );
       expect(guideRows(sushi, locale).rows[0]?.outside).toBe("140 × 80 mm");
+    }
+  });
+  it("080 盒口含折边，只列外沿长宽，不当成内侧净尺寸", () => {
+    const box = pick("corrugated-cake-boxes");
+    for (const locale of locales) {
+      const spec = productSpecifications(box, site, locale);
+      expect(spec.columns).toContainEqual(["outside", "measure.outsideRect"]);
+      expect(spec.sizes[0]).toMatchObject({
+        baseLength: "150 mm",
+        baseWidth: "65 mm",
+        outside: "172 × 104 mm",
+        topLength: t("products.pleaseInquire", locale),
+        topWidth: t("products.pleaseInquire", locale),
+      });
+      expect(spec.sizes[1]).not.toHaveProperty("outside");
+    }
+  });
+  it("九种语言只列在售瓦楞盒的高度和包装，原资料可用于恢复上架", () => {
+    const box = pick("corrugated-cake-boxes");
+    const visible = { ...box, ...listedSizes(box.sizes) };
+    const restored = {
+      ...box,
+      ...listedSizes(box.sizes.map((s) => ({ ...s, draft: false }))),
+    };
+    for (const locale of locales) {
+      const listed = listedProductNotes(visible, locale);
+      const all = listedProductNotes(restored, locale);
+      expect(listed.buyerPoints.join(" ")).toContain("50 mm");
+      expect(listed.buyerPoints.join(" ")).not.toContain("52 mm");
+      expect(all.buyerPoints.join(" ")).toContain("50–52 mm");
+      const lines = all.packagingDetails!.split("\n");
+      expect(lines[2]).toContain("200×65×52 mm");
+      expect(listed.packagingDetails!.split("\n")).toEqual(lines.slice(0, 2));
     }
   });
   it("按整套数据取范围，不能只取第一个规格", () => {

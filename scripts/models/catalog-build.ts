@@ -157,6 +157,7 @@ const records = JSON.parse(
     row: number;
     id: string;
     url: string;
+    factoryModelApprovedOn?: string;
     pleatPlan?: { group: string };
     photoModel?: object;
   }[];
@@ -171,8 +172,13 @@ for (const p of records) {
       !v.url.startsWith("/models/catalog/")
     )
       continue;
-    const out = join(root, "public", v.url),
-      raw = await readFile(join(work, "raw-models", p.slug, v.id + ".glb"));
+    const out = join(root, "public", v.url);
+    // Keep the exact sample accepted by the factory across bulk rebuilds.
+    if (v.factoryModelApprovedOn) {
+      if (!existsSync(out)) throw Error("缺少工厂确认的模型：" + v.url);
+      continue;
+    }
+    const raw = await readFile(join(work, "raw-models", p.slug, v.id + ".glb"));
     const data = await compressModel(raw);
     const limit = v.photoModel
       ? 1000000

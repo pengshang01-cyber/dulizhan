@@ -26,7 +26,10 @@ import { productMeta, productData, configuredOrigin } from "../../lib/seo";
 import { site } from "../../config/site";
 import { productReports } from "../../lib/factory-documents";
 import { confirmedLocalized, localized, t } from "../../i18n/utils";
-import { productSpecifications } from "../../lib/product-specifications";
+import {
+  listedProductNotes,
+  productSpecifications,
+} from "../../lib/product-specifications";
 import {
   publicTechnicalSpec,
   technicalProperties,
@@ -75,9 +78,7 @@ const template = isPrintProduct(data.slug)
   : "";
 const poster = modelPoster(data.slug);
 const summary = confirmedLocalized(data.summary, locale);
-const buyerPoints = (data.buyerPoints ?? [])
-  .map((point) => confirmedLocalized(point, locale))
-  .filter(Boolean);
+const { buyerPoints, packagingDetails } = listedProductNotes(data, locale);
 const {
   rows: specificationRows,
   sizes,
@@ -114,10 +115,7 @@ const bodySections = [
     t("products.customOptions", locale),
     confirmedLocalized(data.customOptions, locale),
   ],
-  [
-    t("products.packaging", locale),
-    confirmedLocalized(data.packagingDetails, locale),
-  ],
+  [t("products.packaging", locale), packagingDetails],
   [
     t("products.applications", locale),
     confirmedLocalized(data.applications, locale),
@@ -197,6 +195,7 @@ const faqs = data.faqs.flatMap(({ q, a }) => {
         )}
         <CatalogModelViewer
           slug={data.slug}
+          hiddenSizeNames={data.hiddenSizeNames}
           locale={locale}
           title={title}
           showRough={data.showRoughModel}

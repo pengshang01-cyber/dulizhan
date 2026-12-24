@@ -115,7 +115,7 @@
     { "en": "Checked", "zh": "格纹" },
     { "en": "Printed", "zh": "印花" }
   ],
-  "customizable": "TODO_CUSTOMIZABLE",
+  "customizable": true,
   "seoTitle": {
     "en": "Square Paper Trays with Lids | Junbeili",
     "zh": "方形纸塑盒｜俊焙利"
