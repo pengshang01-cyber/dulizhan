@@ -12,6 +12,7 @@ import { confirmedText } from "../../src/lib/placeholders.ts";
 import { modelPosterPaths } from "../../src/lib/model-poster-paths.ts";
 import { isPrintProduct, printSizes } from "../../src/lib/print-products.ts";
 import { productSizeFields } from "../../src/lib/product-size-fields.ts";
+import { measuredOutside } from "../../src/lib/measurement-guide.ts";
 import { dimensionCells } from "../../src/lib/product-specifications.ts";
 import type { SiteConfig } from "../../src/config/site.ts";
 
@@ -102,7 +103,11 @@ const labels = [
   ["topNarrow", "Narrow opening", "窄口"],
 ] as const;
 
-export function sizeLines(entries: unknown[], locale: Locale): string[] {
+export function sizeLines(
+  entries: unknown[],
+  locale: Locale,
+  slug = "",
+): string[] {
   const lines: string[] = [];
   for (const entry of entries) {
     const size = productSizeFields.parse(entry);
@@ -110,8 +115,16 @@ export function sizeLines(entries: unknown[], locale: Locale): string[] {
       const cells = dimensionCells(dimensions, locale);
       const parts: string[] = [];
       for (const [key, en, zh] of labels) {
-        if (cells[key])
-          parts.push(`${locale === "en" ? en : zh} ${cells[key]}`);
+        if (!cells[key]) continue;
+        const label =
+          key === "topDimensions" &&
+          dimensions === size &&
+          measuredOutside(slug, size)
+            ? t("measure.outsideRect", locale)
+            : locale === "en"
+              ? en
+              : zh;
+        parts.push(`${label} ${cells[key]}`);
       }
       if (cells.specification) parts.push(cells.specification);
       return parts.join(" · ");
@@ -206,7 +219,7 @@ export function loadCatalog(locale: Locale): Catalog {
         productHref({ category, slug: product.slug }, locale),
         domain,
       ).href,
-      sizes: sizeLines(product.sizes, locale),
+      sizes: sizeLines(product.sizes, locale, product.slug),
       colors,
       customization: customization(product, locale),
     });

@@ -23,10 +23,24 @@
   ],
   "images": [
     {
-      "image": "../../assets/images/products/round-paper-bowls-01.webp",
+      "image": "../../assets/images/products/round-paper-bowls-m78-01.webp",
       "alt": {
-        "en": "Round Paper Bowls — natural-color round paper bowl",
-        "zh": "圆形纸碗，本色圆形纸碗"
+        "en": "Round Paper Bowls — kraft-colored bowl at an angle",
+        "zh": "圆形纸碗，本色圆形纸碗斜视"
+      }
+    },
+    {
+      "image": "../../assets/images/products/round-paper-bowls-m78-02.webp",
+      "alt": {
+        "en": "Round Paper Bowls — kraft-colored bowl from the side",
+        "zh": "圆形纸碗，本色纸碗侧面"
+      }
+    },
+    {
+      "image": "../../assets/images/products/round-paper-bowls-m78-03.webp",
+      "alt": {
+        "en": "Round Paper Bowls — opening from above",
+        "zh": "圆形纸碗，开口俯视"
       }
     },
     {
@@ -34,13 +48,6 @@
       "alt": {
         "en": "Round Paper Bowls — white round paper bowl",
         "zh": "圆形纸碗，白色圆形纸碗"
-      }
-    },
-    {
-      "image": "../../assets/images/products/round-paper-bowls-03.webp",
-      "alt": {
-        "en": "Round Paper Bowls — round bowl interior from above",
-        "zh": "圆形纸碗，圆形碗内侧俯视"
       }
     }
   ],
@@ -147,5 +154,6 @@
     "zh": "圆形纸碗适合分装甜品或沙拉。选择尺寸时可以装入一份实际食物，看看碗口留量和陈列效果。"
   },
   "featured": false,
-  "order": 32
+  "order": 32,
+  "photoFirst": true
 }

@@ -15,6 +15,7 @@ interface Props {
   locale?: Locale;
   product: Product;
   priority?: boolean;
+  searchable?: boolean;
 }
 const { product, priority = false } = Astro.props;
 const { data } = product;
@@ -33,6 +34,11 @@ const size = cardDimensions(data, locale);
 <article
   class="relative isolate flex h-full min-w-0 flex-col rounded-panel border border-line bg-white transition-colors focus-within:border-copper hover:border-copper"
   data-product-card={data.slug}
+  data-search-title={
+    Astro.props.searchable
+      ? [title, data.title.en, data.title.zh].join(" ")
+      : undefined
+  }
 >
   <div class="relative border-b border-line bg-paper">
     <Image

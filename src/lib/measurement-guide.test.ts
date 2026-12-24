@@ -23,6 +23,32 @@ const products = readdirSync("src/content/products")
   .filter((p) => !p.draft);
 const pick = (slug: string) => products.find((p) => p.slug === slug)!;
 describe("按产品量尺寸", () => {
+  it("寿司盒只列卷边最外沿，口部内侧和底部未测", () => {
+    const sushi = pick("paper-sushi-boxes");
+    const spec = productSpecifications(sushi, site, "zh");
+    expect(spec.columns.map(([key]) => key)).toEqual([
+      "name",
+      "outside",
+      "lid",
+    ]);
+    expect(spec.sizes).toHaveLength(8);
+    expect(spec.sizes[0]).toMatchObject({
+      name: "0号",
+      outside: "140 × 80 mm",
+      topLength: "请询价",
+      topWidth: "请询价",
+      baseLength: "请询价",
+      baseWidth: "请询价",
+      height: "请询价",
+      lid: t("products.lidYes", "zh"),
+    });
+    for (const locale of locales) {
+      expect(cardDimensions(sushi, locale)).toContain(
+        t("measure.outsideRect", locale),
+      );
+      expect(guideRows(sushi, locale).rows[0]?.outside).toBe("140 × 80 mm");
+    }
+  });
   it("按整套数据取范围，不能只取第一个规格", () => {
     const liner = pick("greaseproof-cupcake-liners");
     expect(cardDimensions(liner, "zh")).toBe(

@@ -26,17 +26,24 @@
   ],
   "images": [
     {
-      "image": "../../assets/images/products/boat-shaped-paper-trays-01.webp",
+      "image": "../../assets/images/products/boat-shaped-paper-trays-m78-01.webp",
       "alt": {
-        "en": "Boat-Shaped Paper Trays — kraft-colored boat tray at an angle",
-        "zh": "船形纸盒，牛皮色船形餐盒斜视"
+        "en": "Boat-Shaped Paper Trays — kraft-colored tray at an angle",
+        "zh": "船形纸盒，本色船形纸盒斜视"
       }
     },
     {
-      "image": "../../assets/images/products/boat-shaped-paper-trays-02.webp",
+      "image": "../../assets/images/products/boat-shaped-paper-trays-m78-02.webp",
       "alt": {
-        "en": "Boat-Shaped Paper Trays — open boat tray from above",
-        "zh": "船形纸盒，船形餐盒开口俯视"
+        "en": "Boat-Shaped Paper Trays — six sizes nested together",
+        "zh": "船形纸盒，六个规格套放"
+      }
+    },
+    {
+      "image": "../../assets/images/products/boat-shaped-paper-trays-m78-03.webp",
+      "alt": {
+        "en": "Boat-Shaped Paper Trays — opening from above",
+        "zh": "船形纸盒，开口俯视"
       }
     }
   ],
@@ -147,5 +154,6 @@
   },
   "featured": false,
   "order": 95,
-  "gsm": 280
+  "gsm": 280,
+  "photoFirst": true
 }
