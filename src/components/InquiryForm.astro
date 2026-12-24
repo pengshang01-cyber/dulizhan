@@ -1,4 +1,6 @@
 ---
+import { isChinese } from "../i18n/locales";
+import { exhibitions } from "../lib/exhibitions";
 import { confirmedLocalized, t, type Locale } from "../i18n/utils";
 import { localePath } from "../i18n/routing";
 import {
@@ -49,13 +51,19 @@ const fields = [
     max: INQUIRY_LIMITS.company,
   },
 ] as const;
-const contactFields =
-  locale === "zh" ? ["wechatId", "phone"] : ["phone", "wechatId"];
+const contactFields = isChinese(locale)
+  ? ["wechatId", "phone"]
+  : ["phone", "wechatId"];
 ---
 
 <form
   data-inquiry-form
   data-locale={locale}
+  data-meeting-subjects={JSON.stringify(
+    Object.fromEntries(
+      exhibitions.map((e) => [e.slug, confirmedLocalized(e.subject, locale)]),
+    ),
+  )}
   data-catalog={JSON.stringify(catalog)}
   data-product-slug={productSlug}
   data-site-key={siteKey}

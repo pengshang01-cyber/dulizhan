@@ -1,4 +1,5 @@
 ---
+import { articleNote, blogLanguage, tags } from "../i18n/locales";
 import { Image } from "astro:assets";
 import { confirmedLocalized, t, type Locale } from "../i18n/utils";
 import { blogHref } from "../lib/blog-rules";
@@ -8,10 +9,16 @@ interface Props {
   locale: Locale;
 }
 const { post, locale } = Astro.props;
-const title = confirmedLocalized(post.data.title, locale) ?? post.id;
-const description = confirmedLocalized(post.data.description, locale);
-const dateLabel = new Intl.DateTimeFormat(locale === "zh" ? "zh-CN" : "en-US", {
+const title =
+  confirmedLocalized(post.data.title, blogLanguage(locale)) ?? post.id;
+const description = confirmedLocalized(
+  post.data.description,
+  blogLanguage(locale),
+);
+const dateLabel = new Intl.DateTimeFormat(tags[locale], {
   dateStyle: "long",
+  numberingSystem: "latn",
+  calendar: "gregory",
   timeZone: "UTC",
 }).format(new Date(post.data.date + "T00:00:00Z"));
 ---
@@ -20,15 +27,16 @@ const dateLabel = new Intl.DateTimeFormat(locale === "zh" ? "zh-CN" : "en-US", {
   class="flex min-w-0 flex-col rounded-panel border border-line bg-white"
   data-blog-card={post.id}
 >
-  <a href={blogHref(post.id, locale)} tabindex="-1" aria-hidden="true">
+  <a href={blogHref(post.id, locale)} tabindex="-1">
     <Image
+      data-product-image
       src={post.data.cover}
-      alt=""
+      alt={post.data.coverAlt?.[locale] ?? title}
       widths={[480, 800]}
       sizes="(min-width: 1024px) 30vw, (min-width: 640px) 45vw, calc(100vw - 2.5rem)"
       format="webp"
       loading="lazy"
-      class="aspect-video w-full border-b border-line object-cover"
+      class="aspect-[3/2] w-full border-b border-line bg-white object-contain p-2"
     />
   </a>
   <div class="flex flex-1 flex-col p-6">
@@ -38,20 +46,32 @@ const dateLabel = new Intl.DateTimeFormat(locale === "zh" ? "zh-CN" : "en-US", {
     >
       {dateLabel}
     </time>
-    <h2 class="mt-4 font-display text-card-title font-normal">
+    <h2
+      lang={tags[blogLanguage(locale)]}
+      dir="auto"
+      class="mt-4 font-display text-card-title font-normal"
+    >
       <a href={blogHref(post.id, locale)} class="hover:text-copper">
         {title}
+        {articleNote(locale)}
       </a>
     </h2>
     {description && (
-      <p class="mt-4 text-sm leading-relaxed text-ink-soft">{description}</p>
+      <p
+        lang={tags[blogLanguage(locale)]}
+        dir="auto"
+        class="mt-4 text-sm leading-relaxed text-ink-soft"
+      >
+        {description}
+      </p>
     )}
     <a
       href={blogHref(post.id, locale)}
       class="mt-auto pt-6 text-xs font-extrabold tracking-wider text-copper uppercase"
       aria-label={t("blog.read", locale) + ": " + title}
     >
-      {t("blog.read", locale)} <span aria-hidden="true">→</span>
+      {t("blog.read", locale)}
+      {articleNote(locale)} <span aria-hidden="true">→</span>
     </a>
   </div>
 </article>

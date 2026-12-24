@@ -2,8 +2,10 @@ import { confirmedText } from "../lib/placeholders";
 import { z } from "astro/zod";
 import rawSite from "../data/site.json";
 import {
+  contentId,
   localizedText,
   optionalLocalizedText,
+  requiredText,
   optionalMeasurement,
 } from "../lib/content-fields";
 export { localized } from "../i18n/utils";
@@ -39,6 +41,36 @@ const mediaEntries = z.preprocess(
     }),
   ),
 );
+
+const documentText = localizedText.extend({ zh: requiredText });
+const documentFields = {
+  id: contentId,
+  name: documentText,
+  number: requiredText,
+  imagePath: z
+    .string()
+    .regex(/^\.\.\/assets\/images\/site\/credentials\/doc-[a-z0-9-]+\.webp$/),
+};
+const factoryDocument = z.discriminatedUnion("kind", [
+  z.object({
+    ...documentFields,
+    kind: z.literal("certificate"),
+    issuer: optionalLocalizedText,
+    scope: documentText,
+    code: requiredText.optional(),
+    validFrom: z.iso.date().optional(),
+    validUntil: z.iso.date(),
+  }),
+  z.object({
+    ...documentFields,
+    kind: z.literal("report"),
+    issuer: documentText,
+    sample: documentText,
+    reportDate: z.iso.date(),
+    result: documentText,
+    basis: optionalLocalizedText,
+  }),
+]);
 
 export const siteSchema = z.object({
   companyName: localizedText,
@@ -90,9 +122,39 @@ export const siteSchema = z.object({
       }),
     )
     .default([]),
+  customerTypes: optionalString,
+  customPrinting: optionalString,
+  youtubeChannelUrl: optionalString,
   youtubeVideoId: optionalString,
   certificates: z
-    .array(z.object({ name: localizedText, imagePath: optionalImagePath }))
+    .array(factoryDocument)
+    .superRefine((documents, ctx) => {
+      const ids = new Set<string>();
+      documents.forEach((doc, index) => {
+        if (
+          ids.has(doc.id) ||
+          !doc.imagePath.endsWith("/doc-" + doc.id + ".webp")
+        ) {
+          ctx.addIssue({
+            code: "custom",
+            path: [index],
+            message: "资料编号必须唯一并与首页图文件名一致",
+          });
+        }
+        ids.add(doc.id);
+        if (
+          doc.kind === "certificate" &&
+          doc.validFrom &&
+          doc.validFrom >= doc.validUntil
+        ) {
+          ctx.addIssue({
+            code: "custom",
+            path: [index],
+            message: "有效期开始日必须早于到期日",
+          });
+        }
+      });
+    })
     .default([]),
   socialLinks: z.preprocess(
     (value) => value ?? {},

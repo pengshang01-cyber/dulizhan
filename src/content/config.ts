@@ -1,6 +1,6 @@
 import { blogFields } from "../lib/blog-schema";
 import { readdirSync } from "node:fs";
-import { defineCollection } from "astro:content";
+import { defineCollection, type ImageFunction } from "astro:content";
 import { glob } from "astro/loaders";
 import { z } from "astro/zod";
 import {
@@ -28,6 +28,22 @@ const categoryId = z
   .transform((value) => value.replace(/\.json$/, ""))
   .pipe(contentId)
   .refine((id) => categoryIds.has(id), "分类必须引用已有的分类 JSON 文件");
+const gallerySchema = (image: ImageFunction) =>
+  z
+    .object({
+      heading: localizedText.optional(),
+      printable: z.boolean().default(false),
+      styles: z
+        .array(
+          z.object({
+            name: z.object({ en: requiredText, zh: requiredText }),
+            image: image(),
+            pantone: z.string().trim().nullish(),
+          }),
+        )
+        .default([]),
+    })
+    .nullish();
 const categories = defineCollection({
   loader: glob({ pattern: "*.json", base: "./src/content/categories" }),
   schema: ({ image }) =>
@@ -36,6 +52,7 @@ const categories = defineCollection({
       summary: localizedText,
       image: image(),
       imageAlt: optionalLocalizedText,
+      styleGallery: gallerySchema(image),
       order: z.number().int(),
       showOnHome: z.boolean(),
       bakingAdvice: z
@@ -134,22 +151,12 @@ const products = defineCollection({
           },
           { message: "使用中特写和商业陈列各最多一张" },
         ),
-      styleGallery: z
-        .object({
-          printable: z.boolean().default(false),
-          styles: z
-            .array(
-              z.object({
-                name: z.object({ en: requiredText, zh: requiredText }),
-                image: image(),
-                pantone: z.string().trim().nullish(),
-              }),
-            )
-            .default([]),
-        })
-        .nullish(),
+      styleGallery: gallerySchema(image),
       material: localizedText,
       gsm: paperWeight.nullish(),
+      paperOptions: z
+        .array(z.object({ material: localizedText, gsm: paperWeight }))
+        .optional(),
       showRoughModel: z.boolean().default(false),
       sizes: z.array(productSizeFields).min(1),
       colors: z.array(colorFields).default([]),

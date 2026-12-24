@@ -35,10 +35,10 @@
   ],
   "images": [
     {
-      "image": "../../assets/images/products/gold-square-dessert-trays-01.webp",
+      "image": "../../assets/images/products/gold-square-dessert-trays-m75-03.webp",
       "alt": {
-        "en": "Gold square dessert tray with a white interior",
-        "zh": "白色内壁的方形金托"
+        "en": "Gold Square Dessert Trays",
+        "zh": "方形金托"
       }
     }
   ],
@@ -90,5 +90,6 @@
     "zh": "方形金托适合陈列单件点心，金色托面勾出底部轮廓。选型时按托底的平整区域核对成品大小。"
   },
   "featured": false,
-  "order": 121
+  "order": 121,
+  "photoFirst": true
 }

@@ -19,10 +19,6 @@
     {
       "en": "Colors include Natural kraft, Pink, Mint green, Yellow-green, Blue.",
       "zh": "颜色可选本色、粉色、薄荷绿、黄绿色、蓝色。"
-    },
-    {
-      "en": "Custom printing is available on the outside of the cup.",
-      "zh": "杯子外壁支持定制印刷。"
     }
   ],
   "photoFirst": true,
@@ -42,20 +38,6 @@
         "zh": "火焰纸杯（本色）产品图"
       },
       "viewId": "m43-04-04-kraft"
-    },
-    {
-      "image": "../../assets/images/products/flame-paper-baking-cups-01.webp",
-      "alt": {
-        "en": "Flame-Shaped Baking Cups — pink cup with pointed folds",
-        "zh": "火焰纸杯，粉色纸杯尖角折边"
-      }
-    },
-    {
-      "image": "../../assets/images/products/flame-paper-baking-cups-02.webp",
-      "alt": {
-        "en": "Flame-Shaped Baking Cups — pink cup from the front",
-        "zh": "火焰纸杯，粉色火焰杯正视"
-      }
     },
     {
       "image": "../../assets/images/products/flame-paper-baking-cups-140-m15-size-comparison.webp",

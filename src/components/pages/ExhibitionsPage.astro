@@ -1,7 +1,12 @@
 ---
 import { Image } from "astro:assets";
 import BaseLayout from "../../layouts/BaseLayout.astro";
-import { t, confirmedLocalized, type Locale } from "../../i18n/utils";
+import {
+  t,
+  confirmedLocalized,
+  type Locale,
+  localized,
+} from "../../i18n/utils";
 import { site } from "../../config/site";
 import { localePath } from "../../i18n/routing";
 import { resolveSiteImage } from "../../lib/site-images";
@@ -20,12 +25,18 @@ interface Props {
   event?: Exhibition;
 }
 const { locale, event } = Astro.props;
-const heading = event?.name[locale] ?? t("m54.exhibitions", locale);
+const heading = event
+  ? localized(event.name, locale)
+  : t("m54.exhibitions", locale);
 const stand = event
   ? t("m54.booth", locale, { hall: event.hall, booth: event.booth })
   : "";
 const desc = event
-  ? [exhibitionDates(event, locale), event.venue[locale], stand].join(" · ")
+  ? [
+      exhibitionDates(event, locale),
+      localized(event.venue, locale),
+      stand,
+    ].join(" · ")
   : t("m54.exintro", locale);
 const archive = site.factoryProfile.tradeShowPhotos[0];
 const image = resolveSiteImage(archive?.image);
@@ -33,16 +44,16 @@ const schema = event
   ? {
       "@context": "https://schema.org",
       "@type": "Event",
-      name: event.name[locale],
+      name: localized(event.name, locale),
       startDate: event.startDate,
       endDate: event.endDate,
       url: new URL(localePath(exhibitionPath(event), locale), site.domain).href,
       location: {
         "@type": "Place",
-        name: event.venue[locale],
+        name: localized(event.venue, locale),
         address: {
           "@type": "PostalAddress",
-          addressLocality: event.city[locale],
+          addressLocality: localized(event.city, locale),
           addressCountry: "CN",
         },
       },
@@ -87,7 +98,8 @@ const schema = event
               <div>
                 <dt>{t("m54.eventWhere", locale)}</dt>
                 <dd>
-                  {event.city[locale]} · {event.venue[locale]}
+                  {localized(event.city, locale)} ·{" "}
+                  {localized(event.venue, locale)}
                 </dd>
               </div>
               <div>

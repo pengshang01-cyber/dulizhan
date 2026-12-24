@@ -14,6 +14,11 @@ describe("print catalogue", () => {
         "150×65×50 mm",
         "175×75×50 mm",
       ]);
+      expect(box?.sizes[0]).toContain(
+        locale === "zh"
+          ? "外沿长 × 宽 172 × 104 mm"
+          : "Outer rim length × width 172 × 104 mm",
+      );
       const hidden = {
         name: { en: "Off sale" },
         draft: true,
@@ -37,6 +42,15 @@ describe("print catalogue", () => {
           return p.draft ? [] : [p.slug as string];
         });
       const listed = catalog.categories.flatMap((c) => c.products);
+      const sushi = listed.find((p) => p.slug === "paper-sushi-boxes");
+      expect(sushi?.sizes).toHaveLength(8);
+      expect(sushi?.sizes[0]).toContain(
+        (locale === "zh" ? "外沿长 × 宽" : "Outer rim length × width") +
+          " 140 × 80 mm",
+      );
+      expect(
+        listed.some((p) => p.slug === "mini-rectangular-paper-boxes"),
+      ).toBe(false);
       expect(listed.map((p) => p.slug).sort()).toEqual(live.sort());
       expect(catalog.categories.every((c) => c.products.length)).toBe(true);
       expect(JSON.stringify(catalog)).not.toMatch(/TODO_|\[TODO|placeholder/i);

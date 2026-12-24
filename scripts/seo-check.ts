@@ -54,6 +54,12 @@ async function filesIn(dir: string): Promise<string[]> {
 }
 export async function checkSeo(directory: string) {
   const errors: string[] = [];
+  // Astro 输出会在原文件名后面加版本串，按名称核对，防止新增展示位置漏掉完整显示规则。
+  const productImages = new Set(
+    (await readdir(resolve("src/assets/images/products"))).map(
+      (name) => name.split(".")[0],
+    ),
+  );
   const warnings: string[] = [];
   const files = await filesIn(directory);
   const htmlFiles = files.filter((file) => file.endsWith(".html"));
@@ -72,6 +78,26 @@ export async function checkSeo(directory: string) {
     const html = await readFile(file, "utf8");
     const document = parse(html);
     const nodes = elements(document);
+    for (const node of nodes) {
+      if (node.tagName !== "img") continue;
+      const url = attr(node, "src"),
+        fileName = url.split("/").at(-1)?.split(".")[0];
+      const marked = node.attrs.some((a) => a.name === "data-product-image");
+      if (!marked && !(fileName && productImages.has(fileName))) continue;
+      const classes = attr(node, "class"),
+        style = attr(node, "style");
+      if (
+        !marked ||
+        /(?:^|[:\s!])object-(?:cover|fill)\b|\bscale-1(?:0[1-9]|[1-9]\d)\b/.test(
+          classes,
+        ) ||
+        /object-fit\s*:\s*(?:cover|fill)|scale(?:[xy]?\(|\s*:\s*)\s*(?:1\.\d*[1-9]|[2-9]|[1-9]\d)/i.test(
+          style,
+        )
+      ) {
+        errors.push(`${route}: 产品图必须完整显示，不能放大裁切 ${url}`);
+      }
+    }
     const publicPage = !/^\/(?:zh\/)?style-?guide$/.test(routeKey(route));
     if (
       publicPage &&
@@ -107,7 +133,7 @@ export async function checkSeo(directory: string) {
       nodes.find((node) => node.tagName === "html")!,
       "lang",
     );
-    const chinese = language === "zh-CN";
+    const chinese = /^zh(?:-|$)/i.test(language);
     const select = (tag: string, key?: string, value?: string) =>
       nodes.filter(
         (node) =>
@@ -148,6 +174,11 @@ export async function checkSeo(directory: string) {
       if (seen.has(key))
         errors.push(`${route}: ${name} 与 ${seen.get(key)} 重复`);
       else seen.set(key, route);
+      const minimum =
+        name === "title" ? (chinese ? 15 : 30) : chinese ? 40 : 70;
+      const length = [...value.trim()].length;
+      if (length < minimum)
+        errors.push(`${route}: ${name} ${length} 字符，少于 ${minimum}`);
       if ([...value].length > limit)
         warnings.push(
           `${route}: ${name} ${[...value].length} 字符，超过 ${limit}`,

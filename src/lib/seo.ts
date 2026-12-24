@@ -1,3 +1,6 @@
+import { companyFigures, factoryLocation } from "./company";
+import { socialAccounts } from "./social-links";
+import { isMarket, locales, tags } from "../i18n/locales";
 import { site, type SiteConfig } from "../config/site";
 import { confirmedLocalized, t, type Locale } from "../i18n/utils";
 import { localePath, unlocalizedPath } from "../i18n/routing";
@@ -8,8 +11,8 @@ export { confirmedText, configuredOrigin };
 
 export function permanentlyNoindex(path: string) {
   if (path.startsWith("/factory-models/")) return true;
-  return /^\/(?:zh\/)?(?:inquiry|thank-you|styleguide|quality|customize\/5039|404(?:\.html)?)\/?$/.test(
-    path,
+  return /^\/(?:inquiry|thank-you|styleguide|quality|customize\/5039|404(?:\.html)?)\/?$/.test(
+    unlocalizedPath(path),
   );
 }
 
@@ -40,13 +43,19 @@ export function staticPageMeta(path: string, locale: Locale) {
 
 export function productMeta(data: ProductData, locale: Locale) {
   const name = confirmedLocalized(data.title, locale) ?? data.slug;
+  const description =
+    confirmedLocalized(data.seoDescription, locale) ||
+    t("seo.product.description", locale, { name });
+  // 部分英文搜索描述与正文共用整段介绍。只在完整首句能独立概括时缩短搜索摘要。
+  const first = description.match(/^.{30,153}?[.!?。](?=\s)/u)?.[0];
   return {
     title:
       confirmedLocalized(data.seoTitle, locale) ||
       t("seo.product.title", locale, { name }),
     description:
-      confirmedLocalized(data.seoDescription, locale) ||
-      t("seo.product.description", locale, { name }),
+      isMarket(locale) && description.length > 155 && first
+        ? first
+        : description,
   };
 }
 
@@ -56,21 +65,52 @@ export function organizationData(
   config: SiteConfig = site,
   logo?: string,
   image?: string,
+  categories: string[] = [],
 ): StructuredData {
   const origin = configuredOrigin(config.domain);
+  const { founded, employees, machines } = companyFigures(config);
+  const brand = confirmedText(config.shortName.en);
+  const email = confirmedText(config.email);
+  const telephone = confirmedText(config.phone);
+  const equipment = config.stats.find((stat) => stat.id === "machines");
+  const label = equipment && confirmedLocalized(equipment.label, locale);
   return {
     "@context": "https://schema.org",
     "@type": "Organization",
     ...(origin && { "@id": origin + "/#organization", url: origin + "/" }),
     name: confirmedLocalized(config.companyName, locale),
+    legalName: confirmedText(config.companyName.en),
+    brand: brand ? { "@type": "Brand", name: brand } : undefined,
+    foundingDate: founded,
+    knowsAbout: categories,
+    numberOfEmployees: employees
+      ? { "@type": "QuantitativeValue", minValue: employees }
+      : undefined,
+    description:
+      [
+        confirmedLocalized(config.tagline, locale),
+        machines && label ? label + " " + machines + "+" : undefined,
+      ]
+        .filter(Boolean)
+        .join(" · ") || undefined,
+    ...factoryLocation(config),
+    contactPoint:
+      email || telephone
+        ? {
+            "@type": "ContactPoint",
+            contactType: "sales",
+            email,
+            telephone,
+            availableLanguage: locales.map((language) => tags[language]),
+          }
+        : undefined,
     logo: config.logo && confirmedText(config.logo) ? logo : undefined,
     image,
-    email: confirmedText(config.email),
-    telephone: confirmedText(config.phone),
-    address: confirmedLocalized(config.factoryAddress, locale),
-    sameAs: Object.values(config.socialLinks)
-      .map(confirmedText)
-      .filter((url) => url !== undefined && configuredOrigin(url)),
+    email,
+    telephone,
+    sameAs: socialAccounts(config).flatMap(({ href, alias }) =>
+      alias ? [href, alias] : [href],
+    ),
   };
 }
 

@@ -137,7 +137,7 @@
 }
 
 /* 中文只调用系统字体；拉丁字符和数字仍优先使用现有本地字体。 */
-html[lang="zh-CN"] {
+html:lang(zh) {
   --font-sans:
     "DM Sans", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei",
     "Noto Sans SC", sans-serif;
@@ -153,28 +153,28 @@ html[lang="zh-CN"] {
   --text-card-title--letter-spacing: 0;
 }
 
-html[lang="zh-CN"] :is(h1, h2, h3, h4, h5, h6, .font-display) {
+html:lang(zh) :is(h1, h2, h3, h4, h5, h6, .font-display) {
   letter-spacing: 0;
   line-height: 1.3;
   font-synthesis-style: none;
 }
 
-html[lang="zh-CN"] .font-display em {
+html:lang(zh) .font-display em {
   font-style: normal;
 }
 
 /* 中文短语独立成行；不足一行时平衡分配文字，避免末尾孤字。 */
-html[lang="zh-CN"] :is(h1, h2, h3, h4, h5, h6, .display-heading-phrase) {
+html:lang(zh) :is(h1, h2, h3, h4, h5, h6, .display-heading-phrase) {
   text-wrap: balance;
   word-break: normal;
   overflow-wrap: normal;
 }
 
-html[lang="zh-CN"] .display-heading.text-section-title {
+html:lang(zh) .display-heading.text-section-title {
   font-size: clamp(1.64rem, 2.87vw, 2.56rem);
 }
 
-html[lang="zh-CN"] .display-heading-phrase {
+html:lang(zh) .display-heading-phrase {
   max-width: 100%;
 }
 
@@ -250,6 +250,7 @@ html[lang="zh-CN"] .display-heading-phrase {
 }
 .blog-prose table {
   display: block;
+  width: max-content;
   max-width: 100%;
   overflow-x: auto;
   border-collapse: collapse;
@@ -277,4 +278,113 @@ html[lang="zh-CN"] .display-heading-phrase {
   overflow-x: auto;
   padding: 1rem;
   background: var(--color-paper);
+}
+
+/* 保持单词和型号完整，只有极长的词才在边界处换行。 */
+html:not(:lang(en), :lang(zh))
+  :is(h1, h2, h3, p, dd, button, label, summary, footer a) {
+  overflow-wrap: anywhere;
+}
+html:not(:lang(en), :lang(zh)) :is(button, .m54-btn) {
+  white-space: normal;
+}
+html[dir="rtl"] body,
+html[dir="rtl"]
+  :is(
+    h1,
+    h2,
+    h3,
+    h4,
+    button,
+    input,
+    textarea,
+    select,
+    .font-display,
+    .font-sans,
+    dt,
+    dd
+  ) {
+  font-family: Tahoma, "Segoe UI", Arial, sans-serif;
+  letter-spacing: normal;
+}
+html[dir="rtl"] :is(h1, h2, h3, h4) {
+  line-height: 1.38;
+}
+[dir="rtl"] :is(.text-left, th, td) {
+  text-align: start;
+}
+[dir="rtl"]
+  :is(
+    a[href^="tel:"],
+    a[href^="mailto:"],
+    a[href^="https://wa.me/"],
+    input[type="tel"],
+    input[type="email"],
+    input[type="number"],
+    input[type="url"],
+    time,
+    .figure-band dd,
+    [data-factory-count]
+  ) {
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+[dir="rtl"]
+  :is(
+    .hero-tabs,
+    .nav-shell,
+    .nav-tools,
+    .nav-columns,
+    .nav-mobile,
+    .hero-slide
+  ) {
+  direction: rtl;
+}
+[dir="rtl"] [aria-hidden="true"]:is(span, svg).directional {
+  transform: scaleX(-1);
+}
+
+[dir="rtl"] .button-primary > span[aria-hidden="true"],
+[dir="rtl"] [data-rotation-play] {
+  transform: scaleX(-1);
+}
+[dir="rtl"] [data-contact-float] {
+  right: auto;
+  left: 1rem;
+}
+[dir="rtl"] .m54,
+[dir="rtl"] :is(.m54-btn, a, .m54-text, .nav-shell) {
+  font-family: Tahoma, "Segoe UI", Arial, sans-serif;
+  letter-spacing: normal;
+}
+[dir="rtl"] :is(.border-l-2, .border-l-4) {
+  border-left-width: 0;
+  border-inline-start-width: 2px;
+}
+[dir="rtl"] .pl-4 {
+  padding-left: 0;
+  padding-inline-start: 1rem;
+}
+[dir="rtl"] .pl-5 {
+  padding-left: 0;
+  padding-inline-start: 1.25rem;
+}
+[dir="rtl"] [data-buying-points] {
+  list-style-position: inside;
+}
+[dir="rtl"]
+  :is(input, textarea):not(
+    [type="tel"],
+    [type="email"],
+    [type="number"],
+    [type="url"]
+  ) {
+  unicode-bidi: plaintext;
+}
+
+/* 产品图片始终放在画框内。让白边留在图片本身，窄屏和长图也不截边。 */
+img[data-product-image] {
+  object-fit: contain;
+  object-position: center;
+  background-color: white;
 }

@@ -1,7 +1,7 @@
 ---
 import { t, type Locale, confirmedLocalized } from "../../i18n/utils";
 import { site } from "../../config/site";
-import { localePath } from "../../i18n/routing";
+import FactoryDocuments from "../FactoryDocuments.astro";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import "../../styles/factory-pages.css";
 interface Props {
@@ -17,19 +17,18 @@ const { locale } = Astro.props;
     " | " +
     confirmedLocalized(site.shortName, locale)
   }
-  description={t("nav.quality", locale)}
+  description={t("documents.summary", locale)}
   noindex
 >
   <div class="m54">
     <section class="inner-lead">
       <div class="m54-wrap">
         <h1>{t("nav.quality", locale)}</h1>
+        <a class="m54-text" href="#test-reports">
+          {t("documents.reports", locale)} <span aria-hidden="true">↓</span>
+        </a>
       </div>
     </section>
-    <section class="m54-wrap m54-section">
-      <a class="m54-btn mt-7" href={localePath("/contact/#quote", locale)}>
-        {t("nav.contact", locale)} ↗
-      </a>
-    </section>
+    <FactoryDocuments locale={locale} />
   </div>
 </BaseLayout>

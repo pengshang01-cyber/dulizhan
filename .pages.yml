@@ -44,6 +44,216 @@ settings:
   content:
     merge: true
 content:
+  - name: copy-es
+    label: 翻译 · 西班牙语
+    type: file
+    path: src/i18n/markets/es.json
+    fields:
+      - name: entries
+        label: 文字对照
+        description: 搜索原文，只修改译文，保留原文、编号和数字。
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{fields.zh} · {fields.en}"
+        type: object
+        fields:
+          - name: id
+            type: string
+            label: 界面文字编号
+            description: 有编号的行请保持不变。
+          - name: en
+            type: text
+            label: 英文原文
+            description: 用来对照和定位，请勿修改。
+          - name: zh
+            type: text
+            label: 中文对照
+            description: 查看原意，请勿修改。
+          - name: text
+            type: text
+            label: 西班牙语译文
+            required: true
+            description: 保留数字、型号、单位和花括号里的代号。
+  - name: copy-fr
+    label: 翻译 · 法语
+    type: file
+    path: src/i18n/markets/fr.json
+    fields:
+      - name: entries
+        label: 文字对照
+        description: 搜索原文，只修改译文，保留原文、编号和数字。
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{fields.zh} · {fields.en}"
+        type: object
+        fields:
+          - name: id
+            type: string
+            label: 界面文字编号
+            description: 有编号的行请保持不变。
+          - name: en
+            type: text
+            label: 英文原文
+            description: 用来对照和定位，请勿修改。
+          - name: zh
+            type: text
+            label: 中文对照
+            description: 查看原意，请勿修改。
+          - name: text
+            type: text
+            label: 法语译文
+            required: true
+            description: 保留数字、型号、单位和花括号里的代号。
+  - name: copy-de
+    label: 翻译 · 德语
+    type: file
+    path: src/i18n/markets/de.json
+    fields:
+      - name: entries
+        label: 文字对照
+        description: 搜索原文，只修改译文，保留原文、编号和数字。
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{fields.zh} · {fields.en}"
+        type: object
+        fields:
+          - name: id
+            type: string
+            label: 界面文字编号
+            description: 有编号的行请保持不变。
+          - name: en
+            type: text
+            label: 英文原文
+            description: 用来对照和定位，请勿修改。
+          - name: zh
+            type: text
+            label: 中文对照
+            description: 查看原意，请勿修改。
+          - name: text
+            type: text
+            label: 德语译文
+            required: true
+            description: 保留数字、型号、单位和花括号里的代号。
+  - name: copy-pt
+    label: 翻译 · 葡萄牙语（巴西）
+    type: file
+    path: src/i18n/markets/pt.json
+    fields:
+      - name: entries
+        label: 文字对照
+        description: 搜索原文，只修改译文，保留原文、编号和数字。
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{fields.zh} · {fields.en}"
+        type: object
+        fields:
+          - name: id
+            type: string
+            label: 界面文字编号
+            description: 有编号的行请保持不变。
+          - name: en
+            type: text
+            label: 英文原文
+            description: 用来对照和定位，请勿修改。
+          - name: zh
+            type: text
+            label: 中文对照
+            description: 查看原意，请勿修改。
+          - name: text
+            type: text
+            label: 葡萄牙语（巴西）译文
+            required: true
+            description: 保留数字、型号、单位和花括号里的代号。
+  - name: copy-ru
+    label: 翻译 · 俄语
+    type: file
+    path: src/i18n/markets/ru.json
+    fields:
+      - name: entries
+        label: 文字对照
+        description: 搜索原文，只修改译文，保留原文、编号和数字。
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{fields.zh} · {fields.en}"
+        type: object
+        fields:
+          - name: id
+            type: string
+            label: 界面文字编号
+            description: 有编号的行请保持不变。
+          - name: en
+            type: text
+            label: 英文原文
+            description: 用来对照和定位，请勿修改。
+          - name: zh
+            type: text
+            label: 中文对照
+            description: 查看原意，请勿修改。
+          - name: text
+            type: text
+            label: 俄语译文
+            required: true
+            description: 保留数字、型号、单位和花括号里的代号。
+  - name: copy-zh-hant
+    label: 翻译 · 繁體中文
+    type: file
+    path: src/i18n/zh-hant.json
+    fields:
+      - name: entries
+        label: 简繁对照
+        description: 依简体原文逐条核对繁体文案。
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{fields.zh}"
+        fields:
+          - name: zh
+            label: 简体原句
+            type: text
+            required: true
+            description: 和原文保持一致，原文改动后请同步更新。
+          - name: text
+            type: text
+            label: 繁体译文
+            description: 保留型号、机构名、数字和花括号里的代号。
+            required: true
+  - name: copy-ar
+    label: 翻译 · 阿拉伯语
+    type: file
+    path: src/i18n/markets/ar.json
+    fields:
+      - name: entries
+        label: 文字对照
+        description: 搜索原文，只修改译文，保留原文、编号和数字。
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{fields.zh} · {fields.en}"
+        type: object
+        fields:
+          - name: id
+            type: string
+            label: 界面文字编号
+            description: 有编号的行请保持不变。
+          - name: en
+            type: text
+            label: 英文原文
+            description: 用来对照和定位，请勿修改。
+          - name: zh
+            type: text
+            label: 中文对照
+            description: 查看原意，请勿修改。
+          - name: text
+            type: text
+            label: 阿拉伯语译文
+            required: true
+            description: 保留数字、型号、单位和花括号里的代号。
   - name: print-side-5039
     label: 5039 圆纸片印刷设置
     type: file
@@ -201,7 +411,7 @@ content:
         type: object
         list:
           min: 1
-          max: 18
+          max: 20
         required: true
         fields:
           - name: image
@@ -1109,6 +1319,74 @@ content:
         type: date
         options:
           format: yyyy-MM-dd
+      - name: coverAlt
+        label: 封面图说明
+        type: object
+        description: 用一句话说明图片中看得到的内容，请勿重复文章标题。
+        fields:
+          - {
+              name: en,
+              label: 英语,
+              type: string,
+              description: 说明画面主体和可见细节。,
+              required: true,
+            }
+          - {
+              name: zh,
+              label: 简体中文,
+              type: string,
+              description: 说明画面主体和可见细节。,
+              required: true,
+            }
+          - {
+              name: zh-hant,
+              label: 繁體中文,
+              type: string,
+              description: 说明画面主体和可见细节。,
+              required: true,
+            }
+          - {
+              name: es,
+              label: 西班牙语,
+              type: string,
+              description: 说明画面主体和可见细节。,
+              required: true,
+            }
+          - {
+              name: fr,
+              label: 法语,
+              type: string,
+              description: 说明画面主体和可见细节。,
+              required: true,
+            }
+          - {
+              name: de,
+              label: 德语,
+              type: string,
+              description: 说明画面主体和可见细节。,
+              required: true,
+            }
+          - {
+              name: pt,
+              label: 葡萄牙语,
+              type: string,
+              description: 说明画面主体和可见细节。,
+              required: true,
+            }
+          - {
+              name: ru,
+              label: 俄语,
+              type: string,
+              description: 说明画面主体和可见细节。,
+              required: true,
+            }
+          - {
+              name: ar,
+              label: 阿拉伯语,
+              type: string,
+              description: 说明画面主体和可见细节。,
+              required: true,
+            }
       - name: cover
         label: 文章封面
         description: 上传经确认的图片，建议 1600 × 900；不要用示例 Placeholder 作为正式封面。
@@ -1159,6 +1437,14 @@ content:
           format: markdown
           media: blog
           switcher: true
+      - name: bodyHant
+        label: 繁体中文正文
+        type: rich-text
+        description: 对照简体原文更新。站内链接保持英文路径，发布时自动切换语言。
+        options:
+          format: markdown
+          switcher: true
+          media: blog
       - name: bodyZh
         label: 正文（中文）
         description: 选填；留空时不生成中文文章，不把英文正文放进中文站。
@@ -1424,7 +1710,7 @@ content:
                     type: string
       - name: factoryVideoPoster
         label: 工厂视频封面
-        description: 可选；建议 1280 × 720，比例 16:9。仅配置有效 YouTube 视频 ID 后显示；不上传时沿用视频自带缩略图。
+        description: 上传对应视频的封面，建议用 16∶9 的 WebP。封面和视频编号都填好才显示，点击播放才加载 YouTube。
         type: image
         options:
           media: site
@@ -1648,12 +1934,12 @@ content:
         fields:
           - name: value
             label: 显示数值（文字）
-            description: 以文字保存。成立年份填 2002；逗号和加号也要保留，例如 8,000,000 或 30+。
+            description: 以文字保存。开厂年份只填四位数字，中英文共用。其他数字保留逗号和加号，例如 12,000+ 或 30+。
             type: string
             required: true
           - name: id
             label: 指标标识
-            description: 成立年份使用 founded，方便首页读取。其他指标可留空。
+            description: 成立年份用 founded，员工用 employees，设备用 machines。其他指标可留空。
             type: string
           - name: valueZh
             label: 中文数字写法
@@ -1675,14 +1961,26 @@ content:
                 description: 选填；中文留空时回退显示英文。
                 type: string
                 default: ""
+      - name: customerTypes
+        label: 客户类型（英文）
+        description: 填写已确认的客户类型，用于搜索工具读取的英文公司资料。
+        type: string
+      - name: customPrinting
+        label: 定制印刷说明（英文）
+        description: 只写已确认的服务范围，用于搜索工具读取的英文公司资料。
+        type: string
+      - name: youtubeChannelUrl
+        label: YouTube 固定频道网址
+        description: 同一个频道的完整网址，路径以 /channel/UC 开头。仅在填写 YouTube 主页后生效，不会多出一个图标。
+        type: string
       - name: youtubeVideoId
         label: YouTube 视频编号
         description: 只填视频编号，不填整个网址；TODO_ 占位或留空时隐藏视频区块。
         type: string
         default: ""
       - name: certificates
-        label: 证书
-        description: 只填写工厂真实持有且可公开的证书；没有名称或图片时不展示证书卡片。
+        label: 体系认证、生产许可与检测报告
+        description: 只登记工厂允许公开的资料。检测报告要写清送检样品，不能推广到其他产品。
         type: object
         list:
           collapsible:
@@ -1690,26 +1988,127 @@ content:
             summary: "{name.en}"
         default: []
         fields:
+          - name: kind
+            label: 资料类别
+            description: 按原件选择。检测报告和体系认证分开展示。
+            type: select
+            required: true
+            options:
+              values:
+                - { value: certificate, label: 认证或生产许可 }
+                - { value: report, label: 检测报告 }
+          - name: id
+            label: 资料简称
+            description: 填写唯一的英文小写简称，可含数字和短横线。已有简称请保留，避免页面链接失效。
+            type: string
+            required: true
           - name: name
-            label: 证书名称
-            description: 英文必填；中文选填，留空时中文页面使用英文。
+            label: 资料名称
+            description: 按工厂核对后的中英文名称填写。
             type: object
             required: true
             fields:
               - name: en
-                label: 证书名称（英文）
-                description: 填写英文；未确认的资料使用 TODO_ 开头的占位值。
+                label: 英文
+                description: 填写资料名称的英文内容，两个语言版本要一致。
                 type: string
                 required: true
               - name: zh
-                label: 证书名称（中文）
-                description: 选填；中文留空时回退显示英文。
+                label: 中文
+                description: 填写资料名称的中文内容，两个语言版本要一致。
                 type: string
-                default: ""
+                required: true
+          - name: number
+            label: 证书号或报告号
+            description: 按原件填写，保留开头的零。
+            type: string
+            required: true
+          - name: issuer
+            label: 发证或检测机构
+            description: 检测报告必填。只填写工厂已确认的机构名称。
+            type: object
+            fields:
+              - name: en
+                label: 英文
+                description: 填写发证或检测机构的英文内容，两个语言版本要一致。
+                type: string
+              - name: zh
+                label: 中文
+                description: 填写发证或检测机构的中文内容，两个语言版本要一致。
+                type: string
+          - name: scope
+            label: 证书范围或产品类别
+            description: 仅认证或许可证必填，按工厂核对过的范围填写。
+            type: object
+            fields:
+              - name: en
+                label: 英文
+                description: 填写证书范围或产品类别的英文内容，两个语言版本要一致。
+                type: string
+              - name: zh
+                label: 中文
+                description: 填写证书范围或产品类别的中文内容，两个语言版本要一致。
+                type: string
+          - name: code
+            label: FSC 代码
+            description: 仅产销监管链证书填写，和证书号分开。
+            type: string
+          - name: validFrom
+            label: 有效期开始日
+            description: 证书有明确起始日时按年-月-日填写。
+            type: string
+          - name: validUntil
+            label: 有效期至
+            description: 认证或许可证必填，按年-月-日填写。北京时间到期当天起隐藏。
+            type: string
+          - name: reportDate
+            label: 报告日期
+            description: 检测报告必填，按年-月-日填写。
+            type: string
+          - name: sample
+            label: 送检样品
+            description: 检测报告必填，写清颜色、材料和具体产品。
+            type: object
+            fields:
+              - name: en
+                label: 英文
+                description: 填写送检样品的英文内容，两个语言版本要一致。
+                type: string
+              - name: zh
+                label: 中文
+                description: 填写送检样品的中文内容，两个语言版本要一致。
+                type: string
+          - name: result
+            label: 检测结论
+            description: 检测报告必填，结论仅限所列送检样品。
+            type: object
+            fields:
+              - name: en
+                label: 英文
+                description: 填写检测结论的英文内容，两个语言版本要一致。
+                type: string
+              - name: zh
+                label: 中文
+                description: 填写检测结论的中文内容，两个语言版本要一致。
+                type: string
+          - name: basis
+            label: 检测依据
+            description: 只有工厂提供了依据的检测报告才填写。
+            type: object
+            fields:
+              - name: en
+                label: 英文
+                description: 填写检测依据的英文内容，两个语言版本要一致。
+                type: string
+              - name: zh
+                label: 中文
+                description: 填写检测依据的中文内容，两个语言版本要一致。
+                type: string
           - name: imagePath
-            label: 证书图片
-            description: 从对应媒体目录上传或选择图片；缺少实拍时使用明确标注的占位图。
+            label: 资料首页预览图
+            description: 仅选用已遮挡个人信息的 WebP 首页图，放在网站资料的 credentials 目录，文件名为 doc-资料简称.webp。不得上传完整报告。
             type: image
+            required: true
             options:
               media: site
       - name: socialLinks

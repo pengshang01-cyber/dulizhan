@@ -2,28 +2,38 @@
   "sku": "TODO_SKU_FOUR_COLOR_CUPCAKE_LINERS",
   "slug": "four-color-cupcake-liners",
   "category": "cupcake-liners.json",
-  "title": { "en": "Four-Color Cupcake Liners", "zh": "四色蛋糕纸托" },
+  "title": {
+    "en": "Four-Color Cupcake Liners",
+    "zh": "四色蛋糕纸托"
+  },
   "summary": {
     "en": "Four-Color Cupcake Liners in the cupcake liners range.",
     "zh": "四色蛋糕纸托，属于蛋糕纸托系列。"
   },
   "images": [
     {
-      "image": "../../assets/images/products/four-color-cupcake-liners-m49-101-01.webp",
+      "image": "../../assets/images/products/four-color-cupcake-liners-m76-upright.webp",
       "alt": {
-        "en": "Four-Color Cupcake Liners — White hearts on red",
-        "zh": "四色蛋糕纸托产品图，红底白色爱心"
-      }
+        "en": "Upright four-color cupcake liner with hearts on a peach grid",
+        "zh": "正放的四色蛋糕纸托，蜜桃格爱心"
+      },
+      "patternExample": true
     },
     {
       "image": "../../assets/images/categories/standard-cupcake-liners-placeholder.png"
     }
   ],
-  "material": { "en": "Baking paper", "zh": "蛋糕纸" },
+  "material": {
+    "en": "Baking paper",
+    "zh": "蛋糕纸"
+  },
   "gsm": 38,
   "sizes": [
     {
-      "name": { "en": "Four colors", "zh": "四色" },
+      "name": {
+        "en": "Four colors",
+        "zh": "四色"
+      },
       "shape": "round",
       "baseDiameterMm": 50,
       "heightMm": 30
@@ -32,7 +42,10 @@
   "colors": [],
   "patterns": [],
   "customizable": true,
-  "seoTitle": { "en": "Four-Color Cupcake Liners", "zh": "四色蛋糕纸托" },
+  "seoTitle": {
+    "en": "Four-Color Cupcake Liners",
+    "zh": "四色蛋糕纸托"
+  },
   "seoDescription": {
     "en": "Four-Color Cupcake Liners in the cupcake liners range.",
     "zh": "四色蛋糕纸托，属于蛋糕纸托系列。"
@@ -191,5 +204,6 @@
         }
       }
     ]
-  }
+  },
+  "photoFirst": true
 }

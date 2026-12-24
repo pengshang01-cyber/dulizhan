@@ -8,39 +8,16 @@
     "zh": "圆形透明 PET 托可承托冷甜点，方便看见托沿下的糕点外观。选型时把开口和底部同时对照点心及外包装。"
   },
   "buyerPoints": [
-    {
-      "en": "Material: Clear PET sheet.",
-      "zh": "材料：PET 透明片（塑料）。"
-    },
-    {
-      "en": "Base diameter: 50–75 mm.",
-      "zh": "底径：50–75 mm。"
-    },
-    {
-      "en": "Colors include Clear.",
-      "zh": "颜色可选透明。"
-    }
+    { "en": "Material: Clear PET sheet.", "zh": "材料：PET 透明片（塑料）。" },
+    { "en": "Base diameter: 50–75 mm.", "zh": "底径：50–75 mm。" },
+    { "en": "Colors include Clear.", "zh": "颜色可选透明。" }
   ],
   "images": [
     {
-      "image": "../../assets/images/products/round-pet-dessert-inserts-m49-425-01.webp",
+      "image": "../../assets/images/products/round-pet-dessert-inserts-m75-r20.webp",
       "alt": {
-        "en": "Round PET Dessert Inserts — Yellow floral on clear PET",
+        "en": "Round PET Dessert Inserts — Transparent with yellow flowers",
         "zh": "圆形 PET 塑料托产品图，透明底黄花"
-      }
-    },
-    {
-      "image": "../../assets/images/products/round-pet-dessert-inserts-01.webp",
-      "alt": {
-        "en": "Round PET Dessert Inserts — clear round fluted insert",
-        "zh": "圆形 PET 塑料托，透明圆形折纹甜品托"
-      }
-    },
-    {
-      "image": "../../assets/images/products/round-pet-dessert-inserts-02.webp",
-      "alt": {
-        "en": "Round PET Dessert Inserts — clear circular opening from above",
-        "zh": "圆形 PET 塑料托，透明圆形托开口俯视"
       }
     }
   ],
@@ -112,5 +89,6 @@
     "zh": "圆形透明 PET 托可承托冷甜点，方便看见托沿下的糕点外观。选型时把开口和底部同时对照点心及外包装。"
   },
   "featured": false,
-  "order": 1
+  "order": 1,
+  "photoFirst": true
 }

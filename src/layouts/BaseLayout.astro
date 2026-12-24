@@ -1,10 +1,19 @@
 ---
-import { t, type Locale } from "../i18n/utils";
+import { searchCopy } from "../lib/search-copy";
+import { locales, alternateTags, tags, openGraph } from "../i18n/locales";
+import {
+  t,
+  confirmedLocalized,
+  pageMessages,
+  type Locale,
+} from "../i18n/utils";
 import { localeFromPath, localePath, unlocalizedPath } from "../i18n/routing";
 import { site } from "../config/site";
 import { getImage } from "astro:assets";
 import { resolveSiteImage } from "../lib/site-images";
-import { getProducts } from "../lib/products";
+import { wordmarkFrame } from "../lib/site-logo";
+import { getProducts, getCategories } from "../lib/products";
+import { visibleCategories } from "../lib/category-visibility";
 import {
   configuredOrigin,
   organizationData,
@@ -51,28 +60,48 @@ const {
   ogType = "website",
 } = Astro.props;
 const defaults = staticPageMeta(pagePath, locale);
-const pageTitle = title ?? defaults?.title;
-const pageDescription = description ?? defaults?.description;
-if (!pageTitle || !pageDescription)
+const originalTitle = title ?? defaults?.title;
+const originalDescription = description ?? defaults?.description;
+if (!originalTitle || !originalDescription)
   throw new Error("页面缺少 SEO 文案：" + pagePath);
 const barePath = unlocalizedPath(pagePath);
-const paths = languagePaths ?? {
-  en: localePath(barePath, "en"),
-  ...(barePath.replace(/\/$/, "") !== "/styleguide" && {
-    zh: localePath(barePath, "zh"),
-  }),
-};
+const { pageTitle, pageDescription } = searchCopy(
+  barePath,
+  locale,
+  originalTitle,
+  originalDescription,
+);
+const paths: Partial<Record<Locale, string>> =
+  languagePaths ??
+  Object.fromEntries(
+    locales
+      .filter(
+        (code) =>
+          code === "en" || barePath.replace(/\/$/, "") !== "/styleguide",
+      )
+      .map((code) => [code, localePath(barePath, code)]),
+  );
+const messages = JSON.stringify(pageMessages(locale, barePath)).replaceAll(
+  "<",
+  "\\u003c",
+);
 const origin = configuredOrigin(site.domain) ?? Astro.url.origin;
 const canonicalUrl = new URL(canonical?.toString() ?? pagePath, origin).href;
 const alternate = (language: Locale) => new URL(paths[language]!, origin).href;
 const blockIndexing = !site.allowIndexing;
 const logoSource = resolveSiteImage(site.logo);
-const favicon = logoSource
-  ? await getImage({ src: logoSource, width: 48, format: "png" })
-  : undefined;
+const wordmark = wordmarkFrame(locale, site.logo);
 const logo = logoSource
-  ? await getImage({ src: logoSource, width: 256, format: "png" })
+  ? await getImage({
+      src: logoSource,
+      ...(wordmark ?? { width: 256 }),
+      format: "png",
+    })
   : undefined;
+const favicon =
+  logoSource && !wordmark
+    ? await getImage({ src: logoSource, width: 48, format: "png" })
+    : logo;
 const shareSource = resolveSiteImage(site.ogImage);
 const defaultShareImage = shareSource
   ? await getImage({
@@ -86,24 +115,26 @@ const defaultShareImage = shareSource
 const defaultShareUrl =
   defaultShareImage && new URL(defaultShareImage.src, origin).href;
 const shareImage = og?.image ? new URL(og.image, origin).href : defaultShareUrl;
+const publicProducts = await getProducts();
 const organization = organizationData(
   locale,
   site,
   logo && new URL(logo.src, origin).href,
   defaultShareUrl,
+  visibleCategories(await getCategories(), publicProducts).flatMap(
+    ({ label }) => confirmedLocalized(label, locale) ?? [],
+  ),
 );
-const publishedSlugs = (await getProducts())
-  .map(({ data }) => data.slug)
-  .join(" ");
+const publishedSlugs = publicProducts.map(({ data }) => data.slug).join(" ");
 ---
 
 <!doctype html>
-<html lang={locale === "zh" ? "zh-CN" : "en"}>
+<html lang={tags[locale]} dir={locale === "ar" ? "rtl" : "ltr"}>
   <head>
     <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <slot name="head" />
     {favicon && <link rel="icon" type="image/png" href={favicon.src} />}
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
     {locale === "en" && barePath !== "/" && (
       <link
         rel="preload"
@@ -116,13 +147,16 @@ const publishedSlugs = (await getProducts())
     <title>{pageTitle}</title>
     <meta name="description" content={pageDescription} />
     <link rel="canonical" href={canonicalUrl} />
-    <link rel="alternate" hreflang="en" href={alternate("en")} />
-    {paths.zh && (
-      <link rel="alternate" hreflang="zh-CN" href={alternate("zh")} />
+    {locales.map(
+      (code) =>
+        paths[code] &&
+        alternateTags(code).map((tag) => (
+          <link rel="alternate" hreflang={tag} href={alternate(code)} />
+        )),
     )}
     <link rel="alternate" hreflang="x-default" href={alternate("en")} />
     <meta property="og:type" content={ogType} />
-    <meta property="og:locale" content={locale === "zh" ? "zh_CN" : "en_US"} />
+    <meta property="og:locale" content={openGraph[locale]} />
     <meta property="og:title" content={og?.title ?? pageTitle} />
     <meta
       property="og:description"
@@ -165,5 +199,11 @@ const publishedSlugs = (await getProducts())
     {mobileQuoteHref && <MobileQuote href={mobileQuoteHref} locale={locale} />}
     {!editorOnly && <ContactFloat locale={locale} />}
     {analyticsId && <CookieConsent locale={locale} />}
+    <script
+      type="application/json"
+      id="page-messages"
+      is:inline
+      set:html={messages}
+    />
   </body>
 </html>

@@ -32,21 +32,21 @@
       "row": 215,
       "modelLevel": "rough",
       "listedMm": {
-        "baseDiameter": 80.0,
-        "topDiameter": 100.0,
-        "height": 50.0
+        "baseDiameter": 80,
+        "topDiameter": 100,
+        "height": 50
       },
-      "dimensionsText": "底径80 口径100 高50",
+      "dimensionsText": "底径80 口径100（内圈，不含外翻薄边） 高50",
       "grammageGsm": 110,
       "thickness": null,
       "form": "round",
       "style": "fluted",
       "modelMm": {
-        "baseX": 80.0,
-        "baseY": 80.0,
-        "topX": 100.0,
-        "topY": 100.0,
-        "height": 50.0
+        "baseX": 80,
+        "baseY": 80,
+        "topX": 100,
+        "topY": 100,
+        "height": 50
       },
       "pleats": 38,
       "rimMm": 0,

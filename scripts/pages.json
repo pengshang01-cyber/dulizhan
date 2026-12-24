@@ -37,7 +37,7 @@
   },
   {
     "name": "product-detail",
-    "path": "/products/tulip-shaped-baking-cups/greaseproof-tulip-baking-cups/"
+    "path": "/products/tulip-shaped-baking-cups/tulip-baking-cups/"
   },
   {
     "name": "inquiry-empty",
@@ -46,30 +46,24 @@
   {
     "name": "inquiry-filled",
     "path": "/inquiry/",
-    "inquiryProducts": ["plain-cupcake-liners", "greaseproof-tulip-baking-cups"]
+    "inquiryProducts": ["plain-cupcake-liners", "tulip-baking-cups"]
   },
   {
     "name": "inquiry-quantities",
     "path": "/inquiry/",
-    "inquiryProducts": [
-      "plain-cupcake-liners",
-      "greaseproof-tulip-baking-cups"
-    ],
+    "inquiryProducts": ["plain-cupcake-liners", "tulip-baking-cups"],
     "inquiryQuantities": {
       "plain-cupcake-liners": "10,000",
-      "greaseproof-tulip-baking-cups": ""
+      "tulip-baking-cups": ""
     }
   },
   {
     "name": "contact-inquiry",
     "path": "/contact/?from=inquiry",
-    "inquiryProducts": [
-      "plain-cupcake-liners",
-      "greaseproof-tulip-baking-cups"
-    ],
+    "inquiryProducts": ["plain-cupcake-liners", "tulip-baking-cups"],
     "inquiryQuantities": {
       "plain-cupcake-liners": "10,000",
-      "greaseproof-tulip-baking-cups": ""
+      "tulip-baking-cups": ""
     }
   },
   {
@@ -106,7 +100,7 @@
   },
   {
     "name": "zh-product-detail",
-    "path": "/zh/products/tulip-shaped-baking-cups/greaseproof-tulip-baking-cups/"
+    "path": "/zh/products/tulip-shaped-baking-cups/tulip-baking-cups/"
   },
   {
     "name": "zh-inquiry-empty",
@@ -115,30 +109,24 @@
   {
     "name": "zh-inquiry-filled",
     "path": "/zh/inquiry/",
-    "inquiryProducts": ["plain-cupcake-liners", "greaseproof-tulip-baking-cups"]
+    "inquiryProducts": ["plain-cupcake-liners", "tulip-baking-cups"]
   },
   {
     "name": "zh-inquiry-quantities",
     "path": "/zh/inquiry/",
-    "inquiryProducts": [
-      "plain-cupcake-liners",
-      "greaseproof-tulip-baking-cups"
-    ],
+    "inquiryProducts": ["plain-cupcake-liners", "tulip-baking-cups"],
     "inquiryQuantities": {
       "plain-cupcake-liners": "10,000",
-      "greaseproof-tulip-baking-cups": ""
+      "tulip-baking-cups": ""
     }
   },
   {
     "name": "zh-contact-inquiry",
     "path": "/zh/contact/?from=inquiry",
-    "inquiryProducts": [
-      "plain-cupcake-liners",
-      "greaseproof-tulip-baking-cups"
-    ],
+    "inquiryProducts": ["plain-cupcake-liners", "tulip-baking-cups"],
     "inquiryQuantities": {
       "plain-cupcake-liners": "10,000",
-      "greaseproof-tulip-baking-cups": ""
+      "tulip-baking-cups": ""
     }
   },
   {
@@ -314,9 +302,21 @@
     "inquiryProducts": ["pet-coated-round-rolled-rim-baking-cups"],
     "milestones": ["M9.1"]
   },
-  { "name": "m10-home", "path": "/", "milestones": ["M10"] },
-  { "name": "m10-products", "path": "/products/", "milestones": ["M10"] },
-  { "name": "m10-about", "path": "/zh/about/", "milestones": ["M10"] },
+  {
+    "name": "m10-home",
+    "path": "/",
+    "milestones": ["M10"]
+  },
+  {
+    "name": "m10-products",
+    "path": "/products/",
+    "milestones": ["M10"]
+  },
+  {
+    "name": "m10-about",
+    "path": "/zh/about/",
+    "milestones": ["M10"]
+  },
   {
     "name": "m10-category-liners",
     "path": "/products/cupcake-liners/",
@@ -347,9 +347,21 @@
     "path": "/zh/products/tulip-shaped-baking-cups/flower-shaped-baking-cups/",
     "milestones": ["M10"]
   },
-  { "name": "m11-home", "path": "/", "milestones": ["M11"] },
-  { "name": "m11-about", "path": "/zh/about/", "milestones": ["M11"] },
-  { "name": "m11-contact", "path": "/zh/contact/", "milestones": ["M11"] },
+  {
+    "name": "m11-home",
+    "path": "/",
+    "milestones": ["M11"]
+  },
+  {
+    "name": "m11-about",
+    "path": "/zh/about/",
+    "milestones": ["M11"]
+  },
+  {
+    "name": "m11-contact",
+    "path": "/zh/contact/",
+    "milestones": ["M11"]
+  },
   {
     "name": "m11-shape-rectangle",
     "path": "/products/cake-boxes/rectangular-coated-paper-boxes/",
@@ -367,12 +379,24 @@
   },
   {
     "name": "m11-colors-tulip",
-    "path": "/zh/products/tulip-shaped-baking-cups/greaseproof-tulip-baking-cups/",
+    "path": "/zh/products/tulip-shaped-baking-cups/tulip-baking-cups/",
     "milestones": ["M11"]
   },
-  { "name": "m12-home", "path": "/", "milestones": ["M12"] },
-  { "name": "m12-about", "path": "/zh/about/", "milestones": ["M12"] },
-  { "name": "m12-custom", "path": "/zh/custom/", "milestones": ["M12"] },
+  {
+    "name": "m12-home",
+    "path": "/",
+    "milestones": ["M12"]
+  },
+  {
+    "name": "m12-about",
+    "path": "/zh/about/",
+    "milestones": ["M12"]
+  },
+  {
+    "name": "m12-custom",
+    "path": "/zh/custom/",
+    "milestones": ["M12"]
+  },
   {
     "name": "m12-category-liners",
     "path": "/products/cupcake-liners/",
@@ -403,7 +427,11 @@
     "path": "/zh/products/tulip-shaped-baking-cups/flower-shaped-baking-cups/",
     "milestones": ["M12"]
   },
-  { "name": "m13-home", "path": "/", "milestones": ["M13"] },
+  {
+    "name": "m13-home",
+    "path": "/",
+    "milestones": ["M13"]
+  },
   {
     "name": "m13-pet-round",
     "path": "/products/rolled-rim-baking-cups/pet-coated-round-rolled-rim-baking-cups/",
@@ -417,11 +445,6 @@
   {
     "name": "m13-pet-square",
     "path": "/zh/products/rolled-rim-baking-cups/pet-coated-square-rolled-rim-cups/",
-    "milestones": ["M13"]
-  },
-  {
-    "name": "m13-window-box",
-    "path": "/products/cake-boxes/window-cake-boxes/",
     "milestones": ["M13"]
   },
   {
@@ -442,11 +465,6 @@
   {
     "name": "m14-pet-square",
     "path": "/zh/products/rolled-rim-baking-cups/pet-coated-square-rolled-rim-cups/",
-    "milestones": ["M14"]
-  },
-  {
-    "name": "m14-window-box",
-    "path": "/products/cake-boxes/window-cake-boxes/",
     "milestones": ["M14"]
   },
   {

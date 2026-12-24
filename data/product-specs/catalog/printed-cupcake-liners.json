@@ -32,7 +32,7 @@
       "row": 26,
       "modelLevel": "standard",
       "listedMm": {
-        "baseDiameter": 25.0,
+        "baseDiameter": 25,
         "height": 17.5
       },
       "dimensionsText": "底径25 高17.5",
@@ -41,8 +41,8 @@
       "form": "round",
       "style": "fluted",
       "modelMm": {
-        "baseX": 25.0,
-        "baseY": 25.0,
+        "baseX": 25,
+        "baseY": 25,
         "topX": 33.526,
         "topY": 33.526,
         "height": 17.5
@@ -75,8 +75,8 @@
       "row": 27,
       "modelLevel": "standard",
       "listedMm": {
-        "baseDiameter": 25.0,
-        "height": 20.0
+        "baseDiameter": 25,
+        "height": 20
       },
       "dimensionsText": "底径25 高20",
       "grammageGsm": 40,
@@ -84,11 +84,11 @@
       "form": "round",
       "style": "fluted",
       "modelMm": {
-        "baseX": 25.0,
-        "baseY": 25.0,
+        "baseX": 25,
+        "baseY": 25,
         "topX": 34.744,
         "topY": 34.744,
-        "height": 20.0
+        "height": 20
       },
       "pleats": 40,
       "rimMm": 0,
@@ -118,7 +118,7 @@
       "row": 28,
       "modelLevel": "standard",
       "listedMm": {
-        "baseDiameter": 35.0,
+        "baseDiameter": 35,
         "height": 17.5
       },
       "dimensionsText": "底径35 高17.5",
@@ -127,8 +127,8 @@
       "form": "round",
       "style": "fluted",
       "modelMm": {
-        "baseX": 35.0,
-        "baseY": 35.0,
+        "baseX": 35,
+        "baseY": 35,
         "topX": 43.526,
         "topY": 43.526,
         "height": 17.5
@@ -161,8 +161,8 @@
       "row": 29,
       "modelLevel": "standard",
       "listedMm": {
-        "baseDiameter": 35.0,
-        "height": 20.0
+        "baseDiameter": 35,
+        "height": 20
       },
       "dimensionsText": "底径35 高20",
       "grammageGsm": 40,
@@ -170,11 +170,11 @@
       "form": "round",
       "style": "fluted",
       "modelMm": {
-        "baseX": 35.0,
-        "baseY": 35.0,
+        "baseX": 35,
+        "baseY": 35,
         "topX": 44.744,
         "topY": 44.744,
-        "height": 20.0
+        "height": 20
       },
       "pleats": 40,
       "rimMm": 0,
@@ -204,7 +204,7 @@
       "row": 30,
       "modelLevel": "standard",
       "listedMm": {
-        "baseDiameter": 35.0,
+        "baseDiameter": 35,
         "height": 22.5
       },
       "dimensionsText": "底径35 高22.5",
@@ -213,8 +213,8 @@
       "form": "round",
       "style": "fluted",
       "modelMm": {
-        "baseX": 35.0,
-        "baseY": 35.0,
+        "baseX": 35,
+        "baseY": 35,
         "topX": 45.962,
         "topY": 45.962,
         "height": 22.5
@@ -247,8 +247,8 @@
       "row": 31,
       "modelLevel": "standard",
       "listedMm": {
-        "baseDiameter": 40.0,
-        "height": 25.0
+        "baseDiameter": 40,
+        "height": 25
       },
       "dimensionsText": "底径40 高25",
       "grammageGsm": 40,
@@ -256,11 +256,11 @@
       "form": "round",
       "style": "fluted",
       "modelMm": {
-        "baseX": 40.0,
-        "baseY": 40.0,
+        "baseX": 40,
+        "baseY": 40,
         "topX": 52.179,
         "topY": 52.179,
-        "height": 25.0
+        "height": 25
       },
       "pleats": 40,
       "rimMm": 0,
@@ -282,6 +282,49 @@
       "url": "/models/catalog/printed-cupcake-liners/9-cm-blank.glb"
     },
     {
+      "id": "9-5-cm-blank",
+      "label": {
+        "en": "9.5 cm blank",
+        "zh": "9.5 cm 展开规格"
+      },
+      "row": 44,
+      "modelLevel": "standard",
+      "listedMm": {
+        "baseDiameter": 40,
+        "height": 27.5
+      },
+      "dimensionsText": "底径40 高27.5",
+      "grammageGsm": 40,
+      "thickness": null,
+      "form": "round",
+      "style": "fluted",
+      "modelMm": {
+        "baseX": 40,
+        "baseY": 40,
+        "topX": 53.397,
+        "topY": 53.397,
+        "height": 27.5
+      },
+      "pleats": 40,
+      "rimMm": 0,
+      "missing": ["请量杯口直径", "请拍一张能看清杯口和侧面褶子的近照"],
+      "estimated": [
+        "杯口未量，暂按 5039 侧壁向外张开的角度画成 53.397 mm。",
+        "褶子压下去多深尚未测量，按 5039 的比例并区分薄纸托、淋膜杯和卷口杯。"
+      ],
+      "pleatPlan": {
+        "group": "liner",
+        "count": 40,
+        "sourceKind": "factory-family",
+        "factorySource": "工厂 2026-12-03 口头确认",
+        "basis": "工厂给的常见范围是 38–40 道，这次按 40 道画。",
+        "referenceSpec": null,
+        "stockModel": false,
+        "hasSizeEvidence": true
+      },
+      "url": "/models/catalog/printed-liner-extra-sizes/9-5-cm-blank.glb"
+    },
+    {
       "id": "10-cm-blank",
       "label": {
         "en": "10 cm blank",
@@ -290,7 +333,7 @@
       "row": 32,
       "modelLevel": "standard",
       "listedMm": {
-        "baseDiameter": 45.0,
+        "baseDiameter": 45,
         "height": 27.5
       },
       "dimensionsText": "底径45 高27.5",
@@ -299,8 +342,8 @@
       "form": "round",
       "style": "fluted",
       "modelMm": {
-        "baseX": 45.0,
-        "baseY": 45.0,
+        "baseX": 45,
+        "baseY": 45,
         "topX": 58.397,
         "topY": 58.397,
         "height": 27.5
@@ -333,8 +376,8 @@
       "row": 33,
       "modelLevel": "standard",
       "listedMm": {
-        "baseDiameter": 45.0,
-        "height": 30.0
+        "baseDiameter": 45,
+        "height": 30
       },
       "dimensionsText": "底径45 高30",
       "grammageGsm": 40,
@@ -342,11 +385,11 @@
       "form": "round",
       "style": "fluted",
       "modelMm": {
-        "baseX": 45.0,
-        "baseY": 45.0,
+        "baseX": 45,
+        "baseY": 45,
         "topX": 59.615,
         "topY": 59.615,
-        "height": 30.0
+        "height": 30
       },
       "pleats": 40,
       "rimMm": 0,
@@ -423,7 +466,7 @@
       "row": 35,
       "modelLevel": "standard",
       "listedMm": {
-        "baseDiameter": 50.0,
+        "baseDiameter": 50,
         "height": 32.5
       },
       "dimensionsText": "底径50 高32.5",
@@ -432,8 +475,8 @@
       "form": "round",
       "style": "fluted",
       "modelMm": {
-        "baseX": 50.0,
-        "baseY": 50.0,
+        "baseX": 50,
+        "baseY": 50,
         "topX": 65.833,
         "topY": 65.833,
         "height": 32.5
@@ -466,8 +509,8 @@
       "row": 36,
       "modelLevel": "standard",
       "listedMm": {
-        "baseDiameter": 50.0,
-        "height": 35.0
+        "baseDiameter": 50,
+        "height": 35
       },
       "dimensionsText": "底径50 高35",
       "grammageGsm": 40,
@@ -475,11 +518,11 @@
       "form": "round",
       "style": "fluted",
       "modelMm": {
-        "baseX": 50.0,
-        "baseY": 50.0,
+        "baseX": 50,
+        "baseY": 50,
         "topX": 67.051,
         "topY": 67.051,
-        "height": 35.0
+        "height": 35
       },
       "pleats": 40,
       "rimMm": 0,
@@ -501,6 +544,49 @@
       "url": "/models/catalog/printed-cupcake-liners/12-cm-blank.glb"
     },
     {
+      "id": "12-5-cm-blank",
+      "label": {
+        "en": "12.5 cm blank",
+        "zh": "12.5 cm 展开规格"
+      },
+      "row": 45,
+      "modelLevel": "standard",
+      "listedMm": {
+        "baseDiameter": 50,
+        "height": 37.5
+      },
+      "dimensionsText": "底径50 高37.5",
+      "grammageGsm": 40,
+      "thickness": null,
+      "form": "round",
+      "style": "fluted",
+      "modelMm": {
+        "baseX": 50,
+        "baseY": 50,
+        "topX": 68.269,
+        "topY": 68.269,
+        "height": 37.5
+      },
+      "pleats": 40,
+      "rimMm": 0,
+      "missing": ["请量杯口直径", "请拍一张能看清杯口和侧面褶子的近照"],
+      "estimated": [
+        "杯口未量，暂按 5039 侧壁向外张开的角度画成 68.269 mm。",
+        "褶子压下去多深尚未测量，按 5039 的比例并区分薄纸托、淋膜杯和卷口杯。"
+      ],
+      "pleatPlan": {
+        "group": "liner",
+        "count": 40,
+        "sourceKind": "factory-family",
+        "factorySource": "工厂 2026-12-03 口头确认",
+        "basis": "工厂给的常见范围是 38–40 道，这次按 40 道画。",
+        "referenceSpec": null,
+        "stockModel": false,
+        "hasSizeEvidence": true
+      },
+      "url": "/models/catalog/printed-liner-extra-sizes/12-5-cm-blank.glb"
+    },
+    {
       "id": "13-cm-blank",
       "label": {
         "en": "13 cm blank",
@@ -509,8 +595,8 @@
       "row": 37,
       "modelLevel": "standard",
       "listedMm": {
-        "baseDiameter": 50.0,
-        "height": 40.0
+        "baseDiameter": 50,
+        "height": 40
       },
       "dimensionsText": "底径50 高40",
       "grammageGsm": 40,
@@ -518,11 +604,11 @@
       "form": "round",
       "style": "fluted",
       "modelMm": {
-        "baseX": 50.0,
-        "baseY": 50.0,
+        "baseX": 50,
+        "baseY": 50,
         "topX": 69.487,
         "topY": 69.487,
-        "height": 40.0
+        "height": 40
       },
       "pleats": 40,
       "rimMm": 0,

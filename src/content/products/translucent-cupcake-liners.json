@@ -12,10 +12,7 @@
       "en": "Translucent paper is available in 24 / 31 / 40 g/m².",
       "zh": "半透明纸，24 / 31 / 40 g/m² 可选。"
     },
-    {
-      "en": "Base diameter: 25–80 mm.",
-      "zh": "底径：25–80 mm。"
-    },
+    { "en": "Base diameter: 25–80 mm.", "zh": "底径：25–80 mm。" },
     {
       "en": "Colors include White, Yellow, Dark brown, Pink.",
       "zh": "颜色可选白色、黄色、深棕色、粉色。"
@@ -27,17 +24,31 @@
   ],
   "images": [
     {
-      "image": "../../assets/images/products/translucent-cupcake-liners-01.webp",
+      "image": "../../assets/images/products/translucent-cupcake-liners-m75-w16.webp",
       "alt": {
-        "en": "Translucent Cupcake Liners — translucent fluted liner at an angle",
-        "zh": "半透明纸托，半透明褶纹纸托斜视"
+        "en": "Translucent Cupcake Liners — White",
+        "zh": "半透明纸托产品图，白色"
       }
     },
     {
-      "image": "../../assets/images/products/translucent-cupcake-liners-02.webp",
+      "image": "../../assets/images/products/translucent-cupcake-liners-m78-01.webp",
       "alt": {
-        "en": "Translucent Cupcake Liners — round translucent liner from above",
-        "zh": "半透明纸托，圆形半透明纸托俯视"
+        "en": "Translucent Cupcake Liners — brown liner at an angle",
+        "zh": "半透明纸托，棕色纸托斜视"
+      }
+    },
+    {
+      "image": "../../assets/images/products/translucent-cupcake-liners-m78-02.webp",
+      "alt": {
+        "en": "Translucent Cupcake Liners — brown liner from above",
+        "zh": "半透明纸托，棕色纸托俯视"
+      }
+    },
+    {
+      "image": "../../assets/images/products/translucent-cupcake-liners-m78-03.webp",
+      "alt": {
+        "en": "Translucent Cupcake Liners — brown liner upside down",
+        "zh": "半透明纸托，棕色纸托倒扣"
       }
     }
   ],
@@ -152,5 +163,6 @@
     "zh": "半透明纸托的展示效果会受到蛋糕本身颜色影响。同一组陈列要搭配多种颜色时，可以把实际糕点放进样杯再比较。"
   },
   "featured": false,
-  "order": 10
+  "order": 10,
+  "photoFirst": true
 }

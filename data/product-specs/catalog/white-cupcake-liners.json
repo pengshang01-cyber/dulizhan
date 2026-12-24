@@ -26,23 +26,23 @@
     {
       "id": "11-cm",
       "label": {
-        "en": "11 cm",
-        "zh": "11 厘米"
+        "en": "Flat diameter 11 cm",
+        "zh": "压平直径 11 厘米"
       },
       "row": 50,
       "modelLevel": "standard",
       "listedMm": {},
-      "dimensionsText": "",
+      "dimensionsText": "压平直径 11 厘米",
       "grammageGsm": 38,
       "thickness": null,
       "form": "round",
       "style": "fluted",
       "modelMm": {
-        "baseX": 50.0,
-        "baseY": 50.0,
-        "topX": 69.0,
-        "topY": 69.0,
-        "height": 39.0
+        "baseX": 50,
+        "baseY": 50,
+        "topX": 69,
+        "topY": 69,
+        "height": 39
       },
       "pleats": 40,
       "rimMm": 0,

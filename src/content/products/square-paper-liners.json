@@ -2,7 +2,10 @@
   "sku": "TODO_SKU_SQUARE_PAPER_LINERS",
   "slug": "square-paper-liners",
   "category": "cupcake-liners.json",
-  "title": { "en": "Square Paper Cake Liners", "zh": "正方形纸托" },
+  "title": {
+    "en": "Square Paper Cake Liners",
+    "zh": "正方形纸托"
+  },
   "summary": {
     "en": "A square footprint makes this paper liner a useful match for small brownies and square cake portions. Measure the space at the bottom of the box if the dessert will travel in its liner.",
     "zh": "正方形纸托适合方块布朗尼或方形切件。点心需要连托装盒时，先量盒内底部能放下的边长。"
@@ -17,21 +20,18 @@
       "zh": "成形高度：25–30 mm。"
     },
     {
-      "en": "The small liner has a 45 × 45 mm base and the large liner has a 60 × 60 mm base. The soft paper opens out, so the width at the top can vary.",
-      "zh": "小号底部为 45 × 45 毫米，大号底部为 60 × 60 毫米。纸质柔软，开口宽度随摆放变化。"
-    },
-    {
-      "en": "Both sizes can be printed on the outside with your design or logo.",
-      "zh": "大小两款都可在外侧印您的图案或 Logo。"
+      "en": "For ordering: measure the space at the bottom of the box if the dessert will travel in its liner.",
+      "zh": "配型时可参考：点心需要连托装盒时，先量盒内底部能放下的边长。"
     }
   ],
   "images": [
     {
-      "image": "../../assets/images/products/square-paper-liners-m48-roses-yellow.webp",
+      "image": "../../assets/images/products/square-paper-liners-m76-upright.webp",
       "alt": {
-        "zh": "黄底玫瑰正方形纸托产品图，倒扣展示底部花纹",
-        "en": "Square paper cake liner, inverted to show the roses on yellow"
-      }
+        "en": "Square paper liner with white flowers on a yellow background",
+        "zh": "正放的黄底白花正方形纸托"
+      },
+      "patternExample": true
     },
     {
       "image": "../../assets/images/products/square-paper-liners-01.webp",
@@ -48,18 +48,27 @@
       }
     }
   ],
-  "material": { "en": "Baking paper", "zh": "蛋糕纸" },
+  "material": {
+    "en": "Baking paper",
+    "zh": "蛋糕纸"
+  },
   "gsm": 40,
   "sizes": [
     {
-      "name": { "en": "45×45×25 mm", "zh": "45×45×25 mm" },
+      "name": {
+        "en": "45×45×25 mm",
+        "zh": "45×45×25 mm"
+      },
       "heightMm": 25,
       "shape": "rectangular",
       "baseLengthMm": 45,
       "baseWidthMm": 45
     },
     {
-      "name": { "en": "60×60×30 mm", "zh": "60×60×30 mm" },
+      "name": {
+        "en": "60×60×30 mm",
+        "zh": "60×60×30 mm"
+      },
       "heightMm": 30,
       "shape": "rectangular",
       "baseLengthMm": 60,
@@ -69,7 +78,10 @@
   "colors": [],
   "patterns": [],
   "customizable": true,
-  "packaging": { "en": "1000 pcs/pack × 50 packs", "zh": "1000 个/包 × 50 包" },
+  "packaging": {
+    "en": "1000 pcs/pack × 50 packs",
+    "zh": "1000 个/包 × 50 包"
+  },
   "seoTitle": {
     "en": "Square Paper Cake Liners | Junbeili",
     "zh": "正方形纸托｜俊焙利"
@@ -112,5 +124,6 @@
         "image": "../../assets/images/products/square-paper-liners-m48-roses-pink.webp"
       }
     ]
-  }
+  },
+  "photoFirst": true
 }

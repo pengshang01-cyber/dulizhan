@@ -88,6 +88,24 @@
       "lidView": "without-lid"
     },
     {
+      "image": "../../assets/images/products/mushroom-baking-cups-m57-59-brown.webp",
+      "alt": {
+        "en": "Brown PET-coated mushroom baking cup with a white interior",
+        "zh": "PET 淋膜蘑菇杯（棕色外壁、白色内壁）"
+      },
+      "viewId": "brown",
+      "lidView": "without-lid"
+    },
+    {
+      "image": "../../assets/images/products/mushroom-baking-cups-m57-73-light-blue-green.webp",
+      "alt": {
+        "en": "Light blue-green PET-coated mushroom baking cup",
+        "zh": "PET 淋膜蘑菇杯（浅蓝绿色）"
+      },
+      "viewId": "light-blue-green",
+      "lidView": "without-lid"
+    },
+    {
       "image": "../../assets/images/products/mushroom-baking-cups-m56-68-white-with-lid.webp",
       "alt": {
         "en": "White pet-coated mushroom baking cup under a clear dome",

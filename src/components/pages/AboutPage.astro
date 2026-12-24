@@ -1,10 +1,12 @@
 ---
 import { Image } from "astro:assets";
+import FactoryDocuments from "../FactoryDocuments.astro";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import { site } from "../../config/site";
 import { resolveSiteImage } from "../../lib/site-images";
 import { localePath } from "../../i18n/routing";
 import { confirmedLocalized, t, type Locale } from "../../i18n/utils";
+import FactoryVideo from "../home/FactoryVideo.astro";
 import FactoryFigures from "../home/FactoryFigures.astro";
 import FactoryMotion from "../home/FactoryMotion.astro";
 import "../../styles/factory-pages.css";
@@ -53,6 +55,7 @@ const shows = site.factoryProfile.tradeShowPhotos.flatMap((e) => {
     </section>
     <FactoryMotion />
     <FactoryFigures locale={locale} />
+    <FactoryVideo locale={locale} />
     <section class="m54-wrap m54-section">
       <div class="section-head" data-factory-enter="0">
         <h2>{t("m54.inside", locale)}</h2>
@@ -88,6 +91,7 @@ const shows = site.factoryProfile.tradeShowPhotos.flatMap((e) => {
         </ol>
       </div>
     </section>
+    <FactoryDocuments locale={locale} />
     {shows.length > 0 && (
       <section class="m54-wrap m54-section">
         <div class="section-head" data-factory-enter="0">

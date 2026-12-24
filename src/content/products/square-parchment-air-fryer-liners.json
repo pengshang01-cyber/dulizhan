@@ -20,8 +20,8 @@
       "zh": "成形高度：45 mm。"
     },
     {
-      "en": "Colors include Natural kraft.",
-      "zh": "颜色可选本色。"
+      "en": "Colors include Natural kraft, White.",
+      "zh": "颜色可选本色、白色。"
     }
   ],
   "images": [
@@ -47,11 +47,17 @@
       }
     }
   ],
-  "material": { "en": "Silicone-coated parchment", "zh": "硅油纸" },
+  "material": {
+    "en": "Silicone-coated parchment",
+    "zh": "硅油纸"
+  },
   "gsm": 40,
   "sizes": [
     {
-      "name": { "en": "6 in", "zh": "6 英寸" },
+      "name": {
+        "en": "6 in",
+        "zh": "6 英寸"
+      },
       "heightMm": 45,
       "shape": "rectangular",
       "length": 160,
@@ -60,7 +66,10 @@
       "widthUnit": "mm"
     },
     {
-      "name": { "en": "8 in", "zh": "8 英寸" },
+      "name": {
+        "en": "8 in",
+        "zh": "8 英寸"
+      },
       "heightMm": 45,
       "shape": "rectangular",
       "length": 200,
@@ -69,7 +78,10 @@
       "widthUnit": "mm"
     },
     {
-      "name": { "en": "9 in", "zh": "9 英寸" },
+      "name": {
+        "en": "9 in",
+        "zh": "9 英寸"
+      },
       "heightMm": 45,
       "shape": "rectangular",
       "length": 230,
@@ -78,7 +90,18 @@
       "widthUnit": "mm"
     }
   ],
-  "colors": [{ "en": "Natural kraft", "zh": "本色", "swatch": "#be9b70" }],
+  "colors": [
+    {
+      "en": "Natural kraft",
+      "zh": "本色",
+      "swatch": "#be9b70"
+    },
+    {
+      "en": "White",
+      "zh": "白色",
+      "swatch": "#ffffff"
+    }
+  ],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
   "packagingDetails": {

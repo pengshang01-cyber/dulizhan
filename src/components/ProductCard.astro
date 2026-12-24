@@ -6,15 +6,16 @@ import {
   getProductCategory,
   inquiryProduct,
   productHref,
-  sizeSummary,
   type Product,
 } from "../lib/products";
 import AddToInquiryButton from "./AddToInquiryButton.astro";
+import { cardDimensions } from "../lib/measurement-guide";
 import { modelPoster } from "../lib/product-model";
 interface Props {
   locale?: Locale;
   product: Product;
   priority?: boolean;
+  searchable?: boolean;
 }
 const { product, priority = false } = Astro.props;
 const { data } = product;
@@ -27,15 +28,21 @@ const placeholder = cover.src.includes("placeholder");
 const inquiryEntry = inquiryProduct(data, locale);
 const title = inquiryEntry.title;
 const badge = confirmedLocalized(data.badge, locale);
-const size = sizeSummary(data.sizes, locale);
+const size = cardDimensions(data, locale);
 ---
 
 <article
   class="relative isolate flex h-full min-w-0 flex-col rounded-panel border border-line bg-white transition-colors focus-within:border-copper hover:border-copper"
   data-product-card={data.slug}
+  data-search-title={
+    Astro.props.searchable
+      ? [title, data.title.en, data.title.zh].join(" ")
+      : undefined
+  }
 >
   <div class="relative border-b border-line bg-paper">
     <Image
+      data-product-image
       src={cover}
       alt={
         poster
@@ -52,10 +59,7 @@ const size = sizeSummary(data.sizes, locale);
       format="webp"
       loading={priority ? "eager" : "lazy"}
       fetchpriority={priority ? "high" : undefined}
-      class:list={[
-        "aspect-[5/4] w-full rounded-t-panel",
-        placeholder ? "object-cover" : "bg-white object-contain",
-      ]}
+      class="aspect-[5/4] w-full rounded-t-panel bg-white object-contain"
     />
     {badge && (
       <span
@@ -97,7 +101,14 @@ const size = sizeSummary(data.sizes, locale);
         {title}
       </a>
     </h2>
-    {size && <p class="mt-3 text-sm leading-relaxed text-ink-soft">{size}</p>}
+    {size && (
+      <p
+        data-size-summary
+        class="mt-3 text-sm leading-relaxed wrap-anywhere text-ink-soft"
+      >
+        {size}
+      </p>
+    )}
     <p class="mt-5 text-[0.625rem] font-extrabold tracking-[0.14em] text-copper uppercase">
       {t("products.askPricing", locale)}
     </p>

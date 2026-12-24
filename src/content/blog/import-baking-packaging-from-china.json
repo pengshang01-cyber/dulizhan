@@ -1,0 +1,41 @@
+{
+  "title": {
+    "en": "How do I import baking packaging from a factory in China?",
+    "zh": "从中国工厂进口烘焙包装，询价到发货怎么走？"
+  },
+  "description": {
+    "en": "Prepare a quote request, confirm samples and payment, then compare EXW, FOB and CIF by delivery point, freight and insurance before booking shipment.",
+    "zh": "整理询价单、确认样品和付款条件，按交货地点、运费和保险比较 EXW、FOB、CIF 报价，再安排发货。"
+  },
+  "date": "2026-12-20",
+  "cover": "../../assets/images/products/pet-coated-rectangular-rolled-rim-cups-pinkrect.webp",
+  "tags": [
+    {
+      "en": "Importing",
+      "zh": "进口采购"
+    },
+    {
+      "en": "Buying guide",
+      "zh": "采购指南"
+    }
+  ],
+  "relatedProducts": [
+    "pet-coated-rectangular-rolled-rim-cups",
+    "printed-cupcake-liners"
+  ],
+  "draft": false,
+  "bodyEn": "Send the factory the product, dimensions, quantities by size, packaging and destination. Ask for a quote with a named delivery point, check a sample and confirm the payment and production schedule in writing. Compare freight and insurance on the same basis before choosing a shipping term.\n\n## Give the factory enough detail to price the same item\n\nInclude the product link, paper or coating, base and opening dimensions, height, colors and print file if applicable. Separate sizes and show the quantity per color. Give the sales pack and carton requirements, or ask the factory to quote its available pack.\n\nState the destination country and city or port. Tell the factory when you need the goods and which documents your importer requires. If your forwarder needs carton counts and outer dimensions, request them before accepting a freight estimate. The [packing and carton guide](/blog/bakery-packaging-packs-and-carton-counts/) explains how to compare the quantities.\n\n## Compare the delivery points\n\n{{site.quotationTerms}}\n\n| Term | Name this place | What to budget for |\n| --- | --- | --- |\n| [EXW](https://academy.iccwbo.org/incoterms/article/incoterms-2020-exw-or-ddp/) | Agreed collection point | The seller makes the goods available. The buyer generally arranges loading, export clearance and transport. |\n| [FOB](https://academy.iccwbo.org/incoterms/article/incoterms-2020-fas-or-fob/) | Port of shipment | The seller delivers on board the vessel nominated by the buyer. The buyer arranges the main carriage. |\n| [CIF](https://academy.iccwbo.org/incoterms/article/incoterms-2020-cfr-or-cif/) | Port of destination | The seller pays freight and arranges insurance to the named port. Check the coverage and the remaining destination costs. |\n\nFOB and CIF are for sea or inland waterway transport. Under both, risk passes to the buyer when the goods are on board at the port of shipment. With CIF the seller pays for carriage farther than the point where risk transfers. Ask your forwarder to identify destination charges and local delivery separately.\n\n## From a sample to release for shipment\n\n1. **Agree on the sample.** {{site.sampleCost}} Check the fit, printing and pack against your order.\n2. **Confirm the order.** Record the approved sample, quantity split, delivery term and named place. {{site.paymentTerms}}\n3. **Check timing.** {{site.productionLeadTime}} Confirm the dispatch date, transit and arrival separately.\n4. **Reconcile the shipment.** Compare the agreed quantities with the packing details. Check with your importer which documents are needed for the destination before goods leave.\n\nStart with a [rectangular rolled-rim cup](/products/rolled-rim-baking-cups/pet-coated-rectangular-rolled-rim-cups/) or [printed cupcake liner](/products/cupcake-liners/printed-cupcake-liners/). [Send your destination, quantity and preferred trade term](/contact/#quote) for a quote.",
+  "bodyZh": "先把产品、尺寸、各规格数量、包装和目的地发给工厂。报价时写明交货地点，核对样品后，再把付款条件和生产排期写清楚。比较不同报价前，先对齐运费和保险各算到哪里。\n\n## 把要买的东西说到能直接报价\n\n附上产品链接，写清用纸或淋膜、杯底和杯口尺寸、高度、颜色。有印刷要求时附设计稿。不同尺寸分开列，每种颜色写明数量。说明零售包装和外箱要求，或者请工厂按能提供的包装报价。\n\n目的地写到国家和城市或港口，并说明需要到货的日子、当地进口方要看哪些文件。货代要用箱数和外箱尺寸估运费时，先找工厂要齐这些信息。可以按[包装和装箱数量核对方法](/zh/blog/bakery-packaging-packs-and-carton-counts/)检查总数。\n\n## 看清货交到哪一步\n\n{{site.quotationTerms}}\n\n| 条款 | 要写明的地点 | 哪些费用需要考虑 |\n| --- | --- | --- |\n| [EXW](https://academy.iccwbo.org/incoterms/article/incoterms-2020-exw-or-ddp/) | 约定提货地点 | 卖方备好货供买方提取。买方通常安排装车、出口清关和运输。 |\n| [FOB](https://academy.iccwbo.org/incoterms/article/incoterms-2020-fas-or-fob/) | 装运港 | 卖方把货装上买方指定的船，买方安排主要航程的运输。 |\n| [CIF](https://academy.iccwbo.org/incoterms/article/incoterms-2020-cfr-or-cif/) | 目的港 | 卖方支付到约定目的港的运费并安排保险。还要看保险范围和到港后有哪些费用。 |\n\nFOB 和 CIF 适用于海运或内河运输。两者都是货物在装运港装上船时，风险转给买方。CIF 下，卖方还要支付风险转移之后到目的港的运费。请货代把目的港费用和当地送货费另外列清楚。\n\n## 从样品确认到发货\n\n1. **确认样品。** {{site.sampleCost}} 对照订单核对尺寸、印刷和包装。\n2. **确认订单。** 记录确认过的样品、分色数量、贸易条款和具体地点。{{site.paymentTerms}}\n3. **核对时间。** {{site.productionLeadTime}} 分别确认发货日期、在途时间和到货安排。\n4. **核对发货资料。** 把订单数量与装箱明细对上。发货前请进口方确认目的地需要哪些文件。\n\n可以先选[长方形卷口杯](/zh/products/rolled-rim-baking-cups/pet-coated-rectangular-rolled-rim-cups/)或[印花蛋糕纸托](/zh/products/cupcake-liners/printed-cupcake-liners/)，再[带上目的地、数量和贸易条款询价](/zh/contact/#quote)。",
+  "coverAlt": {
+    "en": "Rectangular pink baking cup with a white interior and rolled rim",
+    "zh": "长方形粉色烘焙杯，白色内壁和卷边清晰可见。",
+    "es": "Molde rectangular rosa con interior blanco y borde enrollado",
+    "fr": "Moule rectangulaire rose à intérieur blanc et bord roulé",
+    "de": "Rechteckige rosa Backform mit weißer Innenseite und Rollrand",
+    "pt": "Forma retangular rosa com interior branco e borda enrolada",
+    "ru": "Прямоугольная розовая форма с белой внутренней стороной и завальцованным краем",
+    "ar": "قالب خبز وردي مستطيل بحافة ملفوفة وسطح داخلي أبيض",
+    "zh-hant": "長方形粉色烘焙杯，白色內壁和捲邊清晰可見。"
+  },
+  "bodyHant": "先把產品、尺寸、各規格數量、包裝和目的地發給工廠。報價時寫明交貨地點，核對樣品後，再把付款條件和生產生產排程寫清楚。比較不同報價前，先對齊運費和保險各算到哪裡。\n\n## 把要買的東西說到能直接報價\n\n附上產品連結，寫清用紙或淋膜、杯底和杯口尺寸、高度、顏色。有印刷要求時附設計稿。不同尺寸分開列，每種顏色寫明數量。說明零售包裝和外箱要求，或者請工廠按能提供的包裝報價。\n\n目的地寫到國家和城市或港口，並說明需要到貨的日子、當地進口方要看哪些檔案。貨代要用箱數和外箱尺寸估運費時，先找工廠要齊這些資訊。可以按[包裝和每箱數量核對方法](/zh/blog/bakery-packaging-packs-and-carton-counts/)檢查總數。\n\n## 看清貨交到哪一步\n\n{{site.quotationTerms}}\n\n| 條款 | 要寫明的地點 | 哪些費用需要考慮 |\n| --- | --- | --- |\n| [EXW](https://academy.iccwbo.org/incoterms/article/incoterms-2020-exw-or-ddp/) | 約定提貨地點 | 賣方備好貨供買方提取。買方通常安排裝車、出口清關和運輸。 |\n| [FOB](https://academy.iccwbo.org/incoterms/article/incoterms-2020-fas-or-fob/) | 裝運港 | 賣方把貨裝上買方指定的船，買方安排主要航程的運輸。 |\n| [CIF](https://academy.iccwbo.org/incoterms/article/incoterms-2020-cfr-or-cif/) | 目的港 | 賣方支付到約定目的港的運費並安排保險。還要看保險範圍和到港後有哪些費用。 |\n\nFOB 和 CIF 適用於海運或內河運輸。兩者都是貨物在裝運港裝上船時，風險轉給買方。CIF 下，賣方還要支付風險轉移之後到目的港的運費。請貨代把目的港費用和當地送貨費另外列清楚。\n\n## 從樣品確認到出貨\n\n1. **確認樣品。** {{site.sampleCost}} 對照訂單核對尺寸、印刷和包裝。\n2. **確認訂單。** 記錄確認過的樣品、分色數量、貿易條款和具體地點。{{site.paymentTerms}}\n3. **核對時間。** {{site.productionLeadTime}} 分別確認出貨日期、在途時間和到貨安排。\n4. **核對出貨資料。** 把訂購數量與裝箱明細對上。出貨前請進口方確認目的地需要哪些檔案。\n\n可以先選[長方形捲口杯](/zh/products/rolled-rim-baking-cups/pet-coated-rectangular-rolled-rim-cups/)或[印花蛋糕紙托](/zh/products/cupcake-liners/printed-cupcake-liners/)，再[帶上目的地、數量和貿易條款詢價](/zh/contact/#quote)。"
+}

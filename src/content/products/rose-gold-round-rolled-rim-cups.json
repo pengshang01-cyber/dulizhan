@@ -22,10 +22,24 @@
   ],
   "images": [
     {
-      "image": "../../assets/images/products/rose-gold-round-rolled-rim-cups-01.webp",
+      "image": "../../assets/images/products/rose-gold-round-rolled-rim-cups-m78-01.webp",
       "alt": {
-        "en": "Rose Gold Round Rolled-Rim Cups — printed pink exterior and metallic lining",
-        "zh": "单面玫瑰金圆形卷口杯，粉色印花外壁和金属色内壁"
+        "en": "Rose Gold Round Rolled-Rim Cups — rose-gold lining and pink check exterior at an angle",
+        "zh": "单面玫瑰金圆形卷口杯，玫瑰金内壁和粉色格子外壁斜视"
+      }
+    },
+    {
+      "image": "../../assets/images/products/rose-gold-round-rolled-rim-cups-m78-02.webp",
+      "alt": {
+        "en": "Rose Gold Round Rolled-Rim Cups — pink check exterior from the side",
+        "zh": "单面玫瑰金圆形卷口杯，粉色格子外壁侧面"
+      }
+    },
+    {
+      "image": "../../assets/images/products/rose-gold-round-rolled-rim-cups-m78-03.webp",
+      "alt": {
+        "en": "Rose Gold Round Rolled-Rim Cups — upside down, showing the printed base",
+        "zh": "单面玫瑰金圆形卷口杯，倒扣看杯底图案"
       }
     }
   ],
@@ -69,5 +83,6 @@
     "zh": "单面玫瑰金圆形卷口杯，白色外壁可印刷，内壁玫瑰金。底径 50、口径 70、高 39 mm。"
   },
   "featured": false,
-  "order": 29
+  "order": 29,
+  "photoFirst": true
 }

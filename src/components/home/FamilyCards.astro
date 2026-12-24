@@ -20,7 +20,7 @@ const selected: Record<string, string> = {
   "cupcake-liners": "printed-cupcake-liners",
   "cake-boxes": "corrugated-cake-boxes",
   "rolled-rim-baking-cups": "pet-coated-round-rolled-rim-baking-cups",
-  "tulip-shaped-baking-cups": "greaseproof-tulip-baking-cups",
+  "tulip-shaped-baking-cups": "tulip-baking-cups",
   "pet-coated-baking-cups": "pet-coated-square-baking-cups",
 };
 const all = await getProducts(),
@@ -60,6 +60,7 @@ const entries = categories.flatMap((id) => {
     >
       <div>
         <Image
+          data-product-image
           src={c.image.image}
           alt={confirmedLocalized(c.image.alt, locale) ?? ""}
           widths={[250, 420, 600]}

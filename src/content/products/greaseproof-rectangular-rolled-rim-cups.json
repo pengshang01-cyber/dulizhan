@@ -26,17 +26,10 @@
   ],
   "images": [
     {
-      "image": "../../assets/images/products/greaseproof-rectangular-rolled-rim-cups-01.webp",
+      "image": "../../assets/images/products/greaseproof-rectangular-rolled-rim-cups-m75-w19.webp",
       "alt": {
-        "en": "Greaseproof Rectangular Rolled-Rim Cups — white rectangular cup at an angle",
-        "zh": "防油纸长方形卷口杯，白色长方杯斜视"
-      }
-    },
-    {
-      "image": "../../assets/images/products/greaseproof-rectangular-rolled-rim-cups-02.webp",
-      "alt": {
-        "en": "Greaseproof Rectangular Rolled-Rim Cups — white pleated wall from the side",
-        "zh": "防油纸长方形卷口杯，白色折纹杯壁侧视"
+        "en": "Greaseproof Rectangular Rolled-Rim Cups — White",
+        "zh": "防油纸长方形卷口杯产品图，白色"
       }
     },
     {
@@ -192,5 +185,6 @@
     "zh": "防油纸长方形卷口杯适合长条甜点，杯口有一圈卷边。配蛋糕或外盒时，分别看底面和开口尺寸。"
   },
   "featured": false,
-  "order": 22
+  "order": 22,
+  "photoFirst": true
 }

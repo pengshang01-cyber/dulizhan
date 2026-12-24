@@ -66,9 +66,29 @@ function successfulFetch() {
     .mockResolvedValueOnce(Response.json({ id: "test-message-id" }));
 }
 
+it.each(["en", "zh", "zh-hant", "es", "fr", "de", "pt", "ru", "ar"] as const)(
+  "accepts %s inquiries and tells sales which language to reply in",
+  async (locale) => {
+    const fetch = successfulFetch();
+    const result = await handleRequest(
+      request({ ...payload, locale }),
+      environment(),
+      { fetch },
+    );
+    expect(result.status).toBe(200);
+    const message = JSON.parse(String(fetch.mock.calls[1]?.[1]?.body));
+    expect(message.subject).toContain("新询盘");
+    expect(message.text).toContain("(" + locale + ")");
+    expect(message.text).toContain(payload.message);
+    expect(message.html).toContain(
+      (locale === "en" ? "" : "/" + locale) +
+        "/products/tulip-shaped-baking-cups/sample-cup/",
+    );
+  },
+);
 describe("exhibition visits", () => {
   const slug = "bakery-china-2027";
-  it.each(["en", "zh"] as const)(
+  it.each(["en", "zh", "zh-hant", "es", "fr", "de", "pt", "ru", "ar"] as const)(
     "puts only the chosen meeting in the %s email",
     (locale) => {
       const result = validateInquiryPayload({
@@ -78,10 +98,8 @@ describe("exhibition visits", () => {
       });
       if (!result.ok) throw new Error("Meeting should be accepted");
       const message = buildInquiryEmail(result.data, new Date("2026-12-10"));
-      const topic =
-        locale === "zh"
-          ? "Bakery China 2027 展位见面"
-          : "Bakery China 2027 booth meeting";
+      const topic = "Bakery China 2027 展位见面";
+      expect(message.text).toContain("(" + locale + ")");
       for (const part of [message.subject, message.html, message.text])
         expect(part).toContain(topic);
       expect(buildInquiryEmail(payload, new Date()).subject).not.toContain(
@@ -190,7 +208,7 @@ describe("inquiry payload validation", () => {
     ["name", "Buyer\r\nInjected"],
     ["country", "ZZ"],
     ["country", "cn"],
-    ["locale", "fr"],
+    ["locale", "xx"],
     ["sourceUrl", "javascript:alert(1)"],
     ["sourceUrl", "https://user:password@example.com"],
     ["quantity", "invented"],
@@ -282,6 +300,45 @@ describe("Worker inquiry API", () => {
       }
     },
   );
+
+  it.each(["", "/zh", "/zh-hant", "/es", "/fr", "/de", "/pt", "/ru", "/ar"])(
+    "郁金香 %s 的旧网址保留语言和查询条件",
+    async (prefix) => {
+      const base =
+        "https://junbeili.com" + prefix + "/products/tulip-shaped-baking-cups/";
+      for (const suffix of ["", "/"]) {
+        const res = await handleRequest(
+          new Request(
+            base + "greaseproof-tulip-baking-cups" + suffix + "?a=1&a=2",
+          ),
+          environment(),
+        );
+        expect(res.status).toBe(301);
+        expect(res.headers.get("Location")).toBe(
+          base + "tulip-baking-cups/?a=1&a=2",
+        );
+      }
+    },
+  );
+  for (const slug of ["window-cake-boxes", "mini-rectangular-paper-boxes"]) {
+    it.each(["", "/zh", "/zh-hant", "/es", "/fr", "/de", "/pt", "/ru", "/ar"])(
+      slug + " 下架后保留 %s 的语种和查询条件",
+      async (prefix) => {
+        const parent =
+          "https://junbeili.com" + prefix + "/products/cake-boxes/";
+        for (const suffix of ["", "/"]) {
+          const response = await handleRequest(
+            new Request(parent + slug + suffix + "?from=old&from=shop"),
+            environment(),
+          );
+          expect(response.status).toBe(301);
+          expect(response.headers.get("Location")).toBe(
+            parent + "?from=old&from=shop",
+          );
+        }
+      },
+    );
+  }
 
   it.each([
     ["/", "GET"],
@@ -665,9 +722,7 @@ describe("Worker inquiry API", () => {
       to: [env.INQUIRY_TO_EMAIL],
       reply_to: payload.email,
     });
-    expect(mail.subject).toBe(
-      "[EN] New Inquiry: Test Company - United Kingdom - 2",
-    );
+    expect(mail.subject).toBe("[英语] 新询盘：Test Company - 英国 - 2");
     expect(mail.html).toContain("<table");
     const productUrl = `${site.domain}/products/tulip-shaped-baking-cups/sample-cup/`;
     expect(mail.html).toContain(`<a href="${productUrl}">Test cup</a>`);
@@ -675,7 +730,7 @@ describe("Worker inquiry API", () => {
     expect(mail.html).not.toContain("SKU");
     expect(mail.html).not.toContain("TODO");
     expect(mail.text).not.toContain("TODO");
-    expect(mail.text).toContain("To be discussed");
+    expect(mail.text).toContain("待沟通");
     expect(mail.text).toContain("10000");
     expect(mail.text).toContain("2026-11-16T12:00:00.000Z");
     expect(mail.text).toContain("utm_campaign: test campaign");
@@ -760,8 +815,8 @@ describe("inquiry email", () => {
   it.each([
     [
       "en",
-      "[EN] New Inquiry: buyer@example.com - Not provided - 0",
-      "Country: Not provided",
+      "[英语] 新询盘：buyer@example.com - 未填写 - 0",
+      "国家或地区: 未填写",
     ],
     [
       "zh",
@@ -813,7 +868,7 @@ describe("inquiry email", () => {
       "sample-cup",
       "10,000–49,999",
       "utm_source: test",
-      "语言: zh",
+      "语言: 中文 (zh)",
       payload.sourceUrl,
     ])
       expect(mail.text).toContain(value);
@@ -864,6 +919,6 @@ describe("inquiry email", () => {
     expect(
       buildInquiryEmail({ ...payload, items: [], productSlug: "" }, new Date())
         .text,
-    ).toContain("No products in the inquiry list");
+    ).toContain("询价清单中暂无产品");
   });
 });

@@ -1,4 +1,5 @@
 ---
+import { englishNote } from "../../i18n/locales";
 import { localePath, productHref } from "../../i18n/routing";
 import type { Locale } from "../../i18n/utils";
 import FaqAccordion from "../FaqAccordion.astro";
@@ -12,17 +13,23 @@ import ProductCard from "../ProductCard.astro";
 import StyleGallery from "../StyleGallery.astro";
 import ProductGallery from "../ProductGallery.astro";
 import CatalogModelViewer from "../CatalogModelViewer.astro";
+import ProductMeasurements from "../ProductMeasurements.astro";
 import ProductSpecTable from "../ProductSpecTable.astro";
 import ProductTechnicalDetails from "../ProductTechnicalDetails.astro";
 import ProductModelGallery from "../ProductModelGallery.astro";
 import { isPrintProduct, templateBase } from "../../lib/print-products";
+import { readingOrder } from "../../i18n/locales";
 import CupCustomizer from "../CupCustomizer.astro";
 import { modelPoster } from "../../lib/product-model";
 import SectionHeading from "../SectionHeading.astro";
 import { productMeta, productData, configuredOrigin } from "../../lib/seo";
 import { site } from "../../config/site";
-import { confirmedLocalized, t } from "../../i18n/utils";
-import { productSpecifications } from "../../lib/product-specifications";
+import { productReports } from "../../lib/factory-documents";
+import { confirmedLocalized, localized, t } from "../../i18n/utils";
+import {
+  listedProductNotes,
+  productSpecifications,
+} from "../../lib/product-specifications";
 import {
   publicTechnicalSpec,
   technicalProperties,
@@ -44,6 +51,7 @@ interface Props {
 }
 const { product, related, matchingLid, matchingCups } = Astro.props;
 const { data } = product;
+const reports = productReports(site.certificates, data.slug, data.material?.zh);
 // 已换上产品图的款式，原先留档的占位图不进公开图库。
 const galleryImages = data.images.filter(
   ({ image }, index) => index === 0 || !/placeholder/i.test(image.src),
@@ -70,12 +78,11 @@ const template = isPrintProduct(data.slug)
   : "";
 const poster = modelPoster(data.slug);
 const summary = confirmedLocalized(data.summary, locale);
-const buyerPoints = (data.buyerPoints ?? [])
-  .map((point) => confirmedLocalized(point, locale))
-  .filter(Boolean);
+const { buyerPoints, packagingDetails } = listedProductNotes(data, locale);
 const {
   rows: specificationRows,
   sizes,
+  guide,
   columns,
   lids,
   lidColumns,
@@ -88,9 +95,8 @@ const {
   locale,
   offersCustomPrint ? t("products.pleaseInquire", locale) : undefined,
 );
-const labels = (
-  fields: typeof columns | typeof lidColumns | typeof packageColumns,
-) => fields.map(([field, label]) => [field, t(label, locale)] as const);
+const labels = (fields: readonly (readonly [string, string])[]) =>
+  fields.map(([field, label]) => [field, t(label, locale)] as const);
 let customizationAnswer = "products.customizationUnconfirmed";
 if (pilot) customizationAnswer = "products.customizationPreview";
 else if (data.customizable === true)
@@ -109,10 +115,7 @@ const bodySections = [
     t("products.customOptions", locale),
     confirmedLocalized(data.customOptions, locale),
   ],
-  [
-    t("products.packaging", locale),
-    confirmedLocalized(data.packagingDetails, locale),
-  ],
+  [t("products.packaging", locale), packagingDetails],
   [
     t("products.applications", locale),
     confirmedLocalized(data.applications, locale),
@@ -209,11 +212,11 @@ const faqs = data.faqs.flatMap(({ q, a }) => {
             <span class="text-sm">
               {t("customizer.templates", locale)} ·{" "}
               <a class="underline" href={template + ".svg"} download>
-                SVG
+                SVG{englishNote(locale)}
               </a>{" "}
               /{" "}
               <a class="underline" href={template + ".pdf"} download>
-                PDF
+                PDF{englishNote(locale)}
               </a>
             </span>
           </div>
@@ -249,7 +252,8 @@ const faqs = data.faqs.flatMap(({ q, a }) => {
             data-product-model
             class="mt-4 text-xs font-semibold tracking-[0.12em] wrap-anywhere text-ink-soft uppercase"
           >
-            {t("products.skuPrefix", locale)} {inquiryEntry.sku}
+            {t("products.skuPrefix", locale)}{" "}
+            <bdi dir="ltr">{inquiryEntry.sku}</bdi>
           </p>
         )}
         {summary && (
@@ -260,7 +264,7 @@ const faqs = data.faqs.flatMap(({ q, a }) => {
             data-baking-advice
             class="mt-4 border-l-2 border-copper pl-4 leading-relaxed"
           >
-            {bakingAdvice}
+            {readingOrder(bakingAdvice, locale)}
           </p>
         )}
         {buyerPoints.length > 0 && (
@@ -269,7 +273,7 @@ const faqs = data.faqs.flatMap(({ q, a }) => {
             class="mt-5 list-disc space-y-1.5 pl-5 text-sm leading-relaxed text-ink-soft"
           >
             {buyerPoints.map((point) => (
-              <li>{point}</li>
+              <li>{readingOrder(point, locale)}</li>
             ))}
           </ul>
         )}
@@ -349,6 +353,7 @@ const faqs = data.faqs.flatMap(({ q, a }) => {
     {data.styleGallery && data.styleGallery.styles.length > 0 && (
       <StyleGallery
         gallery={data.styleGallery}
+        images={galleryImages}
         locale={locale}
         quoteHref={quoteHref}
       />
@@ -377,7 +382,7 @@ const faqs = data.faqs.flatMap(({ q, a }) => {
                   {label}
                 </dt>
                 <dd class="mt-2 text-sm leading-relaxed wrap-anywhere">
-                  {value}
+                  {readingOrder(value, locale)}
                 </dd>
               </div>
             ))}
@@ -389,20 +394,30 @@ const faqs = data.faqs.flatMap(({ q, a }) => {
         >
           {t("order.more", locale)}
         </a>
-        <ProductSpecTable
-          name="size"
-          title={t("products.sizes", locale)}
-          rows={sizes}
-          columns={labels(columns)}
-        />
+        <div
+          class="mt-8 grid min-w-0 items-start gap-5 lg:grid-cols-[minmax(0,1fr)_minmax(20rem,32%)] xl:gap-7"
+          data-size-guide
+        >
+          {guide && <ProductMeasurements guide={guide} locale={locale} />}
+          <ProductSpecTable
+            name="size"
+            title={t("products.sizes", locale)}
+            rows={sizes}
+            columns={labels(columns)}
+            guide={guide}
+            unknown={t("products.pleaseInquire", locale)}
+          />
+        </div>
         <ProductSpecTable
           name="lid"
+          unknown={t("products.pleaseInquire", locale)}
           title={t("products.lidSpecifications", locale)}
           rows={lids}
           columns={labels(lidColumns)}
         />
         <ProductSpecTable
           name="package"
+          unknown={t("products.pleaseInquire", locale)}
           title={t("products.packagingBySize", locale)}
           rows={packages}
           columns={labels(packageColumns)}
@@ -410,6 +425,39 @@ const faqs = data.faqs.flatMap(({ q, a }) => {
         {technical && (
           <ProductTechnicalDetails spec={technical} locale={locale} />
         )}
+      </section>
+    )}
+
+    {reports.length > 0 && (
+      <section
+        aria-labelledby="sample-reports"
+        class="mt-10 rounded-panel border border-line bg-white p-5"
+      >
+        <h2
+          id="sample-reports"
+          class="font-display text-card-title font-normal"
+        >
+          {t("documents.related", locale)}
+        </h2>
+        <p class="mt-2 text-sm leading-relaxed text-ink-soft">
+          {t("documents.disclaimer", locale)}
+        </p>
+        <ul class="mt-4 grid gap-4 text-sm">
+          {reports.map((doc) => (
+            <li class="border-t border-line pt-4">
+              <a
+                href={localePath("/about/#doc-" + doc.id, locale)}
+                class="font-bold text-copper-dark underline underline-offset-4"
+              >
+                {localized(doc.name, locale)} →
+              </a>
+              <p class="mt-2 text-ink-soft">
+                {t("documents.sample", locale)} ·{" "}
+                {localized(doc.sample, locale)} — {doc.reportDate}
+              </p>
+            </li>
+          ))}
+        </ul>
       </section>
     )}
 
@@ -450,7 +498,7 @@ const faqs = data.faqs.flatMap(({ q, a }) => {
             aria-label={t("products.patterns", locale)}
           >
             {patterns.map((value) => (
-              <li>{value}</li>
+              <li>{readingOrder(value, locale)}</li>
             ))}
           </ul>
         )}
@@ -467,7 +515,7 @@ const faqs = data.faqs.flatMap(({ q, a }) => {
         {bodySections.map(([heading, value]) => (
           <section>
             <h2>{heading}</h2>
-            <p class="whitespace-pre-line">{value}</p>
+            <p class="whitespace-pre-line">{readingOrder(value, locale)}</p>
           </section>
         ))}
       </div>

@@ -1,6 +1,7 @@
 import { z } from "astro/zod";
 import { site } from "../config/site";
-import { confirmedLocalized, type Locale } from "../i18n/utils";
+import { localePath } from "../i18n/routing";
+import { confirmedLocalized, localized, t, type Locale } from "../i18n/utils";
 import { localizedText } from "../lib/content-fields";
 import data from "../data/faq.json";
 
@@ -55,14 +56,22 @@ function answerText(value: string, locale: Locale) {
   let missing = false;
   const answer = value.replace(/\{\{site\.(\w+)\}\}/g, (_, key: string) => {
     const policy = policyKeys.find((item) => item === key);
-    if (key !== "certificates" && !policy)
+    if (key !== "sampleReports" && !policy)
       throw new Error("FAQ 中的站点变量无效：" + key);
     const resolved = policy
       ? confirmedLocalized(site[policy], locale)
       : site.certificates
-          .map(({ name }) => confirmedLocalized(name, locale))
-          .filter(Boolean)
-          .join(", ");
+          .filter((doc) => doc.kind === "report")
+          .map((doc) =>
+            [
+              localized(doc.name, locale),
+              t("documents.sample", locale) +
+                " · " +
+                localized(doc.sample, locale),
+              doc.reportDate,
+            ].join(" — "),
+          )
+          .join("\n\n");
     if (!resolved) missing = true;
     return resolved ?? "";
   });
@@ -74,6 +83,14 @@ export function getFaqs(locale: Locale = "en") {
     const question = confirmedLocalized(q, locale);
     const template = confirmedLocalized(a, locale);
     const answer = template && answerText(template, locale);
-    return question && answer ? [{ topic, question, answer, featured }] : [];
+    const link = template?.includes("{{site.sampleReports}}")
+      ? {
+          href: localePath("/about/#certificates", locale),
+          label: t("documents.viewCerts", locale),
+        }
+      : undefined;
+    return question && answer
+      ? [{ topic, question, answer, featured, link }]
+      : [];
   });
 }

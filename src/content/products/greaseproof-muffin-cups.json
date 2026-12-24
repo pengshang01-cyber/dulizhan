@@ -2,10 +2,7 @@
   "sku": "TODO_SKU_GREASEPROOF_MUFFIN_CUPS",
   "slug": "greaseproof-muffin-cups",
   "category": "muffin-molded-cups.json",
-  "title": {
-    "en": "Greaseproof Muffin Cups",
-    "zh": "防油纸玛芬翻边杯"
-  },
+  "title": { "en": "Greaseproof Muffin Cups", "zh": "防油纸玛芬翻边杯" },
   "summary": {
     "en": "The turned edge frames a muffin in this greaseproof-paper cup. Check the height of the formed cup as well as its base when selecting a display box.",
     "zh": "防油纸玛芬翻边杯用翻起的杯边围住单只玛芬。选盒时可同时核对成形杯高和杯底尺寸。"
@@ -15,10 +12,7 @@
       "en": "Material: Greaseproof paper, no film coating, 80 g/m².",
       "zh": "材料：防油纸，不带淋膜，80 g/m²。"
     },
-    {
-      "en": "Base diameter: 50 mm.",
-      "zh": "底径：50 mm。"
-    },
+    { "en": "Base diameter: 50 mm.", "zh": "底径：50 mm。" },
     {
       "en": "Paper options include white, natural kraft, coffee.",
       "zh": "可选白色、本色、咖色。"
@@ -26,17 +20,24 @@
   ],
   "images": [
     {
-      "image": "../../assets/images/products/greaseproof-muffin-cups-01.webp",
+      "image": "../../assets/images/products/greaseproof-muffin-cups-m75-w08.webp",
       "alt": {
-        "en": "Greaseproof Muffin Cups — natural-color muffin cup at an angle",
-        "zh": "防油纸玛芬翻边杯，本色马芬杯斜视"
+        "en": "Greaseproof Muffin Cups — White",
+        "zh": "防油纸玛芬翻边杯产品图，白色"
       }
     },
     {
-      "image": "../../assets/images/products/greaseproof-muffin-cups-02.webp",
+      "image": "../../assets/images/products/greaseproof-muffin-cups-m75-n08.webp",
       "alt": {
-        "en": "Greaseproof Muffin Cups — round fluted opening from above",
-        "zh": "防油纸玛芬翻边杯，圆形褶纹杯口俯视"
+        "en": "Greaseproof Muffin Cups — Natural kraft",
+        "zh": "防油纸玛芬翻边杯产品图，本色"
+      }
+    },
+    {
+      "image": "../../assets/images/products/greaseproof-muffin-cups-m75-c08.webp",
+      "alt": {
+        "en": "Greaseproof Muffin Cups — Coffee brown",
+        "zh": "防油纸玛芬翻边杯产品图，咖色"
       }
     }
   ],
@@ -47,10 +48,7 @@
   "gsm": 80,
   "sizes": [
     {
-      "name": {
-        "en": "50×40 mm",
-        "zh": "50×40 mm"
-      },
+      "name": { "en": "50×40 mm", "zh": "50×40 mm" },
       "baseDiameterMm": 50,
       "heightMm": 40,
       "topDiameterMm": 90,
@@ -58,27 +56,13 @@
     }
   ],
   "colors": [
-    {
-      "en": "White",
-      "zh": "白色",
-      "swatch": "#ffffff"
-    },
-    {
-      "en": "Natural kraft",
-      "zh": "本色",
-      "swatch": "#be9b70"
-    },
-    {
-      "en": "Coffee",
-      "zh": "咖色"
-    }
+    { "en": "White", "zh": "白色", "swatch": "#ffffff" },
+    { "en": "Natural kraft", "zh": "本色", "swatch": "#be9b70" },
+    { "en": "Coffee", "zh": "咖色" }
   ],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
-  "packaging": {
-    "en": "100 pcs/pack × 30 packs",
-    "zh": "100 个/包 × 30 包"
-  },
+  "packaging": { "en": "100 pcs/pack × 30 packs", "zh": "100 个/包 × 30 包" },
   "seoTitle": {
     "en": "Greaseproof Muffin Cups | Junbeili",
     "zh": "防油纸玛芬翻边杯｜俊焙利"
@@ -88,5 +72,23 @@
     "zh": "防油纸玛芬翻边杯用翻起的杯边围住单只玛芬。选盒时可同时核对成形杯高和杯底尺寸。"
   },
   "featured": false,
-  "order": 63
+  "order": 63,
+  "photoFirst": true,
+  "styleGallery": {
+    "printable": true,
+    "styles": [
+      {
+        "image": "../../assets/images/products/greaseproof-muffin-cups-m75-w08.webp",
+        "name": { "en": "White", "zh": "白色" }
+      },
+      {
+        "image": "../../assets/images/products/greaseproof-muffin-cups-m75-n08.webp",
+        "name": { "en": "Natural kraft", "zh": "本色" }
+      },
+      {
+        "image": "../../assets/images/products/greaseproof-muffin-cups-m75-c08.webp",
+        "name": { "en": "Coffee brown", "zh": "咖色" }
+      }
+    ]
+  }
 }

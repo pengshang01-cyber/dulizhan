@@ -1,6 +1,11 @@
 ---
 import { site } from "../../config/site";
-import { confirmedLocalized, t, type Locale } from "../../i18n/utils";
+import {
+  confirmedLocalized,
+  localized,
+  t,
+  type Locale,
+} from "../../i18n/utils";
 import { confirmedText } from "../../lib/placeholders";
 interface Props {
   locale: Locale;
@@ -19,7 +24,9 @@ const { locale } = Astro.props;
       {site.stats
         .map((stat) => {
           const value = confirmedText(
-            (locale === "zh" && stat.valueZh) || stat.value,
+            stat.valueZh
+              ? localized({ en: stat.value, zh: stat.valueZh }, locale)
+              : stat.value,
           );
           const year = stat.id === "founded";
           return {

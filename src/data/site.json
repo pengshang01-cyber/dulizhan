@@ -113,13 +113,14 @@
   "stats": [
     {
       "id": "founded",
-      "value": "2002",
+      "value": "2012",
       "label": {
         "en": "Year founded",
         "zh": "成立年份"
       }
     },
     {
+      "id": "employees",
       "value": "70+",
       "label": {
         "en": "Employees",
@@ -134,6 +135,7 @@
       }
     },
     {
+      "id": "machines",
       "value": "200+",
       "label": {
         "en": "Machines",
@@ -156,19 +158,170 @@
       }
     }
   ],
-  "youtubeVideoId": "TODO_YOUTUBE_VIDEO_ID",
+  "customerTypes": "Food manufacturers, wholesalers, trading companies and retail chains",
+  "customPrinting": "Custom prints and logos are available on eligible products.",
+  "youtubeChannelUrl": "https://www.youtube.com/channel/UCNUhmhbMZ1C5L_MNaP9hjZw",
+  "youtubeVideoId": "UHhEucjlUIU",
+  "factoryVideoPoster": "../assets/images/site/junbeili-factory-tour.webp",
   "certificates": [
     {
+      "id": "iso9001",
+      "kind": "certificate",
       "name": {
-        "en": "TODO_CERTIFICATE_NAME"
-      }
+        "en": "ISO 9001:2015 Quality Management System Certification",
+        "zh": "ISO 9001:2015 质量管理体系认证"
+      },
+      "number": "SW24Q20683R0S",
+      "issuer": {
+        "en": "Shanghai Sailway Certification Co., Ltd.",
+        "zh": "上海赛威认证有限公司"
+      },
+      "validFrom": "2024-05-08",
+      "scope": {
+        "en": "Production of paper food containers within the scope of the license",
+        "zh": "许可证范围内食品用纸容器的生产"
+      },
+      "validUntil": "2027-05-07",
+      "imagePath": "../assets/images/site/credentials/doc-iso9001.webp"
+    },
+    {
+      "id": "license",
+      "kind": "certificate",
+      "name": {
+        "en": "National Industrial Product Production License",
+        "zh": "全国工业产品生产许可证"
+      },
+      "number": "粤XK16-205-00583",
+      "scope": {
+        "en": "Paper packaging, containers and related products for food use",
+        "zh": "食品用纸包装、容器等制品"
+      },
+      "validUntil": "2027-03-24",
+      "imagePath": "../assets/images/site/credentials/doc-license.webp"
+    },
+    {
+      "id": "fsc-coc",
+      "kind": "certificate",
+      "name": {
+        "en": "FSC Chain of Custody (COC) Certificate",
+        "zh": "FSC 产销监管链（COC）证书"
+      },
+      "number": "0203042",
+      "code": "SAI-COC-013501",
+      "issuer": {
+        "en": "SAI Global (Intertek)",
+        "zh": "SAI Global（Intertek）"
+      },
+      "validFrom": "2025-01-12",
+      "scope": {
+        "en": "Paperboard packaging, food wrapping paper and tableware",
+        "zh": "纸板包装、食品包装纸、餐具"
+      },
+      "validUntil": "2030-01-11",
+      "imagePath": "../assets/images/site/credentials/doc-fsc-coc.webp"
+    },
+    {
+      "id": "fda",
+      "kind": "report",
+      "name": {
+        "en": "US FDA 21 CFR 176.170 Test Report",
+        "zh": "美国 FDA 21 CFR 176.170 测试报告"
+      },
+      "number": "CANHL25011950001",
+      "issuer": {
+        "en": "SGS",
+        "zh": "SGS"
+      },
+      "reportDate": "2025-05-29",
+      "sample": {
+        "en": "White paper baking cup",
+        "zh": "白色烘焙纸杯"
+      },
+      "result": {
+        "en": "Pass",
+        "zh": "通过"
+      },
+      "imagePath": "../assets/images/site/credentials/doc-fda.webp"
+    },
+    {
+      "id": "pfas",
+      "kind": "report",
+      "name": {
+        "en": "PFAS Test Report",
+        "zh": "PFAS 检测报告"
+      },
+      "number": "CANEC26018431401",
+      "issuer": {
+        "en": "SGS",
+        "zh": "SGS"
+      },
+      "reportDate": "2026-07-13",
+      "sample": {
+        "en": "White cupcake liner",
+        "zh": "白色蛋糕纸托"
+      },
+      "result": {
+        "en": "None of the 725 PFAS tested were detected",
+        "zh": "所测 725 项 PFAS 均未检出"
+      },
+      "imagePath": "../assets/images/site/credentials/doc-pfas.webp"
+    },
+    {
+      "id": "lfgb",
+      "kind": "report",
+      "name": {
+        "en": "LFGB / EU Food Contact Materials Test Report",
+        "zh": "LFGB / 欧盟食品接触材料测试报告"
+      },
+      "number": "S241114045001-2",
+      "issuer": {
+        "en": "Soar Testing Certification (GuangDong)",
+        "zh": "Soar Testing Certification (GuangDong)"
+      },
+      "reportDate": "2024-11-20",
+      "sample": {
+        "en": "White paper cup",
+        "zh": "白色纸杯"
+      },
+      "result": {
+        "en": "Pass",
+        "zh": "通过"
+      },
+      "basis": {
+        "en": "German LFGB Sections 30 and 31, EU Regulation (EC) No 1935/2004",
+        "zh": "德国 LFGB 第 30、31 条，欧盟 (EC) No 1935/2004"
+      },
+      "imagePath": "../assets/images/site/credentials/doc-lfgb.webp"
+    },
+    {
+      "id": "gb",
+      "kind": "report",
+      "name": {
+        "en": "Chinese National Standard GB 4806.8-2022 Test Report",
+        "zh": "中国国标 GB 4806.8-2022 测试报告"
+      },
+      "number": "PTC26031302401C-CN01",
+      "issuer": {
+        "en": "精准通检测认证（广东）有限公司",
+        "zh": "精准通检测认证（广东）有限公司"
+      },
+      "reportDate": "2026-04-03",
+      "sample": {
+        "en": "Silicone-coated paper cup",
+        "zh": "硅油纸杯"
+      },
+      "result": {
+        "en": "Conforms",
+        "zh": "合格"
+      },
+      "imagePath": "../assets/images/site/credentials/doc-gb.webp"
     }
   ],
   "socialLinks": {
-    "youtube": "TODO_YOUTUBE_URL",
+    "youtube": "https://www.youtube.com/@junbeili",
     "tiktok": "TODO_TIKTOK_URL",
     "instagram": "TODO_INSTAGRAM_URL",
-    "facebook": "TODO_FACEBOOK_URL",
+    "facebook": "https://www.facebook.com/junbeili",
     "pinterest": "TODO_PINTEREST_URL",
     "linkedin": "TODO_LINKEDIN_URL"
   },

@@ -26,17 +26,10 @@
   ],
   "images": [
     {
-      "image": "../../assets/images/products/paper-barbecue-trays-01.webp",
+      "image": "../../assets/images/products/paper-barbecue-trays-m78-01.webp",
       "alt": {
-        "en": "Paper Barbecue Trays — shallow rectangular paper tray",
-        "zh": "烧烤纸盘，浅边长方形烧烤纸盘"
-      }
-    },
-    {
-      "image": "../../assets/images/products/paper-barbecue-trays-02.webp",
-      "alt": {
-        "en": "Paper Barbecue Trays — rectangular tray from above",
-        "zh": "烧烤纸盘，长方盘俯视"
+        "en": "Paper Barbecue Trays — shallow kraft-colored tray at an angle",
+        "zh": "烧烤纸盘，本色浅口长方纸盘斜视"
       }
     }
   ],
@@ -147,5 +140,6 @@
   },
   "featured": false,
   "order": 62,
-  "gsm": 280
+  "gsm": 280,
+  "photoFirst": true
 }

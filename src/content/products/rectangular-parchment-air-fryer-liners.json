@@ -20,31 +20,30 @@
       "zh": "成形高度：45 mm。"
     },
     {
-      "en": "Colors include Natural kraft.",
-      "zh": "颜色可选本色。"
+      "en": "Colors include Natural kraft, White.",
+      "zh": "颜色可选本色、白色。"
     }
   ],
   "images": [
     {
-      "image": "../../assets/images/products/rectangular-parchment-air-fryer-liners-01.webp",
+      "image": "../../assets/images/products/rectangular-parchment-air-fryer-liners-m75-n26.webp",
       "alt": {
-        "en": "Rectangular Parchment Air Fryer Liners — rectangular liner at an angle",
-        "zh": "长方形硅油空气炸锅纸，长方形空气炸锅纸斜视"
-      }
-    },
-    {
-      "image": "../../assets/images/products/rectangular-parchment-air-fryer-liners-02.webp",
-      "alt": {
-        "en": "Rectangular Parchment Air Fryer Liners — rectangular opening from above",
-        "zh": "长方形硅油空气炸锅纸，长方形开口俯视"
+        "en": "Rectangular Parchment Air Fryer Liners — Natural kraft",
+        "zh": "长方形硅油空气炸锅纸产品图，本色"
       }
     }
   ],
-  "material": { "en": "Silicone-coated parchment", "zh": "硅油纸" },
+  "material": {
+    "en": "Silicone-coated parchment",
+    "zh": "硅油纸"
+  },
   "gsm": 40,
   "sizes": [
     {
-      "name": { "en": "8 in", "zh": "8 英寸" },
+      "name": {
+        "en": "8 in",
+        "zh": "8 英寸"
+      },
       "heightMm": 45,
       "shape": "rectangular",
       "length": 205,
@@ -53,7 +52,10 @@
       "widthUnit": "mm"
     },
     {
-      "name": { "en": "8.5 in", "zh": "8.5 英寸" },
+      "name": {
+        "en": "8.5 in",
+        "zh": "8.5 英寸"
+      },
       "heightMm": 45,
       "shape": "rectangular",
       "length": 220,
@@ -62,10 +64,24 @@
       "widthUnit": "mm"
     }
   ],
-  "colors": [{ "en": "Natural kraft", "zh": "本色", "swatch": "#be9b70" }],
+  "colors": [
+    {
+      "en": "Natural kraft",
+      "zh": "本色",
+      "swatch": "#be9b70"
+    },
+    {
+      "en": "White",
+      "zh": "白色",
+      "swatch": "#ffffff"
+    }
+  ],
   "patterns": [],
   "customizable": "TODO_CUSTOMIZABLE",
-  "packaging": { "en": "50 pcs/pack × 60 packs", "zh": "50 个/包 × 60 包" },
+  "packaging": {
+    "en": "50 pcs/pack × 60 packs",
+    "zh": "50 个/包 × 60 包"
+  },
   "seoTitle": {
     "en": "Rectangular Parchment Air Fryer Liners | Junbeili",
     "zh": "长方形硅油空气炸锅纸｜俊焙利"
@@ -75,5 +91,6 @@
     "zh": "长方形硅油空气炸锅纸适合长短边不同的炸篮。先核对篮底的平整部分，再按电器说明放置和使用。"
   },
   "featured": false,
-  "order": 70
+  "order": 70,
+  "photoFirst": true
 }

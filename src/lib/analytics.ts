@@ -1,3 +1,4 @@
+import type { Locale } from "../i18n/locales";
 export const CONSENT_KEY = "analytics-consent:v1";
 export type Consent = "accepted" | "rejected" | null;
 export type ConsentStorage = () => Pick<Storage, "getItem" | "setItem">;
@@ -63,7 +64,7 @@ export function saveConsent(
 interface AnalyticsTransport {
   load: (id: string) => void;
   disable: (id: string) => void;
-  send: (event: TrackedEvent, params: { language: "en" | "zh" }) => void;
+  send: (event: TrackedEvent, params: { language: Locale }) => void;
 }
 export function createAnalytics(
   value: unknown,
@@ -101,7 +102,7 @@ export function createAnalytics(
       choice = readConsent(storage);
       sync();
     },
-    track(name: string, source: EventSource, language: "en" | "zh") {
+    track(name: string, source: EventSource, language: Locale) {
       const event = mapTrackedEvent(name, source);
       if (active && event) transport.send(event, { language });
     },

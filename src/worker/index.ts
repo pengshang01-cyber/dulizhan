@@ -1,3 +1,4 @@
+import { unlocalizedPath } from "../i18n/routing";
 import {
   exhibitions,
   exhibitionEnds,
@@ -5,6 +6,7 @@ import {
 } from "../lib/exhibitions";
 import { mergedProductPath } from "../lib/merged-products";
 import site from "../data/site.json";
+import { expired } from "../lib/factory-documents";
 import { INQUIRY_LIMITS, validateInquiryPayload } from "../lib/inquiry-payload";
 import { buildInquiryEmail } from "./email";
 import { readDesignForm, prepareDesign, emailBody } from "./design-attachments";
@@ -137,14 +139,62 @@ async function fetchJsonWithTimeout(
   }
 }
 
+// 到期时旧的静态页也必须撤下资料，包括关闭脚本和请求缓存副本的访客。
+const documentDates = site.certificates.flatMap(({ id, validUntil }) =>
+  validUntil ? [{ id, validUntil }] : [],
+);
+async function currentDocuments(response: Response, now: Date) {
+  const type = response.headers.get("content-type") ?? "";
+  if (
+    !response.ok ||
+    !(type.includes("text/html") || type.includes("text/plain"))
+  )
+    return response;
+  // 对应 FactoryDocuments 的独立资料卡和整组。按卡片先删，再判断整组。
+  const filter = (node: string, date: string) =>
+    expired(date, now) ? "" : node;
+  const body = await response.text();
+  // llms.txt 每份证件独占一行，报告日期不是到期日。
+  const content = type.includes("text/plain")
+    ? body
+        .replace(/^- .* · Expires (\d{4}-\d{2}-\d{2})\r?\n/gm, filter)
+        .replace(
+          /^## Certifications & production license\r?\n\r?\n(?=\r?\n|$)/m,
+          "",
+        )
+    : body
+        .replace(
+          /<article\b[^>]*\bdata-valid-until="([\d-]+)"[^>]*>[\s\S]*?<\/article>/g,
+          filter,
+        )
+        .replace(
+          /<section\b[^>]*\bdata-valid-until="([\d-]+)"[^>]*>[\s\S]*?<\/section>/g,
+          filter,
+        );
+  const headers = new Headers(response.headers);
+  for (const key of [
+    "content-length",
+    "content-encoding",
+    "etag",
+    "last-modified",
+  ])
+    headers.delete(key);
+  headers.set("Cache-Control", "no-cache");
+  return new Response(content, { status: response.status, headers });
+}
+
 export async function handleRequest(
   request: Request,
   env: Env,
   dependencies: InquiryDependencies = {},
 ): Promise<Response> {
   const { hostname, pathname, search } = new URL(request.url);
-  const newsAlias = /^(\/zh)?\/news(?=\/|$)/.test(pathname)
-    ? pathname.replace(/^(\/zh)?\/news/, "$1/blog").replace(/\/?$/, "/")
+  const newsAlias = /^(\/(?:zh-hant|zh|es|fr|de|pt|ru|ar))?\/news(?=\/|$)/.test(
+    pathname,
+  )
+    ? pathname
+        .replace(/^(\/(?:zh-hant|zh|es|fr|de|pt|ru|ar))?\/news/, "$1/blog")
+        .replace(/\/?$/, "/")
     : undefined;
   const mergedPath = mergedProductPath(pathname) ?? newsAlias;
   if (mergedPath || hostname === "www.junbeili.com") {
@@ -160,21 +210,58 @@ export async function handleRequest(
   }
   if (!pathname.startsWith("/api/")) {
     const now = dependencies.now?.() ?? new Date();
+    const bare = unlocalizedPath(pathname);
+    const home = ["/", "/index.html"].includes(bare);
+    const documents = /^\/(?:about|quality)(?:\/(?:index\.html)?)?$/.test(bare);
     if (
-      ["/", "/zh/", "/index.html", "/zh/index.html"].includes(pathname) &&
+      pathname.startsWith("/_astro/doc-") &&
+      documentDates.some(
+        (doc) =>
+          pathname.startsWith("/_astro/doc-" + doc.id + ".") &&
+          expired(doc.validUntil, now),
+      )
+    )
+      return new Response(null, { status: 410 });
+    const filterNews =
+      home &&
+      exhibitions.some((event) => now.getTime() >= exhibitionEnds(event));
+    const filterDocuments =
+      (home || documents || pathname === "/llms.txt") &&
+      documentDates.some((doc) => expired(doc.validUntil, now));
+    let result: Response;
+    if (
       ["GET", "HEAD"].includes(request.method) &&
-      exhibitions.some((event) => now.getTime() >= exhibitionEnds(event))
+      (filterNews || filterDocuments)
     ) {
-      // 过期的首页绕开旧版本的条件缓存，展会详情照常访问。
       const fresh = new Request(request, { method: "GET" });
-      fresh.headers.delete("if-none-match");
-      fresh.headers.delete("if-modified-since");
-      const result = await homeExhibitions(await env.ASSETS.fetch(fresh), now);
-      return request.method === "HEAD"
-        ? new Response(null, { status: result.status, headers: result.headers })
-        : result;
+      for (const name of [
+        "if-none-match",
+        "if-modified-since",
+        "range",
+        "if-range",
+      ])
+        fresh.headers.delete(name);
+      result = await env.ASSETS.fetch(fresh);
+      if (filterDocuments) result = await currentDocuments(result, now);
+      if (filterNews) result = await homeExhibitions(result, now);
+      if (request.method === "HEAD")
+        result = new Response(null, {
+          status: result.status,
+          headers: result.headers,
+        });
+    } else {
+      result = await env.ASSETS.fetch(request);
     }
-    return env.ASSETS.fetch(request);
+    // 静态文件可能只返回 text/plain，部分浏览器会把中文和 g/m² 按本地编码显示。
+    if (
+      pathname === "/llms.txt" &&
+      result.ok &&
+      result.headers.get("content-type")?.startsWith("text/plain")
+    ) {
+      result = new Response(result.body, result);
+      result.headers.set("Content-Type", "text/plain; charset=utf-8");
+    }
+    return result;
   }
   if (pathname !== "/api/inquiry")
     return json({ ok: false, code: "not_found" }, 404);

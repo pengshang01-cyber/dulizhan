@@ -1,6 +1,7 @@
 import type { SiteConfig } from "../config/site";
 import { confirmedLocalized, t, type Locale } from "../i18n/utils.ts";
 import { confirmedText } from "./placeholders.ts";
+import { guideRows, type GuideSource } from "./measurement-guide.ts";
 import type { ProductData } from "./products";
 
 const fieldLabels = [
@@ -40,18 +41,55 @@ type Specifications = Pick<
   ProductData,
   | "material"
   | "gsm"
+  | "paperOptions"
   | "moq"
   | "customizable"
   | "packaging"
   | "cartonSpec"
   | "leadTime"
   | "sizes"
->;
+> &
+  Partial<Pick<GuideSource, "slug" | "category">>;
 type Size = Specifications["sizes"][number];
 type Dimensions = Omit<Size, "name" | "hasLid" | "lid">;
 
 const measurement = (value: number | string | undefined, unit = "mm") =>
   typeof value === "number" ? `${value} ${unit}` : confirmedText(value);
+
+// 同一段说明可能涵盖在售和已下架的规格。先取网站原译文，再按在售规格显示。
+export function listedProductNotes(
+  product: Pick<
+    ProductData,
+    "buyerPoints" | "packagingDetails" | "sizes" | "hiddenSizeNames"
+  >,
+  locale: Locale,
+) {
+  const hidden = product.hiddenSizeNames;
+  const buyerPoints = (product.buyerPoints ?? [])
+    .map((point) => {
+      const text = confirmedLocalized(point, locale);
+      if (!hidden.length || !text) return text;
+      const range = /^Height: (\d+(?:\.\d+)?–\d+(?:\.\d+)?) mm\.$/.exec(
+        point.en,
+      )?.[1];
+      if (!range) return text;
+      const heights = product.sizes.map((size) => size.heightMm);
+      if (!heights.length || !heights.every((h) => typeof h === "number"))
+        return;
+      const min = Math.min(...heights);
+      const max = Math.max(...heights);
+      return text.replace(range, min === max ? String(min) : min + "–" + max);
+    })
+    .filter(Boolean);
+  const packaging = confirmedLocalized(product.packagingDetails, locale);
+  const packagingDetails = hidden.length
+    ? packaging
+        ?.split("\n")
+        .filter((line) => !hidden.includes(line.split(" — ")[0]!.trim()))
+        .join("\n")
+    : packaging;
+  return { buyerPoints, packagingDetails };
+}
 
 export function formatCartonDimensions(value: string | undefined) {
   const raw = confirmedText(value);
@@ -155,20 +193,6 @@ function availableColumns(
   return fields.filter(([field]) => records.some((row) => row[field]));
 }
 
-export function structuredSizeSummary(size: Size, locale: Locale) {
-  const cells = dimensionCells(size, locale);
-  const roll =
-    size.shape === "roll"
-      ? [cells.width, cells.length].filter(Boolean).join(" × ")
-      : undefined;
-  return (
-    cells.overallDimensions ??
-    cells.baseDimensions ??
-    cells.diameter ??
-    (roll || undefined)
-  );
-}
-
 export function productSpecifications(
   product: Specifications,
   defaults: Pick<SiteConfig, "stockMoq" | "customMoq" | "productionLeadTime">,
@@ -179,7 +203,18 @@ export function productSpecifications(
   const rows = (
     [
       ["products.material", confirmedLocalized(product.material, locale)],
-      ["products.paperWeight", weight],
+      [
+        "products.paperWeight",
+        weight ??
+          product.paperOptions
+            ?.map((option) =>
+              [
+                confirmedLocalized(option.material, locale),
+                paperGrade(option.gsm, locale),
+              ].join(" "),
+            )
+            .join(" · "),
+      ],
       [
         "products.minimumOrder",
         confirmedLocalized(product.moq, locale) ??
@@ -209,13 +244,26 @@ export function productSpecifications(
     ({ hasLid, lid }) => hasLid === true || (hasLid !== false && lid),
   );
   const sharedMaterial = confirmedLocalized(product.material, locale);
+  const measured =
+    product.slug && product.category
+      ? guideRows(
+          {
+            slug: product.slug,
+            category: product.category,
+            sizes: product.sizes,
+          },
+          locale,
+        )
+      : undefined;
   const sizes = product.sizes
-    .map((size) => {
+    .map((size, index) => {
       const cells = dimensionCells(size, locale);
+      const name = confirmedLocalized(size.name, locale);
       return {
-        name: confirmedLocalized(size.name, locale),
+        name,
         sizeMoq: confirmedLocalized(size.moq, locale),
         ...cells,
+        ...measured?.rows[index],
         material:
           cells.material === sharedMaterial ? undefined : cells.material,
         paperWeight:
@@ -264,10 +312,61 @@ export function productSpecifications(
       cartonSpec: formatCartonDimensions(pack.cartonSpec),
     }));
   });
+  const guide = measured?.guide;
+  const columns: (readonly [string, string])[] = availableColumns(
+    sizes,
+    fieldLabels,
+  );
+  if (guide) {
+    // 裸长宽或展开规格已拆开逐项写清。保留独立的型号、英寸及容量名称。
+    const hasName = product.sizes.some(
+      (s) =>
+        confirmedText(s.name.en) &&
+        !/^(?:[\d.]+\s*×\s*)+[\d.]+\s*(?:mm|cm)$/i.test(s.name.en) &&
+        !/^[\d.]+ cm blank$/.test(s.name.en) &&
+        !(guide.kind === "liner" && s.name.zh?.includes("压平直径")),
+    );
+    const detail = columns.filter(([key]) =>
+      [
+        "sizeMoq",
+        "material",
+        "paperWeight",
+        "thickness",
+        "unitWeight",
+        "lid",
+      ].includes(key),
+    );
+    columns.length = 0;
+    if (hasName || guide.kind === "hex")
+      columns.push(["name", "products.size"]);
+    for (const mark of guide.marks) {
+      if (
+        measured.rows.some(
+          (row) =>
+            row[mark.key] &&
+            row[mark.key] !== t("products.pleaseInquire", locale),
+        )
+      )
+        columns.push([mark.key, mark.label]);
+    }
+    if (guide.kind === "petal" && sizes.some((row) => row.height))
+      columns.push(["height", "measure.unsplit"]);
+    if (measured.rows.some((row) => row.outside))
+      columns.push([
+        "outside",
+        guide.kind === "cup" ? "measure.outsideRound" : "measure.outsideRect",
+      ]);
+    if (guide.kind === "rectangle" && sizes.some((row) => row.specification))
+      columns.push(["specification", "products.sizeSpecification"]);
+    columns.push(
+      ...detail.filter(([key]) => !guide.paperSide || key !== "unitWeight"),
+    );
+  }
   return {
     rows,
     sizes,
-    columns: availableColumns(sizes, fieldLabels),
+    guide,
+    columns,
     lids,
     lidColumns: availableColumns(
       lids,

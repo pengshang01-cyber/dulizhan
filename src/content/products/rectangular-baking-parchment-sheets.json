@@ -15,10 +15,7 @@
       "en": "Material: Silicone-coated parchment, 40 g/m².",
       "zh": "材料：硅油纸，40 g/m²。"
     },
-    {
-      "en": "Sheet length: 20–60 cm.",
-      "zh": "纸片长：20–60 cm。"
-    },
+    { "en": "Sheet length: 20–60 cm.", "zh": "纸片长：20–60 cm。" },
     {
       "en": "Colors include White, Natural kraft.",
       "zh": "颜色可选白色、本色。"
@@ -30,17 +27,10 @@
   ],
   "images": [
     {
-      "image": "../../assets/images/products/rectangular-baking-parchment-sheets-01.webp",
+      "image": "../../assets/images/products/rectangular-baking-parchment-sheets-m75-n23.webp",
       "alt": {
-        "en": "Rectangular Baking Parchment Sheets — white rectangular sheet at an angle",
-        "zh": "长方形硅油纸片，白色长方形硅油纸片斜视"
-      }
-    },
-    {
-      "image": "../../assets/images/products/rectangular-baking-parchment-sheets-02.webp",
-      "alt": {
-        "en": "Rectangular Baking Parchment Sheets — rectangular sheet from above",
-        "zh": "长方形硅油纸片，长方形纸片俯视"
+        "en": "Rectangular Baking Parchment Sheets — Natural kraft",
+        "zh": "长方形硅油纸片产品图，本色"
       }
     }
   ],
@@ -128,5 +118,6 @@
     "zh": "长方形硅油纸片可垫烤盘，也可垫在盒内的点心下方。选购时把纸片的长、宽与需要覆盖的平面分别核对。"
   },
   "featured": false,
-  "order": 5
+  "order": 5,
+  "photoFirst": true
 }

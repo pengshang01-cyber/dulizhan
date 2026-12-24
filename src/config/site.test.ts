@@ -34,6 +34,9 @@ describe("website settings saved by Pages CMS", () => {
       "phone",
       "whatsappNumber",
       "youtubeVideoId",
+      "youtubeChannelUrl",
+      "customerTypes",
+      "customPrinting",
       "wechatId",
       "wechatQr",
       "logo",
@@ -72,14 +75,32 @@ describe("website settings saved by Pages CMS", () => {
     });
   });
 
-  it("preserves shared zero values and handles a missing certificate image", () => {
+  it("preserves shared zero values", () => {
     const input = cmsSettings();
     input.stats = [{ value: 0, label: { en: "TODO_STAT_LABEL" } }];
-    input.certificates = [{ name: { en: "TODO_CERTIFICATE_NAME" } }];
 
     const result = siteSchema.parse(input);
     expect(result.stats[0].value).toBe(0);
-    expect(result.certificates[0].imagePath).toBe("");
+  });
+
+  it("requires complete bilingual records and only public first-page images", () => {
+    const { certificates } = siteSchema.parse(cmsSettings());
+    const cert = certificates.find((doc) => doc.kind === "certificate")!;
+    const report = certificates.find((doc) => doc.kind === "report")!;
+    for (const bad of [
+      { ...cert, imagePath: undefined },
+      { ...cert, imagePath: "https://example.org/document.pdf" },
+      { ...cert, validUntil: "2027-02-29" },
+      { ...cert, validUntil: "2000-01-01" },
+      { ...report, sample: undefined },
+      { ...report, sample: { en: "Cup" } },
+      { ...report, result: undefined },
+      { ...report, reportDate: undefined },
+    ]) {
+      expect(
+        siteSchema.safeParse({ ...cmsSettings(), certificates: [bad] }).success,
+      ).toBe(false);
+    }
   });
 
   it.each([

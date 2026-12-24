@@ -26,31 +26,10 @@
   ],
   "images": [
     {
-      "image": "../../assets/images/products/greaseproof-square-rolled-rim-cups-m241-white.webp",
+      "image": "../../assets/images/products/greaseproof-square-rolled-rim-cups-m75-n18.webp",
       "alt": {
-        "en": "White greaseproof square rolled-rim cups, 85 × 85 mm rim",
-        "zh": "白色防油纸正方形卷口杯，杯口 85 × 85 mm"
-      }
-    },
-    {
-      "image": "../../assets/images/products/greaseproof-square-rolled-rim-cups-m15-photo.webp",
-      "alt": {
-        "en": "Greaseproof Square Rolled-Rim Cups in size 65×65×35 mm",
-        "zh": "防油纸正方形卷口杯（65×65×35 mm 原照）"
-      }
-    },
-    {
-      "image": "../../assets/images/products/greaseproof-square-rolled-rim-cups-01.webp",
-      "alt": {
-        "en": "Greaseproof Square Rolled-Rim Cups — red square cup at an angle",
-        "zh": "防油纸正方形卷口杯，红色正方杯斜视"
-      }
-    },
-    {
-      "image": "../../assets/images/products/greaseproof-square-rolled-rim-cups-02.webp",
-      "alt": {
-        "en": "Greaseproof Square Rolled-Rim Cups — red cup from the side",
-        "zh": "防油纸正方形卷口杯，红色杯壁侧视"
+        "en": "Greaseproof Square Rolled-Rim Cups — Natural kraft",
+        "zh": "防油纸正方形卷口杯产品图，本色"
       }
     },
     {
@@ -197,5 +176,6 @@
     "zh": "防油纸正方形卷口杯适合方块甜点。多只共用一个盒子时，可按杯口最宽处安排每只的位置。"
   },
   "featured": false,
-  "order": 18
+  "order": 18,
+  "photoFirst": true
 }

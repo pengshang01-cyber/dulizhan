@@ -1,5 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { site } from "../config/site";
+import { locales } from "../i18n/locales";
+import { socialAccounts } from "./social-links";
 import {
   breadcrumbData,
   confirmedText,
@@ -67,6 +69,7 @@ describe("truthful bilingual SEO", () => {
     const config = {
       ...site,
       logo: "../assets/images/site/fixture-logo.png",
+      youtubeChannelUrl: "",
       socialLinks: {
         youtube: " https://www.youtube.com/@example-factory ",
         tiktok: "TODO_TIKTOK_URL",
@@ -91,6 +94,92 @@ describe("truthful bilingual SEO", () => {
         "https://www.linkedin.com/company/example-factory/",
       ],
     });
+  });
+  it("publishes the factory's confirmed facts without turning minimums into exact counts", () => {
+    const data = JSON.parse(
+      serializeJsonLd(
+        organizationData("en", site, undefined, undefined, ["Cupcake Liners"]),
+      ),
+    );
+    expect(data).toMatchObject({
+      legalName: site.companyName.en,
+      brand: { "@type": "Brand", name: "Junbeili" },
+      foundingDate: "2012",
+      numberOfEmployees: { "@type": "QuantitativeValue", minValue: 70 },
+      knowsAbout: ["Cupcake Liners"],
+      contactPoint: {
+        contactType: "sales",
+        email: site.email,
+        telephone: site.phone,
+        availableLanguage: [
+          "en",
+          "zh-Hans",
+          "zh-Hant",
+          "es",
+          "fr",
+          "de",
+          "pt-BR",
+          "ru",
+          "ar",
+        ],
+      },
+      address: {
+        addressLocality: "Foshan",
+        addressRegion: "Guangdong",
+        addressCountry: "China",
+      },
+    });
+    expect(data.numberOfEmployees).not.toHaveProperty("value");
+    expect(data.description).toContain("200+");
+    const parts = [];
+    for (let place = data.location; place; place = place.containedInPlace)
+      parts.push(place.name);
+    expect(parts).toHaveLength(6);
+    expect(parts.join(", ")).toBe(site.factoryAddress.en);
+    expect(new Set(data.sameAs)).toEqual(
+      new Set([
+        site.socialLinks.facebook,
+        site.socialLinks.youtube,
+        site.youtubeChannelUrl,
+      ]),
+    );
+  });
+  it.each(locales)(
+    "uses the official Facebook username URL in the %s icons and sameAs",
+    (locale) => {
+      const facebook = "https://www.facebook.com/junbeili";
+      expect(site.socialLinks.facebook).toBe(facebook);
+      const pages = socialAccounts(site).filter(
+        ({ platform }) => platform === "facebook",
+      );
+      expect(pages.map(({ href }) => href)).toEqual([facebook]);
+      const data = JSON.parse(serializeJsonLd(organizationData(locale)));
+      expect(
+        data.sameAs.filter((url: string) =>
+          new URL(url).hostname.endsWith("facebook.com"),
+        ),
+      ).toEqual([facebook]);
+    },
+  );
+  it("publishes a new profile once and drops aliases and counts when their basis is gone", () => {
+    const config = {
+      ...site,
+      stats: [],
+      socialLinks: {
+        ...site.socialLinks,
+        youtube: "",
+        instagram: "https://www.instagram.com/company/",
+        linkedin: "https://linkedin.com.invalid/company",
+        facebook: "https://www.facebook.com/newname",
+      },
+    };
+    const data = JSON.parse(serializeJsonLd(organizationData("ar", config)));
+    expect(data.sameAs).toEqual([
+      "https://www.instagram.com/company/",
+      "https://www.facebook.com/newname",
+    ]);
+    expect(data).not.toHaveProperty("numberOfEmployees");
+    expect(data).not.toHaveProperty("foundingDate");
   });
   it("uses confirmed Chinese facts from configuration", () => {
     const config = {

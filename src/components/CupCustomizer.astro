@@ -1,4 +1,5 @@
 ---
+import { englishNote } from "../i18n/locales";
 import { t, type Locale } from "../i18n/utils";
 import { getImage } from "astro:assets";
 import { modelPoster } from "../lib/product-model";
@@ -294,11 +295,11 @@ const numbers = [
       <p>
         {txt("templates")} ·{" "}
         <a href={url + ".svg"} download>
-          SVG
+          SVG{englishNote(locale)}
         </a>{" "}
         /{" "}
         <a href={url + ".pdf"} download>
-          PDF
+          PDF{englishNote(locale)}
         </a>
       </p>
       <button class="primary" type="button" data-add>

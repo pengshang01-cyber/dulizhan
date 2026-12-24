@@ -26,25 +26,25 @@
     {
       "id": "118x78-mm",
       "label": {
-        "en": "118×78 mm",
-        "zh": "118×78 mm"
+        "en": "Large · 118 × 78 mm",
+        "zh": "大号 · 118 × 78 mm"
       },
       "row": 296,
       "modelLevel": "rough",
       "listedMm": {
-        "length": 118.0,
-        "width": 78.0
+        "length": 118,
+        "width": 78
       },
       "dimensionsText": "长118 宽78",
-      "grammageGsm": 700,
+      "grammageGsm": 650,
       "thickness": null,
       "form": "triangle",
       "style": "smooth",
       "modelMm": {
-        "baseX": 118.0,
-        "baseY": 78.0,
-        "topX": 118.0,
-        "topY": 78.0,
+        "baseX": 118,
+        "baseY": 78,
+        "topX": 118,
+        "topY": 78,
         "height": 0.7
       },
       "pleats": 0,

@@ -1,14 +1,14 @@
 {
   "label": { "en": "Cake Boxes & Packaging", "zh": "蛋糕盒与包装盒" },
   "summary": {
-    "en": "Paper boxes, window cake boxes, corrugated cartons and paper trays with lids.",
-    "zh": "纸盒、开窗蛋糕盒、瓦楞盒和带盖纸塑盒。"
+    "en": "Paper boxes, corrugated cake boxes and paper trays with lids.",
+    "zh": "纸盒、瓦楞蛋糕盒和带盖纸塑盒。"
   },
-  "image": "../../assets/images/categories/cake-boxes-cover.webp",
+  "image": "../../assets/images/products/corrugated-cake-boxes-m49-201-01.webp",
   "order": 12,
   "showOnHome": false,
   "imageAlt": {
-    "en": "Window Cake Boxes — kraft box with a square display window",
-    "zh": "开窗蛋糕盒，方形开窗牛皮纸蛋糕盒"
+    "en": "Corrugated Paper Cake Boxes — Kraft with gold dots",
+    "zh": "长方形瓦楞纸盒产品图，本色棕底金点"
   }
 }

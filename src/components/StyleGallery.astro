@@ -1,18 +1,24 @@
 ---
-import { t, type Locale } from "../i18n/utils";
+import { localized, t, type Locale } from "../i18n/utils";
 import type { Product } from "../lib/products";
+import { lidPhotosByCup } from "../lib/product-photo";
 import Button from "./Button.astro";
 import StyleTile from "./StyleTile.astro";
 
 interface Props {
   gallery: NonNullable<Product["data"]["styleGallery"]>;
+  images: Product["data"]["images"];
   locale: Locale;
   quoteHref: string;
 }
-const { gallery, locale, quoteHref } = Astro.props;
-const first = gallery.styles.slice(0, 8);
-const extra = gallery.styles.slice(8);
-const grid = "grid grid-cols-3 gap-x-3 gap-y-5 sm:gap-x-5 md:grid-cols-4";
+const { gallery, images, locale, quoteHref } = Astro.props;
+const lids = lidPhotosByCup(images);
+const limit = lids.size ? 9 : 8;
+const first = gallery.styles.slice(0, limit);
+const extra = gallery.styles.slice(limit);
+const grid = lids.size
+  ? "grid grid-cols-3 gap-x-3 gap-y-5 sm:gap-x-5 md:grid-cols-5"
+  : "grid grid-cols-3 gap-x-3 gap-y-5 sm:gap-x-5 md:grid-cols-4";
 ---
 
 <product-styles
@@ -24,11 +30,17 @@ const grid = "grid grid-cols-3 gap-x-3 gap-y-5 sm:gap-x-5 md:grid-cols-4";
     id="style-gallery-title"
     class="mb-6 scroll-mt-24 font-display text-3xl sm:text-4xl"
   >
-    {t("styles.title", locale)}
+    {gallery.heading
+      ? localized(gallery.heading, locale)
+      : t("styles.title", locale)}
   </h2>
   <ul class={grid}>
     {first.map((style) => (
-      <StyleTile style={style} locale={locale} />
+      <StyleTile
+        style={style}
+        lid={lids.get(style.image.src)}
+        locale={locale}
+      />
     ))}
   </ul>
   {extra.length > 0 && (
@@ -39,7 +51,11 @@ const grid = "grid grid-cols-3 gap-x-3 gap-y-5 sm:gap-x-5 md:grid-cols-4";
       </summary>
       <ul class={grid + " mt-5"}>
         {extra.map((style) => (
-          <StyleTile style={style} locale={locale} />
+          <StyleTile
+            style={style}
+            lid={lids.get(style.image.src)}
+            locale={locale}
+          />
         ))}
       </ul>
     </details>
@@ -70,6 +86,7 @@ const grid = "grid grid-cols-3 gap-x-3 gap-y-5 sm:gap-x-5 md:grid-cols-4";
       </form>
     </div>
     <img
+      data-product-image
       class="mx-auto max-h-[74dvh] w-full object-contain"
       alt=""
       width="1200"
@@ -100,8 +117,9 @@ const grid = "grid grid-cols-3 gap-x-3 gap-y-5 sm:gap-x-5 md:grid-cols-4";
       this.dataset.ready = "true";
       this.addEventListener("click", (event) => {
         if (!(event.target instanceof Element)) return;
-        const link =
-          event.target.closest<HTMLAnchorElement>("a[data-style-name]");
+        const link = event.target.closest<HTMLAnchorElement>(
+          "a[data-style-name], a[data-style-lid]",
+        );
         if (
           !link ||
           event.ctrlKey ||
@@ -113,7 +131,7 @@ const grid = "grid grid-cols-3 gap-x-3 gap-y-5 sm:gap-x-5 md:grid-cols-4";
           return;
         event.preventDefault();
         large.src = link.href;
-        large.alt = link.dataset.styleName ?? "";
+        large.alt = link.dataset.styleName ?? link.dataset.styleLid ?? "";
         caption.textContent = [
           large.alt,
           link.dataset.stylePantone && "Pantone " + link.dataset.stylePantone,

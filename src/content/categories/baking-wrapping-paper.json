@@ -1,5 +1,8 @@
 {
-  "label": { "en": "Baking & Wrapping Paper", "zh": "烘焙用纸" },
+  "label": {
+    "en": "Baking & Wrapping Paper",
+    "zh": "烘焙用纸"
+  },
   "summary": {
     "en": "Parchment sheets, rolls and wrapping papers for baking and food packaging.",
     "zh": "用于烘焙和食品包装的硅油纸片、纸卷和包装纸。"
@@ -10,5 +13,84 @@
   "imageAlt": {
     "en": "Baking Parchment Rolls — paper roll with visible core",
     "zh": "硅油纸卷，可见卷芯的硅油纸卷"
+  },
+  "styleGallery": {
+    "printable": false,
+    "heading": {
+      "en": "Baking and greaseproof paper prints",
+      "zh": "烘焙油纸和防油纸片印花示例"
+    },
+    "styles": [
+      {
+        "image": "../../assets/images/products/square-greaseproof-paper-sheets-m49-427-01.webp",
+        "name": {
+          "en": "Yellow and green fruit",
+          "zh": "黄绿水果（整张）"
+        }
+      },
+      {
+        "image": "../../assets/images/products/square-greaseproof-paper-sheets-m49-427-03.webp",
+        "name": {
+          "en": "Strawberries and watermelon",
+          "zh": "草莓西瓜"
+        }
+      },
+      {
+        "image": "../../assets/images/products/square-greaseproof-paper-sheets-m49-427-08.webp",
+        "name": {
+          "en": "Pink gingham",
+          "zh": "粉白格"
+        }
+      },
+      {
+        "image": "../../assets/images/products/square-greaseproof-paper-sheets-m49-427-09.webp",
+        "name": {
+          "en": "Yellow gingham",
+          "zh": "黄白格"
+        }
+      },
+      {
+        "image": "../../assets/images/products/square-greaseproof-paper-sheets-m49-427-10.webp",
+        "name": {
+          "en": "Green gingham",
+          "zh": "绿白格"
+        }
+      },
+      {
+        "image": "../../assets/images/products/square-greaseproof-paper-sheets-m49-427-07.webp",
+        "name": {
+          "en": "Purple gingham",
+          "zh": "紫白格"
+        }
+      },
+      {
+        "name": {
+          "en": "Blue and white checks",
+          "zh": "蓝白格"
+        },
+        "image": "../../assets/images/products/baking-wrapping-paper-m76-blue-checks.webp"
+      },
+      {
+        "image": "../../assets/images/products/baking-wrapping-paper-m76-red-checks.webp",
+        "name": {
+          "en": "Red and white checks",
+          "zh": "红白棋盘格"
+        }
+      },
+      {
+        "image": "../../assets/images/products/baking-wrapping-paper-m76-yellow-checks.webp",
+        "name": {
+          "en": "Yellow and white checkerboard",
+          "zh": "黄白棋盘格"
+        }
+      },
+      {
+        "image": "../../assets/images/products/baking-wrapping-paper-m76-black-checks.webp",
+        "name": {
+          "en": "Black and white checkerboard",
+          "zh": "黑白棋盘格"
+        }
+      }
+    ]
   }
 }

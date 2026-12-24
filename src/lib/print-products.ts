@@ -14,5 +14,12 @@ export const isPrintProduct = (s: string): s is PrintProduct =>
 export function templateBase(product: PrintProduct, locale: string) {
   const key =
     product === CUP ? SIZE : product === SQUARE ? "square" : "rectangular";
-  return "/product-media/" + product + "/" + key + "-blank-" + locale;
+  return (
+    "/product-media/" +
+    product +
+    "/" +
+    key +
+    "-blank-" +
+    (locale === "zh" ? "zh" : "en")
+  );
 }

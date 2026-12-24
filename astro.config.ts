@@ -1,3 +1,4 @@
+import { locales, tags } from "./src/i18n/locales";
 import sitemap from "@astrojs/sitemap";
 import tailwindcss from "@tailwindcss/vite";
 import { defineConfig } from "astro/config";
@@ -7,6 +8,7 @@ import { localized404 } from "./scripts/static-404";
 import { indexingIntegration } from "./scripts/indexing";
 import { fileURLToPath } from "node:url";
 import { checkSeo } from "./scripts/seo-check";
+import { checkProductImages } from "./scripts/product-images";
 
 const siteUrl = configuredOrigin(site.domain);
 
@@ -19,7 +21,7 @@ export default defineConfig({
   output: "static",
   i18n: {
     defaultLocale: "en",
-    locales: ["en", "zh"],
+    locales: [...locales],
     routing: { prefixDefaultLocale: false },
   },
   site: siteUrl,
@@ -28,7 +30,7 @@ export default defineConfig({
       ? [
           sitemap({
             filter: (page) => !permanentlyNoindex(new URL(page).pathname),
-            i18n: { defaultLocale: "en", locales: { en: "en", zh: "zh-CN" } },
+            i18n: { defaultLocale: "en", locales: tags },
           }),
         ]
       : []),
@@ -37,6 +39,9 @@ export default defineConfig({
     {
       name: "public-image-check",
       hooks: {
+        "astro:build:start": () => {
+          checkProductImages(fileURLToPath(new URL(".", import.meta.url)));
+        },
         "astro:build:done": async ({ dir }) => {
           const { publicPlaceholderImages } = await checkSeo(
             fileURLToPath(dir),

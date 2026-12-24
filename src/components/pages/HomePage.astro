@@ -1,7 +1,17 @@
 ---
-import { t, type Locale, confirmedLocalized } from "../../i18n/utils";
+import { companyFigures } from "../../lib/company";
+import { articleNote, blogLanguage, tags } from "../../i18n/locales";
+import { currentCertificates } from "../../lib/factory-documents";
+import {
+  t,
+  type Locale,
+  confirmedLocalized,
+  localized,
+} from "../../i18n/utils";
 import { localePath } from "../../i18n/routing";
 import BaseLayout from "../../layouts/BaseLayout.astro";
+import { mobileSlide } from "../../lib/home-slide";
+import { resolveSiteImage } from "../../lib/site-images";
 import { site } from "../../config/site";
 import { getBlogPosts } from "../../lib/blog";
 import { blogHref } from "../../lib/blog-rules";
@@ -10,6 +20,7 @@ import FactoryCarousel from "../home/FactoryCarousel.astro";
 import FactoryMotion from "../home/FactoryMotion.astro";
 import CustomerCards from "../home/CustomerCards.astro";
 import FamilyCards from "../home/FamilyCards.astro";
+import FactoryVideo from "../home/FactoryVideo.astro";
 import FactoryFigures from "../home/FactoryFigures.astro";
 import CustomThreeSteps from "../home/CustomThreeSteps.astro";
 import ExhibitionNotice from "../home/ExhibitionNotice.astro";
@@ -19,14 +30,30 @@ interface Props {
   locale: Locale;
 }
 const { locale } = Astro.props;
+const photo =
+  resolveSiteImage(site.homeHeroMobileImage) ??
+  resolveSiteImage(site.homeHeroImage);
+const mobile = photo && (await mobileSlide(photo));
 const posts = (await getBlogPosts(locale)).slice(0, 3);
-const founded = site.stats.find((x) => x.id === "founded")?.value;
+const { founded } = companyFigures(site);
 ---
 
 <BaseLayout
   locale={locale}
   mobileQuoteHref={localePath("/contact/#quote", locale)}
 >
+  <Fragment slot="head">
+    {mobile && (
+      <link
+        rel="preload"
+        as="image"
+        media="(max-width: 700px)"
+        imagesrcset={mobile.srcSet.attribute}
+        imagesizes="100vw"
+        fetchpriority="high"
+      />
+    )}
+  </Fragment>
   <div class="m54">
     <FactoryCarousel locale={locale} />
     <FactoryMotion />
@@ -59,7 +86,35 @@ const founded = site.stats.find((x) => x.id === "founded")?.value;
       </div>
     </section>
     <FactoryFigures locale={locale} />
+    <FactoryVideo locale={locale} />
     <CustomThreeSteps locale={locale} />
+    <section class="m54-wrap" aria-labelledby="documents-title">
+      <div class="flex flex-wrap items-center justify-between gap-6 border-y border-line py-10">
+        <div class="max-w-xl">
+          <h2 id="documents-title">{t("documents.title", locale)}</h2>
+          <p class="mt-3 text-ink-soft">{t("documents.summary", locale)}</p>
+          <a class="m54-btn mt-5" href={localePath("/quality/", locale)}>
+            {t("documents.viewAll", locale)} <span aria-hidden="true">→</span>
+          </a>
+        </div>
+        <div class="w-full max-w-lg flex-auto divide-y divide-line">
+          {currentCertificates(site.certificates).map((doc) => (
+            <article data-valid-until={doc.validUntil}>
+              <a
+                class="flex items-center justify-between gap-3 py-4 font-bold hover:text-copper-dark"
+                href={localePath("/quality/#doc-" + doc.id, locale)}
+                title={t("documents.until", locale) + " " + doc.validUntil}
+              >
+                <span>{localized(doc.name, locale)}</span>
+                <span aria-hidden="true" class="text-copper-dark">
+                  ↗
+                </span>
+              </a>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
     <section class="m54-wrap m54-section">
       {exhibitions
         .filter((e) => Date.now() < exhibitionEnds(e))
@@ -85,8 +140,13 @@ const founded = site.stats.find((x) => x.id === "founded")?.value;
           >
             <span class="news-cover">
               <Image
+                data-product-image
                 src={p.data.cover}
-                alt=""
+                alt={
+                  p.data.coverAlt?.[locale] ??
+                  confirmedLocalized(p.data.title, blogLanguage(locale)) ??
+                  p.id
+                }
                 widths={[200, 360, 560]}
                 sizes="(max-width: 700px) 100px, 30vw"
                 loading="lazy"
@@ -95,7 +155,10 @@ const founded = site.stats.find((x) => x.id === "founded")?.value;
             </span>
             <div>
               <time datetime={p.data.date}>{p.data.date}</time>
-              <h3>{confirmedLocalized(p.data.title, locale)}</h3>
+              <h3 lang={tags[blogLanguage(locale)]} dir="auto">
+                {confirmedLocalized(p.data.title, blogLanguage(locale))}
+                {articleNote(locale)}
+              </h3>
             </div>
           </a>
         ))}

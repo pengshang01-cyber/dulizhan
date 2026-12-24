@@ -1,6 +1,7 @@
+import { isLocale, tags } from "../i18n/locales";
 import { currentProductSlug } from "./merged-products";
 import { isPrintProduct, type PrintProduct } from "./print-products";
-import { t, type Locale } from "../i18n/utils";
+import { t, type Locale } from "../i18n/browser";
 import { localePath, productHref } from "../i18n/routing";
 import { clearItems, getItems, INQUIRY_CHANGE_EVENT } from "./inquiry";
 import { inquiryDisplayItem, readInquiryCatalog } from "./inquiry-view";
@@ -94,7 +95,9 @@ export function initializeInquiryForms() {
     .forEach((form) => {
       if (form.dataset.initialized) return;
       form.dataset.initialized = "true";
-      const locale: Locale = form.dataset.locale === "zh" ? "zh" : "en";
+      const locale: Locale = isLocale(form.dataset.locale)
+        ? form.dataset.locale
+        : "en";
       const catalog = readInquiryCatalog(form.dataset.catalog);
       const productSelect = form.elements.namedItem(
         "productInterest",
@@ -158,7 +161,9 @@ export function initializeInquiryForms() {
       );
       const topic = form.querySelector<HTMLElement>("[data-meeting-topic]");
       if (meetingEvent && topic) {
-        topic.querySelector("span")!.textContent = meetingEvent.subject[locale];
+        topic.querySelector("span")!.textContent =
+          JSON.parse(form.dataset.meetingSubjects ?? "{}")[meetingEvent.slug] ??
+          meetingEvent.subject.en;
         topic.hidden = false;
       }
       const requestedSlug =
@@ -199,9 +204,7 @@ export function initializeInquiryForms() {
             item.quantity === null
               ? t("inquiry.toDiscuss", locale)
               : t("inquiry.quantityPcs", locale, {
-                  quantity: item.quantity.toLocaleString(
-                    locale === "zh" ? "zh-CN" : "en-US",
-                  ),
+                  quantity: item.quantity.toLocaleString(tags[locale]),
                 });
           row.append(link, quantity);
           if (item.designId) {
@@ -278,7 +281,14 @@ export function initializeInquiryForms() {
           const api = await loadTurnstile();
           widgetId = api.render(widget, {
             sitekey: siteKey,
-            language: locale === "zh" ? "zh-cn" : "en",
+            language:
+              locale === "zh-hant"
+                ? "zh-tw"
+                : locale === "zh"
+                  ? "zh-cn"
+                  : locale === "pt"
+                    ? "pt-br"
+                    : locale,
             theme: "light",
             size: widget.clientWidth < 300 ? "compact" : "flexible",
             callback: (value: string) => {

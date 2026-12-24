@@ -26,25 +26,25 @@
     {
       "id": "100x60-mm",
       "label": {
-        "en": "100×60 mm",
-        "zh": "100×60 mm"
+        "en": "Large · 100 × 60 mm",
+        "zh": "大号 · 100 × 60 mm"
       },
       "row": 302,
       "modelLevel": "rough",
       "listedMm": {
-        "length": 100.0,
-        "width": 60.0
+        "length": 100,
+        "width": 60
       },
       "dimensionsText": "长100 宽60",
-      "grammageGsm": 700,
+      "grammageGsm": 650,
       "thickness": null,
       "form": "rectangle",
       "style": "smooth",
       "modelMm": {
-        "baseX": 100.0,
-        "baseY": 60.0,
-        "topX": 100.0,
-        "topY": 60.0,
+        "baseX": 100,
+        "baseY": 60,
+        "topX": 100,
+        "topY": 60,
         "height": 0.7
       },
       "pleats": 0,
@@ -59,25 +59,25 @@
     {
       "id": "100x52-mm",
       "label": {
-        "en": "100×52 mm",
-        "zh": "100×52 mm"
+        "en": "Small · 100 × 52 mm",
+        "zh": "小号 · 100 × 52 mm"
       },
       "row": 303,
       "modelLevel": "rough",
       "listedMm": {
-        "length": 100.0,
-        "width": 52.0
+        "length": 100,
+        "width": 52
       },
       "dimensionsText": "长100 宽52",
-      "grammageGsm": 700,
+      "grammageGsm": 650,
       "thickness": null,
       "form": "rectangle",
       "style": "smooth",
       "modelMm": {
-        "baseX": 100.0,
-        "baseY": 52.0,
-        "topX": 100.0,
-        "topY": 52.0,
+        "baseX": 100,
+        "baseY": 52,
+        "topX": 100,
+        "topY": 52,
         "height": 0.7
       },
       "pleats": 0,

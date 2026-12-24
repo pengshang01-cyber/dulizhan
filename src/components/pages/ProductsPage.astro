@@ -1,4 +1,5 @@
 ---
+import { englishNote, assetLanguage } from "../../i18n/locales";
 import type { Locale } from "../../i18n/utils";
 import Breadcrumbs from "../Breadcrumbs.astro";
 import Container from "../Container.astro";
@@ -33,25 +34,82 @@ interface Props {
         description={t("products.intro", locale)}
       />
       <Button
-        href={`/catalog/junbeili-${locale}.pdf`}
+        href={`/catalog/junbeili-${assetLanguage(locale)}.pdf`}
         variant="secondary"
         class="mt-5"
         download
         data-track="catalog_download"
       >
         {t("products.catalogDownload", locale)}
+        {englishNote(locale)}
       </Button>
     </div>
     <div class="mt-8 border-y border-line py-5">
       <ProductCategoryNav locale={locale} />
     </div>
+    <div data-name-filter hidden class="mt-6">
+      <label
+        for="product-name"
+        class="block text-sm font-semibold first-letter:uppercase"
+      >
+        {t("inquiry.productName", locale)}
+      </label>
+      <div class="mt-2 flex flex-wrap items-center gap-3">
+        <input
+          id="product-name"
+          type="search"
+          dir="auto"
+          class="min-w-0 w-full max-w-md rounded border border-line bg-white px-4 py-2 text-base"
+          aria-controls="all-products"
+        />
+        <output
+          for="product-name"
+          class="text-sm text-ink-soft"
+          aria-live="polite"
+        ></output>
+      </div>
+    </div>
     <div
+      id="all-products"
       class="mt-9 grid gap-5 sm:grid-cols-2 lg:grid-cols-3"
       aria-label={t("categories.allProducts", locale)}
     >
       {products.map((product, index) => (
-        <ProductCard locale={locale} product={product} priority={index === 0} />
+        <ProductCard
+          searchable
+          locale={locale}
+          product={product}
+          priority={index === 0}
+        />
       ))}
     </div>
   </Container>
 </BaseLayout>
+
+<script>
+  const filter = document.querySelector<HTMLElement>("[data-name-filter]");
+  const input = filter?.querySelector("input");
+  const count = filter?.querySelector("output");
+  if (filter && input && count) {
+    const normalize = (s: string) => s.normalize("NFKC").toLowerCase().trim();
+    const products = Array.from(
+      document.querySelectorAll<HTMLElement>(
+        "#all-products [data-search-title]",
+      ),
+      (card) => ({ card, name: normalize(card.dataset.searchTitle ?? "") }),
+    );
+    const update = () => {
+      const query = normalize(input.value);
+      let matches = 0;
+      for (const { card, name } of products) {
+        card.hidden = !name.includes(query);
+        if (!card.hidden) matches++;
+      }
+      count.value = query ? matches + " / " + products.length : "";
+    };
+    filter.hidden = false;
+    input.addEventListener("input", update);
+    window.addEventListener("pageshow", update);
+    update();
+  }
+</script>

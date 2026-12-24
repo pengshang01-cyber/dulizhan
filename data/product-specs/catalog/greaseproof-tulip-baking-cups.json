@@ -6,7 +6,7 @@
   },
   "category": "tulip-shaped-baking-cups",
   "categoryName": "造型纸杯",
-  "published": true,
+  "published": false,
   "family": "petals",
   "familyName": "郁金香和莲花等尖瓣杯",
   "source": "data-import/confirmed-materials-2026-12.xlsx · 产品规格",
@@ -32,8 +32,8 @@
       "row": 180,
       "modelLevel": "rough",
       "listedMm": {
-        "baseDiameter": 35.0,
-        "topDiameter": 65.0
+        "baseDiameter": 35,
+        "topDiameter": 65
       },
       "dimensionsText": "底径35 口径65",
       "grammageGsm": "40 / 50 / 60",
@@ -41,11 +41,11 @@
       "form": "round",
       "style": "petal",
       "modelMm": {
-        "baseX": 35.0,
-        "baseY": 35.0,
-        "topX": 65.0,
-        "topY": 65.0,
-        "height": 60.0
+        "baseX": 35,
+        "baseY": 35,
+        "topX": 65,
+        "topY": 65,
+        "height": 60
       },
       "pleats": 4,
       "rimMm": 0,
@@ -65,8 +65,8 @@
       "row": 181,
       "modelLevel": "rough",
       "listedMm": {
-        "baseDiameter": 50.0,
-        "height": 70.0
+        "baseDiameter": 50,
+        "height": 70
       },
       "dimensionsText": "底径50 高70",
       "grammageGsm": "40 / 50 / 60",
@@ -74,11 +74,11 @@
       "form": "round",
       "style": "petal",
       "modelMm": {
-        "baseX": 50.0,
-        "baseY": 50.0,
-        "topX": 69.0,
-        "topY": 69.0,
-        "height": 70.0
+        "baseX": 50,
+        "baseY": 50,
+        "topX": 69,
+        "topY": 69,
+        "height": 70
       },
       "pleats": 4,
       "rimMm": 0,
@@ -98,8 +98,8 @@
       "row": 182,
       "modelLevel": "rough",
       "listedMm": {
-        "baseDiameter": 50.0,
-        "topDiameter": 80.0
+        "baseDiameter": 50,
+        "topDiameter": 80
       },
       "dimensionsText": "底径50 口径80",
       "grammageGsm": "40 / 50 / 60",
@@ -107,11 +107,11 @@
       "form": "round",
       "style": "petal",
       "modelMm": {
-        "baseX": 50.0,
-        "baseY": 50.0,
-        "topX": 80.0,
-        "topY": 80.0,
-        "height": 80.0
+        "baseX": 50,
+        "baseY": 50,
+        "topX": 80,
+        "topY": 80,
+        "height": 80
       },
       "pleats": 4,
       "rimMm": 0,
@@ -131,8 +131,8 @@
       "row": 183,
       "modelLevel": "rough",
       "listedMm": {
-        "baseDiameter": 50.0,
-        "height": 85.0
+        "baseDiameter": 50,
+        "height": 85
       },
       "dimensionsText": "底径50 高85",
       "grammageGsm": "40 / 50 / 60",
@@ -140,11 +140,11 @@
       "form": "round",
       "style": "petal",
       "modelMm": {
-        "baseX": 50.0,
-        "baseY": 50.0,
-        "topX": 69.0,
-        "topY": 69.0,
-        "height": 85.0
+        "baseX": 50,
+        "baseY": 50,
+        "topX": 69,
+        "topY": 69,
+        "height": 85
       },
       "pleats": 4,
       "rimMm": 0,
@@ -164,8 +164,8 @@
       "row": 184,
       "modelLevel": "rough",
       "listedMm": {
-        "baseDiameter": 50.0,
-        "height": 100.0
+        "baseDiameter": 50,
+        "height": 100
       },
       "dimensionsText": "底径50 高100",
       "grammageGsm": "40 / 50 / 60",
@@ -173,11 +173,11 @@
       "form": "round",
       "style": "petal",
       "modelMm": {
-        "baseX": 50.0,
-        "baseY": 50.0,
-        "topX": 69.0,
-        "topY": 69.0,
-        "height": 100.0
+        "baseX": 50,
+        "baseY": 50,
+        "topX": 69,
+        "topY": 69,
+        "height": 100
       },
       "pleats": 4,
       "rimMm": 0,
@@ -197,8 +197,8 @@
       "row": 185,
       "modelLevel": "rough",
       "listedMm": {
-        "baseDiameter": 60.0,
-        "height": 95.0
+        "baseDiameter": 60,
+        "height": 95
       },
       "dimensionsText": "底径60 高95",
       "grammageGsm": "40 / 50 / 60",
@@ -206,11 +206,11 @@
       "form": "round",
       "style": "petal",
       "modelMm": {
-        "baseX": 60.0,
-        "baseY": 60.0,
+        "baseX": 60,
+        "baseY": 60,
         "topX": 82.8,
         "topY": 82.8,
-        "height": 95.0
+        "height": 95
       },
       "pleats": 4,
       "rimMm": 0,
@@ -236,11 +236,11 @@
       "form": "round",
       "style": "petal",
       "modelMm": {
-        "baseX": 50.0,
-        "baseY": 50.0,
-        "topX": 69.0,
-        "topY": 69.0,
-        "height": 39.0
+        "baseX": 50,
+        "baseY": 50,
+        "topX": 69,
+        "topY": 69,
+        "height": 39
       },
       "pleats": 4,
       "rimMm": 0,
@@ -265,8 +265,8 @@
       "row": 187,
       "modelLevel": "rough",
       "listedMm": {
-        "baseDiameter": 60.0,
-        "topDiameter": 100.0
+        "baseDiameter": 60,
+        "topDiameter": 100
       },
       "dimensionsText": "底径60 口径100",
       "grammageGsm": "40 / 50 / 60",
@@ -274,11 +274,11 @@
       "form": "round",
       "style": "petal",
       "modelMm": {
-        "baseX": 60.0,
-        "baseY": 60.0,
-        "topX": 100.0,
-        "topY": 100.0,
-        "height": 90.0
+        "baseX": 60,
+        "baseY": 60,
+        "topX": 100,
+        "topY": 100,
+        "height": 90
       },
       "pleats": 4,
       "rimMm": 0,
@@ -304,11 +304,11 @@
       "form": "round",
       "style": "petal",
       "modelMm": {
-        "baseX": 50.0,
-        "baseY": 50.0,
-        "topX": 69.0,
-        "topY": 69.0,
-        "height": 39.0
+        "baseX": 50,
+        "baseY": 50,
+        "topX": 69,
+        "topY": 69,
+        "height": 39
       },
       "pleats": 4,
       "rimMm": 0,

@@ -1,5 +1,6 @@
 ---
 import { getImage } from "astro:assets";
+import { mobileSlide } from "../../lib/home-slide";
 import { site } from "../../config/site";
 import { resolveSiteImage } from "../../lib/site-images";
 import { localePath } from "../../i18n/routing";
@@ -41,7 +42,6 @@ const slides = await Promise.all(
       return { ...slide, index, desktop: undefined, mobile: undefined };
     const mobile = resolveSiteImage(slide.mobile) ?? wide;
     const desktopWidth = Math.min(wide.width, index === 0 ? 1280 : 1152);
-    const mobileWidth = Math.min(mobile.width, 760);
     const [desktop, phone] = await Promise.all([
       getImage({
         src: wide,
@@ -52,13 +52,7 @@ const slides = await Promise.all(
         format: "webp",
         quality: 72,
       }),
-      getImage({
-        src: mobile,
-        width: mobileWidth,
-        widths: [384, 540, mobileWidth].filter((width) => width <= mobileWidth),
-        format: "webp",
-        quality: 68,
-      }),
+      mobileSlide(mobile),
     ]);
     return { ...slide, index, desktop, mobile: phone };
   }),
@@ -112,6 +106,7 @@ const slides = await Promise.all(
                 loading={s.index === 0 ? "eager" : "lazy"}
                 fetchpriority={s.index === 0 ? "high" : "low"}
                 decoding="async"
+                data-product-image={s.index === 0 ? undefined : true}
                 data-home-hero={s.index === 0 ? true : undefined}
               />
             </picture>

@@ -1,4 +1,6 @@
 ---
+import { isChinese } from "../i18n/locales";
+import { englishNote, assetLanguage } from "../i18n/locales";
 import { analyticsId } from "../config/analytics";
 import { t, confirmedLocalized, type Locale } from "../i18n/utils";
 interface Props {
@@ -12,12 +14,14 @@ const productCategories = await getVisibleCategories();
 import { getWhatsAppHref, navigation, site } from "../config/site";
 import { confirmedText } from "../lib/placeholders";
 import { resolveSiteImage } from "../lib/site-images";
+import { wordmarkFrame } from "../lib/site-logo";
 import SocialLinks from "./SocialLinks.astro";
 import Container from "./Container.astro";
 
 const company = confirmedLocalized(site.companyName, locale);
 const address = confirmedLocalized(site.factoryAddress, locale);
 const logo = resolveSiteImage(site.logo);
+const wordmark = wordmarkFrame(locale, site.logo);
 const email = confirmedText(site.email);
 const phone = confirmedText(site.phone);
 const emailContact = {
@@ -44,7 +48,7 @@ const wechatContact = {
   href: undefined,
 };
 const contacts = (
-  locale === "zh"
+  isChinese(locale)
     ? [wechatContact, phoneContact, emailContact]
     : [emailContact, phoneContact, whatsappContact, wechatContact]
 ).filter(({ value }) => value);
@@ -64,15 +68,20 @@ const linkClass = "rounded-control hover:text-copper";
               <Image
                 src={logo}
                 alt={company ? "" : t("nav.home", locale)}
-                width={112}
-                format="png"
+                {...(wordmark ?? { width: 112 })}
+                format={wordmark ? "webp" : "png"}
+                quality={wordmark ? 94 : undefined}
                 loading="lazy"
                 class="h-12 w-auto object-contain"
                 data-footer-logo
               />
             </span>
           )}
-          {company && <span class="block">{company}</span>}
+          {company && (
+            <span class="block">
+              <bdi>{company}</bdi>
+            </span>
+          )}
         </a>
       )}
       {address && <p class="mt-2.5 text-sm wrap-anywhere">{address}</p>}
@@ -157,16 +166,17 @@ const linkClass = "rounded-control hover:text-copper";
     <Container class="flex flex-wrap justify-between gap-x-6 gap-y-3 py-5 text-xs">
       {company && (
         <p class="wrap-anywhere">
-          © {new Date().getUTCFullYear()} {company}
+          © {new Date().getUTCFullYear()} <bdi>{company}</bdi>
         </p>
       )}
       <a
-        href={`/catalog/junbeili-${locale}.pdf`}
+        href={`/catalog/junbeili-${assetLanguage(locale)}.pdf`}
         download
         data-track="catalog_download"
         class={linkClass}
       >
         {t("products.catalogDownload", locale)}
+        {englishNote(locale)}
       </a>
       <a href={localePath("/privacy-policy/", locale)} class={linkClass}>
         {t("site.privacyPolicy", locale)}

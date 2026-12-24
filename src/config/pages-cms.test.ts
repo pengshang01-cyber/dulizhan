@@ -56,6 +56,7 @@ function checkSavedValues(fields: Field[], record: unknown, parent: string) {
           checkSavedValues(field.fields ?? [], entry, path);
           break;
         case "string":
+        case "select":
         case "text":
         case "image":
           expect(entry, path).toBeTypeOf("string");
@@ -86,14 +87,13 @@ describe("Pages CMS configuration", () => {
     checkSavedValues(settings.fields, rawSite, "site");
   });
 
-  it("accepts a saved year as text and saves optional factory counts as numbers", () => {
+  it("preserves the confirmed founding year in both languages and saves counts as numbers", () => {
     const picture = {
       image: "../assets/images/site/example.webp",
       caption: { en: "Sample" },
     };
     const saved = {
       ...rawSite,
-      stats: [{ value: "2002", label: { en: "Founded", zh: "" } }],
       factoryVideoPoster: "../assets/images/site/poster.webp",
       factoryProfile: {
         areaSqM: 1.5,
@@ -104,11 +104,15 @@ describe("Pages CMS configuration", () => {
         tradeShowPhotos: [picture],
         clientLogos: [picture],
       },
-      certificates: [{ name: { en: "Example" }, imagePath: picture.image }],
+      certificates: rawSite.certificates,
     };
     checkSavedValues(settings.fields, saved, "site");
     const readBack = siteSchema.parse(JSON.parse(JSON.stringify(saved)));
     expect(readBack.stats).toEqual(saved.stats);
+    const founded = readBack.stats.filter((stat) => stat.id === "founded");
+    expect(founded).toHaveLength(1);
+    expect(founded[0].value).toBe("2012");
+    expect(founded[0].valueZh || founded[0].value).toBe("2012");
     expect(readBack.factoryProfile).toEqual(saved.factoryProfile);
     expect(readBack.certificates).toEqual(saved.certificates);
   });

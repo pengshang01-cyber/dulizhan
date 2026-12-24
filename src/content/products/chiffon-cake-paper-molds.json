@@ -20,37 +20,16 @@
       "zh": "底径：93–180 mm。"
     },
     {
-      "en": "Colors include White.",
-      "zh": "颜色可选白色。"
+      "en": "Available only in natural kraft.",
+      "zh": "三个规格都只有本色。"
     }
   ],
   "images": [
     {
-      "image": "../../assets/images/products/chiffon-cake-paper-molds-m49-423-01.webp",
+      "image": "../../assets/images/products/chiffon-cake-paper-molds-m75-n05.webp",
       "alt": {
         "en": "Chiffon Cake Paper Molds — Natural kraft",
         "zh": "纸质戚风蛋糕模产品图，本色"
-      }
-    },
-    {
-      "image": "../../assets/images/products/chiffon-cake-paper-molds-01.webp",
-      "alt": {
-        "en": "Chiffon Cake Paper Molds — nested round paper molds",
-        "zh": "纸质戚风蛋糕模，叠放的圆形戚风纸模"
-      }
-    },
-    {
-      "image": "../../assets/images/products/chiffon-cake-paper-molds-02.webp",
-      "alt": {
-        "en": "Chiffon Cake Paper Molds — round paper mold from above",
-        "zh": "纸质戚风蛋糕模，圆形纸模俯视"
-      }
-    },
-    {
-      "image": "../../assets/images/products/chiffon-cake-paper-molds-03.webp",
-      "alt": {
-        "en": "Chiffon Cake Paper Molds — natural-color paper mold at an angle",
-        "zh": "纸质戚风蛋糕模，本色戚风纸模斜视"
       }
     }
   ],
@@ -95,9 +74,8 @@
   ],
   "colors": [
     {
-      "en": "White",
-      "zh": "白色",
-      "swatch": "#ffffff"
+      "en": "Natural kraft",
+      "zh": "本色"
     }
   ],
   "patterns": [],
@@ -116,5 +94,6 @@
   },
   "featured": false,
   "order": 42,
-  "gsm": 280
+  "gsm": 280,
+  "photoFirst": true
 }

@@ -1,6 +1,15 @@
+import { locales } from "../i18n/locales";
 export function bilingualRoutes() {
-  return (["en", "zh"] as const).map((locale) => ({
-    params: { lang: locale === "zh" ? "zh" : undefined },
+  return locales.map((locale) => ({
+    params: { lang: locale === "en" ? undefined : locale },
     props: { locale },
   }));
+}
+export function marketPaths() {
+  return locales
+    .filter((code) => code !== "zh" && code !== "en")
+    .map((locale) => ({
+      params: { market: locale },
+      props: { locale },
+    }));
 }

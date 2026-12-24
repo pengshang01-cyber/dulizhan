@@ -27,7 +27,7 @@
   "photoFirst": true,
   "images": [
     {
-      "image": "../../assets/images/products/double-sided-gold-flame-cups-m51-d-gold.webp",
+      "image": "../../assets/images/products/double-sided-gold-flame-cups-m76-gold.webp",
       "alt": {
         "en": "Double-Sided Gold Flame Baking Cups — Gold on both sides",
         "zh": "双面金火焰杯产品图，双面金"
@@ -73,13 +73,6 @@
         "zh": "双面金火焰杯产品图，红金（外红内金）"
       },
       "viewId": "m43-04-06-redgold"
-    },
-    {
-      "image": "../../assets/images/products/double-sided-gold-flame-cups-01.webp",
-      "alt": {
-        "en": "Double-Sided Gold Flame Baking Cups — gold flame cup at an angle",
-        "zh": "双面金火焰杯，金色火焰杯斜视"
-      }
     },
     {
       "image": "../../assets/images/products/double-sided-gold-flame-cups-02.webp",
@@ -179,7 +172,7 @@
     "printable": false,
     "styles": [
       {
-        "image": "../../assets/images/products/double-sided-gold-flame-cups-m51-d-gold.webp",
+        "image": "../../assets/images/products/double-sided-gold-flame-cups-m76-gold.webp",
         "name": {
           "en": "Gold on both sides",
           "zh": "双面金"

@@ -1,0 +1,158 @@
+{
+  "en": {
+    "bowlTitle": "Custom Paper Bowls & Printed Food Trays | Junbeili",
+    "bowlDescription": "Order paper bowls with your artwork. Compare round and octagonal bowls, barbecue trays and boat trays, then request an exterior print quote.",
+    "heading": "Custom paper bowls and printed food trays",
+    "intro": "Send us your paper bowl design for printing on the outside. Choose the shape and size before positioning the artwork.",
+    "label": "Questions buyers ask",
+    "contact": "Ask for a custom print quote",
+    "bowl": [
+      [
+        "Can you print my design on the bowl?",
+        "Yes. We can print the outside. Send the artwork and the size you need so we can check the placement with you."
+      ],
+      [
+        "What is the minimum order for custom bowls?",
+        "The minimum order quantity varies by size. Tell us the size and quantity you need for a quote."
+      ],
+      [
+        "What is the lead time?",
+        "Stock orders take 3–7 days. Custom production takes about 25 days, depending on the quantity."
+      ],
+      [
+        "How do I request a quote?",
+        "Send the shape, dimensions or capacity, quantity and delivery destination. For printed packaging, attach your logo or design."
+      ]
+    ],
+    "liner": [
+      [
+        "What is the standard cupcake liner size?",
+        "The word “standard” varies by pan. For a cavity with a flat base close to 50 mm, start with a 50 mm base and compare the 30 mm and 35 mm wall heights."
+      ],
+      [
+        "Which cupcake liner dimensions do I need for a quote?",
+        "Give the formed base diameter and vertical height. Include the flat paper diameter if available and the tray opening if the rim is a tight fit."
+      ],
+      [
+        "What sizes of cupcake liners fit the same pan?",
+        "Liners with the same base can have different heights. Try each height in a cavity and check that the liner sits flat and the top clears the adjacent cup."
+      ],
+      [
+        "How do I measure cupcake liners without stretching them?",
+        "Measure the base across the centre and the height with the liner upright. For the flat diameter, open the pleats of a separate sample gently."
+      ],
+      [
+        "Is flat diameter the same as top diameter?",
+        "No. Flat diameter spans the opened paper. Top diameter spans the mouth of the formed liner."
+      ],
+      [
+        "Can I order a size with custom printing?",
+        "Send the size, quantity and artwork for a quote. Confirm the paper and fit with a sample before ordering."
+      ]
+    ],
+    "diagram": ["Base diameter", "Vertical height", "Flat diameter"],
+    "caption": "Measure an inverted liner, an upright liner and a gently unfolded sheet."
+  },
+  "zh": {
+    "bowlTitle": "纸碗定制与餐盒印刷｜圆形和八角纸碗｜俊焙利",
+    "bowlDescription": "纸碗可按客户设计在外侧印刷。对比圆形纸碗、八角纸碗、烧烤纸盘和船形纸盒的纸张及规格，提供图案和数量即可询价。",
+    "heading": "纸碗定制与餐盒印刷",
+    "intro": "可按您的纸碗设计在外侧印刷。先选形状和尺寸，再核对图案位置。",
+    "label": "采购常见问题",
+    "contact": "咨询定制印刷",
+    "bowl": [
+      [
+        "纸碗可以印自己的图案吗？",
+        "可以印在外侧。请提供设计稿和所需尺寸，我们和您核对印刷位置。"
+      ],
+      [
+        "定制纸碗的起订量是多少？",
+        "起订量随尺寸不同，请告知所需尺寸和数量，我们为您报价。"
+      ],
+      ["交期多久？", "现货 3–7 天，定制约 25 天，随订单数量变化。"],
+      [
+        "如何询价？",
+        "请提供形状、尺寸或容量、数量和收货地。如需印刷，请附上 Logo 或图案。"
+      ]
+    ],
+    "liner": [
+      [
+        "标准纸托是多大？",
+        "各款烤盘不同。单孔平底接近 50 mm 时，可先用底径 50 mm 的纸托，比较 30 mm 和 35 mm 两种高度。"
+      ],
+      [
+        "纸托询价需要报哪些尺寸？",
+        "请提供成型后的底径和垂直高度。有展开直径也请注明，杯口空间紧时请附上烤盘孔口内径。"
+      ],
+      [
+        "同一烤盘能用哪些尺寸的纸托？",
+        "同底径可以有不同高度。逐只试放，核对底部是否贴平、杯口是否碰到相邻的杯子。"
+      ],
+      [
+        "怎么量纸托尺寸才不会拉伸？",
+        "底径经过圆心量，高度在正放时竖直量。另取一个样品，轻轻展开褶子再量展开直径。"
+      ],
+      [
+        "展开直径等于杯口直径吗？",
+        "不等于。展开直径量铺平的整张纸，杯口直径量成型后的开口。"
+      ],
+      [
+        "选好尺寸后能定制印刷吗？",
+        "请提供尺寸、数量和设计稿询价，下单前用样品核对纸张和烤盘是否合适。"
+      ]
+    ],
+    "diagram": ["底径", "垂直高度", "展开直径"],
+    "caption": "依次为倒扣量杯底、正放量高度、轻轻展开后量整张纸。"
+  },
+  "zh-hant": {
+    "bowlTitle": "紙碗訂製與餐盒客製印刷｜圓形及八角紙碗｜俊焙利",
+    "bowlDescription": "紙碗訂做可依您的設計在外側印刷。比較圓形紙碗、八角紙碗、燒烤紙盤與船形紙盒的紙材及規格，提供圖案和數量即可詢價。",
+    "heading": "紙碗訂製與餐盒客製印刷",
+    "intro": "請提供您的紙碗設計稿，我們可在外側印製圖案。建議先選定形狀和尺寸，再確認圖案位置。",
+    "label": "採購常見問題",
+    "contact": "洽詢客製印刷",
+    "bowl": [
+      [
+        "紙碗印刷可以使用自己的圖案嗎？",
+        "可以印在外側。請提供設計稿與所需尺寸，我們會和您確認印刷位置。"
+      ],
+      [
+        "客製紙碗的最低訂購量是多少？",
+        "最低訂購量依尺寸而異，請告知所需尺寸與數量，我們將為您報價。"
+      ],
+      ["交期多久？", "現貨 3–7 天，客製約 25 天，依訂購數量而定。"],
+      [
+        "如何詢價？",
+        "請提供形狀、尺寸或容量、數量及收貨地點。如需印刷，請附上 Logo 或圖案。"
+      ]
+    ],
+    "liner": [
+      [
+        "標準蛋糕紙托多大？",
+        "每款烤盤的尺寸不同。單孔平底接近 50 mm 時，可先用底徑 50 mm 的紙托，比較 30 mm 與 35 mm 兩種高度。"
+      ],
+      [
+        "蛋糕紙托詢價需要提供哪些尺寸？",
+        "請提供成型後的底徑與垂直高度。有展開直徑也請註明，杯口空間有限時請附上烤盤孔口內徑。"
+      ],
+      [
+        "同一個烤盤適用哪些尺寸的紙托？",
+        "底徑相同的紙托有不同高度。逐一試放，確認底部是否貼平、杯口是否碰到相鄰的杯子。"
+      ],
+      [
+        "怎麼量紙托尺寸才不會拉伸？",
+        "量底徑時要通過圓心，紙托放正後垂直量高度。另取一個樣品，輕輕攤開摺痕再量展開直徑。"
+      ],
+      [
+        "展開直徑等於杯口直徑嗎？",
+        "不相等。展開直徑量的是攤平的整張紙，杯口直徑量的是成型後的開口。"
+      ],
+      [
+        "選好尺寸後可以客製印刷嗎？",
+        "請提供尺寸、數量與設計稿詢價，訂購前用樣品確認紙材與烤盤是否合適。"
+      ]
+    ],
+    "diagram": ["底徑", "垂直高度", "展開直徑"],
+    "caption": "依序為倒扣量杯底、正放量高度、輕輕攤開後量整張紙。"
+  }
+}
