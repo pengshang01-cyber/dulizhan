@@ -139,9 +139,22 @@ try {
       JSON.parse(await readFile(join(input, name), "utf8")),
     );
     if (!spec.modelAppearance) continue;
+    // M61 工厂逐款看过的文件必须保留。定制器模型在独立目录，不经过 catalog-build。
+    const record = join(input, "catalog", name);
+    const reviewed: { url: string; factoryModelApprovedOn?: string }[] =
+      existsSync(record)
+        ? JSON.parse(await readFile(record, "utf8")).variants
+        : [];
     for (const v of spec.variants) {
       const output = join(spec.slug, v.id + ".glb"),
         from = join(stage, output);
+      const url = `/models/${spec.slug}/${v.id}.glb`;
+      if (reviewed.some((m) => m.url === url && m.factoryModelApprovedOn)) {
+        if (!existsSync(join(root, "public", "models", output)))
+          throw new Error("缺少工厂确认的模型：" + url);
+        console.log("保留确认稿", url);
+        continue;
+      }
       const bytes = await compressModel(await readFile(from));
       if (
         bytes.toString("ascii", 0, 4) !== "glTF" ||

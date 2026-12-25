@@ -130,6 +130,7 @@ export function createStudio(
     disposed = false,
     previous = 0;
   let reviewedRim = false;
+  let reviewedGoldSquare = false;
   let focus = new THREE.Vector3(0, 0.03, 0),
     distance = 0.33;
   const render = () => {
@@ -194,6 +195,7 @@ export function createStudio(
   function reset() {
     controls.reset();
     if (reviewedRim) setView(0.129, 0.375, 0.918);
+    else if (reviewedGoldSquare) setView(0.628, 0.391, 0.673);
     else setView(initialView.x, initialView.y, initialView.z);
   }
   function zoom(factor: number) {
@@ -263,7 +265,7 @@ export function createStudio(
   async function load(
     url: string,
     bytes?: ArrayBuffer,
-    finish?: "white-print" | "reviewed-rim",
+    finish?: "white-print" | "reviewed-rim" | "reviewed-gold-square",
   ) {
     const sequence = ++ticket;
     const asset = bytes
@@ -283,13 +285,20 @@ export function createStudio(
     }
     // 载入成功后再切换。通过的卷口杯沿用看样的斜视角和侧光，保留白色和本色纸的褶影。
     reviewedRim = finish === "reviewed-rim";
+    // 通过的金色方杯用稍低的看样角度，避开杯底的整片白色倒影。
+    reviewedGoldSquare = finish === "reviewed-gold-square";
     const whitePrint = finish === "white-print";
-    scene.environmentIntensity = reviewedRim ? 0.1 : defaultEnvironment;
+    scene.environmentIntensity = reviewedRim
+      ? 0.1
+      : reviewedGoldSquare
+        ? 1.02
+        : defaultEnvironment;
     light.shadow.normalBias = reviewedRim ? 0.00002 : 0.0001;
     light.shadow.bias = reviewedRim ? -0.00005 : 0;
-    renderer.toneMapping = whitePrint
-      ? THREE.NeutralToneMapping
-      : defaultToneMapping;
+    renderer.toneMapping =
+      whitePrint || reviewedGoldSquare
+        ? THREE.NeutralToneMapping
+        : defaultToneMapping;
     renderer.toneMappingExposure = whitePrint ? 0.43 : reviewedRim ? 0.8 : 0.94;
     model = next;
     scene.add(model);

@@ -29,8 +29,19 @@ describe("12 月 7 日贴尺照和模型", () => {
     expect(flame?.pleats).toBeNull();
   });
 
+  it("M61 107 双面金方杯通过后保留原照依据，复核整圈卷口外沿", async () => {
+    const [v] = variants("double-sided-gold-square-rolled-rim-cups");
+    expect(v).toMatchObject({
+      row: 132,
+      modelLevel: "refined",
+      factoryPhoto: { shape: "square-fold" },
+      topIncludesRim: true,
+      rimMm: 2,
+    });
+    expect(await standardErrors(v!)).toBeLessThan(0.05);
+  });
+
   it.each([
-    "double-sided-gold-square-rolled-rim-cups",
     "double-sided-gold-rectangular-rolled-rim-cups",
     "square-molded-baking-cups",
     "paper-dessert-cup-lids",

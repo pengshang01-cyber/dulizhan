@@ -11,6 +11,12 @@ const reviewedRims = new Set([
   "/models/catalog/greaseproof-round-rolled-rim-baking-cups/6040.glb",
 ]);
 
+// 只为逐款通过的金色方杯调整初始角度和灯光。
+const reviewedGoldSquares = new Set([
+  "/models/catalog/single-sided-gold-square-rolled-rim-cups/65x65x35-mm.glb",
+  "/models/catalog/double-sided-gold-square-rolled-rim-cups/65x65x35-mm.glb",
+]);
+
 export function setupCatalogViewer(root: HTMLElement) {
   const items = root.querySelector<HTMLSelectElement>("[data-model-choices]")!,
     open = root.querySelector<HTMLButtonElement>("[data-catalog-open]")!;
@@ -52,11 +58,13 @@ export function setupCatalogViewer(root: HTMLElement) {
       if (request !== sequence || !root.isConnected) return;
       stage.hidden = false;
       studio ??= createStudio(canvas);
-      const finish = reviewedRims.has(items.value)
-        ? "reviewed-rim"
-        : items.selectedOptions[0]?.dataset.whitePrint === "true"
-          ? "white-print"
-          : undefined;
+      const finish = reviewedGoldSquares.has(items.value)
+        ? "reviewed-gold-square"
+        : reviewedRims.has(items.value)
+          ? "reviewed-rim"
+          : items.selectedOptions[0]?.dataset.whitePrint === "true"
+            ? "white-print"
+            : undefined;
       const [loaded, lid] = await Promise.all([
         studio.load(items.value, undefined, finish),
         items.value.startsWith("/models/catalog/rectangular-paper-box-lids/") ||
