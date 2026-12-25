@@ -30,7 +30,7 @@
         "zh": "大号"
       },
       "row": 322,
-      "modelLevel": "rough",
+      "modelLevel": "standard",
       "listedMm": {
         "baseLength": 133.0,
         "baseWidth": 133.0,
@@ -44,19 +44,20 @@
       "modelMm": {
         "baseX": 133.0,
         "baseY": 133.0,
-        "topX": 133.0,
-        "topY": 133.0,
+        "topX": 102.942,
+        "topY": 102.942,
         "height": 35.0
       },
       "pleats": 0,
       "rimMm": 0,
-      "missing": ["请量盖顶和裙边，侧拍盖子的卡口"],
+      "missing": ["盖顶未单独测量，扣合松紧需用实物核对。"],
       "estimated": [
-        "图中采用的底、口、高分别是 133×133、133×133、35 mm；只把工厂表列出的数当作已量值",
-        "转角半径仅作外形示意",
-        "盖顶暂按裙边的 80% 收窄，卡扣未量"
+        "盖顶大小、四个圆角、扣边和透明片厚度只作外形示意。模型的顶边数来自模型本身，不能用作实测尺寸。"
       ],
-      "url": "/models/catalog/square-paper-box-lids/large.glb"
+      "url": "/models/catalog/square-paper-box-lids/large.glb",
+      "factoryModelApprovedOn": "2026-12-25",
+      "printable": false,
+      "measurementSource": "M61 第 092 款。下沿和高度取材料与产品关联表第 322 行，旧规格表第 10 行原照核对外形。2026-12-25 工厂通过大号方盖。材料库第 27 行、颜色花色第 140 行，透明 PET，盖子不能印刷。"
     },
     {
       "id": "mini",
@@ -65,7 +66,7 @@
         "zh": "迷你"
       },
       "row": 323,
-      "modelLevel": "rough",
+      "modelLevel": "standard",
       "listedMm": {
         "baseLength": 88.0,
         "baseWidth": 88.0,
@@ -79,19 +80,20 @@
       "modelMm": {
         "baseX": 88.0,
         "baseY": 88.0,
-        "topX": 88.0,
-        "topY": 88.0,
+        "topX": 69.96,
+        "topY": 69.96,
         "height": 25.0
       },
       "pleats": 0,
       "rimMm": 0,
-      "missing": ["请量盖顶和裙边，侧拍盖子的卡口"],
+      "missing": ["盖顶未单独测量，扣合松紧需用实物核对。"],
       "estimated": [
-        "图中采用的底、口、高分别是 88×88、88×88、25 mm；只把工厂表列出的数当作已量值",
-        "转角半径仅作外形示意",
-        "盖顶暂按裙边的 80% 收窄，卡扣未量"
+        "盖顶大小、四个圆角、扣边和透明片厚度只作外形示意。模型的顶边数来自模型本身，不能用作实测尺寸。"
       ],
-      "url": "/models/catalog/square-paper-box-lids/mini.glb"
+      "url": "/models/catalog/square-paper-box-lids/mini.glb",
+      "factoryModelApprovedOn": "2026-12-25",
+      "printable": false,
+      "measurementSource": "M61 第 093 款。下沿和高度取材料与产品关联表第 323 行，旧规格表第 3 行原照核对外形。2026-12-25 工厂通过迷你方盖。材料库第 27 行、颜色花色第 140 行，透明 PET，盖子不能印刷。"
     }
   ]
 }

@@ -191,6 +191,7 @@ describe("工厂逐规格确认表", () => {
   it.each([
     {
       number: "090",
+      slug: "rectangular-paper-box-lids",
       row: 320,
       approved: "2026-12-24",
       length: 195,
@@ -199,18 +200,35 @@ describe("工厂逐规格确认表", () => {
     },
     {
       number: "091",
+      slug: "rectangular-paper-box-lids",
       row: 321,
       approved: "2026-12-25",
       length: 173,
       width: 120,
       height: 35,
     },
+    {
+      number: "092",
+      slug: "square-paper-box-lids",
+      row: 322,
+      approved: "2026-12-25",
+      length: 133,
+      width: 133,
+      height: 35,
+    },
+    {
+      number: "093",
+      slug: "square-paper-box-lids",
+      row: 323,
+      approved: "2026-12-25",
+      length: 88,
+      width: 88,
+      height: 25,
+    },
   ])(
-    "M61 $number 长方形纸盒盖按下沿和高度核对，透明且不能印刷",
-    async ({ row, approved, length, width, height }) => {
-      const { variants } = docs.find(
-        (d) => d.slug === "rectangular-paper-box-lids",
-      )!;
+    "M61 $number 纸盒盖按下沿和高度核对，透明且不能印刷",
+    async ({ slug, row, approved, length, width, height }) => {
+      const { variants } = docs.find((d) => d.slug === slug)!;
       const lid = variants.find((v) => v.row === row)!;
       expect(catalogChoices(variants)).toContain(lid);
       expect(lid).toMatchObject({
@@ -299,6 +317,84 @@ describe("工厂逐规格确认表", () => {
     expect(cup.pleatPlan.sourceKind).toBe("nearest-base");
   });
 
+  it.each([
+    {
+      review: "095",
+      id: "3830",
+      row: 116,
+      baseDiameter: 38,
+      topDiameter: 50,
+      height: 30,
+      count: 13,
+    },
+    {
+      review: "096",
+      id: "4435",
+      row: 117,
+      baseDiameter: 44,
+      topDiameter: 58,
+      height: 35,
+      count: 18,
+    },
+  ])(
+    "M61 $review 卷口杯 $id 只在外侧印刷，模型整圈有 $count 道褶",
+    async ({ id, row, baseDiameter, topDiameter, height, count }) => {
+      const cup = docs
+        .find((doc) => doc.slug === "pet-coated-round-rolled-rim-baking-cups")!
+        .variants.find((v) => v.row === row)!;
+      expect(cup).toMatchObject({
+        id,
+        factoryModelApprovedOn: "2026-12-25",
+        listedMm: { baseDiameter, topDiameter, height },
+        grammageGsm: 110,
+        pleatPlan: { count, sourceKind: "factory-spec" },
+        printable: true,
+        printSide: "outside",
+      });
+      expect(catalogChoices([cup])).toEqual([cup]);
+      // 取杯壁中段，按最外层的折脊分组。同一道褶的相邻顶点只计一次。
+      const ring = (await readCatalogPositions(cup.url))
+        .filter(([, y]) => Math.abs(y! - height / 2) < 1)
+        .map(([x, , z]) => ({
+          radius: Math.hypot(x!, z!),
+          angle: (Math.atan2(z!, x!) * 180) / Math.PI,
+        }));
+      const outer = Math.max(...ring.map((p) => p.radius));
+      const edges = ring
+        .filter((p) => p.radius > outer - 0.12)
+        .map((p) => p.angle)
+        .sort((a, b) => a - b);
+      const groups = edges.filter(
+        (angle, i) => (angle - edges.at(i - 1)! + 360) % 360 > 8,
+      );
+      expect(groups).toHaveLength(count);
+    },
+  );
+  it("M61 097 的 5039 沿用定制用模型，电脑和手机都符合实测尺寸", async () => {
+    const slug = "pet-coated-round-rolled-rim-baking-cups";
+    const cup = docs
+      .find((doc) => doc.slug === slug)!
+      .variants.find((v) => v.row === 118)!;
+    expect(cup).toMatchObject({
+      id: "5039",
+      url: `/models/${slug}/5039.glb`,
+      factoryModelApprovedOn: "2026-12-25",
+      listedMm: { baseDiameter: 50, topDiameter: 69, height: 39 },
+      grammageGsm: 110,
+      rimMm: 2,
+      pleats: 24,
+      pleatPlan: { count: 24, sourceKind: "factory-spec", stockModel: true },
+      printable: true,
+      printSide: "outside",
+    });
+    // 5039 有独立的定制入口，不能在普通规格选择里重复出现。
+    expect(catalogChoices([cup])).toEqual([]);
+    for (const url of [cup.url, `/models/${slug}/5039-phone.glb`]) {
+      const spec = { ...cup, url } as Variant &
+        Parameters<typeof standardErrors>[0];
+      expect(await standardErrors(spec)).toBeLessThan(0.05);
+    }
+  });
   it("七个样板采用逐款核对的褶数，缺口径的样板保留标准档", () => {
     for (const [row, count, level] of [
       [22, 45, "refined"],

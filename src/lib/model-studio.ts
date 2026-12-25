@@ -63,7 +63,8 @@ export function createStudio(
   scene.background = new THREE.Color(0xf5f2ee);
   const env = bakedLight ? undefined : studioLight(renderer, neutralLights);
   scene.environment = bakedLight ?? env!.texture;
-  scene.environmentIntensity = neutralLights ? 0.33 : 0.58;
+  const defaultEnvironment = neutralLights ? 0.33 : 0.58;
+  scene.environmentIntensity = defaultEnvironment;
   const ambient = new THREE.HemisphereLight(
     proof ? 0xffffff : 0xfffaf3,
     proof ? 0xffffff : 0xf9f7f3,
@@ -128,6 +129,7 @@ export function createStudio(
     active = true,
     disposed = false,
     previous = 0;
+  let reviewedRim = false;
   let focus = new THREE.Vector3(0, 0.03, 0),
     distance = 0.33;
   const render = () => {
@@ -191,7 +193,8 @@ export function createStudio(
   }
   function reset() {
     controls.reset();
-    setView(initialView.x, initialView.y, initialView.z);
+    if (reviewedRim) setView(0.129, 0.375, 0.918);
+    else setView(initialView.x, initialView.y, initialView.z);
   }
   function zoom(factor: number) {
     const offset = camera.position.clone().sub(controls.target);
@@ -257,7 +260,11 @@ export function createStudio(
     invalidate();
   }
   element?.addEventListener("keydown", keyboard);
-  async function load(url: string, bytes?: ArrayBuffer, whitePrint = false) {
+  async function load(
+    url: string,
+    bytes?: ArrayBuffer,
+    finish?: "white-print" | "reviewed-rim",
+  ) {
     const sequence = ++ticket;
     const asset = bytes
       ? await loader.parseAsync(
@@ -274,11 +281,16 @@ export function createStudio(
       scene.remove(model);
       disposeModel(model);
     }
-    // 白纸上的浅色印花在原灯光下会过亮。只在新规格加载成功后切换，换回素纸时恢复原值。
+    // 载入成功后再切换。通过的卷口杯沿用看样的斜视角和侧光，保留白色和本色纸的褶影。
+    reviewedRim = finish === "reviewed-rim";
+    const whitePrint = finish === "white-print";
+    scene.environmentIntensity = reviewedRim ? 0.1 : defaultEnvironment;
+    light.shadow.normalBias = reviewedRim ? 0.00002 : 0.0001;
+    light.shadow.bias = reviewedRim ? -0.00005 : 0;
     renderer.toneMapping = whitePrint
       ? THREE.NeutralToneMapping
       : defaultToneMapping;
-    renderer.toneMappingExposure = whitePrint ? 0.43 : 0.94;
+    renderer.toneMappingExposure = whitePrint ? 0.43 : reviewedRim ? 0.8 : 0.94;
     model = next;
     scene.add(model);
     moveLid = shape === "square-rolled-rim" ? removableLid(model) : undefined;
@@ -311,9 +323,10 @@ export function createStudio(
       (sphere.radius / Math.sin(THREE.MathUtils.degToRad(camera.fov / 2))) *
       0.96;
     const span = sphere.radius * 1.45;
-    light.position
-      .copy(focus)
-      .add(new THREE.Vector3(-2.3, 3.5, 1.7).multiplyScalar(span));
+    const keyDirection = reviewedRim
+      ? new THREE.Vector3(2.5, 2.1, 1.53)
+      : new THREE.Vector3(-2.3, 3.5, 1.7);
+    light.position.copy(focus).addScaledVector(keyDirection, span);
     light.target.position.copy(focus);
     Object.assign(light.shadow.camera, {
       left: -span,

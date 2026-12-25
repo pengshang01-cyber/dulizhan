@@ -40,11 +40,19 @@ export function setupCatalogViewer(root: HTMLElement) {
       if (request !== sequence || !root.isConnected) return;
       stage.hidden = false;
       studio ??= createStudio(canvas);
-      const whitePrint =
-        items.selectedOptions[0]?.dataset.whitePrint === "true";
+      const finish =
+        items.value ===
+          "/models/catalog/pet-coated-round-rolled-rim-baking-cups/3830.glb" ||
+        items.value ===
+          "/models/catalog/pet-coated-round-rolled-rim-baking-cups/4435.glb"
+          ? "reviewed-rim"
+          : items.selectedOptions[0]?.dataset.whitePrint === "true"
+            ? "white-print"
+            : undefined;
       const [loaded, lid] = await Promise.all([
-        studio.load(items.value, undefined, whitePrint),
-        items.value.startsWith("/models/catalog/rectangular-paper-box-lids/")
+        studio.load(items.value, undefined, finish),
+        items.value.startsWith("/models/catalog/rectangular-paper-box-lids/") ||
+        items.value.startsWith("/models/catalog/square-paper-box-lids/")
           ? import("./clear-box-lid")
           : undefined,
       ]);
