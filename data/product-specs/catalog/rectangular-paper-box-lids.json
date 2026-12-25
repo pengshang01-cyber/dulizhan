@@ -30,7 +30,7 @@
         "zh": "中号"
       },
       "row": 320,
-      "modelLevel": "rough",
+      "modelLevel": "standard",
       "listedMm": {
         "baseLength": 195.0,
         "baseWidth": 89.0,
@@ -44,19 +44,20 @@
       "modelMm": {
         "baseX": 195.0,
         "baseY": 89.0,
-        "topX": 195.0,
-        "topY": 89.0,
+        "topX": 174.174,
+        "topY": 68.174,
         "height": 25.0
       },
       "pleats": 0,
       "rimMm": 0,
-      "missing": ["请量盖顶和裙边，侧拍盖子的卡口"],
+      "missing": ["盖顶未单独测量，扣合松紧需用实物核对。"],
       "estimated": [
-        "图中采用的底、口、高分别是 195×89、195×89、25 mm；只把工厂表列出的数当作已量值",
-        "转角半径仅作外形示意",
-        "盖顶暂按裙边的 80% 收窄，卡扣未量"
+        "盖顶大小、四个圆角、扣边和透明片厚度只作外形示意。模型的顶边数来自模型本身，不能用作实测尺寸。"
       ],
-      "url": "/models/catalog/rectangular-paper-box-lids/medium.glb"
+      "url": "/models/catalog/rectangular-paper-box-lids/medium.glb",
+      "factoryModelApprovedOn": "2026-12-24",
+      "printable": false,
+      "measurementSource": "M61 第 090 款。下沿和高度取材料与产品关联表第 320 行，旧规格表第 6 行原照核对外形。2026-12-24 工厂通过中号盖，确认盖子不能印刷。"
     },
     {
       "id": "large",
@@ -65,7 +66,7 @@
         "zh": "大号"
       },
       "row": 321,
-      "modelLevel": "rough",
+      "modelLevel": "standard",
       "listedMm": {
         "baseLength": 173.0,
         "baseWidth": 120.0,
@@ -79,19 +80,20 @@
       "modelMm": {
         "baseX": 173.0,
         "baseY": 120.0,
-        "topX": 173.0,
-        "topY": 120.0,
+        "topX": 145.88,
+        "topY": 92.88,
         "height": 35.0
       },
       "pleats": 0,
       "rimMm": 0,
-      "missing": ["请量盖顶和裙边，侧拍盖子的卡口"],
+      "missing": ["盖顶未单独测量，扣合松紧需用实物核对。"],
       "estimated": [
-        "图中采用的底、口、高分别是 173×120、173×120、35 mm；只把工厂表列出的数当作已量值",
-        "转角半径仅作外形示意",
-        "盖顶暂按裙边的 80% 收窄，卡扣未量"
+        "盖顶大小、四个圆角、扣边和透明片厚度只作外形示意。模型的顶边数来自模型本身，不能用作实测尺寸。"
       ],
-      "url": "/models/catalog/rectangular-paper-box-lids/large.glb"
+      "url": "/models/catalog/rectangular-paper-box-lids/large.glb",
+      "factoryModelApprovedOn": "2026-12-25",
+      "printable": false,
+      "measurementSource": "M61 第 091 款。下沿和高度取材料与产品关联表第 321 行，旧规格表第 8 行原照核对外形。2026-12-25 工厂通过大号盖。按材料表和 2026-12-24 工厂答复，盖子不能印刷。"
     }
   ]
 }

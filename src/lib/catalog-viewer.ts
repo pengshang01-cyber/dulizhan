@@ -42,11 +42,14 @@ export function setupCatalogViewer(root: HTMLElement) {
       studio ??= createStudio(canvas);
       const whitePrint =
         items.selectedOptions[0]?.dataset.whitePrint === "true";
-      if (
-        !(await studio.load(items.value, undefined, whitePrint)) ||
-        request !== sequence
-      )
-        return;
+      const [loaded, lid] = await Promise.all([
+        studio.load(items.value, undefined, whitePrint),
+        items.value.startsWith("/models/catalog/rectangular-paper-box-lids/")
+          ? import("./clear-box-lid")
+          : undefined,
+      ]);
+      if (!loaded || request !== sequence) return;
+      lid?.lightClearLid(studio);
       open.hidden = true;
       status.textContent = "";
       root.dataset.catalogState = "ready";

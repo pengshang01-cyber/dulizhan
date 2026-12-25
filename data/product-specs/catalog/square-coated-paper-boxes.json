@@ -70,7 +70,11 @@
         "zh": "大号"
       },
       "row": 316,
-      "modelLevel": "rough",
+      "topIncludesRim": true,
+      "modelLevel": "standard",
+      "factoryModelApprovedOn": "2026-12-24",
+      "printable": true,
+      "printSide": "outside",
       "listedMm": {
         "baseLength": 95.0,
         "baseWidth": 95.0,
@@ -79,6 +83,7 @@
         "height": 50.0
       },
       "dimensionsText": "底长95 底宽95 口长130 口宽130 高50",
+      "measurementSource": "M61 第 086 款。底、口、高按材料与产品关联表第 316 行。2026-12-24 工厂确认本色大号盒身和外侧定制印刷，未核对盒盖。",
       "grammageGsm": 230,
       "thickness": null,
       "form": "rectangle",
@@ -92,13 +97,9 @@
       },
       "pleats": 0,
       "rimMm": 0,
-      "missing": [
-        "请拍转角怎样折、盒口朝上拍一张",
-        "请核对配盖的边和扣合后的高度"
-      ],
+      "missing": ["配盖和扣合高度未核对，模型只展示盒身。"],
       "estimated": [
-        "图中采用的底、口、高分别是 95×95、130×130、50 mm；只把工厂表列出的数当作已量值",
-        "转角半径仅作外形示意"
+        "原照没有标大小，只对照外形。盒口圆角、边缘粗细和接缝位置为示意。"
       ],
       "url": "/models/catalog/square-coated-paper-boxes/large.glb"
     }

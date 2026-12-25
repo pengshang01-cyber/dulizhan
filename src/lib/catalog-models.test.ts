@@ -125,31 +125,116 @@ describe("工厂逐规格确认表", () => {
       expect(trayError).toBeLessThan(0.001);
     },
   );
-  it("M61 085 迷你方盒量到盒口圆边最外侧，不能只量顶端", async () => {
-    const variants = docs.find(
-      (doc) => doc.slug === "square-coated-paper-boxes",
-    )!.variants;
-    const mini = variants.find((v) => v.row === 315)!;
-    expect(catalogChoices(variants)).toContain(mini);
-    expect(mini).toMatchObject({
-      factoryModelApprovedOn: "2026-12-21",
-      topIncludesRim: true,
-      printable: true,
-      printSide: "outside",
-      listedMm: {
-        baseLength: 65,
-        baseWidth: 65,
-        topLength: 85,
-        topWidth: 85,
-        height: 35,
-      },
-    });
-    expect(
-      await standardErrors(
-        mini as Variant & Parameters<typeof standardErrors>[0],
-      ),
-    ).toBeLessThan(0.001);
-  });
+  it.each([
+    {
+      number: "085",
+      slug: "square-coated-paper-boxes",
+      row: 315,
+      approved: "2026-12-21",
+      base: [65, 65],
+      rim: [85, 85],
+      height: 35,
+    },
+    {
+      number: "086",
+      slug: "square-coated-paper-boxes",
+      row: 316,
+      approved: "2026-12-24",
+      base: [95, 95],
+      rim: [130, 130],
+      height: 50,
+    },
+    {
+      number: "087",
+      slug: "rectangular-coated-paper-boxes",
+      row: 317,
+      approved: "2026-12-24",
+      base: [166, 57],
+      rim: [187, 87],
+      height: 60,
+    },
+    {
+      number: "088",
+      slug: "rectangular-coated-paper-boxes",
+      row: 318,
+      approved: "2026-12-24",
+      base: [128, 78],
+      rim: [166, 119],
+      height: 61,
+    },
+  ])(
+    "M61 $number 淋膜纸盒量到盒口圆边最外侧，外侧可以定制印刷",
+    async ({ slug, row, approved, base, rim, height }) => {
+      const variants = docs.find((doc) => doc.slug === slug)!.variants;
+      const box = variants.find((v) => v.row === row)!;
+      expect(catalogChoices(variants)).toContain(box);
+      expect(box).toMatchObject({
+        factoryModelApprovedOn: approved,
+        topIncludesRim: true,
+        printable: true,
+        printSide: "outside",
+        listedMm: {
+          baseLength: base[0],
+          baseWidth: base[1],
+          topLength: rim[0],
+          topWidth: rim[1],
+          height,
+        },
+      });
+      expect(
+        await standardErrors(
+          box as Variant & Parameters<typeof standardErrors>[0],
+        ),
+      ).toBeLessThan(0.001);
+    },
+  );
+  it.each([
+    {
+      number: "090",
+      row: 320,
+      approved: "2026-12-24",
+      length: 195,
+      width: 89,
+      height: 25,
+    },
+    {
+      number: "091",
+      row: 321,
+      approved: "2026-12-25",
+      length: 173,
+      width: 120,
+      height: 35,
+    },
+  ])(
+    "M61 $number 长方形纸盒盖按下沿和高度核对，透明且不能印刷",
+    async ({ row, approved, length, width, height }) => {
+      const { variants } = docs.find(
+        (d) => d.slug === "rectangular-paper-box-lids",
+      )!;
+      const lid = variants.find((v) => v.row === row)!;
+      expect(catalogChoices(variants)).toContain(lid);
+      expect(lid).toMatchObject({
+        factoryModelApprovedOn: approved,
+        printable: false,
+        listedMm: { baseLength: length, baseWidth: width, height },
+      });
+      expect(lid.listedMm).not.toHaveProperty("topLength");
+      expect(lid.listedMm).not.toHaveProperty("topWidth");
+      expect(
+        await standardErrors(
+          lid as Variant & Parameters<typeof standardErrors>[0],
+        ),
+      ).toBeLessThan(0.001);
+      const file = readFileSync("public" + lid.url);
+      const model = JSON.parse(
+        file.toString("utf8", 20, 20 + file.readUInt32LE(12)),
+      );
+      expect(
+        model.materials[0].extensions.KHR_materials_transmission
+          .transmissionFactor,
+      ).toBeGreaterThan(0.9);
+    },
+  );
   it("M61 080 长方形瓦楞纸盒按含折边的外缘量，盒底和盒口分开核对", async () => {
     const slug = "corrugated-cake-boxes";
     const variants = docs.find((item) => item.slug === slug)!.variants;

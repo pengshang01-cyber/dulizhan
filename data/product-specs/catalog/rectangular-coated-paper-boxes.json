@@ -30,7 +30,11 @@
         "zh": "中号"
       },
       "row": 317,
-      "modelLevel": "rough",
+      "topIncludesRim": true,
+      "modelLevel": "standard",
+      "factoryModelApprovedOn": "2026-12-24",
+      "printable": true,
+      "printSide": "outside",
       "listedMm": {
         "baseLength": 166.0,
         "baseWidth": 57.0,
@@ -39,6 +43,7 @@
         "height": 60.0
       },
       "dimensionsText": "底长166 底宽57 口长187 口宽87 高60",
+      "measurementSource": "M61 第 087 款。底、口、高按材料与产品关联表第 317 行。2026-12-24 工厂确认本色中号盒身和外侧定制印刷，未核对盒盖。",
       "grammageGsm": 230,
       "thickness": null,
       "form": "rectangle",
@@ -52,13 +57,9 @@
       },
       "pleats": 0,
       "rimMm": 0,
-      "missing": [
-        "请拍转角怎样折、盒口朝上拍一张",
-        "请核对配盖的边和扣合后的高度"
-      ],
+      "missing": ["配盖和扣合高度未核对，模型只展示盒身。"],
       "estimated": [
-        "图中采用的底、口、高分别是 166×57、187×87、60 mm；只把工厂表列出的数当作已量值",
-        "转角半径仅作外形示意"
+        "按已确认的中号原照片对照。盒口圆角、边缘粗细和接缝位置为示意。"
       ],
       "url": "/models/catalog/rectangular-coated-paper-boxes/medium.glb"
     },
@@ -69,7 +70,11 @@
         "zh": "大号"
       },
       "row": 318,
-      "modelLevel": "rough",
+      "topIncludesRim": true,
+      "modelLevel": "standard",
+      "factoryModelApprovedOn": "2026-12-24",
+      "printable": true,
+      "printSide": "outside",
       "listedMm": {
         "baseLength": 128.0,
         "baseWidth": 78.0,
@@ -78,6 +83,7 @@
         "height": 61.0
       },
       "dimensionsText": "底长128 底宽78 口长166 口宽119 高61",
+      "measurementSource": "M61 第 088 款。底、口、高按材料与产品关联表第 318 行。2026-12-24 工厂确认本色大号盒身。材料库第 22 行写明单面外侧可印刷，未核对盒盖。",
       "grammageGsm": 230,
       "thickness": null,
       "form": "rectangle",
@@ -91,13 +97,9 @@
       },
       "pleats": 0,
       "rimMm": 0,
-      "missing": [
-        "请拍转角怎样折、盒口朝上拍一张",
-        "请核对配盖的边和扣合后的高度"
-      ],
+      "missing": ["配盖和扣合高度未核对，模型只展示盒身。"],
       "estimated": [
-        "图中采用的底、口、高分别是 128×78、166×119、61 mm；只把工厂表列出的数当作已量值",
-        "转角半径仅作外形示意"
+        "按旧规格表第 7 行的大号空盒照片对照。盒口圆角、边缘粗细和接缝位置为示意。"
       ],
       "url": "/models/catalog/rectangular-coated-paper-boxes/large.glb"
     }
