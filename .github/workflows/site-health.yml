@@ -35,6 +35,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
+          OWNER: ${{ github.repository_owner }}
         run: |
           report="$RUNNER_TEMP/site-health.md"
           if [ ! -s "$report" ]; then
@@ -46,5 +47,5 @@ jobs:
           if [ -n "$issue" ]; then
             gh issue edit "$issue" --body-file "$report"
           else
-            gh issue create --title "$title" --body-file "$report"
+            gh issue create --title "$title" --body-file "$report" --assignee "$OWNER"
           fi

@@ -6,6 +6,7 @@ import { configuredOrigin, permanentlyNoindex } from "./src/lib/seo";
 import { site } from "./src/config/site";
 import { localized404 } from "./scripts/static-404";
 import { indexingIntegration } from "./scripts/indexing";
+import { releaseIntegration } from "./scripts/release";
 import { fileURLToPath } from "node:url";
 import { checkSeo } from "./scripts/seo-check";
 import { checkProductImages } from "./scripts/product-images";
@@ -34,6 +35,7 @@ export default defineConfig({
           }),
         ]
       : []),
+    releaseIntegration(),
     indexingIntegration(site.allowIndexing, site.domain),
     localized404(),
     {
