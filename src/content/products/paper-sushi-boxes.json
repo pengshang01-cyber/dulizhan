@@ -12,6 +12,10 @@
   },
   "buyerPoints": [
     {
+      "en": "Made from 280 g/m² PE-coated paper.",
+      "zh": "使用 280 g/m² 的 PE 淋膜纸。"
+    },
+    {
       "en": "Outer rim length: 140–255 mm.",
       "zh": "外沿长：140–255 mm。"
     },
@@ -26,10 +30,6 @@
     {
       "en": "The tray and the lid can be ordered separately.",
       "zh": "托和盖可以分开订购。"
-    },
-    {
-      "en": "Paper weight: 280 g/m².",
-      "zh": "纸张克重：280 g/m²。"
     },
     {
       "en": "Colors include Natural kraft.",
@@ -75,8 +75,8 @@
     }
   ],
   "material": {
-    "en": "TODO_MATERIAL",
-    "zh": "TODO_MATERIAL"
+    "en": "PE-coated paper",
+    "zh": "PE 淋膜纸"
   },
   "gsm": 280,
   "sizes": [
@@ -175,8 +175,8 @@
     "zh": "寿司盒（烧烤纸盒）｜俊焙利"
   },
   "seoDescription": {
-    "en": "Also called barbecue boxes, these rectangular paper trays come in natural kraft color with a rolled rim, and each size takes its own clear lid.",
-    "zh": "寿司盒也叫烧烤纸盒，是本色的长方形卷边纸托，每个规格配对应的透明盖。先按一份食物摆开后的长和宽选规格，再用样品核对盖内高度。"
+    "en": "Paper sushi boxes (barbecue boxes) in 280 g/m² PE-coated paper with a rolled rim. Eight sizes in natural kraft, each with its own clear lid.",
+    "zh": "寿司盒（烧烤纸盒），280 g/m² PE 淋膜纸，本色卷边长方托，共 8 个规格，每个规格配对应的透明盖，托和盖可以分开订购。"
   },
   "featured": false,
   "order": 88,

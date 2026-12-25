@@ -4861,7 +4861,7 @@
     {
       "id": "model.photo",
       "en": "Product photo",
-      "zh": "产品实拍",
+      "zh": "产品图片",
       "text": "foto del producto"
     },
     {
@@ -4873,7 +4873,7 @@
     {
       "id": "model.stack",
       "en": "Nested stack",
-      "zh": "叠放实拍",
+      "zh": "叠放图片",
       "text": "Pila anidada"
     },
     {
@@ -4957,7 +4957,7 @@
     {
       "id": "model.fallback",
       "en": "3D is unavailable. You can browse the product photos below.",
-      "zh": "当前设备无法显示 3D，可切换查看产品实拍。",
+      "zh": "当前设备无法显示 3D，可切换查看产品图片。",
       "text": "3D no está disponible. Puede explorar las fotos del producto a continuación."
     },
     {
@@ -12710,11 +12710,6 @@
       "text": "Tazones y bandejas de papel"
     },
     {
-      "en": "Round and octagonal paper bowls, paper barbecue trays and boat-shaped paper trays all use 280 g/m² PE-coated paper.",
-      "zh": "圆形纸碗、八角纸碗、烧烤纸盘和船形纸盒均使用 280 g/m² PE 淋膜纸。",
-      "text": "Los tazones de papel redondos y octogonales, las bandejas de papel para barbacoa y las bandejas de cartón tipo barca se fabrican con papel recubierto de PE de 280 g/m²."
-    },
-    {
       "en": "PET-Coated Baking Cups",
       "zh": "淋膜纸杯",
       "text": "Moldes con recubrimiento de PET"
@@ -14218,11 +14213,6 @@
       "text": "Cajas de papel para sushi (cajas para barbacoa) | Junbeili"
     },
     {
-      "en": "Also called barbecue boxes, these rectangular paper trays come in natural kraft color with a rolled rim, and each size takes its own clear lid.",
-      "zh": "寿司盒也叫烧烤纸盒，是本色的长方形卷边纸托，每个规格配对应的透明盖。先按一份食物摆开后的长和宽选规格，再用样品核对盖内高度。",
-      "text": "También llamadas cajas para barbacoa: bandejas rectangulares de papel color kraft natural, con borde enrollado y una tapa transparente para cada tamaño."
-    },
-    {
       "en": "Rose Gold Round Rolled-Rim Cups — rose-gold lining and pink check exterior at an angle",
       "zh": "单面玫瑰金圆形卷口杯，玫瑰金内壁和粉色格子外壁斜视",
       "text": "Moldes redondos con borde enrollado e interior oro rosa — interior oro rosa y exterior de cuadros rosas, en ángulo"
@@ -14388,11 +14378,6 @@
       "text": "La bandeja y la tapa se pueden pedir por separado."
     },
     {
-      "en": "Paper weight: 280 g/m².",
-      "zh": "纸张克重：280 g/m²。",
-      "text": "Gramaje del papel: 280 g/m²."
-    },
-    {
       "en": "Please ask us for the base size and height.",
       "zh": "底部尺寸和高度请询价。",
       "text": "Consúltenos las medidas de la base y la altura."
@@ -14551,6 +14536,16 @@
       "en": "Oblong cake liners in 24 g/m² translucent paper, 70 × 35 mm at the base and 25 mm high. White, yellow or dark brown; customization available.",
       "zh": "半透明磨堡杯，24 g/m² 半透明纸，底部 70 × 35 mm，高 25 mm，有白色、黄色和深棕色，可定制。",
       "text": "Cápsulas alargadas de papel translúcido de 24 g/m², base de 70 × 35 mm y 25 mm de alto. En blanco, amarillo o marrón oscuro; se pueden personalizar."
+    },
+    {
+      "en": "Paper sushi boxes (barbecue boxes) in 280 g/m² PE-coated paper with a rolled rim. Eight sizes in natural kraft, each with its own clear lid.",
+      "zh": "寿司盒（烧烤纸盒），280 g/m² PE 淋膜纸，本色卷边长方托，共 8 个规格，每个规格配对应的透明盖，托和盖可以分开订购。",
+      "text": "Cajas para sushi (cajas para barbacoa) de papel recubierto de PE de 280 g/m² con borde enrollado. Ocho tamaños, cada uno con su tapa transparente."
+    },
+    {
+      "en": "Round and octagonal paper bowls, sushi boxes, barbecue trays and boat-shaped trays all use 280 g/m² PE-coated paper.",
+      "zh": "圆形纸碗、八角纸碗、寿司盒、烧烤纸盘和船形纸盒都用 280 g/m² PE 淋膜纸。",
+      "text": "Los tazones de papel redondos y octogonales, las cajas para sushi, las bandejas para barbacoa y las bandejas tipo barca se fabrican con papel recubierto de PE de 280 g/m²."
     }
   ]
 }

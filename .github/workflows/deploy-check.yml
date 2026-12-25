@@ -1,0 +1,78 @@
+name: 上线核对
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      test_email:
+        description: 只发一封测试邮件，不查网站
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+  issues: write
+
+# 连着合并时只等最后一次。手动运行单独排队，不会打断正在进行的核对。
+concurrency:
+  group: deploy-check-${{ github.event_name }}
+  cancel-in-progress: true
+
+env:
+  GH_TOKEN: ${{ github.token }}
+  GH_REPO: ${{ github.repository }}
+  OWNER: ${{ github.repository_owner }}
+  RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+  TITLE: 合并后正式网站没有更新，请处理
+
+jobs:
+  live:
+    if: ${{ !inputs.test_email }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: 等正式网站换成新版本
+        timeout-minutes: 30
+        run: python3 -B scripts/deploy_check.py "$GITHUB_SHA" "$RUNNER_TEMP/deploy.md"
+      - name: 将结果写入运行摘要
+        if: always()
+        run: |
+          if [ -f "$RUNNER_TEMP/deploy.md" ]; then
+            cat "$RUNNER_TEMP/deploy.md" >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - name: 开单并发邮件，更新成功后自动关单
+        if: success() || failure()
+        env:
+          RESULT: ${{ job.status }}
+        run: |
+          open=$(gh issue list --state open --search "\"$TITLE\" in:title" --json title,number --jq "map(select(.title == \"$TITLE\")) | first | .number // empty")
+          if [ "$RESULT" = "success" ]; then
+            if [ -n "$open" ]; then
+              gh issue close "$open" --comment "正式网站已经更新，这个问题解决了。"
+            fi
+            exit 0
+          fi
+          report="$RUNNER_TEMP/deploy.md"
+          if [ ! -s "$report" ]; then
+            echo '合并后的核对没有跑完，还不知道正式网站有没有更新。请打开下面的运行记录看原因。' > "$report"
+          fi
+          printf '\n[本次运行记录](%s)\n' "$RUN_URL" >> "$report"
+          if [ -n "$open" ]; then
+            gh issue comment "$open" --body-file "$report"
+          else
+            gh issue create --title "$TITLE" --body-file "$report" --assignee "$OWNER"
+          fi
+
+  test-email:
+    if: ${{ inputs.test_email }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: 发一封测试邮件
+        run: |
+          url=$(gh issue create --title "测试：收到这封邮件，说明网站提醒有效" --assignee "$OWNER" --body "这是测试，网站一切正常，不用处理。以后合并了但正式网站没有更新，会用同样的方式发邮件给您。")
+          gh issue close "$url" --comment "测试结束，自动关闭。"
