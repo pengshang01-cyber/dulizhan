@@ -317,8 +317,11 @@ describe("工厂逐规格确认表", () => {
     expect(cup.pleatPlan.sourceKind).toBe("nearest-base");
   });
 
+  const petRim = "pet-coated-round-rolled-rim-baking-cups";
   it.each([
     {
+      slug: petRim,
+      grammageGsm: 110,
       review: "095",
       id: "3830",
       row: 116,
@@ -328,6 +331,8 @@ describe("工厂逐规格确认表", () => {
       count: 13,
     },
     {
+      slug: petRim,
+      grammageGsm: 110,
       review: "096",
       id: "4435",
       row: 117,
@@ -336,17 +341,81 @@ describe("工厂逐规格确认表", () => {
       height: 35,
       count: 18,
     },
+    {
+      slug: petRim,
+      grammageGsm: 110,
+      review: "098",
+      id: "6040",
+      row: 119,
+      baseDiameter: 60,
+      topDiameter: 80,
+      height: 40,
+      count: 24,
+    },
+    {
+      slug: petRim,
+      grammageGsm: 110,
+      review: "100",
+      id: "8928",
+      row: 121,
+      baseDiameter: 89,
+      topDiameter: 103,
+      height: 28,
+      count: 29,
+    },
+    {
+      slug: "greaseproof-round-rolled-rim-baking-cups",
+      grammageGsm: 80,
+      review: "101",
+      id: "3830",
+      row: 122,
+      baseDiameter: 38,
+      topDiameter: 50,
+      height: 30,
+      count: 13,
+    },
+    {
+      slug: "greaseproof-round-rolled-rim-baking-cups",
+      grammageGsm: 80,
+      review: "102",
+      id: "4435",
+      row: 123,
+      baseDiameter: 44,
+      topDiameter: 58,
+      height: 35,
+      count: 18,
+    },
+    {
+      slug: "greaseproof-round-rolled-rim-baking-cups",
+      grammageGsm: 80,
+      review: "103",
+      id: "6040",
+      row: 125,
+      baseDiameter: 60,
+      topDiameter: 80,
+      height: 40,
+      count: 24,
+    },
   ])(
     "M61 $review 卷口杯 $id 只在外侧印刷，模型整圈有 $count 道褶",
-    async ({ id, row, baseDiameter, topDiameter, height, count }) => {
+    async ({
+      slug,
+      grammageGsm,
+      id,
+      row,
+      baseDiameter,
+      topDiameter,
+      height,
+      count,
+    }) => {
       const cup = docs
-        .find((doc) => doc.slug === "pet-coated-round-rolled-rim-baking-cups")!
+        .find((doc) => doc.slug === slug)!
         .variants.find((v) => v.row === row)!;
       expect(cup).toMatchObject({
         id,
         factoryModelApprovedOn: "2026-12-25",
         listedMm: { baseDiameter, topDiameter, height },
-        grammageGsm: 110,
+        grammageGsm,
         pleatPlan: { count, sourceKind: "factory-spec" },
         printable: true,
         printSide: "outside",

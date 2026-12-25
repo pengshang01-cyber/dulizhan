@@ -1,4 +1,16 @@
 import type { ModelStudio } from "./model-studio";
+
+// 只为工厂逐款通过的圆杯用看样时的侧光和起始角度。
+const reviewedRims = new Set([
+  "/models/catalog/pet-coated-round-rolled-rim-baking-cups/3830.glb",
+  "/models/catalog/pet-coated-round-rolled-rim-baking-cups/4435.glb",
+  "/models/catalog/pet-coated-round-rolled-rim-baking-cups/6040.glb",
+  "/models/catalog/pet-coated-round-rolled-rim-baking-cups/8928.glb",
+  "/models/catalog/greaseproof-round-rolled-rim-baking-cups/3830.glb",
+  "/models/catalog/greaseproof-round-rolled-rim-baking-cups/4435.glb",
+  "/models/catalog/greaseproof-round-rolled-rim-baking-cups/6040.glb",
+]);
+
 export function setupCatalogViewer(root: HTMLElement) {
   const items = root.querySelector<HTMLSelectElement>("[data-model-choices]")!,
     open = root.querySelector<HTMLButtonElement>("[data-catalog-open]")!;
@@ -40,15 +52,11 @@ export function setupCatalogViewer(root: HTMLElement) {
       if (request !== sequence || !root.isConnected) return;
       stage.hidden = false;
       studio ??= createStudio(canvas);
-      const finish =
-        items.value ===
-          "/models/catalog/pet-coated-round-rolled-rim-baking-cups/3830.glb" ||
-        items.value ===
-          "/models/catalog/pet-coated-round-rolled-rim-baking-cups/4435.glb"
-          ? "reviewed-rim"
-          : items.selectedOptions[0]?.dataset.whitePrint === "true"
-            ? "white-print"
-            : undefined;
+      const finish = reviewedRims.has(items.value)
+        ? "reviewed-rim"
+        : items.selectedOptions[0]?.dataset.whitePrint === "true"
+          ? "white-print"
+          : undefined;
       const [loaded, lid] = await Promise.all([
         studio.load(items.value, undefined, finish),
         items.value.startsWith("/models/catalog/rectangular-paper-box-lids/") ||
