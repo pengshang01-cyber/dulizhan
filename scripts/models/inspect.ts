@@ -174,6 +174,42 @@ export function cornerRadiiMm(surface: Surface, atHeight?: number) {
   });
 }
 
+/** 方杯角折会顶起卷口。沿整个弯角量外沿，避免只量到正对 45° 的凸点。 */
+export function pressedRimCorners(surface: Surface, nominalMm: number) {
+  const p = surface.positions;
+  const { width, depth } = bounds(p);
+  return [
+    [1, 1],
+    [1, -1],
+    [-1, 1],
+    [-1, -1],
+  ].map(([sx, sz]) => {
+    const radii = Array<number>(45).fill(Infinity);
+    const peaks = new Set<number>();
+    for (let i = 0; i < p.length; i += 3) {
+      const dx = width / 2 - sx * p[i] * 1000;
+      const dz = depth / 2 - sz * p[i + 2] * 1000;
+      if (dx >= nominalMm || dz >= nominalMm) continue;
+      // 从该点到两条直边的距离反算相切圆。每两度只留最外层，防止把内卷层算进去。
+      const r = dx + dz + Math.sqrt(2 * Math.max(0, dx * dz));
+      const a = Math.atan2(r - dz, r - dx);
+      const sector = Math.floor((a * 90) / Math.PI);
+      if (sector >= 0 && sector < radii.length)
+        radii[sector] = Math.min(radii[sector], r);
+      const x = nominalMm - dx,
+        z = nominalMm - dz;
+      if (Math.hypot(x, z) > nominalMm + 0.12)
+        peaks.add(Math.round((Math.atan2(z, x) * 180) / Math.PI));
+    }
+    const angles = [...peaks].sort((a, b) => a - b);
+    return {
+      radius: radii.sort((a, b) => a - b)[22],
+      coverage: radii.filter(Number.isFinite).length,
+      bumps: angles.filter((v, i) => i === 0 || v - angles[i - 1] > 2).length,
+    };
+  });
+}
+
 /** 水平面切过两侧三角形，检查内衬是否穿出印刷外壁。封闭网格也可能局部穿插。 */
 export function wallCrossingsAtHeight(
   exterior: Surface,

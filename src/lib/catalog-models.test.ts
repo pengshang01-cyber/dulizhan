@@ -125,6 +125,134 @@ describe("工厂逐规格确认表", () => {
       expect(trayError).toBeLessThan(0.001);
     },
   );
+  it.each([
+    {
+      number: "085",
+      slug: "square-coated-paper-boxes",
+      row: 315,
+      approved: "2026-12-21",
+      base: [65, 65],
+      rim: [85, 85],
+      height: 35,
+    },
+    {
+      number: "086",
+      slug: "square-coated-paper-boxes",
+      row: 316,
+      approved: "2026-12-24",
+      base: [95, 95],
+      rim: [130, 130],
+      height: 50,
+    },
+    {
+      number: "087",
+      slug: "rectangular-coated-paper-boxes",
+      row: 317,
+      approved: "2026-12-24",
+      base: [166, 57],
+      rim: [187, 87],
+      height: 60,
+    },
+    {
+      number: "088",
+      slug: "rectangular-coated-paper-boxes",
+      row: 318,
+      approved: "2026-12-24",
+      base: [128, 78],
+      rim: [166, 119],
+      height: 61,
+    },
+  ])(
+    "M61 $number 淋膜纸盒量到盒口圆边最外侧，外侧可以定制印刷",
+    async ({ slug, row, approved, base, rim, height }) => {
+      const variants = docs.find((doc) => doc.slug === slug)!.variants;
+      const box = variants.find((v) => v.row === row)!;
+      expect(catalogChoices(variants)).toContain(box);
+      expect(box).toMatchObject({
+        factoryModelApprovedOn: approved,
+        topIncludesRim: true,
+        printable: true,
+        printSide: "outside",
+        listedMm: {
+          baseLength: base[0],
+          baseWidth: base[1],
+          topLength: rim[0],
+          topWidth: rim[1],
+          height,
+        },
+      });
+      expect(
+        await standardErrors(
+          box as Variant & Parameters<typeof standardErrors>[0],
+        ),
+      ).toBeLessThan(0.001);
+    },
+  );
+  it.each([
+    {
+      number: "090",
+      slug: "rectangular-paper-box-lids",
+      row: 320,
+      approved: "2026-12-24",
+      length: 195,
+      width: 89,
+      height: 25,
+    },
+    {
+      number: "091",
+      slug: "rectangular-paper-box-lids",
+      row: 321,
+      approved: "2026-12-25",
+      length: 173,
+      width: 120,
+      height: 35,
+    },
+    {
+      number: "092",
+      slug: "square-paper-box-lids",
+      row: 322,
+      approved: "2026-12-25",
+      length: 133,
+      width: 133,
+      height: 35,
+    },
+    {
+      number: "093",
+      slug: "square-paper-box-lids",
+      row: 323,
+      approved: "2026-12-25",
+      length: 88,
+      width: 88,
+      height: 25,
+    },
+  ])(
+    "M61 $number 纸盒盖按下沿和高度核对，透明且不能印刷",
+    async ({ slug, row, approved, length, width, height }) => {
+      const { variants } = docs.find((d) => d.slug === slug)!;
+      const lid = variants.find((v) => v.row === row)!;
+      expect(catalogChoices(variants)).toContain(lid);
+      expect(lid).toMatchObject({
+        factoryModelApprovedOn: approved,
+        printable: false,
+        listedMm: { baseLength: length, baseWidth: width, height },
+      });
+      expect(lid.listedMm).not.toHaveProperty("topLength");
+      expect(lid.listedMm).not.toHaveProperty("topWidth");
+      expect(
+        await standardErrors(
+          lid as Variant & Parameters<typeof standardErrors>[0],
+        ),
+      ).toBeLessThan(0.001);
+      const file = readFileSync("public" + lid.url);
+      const model = JSON.parse(
+        file.toString("utf8", 20, 20 + file.readUInt32LE(12)),
+      );
+      expect(
+        model.materials[0].extensions.KHR_materials_transmission
+          .transmissionFactor,
+      ).toBeGreaterThan(0.9);
+    },
+  );
   it("M61 080 长方形瓦楞纸盒按含折边的外缘量，盒底和盒口分开核对", async () => {
     const slug = "corrugated-cake-boxes";
     const variants = docs.find((item) => item.slug === slug)!.variants;
@@ -189,6 +317,563 @@ describe("工厂逐规格确认表", () => {
     expect(cup.pleatPlan.sourceKind).toBe("nearest-base");
   });
 
+  const petRim = "pet-coated-round-rolled-rim-baking-cups";
+  it.each([
+    {
+      slug: petRim,
+      grammageGsm: 110,
+      review: "095",
+      id: "3830",
+      row: 116,
+      baseDiameter: 38,
+      topDiameter: 50,
+      height: 30,
+      count: 13,
+    },
+    {
+      slug: petRim,
+      grammageGsm: 110,
+      review: "096",
+      id: "4435",
+      row: 117,
+      baseDiameter: 44,
+      topDiameter: 58,
+      height: 35,
+      count: 18,
+    },
+    {
+      slug: petRim,
+      grammageGsm: 110,
+      review: "098",
+      id: "6040",
+      row: 119,
+      baseDiameter: 60,
+      topDiameter: 80,
+      height: 40,
+      count: 24,
+    },
+    {
+      slug: petRim,
+      grammageGsm: 110,
+      review: "100",
+      id: "8928",
+      row: 121,
+      baseDiameter: 89,
+      topDiameter: 103,
+      height: 28,
+      count: 29,
+    },
+    {
+      slug: "greaseproof-round-rolled-rim-baking-cups",
+      grammageGsm: 80,
+      review: "101",
+      id: "3830",
+      row: 122,
+      baseDiameter: 38,
+      topDiameter: 50,
+      height: 30,
+      count: 13,
+    },
+    {
+      slug: "greaseproof-round-rolled-rim-baking-cups",
+      grammageGsm: 80,
+      review: "102",
+      id: "4435",
+      row: 123,
+      baseDiameter: 44,
+      topDiameter: 58,
+      height: 35,
+      count: 18,
+    },
+    {
+      slug: "greaseproof-round-rolled-rim-baking-cups",
+      grammageGsm: 80,
+      review: "103",
+      id: "6040",
+      row: 125,
+      baseDiameter: 60,
+      topDiameter: 80,
+      height: 40,
+      count: 24,
+    },
+    {
+      slug: "single-sided-gold-round-rolled-rim-cups",
+      grammageGsm: 110,
+      review: "112",
+      approved: "2026-12-26",
+      id: "3830",
+      row: 139,
+      baseDiameter: 38,
+      topDiameter: 50,
+      height: 30,
+      count: 13,
+    },
+    {
+      slug: "single-sided-gold-round-rolled-rim-cups",
+      grammageGsm: 110,
+      review: "113",
+      approved: "2026-12-26",
+      id: "4435",
+      row: 140,
+      baseDiameter: 44,
+      topDiameter: 58,
+      height: 35,
+      count: 18,
+    },
+    {
+      slug: "single-sided-gold-round-rolled-rim-cups",
+      grammageGsm: 110,
+      review: "114",
+      approved: "2026-12-26",
+      id: "5039",
+      row: 141,
+      baseDiameter: 50,
+      topDiameter: 68,
+      height: 39,
+      count: 18,
+    },
+    {
+      slug: "single-sided-gold-round-rolled-rim-cups",
+      grammageGsm: 110,
+      review: "115",
+      approved: "2026-12-26",
+      id: "6040",
+      row: 142,
+      baseDiameter: 60,
+      topDiameter: 80,
+      height: 40,
+      count: 24,
+    },
+    {
+      slug: "single-sided-gold-round-rolled-rim-cups",
+      grammageGsm: 110,
+      review: "116",
+      approved: "2026-12-26",
+      id: "44x35-mm-top-58-mm",
+      row: 143,
+      baseDiameter: 44,
+      topDiameter: 58,
+      height: 35,
+      count: 18,
+    },
+    {
+      slug: "single-sided-gold-round-rolled-rim-cups",
+      grammageGsm: 110,
+      review: "117",
+      approved: "2026-12-26",
+      id: "50x39-mm-top-68-mm",
+      row: 144,
+      baseDiameter: 50,
+      topDiameter: 68,
+      height: 39,
+      count: 18,
+    },
+    {
+      slug: "double-sided-gold-round-rolled-rim-cups",
+      grammageGsm: 110,
+      review: "118",
+      approved: "2026-12-26",
+      id: "3830",
+      row: 145,
+      baseDiameter: 38,
+      topDiameter: 50,
+      height: 30,
+      count: 13,
+      printable: false,
+    },
+  ])(
+    "M61 $review 卷口杯 $id 按材料表核对印刷面，模型整圈有 $count 道褶",
+    async ({
+      slug,
+      grammageGsm,
+      approved = "2026-12-25",
+      id,
+      row,
+      baseDiameter,
+      topDiameter,
+      height,
+      count,
+      printable = true,
+    }) => {
+      const cup = docs
+        .find((doc) => doc.slug === slug)!
+        .variants.find((v) => v.row === row)!;
+      expect(cup).toMatchObject({
+        id,
+        factoryModelApprovedOn: approved,
+        listedMm: { baseDiameter, topDiameter, height },
+        grammageGsm,
+        pleatPlan: { count, sourceKind: "factory-spec" },
+        printable,
+      });
+      if (printable) {
+        expect(cup).toMatchObject({ printSide: "outside" });
+      } else {
+        expect(cup).not.toHaveProperty("printSide");
+      }
+      expect(catalogChoices([cup])).toEqual([cup]);
+      // 取杯壁中段，按最外层的折脊分组。同一道褶的相邻顶点只计一次。
+      const ring = (await readCatalogPositions(cup.url))
+        .filter(([, y]) => Math.abs(y! - height / 2) < 1)
+        .map(([x, , z]) => ({
+          radius: Math.hypot(x!, z!),
+          angle: (Math.atan2(z!, x!) * 180) / Math.PI,
+        }));
+      const outer = Math.max(...ring.map((p) => p.radius));
+      const edges = ring
+        .filter((p) => p.radius > outer - 0.12)
+        .map((p) => p.angle)
+        .sort((a, b) => a - b);
+      const groups = edges.filter(
+        (angle, i) => (angle - edges.at(i - 1)! + 360) % 360 > 8,
+      );
+      expect(groups).toHaveLength(count);
+    },
+  );
+  it("M61 097 的 5039 沿用定制用模型，电脑和手机都符合实测尺寸", async () => {
+    const slug = "pet-coated-round-rolled-rim-baking-cups";
+    const cup = docs
+      .find((doc) => doc.slug === slug)!
+      .variants.find((v) => v.row === 118)!;
+    expect(cup).toMatchObject({
+      id: "5039",
+      url: `/models/${slug}/5039.glb`,
+      factoryModelApprovedOn: "2026-12-25",
+      listedMm: { baseDiameter: 50, topDiameter: 69, height: 39 },
+      grammageGsm: 110,
+      rimMm: 2,
+      pleats: 24,
+      pleatPlan: { count: 24, sourceKind: "factory-spec", stockModel: true },
+      printable: true,
+      printSide: "outside",
+    });
+    // 5039 有独立的定制入口，不能在普通规格选择里重复出现。
+    expect(catalogChoices([cup])).toEqual([]);
+    for (const url of [cup.url, `/models/${slug}/5039-phone.glb`]) {
+      const spec = { ...cup, url } as Variant &
+        Parameters<typeof standardErrors>[0];
+      expect(await standardErrors(spec)).toBeLessThan(0.05);
+    }
+  });
+  it.each([
+    { row: 139, id: "3830", pleats: 13, rimMm: 1.45 },
+    { row: 140, id: "4435", pleats: 18, rimMm: 1.68 },
+    { row: 142, id: "6040", pleats: 24, rimMm: 2.32 },
+    { row: 143, id: "44x35-mm-top-58-mm", pleats: 18, rimMm: 1.68 },
+  ])(
+    "M61 单面金圆杯 $id 沿用 110 号确认的白色外壁与金色内壁",
+    ({ row, pleats, rimMm }) => {
+      const cup = sizes.find((v) => v.row === row)!;
+      expect(cup).toMatchObject({
+        modelLevel: "refined",
+        displayColor: { zh: "白色外壁", swatch: "#ffffff" },
+        pleats,
+        rimMm,
+      });
+      const materials = (url: string) => {
+        const bytes = readFileSync("public" + url);
+        return JSON.parse(
+          bytes.toString("utf8", 20, 20 + bytes.readUInt32LE(12)),
+        ).materials;
+      };
+      expect(materials(cup.url)).toEqual(
+        materials(sizes.find((v) => v.row === 135)!.url),
+      );
+    },
+  );
+  it("M61 114 单面金 5039 与 117 报价款分别通过红外壁、金内壁和 18 道褶", () => {
+    const cup = sizes.find((v) => v.row === 141)!;
+    expect(cup).toMatchObject({
+      modelLevel: "refined",
+      displayColor: { zh: "红色外壁", swatch: "#c33938" },
+      pleats: 18,
+      rimMm: 1.97,
+    });
+    const materials = (url: string) => {
+      const bytes = readFileSync("public" + url);
+      return JSON.parse(bytes.toString("utf8", 20, 20 + bytes.readUInt32LE(12)))
+        .materials;
+    };
+    expect(materials(cup.url)).toEqual(
+      materials(sizes.find((v) => v.row === 131)!.url),
+    );
+    const quote = sizes.find((v) => v.row === 144)!;
+    expect(quote).toMatchObject({
+      id: "50x39-mm-top-68-mm",
+      modelLevel: "refined",
+      displayColor: { zh: "红色外壁", swatch: "#c33938" },
+      pleats: 18,
+      rimMm: 1.97,
+      pleatPlan: { factorySource: "工厂 2026-12-26 对照确认，M61 第 117 号" },
+    });
+    expect(quote.url).not.toBe(cup.url);
+    expect(materials(quote.url)).toEqual(materials(cup.url));
+  });
+  it("M61 118 双面金 3830 的里外金色与已通过的双面金长方杯一致", () => {
+    const cup = sizes.find((v) => v.row === 145)!;
+    expect(cup).toMatchObject({
+      modelLevel: "refined",
+      pleats: 13,
+      rimMm: 1.45,
+      printable: false,
+    });
+    const materials = (url: string) => {
+      const bytes = readFileSync("public" + url);
+      return JSON.parse(bytes.toString("utf8", 20, 20 + bytes.readUInt32LE(12)))
+        .materials;
+    };
+    expect(materials(cup.url)).toEqual(
+      materials(sizes.find((v) => v.row === 136)!.url),
+    );
+  });
+  it("M61 111 双面金长方杯每角四折，内外沿用 107 号金色，不能印刷", () => {
+    const cup = sizes.find((v) => v.row === 136)!;
+    expect(cup).toMatchObject({
+      factoryModelApprovedOn: "2026-12-26",
+      modelLevel: "refined",
+      printable: false,
+      grammageGsm: 110,
+      pleats: 16,
+      pleatPlan: { count: 16, sourceKind: "factory-family" },
+      cornerFolds: { perCorner: 4, straightSides: 0 },
+    });
+    expect(cup).not.toHaveProperty("printSide");
+    expect(catalogChoices([cup])).toEqual([cup]);
+    const gold = sizes.find((v) => v.row === 132)!;
+    const materials = (url: string) => {
+      const bytes = readFileSync("public" + url);
+      const doc = JSON.parse(
+        bytes.toString("utf8", 20, 20 + bytes.readUInt32LE(12)),
+      );
+      return Object.fromEntries(
+        doc.materials.map(
+          (m: { name: string; pbrMetallicRoughness: unknown }) => [
+            m.name,
+            m.pbrMetallicRoughness,
+          ],
+        ),
+      );
+    };
+    const approvedGold = materials(gold.url).inside;
+    expect(approvedGold).toBeDefined();
+    expect(materials(cup.url)).toMatchObject({
+      outside: approvedGold,
+      inside: approvedGold,
+    });
+  });
+  it("M61 110 单面金长方杯外白内金，每角四折，外侧可印", async () => {
+    const slug = "single-sided-gold-rectangular-rolled-rim-cups";
+    const cup = docs
+      .find((doc) => doc.slug === slug)!
+      .variants.find((v) => v.row === 135)!;
+    expect(cup).toMatchObject({
+      modelLevel: "refined",
+      factoryModelApprovedOn: "2026-12-25",
+      displayColor: { zh: "白色外壁", swatch: "#ffffff" },
+      listedMm: {
+        baseLength: 80,
+        baseWidth: 40,
+        topLength: 110,
+        topWidth: 65,
+        height: 40,
+      },
+      grammageGsm: 110,
+      rimMm: 3,
+      topIncludesRim: true,
+      pleats: 16,
+      cornerFolds: { perCorner: 4, straightSides: 0 },
+      printable: true,
+      printSide: "outside",
+    });
+    expect(catalogChoices([cup])).toEqual([cup]);
+    const spec = cup as Variant & Parameters<typeof standardErrors>[0];
+    expect(await standardErrors(spec)).toBeLessThan(0.05);
+    const bytes = readFileSync("public" + cup.url);
+    const { materials } = JSON.parse(
+      bytes.toString("utf8", 20, 20 + bytes.readUInt32LE(12)),
+    );
+    const side = (name: string) =>
+      materials.find((m: { name: string }) => m.name === name);
+    expect(side("outside").pbrMetallicRoughness).toMatchObject({
+      baseColorFactor: [1, 1, 1, 1],
+      metallicFactor: 0,
+    });
+    expect(side("inside").extras.factory_sample).toBe("D");
+  });
+  it("M61 109 展示工厂通过的白色防油纸长方杯，按含卷边的外口核对尺寸", async () => {
+    const slug = "greaseproof-rectangular-rolled-rim-cups";
+    const doc = docs.find((entry) => entry.slug === slug)!;
+    const cup = doc.variants.find((v) => v.row === 134)!;
+    expect(doc).toMatchObject({
+      material: { zh: "防油纸，不带淋膜" },
+      appearance: { outside: "#ffffff", inside: "#ffffff", finish: "paper" },
+    });
+    expect(cup).toMatchObject({
+      url: `/models/catalog/${slug}/80x40x40-mm.glb`,
+      modelLevel: "refined",
+      factoryModelApprovedOn: "2026-12-25",
+      listedMm: {
+        baseLength: 80,
+        baseWidth: 40,
+        topLength: 110,
+        topWidth: 65,
+        height: 40,
+      },
+      grammageGsm: 80,
+      rimMm: 3,
+      topIncludesRim: true,
+      pleats: 16,
+      cornerFolds: { perCorner: 4, straightSides: 0 },
+      printable: true,
+      printSide: "outside",
+    });
+    expect(catalogChoices([cup])).toEqual([cup]);
+    const spec = cup as Variant & Parameters<typeof standardErrors>[0];
+    expect(await standardErrors(spec)).toBeLessThan(0.05);
+  });
+  it("M61 108 仍用原定制入口，长方杯四角各四道折，外侧可印", () => {
+    const slug = "pet-coated-rectangular-rolled-rim-cups";
+    const cup = docs
+      .find((doc) => doc.slug === slug)!
+      .variants.find((v) => v.row === 133)!;
+    expect(cup).toMatchObject({
+      id: "80x40x40",
+      url: `/models/${slug}/80x40x40.glb`,
+      modelLevel: "refined",
+      factoryModelApprovedOn: "2026-12-25",
+      listedMm: {
+        baseLength: 80,
+        baseWidth: 40,
+        topLength: 110,
+        topWidth: 65,
+        height: 40,
+      },
+      grammageGsm: 110,
+      rimMm: 3,
+      pleats: 16,
+      cornerFolds: { perCorner: 4, straightSides: 0 },
+      printable: true,
+      printSide: "outside",
+    });
+    expect(catalogChoices([cup])).toEqual([]);
+  });
+  it("M61 104 保留已确认的方杯定制模型，四角各五折，外侧可印", () => {
+    const slug = "pet-coated-square-rolled-rim-cups";
+    const cup = docs
+      .find((doc) => doc.slug === slug)!
+      .variants.find((v) => v.row === 129)!;
+    expect(cup).toMatchObject({
+      id: "65x65x35",
+      url: `/models/${slug}/65x65x35.glb`,
+      factoryModelApprovedOn: "2026-12-25",
+      listedMm: {
+        baseLength: 65,
+        baseWidth: 65,
+        topLength: 85,
+        topWidth: 85,
+        height: 35,
+      },
+      grammageGsm: 110,
+      rimMm: 2,
+      pleats: 20,
+      cornerFolds: { perCorner: 5, straightSides: 0 },
+      printable: true,
+      printSide: "outside",
+    });
+    expect(catalogChoices([cup])).toEqual([]);
+  });
+  it.each([
+    ["greaseproof-square-rolled-rim-cups", 130, 80],
+    ["single-sided-gold-square-rolled-rim-cups", 131, 110],
+  ] as const)(
+    "M61 105、106 方杯每角五折，按工厂确认稿显示 %s",
+    async (slug, row, gsm) => {
+      const cup = docs
+        .find((doc) => doc.slug === slug)!
+        .variants.find((v) => v.row === row)!;
+      expect(cup).toMatchObject({
+        factoryModelApprovedOn: "2026-12-25",
+        modelLevel: "refined",
+        pleats: 20,
+        cornerFolds: { perCorner: 5, straightSides: 0 },
+        grammageGsm: gsm,
+        printable: true,
+        printSide: "outside",
+        pleatPlan: { count: 20, sourceKind: "factory-family" },
+        listedMm: {
+          baseLength: 65,
+          baseWidth: 65,
+          topLength: 85,
+          topWidth: 85,
+          height: 35,
+        },
+      });
+      expect(catalogChoices([cup])).toEqual([cup]);
+      const spec = cup as Variant & Parameters<typeof standardErrors>[0];
+      expect(await standardErrors(spec)).toBeLessThan(0.05);
+    },
+  );
+  it("M61 107 双面金方杯内外同色，每角五道折，不能印刷", async () => {
+    const cup = docs
+      .find((d) => d.slug === "double-sided-gold-square-rolled-rim-cups")!
+      .variants.find((v) => v.row === 132)!;
+    expect(cup).toMatchObject({
+      factoryModelApprovedOn: "2026-12-25",
+      modelLevel: "refined",
+      printable: false,
+      grammageGsm: 110,
+      pleats: 20,
+      pleatPlan: { count: 20, sourceKind: "factory-family" },
+      cornerFolds: { perCorner: 5, straightSides: 0 },
+      listedMm: {
+        baseLength: 65,
+        baseWidth: 65,
+        topLength: 85,
+        topWidth: 85,
+        height: 35,
+      },
+    });
+    expect(cup).not.toHaveProperty("printSide");
+    expect(catalogChoices([cup])).toEqual([cup]);
+    expect(
+      await standardErrors(
+        cup as Variant & Parameters<typeof standardErrors>[0],
+      ),
+    ).toBeLessThan(0.05);
+    const bytes = readFileSync("public" + cup.url);
+    const { materials } = JSON.parse(
+      bytes.toString("utf8", 20, 20 + bytes.readUInt32LE(12)),
+    );
+    const sides = new Map<string, unknown>(
+      materials.map((m: { name: string; pbrMetallicRoughness: unknown }) => [
+        m.name,
+        m.pbrMetallicRoughness,
+      ]),
+    );
+    expect(sides.get("outside")).toBeDefined();
+    expect(sides.get("inside")).toEqual(sides.get("outside"));
+  });
+  it("M61 106 的外壁保持红色纸面，内壁和卷边用工厂选定的 D 金", () => {
+    const cup = sizes.find((v) => v.row === 131)!;
+    expect(cup).toMatchObject({
+      displayColor: { zh: "红色外壁", swatch: "#c33938" },
+    });
+    const bytes = readFileSync("public" + cup.url);
+    const doc = JSON.parse(
+      bytes.toString("utf8", 20, 20 + bytes.readUInt32LE(12)),
+    );
+    const side = (name: string) =>
+      doc.materials.find((m: { name: string }) => m.name === name);
+    const outside = side("outside").pbrMetallicRoughness;
+    expect(outside.metallicFactor).toBe(0);
+    for (const [i, byte] of Buffer.from("c33938", "hex").entries()) {
+      expect(outside.baseColorFactor[i]).toBeCloseTo(
+        ((byte / 255 + 0.055) / 1.055) ** 2.4,
+        5,
+      );
+    }
+    expect(side("inside").extras.factory_sample).toBe("D");
+  });
   it("七个样板采用逐款核对的褶数，缺口径的样板保留标准档", () => {
     for (const [row, count, level] of [
       [22, 45, "refined"],
@@ -520,11 +1205,145 @@ describe("工厂逐规格确认表", () => {
       }
     }
   });
-  it("四款旧模型形状不对先不显示，圆形半透明纸托照常显示", () => {
-    const held = sizes.filter((v) => v.modelReviewHold);
-    expect(held.map((v) => v.row).sort((a, b) => a - b)).toEqual([
-      10, 11, 12, 13,
-    ]);
+  it.each([
+    [12, 45, 25],
+    [13, 60, 30],
+  ] as const)(
+    "半透明正方杯第 %i 行按杯底展示通过稿，软纸开口不当成实测",
+    async (row, width, height) => {
+      const { variants } = docs.find(
+        (d) => d.slug === "translucent-square-liners",
+      )!;
+      const liner = variants.find((v) => v.row === row)!;
+      expect(catalogChoices(variants)).toEqual(variants);
+      expect(catalogChoices(variants, true)).toEqual(variants);
+      expect(liner).not.toHaveProperty("modelReviewHold");
+      expect(liner).toMatchObject({
+        id: `${width}x${width}x${height}-mm`,
+        factoryModelApprovedOn: "2026-12-24",
+        modelLevel: "refined",
+        pleatPlan: { count: 24, sourceKind: "factory-photo" },
+        printable: false,
+      });
+      expect(liner.listedMm).toEqual({
+        baseLength: width,
+        baseWidth: width,
+        height,
+      });
+      const points = await readCatalogPositions(liner.url);
+      const base = points.filter((p) => Math.abs(p[1]!) < 0.01);
+      for (const axis of [0, 2]) {
+        const edges = base.map((p) => p[axis]!);
+        expect(Math.max(...edges) - Math.min(...edges)).toBeCloseTo(width, 2);
+      }
+      expect(Math.max(...points.map((p) => p[1]!))).toBeCloseTo(height, 2);
+    },
+  );
+  it("012 雪芳杯按实物做长圆底，长边平直，两头各 21 道褶", async () => {
+    const { variants } = docs.find(
+      (d) => d.slug === "translucent-chiffon-liners",
+    )!;
+    const cup = variants.find((v) => v.row === 10)!;
+    expect(catalogChoices(variants)).toEqual([cup]);
+    expect(cup).not.toHaveProperty("modelReviewHold");
+    expect(cup).toMatchObject({
+      factoryModelApprovedOn: "2026-12-24",
+      modelLevel: "refined",
+      pleatPlan: { count: 42, sourceKind: "factory-photo" },
+      photoModel: { photo: "M78-10", count: 42, listedPlane: "base" },
+      printable: false,
+      listedMm: {
+        baseLength: 100,
+        baseWidth: 50,
+        topLength: 117,
+        topWidth: 65,
+        height: 35,
+      },
+    });
+  });
+  it("065 磨堡杯用通过的黄色稿，开口示意值不写进实测尺寸", () => {
+    const { variants } = docs.find(
+      (d) => d.slug === "translucent-oblong-liners",
+    )!;
+    const cup = variants.find((v) => v.row === 11)!;
+    expect(catalogChoices(variants)).toEqual([cup]);
+    expect(cup).not.toHaveProperty("modelReviewHold");
+    expect(cup).toMatchObject({
+      factoryModelApprovedOn: "2026-12-24",
+      modelLevel: "refined",
+      pleatPlan: { count: 34, sourceKind: "photo-mirror" },
+      printable: false,
+    });
+    expect(cup.listedMm).toEqual({ baseLength: 70, baseWidth: 35, height: 25 });
+  });
+  it.each([
+    {
+      row: 10,
+      name: "012 雪芳杯",
+      length: 117,
+      width: 65,
+      height: 35,
+      crest: 32.18,
+      valley: 31,
+      countPerEnd: 21,
+    },
+    {
+      row: 11,
+      name: "065 磨堡杯",
+      length: 82.143,
+      width: 45.714,
+      height: 25,
+      crest: 22.43,
+      valley: 21.67,
+      countPerEnd: 17,
+    },
+  ])(
+    "$name 两头各有 $countPerEnd 道褶，两条长边平直",
+    async ({ row, length, width, height, crest, valley, countPerEnd }) => {
+      const cup = sizes.find((v) => v.row === row)!;
+      const points = await readCatalogPositions(cup.url);
+      const rim = points.filter(([, y]) => y! > height - 1.1);
+      // 按看样稿的开口找两头的圆心，逐一数凸起，同时检查两条直边。
+      const offset = (length - width) / 2;
+      for (const sign of [-1, 1]) {
+        const end = rim
+          .filter(([x]) => sign * x! >= offset - 0.01)
+          .map(([x, , z]) => {
+            const dx = Math.max(0, sign * x! - offset);
+            return { angle: Math.atan2(z!, dx), radius: Math.hypot(dx, z!) };
+          })
+          .sort((a, b) => a.angle - b.angle);
+        let peak = false;
+        let count = 0;
+        for (const { radius } of end) {
+          if (!peak && radius > crest) {
+            count++;
+            peak = true;
+          }
+          if (radius < valley) peak = false;
+        }
+        expect(count).toBe(countPerEnd);
+        // 065 的软纸长边略向里弯，模型的外沿最多收 0.62 毫米。
+        // 把纸厚算在内，再逐点看相邻起伏，避免把整排褶子当成长边。
+        const maxInset = row === 11 ? 0.66 : 0.5;
+        const edge = rim
+          .filter(([x, , z]) => Math.abs(x!) < offset && sign * z! > 0)
+          .sort(([a], [b]) => a! - b!);
+        expect(edge.length).toBeGreaterThan(0);
+        for (const [i, point] of edge.entries()) {
+          expect(Math.abs(point[2]!)).toBeGreaterThan(width / 2 - maxInset);
+          if (i)
+            expect(Math.abs(point[2]! - edge[i - 1]![2]!)).toBeLessThan(0.18);
+        }
+      }
+    },
+  );
+  it("四个旧模型都已换好，临时停用的模型仅在核对时可看", () => {
+    expect(sizes.filter((v) => v.modelReviewHold)).toEqual([]);
+    const held = sizes
+      .filter((v) => [10, 11, 12, 13].includes(v.row))
+      .map((v) => ({ ...v, modelReviewHold: "等工厂核对" }));
+    expect(held).toHaveLength(4);
     expect(catalogChoices(held)).toEqual([]);
     expect(catalogChoices(held, true)).toEqual([]);
     expect(catalogChoices(held, false, true)).toEqual(held);
@@ -613,8 +1432,13 @@ describe("工厂逐规格确认表", () => {
         product.colors.find((c: { zh: string }) => c.zh === "金色内壁").swatch,
       );
       expect(rec.appearance.outside).toBe(
-        product.colors.find((c: { zh: string }) => c.zh.includes("外壁"))
-          .swatch,
+        // 逐款通过的颜色要在这款的外壁色里，未指定时沿用第一色。
+        product.colors.find(
+          (c: { zh: string }) =>
+            c.zh.includes("外壁") &&
+            (!rec.variants[0]?.displayColor ||
+              c.zh === rec.variants[0].displayColor.zh),
+        ).swatch,
       );
       expect(rec.appearance.outsideMetallic).toBe(false);
     }

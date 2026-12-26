@@ -12,6 +12,7 @@ type RecordGeometry = {
   };
   listedMm: Record<string, number>;
   topIncludesFlaps?: boolean;
+  topIncludesRim?: boolean;
   pleatPlan?: { group: string };
   photoModel?: { listedPlane?: string };
   factoryPhoto?: { listedPlane?: string; shape?: string };
@@ -87,10 +88,11 @@ export async function standardErrors(v: RecordGeometry) {
   };
   const { min: low, max: high } = bounds(points, 1);
   // 波浪口、卷口或向外翻折的盒口，最宽处会略低于最高点。
+  // 折角上的鼓包会抬高最高点。标明口径包含卷边的方杯，量整圈卷管的外缘。
   const mouthDepth =
     v.factoryPhoto?.shape === "square-fold"
-      ? (v.rimMm ?? 0) / 2 + 0.01
-      : v.pleatPlan || v.rimWaves || v.topIncludesFlaps
+      ? (v.rimMm ?? 0) * (v.topIncludesRim ? 1 : 0.5) + 0.01
+      : v.pleatPlan || v.rimWaves || v.topIncludesFlaps || v.topIncludesRim
         ? (high - low) * 0.15
         : 0.01;
   const base = points.filter((p) => p[1]! <= low + 0.01),

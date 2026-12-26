@@ -1,4 +1,29 @@
 import type { ModelStudio } from "./model-studio";
+
+// 只为工厂逐款通过的圆杯用看样时的侧光和起始角度。
+const reviewedRims = new Set([
+  "/models/catalog/pet-coated-round-rolled-rim-baking-cups/3830.glb",
+  "/models/catalog/pet-coated-round-rolled-rim-baking-cups/4435.glb",
+  "/models/catalog/pet-coated-round-rolled-rim-baking-cups/6040.glb",
+  "/models/catalog/pet-coated-round-rolled-rim-baking-cups/8928.glb",
+  "/models/catalog/greaseproof-round-rolled-rim-baking-cups/3830.glb",
+  "/models/catalog/greaseproof-round-rolled-rim-baking-cups/4435.glb",
+  "/models/catalog/greaseproof-round-rolled-rim-baking-cups/6040.glb",
+  "/models/catalog/single-sided-gold-round-rolled-rim-cups/3830.glb",
+  "/models/catalog/single-sided-gold-round-rolled-rim-cups/4435.glb",
+  "/models/catalog/single-sided-gold-round-rolled-rim-cups/5039.glb",
+  "/models/catalog/single-sided-gold-round-rolled-rim-cups/6040.glb",
+  "/models/catalog/single-sided-gold-round-rolled-rim-cups/44x35-mm-top-58-mm.glb",
+  "/models/catalog/single-sided-gold-round-rolled-rim-cups/50x39-mm-top-68-mm.glb",
+  "/models/catalog/double-sided-gold-round-rolled-rim-cups/3830.glb",
+]);
+
+// 只为逐款通过的金色方杯调整初始角度和灯光。
+const reviewedGoldSquares = new Set([
+  "/models/catalog/single-sided-gold-square-rolled-rim-cups/65x65x35-mm.glb",
+  "/models/catalog/double-sided-gold-square-rolled-rim-cups/65x65x35-mm.glb",
+]);
+
 export function setupCatalogViewer(root: HTMLElement) {
   const items = root.querySelector<HTMLSelectElement>("[data-model-choices]")!,
     open = root.querySelector<HTMLButtonElement>("[data-catalog-open]")!;
@@ -40,13 +65,22 @@ export function setupCatalogViewer(root: HTMLElement) {
       if (request !== sequence || !root.isConnected) return;
       stage.hidden = false;
       studio ??= createStudio(canvas);
-      const whitePrint =
-        items.selectedOptions[0]?.dataset.whitePrint === "true";
-      if (
-        !(await studio.load(items.value, undefined, whitePrint)) ||
-        request !== sequence
-      )
-        return;
+      const finish = reviewedGoldSquares.has(items.value)
+        ? "reviewed-gold-square"
+        : reviewedRims.has(items.value)
+          ? "reviewed-rim"
+          : items.selectedOptions[0]?.dataset.whitePrint === "true"
+            ? "white-print"
+            : undefined;
+      const [loaded, lid] = await Promise.all([
+        studio.load(items.value, undefined, finish),
+        items.value.startsWith("/models/catalog/rectangular-paper-box-lids/") ||
+        items.value.startsWith("/models/catalog/square-paper-box-lids/")
+          ? import("./clear-box-lid")
+          : undefined,
+      ]);
+      if (!loaded || request !== sequence) return;
+      lid?.lightClearLid(studio);
       open.hidden = true;
       status.textContent = "";
       root.dataset.catalogState = "ready";

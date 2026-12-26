@@ -50,10 +50,19 @@
         "topY": 85.0,
         "height": 35.0
       },
-      "pleats": null,
-      "rimMm": null,
-      "missing": [],
-      "estimated": [],
+      "factoryModelApprovedOn": "2026-12-25",
+      "printable": true,
+      "printSide": "outside",
+      "pleats": 20,
+      "rimMm": 2,
+      "cornerFolds": {
+        "perCorner": 5,
+        "straightSides": 0,
+        "source": "工厂 M19 确认每角五道，M61 第 104 号第一次修改通过。材料表第 129 行，材料库第 2 行，本色色样第 2 行。"
+      },
+      "measurementSource": "M61 第 104 号。2026-12-22 版材料与产品关联表第 129 行，材料库第 2 行，颜色花色第 2 行。本色 PET 淋膜朝内，外侧可印。工厂实测卷边宽和厚各 2 毫米。2026-12-25 通过第一次修改稿。",
+      "missing": ["纸厚、折痕深浅和圆角大小没有实测值。"],
+      "estimated": ["圆角大小、纸层起伏和卷边压痕深浅按原照示意"],
       "url": "/models/pet-coated-square-rolled-rim-cups/65x65x35.glb"
     }
   ]
