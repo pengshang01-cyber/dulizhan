@@ -50,10 +50,10 @@
       },
       "pleats": 13,
       "rimMm": 1.45,
-      "missing": ["请量一下卷边有多宽", "请拍一张能看清杯口和侧面褶子的近照"],
+      "missing": ["卷边宽度和褶深没有实测值。"],
       "estimated": [
-        "褶子压下去多深尚未测量，按 5039 的比例并区分薄纸托、淋膜杯和卷口杯。",
-        "卷边暂按 5039 的宽度等比画成 1.45 mm。"
+        "卷边沿用按 5039 比例估的 1.45 毫米，不作实测或印刷尺寸。",
+        "褶的深浅、叠压宽度和纸厚只供看外形。"
       ],
       "pleatPlan": {
         "group": "rolled",
@@ -65,7 +65,15 @@
         "stockModel": false,
         "hasSizeEvidence": true
       },
-      "url": "/models/catalog/single-sided-gold-round-rolled-rim-cups/3830.glb"
+      "url": "/models/catalog/single-sided-gold-round-rolled-rim-cups/3830.glb",
+      "factoryModelApprovedOn": "2026-12-26",
+      "printable": true,
+      "printSide": "outside",
+      "displayColor": {
+        "zh": "白色外壁",
+        "swatch": "#ffffff"
+      },
+      "measurementSource": "M61 第 112 号。2026-12-22 版材料与产品关联表第 139 行，材料库第 4 行，颜色花色第 50、51 行。110 克单面金 PET 淋膜纸，白色外壁可印刷，内壁与卷边用工厂选定的 D 版金色。工厂 2026-12-03 确认 3830 一圈 13 道褶，2026-12-26 通过本款看样稿。未标规格的照片只看外形和金色反光。"
     },
     {
       "id": "4435",
@@ -94,10 +102,10 @@
       },
       "pleats": 18,
       "rimMm": 1.68,
-      "missing": ["请量一下卷边有多宽", "请拍一张能看清杯口和侧面褶子的近照"],
+      "missing": ["卷边宽度和褶深没有实测值。"],
       "estimated": [
-        "褶子压下去多深尚未测量，按 5039 的比例并区分薄纸托、淋膜杯和卷口杯。",
-        "卷边暂按 5039 的宽度等比画成 1.68 mm。"
+        "卷边沿用按 5039 比例估的 1.68 毫米，不作实测或印刷尺寸。",
+        "褶的深浅、叠压宽度和纸厚只供看外形。"
       ],
       "pleatPlan": {
         "group": "rolled",
@@ -109,7 +117,15 @@
         "stockModel": false,
         "hasSizeEvidence": true
       },
-      "url": "/models/catalog/single-sided-gold-round-rolled-rim-cups/4435.glb"
+      "url": "/models/catalog/single-sided-gold-round-rolled-rim-cups/4435.glb",
+      "factoryModelApprovedOn": "2026-12-26",
+      "printable": true,
+      "printSide": "outside",
+      "displayColor": {
+        "zh": "白色外壁",
+        "swatch": "#ffffff"
+      },
+      "measurementSource": "M61 第 113 号。2026-12-22 版材料与产品关联表第 140 行，材料库第 4 行，颜色花色第 50、51 行。110 克单面金 PET 淋膜纸，白色外壁可印刷，内壁与卷边用工厂选定的 D 版金色。工厂 2026-12-03 确认 4435 一圈 18 道褶，2026-12-26 通过本款看样稿。未标规格的照片只看外形和金色反光。"
     },
     {
       "id": "5039",

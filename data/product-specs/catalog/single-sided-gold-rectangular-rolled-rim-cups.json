@@ -20,7 +20,7 @@
     "finish": "foil",
     "insideMetallic": true,
     "outsideMetallic": false,
-    "colorSource": "采用商品现有色块；没有对应色块时按表中材质示意，非印刷色号。"
+    "colorSource": "材料表第 135 行、颜色花色第 50 和 51 行。外壁用白色纸面，内壁与卷边使用工厂于 2026-12-10 选定的 D 金。仅用于屏幕显示。"
   },
   "variants": [
     {
@@ -30,7 +30,7 @@
         "zh": "80×40×40 mm"
       },
       "row": 135,
-      "modelLevel": "rough",
+      "modelLevel": "refined",
       "listedMm": {
         "baseLength": 80.0,
         "baseWidth": 40.0,
@@ -50,19 +50,33 @@
         "topY": 65.0,
         "height": 40.0
       },
-      "pleats": 4,
-      "rimMm": 1.88,
-      "missing": [
-        "请数褶子、量卷边宽度并拍侧面",
-        "请核对配盖的边和扣合后的高度"
-      ],
+      "pleats": 16,
+      "rimMm": 3,
+      "missing": ["卷边宽度、厚度、圆角大小和折痕深浅未单独实测。"],
       "estimated": [
-        "图中采用的底、口、高分别是 80×40、110×65、40 mm；只把工厂表列出的数当作已量值",
-        "转角每处暂画 4 折",
-        "卷边宽暂按 1.88 mm",
-        "转角半径仅作外形示意"
+        "按同尺寸长方杯示意，每角顺时针叠 4 道，卷边宽厚各 3 毫米，圆角和叠纸深浅为近似。"
       ],
-      "url": "/models/catalog/single-sided-gold-rectangular-rolled-rim-cups/80x40x40-mm.glb"
+      "url": "/models/catalog/single-sided-gold-rectangular-rolled-rim-cups/80x40x40-mm.glb",
+      "factoryModelApprovedOn": "2026-12-25",
+      "printable": true,
+      "printSide": "outside",
+      "displayColor": {
+        "zh": "白色外壁",
+        "swatch": "#ffffff"
+      },
+      "topIncludesRim": true,
+      "pleatPlan": {
+        "group": "rolled-square",
+        "count": 16,
+        "sourceKind": "factory-family",
+        "hasSizeEvidence": true
+      },
+      "cornerFolds": {
+        "perCorner": 4,
+        "straightSides": 0,
+        "source": "按同尺寸长方杯每角四道、顺时针叠压的做法。工厂通过第 110 号白色外壁、金色内壁样稿，非单独实测。"
+      },
+      "measurementSource": "M61 第 110 号。2026-12-22 版材料与产品关联表第 135 行，材料库第 4 行，颜色花色第 50、51 行。110 克单面金 PET 淋膜纸，白色外壁可印刷。2026-12-25 确认通过。"
     }
   ],
   "materialSource": {

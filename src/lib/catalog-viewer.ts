@@ -9,6 +9,8 @@ const reviewedRims = new Set([
   "/models/catalog/greaseproof-round-rolled-rim-baking-cups/3830.glb",
   "/models/catalog/greaseproof-round-rolled-rim-baking-cups/4435.glb",
   "/models/catalog/greaseproof-round-rolled-rim-baking-cups/6040.glb",
+  "/models/catalog/single-sided-gold-round-rolled-rim-cups/3830.glb",
+  "/models/catalog/single-sided-gold-round-rolled-rim-cups/4435.glb",
 ]);
 
 // 只为逐款通过的金色方杯调整初始角度和灯光。

@@ -6,7 +6,10 @@ import { studioLight } from "./studio-light";
 import { removableLid, type LidPosition } from "./model-lid";
 
 const vertical = new THREE.Vector3(0, 1, 0);
-function disposeModel(model: THREE.Object3D) {
+function disposeModel(
+  model: THREE.Object3D,
+  environment?: THREE.Texture | null,
+) {
   const materials = new Set<THREE.Material>(),
     textures = new Set<THREE.Texture>();
   model.traverse((item) => {
@@ -17,7 +20,8 @@ function disposeModel(model: THREE.Object3D) {
       : [item.material]) {
       materials.add(m);
       for (const value of Object.values(m))
-        if (value instanceof THREE.Texture) textures.add(value);
+        if (value instanceof THREE.Texture && value !== environment)
+          textures.add(value);
     }
   });
   materials.forEach((m) => m.dispose());
@@ -281,7 +285,7 @@ export function createStudio(
     }
     if (model) {
       scene.remove(model);
-      disposeModel(model);
+      disposeModel(model, scene.environment);
     }
     // 载入成功后再切换。通过的卷口杯沿用看样的斜视角和侧光，保留白色和本色纸的褶影。
     reviewedRim = finish === "reviewed-rim";
@@ -308,6 +312,15 @@ export function createStudio(
     fitModel();
     model.traverse((obj) => {
       if (obj instanceof THREE.Mesh) {
+        // 保留白纸上能看清褶子的侧光，只让金面多反光。换规格时共用的灯光由场景释放。
+        if (
+          reviewedRim &&
+          obj.material instanceof THREE.MeshStandardMaterial &&
+          obj.material.metalness > 0.5
+        ) {
+          obj.material.envMap = scene.environment;
+          obj.material.envMapIntensity = 1.25;
+        }
         obj.castShadow = !(
           obj.material instanceof THREE.MeshPhysicalMaterial &&
           obj.material.transmission > 0
@@ -396,7 +409,7 @@ export function createStudio(
     observer?.disconnect();
     element?.removeEventListener("keydown", keyboard);
     if (element) controls.dispose();
-    if (model) disposeModel(model);
+    if (model) disposeModel(model, scene.environment);
     env?.dispose();
     bakedLight?.dispose();
     light.shadow.dispose();

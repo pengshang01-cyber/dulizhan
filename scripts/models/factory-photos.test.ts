@@ -41,8 +41,26 @@ describe("12 月 7 日贴尺照和模型", () => {
     expect(await standardErrors(v!)).toBeLessThan(0.05);
   });
 
+  it("M61 111 双面金长方杯通过后核对完整卷口并保留工厂转台视频", async () => {
+    const [v] = variants("double-sided-gold-rectangular-rolled-rim-cups");
+    expect(v).toMatchObject({
+      row: 136,
+      modelLevel: "refined",
+      factoryPhoto: { shape: "square-fold", files: ["03-11-V05"] },
+      listedMm: {
+        baseLength: 80,
+        baseWidth: 40,
+        topLength: 110,
+        topWidth: 65,
+        height: 40,
+      },
+      topIncludesRim: true,
+      rimMm: 3,
+    });
+    expect(await standardErrors(v!)).toBeLessThan(0.05);
+  });
+
   it.each([
-    "double-sided-gold-rectangular-rolled-rim-cups",
     "square-molded-baking-cups",
     "paper-dessert-cup-lids",
     "mushroom-cup-lids",
