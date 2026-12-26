@@ -420,8 +420,69 @@ describe("工厂逐规格确认表", () => {
       height: 35,
       count: 18,
     },
+    {
+      slug: "single-sided-gold-round-rolled-rim-cups",
+      grammageGsm: 110,
+      review: "114",
+      approved: "2026-12-26",
+      id: "5039",
+      row: 141,
+      baseDiameter: 50,
+      topDiameter: 68,
+      height: 39,
+      count: 18,
+    },
+    {
+      slug: "single-sided-gold-round-rolled-rim-cups",
+      grammageGsm: 110,
+      review: "115",
+      approved: "2026-12-26",
+      id: "6040",
+      row: 142,
+      baseDiameter: 60,
+      topDiameter: 80,
+      height: 40,
+      count: 24,
+    },
+    {
+      slug: "single-sided-gold-round-rolled-rim-cups",
+      grammageGsm: 110,
+      review: "116",
+      approved: "2026-12-26",
+      id: "44x35-mm-top-58-mm",
+      row: 143,
+      baseDiameter: 44,
+      topDiameter: 58,
+      height: 35,
+      count: 18,
+    },
+    {
+      slug: "single-sided-gold-round-rolled-rim-cups",
+      grammageGsm: 110,
+      review: "117",
+      approved: "2026-12-26",
+      id: "50x39-mm-top-68-mm",
+      row: 144,
+      baseDiameter: 50,
+      topDiameter: 68,
+      height: 39,
+      count: 18,
+    },
+    {
+      slug: "double-sided-gold-round-rolled-rim-cups",
+      grammageGsm: 110,
+      review: "118",
+      approved: "2026-12-26",
+      id: "3830",
+      row: 145,
+      baseDiameter: 38,
+      topDiameter: 50,
+      height: 30,
+      count: 13,
+      printable: false,
+    },
   ])(
-    "M61 $review 卷口杯 $id 只在外侧印刷，模型整圈有 $count 道褶",
+    "M61 $review 卷口杯 $id 按材料表核对印刷面，模型整圈有 $count 道褶",
     async ({
       slug,
       grammageGsm,
@@ -432,6 +493,7 @@ describe("工厂逐规格确认表", () => {
       topDiameter,
       height,
       count,
+      printable = true,
     }) => {
       const cup = docs
         .find((doc) => doc.slug === slug)!
@@ -442,9 +504,13 @@ describe("工厂逐规格确认表", () => {
         listedMm: { baseDiameter, topDiameter, height },
         grammageGsm,
         pleatPlan: { count, sourceKind: "factory-spec" },
-        printable: true,
-        printSide: "outside",
+        printable,
       });
+      if (printable) {
+        expect(cup).toMatchObject({ printSide: "outside" });
+      } else {
+        expect(cup).not.toHaveProperty("printSide");
+      }
       expect(catalogChoices([cup])).toEqual([cup]);
       // 取杯壁中段，按最外层的折脊分组。同一道褶的相邻顶点只计一次。
       const ring = (await readCatalogPositions(cup.url))
@@ -492,6 +558,8 @@ describe("工厂逐规格确认表", () => {
   it.each([
     { row: 139, id: "3830", pleats: 13, rimMm: 1.45 },
     { row: 140, id: "4435", pleats: 18, rimMm: 1.68 },
+    { row: 142, id: "6040", pleats: 24, rimMm: 2.32 },
+    { row: 143, id: "44x35-mm-top-58-mm", pleats: 18, rimMm: 1.68 },
   ])(
     "M61 单面金圆杯 $id 沿用 110 号确认的白色外壁与金色内壁",
     ({ row, pleats, rimMm }) => {
@@ -513,6 +581,51 @@ describe("工厂逐规格确认表", () => {
       );
     },
   );
+  it("M61 114 单面金 5039 与 117 报价款分别通过红外壁、金内壁和 18 道褶", () => {
+    const cup = sizes.find((v) => v.row === 141)!;
+    expect(cup).toMatchObject({
+      modelLevel: "refined",
+      displayColor: { zh: "红色外壁", swatch: "#c33938" },
+      pleats: 18,
+      rimMm: 1.97,
+    });
+    const materials = (url: string) => {
+      const bytes = readFileSync("public" + url);
+      return JSON.parse(bytes.toString("utf8", 20, 20 + bytes.readUInt32LE(12)))
+        .materials;
+    };
+    expect(materials(cup.url)).toEqual(
+      materials(sizes.find((v) => v.row === 131)!.url),
+    );
+    const quote = sizes.find((v) => v.row === 144)!;
+    expect(quote).toMatchObject({
+      id: "50x39-mm-top-68-mm",
+      modelLevel: "refined",
+      displayColor: { zh: "红色外壁", swatch: "#c33938" },
+      pleats: 18,
+      rimMm: 1.97,
+      pleatPlan: { factorySource: "工厂 2026-12-26 对照确认，M61 第 117 号" },
+    });
+    expect(quote.url).not.toBe(cup.url);
+    expect(materials(quote.url)).toEqual(materials(cup.url));
+  });
+  it("M61 118 双面金 3830 的里外金色与已通过的双面金长方杯一致", () => {
+    const cup = sizes.find((v) => v.row === 145)!;
+    expect(cup).toMatchObject({
+      modelLevel: "refined",
+      pleats: 13,
+      rimMm: 1.45,
+      printable: false,
+    });
+    const materials = (url: string) => {
+      const bytes = readFileSync("public" + url);
+      return JSON.parse(bytes.toString("utf8", 20, 20 + bytes.readUInt32LE(12)))
+        .materials;
+    };
+    expect(materials(cup.url)).toEqual(
+      materials(sizes.find((v) => v.row === 136)!.url),
+    );
+  });
   it("M61 111 双面金长方杯每角四折，内外沿用 107 号金色，不能印刷", () => {
     const cup = sizes.find((v) => v.row === 136)!;
     expect(cup).toMatchObject({

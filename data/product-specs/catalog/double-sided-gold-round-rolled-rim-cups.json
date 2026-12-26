@@ -50,10 +50,10 @@
       },
       "pleats": 13,
       "rimMm": 1.45,
-      "missing": ["请量一下卷边有多宽", "请拍一张能看清杯口和侧面褶子的近照"],
+      "missing": ["卷边宽度和褶深没有实测值。"],
       "estimated": [
-        "褶子压下去多深尚未测量，按 5039 的比例并区分薄纸托、淋膜杯和卷口杯。",
-        "卷边暂按 5039 的宽度等比画成 1.45 mm。"
+        "卷边沿用按 5039 比例估的 1.45 毫米，不作实测尺寸。",
+        "褶的深浅、叠压宽度和纸厚只供看外形。"
       ],
       "pleatPlan": {
         "group": "rolled",
@@ -65,7 +65,10 @@
         "stockModel": false,
         "hasSizeEvidence": true
       },
-      "url": "/models/catalog/double-sided-gold-round-rolled-rim-cups/3830.glb"
+      "url": "/models/catalog/double-sided-gold-round-rolled-rim-cups/3830.glb",
+      "factoryModelApprovedOn": "2026-12-26",
+      "printable": false,
+      "measurementSource": "M61 第 118 号。2026-12-22 版材料与产品关联表第 145 行，材料库第 6 行，颜色花色第 66 行。110 克双面金 PET 淋膜纸，里外金色，不能印刷。工厂 2026-12-03 确认 3830 整圈 13 道褶，2026-12-26 通过本款看样稿。照片和视频 03-15-V04 未标规格，仅对照外形和反光。"
     },
     {
       "id": "4435",
