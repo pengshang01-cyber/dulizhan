@@ -9,6 +9,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import urlsplit
 
+from deploy_pages import check_pages
 from site_health import ROOT, request
 
 # 平时合并后 4–5 分钟能换好。前面有预览在排队时会慢一些，所以多等一阵。
@@ -68,12 +69,21 @@ def built_at(record):
         return "时间不明"
 
 
-def report(ok, record, problem, name, origin):
+def report(ok, record, problem, name, origin, errors=None):
+    if errors:
+        return "\n".join([
+            "## 新版本已上线，但页面核对没有通过", "",
+            f"现在是 {name}。以下页面或网站地图需要检查。", "",
+            *(f"- {error}" for error in errors), "",
+            "请先打开列出的网址，检查页面、标题、询价栏或地图。若改过标题，也请同步核对用的文字。",
+            "下一次上线核对通过后，这张单子会自动关闭。",
+        ])
     if ok:
         return "\n".join([
             "## 正式网站已经更新",
             "",
             f"现在是 {name}，北京时间 {built_at(record)} 生成。",
+            "英文、简体中文、阿拉伯语的首页、纸碗分类、寿司盒、联系页及网站地图均通过核对。",
         ])
     if record:
         head = "## 合并了，但正式网站还没有更新"
@@ -102,11 +112,12 @@ def main():
         capture_output=True, text=True, encoding="utf-8", check=False,
     ).stdout
     ok, record, problem = wait_for(origin, commit)
-    text = report(ok, record, problem, describe(message, commit), origin)
+    errors = check_pages(origin) if ok else []
+    text = report(ok, record, problem, describe(message, commit), origin, errors)
     print(text)
     if output:
         output.write_text(text + "\n", encoding="utf-8")
-    return int(not ok)
+    return int(not ok or bool(errors))
 
 
 if __name__ == "__main__":
