@@ -44,6 +44,32 @@ describe("print catalogue", () => {
       const listed = catalog.categories.flatMap((c) => c.products);
       const sushi = listed.find((p) => p.slug === "paper-sushi-boxes");
       expect(sushi?.sizes).toHaveLength(8);
+      expect(sushi?.material).toBe(
+        locale === "zh" ? "PE 淋膜纸 · 280 g/m²" : "PE-coated paper · 280 gsm",
+      );
+      expect(sushi?.sizes.map((s) => s.split(" ").slice(-4).join(" "))).toEqual(
+        [
+          "140 × 80",
+          "160 × 90",
+          "220 × 90",
+          "165 × 115",
+          "185 × 130",
+          "220 × 139",
+          "241 × 152",
+          "255 × 181",
+        ].map((size) => size + " mm"),
+      );
+      for (const [slug, gsm, dimensions] of [
+        ["rectangular-paper-liners", 40, ["165 × 75 mm", "40 mm"]],
+        ["translucent-oblong-liners", 24, ["70 × 35 mm", "25 mm"]],
+        ["crown-baking-cups", 40, ["50 mm", "75 mm", "30 mm", "55 mm"]],
+      ] as const) {
+        const item = listed.find((p) => p.slug === slug);
+        expect(item?.material).toContain(
+          gsm + (locale === "zh" ? " g/m²" : " gsm"),
+        );
+        for (const dim of dimensions) expect(item?.sizes[0]).toContain(dim);
+      }
       expect(sushi?.sizes[0]).toContain(
         (locale === "zh" ? "外沿长 × 宽" : "Outer rim length × width") +
           " 140 × 80 mm",

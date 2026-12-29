@@ -266,6 +266,7 @@ async function createCatalog(locale, target) {
       const preview = await photo(p.imagePath);
       const specs = p.sizes.length ? p.sizes : [copy.ask];
       const details = [
+        ...(p.material ? [p.material] : []),
         copy.colors +
           " · " +
           (p.colors.join(locale === "zh" ? "、" : ", ") || copy.ask),

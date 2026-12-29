@@ -16,7 +16,10 @@ import {
   productSizeFields,
 } from "../../src/lib/product-size-fields.ts";
 import { measuredOutside } from "../../src/lib/measurement-guide.ts";
-import { dimensionCells } from "../../src/lib/product-specifications.ts";
+import {
+  dimensionCells,
+  paperGrade,
+} from "../../src/lib/product-specifications.ts";
 import type { SiteConfig } from "../../src/config/site.ts";
 
 export interface CatalogProduct {
@@ -25,6 +28,7 @@ export interface CatalogProduct {
   imagePath: string;
   href: string;
   sizes: string[];
+  material?: string;
   colors: string[];
   customization: string;
 }
@@ -46,6 +50,8 @@ type ProductSource = {
   photoFirst?: boolean;
   images: (string | { image: string })[];
   sizes: unknown[];
+  material?: LocalizedValue;
+  gsm?: string | number;
   colors?: LocalizedValue[];
   moreColorsOnRequest?: boolean;
   customizable: string | boolean;
@@ -225,6 +231,13 @@ export function loadCatalog(locale: Locale): Catalog {
         domain,
       ).href,
       sizes: sizeLines(product.sizes, locale, product.slug),
+      material:
+        [
+          confirmedLocalized(product.material, locale),
+          paperGrade(product.gsm, locale),
+        ]
+          .filter(Boolean)
+          .join(" · ") || undefined,
       colors,
       customization: customization(product, locale),
     });

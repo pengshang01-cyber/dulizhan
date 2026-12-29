@@ -68,7 +68,7 @@ const dateLabel = new Intl.DateTimeFormat(tags[locale], {
     <a
       href={blogHref(post.id, locale)}
       class="mt-auto pt-6 text-xs font-extrabold tracking-wider text-copper uppercase"
-      aria-label={t("blog.read", locale) + ": " + title}
+      aria-label={t("blog.read", locale) + ": " + title + articleNote(locale)}
     >
       {t("blog.read", locale)}
       {articleNote(locale)} <span aria-hidden="true">→</span>
