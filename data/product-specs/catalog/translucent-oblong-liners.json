@@ -15,12 +15,12 @@
     "zh": "半透明纸"
   },
   "appearance": {
-    "outside": "#ede4d4",
-    "inside": "#ede4d4",
+    "outside": "#d9b631",
+    "inside": "#d9b631",
     "finish": "translucent",
     "insideMetallic": false,
     "outsideMetallic": false,
-    "colorSource": "采用商品现有色块；没有对应色块时按表中材质示意，非印刷色号。"
+    "colorSource": "材料表颜色花色第 112 行的黄色，沿用网站色块，只供看外形，非印刷色号。"
   },
   "variants": [
     {
@@ -30,8 +30,7 @@
         "zh": "70 × 35 mm"
       },
       "row": 11,
-      "modelLevel": "standard",
-      "modelReviewHold": "M61 065：只有两头有褶，两条长边平直。旧模型是整圈打褶，等重做后逐款确认。",
+      "modelLevel": "refined",
       "listedMm": {
         "baseLength": 70.0,
         "baseWidth": 35.0,
@@ -45,28 +44,30 @@
       "modelMm": {
         "baseX": 70.0,
         "baseY": 35.0,
-        "topX": 91.7,
-        "topY": 45.85,
+        "topX": 82.14285714285714,
+        "topY": 45.714285714285715,
         "height": 25.0
       },
-      "pleats": 40,
+      "pleats": 34,
       "rimMm": 0,
-      "missing": ["请量上口的长和宽", "请拍一张能看清杯口和侧面褶子的近照"],
+      "missing": ["杯口的长宽没有实测值。"],
       "estimated": [
-        "表中只写长宽时用作外框。底部或杯口缺尺寸的地方沿用同形纸托的示意比例。",
-        "褶子压下去多深尚未测量，按 5039 的比例并区分薄纸托、淋膜杯和卷口杯。"
+        "杯口张开程度按已通过的 012 和杯高比例画，只供看外形。",
+        "一头数到 17 道褶，另一头按同样的 17 道画。两端弧度、褶深和薄边起伏只作示意。"
       ],
       "pleatPlan": {
         "group": "liner",
-        "count": 40,
-        "sourceKind": "factory-family",
-        "factorySource": "工厂 2026-12-03 口头确认",
-        "basis": "工厂给的常见范围是 38–40 道，这次按 40 道画。",
+        "count": 34,
+        "sourceKind": "photo-mirror",
+        "factorySource": "2026-12-22 材料与产品关联表产品规格第 11 行，材料库第 15 行。工厂 2026-12-24 通过 065 黄色模型。",
+        "basis": "M78 原照 14、16 号可见一头 17 道褶。长边中间平直，另一头照着画，整圈 34 道为模型用数。",
         "referenceSpec": null,
         "stockModel": false,
         "hasSizeEvidence": true
       },
-      "url": "/models/catalog/translucent-oblong-liners/70-x-35-mm.glb"
+      "url": "/models/catalog/translucent-oblong-liners/70-x-35-mm.glb",
+      "factoryModelApprovedOn": "2026-12-24",
+      "printable": false
     }
   ]
 }

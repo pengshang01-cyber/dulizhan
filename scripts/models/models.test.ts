@@ -9,6 +9,7 @@ import {
 import {
   bounds,
   cornerRadiiMm,
+  pressedRimCorners,
   edgeUses,
   foldedSection,
   readModel,
@@ -418,8 +419,20 @@ describe.each(products)("Blender 模型 %s", (slug) => {
           verifiedValue(g.topCornerRadiusMm) ??
           photo?.top?.value ??
           topWidth * appearance.topCornerFraction!;
-        for (const radius of cornerRadiiMm(s("Rim")))
-          expect(Math.abs(radius - topRadius)).toBeLessThan(0.15);
+        const pressedCorners =
+          spec.shape === "square-rolled-rim" ||
+          (spec.shape === "rectangular-rolled-rim" &&
+            variant.id === "80x40x40");
+        if (pressedCorners) {
+          for (const corner of pressedRimCorners(s("Rim"), topRadius)) {
+            expect(corner.coverage).toBeGreaterThanOrEqual(42);
+            expect(Math.abs(corner.radius - topRadius)).toBeLessThan(0.15);
+            expect(corner.bumps).toBe(perCorner);
+          }
+        } else {
+          for (const radius of cornerRadiiMm(s("Rim")))
+            expect(Math.abs(radius - topRadius)).toBeLessThan(0.15);
+        }
         for (const radius of cornerRadiiMm(s("Exterior"), 0))
           expect(Math.abs(radius - baseRadius)).toBeLessThan(0.15);
         for (const height of [
@@ -458,8 +471,14 @@ describe.each(products)("Blender 模型 %s", (slug) => {
           expect(section.folds).toBe(verifiedValue(part.pleatCount));
           expect(section.foldDepthsMm).toHaveLength(section.folds);
           for (const depth of section.foldDepthsMm) {
-            expect(depth).toBeGreaterThan(0.015);
-            expect(depth).toBeLessThan(0.3);
+            // M61 104、108 通过稿的纸层比原来的浅折厚，必须有叠压。此处只检验模型，与实测纸厚无关。
+            if (pressedCorners) {
+              expect(depth).toBeGreaterThan(0.35);
+              expect(depth).toBeLessThan(0.54);
+            } else {
+              expect(depth).toBeGreaterThan(0.015);
+              expect(depth).toBeLessThan(0.3);
+            }
           }
           if (spec.shape === "rectangular-rolled-rim")
             expect(section.clockwiseFolds).toBe(16);

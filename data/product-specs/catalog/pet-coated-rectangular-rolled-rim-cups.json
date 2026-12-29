@@ -50,10 +50,19 @@
         "topY": 65.0,
         "height": 40.0
       },
-      "pleats": null,
-      "rimMm": null,
-      "missing": [],
-      "estimated": [],
+      "factoryModelApprovedOn": "2026-12-25",
+      "printable": true,
+      "printSide": "outside",
+      "pleats": 16,
+      "rimMm": 3,
+      "cornerFolds": {
+        "perCorner": 4,
+        "straightSides": 0,
+        "source": "工厂 M21 确认每角四道，从上往下看顺时针叠。M61 第 108 号按本色杯原照和视频第 168 帧核对。"
+      },
+      "measurementSource": "M61 第 108 号。2026-12-22 版材料与产品关联表第 133 行，材料库第 2 行，颜色花色第 2 行。110 克本色 PET 淋膜纸，膜朝内，外侧可印。工厂实测卷边宽和厚各 3 毫米。2026-12-25 工厂通过。",
+      "missing": ["纸厚、折痕深浅和圆角大小没有实测值。"],
+      "estimated": ["圆角大小、纸层厚薄和卷边压痕按照片和视频示意"],
       "url": "/models/pet-coated-rectangular-rolled-rim-cups/80x40x40.glb"
     }
   ]
