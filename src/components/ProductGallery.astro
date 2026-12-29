@@ -138,7 +138,12 @@ function galleryLabel(view: ProductData["images"][number]) {
                     data-photo-view={view.viewId}
                     aria-label={
                       galleryLabel(view) ??
-                      t("products.showImage", locale, { index: index + 1 })
+                      [
+                        t("products.showImage", locale, { index: index + 1 }),
+                        confirmedLocalized(view.alt, locale),
+                      ]
+                        .filter(Boolean)
+                        .join(" · ")
                     }
                     aria-pressed={index === 0}
                     class:list={[
