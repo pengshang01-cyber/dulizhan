@@ -17,7 +17,7 @@
 | 内容 | Astro Content Collections：`src/content/products/`、`src/content/blog/` |
 | 图片 | `astro:assets`（自动出 WebP、懒加载） |
 | 表单后端 | `src/worker/index.ts` 处理 POST `/api/inquiry` 与 www 兜底跳转；`wrangler.jsonc` 配置 Worker 优先处理请求，其余静态请求交给 ASSETS；Cloudflare Turnstile + 蜜罐防垃圾，Resend 发送双语询盘邮件 |
-| 部署 | Cloudflare Workers 静态资源；Workers Builds 从 GitHub main 自动构建，构建命令 `npm run build`，部署命令 `npx wrangler deploy` |
+| 部署 | Cloudflare Workers 静态资源；Workers Builds 从 GitHub main 自动构建，构建命令 `npm run build`，部署命令 `npx wrangler deploy`。每次生成前重读全部资料，生成后写 `/version.json`（提交号）；合并后由 `deploy-check.yml` 核对正式网站有没有换成新版本 |
 | 统计 | GA4（公开构建变量 PUBLIC_GA4_ID 填写有效编号且访客同意后才加载） |
 | SEO | `@astrojs/sitemap`、每页 meta、JSON-LD 结构化数据 |
 | 语言 | Node 20+，TypeScript strict |
@@ -72,6 +72,8 @@ public/                   # favicon、默认禁止收录的 robots.txt / _header
 scripts/todo-report.ts    # 更新上线清单自动区，保留人工检查项
 scripts/links-check.ts    # 构建产物内部链接与锚点检查
 scripts/indexing.ts       # 构建后按 allowIndexing 生成最终收录配置
+scripts/release.ts        # 生成前清掉上次的产品记录，生成后写 version.json
+scripts/deploy_check.py   # 合并后等正式网站换成新版本，没换就开单发邮件
 wrangler.jsonc            # Workers 入口、ASSETS、正式域名与 previews
 .pages.yml               # Pages CMS 后台配置
 docs/
