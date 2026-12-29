@@ -407,26 +407,26 @@ describe("工厂逐规格确认表", () => {
     {
       slug: "single-sided-gold-round-rolled-rim-cups",
       grammageGsm: 110,
-      review: "112",
-      approved: "2026-12-26",
+      review: "112B",
+      approved: "2026-12-29",
       id: "3830",
       row: 139,
       baseDiameter: 38,
       topDiameter: 50,
       height: 30,
-      count: 13,
+      count: 18,
     },
     {
       slug: "single-sided-gold-round-rolled-rim-cups",
       grammageGsm: 110,
-      review: "113",
-      approved: "2026-12-26",
+      review: "113B",
+      approved: "2026-12-29",
       id: "4435",
       row: 140,
       baseDiameter: 44,
       topDiameter: 58,
       height: 35,
-      count: 18,
+      count: 20,
     },
     {
       slug: "single-sided-gold-round-rolled-rim-cups",
@@ -443,26 +443,26 @@ describe("工厂逐规格确认表", () => {
     {
       slug: "single-sided-gold-round-rolled-rim-cups",
       grammageGsm: 110,
-      review: "115",
-      approved: "2026-12-26",
+      review: "115B",
+      approved: "2026-12-29",
       id: "6040",
       row: 142,
       baseDiameter: 60,
       topDiameter: 80,
       height: 40,
-      count: 24,
+      count: 28,
     },
     {
       slug: "single-sided-gold-round-rolled-rim-cups",
       grammageGsm: 110,
-      review: "116",
-      approved: "2026-12-26",
+      review: "116B",
+      approved: "2026-12-29",
       id: "44x35-mm-top-58-mm",
       row: 143,
       baseDiameter: 44,
       topDiameter: 58,
       height: 35,
-      count: 18,
+      count: 20,
     },
     {
       slug: "single-sided-gold-round-rolled-rim-cups",
@@ -605,10 +605,10 @@ describe("工厂逐规格确认表", () => {
     }
   });
   it.each([
-    { row: 139, id: "3830", pleats: 13, rimMm: 1.45 },
-    { row: 140, id: "4435", pleats: 18, rimMm: 1.68 },
-    { row: 142, id: "6040", pleats: 24, rimMm: 2.32 },
-    { row: 143, id: "44x35-mm-top-58-mm", pleats: 18, rimMm: 1.68 },
+    { row: 139, id: "3830", pleats: 18, rimMm: 1.45 },
+    { row: 140, id: "4435", pleats: 20, rimMm: 1.68 },
+    { row: 142, id: "6040", pleats: 28, rimMm: 2.32 },
+    { row: 143, id: "44x35-mm-top-58-mm", pleats: 20, rimMm: 1.68 },
   ])(
     "M61 单面金圆杯 $id 沿用 110 号确认的白色外壁与金色内壁",
     ({ row, pleats, rimMm }) => {
@@ -1039,6 +1039,42 @@ describe("工厂逐规格确认表", () => {
       }
     },
   );
+  it("M61 051 白色纸托沿用 023 的外形，压平 11 厘米，口径只作示意", async () => {
+    const liner = docs
+      .find((d) => d.slug === "white-cupcake-liners")!
+      .variants.find((v) => v.row === 50)!;
+    expect(liner).toMatchObject({
+      modelLevel: "refined",
+      factoryModelApprovedOn: "2026-12-29",
+      printable: true,
+      printSide: "outside",
+      grammageGsm: 38,
+      pleatPlan: {
+        count: 45,
+        sourceKind: "factory-spec",
+        hasSizeEvidence: true,
+      },
+      modelMm: { baseX: 50, baseY: 50, topX: 70, topY: 70, height: 30 },
+    });
+    expect(liner.listedMm).toEqual({ baseDiameter: 50, height: 30 });
+    expect(catalogChoices([liner])).toEqual([liner]);
+    const points = await readCatalogPositions(liner.url);
+    const peaks = new Set(
+      points
+        .filter(([, y]) => Math.abs(y! - 30) < 0.0001)
+        .map(([x, , z]) => Math.round((Math.atan2(z!, x!) * 180) / Math.PI)),
+    );
+    expect(peaks.size).toBe(45);
+    const product = JSON.parse(
+      readFileSync("src/content/products/white-cupcake-liners.json", "utf8"),
+    );
+    expect(product.customizable).toBe(true);
+    expect(product.sizes[0]).toMatchObject({
+      baseDiameterMm: 50,
+      heightMm: 30,
+    });
+    expect(product.sizes[0]).not.toHaveProperty("topDiameterMm");
+  });
   it("铝箔复合纸托只认两端的褶数，中间按展开大小估算，范围外不套用", () => {
     const foil = docs.find((d) => d.slug === "foil-laminated-cupcake-liners")!;
     const rows = foil.variants.map((v) => [
