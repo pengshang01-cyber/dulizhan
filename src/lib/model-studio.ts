@@ -6,7 +6,10 @@ import { studioLight } from "./studio-light";
 import { removableLid, type LidPosition } from "./model-lid";
 
 const vertical = new THREE.Vector3(0, 1, 0);
-function disposeModel(model: THREE.Object3D) {
+function disposeModel(
+  model: THREE.Object3D,
+  environment?: THREE.Texture | null,
+) {
   const materials = new Set<THREE.Material>(),
     textures = new Set<THREE.Texture>();
   model.traverse((item) => {
@@ -17,7 +20,8 @@ function disposeModel(model: THREE.Object3D) {
       : [item.material]) {
       materials.add(m);
       for (const value of Object.values(m))
-        if (value instanceof THREE.Texture) textures.add(value);
+        if (value instanceof THREE.Texture && value !== environment)
+          textures.add(value);
     }
   });
   materials.forEach((m) => m.dispose());
@@ -63,7 +67,8 @@ export function createStudio(
   scene.background = new THREE.Color(0xf5f2ee);
   const env = bakedLight ? undefined : studioLight(renderer, neutralLights);
   scene.environment = bakedLight ?? env!.texture;
-  scene.environmentIntensity = neutralLights ? 0.33 : 0.58;
+  const defaultEnvironment = neutralLights ? 0.33 : 0.58;
+  scene.environmentIntensity = defaultEnvironment;
   const ambient = new THREE.HemisphereLight(
     proof ? 0xffffff : 0xfffaf3,
     proof ? 0xffffff : 0xf9f7f3,
@@ -128,6 +133,8 @@ export function createStudio(
     active = true,
     disposed = false,
     previous = 0;
+  let reviewedRim = false;
+  let reviewedGoldSquare = false;
   let focus = new THREE.Vector3(0, 0.03, 0),
     distance = 0.33;
   const render = () => {
@@ -191,7 +198,9 @@ export function createStudio(
   }
   function reset() {
     controls.reset();
-    setView(initialView.x, initialView.y, initialView.z);
+    if (reviewedRim) setView(0.129, 0.375, 0.918);
+    else if (reviewedGoldSquare) setView(0.628, 0.391, 0.673);
+    else setView(initialView.x, initialView.y, initialView.z);
   }
   function zoom(factor: number) {
     const offset = camera.position.clone().sub(controls.target);
@@ -257,7 +266,11 @@ export function createStudio(
     invalidate();
   }
   element?.addEventListener("keydown", keyboard);
-  async function load(url: string, bytes?: ArrayBuffer, whitePrint = false) {
+  async function load(
+    url: string,
+    bytes?: ArrayBuffer,
+    finish?: "white-print" | "reviewed-rim" | "reviewed-gold-square",
+  ) {
     const sequence = ++ticket;
     const asset = bytes
       ? await loader.parseAsync(
@@ -272,13 +285,25 @@ export function createStudio(
     }
     if (model) {
       scene.remove(model);
-      disposeModel(model);
+      disposeModel(model, scene.environment);
     }
-    // 白纸上的浅色印花在原灯光下会过亮。只在新规格加载成功后切换，换回素纸时恢复原值。
-    renderer.toneMapping = whitePrint
-      ? THREE.NeutralToneMapping
-      : defaultToneMapping;
-    renderer.toneMappingExposure = whitePrint ? 0.43 : 0.94;
+    // 载入成功后再切换。通过的卷口杯沿用看样的斜视角和侧光，保留白色和本色纸的褶影。
+    reviewedRim = finish === "reviewed-rim";
+    // 通过的金色方杯用稍低的看样角度，避开杯底的整片白色倒影。
+    reviewedGoldSquare = finish === "reviewed-gold-square";
+    const whitePrint = finish === "white-print";
+    scene.environmentIntensity = reviewedRim
+      ? 0.1
+      : reviewedGoldSquare
+        ? 1.02
+        : defaultEnvironment;
+    light.shadow.normalBias = reviewedRim ? 0.00002 : 0.0001;
+    light.shadow.bias = reviewedRim ? -0.00005 : 0;
+    renderer.toneMapping =
+      whitePrint || reviewedGoldSquare
+        ? THREE.NeutralToneMapping
+        : defaultToneMapping;
+    renderer.toneMappingExposure = whitePrint ? 0.43 : reviewedRim ? 0.8 : 0.94;
     model = next;
     scene.add(model);
     moveLid = shape === "square-rolled-rim" ? removableLid(model) : undefined;
@@ -287,6 +312,15 @@ export function createStudio(
     fitModel();
     model.traverse((obj) => {
       if (obj instanceof THREE.Mesh) {
+        // 保留白纸上能看清褶子的侧光，只让金面多反光。换规格时共用的灯光由场景释放。
+        if (
+          reviewedRim &&
+          obj.material instanceof THREE.MeshStandardMaterial &&
+          obj.material.metalness > 0.5
+        ) {
+          obj.material.envMap = scene.environment;
+          obj.material.envMapIntensity = 1.25;
+        }
         obj.castShadow = !(
           obj.material instanceof THREE.MeshPhysicalMaterial &&
           obj.material.transmission > 0
@@ -311,9 +345,10 @@ export function createStudio(
       (sphere.radius / Math.sin(THREE.MathUtils.degToRad(camera.fov / 2))) *
       0.96;
     const span = sphere.radius * 1.45;
-    light.position
-      .copy(focus)
-      .add(new THREE.Vector3(-2.3, 3.5, 1.7).multiplyScalar(span));
+    const keyDirection = reviewedRim
+      ? new THREE.Vector3(2.5, 2.1, 1.53)
+      : new THREE.Vector3(-2.3, 3.5, 1.7);
+    light.position.copy(focus).addScaledVector(keyDirection, span);
     light.target.position.copy(focus);
     Object.assign(light.shadow.camera, {
       left: -span,
@@ -374,7 +409,7 @@ export function createStudio(
     observer?.disconnect();
     element?.removeEventListener("keydown", keyboard);
     if (element) controls.dispose();
-    if (model) disposeModel(model);
+    if (model) disposeModel(model, scene.environment);
     env?.dispose();
     bakedLight?.dispose();
     light.shadow.dispose();

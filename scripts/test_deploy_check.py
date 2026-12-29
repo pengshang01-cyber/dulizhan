@@ -1,6 +1,10 @@
 import json
 import unittest
+from unittest.mock import patch
 
+import deploy_check
+
+from deploy_pages import HEADINGS, NS, PAGES, check_pages
 from deploy_check import EVERY_SECONDS, WAIT_MINUTES, describe, report, wait_for
 
 ORIGIN = "https://factory.test"
@@ -66,6 +70,69 @@ class DeployCheckTest(unittest.TestCase):
         self.assertEqual(describe(merge, NEW), "第 94 号（M79: 三款上网站），版本 22222222")
         self.assertEqual(describe("改了一行文字\n", NEW), "改了一行文字，版本 22222222")
         self.assertEqual(describe("", NEW), "版本 22222222")
+
+
+class PublicPagesTest(unittest.TestCase):
+    def setUp(self):
+        self.pages = {}
+        for lang, (prefix, headings) in HEADINGS.items():
+            for path, word in zip(PAGES, headings, strict=True):
+                body = f'<html lang="{lang}"><h1>{word}</h1></html>'
+                if path == "contact/":
+                    body += '<form data-inquiry-form><input name="email"></form>'
+                self.pages[ORIGIN+"/"+prefix+path] = body
+        locs = "".join(f"<url><loc>{url}</loc></url>" for url in self.pages)
+        self.map = ORIGIN + "/sitemap-0.xml"
+        self.index = ORIGIN + "/sitemap-index.xml"
+        self.pages[self.map] = f'<urlset xmlns="{NS[1:-1]}">{locs}</urlset>'
+        self.pages[self.index] = (f'<sitemapindex xmlns="{NS[1:-1]}"><sitemap>'
+                                  f'<loc>{self.map}</loc></sitemap></sitemapindex>')
+
+    def get(self, url, _):
+        if url not in self.pages:
+            return 404, "text/html", url, "", {}
+        return 200, "text/html", url, self.pages[url], {}
+
+    def test_checks_three_languages_with_one_shared_sitemap(self):
+        self.assertEqual(len(self.pages), 14)
+        self.assertEqual(check_pages(ORIGIN, self.get), [])
+
+    def test_reports_wrong_language_missing_form_and_bad_page_together(self):
+        self.pages[ORIGIN+"/ar/"] = self.pages[ORIGIN+"/"]
+        self.pages[ORIGIN+"/zh/contact/"] = self.pages[ORIGIN+"/zh/contact/"].split("<form")[0]
+        self.pages[ORIGIN+"/"] = '<html lang="en"><footer>Baking cups</footer>'
+        del self.pages[ORIGIN+"/ar/"+PAGES[2]]
+        errors = check_pages(ORIGIN, self.get)
+        self.assertEqual(len(errors), 4)
+        result = report(True, page(NEW), None, "新版本", ORIGIN, errors)
+        for word in ("页面语言", "邮箱栏", "大标题", "HTTP 404", "新版本已上线"):
+            self.assertIn(word, result)
+
+    def test_sitemap_requires_all_pages(self):
+        self.pages[self.map] = self.pages[self.map].replace("/ar/contact/", "/else/")
+        self.assertEqual(check_pages(ORIGIN, self.get), ["网站地图缺少 "+ORIGIN+"/ar/contact/"])
+        self.pages[self.index] = "broken"
+        self.assertIn("地图无法核对", check_pages(ORIGIN, self.get)[0])
+
+    def test_only_a_matching_version_checks_pages_and_fails_on_broken_content(self):
+        with (patch.object(deploy_check.sys, "argv", ["check", NEW]),
+              patch.object(deploy_check.subprocess, "run") as git,
+              patch.object(deploy_check, "wait_for") as version,
+              patch.object(deploy_check, "check_pages") as pages,
+              patch("builtins.print")):
+            git.return_value.stdout = "update"
+            version.return_value = False, {"commit": OLD}, None
+            self.assertEqual(deploy_check.main(), 1)
+            pages.assert_not_called()
+            version.return_value = True, {"commit": NEW}, None
+            pages.return_value = ["缺少询价表单"]
+            self.assertEqual(deploy_check.main(), 1)
+            pages.return_value = []
+            self.assertEqual(deploy_check.main(), 0)
+
+    def test_no_foreign_map_requests(self):
+        self.pages[self.index] = self.pages[self.index].replace(ORIGIN, "https://other.invalid")
+        self.assertIn("地址不符合", check_pages(ORIGIN, self.get)[0])
 
 
 if __name__ == "__main__":

@@ -20,7 +20,7 @@
     "finish": "foil",
     "insideMetallic": true,
     "outsideMetallic": true,
-    "colorSource": "采用商品现有色块；没有对应色块时按表中材质示意，非印刷色号。"
+    "colorSource": "材料表第 132 行、颜色花色第 66 行。双面金的内壁、底面、卷边和外壁均用工厂于 2026-12-10 选定的 D 版金色。仅用于屏幕显示。"
   },
   "variants": [
     {
@@ -30,7 +30,7 @@
         "zh": "65×65×35 mm"
       },
       "row": 132,
-      "modelLevel": "rough",
+      "modelLevel": "refined",
       "listedMm": {
         "baseLength": 65.0,
         "baseWidth": 65.0,
@@ -50,17 +50,11 @@
         "topY": 85.0,
         "height": 35.0
       },
-      "pleats": 5,
-      "rimMm": 2.46,
-      "missing": [
-        "请数褶子、量卷边宽度并拍侧面",
-        "请核对配盖的边和扣合后的高度"
-      ],
+      "pleats": 20,
+      "rimMm": 2,
+      "missing": ["这款未单独量过卷边宽厚、圆角和叠纸深浅。"],
       "estimated": [
-        "图中采用的底、口、高分别是 65×65、85×85、35 mm；只把工厂表列出的数当作已量值",
-        "转角每处暂画 5 折",
-        "卷边宽暂按 2.46 mm",
-        "转角半径仅作外形示意"
+        "按同尺寸方杯做 2 毫米卷边和每角 5 道折。圆角、压痕和叠纸深浅按工厂视频示意。"
       ],
       "url": "/models/catalog/double-sided-gold-square-rolled-rim-cups/65x65x35-mm.glb",
       "factoryPhoto": {
@@ -68,7 +62,22 @@
         "shape": "square-fold",
         "files": ["03-07-V04"],
         "note": "四条平边光滑，折集中在转角，杯口有一圈卷边。"
-      }
+      },
+      "factoryModelApprovedOn": "2026-12-25",
+      "printable": false,
+      "pleatPlan": {
+        "group": "rolled-square",
+        "count": 20,
+        "sourceKind": "factory-family",
+        "hasSizeEvidence": true
+      },
+      "cornerFolds": {
+        "perCorner": 5,
+        "straightSides": 0,
+        "source": "工厂第 4 段视频显示折集中在四角。沿用同尺寸方杯做法，第 107 号每角 5 道的看样稿已通过，未当作单独实测。"
+      },
+      "topIncludesRim": true,
+      "measurementSource": "M61 第 107 号。2026-12-22 版材料与产品关联表产品规格第 132 行、材料库第 6 行、颜色花色第 66 行。110 克双面金 PET 淋膜纸，里外金色，不能印刷。2026-12-25 工厂确认。"
     }
   ],
   "materialSource": {

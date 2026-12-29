@@ -127,7 +127,15 @@ describe("按产品量尺寸", () => {
     });
   });
   it("压平直径、外沿与口径分列，不能用其中之一倒推其他尺寸", () => {
-    expect(guideRows(pick("white-cupcake-liners"), "zh").rows[0]).toEqual({
+    const white = pick("white-cupcake-liners");
+    const flatOnly = {
+      ...white,
+      sizes: [{ shape: "round" as const, name: white.sizes[0]!.name }],
+    };
+    expect(
+      productSpecifications(flatOnly, site, "zh").columns.map(([k]) => k),
+    ).toEqual(["flat"]);
+    expect(guideRows(flatOnly, "zh").rows[0]).toEqual({
       base: "请询价",
       height: "请询价",
       flat: "11 厘米",
@@ -179,7 +187,7 @@ describe("按产品量尺寸", () => {
       topWidth: "请询价",
     });
   });
-  it("印花与补充规格不重叠，白色纸托不借用印花款尺寸", () => {
+  it("印花纸托与补充规格不重叠", () => {
     const main = productSpecifications(
       pick("printed-cupcake-liners"),
       site,
@@ -199,13 +207,15 @@ describe("按产品量尺寸", () => {
     expect(guideRows(pick("printed-liner-extra-sizes"), "en").rows).toEqual([
       { flat: "8.5 cm", base: "35 mm", height: "25 mm" },
     ]);
+  });
+  it("M61 051 白色纸托只列已确认的压平直径、底径和高度，不固定软纸开口", () => {
+    const white = pick("white-cupcake-liners");
     expect(
-      productSpecifications(
-        pick("white-cupcake-liners"),
-        site,
-        "zh",
-      ).columns.map(([k]) => k),
-    ).toEqual(["flat"]);
+      productSpecifications(white, site, "zh").columns.map(([k]) => k),
+    ).toEqual(["flat", "base", "height"]);
+    expect(guideRows(white, "zh").rows).toEqual([
+      { flat: "11 厘米", base: "50 mm", height: "30 mm" },
+    ]);
   });
   it("郁金香杯同一型号保留不同杯底，不把单个重量或未分高低的高度带进表里", () => {
     const p = productSpecifications(pick("tulip-baking-cups"), site, "zh");

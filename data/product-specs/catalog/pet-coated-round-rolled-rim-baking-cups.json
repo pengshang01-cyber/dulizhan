@@ -97,19 +97,23 @@
         "topY": 50.0,
         "height": 30.0
       },
-      "pleats": 13,
-      "rimMm": 1.45,
-      "missing": ["请量一下卷边有多宽", "请拍一张能看清杯口和侧面褶子的近照"],
+      "pleats": 18,
+      "factoryModelApprovedOn": "2026-12-29",
+      "printable": true,
+      "printSide": "outside",
+      "measurementSource": "M61 第 095 款。2026-12-22 版材料与产品关联表第 116 行，材料库和颜色花色第 2 行。110 克本色 PET 淋膜纸，淋膜朝内，外侧能印。2026-12-28 工厂选定 B 组，2026-12-29 通过 095B，整圈 18 道褶。",
+      "rimMm": 2.2,
+      "missing": ["卷边宽度和褶深没有实测值。"],
       "estimated": [
-        "褶子压下去多深尚未测量，按 5039 的比例并区分薄纸托、淋膜杯和卷口杯。",
-        "卷边暂按 5039 的宽度等比画成 1.45 mm。"
+        "卷边外观沿用本色 3830 视频的 2.2 毫米估值，不作实测或印刷尺寸。",
+        "褶的深浅、叠压宽度和纸厚只供看外形。"
       ],
       "pleatPlan": {
         "group": "rolled",
-        "count": 13,
+        "count": 18,
         "sourceKind": "factory-spec",
-        "factorySource": "工厂 2026-12-03 口头确认",
-        "basis": "工厂按 3830 规格确认。",
+        "factorySource": "工厂 2026-12-28 选 B 组，2026-12-29 通过 M61 095B",
+        "basis": "工厂按 3830 规格确认整圈 18 道褶。",
         "referenceSpec": "3830",
         "stockModel": false,
         "hasSizeEvidence": true
@@ -141,19 +145,23 @@
         "topY": 58.0,
         "height": 35.0
       },
-      "pleats": 18,
+      "pleats": 20,
+      "factoryModelApprovedOn": "2026-12-29",
+      "printable": true,
+      "printSide": "outside",
+      "measurementSource": "M61 第 096 款。2026-12-22 版材料与产品关联表第 117 行，材料库第 2 行，颜色花色第 13 行。110 克白色 PET 淋膜纸，淋膜朝内，外侧能印。旧规格表第 71 行波点杯照片只用来核对杯形。2026-12-28 工厂选定 B 组，2026-12-29 通过 096B，整圈 20 道褶。",
       "rimMm": 1.68,
-      "missing": ["请量一下卷边有多宽", "请拍一张能看清杯口和侧面褶子的近照"],
+      "missing": ["卷边宽度和褶深没有实测值。"],
       "estimated": [
-        "褶子压下去多深尚未测量，按 5039 的比例并区分薄纸托、淋膜杯和卷口杯。",
-        "卷边暂按 5039 的宽度等比画成 1.68 mm。"
+        "卷边沿用按 5039 比例估的 1.68 毫米，不作实测或印刷尺寸。",
+        "褶的深浅、叠压宽度和纸厚只供看外形。"
       ],
       "pleatPlan": {
         "group": "rolled",
-        "count": 18,
+        "count": 20,
         "sourceKind": "factory-spec",
-        "factorySource": "工厂 2026-12-03 口头确认",
-        "basis": "工厂按 4435 规格确认。",
+        "factorySource": "工厂 2026-12-28 选 B 组，2026-12-29 通过 M61 096B",
+        "basis": "工厂按 4435 规格确认整圈 20 道褶。",
         "referenceSpec": "4435",
         "stockModel": false,
         "hasSizeEvidence": true
@@ -186,9 +194,13 @@
         "height": 39.0
       },
       "pleats": 24,
+      "factoryModelApprovedOn": "2026-12-25",
+      "printable": true,
+      "printSide": "outside",
+      "measurementSource": "M61 第 097 款。2026-12-22 版材料与产品关联表第 118 行，材料库第 2 行，颜色花色第 13 行。110 克白色 PET 淋膜纸，淋膜朝内，外侧能印。工厂 2026-11-27 实测卷边宽和厚各 2 毫米，整圈 24 道褶。2026-12-25 对照标准拍摄原照通过，保留现有定制用模型。",
       "rimMm": 2,
-      "missing": [],
-      "estimated": [],
+      "missing": ["单层纸厚和褶深没有实测值。"],
+      "estimated": ["纸厚和褶子深浅只供看外形，不作实测或印刷尺寸。"],
       "pleatPlan": {
         "group": "rolled",
         "count": 24,
@@ -226,19 +238,23 @@
         "topY": 80.0,
         "height": 40.0
       },
-      "pleats": 24,
+      "pleats": 28,
+      "factoryModelApprovedOn": "2026-12-29",
+      "printable": true,
+      "printSide": "outside",
+      "measurementSource": "M61 第 098 款。2026-12-22 版材料与产品关联表第 119 行，材料库第 2 行，颜色花色第 13 行。110 克白色 PET 淋膜纸，淋膜朝内，外侧能印。旧规格表第 73 行波点杯照片只用来核对杯形。2026-12-28 工厂选定 B 组，2026-12-29 通过 098B，整圈 28 道褶。",
       "rimMm": 2.32,
-      "missing": ["请量一下卷边有多宽", "请拍一张能看清杯口和侧面褶子的近照"],
+      "missing": ["卷边宽度和褶深没有实测值。"],
       "estimated": [
-        "褶子压下去多深尚未测量，按 5039 的比例并区分薄纸托、淋膜杯和卷口杯。",
-        "卷边暂按 5039 的宽度等比画成 2.32 mm。"
+        "卷边沿用按 5039 比例估的 2.32 毫米，不作实测或印刷尺寸。",
+        "褶的深浅、叠压宽度和纸厚只供看外形。"
       ],
       "pleatPlan": {
         "group": "rolled",
-        "count": 24,
+        "count": 28,
         "sourceKind": "factory-spec",
-        "factorySource": "工厂 2026-12-03 口头确认",
-        "basis": "工厂按 6040 规格确认。",
+        "factorySource": "工厂 2026-12-28 选 B 组，2026-12-29 通过 M61 098B",
+        "basis": "工厂按 6040 规格确认整圈 28 道褶。",
         "referenceSpec": "6040",
         "stockModel": false,
         "hasSizeEvidence": true
@@ -319,19 +335,23 @@
         "topY": 103.0,
         "height": 28.0
       },
-      "pleats": 29,
+      "pleats": 36,
+      "factoryModelApprovedOn": "2026-12-29",
+      "printable": true,
+      "printSide": "outside",
+      "measurementSource": "M61 第 100 款。2026-12-22 版材料与产品关联表第 121 行，材料库第 2 行，颜色花色第 11、13、20 行。110 克 PET 淋膜纸，淋膜朝内，外侧能印。杯形对照工厂 8928 转台视频。外壁红色来自视频，非色号，未贴白点。2026-12-28 工厂选定 B 组，2026-12-29 通过 100B，整圈 36 道褶。",
       "rimMm": 2.99,
-      "missing": ["请量一下卷边有多宽", "请拍一张能看清杯口和侧面褶子的近照"],
+      "missing": ["卷边宽度和褶深没有实测值。"],
       "estimated": [
-        "褶子压下去多深尚未测量，按 5039 的比例并区分薄纸托、淋膜杯和卷口杯。",
-        "卷边暂按 5039 的宽度等比画成 2.99 mm。"
+        "卷边沿用按 5039 比例估的 2.99 毫米，不作实测或印刷尺寸。",
+        "褶的深浅、叠压宽度和纸厚只供看外形。"
       ],
       "pleatPlan": {
         "group": "rolled",
-        "count": 29,
+        "count": 36,
         "sourceKind": "factory-spec",
-        "factorySource": "工厂 2026-12-03 口头确认",
-        "basis": "工厂按 8928 规格确认。",
+        "factorySource": "工厂 2026-12-28 选 B 组，2026-12-29 通过 M61 100B",
+        "basis": "工厂按 8928 规格确认整圈 36 道褶。",
         "referenceSpec": "8928",
         "stockModel": false,
         "hasSizeEvidence": true
