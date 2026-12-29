@@ -6,9 +6,10 @@ import { blogHref } from "../lib/blog-rules";
 import type { BlogPost } from "../lib/blog";
 interface Props {
   post: BlogPost;
+  priority?: boolean;
   locale: Locale;
 }
-const { post, locale } = Astro.props;
+const { post, locale, priority = false } = Astro.props;
 const title =
   confirmedLocalized(post.data.title, blogLanguage(locale)) ?? post.id;
 const description = confirmedLocalized(
@@ -35,7 +36,8 @@ const dateLabel = new Intl.DateTimeFormat(tags[locale], {
       widths={[480, 800]}
       sizes="(min-width: 1024px) 30vw, (min-width: 640px) 45vw, calc(100vw - 2.5rem)"
       format="webp"
-      loading="lazy"
+      loading={priority ? "eager" : "lazy"}
+      fetchpriority={priority ? "high" : undefined}
       class="aspect-[3/2] w-full border-b border-line bg-white object-contain p-2"
     />
   </a>

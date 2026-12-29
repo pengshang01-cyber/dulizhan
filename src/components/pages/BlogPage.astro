@@ -65,8 +65,8 @@ const languagePaths = {
     {posts.length ? (
       <>
         <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          {pagePosts(posts, page).map((post) => (
-            <BlogCard post={post} locale={locale} />
+          {pagePosts(posts, page).map((post, index) => (
+            <BlogCard post={post} locale={locale} priority={index === 0} />
           ))}
         </div>
         {total > 1 && (
