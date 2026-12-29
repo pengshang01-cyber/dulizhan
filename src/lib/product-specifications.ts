@@ -174,7 +174,7 @@ export function dimensionCells(size: Dimensions, locale: Locale) {
   };
 }
 
-function paperGrade(value: unknown, locale: Locale) {
+export function paperGrade(value: unknown, locale: Locale) {
   const grade = confirmedText(value);
   return (
     grade &&
