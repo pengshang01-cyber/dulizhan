@@ -48,11 +48,11 @@
         "topY": 50.0,
         "height": 30.0
       },
-      "pleats": 13,
-      "factoryModelApprovedOn": "2026-12-25",
+      "pleats": 18,
+      "factoryModelApprovedOn": "2026-12-29",
       "printable": true,
       "printSide": "outside",
-      "measurementSource": "M61 第 101 款。2026-12-22 版材料与产品关联表第 122 行，材料库第 7 行，颜色花色第 86 行。80 克防油纸，不带淋膜，外侧能印刷。工厂于 2026-12-03 确认整圈 13 道褶，2026-12-25 通过本色看样稿。里外用同系列 001 号已确认的本色纸。原照未标规格，只作外形对照。",
+      "measurementSource": "M61 第 101 款。2026-12-22 版材料与产品关联表第 122 行，材料库第 7 行，颜色花色第 86 行。80 克防油纸，不带淋膜，外侧能印刷。里外用同系列 001 号已确认的本色纸。原照未标规格，只作外形对照。2026-12-28 工厂选定 B 组，2026-12-29 通过 101B，整圈 18 道褶。",
       "rimMm": 1.45,
       "missing": ["卷边宽度和褶深没有实测值。"],
       "estimated": [
@@ -61,10 +61,10 @@
       ],
       "pleatPlan": {
         "group": "rolled",
-        "count": 13,
+        "count": 18,
         "sourceKind": "factory-spec",
-        "factorySource": "工厂 2026-12-03 口头确认",
-        "basis": "工厂按 3830 规格确认。",
+        "factorySource": "工厂 2026-12-28 选 B 组，2026-12-29 通过 M61 101B",
+        "basis": "工厂按 3830 规格确认整圈 18 道褶。",
         "referenceSpec": "3830",
         "stockModel": false,
         "hasSizeEvidence": true
@@ -96,11 +96,11 @@
         "topY": 58.0,
         "height": 35.0
       },
-      "pleats": 18,
-      "factoryModelApprovedOn": "2026-12-25",
+      "pleats": 20,
+      "factoryModelApprovedOn": "2026-12-29",
       "printable": true,
       "printSide": "outside",
-      "measurementSource": "M61 第 102 款。2026-12-22 版材料与产品关联表第 123 行，材料库第 7 行，颜色花色第 86 行。80 克防油纸，不带淋膜，外侧能印刷。工厂于 2026-12-03 确认整圈 18 道褶，2026-12-25 通过本色看样稿。里外用同系列 001 号已确认的本色纸。原照未标规格，只作外形对照。",
+      "measurementSource": "M61 第 102 款。2026-12-22 版材料与产品关联表第 123 行，材料库第 7 行，颜色花色第 86 行。80 克防油纸，不带淋膜，外侧能印刷。里外用同系列 001 号已确认的本色纸。原照未标规格，只作外形对照。2026-12-28 工厂选定 B 组，2026-12-29 通过 102B，整圈 20 道褶。",
       "rimMm": 1.68,
       "missing": ["卷边宽度和褶深没有实测值。"],
       "estimated": [
@@ -109,10 +109,10 @@
       ],
       "pleatPlan": {
         "group": "rolled",
-        "count": 18,
+        "count": 20,
         "sourceKind": "factory-spec",
-        "factorySource": "工厂 2026-12-03 口头确认",
-        "basis": "工厂按 4435 规格确认。",
+        "factorySource": "工厂 2026-12-28 选 B 组，2026-12-29 通过 M61 102B",
+        "basis": "工厂按 4435 规格确认整圈 20 道褶。",
         "referenceSpec": "4435",
         "stockModel": false,
         "hasSizeEvidence": true
@@ -193,11 +193,11 @@
         "topY": 80.0,
         "height": 40.0
       },
-      "pleats": 24,
-      "factoryModelApprovedOn": "2026-12-25",
+      "pleats": 28,
+      "factoryModelApprovedOn": "2026-12-29",
       "printable": true,
       "printSide": "outside",
-      "measurementSource": "M61 第 103 款。2026-12-22 版材料与产品关联表第 125 行，材料库第 7 行，颜色花色第 86 行。80 克防油纸，不带淋膜，外侧能印刷。工厂于 2026-12-03 确认整圈 24 道褶，2026-12-25 通过本色看样稿。里外用同系列 001 号已确认的本色纸。原照未标规格，只作外形对照。",
+      "measurementSource": "M61 第 103 款。2026-12-22 版材料与产品关联表第 125 行，材料库第 7 行，颜色花色第 86 行。80 克防油纸，不带淋膜，外侧能印刷。里外用同系列 001 号已确认的本色纸。原照未标规格，只作外形对照。2026-12-28 工厂选定 B 组，2026-12-29 通过 103B，整圈 28 道褶。",
       "rimMm": 2.32,
       "missing": ["卷边宽度和褶深没有实测值。"],
       "estimated": [
@@ -206,10 +206,10 @@
       ],
       "pleatPlan": {
         "group": "rolled",
-        "count": 24,
+        "count": 28,
         "sourceKind": "factory-spec",
-        "factorySource": "工厂 2026-12-03 口头确认",
-        "basis": "工厂按 6040 规格确认。",
+        "factorySource": "工厂 2026-12-28 选 B 组，2026-12-29 通过 M61 103B",
+        "basis": "工厂按 6040 规格确认整圈 28 道褶。",
         "referenceSpec": "6040",
         "stockModel": false,
         "hasSizeEvidence": true
