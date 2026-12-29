@@ -15,12 +15,12 @@
     "zh": "防油纸，不带淋膜"
   },
   "appearance": {
-    "outside": "#ffffff",
-    "inside": "#ffffff",
+    "outside": "#c33938",
+    "inside": "#c33938",
     "finish": "paper",
     "insideMetallic": false,
     "outsideMetallic": false,
-    "colorSource": "采用商品现有色块；没有对应色块时按表中材质示意，非印刷色号。"
+    "colorSource": "第 130 行、颜色花色第 91 行红色，采用网站已有红色色样。仅供显示，非印刷色号。"
   },
   "variants": [
     {
@@ -30,7 +30,7 @@
         "zh": "65×65×35 mm"
       },
       "row": 130,
-      "modelLevel": "rough",
+      "modelLevel": "refined",
       "listedMm": {
         "baseLength": 65.0,
         "baseWidth": 65.0,
@@ -50,19 +50,29 @@
         "topY": 85.0,
         "height": 35.0
       },
-      "pleats": 5,
-      "rimMm": 2.46,
-      "missing": [
-        "请数褶子、量卷边宽度并拍侧面",
-        "请核对配盖的边和扣合后的高度"
-      ],
+      "pleats": 20,
+      "rimMm": 2,
+      "missing": ["卷边宽度、厚度、圆角大小和折痕深浅未单独实测。"],
       "estimated": [
-        "图中采用的底、口、高分别是 65×65、85×85、35 mm；只把工厂表列出的数当作已量值",
-        "转角每处暂画 5 折",
-        "卷边宽暂按 2.46 mm",
-        "转角半径仅作外形示意"
+        "卷边宽厚按同尺寸方杯的 2 毫米示意，圆角和叠压深浅照原图估计。"
       ],
-      "url": "/models/catalog/greaseproof-square-rolled-rim-cups/65x65x35-mm.glb"
+      "url": "/models/catalog/greaseproof-square-rolled-rim-cups/65x65x35-mm.glb",
+      "factoryModelApprovedOn": "2026-12-25",
+      "printable": true,
+      "printSide": "outside",
+      "pleatPlan": {
+        "group": "rolled-square",
+        "count": 20,
+        "sourceKind": "factory-family",
+        "hasSizeEvidence": true
+      },
+      "cornerFolds": {
+        "perCorner": 5,
+        "straightSides": 0,
+        "source": "按工厂方杯每角五道的做法。工厂看过第 105 号红杯样稿并确认，非单独实测。"
+      },
+      "topIncludesRim": true,
+      "measurementSource": "M61 第 105 号。2026-12-22 版材料与产品关联表第 130 行，材料库第 7 行，颜色花色第 91 行。80 克防油纸，外侧可印，不带淋膜。2026-12-25 确认红色看样稿。"
     }
   ],
   "materialSource": "工厂 2026-12-07 书面确认"

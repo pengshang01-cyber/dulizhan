@@ -30,9 +30,12 @@
         "zh": "压平直径 11 厘米"
       },
       "row": 50,
-      "modelLevel": "standard",
-      "listedMm": {},
-      "dimensionsText": "压平直径 11 厘米",
+      "modelLevel": "refined",
+      "listedMm": {
+        "baseDiameter": 50,
+        "height": 30
+      },
+      "dimensionsText": "压平直径 11 厘米，底径 50、高 30 毫米，开口约 70 毫米",
       "grammageGsm": 38,
       "thickness": null,
       "form": "round",
@@ -40,34 +43,31 @@
       "modelMm": {
         "baseX": 50,
         "baseY": 50,
-        "topX": 69,
-        "topY": 69,
-        "height": 39
+        "topX": 70,
+        "topY": 70,
+        "height": 30
       },
-      "pleats": 40,
+      "pleats": 45,
       "rimMm": 0,
-      "missing": [
-        "请量底径",
-        "请量杯口直径",
-        "请量总高",
-        "请拍一张能看清杯口和侧面褶子的近照"
-      ],
+      "missing": ["软纸开口不固定。"],
       "estimated": [
-        "杯口未量，暂按 5039 侧壁向外张开的角度画成 69 mm。",
-        "缺成杯尺寸，画图暂借 5039 的底径和高度；不能用这张图判断实物大小。",
-        "褶子压下去多深尚未测量，按 5039 的比例并区分薄纸托、淋膜杯和卷口杯。"
+        "开口约 70 毫米，按同模的 023 号示意。纸厚与褶深没有单独测量。"
       ],
       "pleatPlan": {
         "group": "liner",
-        "count": 40,
-        "sourceKind": "factory-family",
-        "factorySource": "工厂 2026-12-03 口头确认",
-        "basis": "工厂给的常见范围是 38–40 道，这次按 40 道画。",
+        "count": 45,
+        "sourceKind": "factory-spec",
+        "factorySource": "工厂 2026-12-28 确认与 023 同模，2026-12-29 通过 M61 051",
+        "basis": "压平直径 11 厘米，整圈 45 道褶。",
         "referenceSpec": null,
         "stockModel": false,
-        "hasSizeEvidence": false
+        "hasSizeEvidence": true
       },
-      "url": "/models/catalog/white-cupcake-liners/11-cm.glb"
+      "url": "/models/catalog/white-cupcake-liners/11-cm.glb",
+      "factoryModelApprovedOn": "2026-12-29",
+      "printable": true,
+      "printSide": "outside",
+      "measurementSource": "M61 第 051 号。2026-12-22 版材料与产品关联表产品规格第 50 行、材料库第 12 行、颜色花色第 100 行。38 克白色蛋糕纸或防油纸，外侧可印。底径和高度来自工厂 2026-12-28 确认的 023 同模答复。2026-12-29 通过白色样稿。"
     }
   ],
   "materialSource": "工厂 2026-12-07 书面确认"

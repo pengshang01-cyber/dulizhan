@@ -30,40 +30,40 @@
         "zh": "45×45×25 mm"
       },
       "row": 12,
-      "modelLevel": "standard",
-      "modelReviewHold": "M61 013、014：四角有褶，直边平。表里长宽是杯底，等重做后逐款确认。",
+      "modelLevel": "refined",
+      "factoryModelApprovedOn": "2026-12-24",
       "listedMm": {
-        "height": 25.0,
-        "length": 45.0,
-        "width": 45.0
+        "baseLength": 45.0,
+        "baseWidth": 45.0,
+        "height": 25.0
       },
-      "dimensionsText": "高25 长45 宽45",
+      "dimensionsText": "底长45 底宽45 高25",
       "grammageGsm": "24 / 31 / 40",
       "thickness": null,
       "form": "rectangle",
       "style": "fluted",
       "modelMm": {
-        "baseX": 34.412,
-        "baseY": 34.412,
-        "topX": 45.0,
-        "topY": 45.0,
+        "baseX": 45.0,
+        "baseY": 45.0,
+        "topX": 58.845758,
+        "topY": 58.845758,
         "height": 25.0
       },
-      "pleats": 40,
+      "pleats": 24,
       "rimMm": 0,
-      "missing": ["请量底部的长和宽", "请拍一张能看清杯口和侧面褶子的近照"],
+      "printable": false,
+      "missing": [],
       "estimated": [
-        "转角半径仅作外形示意",
-        "表中只写长宽时用作外框。底部或杯口缺尺寸的地方沿用同形纸托的示意比例。",
-        "褶子压下去多深尚未测量，按 5039 的比例并区分薄纸托、淋膜杯和卷口杯。"
+        "软纸开口不固定，模型张开约 58.85 毫米，仅作示意。",
+        "圆角、褶深和纸厚仅作示意。小号折法参照同款大号，经工厂看图通过。"
       ],
       "pleatPlan": {
         "group": "liner",
-        "count": 40,
-        "sourceKind": "factory-family",
-        "factorySource": "工厂 2026-12-03 口头确认",
-        "basis": "工厂给的常见范围是 38–40 道，这次按 40 道画。",
-        "referenceSpec": null,
+        "count": 24,
+        "sourceKind": "factory-photo",
+        "factorySource": "2026-12-22 材料与产品关联表产品规格第 12 行、材料库第 15 行、颜色花色第 109 行。工厂 2026-12-24 通过 013 白色小号模型。",
+        "basis": "M78 原照 22–24 是底宽 60 毫米的大号。小号沿用每个角 6 道、直边平的折法，未单独量小号开口。",
+        "referenceSpec": "60x60x30-mm",
         "stockModel": false,
         "hasSizeEvidence": true
       },
@@ -76,42 +76,48 @@
         "zh": "60×60×30 mm"
       },
       "row": 13,
-      "modelLevel": "standard",
-      "modelReviewHold": "M61 013、014：四角有褶，直边平。表里长宽是杯底，等重做后逐款确认。",
+      "modelLevel": "refined",
+      "factoryModelApprovedOn": "2026-12-24",
       "listedMm": {
-        "height": 30.0,
-        "length": 60.0,
-        "width": 60.0
+        "baseLength": 60.0,
+        "baseWidth": 60.0,
+        "height": 30.0
       },
-      "dimensionsText": "高30 长60 宽60",
+      "dimensionsText": "底长60 底宽60 高30",
       "grammageGsm": "24 / 31 / 40",
       "thickness": null,
       "form": "rectangle",
       "style": "fluted",
       "modelMm": {
-        "baseX": 45.882,
-        "baseY": 45.882,
-        "topX": 60.0,
-        "topY": 60.0,
+        "baseX": 60.0,
+        "baseY": 60.0,
+        "topX": 78.461051,
+        "topY": 78.461051,
         "height": 30.0
       },
-      "pleats": 40,
+      "pleats": 24,
       "rimMm": 0,
-      "missing": ["请量底部的长和宽", "请拍一张能看清杯口和侧面褶子的近照"],
+      "printable": false,
+      "missing": [],
       "estimated": [
-        "转角半径仅作外形示意",
-        "表中只写长宽时用作外框。底部或杯口缺尺寸的地方沿用同形纸托的示意比例。",
-        "褶子压下去多深尚未测量，按 5039 的比例并区分薄纸托、淋膜杯和卷口杯。"
+        "软纸开口不固定，模型张开约 78.46 毫米，仅作示意。",
+        "圆角、褶深和单层纸厚仅作示意。"
       ],
       "pleatPlan": {
         "group": "liner",
-        "count": 40,
-        "sourceKind": "factory-family",
-        "factorySource": "工厂 2026-12-03 口头确认",
-        "basis": "工厂给的常见范围是 38–40 道，这次按 40 道画。",
+        "count": 24,
+        "sourceKind": "factory-photo",
+        "factorySource": "2026-12-22 材料与产品关联表产品规格第 13 行、材料库第 15 行、颜色花色第 109 行。工厂 2026-12-24 通过 014 白色大号模型。",
+        "basis": "工厂确认 M78 原照 22–24 为底宽 60 毫米的大号。22 号四角各数到 6 道褶，直边中间平整。",
         "referenceSpec": null,
         "stockModel": false,
         "hasSizeEvidence": true
+      },
+      "photoModel": {
+        "photo": "M78-22",
+        "count": 24,
+        "iou": 0.934,
+        "listedPlane": "base"
       },
       "url": "/models/catalog/translucent-square-liners/60x60x30-mm.glb"
     }
