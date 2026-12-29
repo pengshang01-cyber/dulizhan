@@ -11,6 +11,7 @@ import { configuredOrigin } from "../../lib/seo";
 import { articleData } from "../../lib/blog-seo";
 import { getBlogPosts, type BlogPost } from "../../lib/blog";
 import { blogHref, blogPageHref } from "../../lib/blog-rules";
+import { relatedGuides } from "../../lib/related-guides";
 import { renderBlogMarkdown } from "../../lib/blog-markdown";
 import { getProducts } from "../../lib/products";
 import BaseLayout from "../../layouts/BaseLayout.astro";
@@ -65,6 +66,9 @@ const rendered = await renderBlogMarkdown(
       height: Number(optimized.attributes.height),
     };
   },
+);
+const suggestions = relatedGuides(post.id, posts, rendered.html, (id) =>
+  blogHref(id, locale),
 );
 const liner =
   post.id === "cupcake-liner-sizes-chart" &&
@@ -194,6 +198,21 @@ const url = new URL(blogHref(post.id, locale), origin).href;
             <div class="blog-prose max-w-none" set:html={after} />
             <BuyerQuestions title={liner.label} questions={liner.liner} />
           </>
+        )}
+        {suggestions.length > 0 && (
+          <ul class="mt-8 grid gap-3 border-t border-line pt-6">
+            {suggestions.map((guidePost) => (
+              <li>
+                <a
+                  class="font-semibold text-copper-dark underline underline-offset-4 hover:text-coffee"
+                  href={blogHref(guidePost.id, locale)}
+                >
+                  {t("blog.read", locale)} ·{" "}
+                  {confirmedLocalized(guidePost.data.title, locale)}
+                </a>
+              </li>
+            ))}
+          </ul>
         )}
       </article>
     </div>
