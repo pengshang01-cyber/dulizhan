@@ -98,10 +98,19 @@ const logo = logoSource
       format: "png",
     })
   : undefined;
-const favicon =
-  logoSource && !wordmark
-    ? await getImage({ src: logoSource, width: 48, format: "png" })
-    : logo;
+const favicon = logoSource
+  ? await getImage({
+      src: logoSource,
+      ...(wordmark
+        ? {
+            ...wordmark,
+            width: 96,
+            height: Math.floor((96 * wordmark.height) / wordmark.width),
+          }
+        : { width: 48 }),
+      format: "png",
+    })
+  : undefined;
 const shareSource = resolveSiteImage(site.ogImage);
 const defaultShareImage = shareSource
   ? await getImage({

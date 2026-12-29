@@ -1,7 +1,7 @@
 .m54 {
   color: var(--color-ink);
   background: var(--color-cream);
-  font-family: "DM Sans", system-ui, sans-serif;
+  font-family: var(--font-sans);
 }
 .m54-wrap {
   max-width: 1360px;

@@ -159,6 +159,19 @@ html:lang(zh) :is(h1, h2, h3, h4, h5, h6, .font-display) {
   font-synthesis-style: none;
 }
 
+/* 手机上用设备自带的正文字体，避免首屏同时下载四个字重。 */
+@media (max-width: 48rem) {
+  html {
+    --font-sans: system-ui, sans-serif;
+  }
+
+  html:lang(zh) {
+    --font-sans: "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+    --font-display:
+      "Noto Serif SC", "Source Han Serif SC", "Songti SC", "STSong", serif;
+  }
+}
+
 html:lang(zh) .font-display em {
   font-style: normal;
 }
